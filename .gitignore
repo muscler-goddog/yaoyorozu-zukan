@@ -1,0 +1,10 @@
+# Script outputs and caches
+shots/
+__pycache__/
+*.pyc
+
+# Office lock files and OS metadata
+~$*.xlsx
+Thumbs.db
+desktop.ini
+.DS_Store
