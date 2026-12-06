@@ -570,6 +570,30 @@ nav .navr{display:flex;align-items:center;gap:14px}
  .tabbar{position:relative;top:auto}
  #subtabs .crow::-webkit-scrollbar{display:revert}
 }
+/* 一覧カードの最外周を中分類色の金属調で統一 */
+.card.vc{
+ border-color:transparent;
+ --card-edge-accent:var(--subcategory-edge-color,#c9a24a);
+ --edge-metal:color-mix(in srgb, var(--card-edge-accent) 37%, #2d2a26);
+ background:
+  linear-gradient(165deg,color-mix(in srgb,var(--a2) 14%,#17120c),#0c0a07 70%) padding-box,
+  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAPFBMVEXd3t7d3t7d3t4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKYvc8AAAAFHRSTlMJL0gAAAAAAAAAAAAAAAAAAAAAAHEUMuMAAAGoSURBVHjarVjZAoMwCAv8/0evEKy6Sy3ZQ+0FpYSjDDA4RpOtWfTig+g6fMy653D0xsdjlGuWlEkbG+PD5bHKJmiDVSxanhGsjcPRib2ebGMj2COj6id1jkIGlKRximMTaDIuypKlCDiN3D7mvC6YAsa6V5MyOUoy/vKuuaOvHg7vn1n9PNlIx/OT3aJGSJ4wofhSwQLknqriF74ayKxlOWc9YQUho8nAqEDOr0FUagUBINdl77LkOaFfFsFKw1a3bGjlbICPTzajzODGGcxUloQmWLu8pnJ/mW33zHkHDn+ReBA325qZcsq8/6YnXRpbM1DvhoVOVDzrzjWpDQK/90Za/ZJLZGakEghrVvMF1rW8+sv4FLl/PW28hYy+coiy4KlW12s9ZQ9gQ/A0SggvPOiBpO1gvYl/6da3hVLVIpKAXY9RgVm7zvmhcnxRtWa6zKZyNcPag/HT4qDJshB6vyClTa1KilpJvDYe1VLNbn6SWq2XVd8NX1IauSZcO9CLiUcEW0XjyRMVsWj3/+fO/qE3kevP6q//jJS8aA/VaL/Obv9Ls4n8AhplD8/JzTW/AAAAAElFTkSuQmCC") 0 0 / 54px repeat border-box,
+  linear-gradient(var(--edge-metal),var(--edge-metal)) border-box;
+}
+.card.vc:hover{border-color:transparent;--edge-metal:color-mix(in srgb,var(--card-edge-accent) 51%,#3a3732)}
+.card.vc[data-kind="神"]{--subcategory-edge-color:#dabc7d}
+.card.vc[data-kind="仏"]{--subcategory-edge-color:#d7b36a}
+.card.vc[data-kind="天使"]{--subcategory-edge-color:#c4d9ef}
+.card.vc[data-kind="悪魔"]{--subcategory-edge-color:#bd667a}
+.card.vc[data-kind="妖怪"]{--subcategory-edge-color:#aaa7c7}
+.card.vc[data-kind="神獣・霊獣"]{--subcategory-edge-color:#89c1a7}
+.card.vc[data-kind="神使"]{--subcategory-edge-color:#e0d3b3}
+.card.vc[data-kind="宇宙的存在"]{--subcategory-edge-color:#b1a0e7}
+.card.vc[data-kind="惑星"]{--subcategory-edge-color:#8baedb}
+.card.vc[data-kind="花"]{--subcategory-edge-color:#d5a9b7}
+.card.vc[data-kind="パワーストーン"]{--subcategory-edge-color:#b4a1d5}
+.card.vc[data-kind="星座"]{--subcategory-edge-color:#a3b7eb}
+.card.vc[data-kind="数字"]{--subcategory-edge-color:#d4b687}
 </style>
 </head>
 <body>
@@ -4751,7 +4775,7 @@ const fitName=(t,max=9)=>{t=t.replace(/（.+?）/,"");const n=vlen(t);if(n<=max)
  if(best<0)return `<span class="fit" style="--n:${n.toFixed(2)}">${esc(t)}</span>`;
  const l1=ch.slice(0,best).join("").replace(/[ 　]$/,""),l2=ch.slice(best).join("").replace(/^[ 　]/,"");
  return `<span class="fit two" style="--n:${Math.max(vlen(l1),vlen(l2),4).toFixed(2)}">${esc(l1)}<br>${esc(l2)}</span>`};
-const card=e=>`<a class="card vc${e.img?" hi":""}" href="#${e.id}" style="--c:${e.col};--k:${(TICON[kd(e)]||["","#c9a24a"])[1]}"><span class="stamp" style="--c:${e.col}">${e.ch}</span>${e.img?`<img class="thumb" src="${U(e.img.replace(".webp","_l.webp"))}" alt="${esc(e.name)}のイラスト" loading="lazy">`:""}<small class="no">${e.no}</small><b>${fitName(e.name)}</b></a>`;
+const card=e=>`<a class="card vc${e.img?" hi":""}" data-kind="${esc(kd(e))}" href="#${e.id}" style="--c:${e.col};--k:${(TICON[kd(e)]||["","#c9a24a"])[1]}"><span class="stamp" style="--c:${e.col}">${e.ch}</span>${e.img?`<img class="thumb" src="${U(e.img.replace(".webp","_l.webp"))}" alt="${esc(e.name)}のイラスト" loading="lazy">`:""}<small class="no">${e.no}</small><b>${fitName(e.name)}</b></a>`;
 const curTab=()=>TABS.find(t=>t[0]===tab)||TABS[0];
 const TICON={"すべて":["全","#c9361b"],"神":["神","#c98a1a"],"仏":["仏","#b8862a"],"天使":["翼","#6a8ad0"],"悪魔":["魔","#a8203a"],"宇宙的存在":["星","#6a5ad0","宇宙"],"妖怪":["妖","#d0602a"],"神獣・霊獣":["獣","#2f9a6a","神獣"],"パワーストーン":["石","#9a5ad0","石"],"惑星":["惑","#3a6ad8"],"星座":["座","#4a5ab0"],"数字":["数","#d07a1a"],"神使":["使","#c87a3a"],"花":["花","#d06a9a"]};
 const CAT={"すべて":"all","神":"kami","天使":"kami","仏":"hotoke","悪魔":"akuma","妖怪":"yokai","神獣・霊獣":"shinju","惑星":"cosmos","星座":"cosmos","宇宙的存在":"cosmos","数字":"kazu","パワーストーン":"all","神使":"kami","花":"all"};
