@@ -856,6 +856,33 @@ nav .navr{display:flex;align-items:center;gap:14px}
 }
 .kin-children,.kin-line{list-style:none;margin:0;padding:0}
 .kin-line li::before{height:24px}
+.kin-descendant-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--kin-gap)}
+.kin-descendant-row>div{min-width:0;position:relative}
+.kin-descendant-row .kin-node{height:100%}
+.kin-descendant-row.kin-couple{position:relative;isolation:isolate}
+.kin-couple::before{content:"";position:absolute;top:50%;height:1px;background:var(--gold)}
+.kin-couple-first::before{left:calc((var(--kin-axis) + 50% - var(--kin-gap)) / 2);width:var(--kin-gap)}
+.kin-couple-last::before{left:calc((100% - var(--kin-axis) + 50% - var(--kin-gap)) / 2);width:var(--kin-gap)}
+.kin-couple-last>div:first-child{grid-column:2}
+.kin-descent-stem{height:22px;position:relative}
+.kin-descent-stem::before{content:"";position:absolute;inset-block:0;left:var(--kin-from,50%);width:1px;background:var(--gold)}
+.kin-descent-first{--kin-from:var(--kin-axis)}
+.kin-descent-couple-first{--kin-from:calc((var(--kin-axis) + 50%) / 2)}
+.kin-descent-couple-last{--kin-from:calc((100% - var(--kin-axis) + 50%) / 2)}
+.kin-sibling-row{position:relative;padding-top:20px}
+.kin-sibling-row::before{content:"";position:absolute;top:0;inset-inline:var(--kin-axis);border-top:1px solid var(--gold)}
+.kin-sibling-row>div::before{content:"";position:absolute;top:-20px;left:50%;height:20px;width:1px;background:var(--gold)}
+.kin-four-children{--kin-axis:calc((100% - 3 * var(--kin-gap)) / 8);grid-template-columns:repeat(4,minmax(0,1fr))}
+.kin-hoori-family::before{right:calc(100% - 5 * var(--kin-axis) - 2 * var(--kin-gap))}
+.kin-hoori-family>div:last-child::before{content:none}
+.kin-hoori-family>div:last-child::after{content:"";position:absolute;top:50%;right:100%;width:var(--kin-gap);border-top:1px solid var(--gold)}
+.kin-hoori-family::after,.kin-couple::after{content:"";position:absolute;top:50%;bottom:0;width:1px;background:var(--gold)}
+.kin-couple-first::after{left:calc((var(--kin-axis) + 50%) / 2)}
+.kin-couple-last::after{left:calc((100% - var(--kin-axis) + 50%) / 2)}
+.kin-hoori-family::after{left:calc(75% + var(--kin-gap) / 4)}
+.kin-descent-hoori::before{left:calc(75% + var(--kin-gap) / 4);right:var(--kin-axis);bottom:50%;width:auto;border-left:1px solid var(--gold);border-bottom:1px solid var(--gold);background:none}
+.kin-descent-hoori::after{content:"";position:absolute;top:50%;bottom:0;left:calc(100% - var(--kin-axis));width:1px;background:var(--gold)}
+.kin-couple-last .kin-node{position:relative}
 .kinship .kin-node{height:auto;grid-template-rows:auto 1fr}
 .kin-source{margin:22px 0 0}
 .kin-source a{color:var(--gold2)}
@@ -5136,9 +5163,7 @@ const kinshipBirth={
  kagutsuchi:"伊邪那美命から",
  amaterasu:"伊邪那岐命の左目から",
  tsukuyomi:"伊邪那岐命の右目から",
- susanoo:"伊邪那岐命の鼻から",
- oshihomimi:"天照大御神の勾玉から",
- ninigi:"天忍穂耳命の子"
+ susanoo:"伊邪那岐命の鼻から"
 };
 const kinshipCard=(id,label="")=>{
  const entry=id?byId[id]:null;
@@ -5160,6 +5185,16 @@ const kinshipGenerations=[
  [[null,"意富斗能地神"],[null,"大斗乃弁神"]],
  [[null,"淤母陀琉神"],[null,"阿夜訶志古泥神"]]
 ];
+const kinshipDescendantRow=(classes,cards)=>`<div class="kin-descendant-row ${classes}">${cards.map(([id,label])=>`<div>${kinshipCard(id,label)}</div>`).join("")}</div>`;
+const kinshipDescendants=()=>`
+ <div class="kin-descent-stem kin-descent-first"></div>
+ ${kinshipDescendantRow("kin-couple kin-couple-first",[["ninigi"],["konohana"]])}
+ <div class="kin-descent-stem kin-descent-couple-first"></div>
+ ${kinshipDescendantRow("kin-sibling-row kin-four-children kin-hoori-family",[["hoderi"],[null,"火須勢理命"],["hoori"],["toyotamahime"]])}
+ <div class="kin-descent-stem kin-descent-hoori"></div>
+ ${kinshipDescendantRow("kin-couple kin-couple-last",[["tamayori"],["ugaya"]])}
+ <div class="kin-descent-stem kin-descent-couple-last"></div>
+ ${kinshipDescendantRow("kin-sibling-row kin-four-children",[[null,"五瀬命"],[null,"稲氷命"],[null,"御毛沼命"],["jimmu"]])}`;
 const kinshipMarkup=()=>`<section class="band kinship" aria-labelledby="kinship-heading"><div class="wrap">
  <h2 id="kinship-heading">家系図</h2>
  <div class="kin-zoom" role="group" aria-label="家系図の表示倍率">
@@ -5186,13 +5221,12 @@ const kinshipMarkup=()=>`<section class="band kinship" aria-labelledby="kinship-
    <li>${kinshipCard("amaterasu")}
     <ul class="kin-line" aria-label="天照大御神の系譜">
      <li>${kinshipCard("oshihomimi")}</li>
-     <li>${kinshipCard("ninigi")}</li>
     </ul>
    </li>
    <li>${kinshipCard("tsukuyomi")}</li>
    <li>${kinshipCard("susanoo")}</li>
-  </ul></div></section>
-  <p class="kin-source">國學院大學『古事記』解説 ／ <a href="https://kojiki.kokugakuin.ac.jp/wp-content/uploads/2025/03/01-Studies-on-the-Kojiki-Chapter-1-Heaven-and-Earth-First-Become-Active.pdf">天地のはじまり</a> ／ <a href="https://kojiki.kokugakuin.ac.jp/wp-content/uploads/2025/03/02-Studies-on-the-Kojiki-Chapter-2-The-Seven-Generations-of-the-Age-of-Deities.pdf">神世七代</a> ／ <a href="https://kojiki.kokugakuin.ac.jp/shinmei/izanakinokami/">禊</a> ／ <a href="https://kojiki.kokugakuin.ac.jp/shinmei/masakatsuakatsukachihayahiamenooshihomiminomikoto/">誓約・天孫降臨</a></p>
+  </ul>${kinshipDescendants()}</div></section>
+  <p class="kin-source">國學院大學『古事記』解説 ／ <a href="https://kojiki.kokugakuin.ac.jp/wp-content/uploads/2025/03/01-Studies-on-the-Kojiki-Chapter-1-Heaven-and-Earth-First-Become-Active.pdf">天地のはじまり</a> ／ <a href="https://kojiki.kokugakuin.ac.jp/wp-content/uploads/2025/03/02-Studies-on-the-Kojiki-Chapter-2-The-Seven-Generations-of-the-Age-of-Deities.pdf">神世七代</a> ／ <a href="https://kojiki.kokugakuin.ac.jp/shinmei/izanakinokami/">禊</a> ／ <a href="https://kojiki.kokugakuin.ac.jp/shinmei/masakatsuakatsukachihayahiamenooshihomiminomikoto/">誓約・天孫降臨</a> ／ <a href="https://kojiki.kokugakuin.ac.jp/about-kojiki/outline/">神武天皇まで</a></p>
  </div></div></div></section>`;
 const bindKinshipZoom=()=>{
  const viewport=$("kin-viewport"),sheet=$("kin-sheet"),level=$("kin-zoom-level");
