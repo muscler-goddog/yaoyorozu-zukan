@@ -922,6 +922,25 @@ nav .navr{display:flex;align-items:center;gap:14px}
 .tarot-card dt{color:var(--mut);font-size:.85rem}
 .tarot-card dd{margin:0 0 .55rem}
 .tarot-card dd:last-child{margin-bottom:0}
+#cards:has(.tarot-inline[open]){grid-auto-rows:auto}
+.tarot-inline{min-width:0;align-self:start}
+.tarot-inline>summary{cursor:pointer;list-style:none}
+.tarot-inline>summary::-webkit-details-marker{display:none}
+.tarot-inline>summary:focus-visible,.tarot-draw-back:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+#tarot-draw:not([hidden]){margin-block:1rem 1.5rem}
+#tarot-draw button{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);cursor:pointer}
+.tarot-spread{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(5px,2vw,14px);max-width:660px;margin-block:.75rem}
+.tarot-draw-back,.tarot-drawn{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:clamp(5px,2vw,14px);gap:.25rem;text-align:center;min-height:8rem;overflow-wrap:anywhere}
+#tarot-draw .tarot-draw-back{border-color:#b99ad9;background:radial-gradient(ellipse at center,#30213a,var(--panel) 75%)}
+.tarot-draw-back>.frame{position:absolute;inset:4px;width:calc(100% - 8px);height:calc(100% - 8px);color:#b99ad9;opacity:.6;pointer-events:none}
+.tarot-draw-back>span{font-size:1.6rem;color:#b99ad9}
+.tarot-drawn{border:1px solid var(--tarot-accent);background:var(--panel)}
+.tarot-drawn p{margin:0;font-size:.86rem}
+.tarot-drawn a{color:var(--gold2);text-decoration:underline}
+.tarot-drawn .is-reversed{transform:rotate(180deg)}
+.tarot-spread-reading{max-width:660px;padding:.75rem;border:1px solid var(--line);margin-block:.75rem;background:var(--panel)}
+.tarot-spread-reading p{margin-block:.35rem 0}
+#tarot-draw [data-tarot-reset]{padding:.4rem .8rem;min-height:44px}
 </style>
 </head>
 <body>
@@ -5169,6 +5188,7 @@ const list=()=>{const t=q.trim(),T=curTab(),S=T[2].find(x=>x[0]===sub);
  const r=vdFavMode?E.filter(e=>vdFavorites.has(e.id)):E.filter(e=>gF(e)&&T[1](e)&&(!S||S[1](e))&&gmatch(e)&&(!t||[e.name,e.yomi,e.short,...e.tags,...e.keys,...e.en,...e.sh,...e.cards.map(c=>c[1])].join(" ").includes(t)));
  if(!vdFavMode&&tarotInGroup(grp)&&(tab==="すべて"||tab==="タロットカード")&&!gs.length&&!ga.length){
   for(const item of tarotCatalog){
+   if(tab==="タロットカード"&&tarotFilter&&!item.id.startsWith(tarotFilter+"-"))continue;
    if(!t||["タロットカード",item.name,item.motif,item.theme,item.upright,item.reversed,item.arcana].some(value=>value.includes(t)))r.push({tarot:item});
   }
  }
@@ -5177,6 +5197,10 @@ const list=()=>{const t=q.trim(),T=curTab(),S=T[2].find(x=>x[0]===sub);
  document.querySelectorAll(".egrid button").forEach(x=>x.classList.toggle("on",x.dataset.eg===good));
  {const sh=$("show");if(typeof paintTop==="function"&&sh&&sh.dataset&&sh.dataset.g!==good){sh.dataset.g=good;paintTop()}}
  $("mzban").innerHTML=!vdFavMode&&SHOWMORE&&(tab==="すべて"||tab==="仏")&&!t?`<div class="mzban"><b>両界曼荼羅の地図</b><span>タップでほとけを探せる</span><div><a href="#kongokai">金剛界 →</a><a href="#taizokai">胎蔵界 →</a></div></div>`:"";
+ const tarotVisible=!vdFavMode&&tab==="タロットカード";
+ $("tarot-draw").hidden=!tarotVisible;
+ if(tarotVisible&&!$("tarot-draw").innerHTML)$("tarot-draw").innerHTML=tarotDrawMarkup();
+ $("tarot-list-filters").innerHTML=tarotVisible?tarotFilterMarkup():"";
  renderCardBatches(r);
  if(!r.length)$("cards").innerHTML=`<p class="empty">見つかりませんでした。ほかの言葉やタブで探してみてください。</p>`;
  if(vdFavMode&&!r.length)$("cards").innerHTML='<p class="empty">お気に入りはまだありません。</p>';
@@ -5294,7 +5318,8 @@ const top=(showKinship=false)=>{
 <div class="band listtop" style="padding-top:0" ${showKinship?"hidden":""}><div class="wrap fl">
 <div class="chips subtabs" id="subtabs"></div>
 <details class="gfilter" open hidden><summary>ご利益でしぼりこむ</summary><div class="chips" id="goods" style="margin-top:10px">${GOOD.map(g=>`<button data-g="${g}">${g}</button>`).join("")}</div></details>
-<div id="mzban"></div><div id="active"></div><h2 id="count" style="margin-top:8px"></h2>
+<div id="mzban"></div><div id="active"></div><section id="tarot-draw" aria-labelledby="tarot-draw-heading" hidden></section><h2 id="count" style="margin-top:8px"></h2>
+<div id="tarot-list-filters"></div>
 <div class="cards" id="cards"></div>
 <button type="button" id="cards-more" aria-controls="cards" hidden>さらに表示</button>
 </div></div>${showKinship?kinshipMarkup():""}`;
@@ -5302,6 +5327,22 @@ const top=(showKinship=false)=>{
  document.querySelector(".tchips").addEventListener("click",e=>{const b=e.target.closest("button[data-jt]");if(!b)return;tab=b.dataset.jt;sub="";save();renderTabs();list();document.querySelector(".tabbar").scrollIntoView({behavior:"smooth"})});
  $("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.disabled)return;if(KINSHIP_ENABLED&&b.hasAttribute("data-kinship")){location.hash=KINSHIP_HASH;return}vdLeaveFav();grp=b.dataset.g;tab="すべて";sub="";save();if(showKinship){location.hash="";return}renderTabs();list()});
  $("subtabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;vdLeaveFav();if(b.dataset.c!==undefined){tab=b.dataset.c;sub=""}else sub=b.dataset.s;save();renderTabs();list()});
+ $("tarot-draw").addEventListener("click",event=>{
+  const reset=event.target.closest("[data-tarot-reset]");
+  const slot=event.target.closest("[data-tarot-draw-slot]");
+  if(!reset&&!slot)return;
+  const index=reset?0:Number(slot.dataset.tarotDrawSlot);
+  if(reset)tarotSpread.fill(null);else drawTarotSlot(index);
+  $("tarot-draw").innerHTML=tarotDrawMarkup();
+  $("tarot-draw").querySelector(reset?'[data-tarot-draw-slot="0"]':`[data-tarot-result-slot="${index}"]`)?.focus({preventScroll:true});
+ });
+ $("tarot-list-filters").addEventListener("click",event=>{
+  const button=event.target.closest("[data-tarot-filter]");
+  if(!button)return;
+  tarotFilter=button.dataset.tarotFilter;
+  list();
+  $("tarot-list-filters").querySelector('[aria-pressed="true"]')?.focus({preventScroll:true});
+ });
  $("goods").addEventListener("click",e=>{const b=e.target.closest("button");if(b){good=good===b.dataset.g?"":b.dataset.g;list()}});
  if(good)$("goods").parentElement.open=true;
  if(showKinship)bindKinshipZoom();else list();};
@@ -5644,27 +5685,37 @@ const tarotMinorReadings={
 };
 const tarotRanks=["エース","2","3","4","5","6","7","8","9","10","ペイジ","ナイト","クイーン","キング"];
 const tarotSuits=[
- ["wands","ワンド","杖","行動と創造","#e0a185","神","fudo","意志を貫く"],
- ["cups","カップ","杯","感情と関係","#91b7e8","惑星","benzaiten","水の象徴と感性"],
- ["swords","ソード","剣","思考と判断","#c4d9ef","天使","monju","剣が象徴する知恵"],
- ["pentacles","ペンタクル","銭","暮らしと資源","#a8c88e","花","daikoku","暮らしの豊かさ"]
+ ["wands","ワンド","杖","行動と創造","#e0a185","神"],
+ ["cups","カップ","杯","感情と関係","#91b7e8","惑星"],
+ ["swords","ソード","剣","思考と判断","#c4d9ef","天使"],
+ ["pentacles","ペンタクル","銭","暮らしと資源","#a8c88e","花"]
 ];
 const tarotDeckGroups=[
  {id:"major",label:"大アルカナ",cards:tarotArcana.map(([name,motif,theme,upright,reversed,prompt],number)=>{
   const [symbol,color,relatedId,relatedTheme]=tarotMajorDesign[number];
   return {id:`major-${number}`,name,number,symbol,color,frame:"占い",motif,theme,upright,reversed,prompt,relatedId,relatedTheme};
  })},
- ...tarotSuits.map(([id,label,symbol,theme,color,frame,relatedId,relatedTheme])=>({
+ ...tarotSuits.map(([id,label,symbol,theme,color,frame])=>({
   id,label,cards:tarotMinorReadings[id].map(([motif,upright,reversed],index)=>({
-   id:`${id}-${index+1}`,name:`${label}の${tarotRanks[index]}`,symbol,color,frame,motif,theme,upright,reversed,relatedId,relatedTheme
+   id:`${id}-${index+1}`,name:`${label}の${tarotRanks[index]}`,symbol,color,frame,motif,theme,upright,reversed
   }))
  }))
 ];
 const tarotCatalog=tarotDeckGroups.flatMap(({id,label,cards})=>cards.map(item=>({...item,arcana:id==="major"?label:`小アルカナ ${label}`})));
 const tarotById=new Map(tarotCatalog.map(item=>[item.id,item]));
-const tarotListCard=item=>`<a class="card vc" data-kind="タロットカード" href="#tarot/${item.id}" style="--c:${item.color};--subcategory-edge-color:${item.color};--frame-color:${item.color}">${cardDesign.frame(item.frame)}<span class="stamp" aria-hidden="true">${item.symbol}</span><span class="thumb" aria-hidden="true"></span><b>${fitName(item.name)}</b></a>`;
-const tarotCardMarkup=({id,name,number,symbol,color,frame,motif,theme,upright,reversed,prompt,relatedId,relatedTheme})=>{
+const tarotReadingDetails=({motif,upright,reversed,prompt,relatedId,relatedTheme})=>{
  const related=byId[relatedId];
+ return `<dl><dt>絵柄</dt><dd>${motif}</dd><dt>正位置</dt><dd>${upright}</dd><dt>逆位置</dt><dd>${reversed}</dd>${prompt?`<dt>自分への問い</dt><dd>${prompt}</dd>`:""}</dl>
+  ${related?`<p class="tarot-related"><a href="#${esc(related.id)}">${esc(related.name.replace(/（.*$/,""))}</a><small>${relatedTheme}</small></p>`:""}`;
+};
+const tarotListCard=item=>`<details class="tarot-inline">
+ <summary class="card vc" data-kind="タロットカード" style="--c:${item.color};--subcategory-edge-color:${item.color};--frame-color:${item.color}">
+  ${cardDesign.frame(item.frame)}<span class="stamp" aria-hidden="true">${item.symbol}</span><span class="thumb" aria-hidden="true"></span><b>${fitName(item.name)}</b>
+ </summary>
+ <div class="tarot-card" style="--tarot-accent:${item.color}">${tarotReadingDetails(item)}</div>
+ </details>`;
+const tarotCardMarkup=item=>{
+ const {id,name,number,symbol,color,frame,theme}=item;
  return `<details class="tarot-card" data-tarot-card="${id}" style="--tarot-accent:${color}">
   <summary>
    ${cardDesign.frame(frame)}
@@ -5672,10 +5723,44 @@ const tarotCardMarkup=({id,name,number,symbol,color,frame,motif,theme,upright,re
    <span class="tarot-symbol" aria-hidden="true">${symbol}</span>
    <strong>${name}</strong><small>${theme}</small>
   </summary>
-  <dl><dt>絵柄</dt><dd>${motif}</dd><dt>正位置</dt><dd>${upright}</dd><dt>逆位置</dt><dd>${reversed}</dd>${prompt?`<dt>自分への問い</dt><dd>${prompt}</dd>`:""}</dl>
-  ${related?`<p class="tarot-related"><a href="#${esc(related.id)}">${esc(related.name.replace(/（.*$/,""))}</a><small>${relatedTheme}</small></p>`:""}
+  ${tarotReadingDetails(item)}
  </details>`;
 };
+const tarotPositions=["過去","現在","未来"];
+const tarotSpread=Array(3).fill(null);
+let tarotFilter="";
+const drawTarotSlot=index=>{
+ if(tarotSpread[index])return;
+ const dealt=new Set(tarotSpread.filter(Boolean).map(({card})=>card.id));
+ const available=tarotCatalog.filter(card=>!dealt.has(card.id));
+ tarotSpread[index]={card:available[Math.floor(Math.random()*available.length)],reversed:Math.random()<.5};
+};
+const tarotOrientation=draw=>draw.reversed?"逆位置":"正位置";
+const tarotMeaning=draw=>draw.reversed?draw.card.reversed:draw.card.upright;
+const tarotDrawMarkup=()=>{
+ const ready=tarotSpread.every(Boolean);
+ return `<h2 id="tarot-draw-heading">3枚引き</h2>
+ <div class="tarot-spread">${tarotPositions.map((label,index)=>{
+  const draw=tarotSpread[index];
+  if(!draw)return `<button type="button" class="tarot-draw-back" data-tarot-draw-slot="${index}">${cardDesign.frame("占い")}<span aria-hidden="true">✧</span><strong>${label}</strong><small>カードを引く</small></button>`;
+  const {card,reversed}=draw,related=byId[card.relatedId];
+  return `<article class="tarot-drawn" tabindex="-1" data-tarot-result-slot="${index}" style="--tarot-accent:${card.color}">
+   <strong>${label}</strong>
+   <span class="tarot-symbol${reversed?" is-reversed":""}" aria-hidden="true">${card.symbol}</span>
+   <strong>${card.name}</strong><small>${tarotOrientation(draw)}</small>
+   <p>${tarotMeaning(draw)}</p>
+   ${related?`<a href="#${esc(related.id)}">${esc(related.name.replace(/（.*$/,""))}</a>`:""}
+  </article>`;
+ }).join("")}</div>
+ ${ready?`<div class="tarot-spread-reading" role="status"><h3>3枚から読む流れ</h3>
+  <p>過去の「${tarotMeaning(tarotSpread[0])}」を手がかりに、今は「${tarotMeaning(tarotSpread[1])}」という視点から状況を見直してみましょう。</p>
+  <p>これから意識するテーマは「${tarotMeaning(tarotSpread[2])}」です。${tarotSpread[2].card.prompt||"このテーマに対して、小さくできることは何でしょうか？"}</p>
+ </div>`:""}
+ ${tarotSpread.some(Boolean)?'<button type="button" data-tarot-reset>引き直す</button>':""}`;
+};
+const tarotFilterMarkup=()=>`<div class="tarot-filters" role="group" aria-label="タロットの分類">
+ ${[{id:"",label:"すべて"},...tarotDeckGroups].map(({id,label})=>`<button type="button" data-tarot-filter="${id}" aria-pressed="${id===tarotFilter}">${label}</button>`).join("")}
+ </div>`;
 const tarotMarkup=()=>`<section class="band tarot-page"><div class="wrap">
  <a href="#uranai">← 占い</a>
  <h1>タロットカード</h1>
