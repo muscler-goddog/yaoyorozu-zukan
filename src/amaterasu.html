@@ -749,6 +749,13 @@ nav .navr{display:flex;align-items:center;gap:14px}
 .back-to-top:hover{border-color:#c5a875;background:#282017}
 .back-to-top:focus-visible{outline:2px solid #e7d3a5;outline-offset:3px}
 .back-to-top svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6}
+#cards-more{
+ display:block;margin:20px auto 0;padding:10px 24px;min-height:44px;
+ border:1px solid #887047;border-radius:6px;background:#19140f;color:#e7d3a5;
+ font:inherit;cursor:pointer;
+}
+#cards-more[hidden]{display:none}
+#cards-more:hover{border-color:#c5a875;background:#282017}
 </style>
 </head>
 <body>
@@ -4961,6 +4968,34 @@ const vdFavButton=e=>`<button type="button" class="vd-bookmark vd-detail-fav" da
 const vdSyncFav=()=>{$("fav-open").setAttribute("aria-pressed",String(vdFavMode));document.querySelectorAll("[data-vd-fav]").forEach(b=>{const yes=vdFavorites.has(b.dataset.vdFav),label=yes?"お気に入り解除":"お気に入り登録";b.setAttribute("aria-pressed",String(yes));b.setAttribute("aria-label",label);b.title=label});document.querySelectorAll(".vd-storage").forEach(b=>b.hidden=vdStorageOK)};
 const vdLeaveFav=()=>{vdFavMode=false;vdSyncFav()};
 const vdScrollFav=()=>$("count")?.scrollIntoView({block:"start"});
+const CARD_BATCH_SIZE=36;
+let cardObserver=null;
+const stopCardObserver=()=>{cardObserver?.disconnect();cardObserver=null};
+const renderCardBatches=entries=>{
+ stopCardObserver();
+ const cards=$("cards"),more=$("cards-more");
+ let shown=0;
+ const append=()=>{
+  const next=entries.slice(shown,shown+CARD_BATCH_SIZE);
+  cards.insertAdjacentHTML("beforeend",next.map(card).join(""));
+  shown+=next.length;
+  more.hidden=shown>=entries.length;
+  if(more.hidden){
+   if(document.activeElement===more)cards.lastElementChild?.focus({preventScroll:true});
+   stopCardObserver();
+  }
+ };
+ cards.innerHTML="";
+ more.onclick=append;
+ append();
+ if(!more.hidden&&typeof IntersectionObserver==="function"){
+  const observer=new IntersectionObserver(([entry])=>{
+   if(cardObserver===observer&&entry.isIntersecting)append();
+  },{rootMargin:"0px 240px 480px"});
+  cardObserver=observer;
+  observer.observe(more);
+ }
+};
 const list=()=>{const t=q.trim(),T=curTab(),S=T[2].find(x=>x[0]===sub);
  const gF=e=>grp==="すべて"||GROUPS.find(g=>g[0]===grp)[1].includes(kindOf(e));
  const r=vdFavMode?E.filter(e=>vdFavorites.has(e.id)):E.filter(e=>gF(e)&&T[1](e)&&(!S||S[1](e))&&gmatch(e)&&(!t||[e.name,e.yomi,e.short,...e.tags,...e.keys,...e.en,...e.sh,...e.cards.map(c=>c[1])].join(" ").includes(t)));
@@ -4969,7 +5004,8 @@ const list=()=>{const t=q.trim(),T=curTab(),S=T[2].find(x=>x[0]===sub);
  document.querySelectorAll(".egrid button").forEach(x=>x.classList.toggle("on",x.dataset.eg===good));
  {const sh=$("show");if(typeof paintTop==="function"&&sh&&sh.dataset&&sh.dataset.g!==good){sh.dataset.g=good;paintTop()}}
  $("mzban").innerHTML=!vdFavMode&&SHOWMORE&&(tab==="すべて"||tab==="仏")&&!t?`<div class="mzban"><b>両界曼荼羅の地図</b><span>タップでほとけを探せる</span><div><a href="#kongokai">金剛界 →</a><a href="#taizokai">胎蔵界 →</a></div></div>`:"";
- $("cards").innerHTML=r.length?r.map(card).join(""):`<p class="empty">見つかりませんでした。ほかの言葉やタブで探してみてください。</p>`;
+ renderCardBatches(r);
+ if(!r.length)$("cards").innerHTML=`<p class="empty">見つかりませんでした。ほかの言葉やタブで探してみてください。</p>`;
  if(vdFavMode&&!r.length)$("cards").innerHTML='<p class="empty">お気に入りはまだありません。</p>';
  for(const b of $("goods").children)b.setAttribute("aria-pressed",b.dataset.g===good);};
 const heroBg=()=>{let st="";const R=(a,b)=>a+Math.random()*(b-a);for(let i=0;i<90;i++)st+=`<circle cx="${R(0,1200).toFixed(0)}" cy="${R(0,600).toFixed(0)}" r="${R(.6,2.2).toFixed(1)}" fill="#fff" opacity="${R(.35,1).toFixed(2)}"${i%6?"":` class="tw" style="animation-delay:${R(0,4).toFixed(1)}s"`}/>`;
@@ -4992,6 +5028,7 @@ const top=()=>{
 <details class="gfilter" open hidden><summary>ご利益でしぼりこむ</summary><div class="chips" id="goods" style="margin-top:10px">${GOOD.map(g=>`<button data-g="${g}">${g}</button>`).join("")}</div></details>
 <div id="mzban"></div><div id="active"></div><h2 id="count" style="margin-top:8px"></h2>
 <div class="cards" id="cards"></div>
+<button type="button" id="cards-more" aria-controls="cards" hidden>さらに表示</button>
 </div></div>`;
  renderTabs();
  document.querySelector(".tchips").addEventListener("click",e=>{const b=e.target.closest("button[data-jt]");if(!b)return;tab=b.dataset.jt;sub="";save();renderTabs();list();document.querySelector(".tabbar").scrollIntoView({behavior:"smooth"})});
@@ -5223,7 +5260,7 @@ const rot=()=>{clearInterval(window._rot);const L=window._il||[];if(L.length<=3)
 const dataPage=()=>{const tsv=E.map(e=>e.name).join("\n");
  $("app").innerHTML=`<main class="wrap dpage"><h1>登録データ一覧（テスト）</h1><p>全${E.length}件。名前を1行に1件ずつ並べています。「コピー」で全件コピーできます。</p><div class="dbtn"><button id="dcopy" class="sgo">コピー</button><span id="dmsg"></span></div><textarea id="dtsv" readonly spellcheck="false">${esc(tsv)}</textarea></main>`;
  $("dcopy").addEventListener("click",async()=>{const t=$("dtsv");try{await navigator.clipboard.writeText(t.value);$("dmsg").textContent="コピーしました"}catch(_){t.select();document.execCommand&&document.execCommand("copy");$("dmsg").textContent="選択しました（コピーできない場合は長押しでコピー）"}})};
-const route=()=>{const id=location.hash.slice(1),e=byId[id];if(id==="data"){$("back").hidden=false;dataPage();document.title="八百万図鑑 データ一覧";window.scrollTo(0,0);return}
+const route=()=>{stopCardObserver();const id=location.hash.slice(1),e=byId[id];if(id==="data"){$("back").hidden=false;dataPage();document.title="八百万図鑑 データ一覧";window.scrollTo(0,0);return}
  $("back").hidden=!e;
  if(e){page(e);placeTitle();document.fonts&&document.fonts.ready.then(placeTitle);document.title="八百万図鑑 "+e.name}else{top();paintTop();document.title="八百万図鑑"}
  if(!id&&vdFavMode)requestAnimationFrame(vdScrollFav);else window.scrollTo(0,0);};
