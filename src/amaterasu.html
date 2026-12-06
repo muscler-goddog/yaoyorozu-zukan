@@ -929,7 +929,20 @@ nav .navr{display:flex;align-items:center;gap:14px}
  background:var(--panel);overflow-wrap:anywhere;
 }
 .tarot-face.tarot-face-art{aspect-ratio:auto;border:0;background:transparent}
-.tarot-caption{display:block;margin:.25rem 0;text-align:center}
+.tarot-face-placeholder{
+ position:relative;isolation:isolate;align-content:center;gap:.45rem;padding:12%;
+ color:color-mix(in srgb,var(--tarot-accent) 75%,var(--ink));
+ border-color:color-mix(in srgb,var(--tarot-accent) 55%,var(--line));
+ background:radial-gradient(ellipse at center,color-mix(in srgb,var(--tarot-accent) 16%,var(--panel)),var(--panel) 75%);
+}
+.tarot-face-placeholder::before,.tarot-face-placeholder::after{
+ content:"";position:absolute;inset:5%;z-index:-1;pointer-events:none;
+ border:1px solid color-mix(in srgb,var(--tarot-accent) 42%,transparent);
+}
+.tarot-face-placeholder::after{inset:8%;border-color:color-mix(in srgb,var(--tarot-accent) 25%,transparent)}
+.tarot-face-number{font:600 .85rem "Shippori Mincho B1",serif;letter-spacing:.08em}
+.tarot-face-symbol{font:600 clamp(1.5rem,4vw,3rem)/1 "Shippori Mincho B1",serif}
+.tarot-face-name{font:600 .95rem/1.3 "Shippori Mincho B1",serif;color:var(--ink)}
 .tarot-inline>summary:focus-visible,.tarot-draw-back:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 #tarot-draw:not([hidden]){margin-block:1rem 1.5rem}
 #tarot-draw button{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);cursor:pointer}
@@ -5698,7 +5711,7 @@ const tarotDeckGroups=[
  })},
  ...tarotSuits.map(([id,label,symbol,theme,color,frame])=>({
   id,label,cards:tarotMinorReadings[id].map(([motif,upright,reversed],index)=>({
-   id:`${id}-${index+1}`,name:`${label}の${tarotRanks[index]}`,symbol,color,frame,motif,theme,upright,reversed
+   id:`${id}-${index+1}`,name:`${label}の${tarotRanks[index]}`,rank:tarotRanks[index],symbol,color,frame,motif,theme,upright,reversed
   }))
  }))
 ];
@@ -5722,8 +5735,14 @@ const tarotArtSource=path=>{
 };
 const tarotArtwork=(item,reversed=false)=>`<img class="tarot-art${reversed?" is-reversed":""}" src="${esc(tarotArtSource(tarotArtPaths[item.id]))}" alt="${esc(item.name)}" width="480" height="720" loading="lazy" decoding="async">`;
 const tarotFace=(item,reversed=false)=>{
- const hasArt=Boolean(tarotArtPaths[item.id]);
- return `<div class="tarot-face${hasArt?" tarot-face-art":""}">${hasArt?tarotArtwork(item,reversed):""}</div>${hasArt?"":`<small class="tarot-caption">${esc(item.name)}</small>`}`;
+ if(tarotArtPaths[item.id]){
+  return `<div class="tarot-face tarot-face-art">${tarotArtwork(item,reversed)}</div>`;
+ }
+ return `<div class="tarot-face tarot-face-placeholder" style="--tarot-accent:${item.color}">
+  <span class="tarot-face-number" aria-hidden="true">${esc(item.rank ?? item.number)}</span>
+  <span class="tarot-face-symbol" aria-hidden="true">${esc(item.symbol)}</span>
+  <strong class="tarot-face-name">${esc(item.name)}</strong>
+ </div>`;
 };
 const tarotListCard=item=>`<details class="tarot-inline">
  <summary aria-label="${esc(item.name)}">${tarotFace(item)}</summary>
