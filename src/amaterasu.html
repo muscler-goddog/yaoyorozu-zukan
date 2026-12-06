@@ -588,19 +588,19 @@ nav .navr{display:flex;align-items:center;gap:14px}
   linear-gradient(var(--edge-metal),var(--edge-metal)) border-box;
 }
 .card.vc:hover{border-color:transparent;--edge-metal:color-mix(in srgb,var(--card-edge-accent) 59%,#312b26)}
-.card.vc[data-kind="神"]{--subcategory-edge-color:#dabc7d}
-.card.vc[data-kind="仏"]{--subcategory-edge-color:#dabc7d}
-.card.vc[data-kind="天使"]{--subcategory-edge-color:#c4d9ef}
-.card.vc[data-kind="悪魔"]{--subcategory-edge-color:#bd667a}
-.card.vc[data-kind="妖怪"]{--subcategory-edge-color:#aaa7c7}
-.card.vc[data-kind="神獣・霊獣"]{--subcategory-edge-color:#89c1a7}
-.card.vc[data-kind="神使"]{--subcategory-edge-color:#e0d3b3}
-.card.vc[data-kind="宇宙的存在"]{--subcategory-edge-color:#b1a0e7}
-.card.vc[data-kind="惑星"]{--subcategory-edge-color:#8baedb}
-.card.vc[data-kind="花"]{--subcategory-edge-color:#d5a9b7}
-.card.vc[data-kind="パワーストーン"]{--subcategory-edge-color:#b4a1d5}
-.card.vc[data-kind="星座"]{--subcategory-edge-color:#a3b7eb}
-.card.vc[data-kind="数字"]{--subcategory-edge-color:#d4b687}
+:is(.card.vc,.kin-node)[data-kind="神"]{--subcategory-edge-color:#dabc7d}
+:is(.card.vc,.kin-node)[data-kind="仏"]{--subcategory-edge-color:#dabc7d}
+:is(.card.vc,.kin-node)[data-kind="天使"]{--subcategory-edge-color:#c4d9ef}
+:is(.card.vc,.kin-node)[data-kind="悪魔"]{--subcategory-edge-color:#bd667a}
+:is(.card.vc,.kin-node)[data-kind="妖怪"]{--subcategory-edge-color:#aaa7c7}
+:is(.card.vc,.kin-node)[data-kind="神獣・霊獣"]{--subcategory-edge-color:#89c1a7}
+:is(.card.vc,.kin-node)[data-kind="神使"]{--subcategory-edge-color:#e0d3b3}
+:is(.card.vc,.kin-node)[data-kind="宇宙的存在"]{--subcategory-edge-color:#b1a0e7}
+:is(.card.vc,.kin-node)[data-kind="惑星"]{--subcategory-edge-color:#8baedb}
+:is(.card.vc,.kin-node)[data-kind="花"]{--subcategory-edge-color:#d5a9b7}
+:is(.card.vc,.kin-node)[data-kind="パワーストーン"]{--subcategory-edge-color:#b4a1d5}
+:is(.card.vc,.kin-node)[data-kind="星座"]{--subcategory-edge-color:#a3b7eb}
+:is(.card.vc,.kin-node)[data-kind="数字"]{--subcategory-edge-color:#d4b687}
 /* 大分類の和紙・墨・金箔 */
 .tabbar{
  --paper-tone:#242119;
@@ -820,22 +820,23 @@ nav .navr{display:flex;align-items:center;gap:14px}
 .kin-root{width:min(220px,100%);margin:22px auto 0}
 .kin-node{
  display:grid;grid-template-rows:auto 1fr auto;justify-items:center;align-items:center;gap:7px;
- height:100%;padding:9px 6px 12px;border:1px solid color-mix(in srgb,var(--kin-accent) 44%,#584a36);
- background:linear-gradient(165deg,color-mix(in srgb,var(--kin-accent) 12%,#171310),#100d0b);
+ height:100%;padding:9px 6px 12px;border:1px solid color-mix(in srgb,var(--subcategory-edge-color,#c9a24a) 43%,#241f1b);
+ background:linear-gradient(165deg,color-mix(in srgb,var(--subcategory-edge-color,#c9a24a) 12%,#171310),#100d0b);
  color:var(--ink);text-decoration:none;
 }
 .kin-node:hover,.kin-node:focus-visible{border-color:var(--gold)}
 .kin-node:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
 .kin-portrait{
  display:grid;place-items:center;width:100%;height:clamp(90px,19vw,160px);
- background:radial-gradient(ellipse at center,color-mix(in srgb,var(--kin-accent) 19%,transparent),transparent 72%);
+ background:radial-gradient(ellipse at center,color-mix(in srgb,var(--subcategory-edge-color,#c9a24a) 19%,transparent),transparent 72%);
 }
 .kin-portrait img{display:block;width:100%;height:100%;min-height:0;object-fit:contain}
 .kin-node strong{font:600 clamp(13px,2.3vw,20px)/1.3 "Shippori Mincho B1",serif;overflow-wrap:anywhere}
 .kin-role{font-size:12px;color:var(--mut)}
+.kin-role:empty{display:none}
 .kin-mark{
  display:grid;place-items:center;width:clamp(44px,10vw,72px);aspect-ratio:1;
- border:1px solid color-mix(in srgb,var(--kin-accent) 53%,#a88b54);border-radius:50%;
+ border:1px solid color-mix(in srgb,var(--subcategory-edge-color,#c9a24a) 53%,#a88b54);border-radius:50%;
  color:var(--gold2);font:600 clamp(24px,5vw,38px)/1 "Shippori Mincho B1",serif;
 }
 .kin-branch{margin:0;padding:0 0 12px;color:var(--gold2);font-size:13px}
@@ -854,6 +855,24 @@ nav .navr{display:flex;align-items:center;gap:14px}
 .kinship .kin-node{height:auto}
 .kin-source{margin:22px 0 0}
 .kin-source a{color:var(--gold2)}
+.kin-zoom{display:flex;justify-content:flex-end;gap:6px;margin:12px 0 8px}
+.kin-zoom button{min-width:44px;min-height:44px;padding:4px 9px;background:var(--panel);color:var(--ink);border:1px solid var(--line);font:inherit;cursor:pointer}
+.kin-zoom button:disabled{opacity:.45;cursor:default}
+.kin-viewport{overflow:auto;max-height:78dvh;border:1px solid var(--line)}
+.kin-viewport .kin-sheet{max-width:none;min-width:700px;margin:0;border:0}
+.kin-era+.kin-era{margin-top:30px;padding-top:24px;border-top:1px solid var(--line)}
+.kin-era>p{margin:8px 0 12px;color:var(--mut);font-size:13px}
+.kin-origins,.kin-generations{list-style:none;margin:0;padding:0}
+.kin-origins{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.kin-generations{display:grid;gap:10px;margin-top:14px}
+.kin-generations>li{display:grid;grid-template-columns:55px 1fr;align-items:center;gap:10px;text-align:left;color:var(--mut)}
+.kin-generations>li>div,.kin-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.kin-generations .kin-node{grid-template-columns:40px minmax(0,1fr);grid-template-rows:auto}
+.kin-generations .kin-portrait,.kin-generations .kin-mark{height:36px;width:36px;font-size:20px}
+.kin-pair{max-width:440px;margin:auto}
+.kin-first-child::before{content:"";display:block;width:1px;height:16px;margin:auto;background:var(--gold)}
+.kin-first-child{margin-top:0}
+.kin-era .kin-branch::before{display:none}
 </style>
 </head>
 <body>
@@ -5113,31 +5132,78 @@ const heroBg=()=>{let st="";const R=(a,b)=>a+Math.random()*(b-a);for(let i=0;i<9
  <g class="li"><rect width="1200" height="600" fill="url(#hsun)"/><g class="rays" transform="translate(600 110)" fill="#e8c060" opacity=".1">${rays}</g><circle cx="600" cy="110" r="190" fill="url(#hsg)"/><g fill="#c9a24a" opacity=".12">${cl(170,540,1.3,.9)}${cl(1030,560,1.5,.9)}${cl(620,610,1.8,.95)}${cl(380,470,.8,.6)}${cl(860,480,.9,.6)}</g></g>
  <g class="sh"><rect width="1200" height="600" fill="url(#hnight)"/>${st}<g transform="translate(1120 70)"><circle r="46" fill="#f6eecf"/><circle cx="20" cy="-10" r="43" fill="#0c0a20"/></g><ellipse cx="250" cy="560" rx="420" ry="120" fill="url(#hmist)"/><ellipse cx="950" cy="580" rx="460" ry="110" fill="url(#hmist)"/></g></svg>`};
 const KINSHIP_HASH="#kinship-chart";
-const kinshipCard=(id,relation)=>{
- const entry=byId[id];
- const portrait=entry.real||(entry.img&&entry.img.replace(".webp","_l.webp"));
- return `<a class="kin-node" href="#${esc(entry.id)}" style="--kin-accent:${esc(entry.col)}">
-  <span class="kin-portrait" aria-hidden="true">${portrait?`<img src="${esc(U(portrait))}" alt="" loading="lazy" decoding="async">`:`<span class="kin-mark">${esc(entry.ch)}</span>`}</span>
-  <strong>${esc(entry.name.replace(/（.*$/,""))}</strong>
-  <span class="kin-role">${esc(relation)}</span>
- </a>`;
+const kinshipCard=(id,relation,label="")=>{
+ const entry=id?byId[id]:null;
+ const portrait=entry&&(entry.real||(entry.img&&entry.img.replace(".webp","_l.webp")));
+ const name=entry?entry.name.replace(/（.*$/,""):label;
+ const contents=`<span class="kin-portrait" aria-hidden="true">${portrait?`<img src="${esc(U(portrait))}" alt="" loading="lazy" decoding="async">`:`<span class="kin-mark">${esc(entry?.ch||name[0])}</span>`}</span>
+  <strong>${esc(name)}</strong><span class="kin-role">${esc(relation)}</span>`;
+ return entry?`<a class="kin-node" data-kind="${esc(kd(entry))}" href="#${esc(entry.id)}">${contents}</a>`:`<div class="kin-node" data-kind="神">${contents}</div>`;
 };
+const kinshipOrigins=[
+ ["amenominakanushi","1番目"],["takamimusubi","2番目"],["kamimusubi","3番目"],["umashiashikabi","4番目"],["amenotokotachi","5番目"]
+];
+const kinshipGenerations=[
+ [["kuninotokotachi"]],
+ [[null,"豊雲野神"]],
+ [[null,"宇比地邇神"],[null,"須比智邇神"]],
+ [[null,"角杙神"],[null,"活杙神"]],
+ [[null,"意富斗能地神"],[null,"大斗乃弁神"]],
+ [[null,"淤母陀琉神"],[null,"阿夜訶志古泥神"]]
+];
 const kinshipMarkup=()=>`<section class="band kinship" aria-labelledby="kinship-heading"><div class="wrap">
- <h2 id="kinship-heading">家系図</h2><div class="kin-sheet">
- <div class="kin-root">${kinshipCard("izanagi","禊をした神")}</div>
- <p class="kin-branch">禊で生まれた三貴子</p>
- <ul class="kin-children" aria-label="三貴子">
-  <li>${kinshipCard("amaterasu","左の目から")}
-   <ul class="kin-line" aria-label="天照大御神の系譜">
-    <li>${kinshipCard("oshihomimi","誓約で生まれた子")}</li>
-    <li>${kinshipCard("ninigi","天忍穂耳命の子")}</li>
-   </ul>
-  </li>
-  <li>${kinshipCard("tsukuyomi","右の目から")}</li>
-  <li>${kinshipCard("susanoo","鼻から")}</li>
- </ul>
- <p class="kin-source">『古事記』<br><a href="https://kojiki.kokugakuin.ac.jp/shinmei/izanakinokami/">禊</a> ／ <a href="https://kojiki.kokugakuin.ac.jp/shinmei/masakatsuakatsukachihayahiamenooshihomiminomikoto/">誓約・天孫降臨</a>（國學院大學）</p>
- </div></div></section>`;
+ <h2 id="kinship-heading">家系図</h2>
+ <div class="kin-zoom" role="group" aria-label="家系図の表示倍率">
+  <button type="button" data-kin-zoom="-10" aria-label="縮小">−</button>
+  <button type="button" data-kin-zoom="100" aria-label="表示倍率を100%に戻す"><output id="kin-zoom-level" aria-live="polite">100%</output></button>
+  <button type="button" data-kin-zoom="10" aria-label="拡大">＋</button>
+ </div>
+ <div class="kin-viewport" id="kin-viewport" tabindex="0" role="region" aria-label="家系図。枠内をスクロールできます">
+ <div class="kin-sheet" id="kin-sheet">
+  <section class="kin-era"><h3>天地のはじまり · 別天神</h3><p>『古事記』に登場する順。親子関係を示す線は、下の系譜にあります。</p>
+  <ol class="kin-origins">${kinshipOrigins.map(([id,order])=>`<li>${kinshipCard(id,order)}</li>`).join("")}</ol></section>
+  <section class="kin-era"><h3>神世七代</h3>
+  <ol class="kin-generations">${kinshipGenerations.map((group,i)=>`<li><span>第${i+1}代</span><div>${group.map(([id,name])=>kinshipCard(id,"",name)).join("")}</div></li>`).join("")}</ol>
+  <p class="kin-generation-final">第7代 · 国生み・神生み</p>
+  <div class="kin-pair">${kinshipCard("izanagi","伊邪那美命と国生み")}${kinshipCard("izanami","伊邪那岐命と国生み")}</div>
+  <div class="kin-root kin-first-child">${kinshipCard("kagutsuchi","二神の子・火の神")}</div></section>
+  <section class="kin-era"><h3>伊邪那岐命の禊から天孫降臨へ</h3>
+  <p class="kin-branch">禊で生まれた三貴子</p>
+  <ul class="kin-children" aria-label="三貴子">
+   <li>${kinshipCard("amaterasu","左の目から")}
+    <ul class="kin-line" aria-label="天照大御神の系譜">
+     <li>${kinshipCard("oshihomimi","誓約で生まれた子")}</li>
+     <li>${kinshipCard("ninigi","天忍穂耳命の子")}</li>
+    </ul>
+   </li>
+   <li>${kinshipCard("tsukuyomi","右の目から")}</li>
+   <li>${kinshipCard("susanoo","鼻から")}</li>
+  </ul></section>
+  <p class="kin-source">國學院大學『古事記』解説 ／ <a href="https://kojiki.kokugakuin.ac.jp/wp-content/uploads/2025/03/01-Studies-on-the-Kojiki-Chapter-1-Heaven-and-Earth-First-Become-Active.pdf">天地のはじまり</a> ／ <a href="https://kojiki.kokugakuin.ac.jp/wp-content/uploads/2025/03/02-Studies-on-the-Kojiki-Chapter-2-The-Seven-Generations-of-the-Age-of-Deities.pdf">神世七代</a> ／ <a href="https://kojiki.kokugakuin.ac.jp/shinmei/izanakinokami/">禊</a> ／ <a href="https://kojiki.kokugakuin.ac.jp/shinmei/masakatsuakatsukachihayahiamenooshihomiminomikoto/">誓約・天孫降臨</a></p>
+ </div></div></div></section>`;
+const bindKinshipZoom=()=>{
+ const viewport=$("kin-viewport"),sheet=$("kin-sheet"),level=$("kin-zoom-level");
+ const controls=viewport.previousElementSibling;
+ let zoom=100;
+ const setZoom=value=>{
+  const next=Math.max(60,Math.min(160,value));
+  const ratio=next/zoom;
+  const left=(viewport.scrollLeft+viewport.clientWidth/2)*ratio-viewport.clientWidth/2;
+  const top=(viewport.scrollTop+viewport.clientHeight/2)*ratio-viewport.clientHeight/2;
+  zoom=next;
+  sheet.style.zoom=zoom/100;
+  level.value=zoom+"%";
+  viewport.scrollLeft=left;viewport.scrollTop=top;
+  controls.querySelector('[data-kin-zoom="-10"]').disabled=zoom===60;
+  controls.querySelector('[data-kin-zoom="10"]').disabled=zoom===160;
+ };
+ controls.addEventListener("click",event=>{
+  const button=event.target.closest("[data-kin-zoom]");
+  if(!button)return;
+  const step=Number(button.dataset.kinZoom);
+  setZoom(step===100?100:zoom+step);
+ });
+};
 const top=(showKinship=false)=>{
  const d=new Date(),td=E[(d.getFullYear()*372+d.getMonth()*31+d.getDate())%E.length];
  $("app").innerHTML=`<header class="thero band" data-yy="">${heroBg()}<div class="wrap tgrid">
@@ -5160,7 +5226,7 @@ const top=(showKinship=false)=>{
  $("subtabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;vdLeaveFav();if(b.dataset.c!==undefined){tab=b.dataset.c;sub=""}else sub=b.dataset.s;save();renderTabs();list()});
  $("goods").addEventListener("click",e=>{const b=e.target.closest("button");if(b){good=good===b.dataset.g?"":b.dataset.g;list()}});
  if(good)$("goods").parentElement.open=true;
- if(!showKinship)list();};
+ if(showKinship)bindKinshipZoom();else list();};
 
 /* ---------- mandala maps ---------- */
 const MZ={
