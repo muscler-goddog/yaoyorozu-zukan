@@ -6,6 +6,11 @@
 <title>八百万図鑑</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<script>
+try{
+ if(localStorage.getItem("yaoyorozu-color-theme")==="light")document.documentElement.dataset.theme="light";
+}catch(_){}
+</script>
 <style>
 /* VOICE everyday encyclopedia, reverent but poppy and easy to remember
    IDEA a goshuin-cho (temple stamp book): every being is a round vermilion-style stamp you collect
@@ -756,10 +761,58 @@ nav .navr{display:flex;align-items:center;gap:14px}
 }
 #cards-more[hidden]{display:none}
 #cards-more:hover{border-color:#c5a875;background:#282017}
+#color-theme-toggle{
+ min-height:40px;padding:4px 9px;white-space:nowrap;
+ border:1px solid #887047;border-radius:4px;background:#19140f;color:#e7d3a5;
+ font:600 12px "Noto Sans JP",sans-serif;cursor:pointer;
+}
+#color-theme-toggle:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+@media(max-width:600px){nav .navr{gap:6px}}
+:root[data-theme="light"]{color-scheme:light}
+[data-theme="light"] body{
+ --bg:#f5eedf;--panel:#fffaf0;--ink:#34271d;--mut:#675544;
+ --line:#d8c7a9;--gold:#89632f;--gold2:#6b461d;--ver:#933b2d;
+ --aura:#e6cfaa;--patop:.055;
+}
+[data-theme="light"] :is(nav,.tabbar){background:#f8f0e1f5}
+[data-theme="light"] .thero{--ink:#fbf0d9;--mut:#e7d3af;--gold:#e7c888;--gold2:#fff0cc}
+[data-theme="light"] .thero .big{filter:drop-shadow(0 2px 6px #22190d)}
+[data-theme="light"] :is(.tabs button,#subtabs .crow button,.srow button,.chips button){
+ background:#fff9ee;color:var(--ink);border-color:var(--line);
+}
+[data-theme="light"] :is(.tabs button[aria-selected=true],#subtabs .crow button[aria-pressed=true],.srow button[aria-pressed=true],.chips button[aria-pressed=true]){
+ background:color-mix(in srgb,var(--mc,var(--c,#b78a47)) 22%,#fff8eb);
+ color:var(--ink);border-color:#9e794a;box-shadow:inset 0 -2px #a98553;
+}
+[data-theme="light"] .tabs button i{color:#604526;box-shadow:inset 0 0 0 1px currentColor}
+[data-theme="light"] .card.vc{
+ background:
+  linear-gradient(155deg,color-mix(in srgb,var(--card-edge-accent) 12%,#fffaf1),#f6eddb 78%) padding-box,
+  linear-gradient(var(--edge-metal),var(--edge-metal)) border-box;
+ --edge-metal:color-mix(in srgb,var(--card-edge-accent) 48%,#bca785);
+ box-shadow:none;
+}
+[data-theme="light"] .card.vc:hover{box-shadow:0 6px 18px #6247252b}
+[data-theme="light"] .card.vc>.frame{color:color-mix(in srgb,var(--card-edge-accent) 60%,#694e34)}
+[data-theme="light"] .card b{color:var(--ink);text-shadow:0 1px 2px #fffaf1,0 0 5px #fffaf1}
+[data-theme="light"] .card .stamp{
+ background:#fff8e8;color:#563b23;
+ box-shadow:inset 0 0 0 1px #a9916d,inset 0 0 0 3px #fff8e8,inset 0 0 0 4px var(--card-edge-accent);
+}
+[data-theme="light"] .card .thumb{filter:drop-shadow(0 3px 6px #563d2c52)}
+[data-theme="light"] :is(.facts,.sbox,.sbox header,.sbox footer,.gcards div,.vd-bookmark,#cards-more,.back-to-top,#color-theme-toggle){
+ background:var(--panel);color:var(--ink);border-color:var(--line);box-shadow:none;
+}
+[data-theme="light"] .hero .vd-detail-fav{background:#fff6e5}
+[data-theme="light"] :is(.gcards b,.hook,.facts .pk,.sreset,.sx,.sbtn:hover){color:var(--ink)}
+[data-theme="light"] .sbody #sq{background:#fffdf8;border:1px solid #b59f7e;box-shadow:none;padding-inline:14px}
+[data-theme="light"] .sbody #sq:focus{outline:2px solid #97703d;outline-offset:2px}
+[data-theme="light"] .sbody #sq::placeholder{color:var(--mut)}
+[data-theme="light"] :is(#color-theme-toggle,#cards-more,.back-to-top):hover{background:#efe0c8;border-color:#987546}
 </style>
 </head>
 <body>
-<nav><a class="logo" href="#" aria-label="八百万図鑑 トップへ"><span class="seal" aria-hidden="true">八百万</span><span class="lt"><b>八百万図鑑</b><small>やおよろずずかん</small></span></a><span class="navr"><button type="button" id="fav-open" class="vd-bookmark" aria-pressed="false" title="お気に入り一覧"><svg viewBox="0 0 24 28" aria-hidden="true"><path d="M5 2H19V25L12 19L5 25Z"/></svg><span>お気に入り</span></button><a class="back" id="back" href="#" hidden>← 一覧</a><button class="sbtn" id="sbtn" data-open-s aria-label="検索"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><span>検索</span></button></span></nav>
+<nav><a class="logo" href="#" aria-label="八百万図鑑 トップへ"><span class="seal" aria-hidden="true">八百万</span><span class="lt"><b>八百万図鑑</b><small>やおよろずずかん</small></span></a><span class="navr"><button type="button" id="color-theme-toggle" aria-label="ライトモード" aria-pressed="false">ダーク</button><button type="button" id="fav-open" class="vd-bookmark" aria-pressed="false" title="お気に入り一覧"><svg viewBox="0 0 24 28" aria-hidden="true"><path d="M5 2H19V25L12 19L5 25Z"/></svg><span>お気に入り</span></button><a class="back" id="back" href="#" hidden>← 一覧</a><button class="sbtn" id="sbtn" data-open-s aria-label="検索"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><span>検索</span></button></span></nav>
 <div class="smodal" id="smodal" hidden><div class="sbox" role="dialog" aria-modal="true" aria-labelledby="stt"><header><svg class="sic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><h2 id="stt">エネルギーや条件で探す</h2><button class="sx" data-close-s aria-label="閉じる">×</button></header><div class="sbody" id="sbody"></div><footer><button class="sgo" id="sgo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>検索する</button><button class="sreset" id="sreset">条件をリセット</button></footer></div></div>
 <div id="app"></div>
 <footer>八百万図鑑 プロトタイプ。各ページ上部の絵は仮のイラストです。<br><a href="#data">登録データ一覧（テスト）</a></footer>
@@ -5311,6 +5364,22 @@ document.addEventListener("click",ev=>{
  }
 });
 window.addEventListener("hashchange",route);
+const colorThemeToggle=$("color-theme-toggle");
+if(colorThemeToggle){
+ const themeRoot=document.documentElement;
+ const updateThemeButton=()=>{
+  const isLight=themeRoot.dataset.theme==="light";
+  colorThemeToggle.textContent=isLight?"ライト":"ダーク";
+  colorThemeToggle.setAttribute("aria-pressed",String(isLight));
+ };
+ colorThemeToggle.addEventListener("click",()=>{
+  if(themeRoot.dataset.theme==="light")delete themeRoot.dataset.theme;
+  else themeRoot.dataset.theme="light";
+  try{localStorage.setItem("yaoyorozu-color-theme",themeRoot.dataset.theme||"dark")}catch(_){}
+  updateThemeButton();
+ });
+ updateThemeButton();
+}
 const backToTop=$("back-to-top");
 if(backToTop){
  const updateBackToTop=()=>{backToTop.hidden=window.scrollY<480};
