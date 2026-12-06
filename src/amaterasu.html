@@ -926,6 +926,12 @@ nav .navr{display:flex;align-items:center;gap:14px}
 .tarot-inline{min-width:0;align-self:start}
 .tarot-inline>summary{cursor:pointer;list-style:none}
 .tarot-inline>summary::-webkit-details-marker{display:none}
+.tarot-art{display:block;width:min(100%,150px);height:auto;aspect-ratio:2/3;object-fit:contain;border-radius:2px}
+.tarot-inline>summary.hi{gap:.5rem}
+.tarot-inline>summary.hi .tarot-art{position:relative;margin-top:auto}
+.tarot-inline>summary.hi b{margin-top:0}
+.tarot-card summary .tarot-art{position:relative;margin:0 auto .5rem}
+.tarot-drawn .tarot-art{width:min(100%,120px);margin-block:.2rem}
 .tarot-inline>summary:focus-visible,.tarot-draw-back:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 #tarot-draw:not([hidden]){margin-block:1rem 1.5rem}
 #tarot-draw button{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);cursor:pointer}
@@ -5708,9 +5714,15 @@ const tarotReadingDetails=({motif,upright,reversed,prompt,relatedId,relatedTheme
  return `<dl><dt>絵柄</dt><dd>${motif}</dd><dt>正位置</dt><dd>${upright}</dd><dt>逆位置</dt><dd>${reversed}</dd>${prompt?`<dt>自分への問い</dt><dd>${prompt}</dd>`:""}</dl>
   ${related?`<p class="tarot-related"><a href="#${esc(related.id)}">${esc(related.name.replace(/（.*$/,""))}</a><small>${relatedTheme}</small></p>`:""}`;
 };
+const tarotArtPaths={
+ "major-0":"img/tarot-fool_l.webp",
+ "major-2":"img/tarot-high-priestess_l.webp",
+ "major-3":"img/tarot-empress_l.webp"
+};
+const tarotArtwork=(item,reversed=false)=>`<img class="tarot-art${reversed?" is-reversed":""}" src="${esc(U(tarotArtPaths[item.id]))}" alt="" width="480" height="720" loading="lazy" decoding="async">`;
 const tarotListCard=item=>`<details class="tarot-inline">
- <summary class="card vc" data-kind="タロットカード" style="--c:${item.color};--subcategory-edge-color:${item.color};--frame-color:${item.color}">
-  ${cardDesign.frame(item.frame)}<span class="stamp" aria-hidden="true">${item.symbol}</span><span class="thumb" aria-hidden="true"></span><b>${fitName(item.name)}</b>
+ <summary class="card vc${tarotArtPaths[item.id]?" hi":""}" data-kind="タロットカード" style="--c:${item.color};--subcategory-edge-color:${item.color};--frame-color:${item.color}">
+  ${cardDesign.frame(item.frame)}${tarotArtPaths[item.id]?tarotArtwork(item):`<span class="stamp" aria-hidden="true">${item.symbol}</span><span class="thumb" aria-hidden="true"></span>`}<b>${fitName(item.name)}</b>
  </summary>
  <div class="tarot-card" style="--tarot-accent:${item.color}">${tarotReadingDetails(item)}</div>
  </details>`;
@@ -5720,7 +5732,7 @@ const tarotCardMarkup=item=>{
   <summary>
    ${cardDesign.frame(frame)}
    ${number===undefined?"":`<span class="tarot-number">${number}</span>`}
-   <span class="tarot-symbol" aria-hidden="true">${symbol}</span>
+   ${tarotArtPaths[id]?tarotArtwork(item):`<span class="tarot-symbol" aria-hidden="true">${symbol}</span>`}
    <strong>${name}</strong><small>${theme}</small>
   </summary>
   ${tarotReadingDetails(item)}
@@ -5746,7 +5758,7 @@ const tarotDrawMarkup=()=>{
   const {card,reversed}=draw,related=byId[card.relatedId];
   return `<article class="tarot-drawn" tabindex="-1" data-tarot-result-slot="${index}" style="--tarot-accent:${card.color}">
    <strong>${label}</strong>
-   <span class="tarot-symbol${reversed?" is-reversed":""}" aria-hidden="true">${card.symbol}</span>
+   ${tarotArtPaths[card.id]?tarotArtwork(card,reversed):`<span class="tarot-symbol${reversed?" is-reversed":""}" aria-hidden="true">${card.symbol}</span>`}
    <strong>${card.name}</strong><small>${tarotOrientation(draw)}</small>
    <p>${tarotMeaning(draw)}</p>
    ${related?`<a href="#${esc(related.id)}">${esc(related.name.replace(/（.*$/,""))}</a>`:""}
