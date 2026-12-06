@@ -903,15 +903,24 @@ nav .navr{display:flex;align-items:center;gap:14px}
 .tarot-page{padding-block:2rem}
 .tarot-page a{color:var(--gold2);text-decoration:underline}
 .tarot-page h1{margin-block:1rem}
-.tarot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.75rem;align-items:start;margin-block:1.25rem}
-.tarot-grid details{border:1px solid var(--line);background:var(--panel);border-radius:.4rem}
-.tarot-grid summary{cursor:pointer;padding:.8rem}
-.tarot-grid summary span{color:var(--gold2);font-variant-numeric:tabular-nums;margin-inline-end:.35rem}
-.tarot-grid summary small{display:block;color:var(--mut);padding-inline-start:1.2rem}
-.tarot-grid details[open]{border-color:var(--gold)}
-.tarot-grid dl{display:grid;grid-template-columns:auto 1fr;gap:.4rem .7rem;margin:0;padding:.75rem;border-top:1px solid var(--line)}
-.tarot-grid dt{color:var(--mut)}
-.tarot-grid dd{margin:0}
+.tarot-filters{display:flex;flex-wrap:wrap;gap:8px;margin-block:1rem}
+.tarot-filters button{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);padding:.45rem .8rem;min-height:44px;cursor:pointer}
+.tarot-filters button[aria-pressed="true"]{border-color:var(--gold);color:var(--gold2)}
+.tarot-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,10rem),1fr));gap:.75rem;align-items:start;margin-block:1.25rem}
+.tarot-card{border:1px solid color-mix(in srgb,var(--tarot-accent) 48%,var(--line));background:var(--panel)}
+.tarot-card summary{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:10.5rem;padding:1.6rem .8rem;text-align:center;cursor:pointer;list-style:none;background:radial-gradient(ellipse at center,color-mix(in srgb,var(--tarot-accent) 16%,var(--panel)),var(--panel) 75%)}
+.tarot-card summary::-webkit-details-marker{display:none}
+.tarot-card summary:focus-visible,.tarot-filters button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.tarot-card summary>.frame{position:absolute;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px);color:color-mix(in srgb,var(--tarot-accent) 70%,var(--ink));opacity:.62;pointer-events:none}
+.tarot-number{position:absolute;inset-block-start:.65rem;inset-inline-start:1rem;font-variant-numeric:tabular-nums;color:var(--mut)}
+.tarot-symbol{display:grid;place-items:center;width:3.1rem;height:3.1rem;border:3px double currentColor;border-radius:50%;color:color-mix(in srgb,var(--tarot-accent) 64%,var(--ink));font:600 1.45rem "Shippori Mincho B1",serif;margin-block-end:.45rem}
+.tarot-card summary strong{font:600 1.1rem "Shippori Mincho B1",serif}
+.tarot-card summary small,.tarot-related small{display:block;color:var(--mut)}
+.tarot-card[open]{border-color:var(--tarot-accent)}
+.tarot-card dl,.tarot-related{margin:0;padding:.75rem;border-top:1px solid var(--line)}
+.tarot-card dt{color:var(--mut);font-size:.85rem}
+.tarot-card dd{margin:0 0 .55rem}
+.tarot-card dd:last-child{margin-bottom:0}
 </style>
 </head>
 <body>
@@ -5538,21 +5547,155 @@ const tarotArcana=[
  ["審判","ラッパを吹く天使","目覚め・再出発","過去を見直して応える","自分への評価が厳しくなる","もう一度取り組みたいことは？"],
  ["世界","花輪の中で踊る人物","完成・統合","一区切りを迎える","仕上げが残っている","何ができたら一区切り？"]
 ];
+const tarotMajorDesign=[
+ ["旅","#d8acd9","sarutahiko","旅路の道しるべ"],
+ ["杖","#d4b687","monju","知恵を活かす"],
+ ["書","#a3b7eb","kokuzo","知恵と内省"],
+ ["穂","#a8c88e","ukanomitama","実りと育み"],
+ ["冠","#d4b687","bishamon","守りと責任"],
+ ["鍵","#d8acd9","shaka","教えを学ぶ"],
+ ["結","#e0a0b1","okuninushi","縁を結ぶ"],
+ ["車","#e0a185","fudo","揺るぎない意志"],
+ ["獅","#d4b687","monju","獅子と知恵"],
+ ["灯","#a3b7eb","jizo","道を照らす"],
+ ["輪","#d8acd9","miroku","未来へのまなざし"],
+ ["衡","#b8cbf0","michael","天秤の象徴"],
+ ["逆","#a3b7eb","suigetsu","静かに見つめる"],
+ ["骸","#c1a7ca","izanami","死と境界"],
+ ["杯","#89c5ac","seoritsu","流れを整える"],
+ ["鎖","#bd667a","mara","執着と誘惑"],
+ ["雷","#e0a185","raijin","雷の象徴"],
+ ["星","#b1a0e7","pleiades","星の輝き"],
+ ["月","#a3b7eb","tsukuyomi","月の象徴"],
+ ["日","#e6ca8b","amaterasu","太陽の象徴"],
+ ["響","#b8cbf0","gabriel","知らせを伝える"],
+ ["環","#89c5ac","dainichi","宇宙の象徴"]
+];
+const tarotMinorReadings={
+ wands:[
+  ["芽吹く杖","着想を行動に移す","熱意はあるが着手が遅れる"],
+  ["地球儀を持つ人物","選択肢を比較し計画する","失敗を恐れ身近な選択に留まる"],
+  ["船を見送る人物","試みの先を見渡し展開を待つ","計画の遅れを受けて範囲を見直す"],
+  ["花綱のかかった四本の杖","節目を仲間と祝い、足場を固める","祝いが内輪に留まる、居場所が落ち着かない"],
+  ["杖を交わす五人","意見の違いを練習や競争に活かす","対立を避けて本音を抱え込む"],
+  ["月桂冠をつけた騎手","努力が認められ支持を得る","評価を追うあまり自分の基準を見失う"],
+  ["高所から杖を構える人物","大切な立場を守り抜く","守るべき範囲を広げすぎて疲れる"],
+  ["空を横切る八本の杖","物事が一気に進み連絡が届く","急ぎすぎや連絡の行き違いで足が止まる"],
+  ["頭に包帯を巻いた見張り","経験を活かして最後まで持ちこたえる","警戒を解けず消耗する"],
+  ["十本の杖を運ぶ人物","責任を背負い仕事を完遂する","負担を手放すか、一人で抱えて限界に近づく"],
+  ["杖を見上げる若者","好奇心のまま新しい経験を試す","興味が散り何から始めるか迷う"],
+  ["馬上で杖を掲げる騎士","勢いをつけて挑戦する","衝動が先に立ち途中で方向を変える"],
+  ["ひまわりと黒猫のいる玉座","自信と親しみやすさで周囲を励ます","無理に明るく振る舞い自信が揺らぐ"],
+  ["杖を持つ王とサラマンダー","構想を掲げ人を動かす","急な要求で周囲のペースを見失う"]
+ ],
+ cups:[
+  ["水があふれる杯","感情や親しみが自然に湧く","感情を抑え込み受け取りにくくなる"],
+  ["杯を交わす二人","互いの気持ちを確かめ協力する","関係の釣り合いや期待を見直す"],
+  ["杯を掲げる三人","喜びや成果を仲間と分かち合う","付き合いに疲れて自分の時間を求める"],
+  ["木の下で杯を見つめる人物","休んで気持ちを確かめる","閉じこもりから抜け、新しい誘いに目を向ける"],
+  ["倒れた杯と背後の二つの杯","喪失を悼み、残ったものに気づく","悔いから離れ残った支えを受け入れる"],
+  ["花の入った杯を渡す子ども","思い出や素朴な優しさを取り戻す","昔の理想にとらわれ現在を見落とす"],
+  ["雲に浮かぶ七つの杯","選択肢や願いを想像する","空想から離れ選択肢を絞る"],
+  ["杯を置いて去る旅人","満たされない状況を離れ意味を探す","離れるか留まるか決めかねる"],
+  ["九つの杯を背に座る人物","手に入れたものを味わう","満足を外からの評価や物に求めすぎる"],
+  ["虹に並ぶ十の杯","続いていく安心や喜びを分かち合う","理想の家族像や関係像を押しつけてしまう"],
+  ["杯から顔を出す魚","思いがけない感情や着想を受け取る","繊細さゆえに想像の中へ引きこもる"],
+  ["杯を持ち静かに進む騎士","気持ちを言葉や申し出にする","理想化して現実の相手を見失う"],
+  ["装飾のある杯を見つめる女王","共感しながら気持ちを受け止める","他人の気持ちを抱え込みすぎる"],
+  ["波の上の玉座","揺れる状況で感情を穏やかに扱う","冷静さを装い気持ちを抑え込む"]
+ ],
+ swords:[
+  ["冠を貫く剣","事実を見抜き明確に言葉にする","情報が曖昧で判断や伝達がぶれる"],
+  ["目隠しと交差する剣","結論を保留し両方の立場を見渡す","判断材料が多すぎて決められなくなる"],
+  ["三本の剣が刺さる心臓","痛みや失望を認める","傷が癒え始める、または痛みが残る"],
+  ["横たわる騎士の像","休息を取り考えを整える","十分に休めず再始動を急ぐ"],
+  ["剣を拾う人物と去る二人","勝ち負けの代償を確かめる","争いを終わらせる糸口を探す"],
+  ["剣を積んだ舟","距離を取り落ち着ける場所へ移る","過去の問題を持ち越し移行が滞る"],
+  ["剣を抱えて立ち去る人物","正面突破を避け計画的に動く","隠していたことに向き合う"],
+  ["剣に囲まれ目隠しされた人物","思い込みで選択肢が見えにくい","制約を見直し動ける範囲を見つける"],
+  ["寝台で顔を覆う人物","心配や後悔が頭から離れない","不安を口に出し支えを求める"],
+  ["十本の剣と遠くの夜明け","つらい局面が終わりに達する","終わりを受け入れ回復を始める"],
+  ["風の中で剣を構える若者","疑問を持ち情報を確かめる","確かめずに言葉が先走る"],
+  ["剣を掲げて疾走する騎士","決断を行動に移し突破する","急ぎすぎて相手や条件を見落とす"],
+  ["剣を掲げ片手を差し伸べる女王","境界を示し率直に伝える","率直さがきつい言い方に変わる"],
+  ["剣を正面に構える王","原則に沿って公平に判断する","理屈を押し通し事情を聞き落とす"]
+ ],
+ pentacles:[
+  ["庭の上に差し出された金貨","仕事や暮らしに具体的な機会を得る","条件を確かめず機会を逃す、または投資を急ぐ"],
+  ["二枚の金貨をつなぐ輪","複数の用事や支出をやりくりする","手を広げすぎ優先順位が崩れる"],
+  ["建物を手がける職人たち","技術を持ち寄り協力して仕上げる","役割や品質の認識がそろわない"],
+  ["金貨を抱え込む人物","貯めたものを守り安定を図る","守りに固執する、または緩めて循環させる"],
+  ["雪の中を歩く二人","不足や孤立を認め使える支援を探す","助けを受け取り状況が回復し始める"],
+  ["天秤を持ち金貨を配る人物","資源や助けを適切に分かち合う","与える側と受け取る側の力が偏る"],
+  ["金貨が実る茂みを眺める人物","成果を点検し育つ時間を待つ","かけた時間と見返りが釣り合うか問い直す"],
+  ["金貨を彫る職人","反復練習で技術を積み上げる","作業をこなすだけになり目的を見失う"],
+  ["庭園と手袋にとまる鳥","自分で築いた暮らしの余裕を味わう","余裕に見えても費用や負担が大きい"],
+  ["門の下の家族と犬","暮らしの基盤や蓄えを次へつなぐ","所有や家族の期待でもめる"],
+  ["金貨を見つめる若者","学びや仕事の計画を具体化する","計画を立てても練習や実行が続かない"],
+  ["金貨を持ち馬を止めた騎士","地道な習慣で約束を果たす","手順にこだわり停滞する"],
+  ["自然の中で金貨を抱く女王","実際の世話で人や暮らしを支える","人を気遣いすぎ自分の生活が後回しになる"],
+  ["葡萄に囲まれた王","得た資源を安定して運用する","利益や所有にこだわり柔軟さを失う"]
+ ]
+};
+const tarotRanks=["エース","2","3","4","5","6","7","8","9","10","ペイジ","ナイト","クイーン","キング"];
+const tarotSuits=[
+ ["wands","ワンド","杖","行動と創造","#e0a185","神","fudo","意志を貫く"],
+ ["cups","カップ","杯","感情と関係","#91b7e8","惑星","benzaiten","水の象徴と感性"],
+ ["swords","ソード","剣","思考と判断","#c4d9ef","天使","monju","剣が象徴する知恵"],
+ ["pentacles","ペンタクル","銭","暮らしと資源","#a8c88e","花","daikoku","暮らしの豊かさ"]
+];
+const tarotDeckGroups=[
+ {id:"major",label:"大アルカナ",cards:tarotArcana.map(([name,motif,theme,upright,reversed,prompt],number)=>{
+  const [symbol,color,relatedId,relatedTheme]=tarotMajorDesign[number];
+  return {id:`major-${number}`,name,number,symbol,color,frame:"占い",motif,theme,upright,reversed,prompt,relatedId,relatedTheme};
+ })},
+ ...tarotSuits.map(([id,label,symbol,theme,color,frame,relatedId,relatedTheme])=>({
+  id,label,cards:tarotMinorReadings[id].map(([motif,upright,reversed],index)=>({
+   id:`${id}-${index+1}`,name:`${label}の${tarotRanks[index]}`,symbol,color,frame,motif,theme,upright,reversed,relatedId,relatedTheme
+  }))
+ }))
+];
+const tarotCardMarkup=({id,name,number,symbol,color,frame,motif,theme,upright,reversed,prompt,relatedId,relatedTheme})=>{
+ const related=byId[relatedId];
+ return `<details class="tarot-card" data-tarot-card="${id}" style="--tarot-accent:${color}">
+  <summary>
+   ${cardDesign.frame(frame)}
+   ${number===undefined?"":`<span class="tarot-number">${number}</span>`}
+   <span class="tarot-symbol" aria-hidden="true">${symbol}</span>
+   <strong>${name}</strong><small>${theme}</small>
+  </summary>
+  <dl><dt>絵柄</dt><dd>${motif}</dd><dt>正位置</dt><dd>${upright}</dd><dt>逆位置</dt><dd>${reversed}</dd>${prompt?`<dt>自分への問い</dt><dd>${prompt}</dd>`:""}</dl>
+  ${related?`<p class="tarot-related"><a href="#${esc(related.id)}">${esc(related.name.replace(/（.*$/,""))}</a><small>${relatedTheme}</small></p>`:""}
+ </details>`;
+};
 const tarotMarkup=()=>`<section class="band tarot-page"><div class="wrap">
  <a href="#uranai">← 占い</a>
  <h1>タロットカード</h1>
- <h2>大アルカナ</h2>
- <p>ウェイト＝スミス版の0〜21。カードを開くと、絵柄・占いでの読み方・自分に問いかけるヒントを見られます。</p>
- <div class="tarot-grid">
- ${tarotArcana.map(([name,motif,theme,upright,reversed,prompt],number)=>`<details>
-  <summary><span>${number}</span> <strong>${name}</strong><small>${theme}</small></summary>
-  <dl><dt>絵柄</dt><dd>${motif}</dd><dt>正位置</dt><dd>${upright}</dd><dt>逆位置</dt><dd>${reversed}</dd><dt>自分への問い</dt><dd>${prompt}</dd></dl>
- </details>`).join("")}
+ <p>ウェイト＝スミス版を基にした78枚。正位置は絵柄が上下そのまま、逆位置は上下が逆の向きです。ここでは向きごとの読み方の例を紹介します。</p>
+ <div class="tarot-filters" role="group" aria-label="カードの分類">
+  ${tarotDeckGroups.map(({id,label},index)=>`<button type="button" data-tarot-group="${id}" aria-controls="tarot-${id}" aria-pressed="${index===0}">${label}</button>`).join("")}
  </div>
- <p>絵柄と番号の参考文献 <a href="https://unesacra.com/en/read/esotericism/the-pictorial-key-to-the-tarot/">A. E. ウェイト『タロット図解』</a></p>
+ ${tarotDeckGroups.map(({id,label,cards},index)=>`<section id="tarot-${id}" aria-labelledby="tarot-heading-${id}" ${index?"hidden":""}>
+  <h2 id="tarot-heading-${id}">${index?"小アルカナ · ":""}${label}（${cards.length}枚）</h2>
+  <div class="tarot-grid">${cards.map(tarotCardMarkup).join("")}</div>
+ </section>`).join("")}
+ <p>図鑑へのリンクは、八百万図鑑が絵柄やテーマから選んだ関連項目です。</p>
+ <p>絵柄とカード構成の参考文献 <a href="https://www.willemwitteveen.com/wp-content/uploads/2018/12/The-Pictorial-Key-to-the-Tarot.pdf">A. E. ウェイト『タロット図解』</a></p>
  </div></section>`;
+const bindTarotGroups=()=>{
+ const filters=document.querySelector(".tarot-filters");
+ filters.addEventListener("click",event=>{
+  const selected=event.target.closest("[data-tarot-group]");
+  if(!selected)return;
+  for(const button of filters.querySelectorAll("[data-tarot-group]")){
+   const active=button===selected;
+   button.setAttribute("aria-pressed",String(active));
+   $(button.getAttribute("aria-controls")).hidden=!active;
+  }
+ });
+};
 const route=()=>{stopCardObserver();if(isKinshipRoute()){$("back").hidden=true;top(true);document.title="家系図｜八百万図鑑";window.scrollTo(0,0);return}const id=location.hash.slice(1),e=byId[id];
- if(id==="tarot"){$("back").hidden=true;$("app").innerHTML=tarotMarkup();document.title="タロットカード｜八百万図鑑";window.scrollTo(0,0);return}
+ if(id==="tarot"){$("back").hidden=true;$("app").innerHTML=tarotMarkup();bindTarotGroups();document.title="タロットカード｜八百万図鑑";window.scrollTo(0,0);return}
  if(id==="uranai"){vdLeaveFav();grp="占い";tab="すべて";sub="";save()}
  if(id==="data"){$("back").hidden=false;dataPage();document.title="八百万図鑑 データ一覧";window.scrollTo(0,0);return}
  $("back").hidden=!e;
