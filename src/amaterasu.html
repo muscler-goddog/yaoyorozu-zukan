@@ -900,6 +900,18 @@ nav .navr{display:flex;align-items:center;gap:14px}
 .kin-generations>li>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .kin-generations .kin-node{grid-template-columns:40px minmax(0,1fr);grid-template-rows:auto}
 .kin-generations .kin-portrait,.kin-generations .kin-mark{height:36px;width:36px;font-size:20px}
+.tarot-page{padding-block:2rem}
+.tarot-page a{color:var(--gold2);text-decoration:underline}
+.tarot-page h1{margin-block:1rem}
+.tarot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.75rem;align-items:start;margin-block:1.25rem}
+.tarot-grid details{border:1px solid var(--line);background:var(--panel);border-radius:.4rem}
+.tarot-grid summary{cursor:pointer;padding:.8rem}
+.tarot-grid summary span{color:var(--gold2);font-variant-numeric:tabular-nums;margin-inline-end:.35rem}
+.tarot-grid summary small{display:block;color:var(--mut);padding-inline-start:1.2rem}
+.tarot-grid details[open]{border-color:var(--gold)}
+.tarot-grid dl{display:grid;grid-template-columns:auto 1fr;gap:.4rem .7rem;margin:0;padding:.75rem;border-top:1px solid var(--line)}
+.tarot-grid dt{color:var(--mut)}
+.tarot-grid dd{margin:0}
 </style>
 </head>
 <body>
@@ -5102,10 +5114,10 @@ const renderTabs=()=>{document.body&&document.body.dataset&&(document.body.datas
  const T=curTab();const cats=grp==="すべて"?TABS.slice(1).map(t=>t[0]):GROUPS.find(g=>g[0]===grp)[1];
  const row1=[["すべて",e=>gF(e)],...cats.map(c=>[c,TABS.find(t=>t[0]===c)[1]])].map(([n,f])=>{const c=E.filter(e=>gF(e)&&f(e)).length;const ic=TICON[n]||["","#c9a24a"];return `<button data-c="${n}" aria-pressed="${n===tab}" style="--c:${ic[1]}">${n}<small>${c}</small></button>`}).join("");
  const row2=T[2].length&&tab!=="すべて"?[["すべて",T[1]],...T[2]].map(([n,f])=>{const c=E.filter(e=>T[1](e)&&f(e)).length;const v=n==="すべて"?"":n;return `<button data-s="${v}" aria-pressed="${v===sub}">${n}<small>${c}</small></button>`}).join(""):"";
- const plannedCategories=grp==="占い"
-  ? ["六星占術","タロットカード"].map(name=>`<button type="button" disabled style="--c:#d07a1a">${name}</button>`).join("")
+ const tarotCategory=grp==="占い"
+  ? '<button type="button" data-tarot style="--c:#d07a1a">タロットカード</button>'
   : "";
- $("subtabs").innerHTML=`<div class="crow">${row1}${plannedCategories}</div>${row2?`<div class="srow">${row2}</div>`:""}`;
+ $("subtabs").innerHTML=`<div class="crow">${row1}${tarotCategory}</div>${row2?`<div class="srow">${row2}</div>`:""}`;
  $("subtabs").hidden=false;typeof paintTop==="function"&&paintTop();keepSel();};
 const keepSel=()=>{for(const r of document.querySelectorAll("#tabs,#subtabs .crow,#subtabs .srow")){const b=r.querySelector("[aria-selected=true],[aria-pressed=true]");if(b&&r.scrollWidth>r.clientWidth+2){const x=b.getBoundingClientRect(),y=r.getBoundingClientRect();r.scrollLeft+=x.left-y.left-(y.width-x.width)/2}}};
 const VD_FAV_KEY="yaoyorozu-favorites-v1",VD_BOOKMARK='<svg viewBox="0 0 24 28" aria-hidden="true"><path d="M5 2H19V25L12 19L5 25Z"/></svg>';
@@ -5275,7 +5287,7 @@ const top=(showKinship=false)=>{
  renderTabs();
  document.querySelector(".tchips").addEventListener("click",e=>{const b=e.target.closest("button[data-jt]");if(!b)return;tab=b.dataset.jt;sub="";save();renderTabs();list();document.querySelector(".tabbar").scrollIntoView({behavior:"smooth"})});
  $("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.disabled)return;if(KINSHIP_ENABLED&&b.hasAttribute("data-kinship")){location.hash=KINSHIP_HASH;return}vdLeaveFav();grp=b.dataset.g;tab="すべて";sub="";save();if(showKinship){location.hash="";return}renderTabs();list()});
- $("subtabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;vdLeaveFav();if(b.dataset.c!==undefined){tab=b.dataset.c;sub=""}else sub=b.dataset.s;save();renderTabs();list()});
+ $("subtabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.hasAttribute("data-tarot")){location.hash="tarot";return}vdLeaveFav();if(b.dataset.c!==undefined){tab=b.dataset.c;sub=""}else sub=b.dataset.s;save();renderTabs();list()});
  $("goods").addEventListener("click",e=>{const b=e.target.closest("button");if(b){good=good===b.dataset.g?"":b.dataset.g;list()}});
  if(good)$("goods").parentElement.open=true;
  if(showKinship)bindKinshipZoom();else list();};
@@ -5502,7 +5514,47 @@ const rot=()=>{clearInterval(window._rot);const L=window._il||[];if(L.length<=3)
 const dataPage=()=>{const tsv=E.map(e=>e.name).join("\n");
  $("app").innerHTML=`<main class="wrap dpage"><h1>登録データ一覧（テスト）</h1><p>全${E.length}件。名前を1行に1件ずつ並べています。「コピー」で全件コピーできます。</p><div class="dbtn"><button id="dcopy" class="sgo">コピー</button><span id="dmsg"></span></div><textarea id="dtsv" readonly spellcheck="false">${esc(tsv)}</textarea></main>`;
  $("dcopy").addEventListener("click",async()=>{const t=$("dtsv");try{await navigator.clipboard.writeText(t.value);$("dmsg").textContent="コピーしました"}catch(_){t.select();document.execCommand&&document.execCommand("copy");$("dmsg").textContent="選択しました（コピーできない場合は長押しでコピー）"}})};
-const route=()=>{stopCardObserver();if(isKinshipRoute()){$("back").hidden=true;top(true);document.title="家系図｜八百万図鑑";window.scrollTo(0,0);return}const id=location.hash.slice(1),e=byId[id];if(id==="data"){$("back").hidden=false;dataPage();document.title="八百万図鑑 データ一覧";window.scrollTo(0,0);return}
+const tarotArcana=[
+ ["愚者","崖際の旅人と白い犬","自由・出発","未知へ踏み出す","準備不足や無鉄砲さ","何を小さく試せる？"],
+ ["魔術師","卓上の四つの道具","意志・創造","手持ちの力を活かす","器用さを持て余す","すでに持っている道具は？"],
+ ["女教皇","二本の柱と巻物","直感・内省","静かに観察する","本音を見失う","静かになると何が聞こえる？"],
+ ["女帝","麦畑と豊かな自然","育む・豊かさ","世話をして育てる","世話を焼きすぎる","今、何を育てたい？"],
+ ["皇帝","雄羊の飾りの玉座","秩序・責任","土台を整える","支配やこだわりが強まる","どんな境界があると安心？"],
+ ["教皇","二人の前に座る聖職者","伝統・学び","教えや知恵を受け取る","慣習に縛られる","誰から何を学びたい？"],
+ ["恋人","二人を見守る天使","結びつき・選択","価値観に沿って選ぶ","関係や気持ちがかみ合わない","何を大切にして選ぶ？"],
+ ["戦車","戦車の前の二体のスフィンクス","前進・意志","方向を決めて進む","焦りで足並みが乱れる","まずどちらへ進む？"],
+ ["力","獅子と向き合う女性","忍耐・勇気","穏やかに力を使う","自信が揺らぐ","強く出ずにできることは？"],
+ ["隠者","山上の老人と灯火","探求・内省","一人で考えを深める","孤立や考えすぎ","一人の時間を何に使う？"],
+ ["運命の輪","空に浮かぶ車輪","転機・循環","流れの変化を受け止める","変化に振り回される","変化の中で選べることは？"],
+ ["正義","剣と天秤","公平・判断","事実を見て判断する","偏りや責任回避","判断に足りない情報は？"],
+ ["吊るされた男","片足で逆さに吊られた人物","保留・視点の転換","立ち止まって見直す","停滞を長引かせる","視点を変えると何が見える？"],
+ ["死神","白馬に乗る骸骨","終わり・移行","区切りを受け入れる","手放しにくさ","何に区切りをつけたい？"],
+ ["節制","二つの杯を持つ天使","調和・調整","違うものを無理なく合わせる","配分やペースが崩れる","何を少し減らし、何を増やす？"],
+ ["悪魔","鎖でつながれた二人","執着・依存","自分を縛る習慣に気づく","縛りから離れ始める","いつも繰り返す習慣は？"],
+ ["塔","雷が落ちる塔","崩壊・気づき","前提が崩れ、見直しが始まる","変化を先送りする","崩れても残る土台は？"],
+ ["星","星空の下で水を注ぐ人物","希望・回復","先への希望を取り戻す","見通しが曇る","いま頼れる小さな希望は？"],
+ ["月","月明かりの道と二つの塔","不確かさ・想像","不安や曖昧さを見つめる","霧が晴れ始める","事実と想像を分けると？"],
+ ["太陽","白馬に乗る子どもとひまわり","喜び・明るさ","素直に喜びを味わう","楽しさが薄れ、期待が先走る","今日は何を喜べる？"],
+ ["審判","ラッパを吹く天使","目覚め・再出発","過去を見直して応える","自分への評価が厳しくなる","もう一度取り組みたいことは？"],
+ ["世界","花輪の中で踊る人物","完成・統合","一区切りを迎える","仕上げが残っている","何ができたら一区切り？"]
+];
+const tarotMarkup=()=>`<section class="band tarot-page"><div class="wrap">
+ <a href="#uranai">← 占い</a>
+ <h1>タロットカード</h1>
+ <h2>大アルカナ</h2>
+ <p>ウェイト＝スミス版の0〜21。カードを開くと、絵柄・占いでの読み方・自分に問いかけるヒントを見られます。</p>
+ <div class="tarot-grid">
+ ${tarotArcana.map(([name,motif,theme,upright,reversed,prompt],number)=>`<details>
+  <summary><span>${number}</span> <strong>${name}</strong><small>${theme}</small></summary>
+  <dl><dt>絵柄</dt><dd>${motif}</dd><dt>正位置</dt><dd>${upright}</dd><dt>逆位置</dt><dd>${reversed}</dd><dt>自分への問い</dt><dd>${prompt}</dd></dl>
+ </details>`).join("")}
+ </div>
+ <p>絵柄と番号の参考文献 <a href="https://unesacra.com/en/read/esotericism/the-pictorial-key-to-the-tarot/">A. E. ウェイト『タロット図解』</a></p>
+ </div></section>`;
+const route=()=>{stopCardObserver();if(isKinshipRoute()){$("back").hidden=true;top(true);document.title="家系図｜八百万図鑑";window.scrollTo(0,0);return}const id=location.hash.slice(1),e=byId[id];
+ if(id==="tarot"){$("back").hidden=true;$("app").innerHTML=tarotMarkup();document.title="タロットカード｜八百万図鑑";window.scrollTo(0,0);return}
+ if(id==="uranai"){vdLeaveFav();grp="占い";tab="すべて";sub="";save()}
+ if(id==="data"){$("back").hidden=false;dataPage();document.title="八百万図鑑 データ一覧";window.scrollTo(0,0);return}
  $("back").hidden=!e;
  if(e){page(e);placeTitle();document.fonts&&document.fonts.ready.then(placeTitle);document.title="八百万図鑑 "+e.name}else{top();paintTop();document.title="八百万図鑑"}
  if(!id&&vdFavMode)requestAnimationFrame(vdScrollFav);else window.scrollTo(0,0);};
