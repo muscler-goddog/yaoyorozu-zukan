@@ -556,6 +556,7 @@ nav .navr{display:flex;align-items:center;gap:14px}
 #subtabs .crow button[data-c="花"],.sbody .scat button[data-c="花"]{--mc:#f2b8cf;--mot:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none' stroke='%23f2b8cf' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cellipse cx='20' cy='11' rx='4.6' ry='8' transform='rotate%280 20 20%29'/%3E%3Cellipse cx='20' cy='11' rx='4.6' ry='8' transform='rotate%2872 20 20%29'/%3E%3Cellipse cx='20' cy='11' rx='4.6' ry='8' transform='rotate%28144 20 20%29'/%3E%3Cellipse cx='20' cy='11' rx='4.6' ry='8' transform='rotate%28216 20 20%29'/%3E%3Cellipse cx='20' cy='11' rx='4.6' ry='8' transform='rotate%28288 20 20%29'/%3E%3Ccircle cx='20' cy='20' r='2.4'/%3E%3C/svg%3E")}
 #subtabs .crow button[data-c="パワーストーン"],.sbody .scat button[data-c="パワーストーン"]{--mc:#a6e2ea;--mot:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none' stroke='%23a6e2ea' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 3l9 9-3 23H14l-3-23z'/%3E%3Cpath d='M11 12h18M20 3v32M14 35l6-23 6 23'/%3E%3C/svg%3E")}
 #subtabs .crow button[data-c="星座"],.sbody .scat button[data-c="星座"]{--mc:#6f7ff0;--mot:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none' stroke='%236f7ff0' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 31l9-12 8 4 8-15 5 9'/%3E%3Ccircle cx='5' cy='31' r='1.8'/%3E%3Ccircle cx='14' cy='19' r='1.8'/%3E%3Ccircle cx='22' cy='23' r='1.8'/%3E%3Ccircle cx='30' cy='8' r='1.8'/%3E%3Ccircle cx='35' cy='17' r='1.8'/%3E%3C/svg%3E")}
+#subtabs .crow button[data-c="タロットカード"],.sbody .scat button[data-c="タロットカード"]{--mc:#b99ad9;--mot:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2040%2040'%20fill%3D'none'%20stroke%3D'%23b99ad9'%20stroke-width%3D'1.5'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%3E%3Crect%20x%3D'9'%20y%3D'4'%20width%3D'22'%20height%3D'32'%20rx%3D'3'%2F%3E%3Cpath%20d%3D'M20%2011l2.5%206.5L29%2020l-6.5%202.5L20%2029l-2.5-6.5L11%2020l6.5-2.5z'%2F%3E%3C%2Fsvg%3E")}
 #subtabs .crow button[data-c="数字"],.sbody .scat button[data-c="数字"]{--mc:#d2a8de;--mot:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none' stroke='%23d2a8de' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='20' cy='20' r='16'/%3E%3Cpath d='M20 4L33.9 28H6.1z'/%3E%3Cpath d='M20 36L6.1 12h27.8z'/%3E%3Ccircle cx='20' cy='20' r='5'/%3E%3C/svg%3E")}
 /* 中分類のしおり：既存の装飾を活かし、下端の形だけを調整 */
 #subtabs .crow button{
@@ -3334,7 +3335,7 @@ const NOMAP={"amenominakanushi":"G00010","takamimusubi":"G00020","kamimusubi":"G
 const NOPFX="GBADYMKFUPCSN";
 for(const e of E)e.no=NOMAP[e.id]||"";
 E.sort((a,b)=>{const pa=a.no?NOPFX.indexOf(a.no[0]):99,pb=b.no?NOPFX.indexOf(b.no[0]):99;return pa-pb||(a.no<b.no?-1:a.no>b.no?1:0)});
-const GROUPS=[["神・仏",["神","仏"],"神","#c98a1a"],["神獣・神使",["神獣・霊獣","神使"],"獣","#2f9a6a"],["霊",["天使","悪魔","妖怪"],"霊","#8a5ab0"],["宇宙",["宇宙的存在","惑星"],"宙","#3a6ad8"],["自然",["花","パワーストーン"],"然","#3f9b3a"],["占い",["星座","数字"],"占","#d07a1a"]];
+const GROUPS=[["神・仏",["神","仏"],"神","#c98a1a"],["神獣・神使",["神獣・霊獣","神使"],"獣","#2f9a6a"],["霊",["天使","悪魔","妖怪"],"霊","#8a5ab0"],["宇宙",["宇宙的存在","惑星"],"宙","#3a6ad8"],["自然",["花","パワーストーン"],"然","#3f9b3a"],["占い",["星座","数字","タロットカード"],"占","#d07a1a"]];
 const kindOf=e=>e.kind==="世界の神話"?"神":e.kind;
 const grpOf=c=>(GROUPS.find(g=>g[1].includes(c))||["すべて"])[0];
 /* 神・仏は強い順に混ぜる（番号は変えない）：日本の神と仏（如来・菩薩・明王・天部）を、グループのまとまりを保ったまま交互に */
@@ -5088,7 +5089,8 @@ const TABS=[
  ["パワーストーン",e=>e.kind==="パワーストーン",[["誕生石",e=>e.tags.some(t=>t.endsWith("月の誕生石"))],["そのほか",e=>!e.tags.some(t=>t.endsWith("月の誕生石"))]]],
  ["惑星",e=>e.kind==="惑星",[["太陽系",e=>!e.tags.includes("恒星")],["星",e=>e.tags.includes("恒星")]]],
  ["星座",e=>e.kind==="星座",[["火",e=>e.tags.includes("火のサイン")],["地",e=>e.tags.includes("地のサイン")],["風",e=>e.tags.includes("風のサイン")],["水",e=>e.tags.includes("水のサイン")]]],
- ["数字",e=>e.kind==="数字",[["一けたの数",e=>/^n[0-9]$/.test(e.id)],["縁起の良い数",e=>["n1","n3","n5","n7","n8"].includes(e.id)],["忌み数",e=>["n4","n9","n13","n666"].includes(e.id)],["宗教・スピリチュアル",e=>["n108","n666","angelnum","n11","n12","n22","n33"].includes(e.id)]]]
+ ["数字",e=>e.kind==="数字",[["一けたの数",e=>/^n[0-9]$/.test(e.id)],["縁起の良い数",e=>["n1","n3","n5","n7","n8"].includes(e.id)],["忌み数",e=>["n4","n9","n13","n666"].includes(e.id)],["宗教・スピリチュアル",e=>["n108","n666","angelnum","n11","n12","n22","n33"].includes(e.id)]]],
+ ["タロットカード",()=>false,[]]
 ];
 const ENI={"開運":["開","#e0a020"],"願いごと":["願","#c98a1a"],"守り本尊":["尊","#a8762a"],"厄除け":["守","#5a5a6a"],"勝運":["勝","#d23a1c"],"商売繁盛":["商","#c99a00"],"学業":["学","#2f6fd6"],"縁結び":["縁","#d6489a"],"健康":["健","#3f9b3a"],"心の安らぎ":["安","#3f9b8a"],"未来":["未","#8e3fa8"]};
 const GOOD=["開運","願いごと","守り本尊","厄除け","勝運","商売繁盛","学業","縁結び","健康","心の安らぎ","未来"];
@@ -5114,19 +5116,17 @@ return {theme,frame};
 })();
 const card=e=>`<a class="card vc${e.img?" hi":""}" data-kind="${esc(kd(e))}" href="#${e.id}" style="--c:${e.col};--k:${(TICON[kd(e)]||["","#c9a24a"])[1]};--frame-color:${cardDesign.theme(kd(e))[0]}">${cardDesign.frame(kd(e))}<span class="stamp" style="--c:${e.col}">${e.id==="satan"?`<span class="stamp-satan-glyph">${e.ch}</span>`:e.ch}</span>${e.img?`<img class="thumb" src="${U(e.img.replace(".webp","_l.webp"))}" alt="${esc(e.name)}のイラスト" loading="lazy">`:'<span class="thumb" aria-hidden="true"></span>'}<small class="no">${e.no}</small><b>${fitName(e.name)}</b></a>`;
 const curTab=()=>TABS.find(t=>t[0]===tab)||TABS[0];
-const TICON={"すべて":["全","#c9361b"],"神":["神","#c98a1a"],"仏":["仏","#b8862a"],"天使":["翼","#6a8ad0"],"悪魔":["魔","#a8203a"],"宇宙的存在":["星","#6a5ad0","宇宙"],"妖怪":["妖","#d0602a"],"神獣・霊獣":["獣","#2f9a6a","神獣"],"パワーストーン":["石","#9a5ad0","石"],"惑星":["惑","#3a6ad8"],"星座":["座","#4a5ab0"],"数字":["数","#d07a1a"],"神使":["使","#c87a3a"],"花":["花","#d06a9a"]};
-const CAT={"すべて":"all","神":"kami","天使":"kami","仏":"hotoke","悪魔":"akuma","妖怪":"yokai","神獣・霊獣":"shinju","惑星":"cosmos","星座":"cosmos","宇宙的存在":"cosmos","数字":"kazu","パワーストーン":"all","神使":"kami","花":"all"};
+const TICON={"すべて":["全","#c9361b"],"神":["神","#c98a1a"],"仏":["仏","#b8862a"],"天使":["翼","#6a8ad0"],"悪魔":["魔","#a8203a"],"宇宙的存在":["星","#6a5ad0","宇宙"],"妖怪":["妖","#d0602a"],"神獣・霊獣":["獣","#2f9a6a","神獣"],"パワーストーン":["石","#9a5ad0","石"],"惑星":["惑","#3a6ad8"],"星座":["座","#4a5ab0"],"数字":["数","#d07a1a"],"タロットカード":["札","#b99ad9"],"神使":["使","#c87a3a"],"花":["花","#d06a9a"]};
+const CAT={"すべて":"all","神":"kami","天使":"kami","仏":"hotoke","悪魔":"akuma","妖怪":"yokai","神獣・霊獣":"shinju","惑星":"cosmos","星座":"cosmos","宇宙的存在":"cosmos","数字":"kazu","タロットカード":"kazu","パワーストーン":"all","神使":"kami","花":"all"};
 const GCAT={"神・仏":"kami","神獣・神使":"shinju","霊":"yokai","宇宙":"cosmos","自然":"all","占い":"kazu"};
+const tarotInGroup=group=>group==="すべて"||group==="占い";
 const renderTabs=()=>{document.body&&document.body.dataset&&(document.body.dataset.cat=(tab!=="すべて"&&CAT[tab])||GCAT[grp]||"all");
  const gF=e=>grp==="すべて"||GROUPS.find(g=>g[0]===grp)[1].includes(kindOf(e));
- $("tabs").innerHTML=[["すべて",null,"全","#c9361b"],...GROUPS].map(([n,cats,ic,col])=>{const c=n==="すべて"?E.length:E.filter(e=>cats.includes(kindOf(e))).length;return `<button role="tab" data-g="${n}" aria-selected="${!isKinshipRoute()&&n===grp}" style="--c:${col}"><i aria-hidden="true">${ic}</i><span class="ln">${n}</span><span class="sn" aria-hidden="true">${n}</span><small>${c}</small></button>`}).join("")+(KINSHIP_ENABLED?`<button type="button" role="tab" data-kinship aria-selected="${isKinshipRoute()}" style="--c:#c5a675"><i aria-hidden="true">系</i><span class="ln">家系図</span><span class="sn" aria-hidden="true">家系図</span></button>`:"");
+ $("tabs").innerHTML=[["すべて",null,"全","#c9361b"],...GROUPS].map(([n,cats,ic,col])=>{const c=(n==="すべて"?E.length:E.filter(e=>cats.includes(kindOf(e))).length)+(tarotInGroup(n)?tarotCatalog.length:0);return `<button role="tab" data-g="${n}" aria-selected="${!isKinshipRoute()&&n===grp}" style="--c:${col}"><i aria-hidden="true">${ic}</i><span class="ln">${n}</span><span class="sn" aria-hidden="true">${n}</span><small>${c}</small></button>`}).join("")+(KINSHIP_ENABLED?`<button type="button" role="tab" data-kinship aria-selected="${isKinshipRoute()}" style="--c:#c5a675"><i aria-hidden="true">系</i><span class="ln">家系図</span><span class="sn" aria-hidden="true">家系図</span></button>`:"");
  const T=curTab();const cats=grp==="すべて"?TABS.slice(1).map(t=>t[0]):GROUPS.find(g=>g[0]===grp)[1];
- const row1=[["すべて",e=>gF(e)],...cats.map(c=>[c,TABS.find(t=>t[0]===c)[1]])].map(([n,f])=>{const c=E.filter(e=>gF(e)&&f(e)).length;const ic=TICON[n]||["","#c9a24a"];return `<button data-c="${n}" aria-pressed="${n===tab}" style="--c:${ic[1]}">${n}<small>${c}</small></button>`}).join("");
+ const row1=[["すべて",e=>gF(e)],...cats.map(c=>[c,TABS.find(t=>t[0]===c)[1]])].map(([n,f])=>{const c=E.filter(e=>gF(e)&&f(e)).length+(tarotInGroup(grp)&&(n==="すべて"||n==="タロットカード")?tarotCatalog.length:0);const ic=TICON[n]||["","#c9a24a"];return `<button data-c="${n}" aria-pressed="${n===tab}" style="--c:${ic[1]}">${n}<small>${c}</small></button>`}).join("");
  const row2=T[2].length&&tab!=="すべて"?[["すべて",T[1]],...T[2]].map(([n,f])=>{const c=E.filter(e=>T[1](e)&&f(e)).length;const v=n==="すべて"?"":n;return `<button data-s="${v}" aria-pressed="${v===sub}">${n}<small>${c}</small></button>`}).join(""):"";
- const tarotCategory=grp==="占い"
-  ? '<button type="button" data-tarot style="--c:#d07a1a">タロットカード</button>'
-  : "";
- $("subtabs").innerHTML=`<div class="crow">${row1}${tarotCategory}</div>${row2?`<div class="srow">${row2}</div>`:""}`;
+ $("subtabs").innerHTML=`<div class="crow">${row1}</div>${row2?`<div class="srow">${row2}</div>`:""}`;
  $("subtabs").hidden=false;typeof paintTop==="function"&&paintTop();keepSel();};
 const keepSel=()=>{for(const r of document.querySelectorAll("#tabs,#subtabs .crow,#subtabs .srow")){const b=r.querySelector("[aria-selected=true],[aria-pressed=true]");if(b&&r.scrollWidth>r.clientWidth+2){const x=b.getBoundingClientRect(),y=r.getBoundingClientRect();r.scrollLeft+=x.left-y.left-(y.width-x.width)/2}}};
 const VD_FAV_KEY="yaoyorozu-favorites-v1",VD_BOOKMARK='<svg viewBox="0 0 24 28" aria-hidden="true"><path d="M5 2H19V25L12 19L5 25Z"/></svg>';
@@ -5145,7 +5145,7 @@ const renderCardBatches=entries=>{
  let shown=0;
  const append=()=>{
   const next=entries.slice(shown,shown+CARD_BATCH_SIZE);
-  cards.insertAdjacentHTML("beforeend",next.map(card).join(""));
+  cards.insertAdjacentHTML("beforeend",next.map(entry=>entry.tarot?tarotListCard(entry.tarot):card(entry)).join(""));
   shown+=next.length;
   more.hidden=shown>=entries.length;
   if(more.hidden){
@@ -5167,6 +5167,11 @@ const renderCardBatches=entries=>{
 const list=()=>{const t=q.trim(),T=curTab(),S=T[2].find(x=>x[0]===sub);
  const gF=e=>grp==="すべて"||GROUPS.find(g=>g[0]===grp)[1].includes(kindOf(e));
  const r=vdFavMode?E.filter(e=>vdFavorites.has(e.id)):E.filter(e=>gF(e)&&T[1](e)&&(!S||S[1](e))&&gmatch(e)&&(!t||[e.name,e.yomi,e.short,...e.tags,...e.keys,...e.en,...e.sh,...e.cards.map(c=>c[1])].join(" ").includes(t)));
+ if(!vdFavMode&&tarotInGroup(grp)&&(tab==="すべて"||tab==="タロットカード")&&!gs.length&&!ga.length){
+  for(const item of tarotCatalog){
+   if(!t||["タロットカード",item.name,item.motif,item.theme,item.upright,item.reversed,item.arcana].some(value=>value.includes(t)))r.push({tarot:item});
+  }
+ }
  $("active").innerHTML=!vdFavMode&&(q.trim()||gs.length||ga.length)?`<div class="actb">${q.trim()?`<button data-rm="q">「${esc(q.trim())}」<b>×</b></button>`:""}${ga.map(g=>`<button data-rma="${esc(g)}">属性：${esc(g)}<b>×</b></button>`).join("")}${gs.map(g=>`<button data-rm="${esc(g)}">${esc(g)}<b>×</b></button>`).join("")}<button class="actm" data-open-s>条件を変える</button></div>`:"";
  $("count").textContent=vdFavMode?`お気に入り（${r.length}）`:`${good?good+"／":""}${sub||(tab!=="すべて"?tab:grp)}（${r.length}）`;
  document.querySelectorAll(".egrid button").forEach(x=>x.classList.toggle("on",x.dataset.eg===good));
@@ -5281,7 +5286,7 @@ const top=(showKinship=false)=>{
  const d=new Date(),td=E[(d.getFullYear()*372+d.getMonth()*31+d.getDate())%E.length];
  $("app").innerHTML=`<header class="thero band" data-yy="">${heroBg()}<div class="wrap tgrid">
 <div><div class="tlogo"><span class="seal" aria-hidden="true">八百万</span><h1 class="big">八百万図鑑</h1></div><p class="kick" id="kick"></p><p class="sub" id="tsub" style="margin-top:10px"></p>
-<div class="tchips"><span>収録 <b>${E.length}</b> 項目</span></div>
+<div class="tchips"><span>収録 <b>${E.length+tarotCatalog.length}</b> 項目</span></div>
 </div>
 <div class="show" id="show" aria-live="polite"></div>
 </div></header>
@@ -5296,7 +5301,7 @@ const top=(showKinship=false)=>{
  renderTabs();
  document.querySelector(".tchips").addEventListener("click",e=>{const b=e.target.closest("button[data-jt]");if(!b)return;tab=b.dataset.jt;sub="";save();renderTabs();list();document.querySelector(".tabbar").scrollIntoView({behavior:"smooth"})});
  $("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.disabled)return;if(KINSHIP_ENABLED&&b.hasAttribute("data-kinship")){location.hash=KINSHIP_HASH;return}vdLeaveFav();grp=b.dataset.g;tab="すべて";sub="";save();if(showKinship){location.hash="";return}renderTabs();list()});
- $("subtabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.hasAttribute("data-tarot")){location.hash="tarot";return}vdLeaveFav();if(b.dataset.c!==undefined){tab=b.dataset.c;sub=""}else sub=b.dataset.s;save();renderTabs();list()});
+ $("subtabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;vdLeaveFav();if(b.dataset.c!==undefined){tab=b.dataset.c;sub=""}else sub=b.dataset.s;save();renderTabs();list()});
  $("goods").addEventListener("click",e=>{const b=e.target.closest("button");if(b){good=good===b.dataset.g?"":b.dataset.g;list()}});
  if(good)$("goods").parentElement.open=true;
  if(showKinship)bindKinshipZoom();else list();};
@@ -5655,6 +5660,9 @@ const tarotDeckGroups=[
   }))
  }))
 ];
+const tarotCatalog=tarotDeckGroups.flatMap(({id,label,cards})=>cards.map(item=>({...item,arcana:id==="major"?label:`小アルカナ ${label}`})));
+const tarotById=new Map(tarotCatalog.map(item=>[item.id,item]));
+const tarotListCard=item=>`<a class="card vc" data-kind="タロットカード" href="#tarot/${item.id}" style="--c:${item.color};--subcategory-edge-color:${item.color};--frame-color:${item.color}">${cardDesign.frame(item.frame)}<span class="stamp" aria-hidden="true">${item.symbol}</span><span class="thumb" aria-hidden="true"></span><b>${fitName(item.name)}</b></a>`;
 const tarotCardMarkup=({id,name,number,symbol,color,frame,motif,theme,upright,reversed,prompt,relatedId,relatedTheme})=>{
  const related=byId[relatedId];
  return `<details class="tarot-card" data-tarot-card="${id}" style="--tarot-accent:${color}">
@@ -5694,9 +5702,18 @@ const bindTarotGroups=()=>{
   }
  });
 };
+const tarotDetailMarkup=item=>`<section class="band tarot-page"><div class="wrap">
+ <a href="#uranai-tarot">← タロットカード一覧</a>
+ <h1>${item.name}</h1>
+ <p>${item.arcana}</p>
+ <div class="tarot-grid">${tarotCardMarkup(item).replace("<details ","<details open ")}</div>
+ <p>関連する図鑑項目は、絵柄やテーマに沿って選んでいます。</p>
+ </div></section>`;
 const route=()=>{stopCardObserver();if(isKinshipRoute()){$("back").hidden=true;top(true);document.title="家系図｜八百万図鑑";window.scrollTo(0,0);return}const id=location.hash.slice(1),e=byId[id];
+ const tarotItem=id.startsWith("tarot/")?tarotById.get(id.slice(6)):null;
+ if(tarotItem){$("back").hidden=true;$("app").innerHTML=tarotDetailMarkup(tarotItem);document.title=tarotItem.name+"｜八百万図鑑";window.scrollTo(0,0);return}
  if(id==="tarot"){$("back").hidden=true;$("app").innerHTML=tarotMarkup();bindTarotGroups();document.title="タロットカード｜八百万図鑑";window.scrollTo(0,0);return}
- if(id==="uranai"){vdLeaveFav();grp="占い";tab="すべて";sub="";save()}
+ if(id==="uranai"||id==="uranai-tarot"){vdLeaveFav();grp="占い";tab=id==="uranai-tarot"?"タロットカード":"すべて";sub="";save()}
  if(id==="data"){$("back").hidden=false;dataPage();document.title="八百万図鑑 データ一覧";window.scrollTo(0,0);return}
  $("back").hidden=!e;
  if(e){page(e);placeTitle();document.fonts&&document.fonts.ready.then(placeTitle);document.title="八百万図鑑 "+e.name}else{top();paintTop();document.title="八百万図鑑"}
