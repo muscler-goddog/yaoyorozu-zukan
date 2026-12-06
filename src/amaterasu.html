@@ -724,6 +724,14 @@ nav .navr{display:flex;align-items:center;gap:14px}
  transform:skewX(-6deg) scaleX(.91);
  -webkit-text-stroke:.3px currentColor;
 }
+.facts.prof{position:static;margin-top:28px;overflow-wrap:anywhere}
+.prof-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.prof-group{min-width:0;border:1px solid var(--line);padding:14px}
+.prof-group h3{margin:0 0 12px;color:var(--gold2);font-size:16px}
+.prof-group dl{grid-template-columns:minmax(0,7em) minmax(0,1fr)}
+.prof-group dt{white-space:normal}
+.prof-group--other{grid-column:1/-1}
+@media(max-width:820px){.prof-groups{grid-template-columns:minmax(0,1fr);gap:12px}}
 </style>
 </head>
 <body>
@@ -5082,6 +5090,17 @@ const profile=e=>{const src=PROF[e.id]||e.facts;const k=kd(e);const pick=(re,n=2
   ["テーマ",chip(e.en,"")+chip(e.sh," shd")],["こんなときに",when.map(w=>`<span class="wh">${esc(w)}</span>`).join("")],["関連項目",relList(e)]];
  return rows.filter(r=>r[1])};
 
+const profileMarkup=e=>{
+ const common=["分類","系統・文化圏","別名・異称","属性","概要","象徴"];
+ const other=["テーマ","こんなときに","関連項目"];
+ const rows=profile(e);
+ const commonRows=common.map(label=>rows.find(([key])=>key===label)).filter(Boolean);
+ const otherRows=rows.filter(([key])=>other.includes(key));
+ const specificRows=rows.filter(([key])=>!common.includes(key)&&!other.includes(key)&&key!=="名称"&&key!=="読み方");
+ const group=(title,items,extraClass="")=>`<section class="prof-group${extraClass}"><h3>${esc(title)}</h3>${items.length?`<dl>${items.map(([key,value])=>`<dt>${esc(key)}</dt><dd>${value}</dd>`).join("")}</dl>`:"<p>表示できる固有情報はありません。</p>"}</section>`;
+ return `<section class="facts prof"><h2 class="ptitle">プロフィール</h2><div class="prof-groups">${group("共通プロフィール",commonRows)}${group(kd(e)+"の固有プロフィール",specificRows)}${otherRows.length?group("その他の情報",otherRows," prof-group--other"):""}</div><p class="pnote">※属性とテーマは、伝承や象徴をもとにした図鑑独自の解釈です。</p></section>`;
+};
+
 const realPrompt=e=>{const strip=x=>String(x).replace(/<[^>]+>/g,"");
  const subj=String(e.prompt||"").replace(/--ar\s*\S+/g,"").replace(/original design not based on[^.]*?game/gi,"").split("\n").filter(l=>!/^\s*(background|deep|palette|style|composition)/i.test(l)).join(", ").split(/[,.]\s*/).map(x=>x.trim()).filter(x=>x&&!/painting|style|illustration|engraving|carving|photograph|woodblock|gold leaf|pigment|sacred and dignified|solemn|respectful|reverent|rich colors|eerie|gory|luminous|no text|no seals|chiaroscuro|nihonga|ukiyo|gongbi|ink wash|ink and|relief|tomb|knotwork|storybook|atlas|velvet|studio light|aged washi|^text$|^sacred and serene$|no modern elements/i.test(x)).join(", ");
  const k=e.kind,buddha=k==="仏",scary=k==="悪魔"||k==="妖怪";
@@ -5098,13 +5117,13 @@ const relItem=([n,s,id])=>id&&byId[id]?`<a href="#${id}">${esc(n)} →<small>${e
 const page=e=>{seed=11;document.body&&document.body.dataset&&(document.body.dataset.cat=CAT[kd(e)]||"all");
  $("app").innerHTML=`<header class="hero${e.img?" has-img":""}${REALONLY&&e.real?" real":""}"><svg viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${e.real?`<defs><filter id="paint" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="10" result="d"/><feGaussianBlur in="d" stdDeviation="2.2" result="b"/><feColorMatrix in="b" type="saturate" values=".7" result="c"/><feComponentTransfer in="c"><feFuncR type="linear" slope=".82"/><feFuncG type="linear" slope=".8"/><feFuncB type="linear" slope=".78"/></feComponentTransfer></filter><radialGradient id="vig" cx="62%" cy="50%" r="75%"><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".65"/></radialGradient><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="1.6" numOctaves="1" seed="9"/><feColorMatrix values="0 0 0 0 .55  0 0 0 0 .45  0 0 0 0 .3  0 0 0 .22 0"/></filter></defs>`:""}<g transform="translate(820 278) scale(${e.zoom||(e.img?1.25:1)}) translate(-820 -278)"><g class="scn">${SC[e.id]()}</g>${e.realbg?`<image class="rbg" href="${U(e.realbg)}" x="0" y="0" width="1200" height="560" preserveAspectRatio="xMidYMid slice"/>`:""}${e.real?`<rect class="rfx" width="1200" height="560" fill="url(#vig)"/><rect class="rfx" width="1200" height="560" filter="url(#grain)"/>`:""}${e.img?`<image class="simg" data-ar="${e.ar||.75}" data-chibi="${U(e.img.replace(".webp","_l.webp"))}" data-car="${e.ar||.75}" href="${U(e.img.replace(".webp","_l.webp"))}" x="630" y="88" width="380" height="380" preserveAspectRatio="xMidYMid meet"/>`:""}</g></svg>
 ${e.real&&!REALONLY?`<div class="vtog" role="group" aria-label="絵のタイプ"><button data-v="chibi" aria-pressed="true">ちび</button><button data-v="real" aria-pressed="false">リアル</button></div>`:""}${vdFavButton(e)}<div class="title"><span class="stamp" style="--c:${e.col};--k:${(TICON[kd(e)]||["","#c9a24a"])[1]}">${e.ch}</span><div><h1>${esc(e.name)}</h1><p class="yomi">${esc(e.yomi)}</p><div class="tags">${e.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div></div></div></header>
-<main class="band"><div class="wrap grid">
-<aside class="facts prof"><h3 class="ptitle">プロフィール</h3><dl>${profile(e).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${v}</dd>`).join("")}</dl><p class="pnote">※属性とテーマは、伝承や象徴をもとにした図鑑独自の解釈です。</p></aside>
+<main class="band"><div class="wrap">
 <div>
 ${SHOWMORE?mzHTML(e):""}
 <section><h2>エネルギー</h2><p class="hook">${e.hook}</p>
 <div class="gcards">${e.cards.map(([i,t,s,c])=>`<div style="--c:${c}"><i>${i}</i><b>${t}</b><span>${s}</span></div>`).join("")}</div>
 <p class="note">${e.gnote}</p></section>
+${profileMarkup(e)}
 ${SHOWMORE&&e.shingon?`<section><h2>${e.shtitle||"真言"}</h2><p class="hook">${e.shhook||"真言は「仏さまの真実の言葉」。<strong>「オン」</strong>で呼びかけ、<strong>「ソワカ」</strong>（成就しますように）で結ぶものが多いので、覚えやすいですよ。"}</p><div class="mantras">${e.shingon.map(([l,t,m])=>`<div class="mantra" style="--c:${e.col}"><small>${l}</small><p class="mt">${t}</p><p class="mm">${m}</p></div>`).join("")}</div>${e.shnote?`<p class="note">${e.shnote}</p>`:""}</section>`:""}
 ${SHOWMORE?`<p class="lead">${e.lead}</p>`:""}
 ${SHOWMORE&&e.kyo?`<section class="kyo"><h2>${e.ktitle}</h2>${e.kyo.map(([a,b])=>`<div class="ky"><p class="ka">${a}</p><p class="kb">${b}</p></div>`).join("")}</section>`:""}
