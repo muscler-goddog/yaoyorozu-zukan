@@ -515,7 +515,7 @@ nav .navr{display:flex;align-items:center;gap:14px}
  #subtabs .crow::-webkit-scrollbar,#subtabs .srow::-webkit-scrollbar,.tabbar .tabs::-webkit-scrollbar{display:none}
  #subtabs .crow button,#subtabs .srow button{flex:none;scroll-snap-align:start;white-space:nowrap}
  #subtabs{overflow-x:clip}
- #subtabs .crow{padding-block:2px 6px}
+ #subtabs .crow{padding-block:0 6px}
  #subtabs .crow button{min-height:44px;padding:0 14px 0 36px;font-size:14px;letter-spacing:.08em}
  #subtabs .crow button::before{left:11px;width:18px;height:18px;margin-top:-9px}
  #subtabs .srow{gap:0 20px;background-position:20px 0;background-size:calc(100% - 40px) 1px}
@@ -4774,7 +4774,7 @@ const top=()=>{
 <div class="show" id="show" aria-live="polite"></div>
 </div></header>
 <div class="tabbar"><div class="wrap"><div class="tabs" id="tabs" role="tablist" aria-label="種類"></div></div></div>
-<div class="band listtop" style="padding-top:18px"><div class="wrap fl">
+<div class="band listtop" style="padding-top:0"><div class="wrap fl">
 <div class="chips subtabs" id="subtabs"></div>
 <details class="gfilter" open hidden><summary>ご利益でしぼりこむ</summary><div class="chips" id="goods" style="margin-top:10px">${GOOD.map(g=>`<button data-g="${g}">${g}</button>`).join("")}</div></details>
 <div id="mzban"></div><div id="active"></div><h2 id="count" style="margin-top:8px"></h2>
