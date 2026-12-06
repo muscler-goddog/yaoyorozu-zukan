@@ -574,15 +574,15 @@ nav .navr{display:flex;align-items:center;gap:14px}
 .card.vc{
  border-color:transparent;
  --card-edge-accent:var(--subcategory-edge-color,#c9a24a);
- --edge-metal:color-mix(in srgb, var(--card-edge-accent) 64%, #241f1b);
+ --edge-metal:color-mix(in srgb, var(--card-edge-accent) 84%, #241f1b);
  background:
   linear-gradient(165deg,color-mix(in srgb,var(--a2) 14%,#17120c),#0c0a07 70%) padding-box,
   url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAPFBMVEXd3t7d3t7d3t4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKYvc8AAAAFHRSTlMJL0gAAAAAAAAAAAAAAAAAAAAAAHEUMuMAAAGoSURBVHjarVjZAoMwCAv8/0evEKy6Sy3ZQ+0FpYSjDDA4RpOtWfTig+g6fMy653D0xsdjlGuWlEkbG+PD5bHKJmiDVSxanhGsjcPRib2ebGMj2COj6id1jkIGlKRximMTaDIuypKlCDiN3D7mvC6YAsa6V5MyOUoy/vKuuaOvHg7vn1n9PNlIx/OT3aJGSJ4wofhSwQLknqriF74ayKxlOWc9YQUho8nAqEDOr0FUagUBINdl77LkOaFfFsFKw1a3bGjlbICPTzajzODGGcxUloQmWLu8pnJ/mW33zHkHDn+ReBA325qZcsq8/6YnXRpbM1DvhoVOVDzrzjWpDQK/90Za/ZJLZGakEghrVvMF1rW8+sv4FLl/PW28hYy+coiy4KlW12s9ZQ9gQ/A0SggvPOiBpO1gvYl/6da3hVLVIpKAXY9RgVm7zvmhcnxRtWa6zKZyNcPag/HT4qDJshB6vyClTa1KilpJvDYe1VLNbn6SWq2XVd8NX1IauSZcO9CLiUcEW0XjyRMVsWj3/+fO/qE3kevP6q//jJS8aA/VaL/Obv9Ls4n8AhplD8/JzTW/AAAAAElFTkSuQmCC") 0 0 / 54px repeat border-box,
   linear-gradient(var(--edge-metal),var(--edge-metal)) border-box;
 }
-.card.vc:hover{border-color:transparent;--edge-metal:color-mix(in srgb,var(--card-edge-accent) 77%,#312b26)}
+.card.vc:hover{border-color:transparent;--edge-metal:color-mix(in srgb,var(--card-edge-accent) 94%,#312b26)}
 .card.vc[data-kind="神"]{--subcategory-edge-color:#dabc7d}
-.card.vc[data-kind="仏"]{--subcategory-edge-color:#a79ac5}
+.card.vc[data-kind="仏"]{--subcategory-edge-color:#9a84cf}
 .card.vc[data-kind="天使"]{--subcategory-edge-color:#c4d9ef}
 .card.vc[data-kind="悪魔"]{--subcategory-edge-color:#bd667a}
 .card.vc[data-kind="妖怪"]{--subcategory-edge-color:#aaa7c7}
@@ -705,10 +705,12 @@ nav .navr{display:flex;align-items:center;gap:14px}
   linear-gradient(var(--edge-metal),var(--edge-metal)) border-box;
 }
 .sbody #sq:focus{border-color:transparent;--edge-metal:#bd9b59}
+.vd-bookmark{display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid #876b3d;background:#18120d;color:#d8bd85;cursor:pointer;padding:8px 12px;min-height:40px;font:500 14px "Noto Sans JP",sans-serif;border-radius:3px}.vd-bookmark svg{width:16px;height:21px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linejoin:round}.vd-bookmark[aria-pressed=true] svg{fill:#c9a24a;stroke:#f0d498}.vd-bookmark:hover,.vd-bookmark:focus-visible{border-color:#e3c17d}.hero>.vd-detail-fav{position:absolute;z-index:8;right:24px;top:20px;width:44px;height:44px;padding:10px;background:#17120dc9}.hero>.vd-detail-fav svg{width:24px;height:28px;position:static}.vd-storage{position:absolute;right:24px;top:68px;z-index:8;background:#18120d;color:#efcf91;padding:4px 8px;font-size:12px}.vd-storage[hidden]{display:none}
+@media(max-width:600px){#fav-open{padding-inline:8px;font-size:12px}.hero>.vd-detail-fav{right:12px;top:12px}.vd-storage{right:12px;top:60px}}
 </style>
 </head>
 <body>
-<nav><a class="logo" href="#" aria-label="八百万図鑑 トップへ"><span class="seal" aria-hidden="true">八百万</span><span class="lt"><b>八百万図鑑</b><small>やおよろずずかん</small></span></a><span class="navr"><a class="back" id="back" href="#" hidden>← 一覧</a><button class="sbtn" id="sbtn" data-open-s aria-label="検索"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><span>検索</span></button></span></nav>
+<nav><a class="logo" href="#" aria-label="八百万図鑑 トップへ"><span class="seal" aria-hidden="true">八百万</span><span class="lt"><b>八百万図鑑</b><small>やおよろずずかん</small></span></a><span class="navr"><button type="button" id="fav-open" class="vd-bookmark" aria-pressed="false" title="お気に入り一覧"><svg viewBox="0 0 24 28" aria-hidden="true"><path d="M5 2H19V25L12 19L5 25Z"/></svg><span>お気に入り</span></button><a class="back" id="back" href="#" hidden>← 一覧</a><button class="sbtn" id="sbtn" data-open-s aria-label="検索"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><span>検索</span></button></span></nav>
 <div class="smodal" id="smodal" hidden><div class="sbox" role="dialog" aria-modal="true" aria-labelledby="stt"><header><svg class="sic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><h2 id="stt">エネルギーや条件で探す</h2><button class="sx" data-close-s aria-label="閉じる">×</button></header><div class="sbody" id="sbody"></div><footer><button class="sgo" id="sgo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>検索する</button><button class="sreset" id="sreset">条件をリセット</button></footer></div></div>
 <div id="app"></div>
 <footer>八百万図鑑 プロトタイプ。各ページ上部の絵は仮のイラストです。<br><a href="#data">登録データ一覧（テスト）</a></footer>
@@ -4906,15 +4908,23 @@ const renderTabs=()=>{document.body&&document.body.dataset&&(document.body.datas
  $("subtabs").innerHTML=`<div class="crow">${row1}</div>${row2?`<div class="srow">${row2}</div>`:""}`;
  $("subtabs").hidden=false;typeof paintTop==="function"&&paintTop();keepSel();};
 const keepSel=()=>{for(const r of document.querySelectorAll("#tabs,#subtabs .crow,#subtabs .srow")){const b=r.querySelector("[aria-selected=true],[aria-pressed=true]");if(b&&r.scrollWidth>r.clientWidth+2){const x=b.getBoundingClientRect(),y=r.getBoundingClientRect();r.scrollLeft+=x.left-y.left-(y.width-x.width)/2}}};
+const VD_FAV_KEY="yaoyorozu-favorites-v1",VD_BOOKMARK='<svg viewBox="0 0 24 28" aria-hidden="true"><path d="M5 2H19V25L12 19L5 25Z"/></svg>';
+let vdFavorites=new Set(),vdFavMode=false,vdStorageOK=true;
+try{const a=JSON.parse(localStorage.getItem(VD_FAV_KEY)||"[]");if(Array.isArray(a))vdFavorites=new Set(a.filter(x=>typeof x==="string"))}catch(_){vdStorageOK=false}
+const vdFavButton=e=>`<button type="button" class="vd-bookmark vd-detail-fav" data-vd-fav="${esc(e.id)}" aria-pressed="${vdFavorites.has(e.id)}" aria-label="${vdFavorites.has(e.id)?"お気に入り解除":"お気に入り登録"}" title="${vdFavorites.has(e.id)?"お気に入り解除":"お気に入り登録"}">${VD_BOOKMARK}</button><span class="vd-storage" role="status" ${vdStorageOK?"hidden":""}>端末に保存できません</span>`;
+const vdSyncFav=()=>{$("fav-open").setAttribute("aria-pressed",String(vdFavMode));document.querySelectorAll("[data-vd-fav]").forEach(b=>{const yes=vdFavorites.has(b.dataset.vdFav),label=yes?"お気に入り解除":"お気に入り登録";b.setAttribute("aria-pressed",String(yes));b.setAttribute("aria-label",label);b.title=label});document.querySelectorAll(".vd-storage").forEach(b=>b.hidden=vdStorageOK)};
+const vdLeaveFav=()=>{vdFavMode=false;vdSyncFav()};
+const vdScrollFav=()=>$("count")?.scrollIntoView({block:"start"});
 const list=()=>{const t=q.trim(),T=curTab(),S=T[2].find(x=>x[0]===sub);
  const gF=e=>grp==="すべて"||GROUPS.find(g=>g[0]===grp)[1].includes(kindOf(e));
- const r=E.filter(e=>gF(e)&&T[1](e)&&(!S||S[1](e))&&gmatch(e)&&(!t||[e.name,e.yomi,e.short,...e.tags,...e.keys,...e.en,...e.sh,...e.cards.map(c=>c[1])].join(" ").includes(t)));
- $("active").innerHTML=(q.trim()||gs.length||ga.length)?`<div class="actb">${q.trim()?`<button data-rm="q">「${esc(q.trim())}」<b>×</b></button>`:""}${ga.map(g=>`<button data-rma="${esc(g)}">属性：${esc(g)}<b>×</b></button>`).join("")}${gs.map(g=>`<button data-rm="${esc(g)}">${esc(g)}<b>×</b></button>`).join("")}<button class="actm" data-open-s>条件を変える</button></div>`:"";
- $("count").textContent=`${good?good+"／":""}${sub||(tab!=="すべて"?tab:grp)}（${r.length}）`;
+ const r=vdFavMode?E.filter(e=>vdFavorites.has(e.id)):E.filter(e=>gF(e)&&T[1](e)&&(!S||S[1](e))&&gmatch(e)&&(!t||[e.name,e.yomi,e.short,...e.tags,...e.keys,...e.en,...e.sh,...e.cards.map(c=>c[1])].join(" ").includes(t)));
+ $("active").innerHTML=!vdFavMode&&(q.trim()||gs.length||ga.length)?`<div class="actb">${q.trim()?`<button data-rm="q">「${esc(q.trim())}」<b>×</b></button>`:""}${ga.map(g=>`<button data-rma="${esc(g)}">属性：${esc(g)}<b>×</b></button>`).join("")}${gs.map(g=>`<button data-rm="${esc(g)}">${esc(g)}<b>×</b></button>`).join("")}<button class="actm" data-open-s>条件を変える</button></div>`:"";
+ $("count").textContent=vdFavMode?`お気に入り（${r.length}）`:`${good?good+"／":""}${sub||(tab!=="すべて"?tab:grp)}（${r.length}）`;
  document.querySelectorAll(".egrid button").forEach(x=>x.classList.toggle("on",x.dataset.eg===good));
  {const sh=$("show");if(typeof paintTop==="function"&&sh&&sh.dataset&&sh.dataset.g!==good){sh.dataset.g=good;paintTop()}}
- $("mzban").innerHTML=SHOWMORE&&(tab==="すべて"||tab==="仏")&&!t?`<div class="mzban"><b>両界曼荼羅の地図</b><span>タップでほとけを探せる</span><div><a href="#kongokai">金剛界 →</a><a href="#taizokai">胎蔵界 →</a></div></div>`:"";
+ $("mzban").innerHTML=!vdFavMode&&SHOWMORE&&(tab==="すべて"||tab==="仏")&&!t?`<div class="mzban"><b>両界曼荼羅の地図</b><span>タップでほとけを探せる</span><div><a href="#kongokai">金剛界 →</a><a href="#taizokai">胎蔵界 →</a></div></div>`:"";
  $("cards").innerHTML=r.length?r.map(card).join(""):`<p class="empty">見つかりませんでした。ほかの言葉やタブで探してみてください。</p>`;
+ if(vdFavMode&&!r.length)$("cards").innerHTML='<p class="empty">お気に入りはまだありません。</p>';
  for(const b of $("goods").children)b.setAttribute("aria-pressed",b.dataset.g===good);};
 const heroBg=()=>{let st="";const R=(a,b)=>a+Math.random()*(b-a);for(let i=0;i<90;i++)st+=`<circle cx="${R(0,1200).toFixed(0)}" cy="${R(0,600).toFixed(0)}" r="${R(.6,2.2).toFixed(1)}" fill="#fff" opacity="${R(.35,1).toFixed(2)}"${i%6?"":` class="tw" style="animation-delay:${R(0,4).toFixed(1)}s"`}/>`;
  let rays="";for(let i=0;i<28;i++){const a=i*Math.PI*2/28,w=.05;rays+=`<path d="M0 0L${(Math.cos(a-w)*1400).toFixed(0)} ${(Math.sin(a-w)*1400).toFixed(0)}L${(Math.cos(a+w)*1400).toFixed(0)} ${(Math.sin(a+w)*1400).toFixed(0)}Z"/>`}
@@ -4939,8 +4949,8 @@ const top=()=>{
 </div></div>`;
  renderTabs();
  document.querySelector(".tchips").addEventListener("click",e=>{const b=e.target.closest("button[data-jt]");if(!b)return;tab=b.dataset.jt;sub="";save();renderTabs();list();document.querySelector(".tabbar").scrollIntoView({behavior:"smooth"})});
- $("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b&&!b.disabled){grp=b.dataset.g;tab="すべて";sub="";save();renderTabs();list()}});
- $("subtabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.c!==undefined){tab=b.dataset.c;sub=""}else sub=b.dataset.s;save();renderTabs();list()});
+ $("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b&&!b.disabled){vdLeaveFav();grp=b.dataset.g;tab="すべて";sub="";save();renderTabs();list()}});
+ $("subtabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;vdLeaveFav();if(b.dataset.c!==undefined){tab=b.dataset.c;sub=""}else sub=b.dataset.s;save();renderTabs();list()});
  $("goods").addEventListener("click",e=>{const b=e.target.closest("button");if(b){good=good===b.dataset.g?"":b.dataset.g;list()}});
  if(good)$("goods").parentElement.open=true;
  list();};
@@ -5070,7 +5080,7 @@ const realPrompt=e=>{const strip=x=>String(x).replace(/<[^>]+>/g,"");
 const relItem=([n,s,id])=>id&&byId[id]?`<a href="#${id}">${esc(n)} →<small>${esc(s)}</small></a>`:`<span>${esc(n)}<small>${esc(s)}</small></span>`;
 const page=e=>{seed=11;document.body&&document.body.dataset&&(document.body.dataset.cat=CAT[kd(e)]||"all");
  $("app").innerHTML=`<header class="hero${e.img?" has-img":""}${REALONLY&&e.real?" real":""}"><svg viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${e.real?`<defs><filter id="paint" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="10" result="d"/><feGaussianBlur in="d" stdDeviation="2.2" result="b"/><feColorMatrix in="b" type="saturate" values=".7" result="c"/><feComponentTransfer in="c"><feFuncR type="linear" slope=".82"/><feFuncG type="linear" slope=".8"/><feFuncB type="linear" slope=".78"/></feComponentTransfer></filter><radialGradient id="vig" cx="62%" cy="50%" r="75%"><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".65"/></radialGradient><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="1.6" numOctaves="1" seed="9"/><feColorMatrix values="0 0 0 0 .55  0 0 0 0 .45  0 0 0 0 .3  0 0 0 .22 0"/></filter></defs>`:""}<g transform="translate(820 278) scale(${e.zoom||(e.img?1.25:1)}) translate(-820 -278)"><g class="scn">${SC[e.id]()}</g>${e.realbg?`<image class="rbg" href="${U(e.realbg)}" x="0" y="0" width="1200" height="560" preserveAspectRatio="xMidYMid slice"/>`:""}${e.real?`<rect class="rfx" width="1200" height="560" fill="url(#vig)"/><rect class="rfx" width="1200" height="560" filter="url(#grain)"/>`:""}${e.img?`<image class="simg" data-ar="${e.ar||.75}" data-chibi="${U(e.img.replace(".webp","_l.webp"))}" data-car="${e.ar||.75}" href="${U(e.img.replace(".webp","_l.webp"))}" x="630" y="88" width="380" height="380" preserveAspectRatio="xMidYMid meet"/>`:""}</g></svg>
-${e.real&&!REALONLY?`<div class="vtog" role="group" aria-label="絵のタイプ"><button data-v="chibi" aria-pressed="true">ちび</button><button data-v="real" aria-pressed="false">リアル</button></div>`:""}<div class="title"><span class="stamp" style="--c:${e.col};--k:${(TICON[kd(e)]||["","#c9a24a"])[1]}">${e.ch}</span><div><h1>${esc(e.name)}</h1><p class="yomi">${esc(e.yomi)}</p><div class="tags">${e.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div></div></div></header>
+${e.real&&!REALONLY?`<div class="vtog" role="group" aria-label="絵のタイプ"><button data-v="chibi" aria-pressed="true">ちび</button><button data-v="real" aria-pressed="false">リアル</button></div>`:""}${vdFavButton(e)}<div class="title"><span class="stamp" style="--c:${e.col};--k:${(TICON[kd(e)]||["","#c9a24a"])[1]}">${e.ch}</span><div><h1>${esc(e.name)}</h1><p class="yomi">${esc(e.yomi)}</p><div class="tags">${e.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div></div></div></header>
 <main class="band"><div class="wrap grid">
 <aside class="facts prof"><h3 class="ptitle">プロフィール</h3><dl>${profile(e).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${v}</dd>`).join("")}</dl><p class="pnote">※属性とテーマは、伝承や象徴をもとにした図鑑独自の解釈です。</p></aside>
 <div>
@@ -5159,7 +5169,7 @@ const dataPage=()=>{const tsv=E.map(e=>e.name).join("\n");
 const route=()=>{const id=location.hash.slice(1),e=byId[id];if(id==="data"){$("back").hidden=false;dataPage();document.title="八百万図鑑 データ一覧";window.scrollTo(0,0);return}
  $("back").hidden=!e;
  if(e){page(e);placeTitle();document.fonts&&document.fonts.ready.then(placeTitle);document.title="八百万図鑑 "+e.name}else{top();paintTop();document.title="八百万図鑑"}
- window.scrollTo(0,0);};
+ if(!id&&vdFavMode)requestAnimationFrame(vdScrollFav);else window.scrollTo(0,0);};
 
 /* ---------- search modal ---------- */
 if(document.addEventListener&&$("smodal")&&$("smodal").addEventListener){let tq="",tt="すべて",tg=[],tat=[];
@@ -5180,10 +5190,32 @@ if(document.addEventListener&&$("smodal")&&$("smodal").addEventListener){let tq=
   const b=e.target.closest(".st");if(b){const g=b.dataset.g;tg=tg.includes(g)?tg.filter(x=>x!==g):[...tg,g];b.classList.toggle("on");b.setAttribute("aria-pressed",tg.includes(g));return}
   const c=e.target.closest(".scat button");if(c){tt=c.dataset.c;$("sbody").querySelectorAll(".scat button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.c===tt))}});
  $("sreset").addEventListener("click",()=>{tat=[];tq="";tt="すべて";tg=[];draw()});
- $("sgo").addEventListener("click",()=>{setA(tat);q=tq;setG(tg);if(tab!==tt){tab=tt;sub="";grp=tt==="すべて"?"すべて":grpOf(tt)}save();close();
+ $("sgo").addEventListener("click",()=>{vdLeaveFav();setA(tat);q=tq;setG(tg);if(tab!==tt){tab=tt;sub="";grp=tt==="すべて"?"すべて":grpOf(tt)}save();close();
   const go=()=>{renderTabs();list();const t=document.querySelector(".tabbar");t&&t.scrollIntoView({behavior:"smooth"})};
   if(location.hash.slice(1)){location.hash="";setTimeout(go,60)}else go()});
  document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("smodal").hidden)close()});}
+document.addEventListener("click",ev=>{
+ const button=ev.target.closest("[data-vd-fav]");
+ if(button){
+  const id=button.dataset.vdFav;
+  if(!byId[id])return;
+  if(vdFavorites.has(id))vdFavorites.delete(id);else vdFavorites.add(id);
+  try{localStorage.setItem(VD_FAV_KEY,JSON.stringify([...vdFavorites]));vdStorageOK=true}catch(_){vdStorageOK=false}
+  vdSyncFav();
+  return;
+ }
+ if(ev.target.closest("#fav-open")){
+  vdFavMode=!vdFavMode;
+  vdSyncFav();
+  if(location.hash.slice(1))location.hash="";
+  else{list();vdScrollFav()}
+  return;
+ }
+ if(ev.target.closest("nav .logo")&&vdFavMode){
+  vdLeaveFav();
+  if(!location.hash.slice(1)){list();window.scrollTo(0,0)}
+ }
+});
 window.addEventListener("hashchange",route);
 route();
 }
