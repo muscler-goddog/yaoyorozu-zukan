@@ -969,8 +969,10 @@ nav .navr{display:flex;align-items:center;gap:14px}
  background:radial-gradient(ellipse at 50% 40%,var(--seal-wash),transparent 72%),linear-gradient(160deg,#242321,#181919 78%);
 }
 .card.vc.seven-buddha-card .stamp{
- width:min(60%,134px);height:auto;aspect-ratio:1;display:block;
- background:none;color:var(--seal-ink);box-shadow:none;
+ display:block;background:none;color:var(--seal-ink);box-shadow:none;
+}
+.card.vc.seven-buddha-card:not(.hi) .stamp{
+ width:min(60%,134px);height:auto;aspect-ratio:1;
  translate:-50% calc(-100% + 12px);
 }
 .seven-buddha-card .stamp svg{display:block;width:100%;height:100%;overflow:visible}
@@ -5177,7 +5179,7 @@ const sevenBuddhaSeals={
 };
 const card=e=>{
  const seal=Object.hasOwn(sevenBuddhaSeals,e.id)?sevenBuddhaSeals[e.id]:null;
- const image=seal?null:e.img;
+ const image=e.img;
  const stamp=seal?`<svg viewBox="32 26 156 156" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="110" cy="104" r="75" stroke-width=".85" opacity=".58"/><circle cx="110" cy="104" r="68" stroke-width=".8" opacity=".34"/><g stroke-width="1.65">${seal.art}</g></svg>`:e.id==="satan"?`<span class="stamp-satan-glyph">${e.ch}</span>`:e.ch;
  return `<a class="card vc${image?" hi":""}${seal?" seven-buddha-card":""}" data-kind="${esc(kd(e))}" href="#${e.id}" style="--c:${e.col};--k:${(TICON[kd(e)]||["","#c9a24a"])[1]};--frame-color:${cardDesign.theme(kd(e))[0]}${seal?`;--seal-ink:${seal.ink};--seal-wash:${seal.wash}`:""}">${cardDesign.frame(kd(e))}<span class="stamp" style="--c:${e.col}">${stamp}</span>${image?`<img class="thumb" src="${U(image.replace(".webp","_l.webp"))}" alt="${esc(e.name)}のイラスト" loading="lazy">`:'<span class="thumb" aria-hidden="true"></span>'}<small class="no">${e.no}</small><b>${fitName(e.name)}</b></a>`;
 };
