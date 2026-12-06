@@ -554,6 +554,22 @@ nav .navr{display:flex;align-items:center;gap:14px}
 #subtabs .crow button{
  border-radius:0 0 9px 9px;
 }
+/* しおりの上端を大分類バーの裏に差し込む */
+#subtabs .crow{
+ margin-top:-5px;
+ flex-wrap:nowrap;
+ overflow-x:auto;
+ scrollbar-width:thin;
+ scrollbar-color:#675032 transparent;
+}
+#subtabs .crow button{
+ flex:none;
+ white-space:nowrap;
+}
+@media(max-width:600px){
+ .tabbar{position:relative;top:auto}
+ #subtabs .crow::-webkit-scrollbar{display:revert}
+}
 </style>
 </head>
 <body>
