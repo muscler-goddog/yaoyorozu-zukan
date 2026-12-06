@@ -5045,7 +5045,7 @@ const CAT={"すべて":"all","神":"kami","天使":"kami","仏":"hotoke","悪魔
 const GCAT={"神・仏":"kami","神獣・神使":"shinju","霊":"yokai","宇宙":"cosmos","自然":"all","占い":"kazu"};
 const renderTabs=()=>{document.body&&document.body.dataset&&(document.body.dataset.cat=(tab!=="すべて"&&CAT[tab])||GCAT[grp]||"all");
  const gF=e=>grp==="すべて"||GROUPS.find(g=>g[0]===grp)[1].includes(kindOf(e));
- $("tabs").innerHTML=[["すべて",null,"全","#c9361b"],...GROUPS].map(([n,cats,ic,col])=>{const c=n==="すべて"?E.length:E.filter(e=>cats.includes(kindOf(e))).length;return `<button role="tab" data-g="${n}" aria-selected="${location.hash!==KINSHIP_HASH&&n===grp}" style="--c:${col}"><i aria-hidden="true">${ic}</i><span class="ln">${n}</span><span class="sn" aria-hidden="true">${n}</span><small>${c}</small></button>`}).join("")+`<button type="button" role="tab" data-kinship aria-selected="${location.hash===KINSHIP_HASH}" style="--c:#c5a675"><i aria-hidden="true">系</i><span class="ln">親族関係図</span><span class="sn" aria-hidden="true">親族関係図</span></button>`;
+ $("tabs").innerHTML=[["すべて",null,"全","#c9361b"],...GROUPS].map(([n,cats,ic,col])=>{const c=n==="すべて"?E.length:E.filter(e=>cats.includes(kindOf(e))).length;return `<button role="tab" data-g="${n}" aria-selected="${location.hash!==KINSHIP_HASH&&n===grp}" style="--c:${col}"><i aria-hidden="true">${ic}</i><span class="ln">${n}</span><span class="sn" aria-hidden="true">${n}</span><small>${c}</small></button>`}).join("")+`<button type="button" role="tab" data-kinship aria-selected="${location.hash===KINSHIP_HASH}" style="--c:#c5a675"><i aria-hidden="true">系</i><span class="ln">家系図</span><span class="sn" aria-hidden="true">家系図</span></button>`;
  const T=curTab();const cats=grp==="すべて"?TABS.slice(1).map(t=>t[0]):GROUPS.find(g=>g[0]===grp)[1];
  const row1=[["すべて",e=>gF(e)],...cats.map(c=>[c,TABS.find(t=>t[0]===c)[1]])].map(([n,f])=>{const c=E.filter(e=>gF(e)&&f(e)).length;const ic=TICON[n]||["","#c9a24a"];return `<button data-c="${n}" aria-pressed="${n===tab}" style="--c:${ic[1]}">${n}<small>${c}</small></button>`}).join("");
  const row2=T[2].length&&tab!=="すべて"?[["すべて",T[1]],...T[2]].map(([n,f])=>{const c=E.filter(e=>T[1](e)&&f(e)).length;const v=n==="すべて"?"":n;return `<button data-s="${v}" aria-pressed="${v===sub}">${n}<small>${c}</small></button>`}).join(""):"";
@@ -5117,7 +5117,7 @@ const kinshipMarkup=()=>{
   </a>`;
  };
  return `<section class="band kinship" aria-labelledby="kinship-heading"><div class="wrap">
- <h2 id="kinship-heading">親族関係図</h2>
+ <h2 id="kinship-heading">家系図</h2>
  <figure class="kin-sheet">
   <figcaption><h3>伊邪那岐命と三貴子</h3><p>『古事記』上巻・禊の段</p></figcaption>
   <div class="kin-root">${node("izanagi","禊をした神")}</div>
@@ -5376,7 +5376,7 @@ const rot=()=>{clearInterval(window._rot);const L=window._il||[];if(L.length<=3)
 const dataPage=()=>{const tsv=E.map(e=>e.name).join("\n");
  $("app").innerHTML=`<main class="wrap dpage"><h1>登録データ一覧（テスト）</h1><p>全${E.length}件。名前を1行に1件ずつ並べています。「コピー」で全件コピーできます。</p><div class="dbtn"><button id="dcopy" class="sgo">コピー</button><span id="dmsg"></span></div><textarea id="dtsv" readonly spellcheck="false">${esc(tsv)}</textarea></main>`;
  $("dcopy").addEventListener("click",async()=>{const t=$("dtsv");try{await navigator.clipboard.writeText(t.value);$("dmsg").textContent="コピーしました"}catch(_){t.select();document.execCommand&&document.execCommand("copy");$("dmsg").textContent="選択しました（コピーできない場合は長押しでコピー）"}})};
-const route=()=>{stopCardObserver();if(location.hash===KINSHIP_HASH){$("back").hidden=true;top(true);document.title="親族関係図｜八百万図鑑";window.scrollTo(0,0);return}const id=location.hash.slice(1),e=byId[id];if(id==="data"){$("back").hidden=false;dataPage();document.title="八百万図鑑 データ一覧";window.scrollTo(0,0);return}
+const route=()=>{stopCardObserver();if(location.hash===KINSHIP_HASH){$("back").hidden=true;top(true);document.title="家系図｜八百万図鑑";window.scrollTo(0,0);return}const id=location.hash.slice(1),e=byId[id];if(id==="data"){$("back").hidden=false;dataPage();document.title="八百万図鑑 データ一覧";window.scrollTo(0,0);return}
  $("back").hidden=!e;
  if(e){page(e);placeTitle();document.fonts&&document.fonts.ready.then(placeTitle);document.title="八百万図鑑 "+e.name}else{top();paintTop();document.title="八百万図鑑"}
  if(!id&&vdFavMode)requestAnimationFrame(vdScrollFav);else window.scrollTo(0,0);};
