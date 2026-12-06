@@ -405,7 +405,13 @@ nav .navr{display:flex;align-items:center;gap:14px}
 
 /* category-coloured outer ring */
 .card.vc .stamp,.hero .title .stamp{box-shadow:inset 0 0 0 2.5px var(--k,var(--gold)),inset 0 0 0 5px #0b0907,inset 0 0 0 6.5px color-mix(in srgb,var(--c) 70%,var(--gold)),0 0 14px color-mix(in srgb,var(--k,var(--gold)) 35%,transparent)}
-.card.vc .stamp{box-shadow:inset 0 0 0 2.5px var(--card-edge-accent),inset 0 0 0 5px #0b0907,inset 0 0 0 6.5px color-mix(in srgb,var(--card-edge-accent) 72%,#0b0907),0 0 14px color-mix(in srgb,var(--card-edge-accent) 35%,transparent)}
+.card.vc .stamp{
+ box-shadow:
+  inset 0 0 0 1.5px color-mix(in srgb,var(--card-edge-accent) 60%,#0b0907),
+  inset 0 0 0 5px #0b0907,
+  inset 0 0 0 6px color-mix(in srgb,var(--card-edge-accent) 43%,#0b0907),
+  0 0 8px color-mix(in srgb,var(--card-edge-accent) 15%,transparent);
+}
 
 .dpage{padding:28px 18px 60px}.dpage h1{font-size:22px;color:var(--gold2);letter-spacing:.1em;margin:0 0 10px}.dpage p{font-size:14px;color:var(--mut)}
 .dbtn{display:flex;align-items:center;gap:14px;margin:14px 0}.dbtn .sgo{width:auto;padding:0 30px;min-height:48px;font-size:16px}#dmsg{font-size:13px;color:var(--gold2)}
@@ -575,13 +581,13 @@ nav .navr{display:flex;align-items:center;gap:14px}
 .card.vc{
  border-color:transparent;
  --card-edge-accent:var(--subcategory-edge-color,#c9a24a);
- --edge-metal:color-mix(in srgb, var(--card-edge-accent) 84%, #241f1b);
+ --edge-metal:color-mix(in srgb, var(--card-edge-accent) 43%, #241f1b);
  background:
-  linear-gradient(165deg,color-mix(in srgb,var(--a2) 14%,#17120c),#0c0a07 70%) padding-box,
+  linear-gradient(165deg,color-mix(in srgb,var(--a2) 7%,#17120c),#0c0a07 70%) padding-box,
   url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAPFBMVEXd3t7d3t7d3t4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKYvc8AAAAFHRSTlMJL0gAAAAAAAAAAAAAAAAAAAAAAHEUMuMAAAGoSURBVHjarVjZAoMwCAv8/0evEKy6Sy3ZQ+0FpYSjDDA4RpOtWfTig+g6fMy653D0xsdjlGuWlEkbG+PD5bHKJmiDVSxanhGsjcPRib2ebGMj2COj6id1jkIGlKRximMTaDIuypKlCDiN3D7mvC6YAsa6V5MyOUoy/vKuuaOvHg7vn1n9PNlIx/OT3aJGSJ4wofhSwQLknqriF74ayKxlOWc9YQUho8nAqEDOr0FUagUBINdl77LkOaFfFsFKw1a3bGjlbICPTzajzODGGcxUloQmWLu8pnJ/mW33zHkHDn+ReBA325qZcsq8/6YnXRpbM1DvhoVOVDzrzjWpDQK/90Za/ZJLZGakEghrVvMF1rW8+sv4FLl/PW28hYy+coiy4KlW12s9ZQ9gQ/A0SggvPOiBpO1gvYl/6da3hVLVIpKAXY9RgVm7zvmhcnxRtWa6zKZyNcPag/HT4qDJshB6vyClTa1KilpJvDYe1VLNbn6SWq2XVd8NX1IauSZcO9CLiUcEW0XjyRMVsWj3/+fO/qE3kevP6q//jJS8aA/VaL/Obv9Ls4n8AhplD8/JzTW/AAAAAElFTkSuQmCC") 0 0 / 54px repeat border-box,
   linear-gradient(var(--edge-metal),var(--edge-metal)) border-box;
 }
-.card.vc:hover{border-color:transparent;--edge-metal:color-mix(in srgb,var(--card-edge-accent) 94%,#312b26)}
+.card.vc:hover{border-color:transparent;--edge-metal:color-mix(in srgb,var(--card-edge-accent) 59%,#312b26)}
 .card.vc[data-kind="神"]{--subcategory-edge-color:#dabc7d}
 .card.vc[data-kind="仏"]{--subcategory-edge-color:#dabc7d}
 .card.vc[data-kind="天使"]{--subcategory-edge-color:#c4d9ef}
@@ -628,9 +634,9 @@ nav .navr{display:flex;align-items:center;gap:14px}
 /* 縦長の掛け札カード */
 .card.vc>.frame{
  position:absolute;inset:6px;width:calc(100% - 12px);height:calc(100% - 12px);
- color:var(--card-edge-accent);opacity:.80;pointer-events:none
+ color:var(--card-edge-accent);opacity:.38;pointer-events:none
 }
-.card.vc:hover>.frame,.card.vc:focus-visible>.frame{opacity:.82}
+.card.vc:hover>.frame,.card.vc:focus-visible>.frame{opacity:.48}
 
 @media(max-width:600px){
  .card.vc>.frame{inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}
