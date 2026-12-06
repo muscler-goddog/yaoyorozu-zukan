@@ -6,11 +6,6 @@
 <title>八百万図鑑</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
-<script>
-try{
- if(localStorage.getItem("yaoyorozu-color-theme")==="light")document.documentElement.dataset.theme="light";
-}catch(_){}
-</script>
 <style>
 /* VOICE everyday encyclopedia, reverent but poppy and easy to remember
    IDEA a goshuin-cho (temple stamp book): every being is a round vermilion-style stamp you collect
@@ -821,7 +816,7 @@ nav .navr{display:flex;align-items:center;gap:14px}
 </style>
 </head>
 <body>
-<nav><a class="logo" href="#" aria-label="八百万図鑑 トップへ"><span class="seal" aria-hidden="true">八百万</span><span class="lt"><b>八百万図鑑</b><small>やおよろずずかん</small></span></a><span class="navr"><button type="button" id="color-theme-toggle" aria-label="ライトモード" aria-pressed="false">ダーク</button><button type="button" id="fav-open" class="vd-bookmark" aria-pressed="false" title="お気に入り一覧"><svg viewBox="0 0 24 28" aria-hidden="true"><path d="M5 2H19V25L12 19L5 25Z"/></svg><span>お気に入り</span></button><a class="back" id="back" href="#" hidden>← 一覧</a><button class="sbtn" id="sbtn" data-open-s aria-label="検索"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><span>検索</span></button></span></nav>
+<nav><a class="logo" href="#" aria-label="八百万図鑑 トップへ"><span class="seal" aria-hidden="true">八百万</span><span class="lt"><b>八百万図鑑</b><small>やおよろずずかん</small></span></a><span class="navr"><button type="button" id="color-theme-toggle" hidden aria-label="ライトモード" aria-pressed="false">ダーク</button><button type="button" id="fav-open" class="vd-bookmark" aria-pressed="false" title="お気に入り一覧"><svg viewBox="0 0 24 28" aria-hidden="true"><path d="M5 2H19V25L12 19L5 25Z"/></svg><span>お気に入り</span></button><a class="back" id="back" href="#" hidden>← 一覧</a><button class="sbtn" id="sbtn" data-open-s aria-label="検索"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><span>検索</span></button></span></nav>
 <div class="smodal" id="smodal" hidden><div class="sbox" role="dialog" aria-modal="true" aria-labelledby="stt"><header><svg class="sic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><h2 id="stt">エネルギーや条件で探す</h2><button class="sx" data-close-s aria-label="閉じる">×</button></header><div class="sbody" id="sbody"></div><footer><button class="sgo" id="sgo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>検索する</button><button class="sreset" id="sreset">条件をリセット</button></footer></div></div>
 <div id="app"></div>
 <footer>八百万図鑑 プロトタイプ。各ページ上部の絵は仮のイラストです。<br><a href="#data">登録データ一覧（テスト）</a></footer>
@@ -5374,8 +5369,12 @@ document.addEventListener("click",ev=>{
 });
 window.addEventListener("hashchange",route);
 const colorThemeToggle=$("color-theme-toggle");
-if(colorThemeToggle){
+// ライト配色の再検討が済んだら、切り替えボタンを公開する。
+if(colorThemeToggle&&!colorThemeToggle.hidden){
  const themeRoot=document.documentElement;
+ try{
+  if(localStorage.getItem("yaoyorozu-color-theme")==="light")themeRoot.dataset.theme="light";
+ }catch(_){}
  const updateThemeButton=()=>{
   const isLight=themeRoot.dataset.theme==="light";
   colorThemeToggle.textContent=isLight?"ライト":"ダーク";
