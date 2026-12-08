@@ -20,7 +20,15 @@ const periodicTable=hit=>{let o="";
  for(const x of elementCatalog)o+=`<div class="el${hit.has(x.z)?"":" dim"}" data-el="${x.z}" tabindex="0" role="button" aria-label="${esc(x.name)}（${x.s}）" style="grid-row:${x.row};grid-column:${x.col};--ec:${x.color}"><small>${x.z}</small><b>${x.s}</b><span>${esc(x.name)}</span></div>`;
  o+=`<div class="el ph" style="grid-row:6;grid-column:3" aria-hidden="true"><span>57–71</span></div><div class="el ph" style="grid-row:7;grid-column:3" aria-hidden="true"><span>89–103</span></div>`;
  const leg=Object.entries(ELEMENT_CLASS).map(([,[n,c]])=>`<span style="--ec:${c}"><i></i>${n}</span>`).join("");
- return `<div class="ptab-wrap"><div class="ptab" role="group" aria-label="元素の周期表">${o}</div><div class="ptab-leg">${leg}</div><p class="ptab-note">元素にカーソルを当てる（スマホではタップする）と、くわしい情報が出ます。属性はこの図鑑の分け方（気体は風、液体は水、金属は金、そのほかは土）です。</p></div>`};
+ return `<div class="ptab-wrap"><div class="ptab" role="group" aria-label="元素の周期表">${o}<div class="ptab-info"><div class="ptab-leg">${leg}</div><p class="ptab-note">元素にカーソルを当てる（スマホではタップする）と、くわしい情報が出ます。属性はこの図鑑の分け方（気体は風、液体は水、金属は金、そのほかは土）です。</p></div></div></div>`};
+/* 周期表を画面の横幅いっぱい・縦は1画面に収める */
+const fitPtab=()=>{const w=document.querySelector(".ptab-wrap"),g=w&&w.querySelector(".ptab");if(!g)return;
+ const cw=document.documentElement.clientWidth,pad=cw<700?6:16;w.style.width=(cw-pad*2)+"px";w.style.marginLeft="0";
+ const left=w.getBoundingClientRect().left;w.style.marginLeft=(pad-left)+"px";
+ const tb=document.querySelector(".tabbar"),top=tb?(parseFloat(getComputedStyle(tb).top)||0)+tb.offsetHeight:0,c=$("count"),ch=c?c.offsetHeight+16:0;
+ const h=Math.max(cw<700?220:360,innerHeight-top-ch-16);const cellW=(cw-pad*2)/18,cellH=h/9.4;
+ g.style.height=Math.min(h,cellW*1.25*9.4)+"px";g.style.setProperty("--cs",Math.min(cellW,cellH*1.15)+"px")};
+addEventListener("resize",()=>{clearTimeout(window._pt);window._pt=setTimeout(fitPtab,100)});
 const elementTip=x=>{const a=x.astro;
  const rows=[["原子番号",x.z],["種類",x.cls],["常温での状態",x.state],["属性",`<span class="el-at">${x.attr}</span>`],["名前の由来",esc(x.origin)],x.note?["ゆかり",esc(x.note)]:null,a?["占星術上の象徴",esc(ELEMENT_PLANET[a]+"："+(typeof ASTRO!=="undefined"?ASTRO[a]:""))]:null,x.z>=104?["ひとこと","ごく短い時間しか存在せず、性質の多くは予測です"]:null].filter(Boolean);
  return `<div class="el-tip-h" style="--ec:${x.color}"><b>${x.s}</b><div><strong>${esc(x.name)}</strong><small>${esc(x.en)}</small></div></div><dl>${rows.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>`};
