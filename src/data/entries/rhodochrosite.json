@@ -1,0 +1,23 @@
+{
+"no": "S00310",
+"id": "rhodochrosite",
+"name": "インカローズ",
+"yomi": "Rhodochrosite ／ 菱マンガン鉱",
+"kind": "パワーストーン",
+"ch": "薔",
+"col": "#e06a8a",
+"short": "バラ色のしま模様の石。「インカのバラ」と呼ばれる愛の石。",
+"keys": ["縁結び","心の安らぎ"],
+"tags": ["パワーストーン"],
+"facts": [["分類","パワーストーン（鉱物）"],["鉱物","菱マンガン鉱"],["硬さ","モース硬度3.5〜4"]],
+"gtitle": "言われている意味",
+"hook": "<strong>バラ色</strong>のしま模様。情熱的な愛を応援するといわれる石です。",
+"cards": [["恋","恋愛","情熱的な愛","#e06a8a"],["癒","心の癒やし","トラウマを和らげる","#3f9b8a"],["喜","喜び","明るい心","#e0a020"]],
+"gnote": {"$ref":"SNOTE"},
+"lead": "マンガンをふくむ鉱物で、和名は菱マンガン鉱です。アルゼンチンのインカ帝国時代の銀山跡から産出したことから「インカローズ（インカのバラ）」と呼ばれます。バラ色としま模様が特徴です。",
+"secs": [["アルゼンチンの国石","アルゼンチンの国石に選ばれています。"]],
+"rel": [["パワーストーン",{"$ref":"RST"}],["愛の石",[["ローズクォーツ","愛の石","rosequartz"]]]],
+"src": "鉱物学の資料、民間の言い伝え。",
+"prompt": "Elegant gemstone still life photography style, a slice of rose-pink banded rhodochrosite like a blooming rose, soft studio light, dark velvet background, no text. --ar 3:4",
+"sym": "ばら色のしま模様"
+}

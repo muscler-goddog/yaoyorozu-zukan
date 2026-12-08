@@ -1,0 +1,22 @@
+{
+"no": "G05410",
+"id": "triton",
+"name": "トリトン",
+"yomi": "Triton",
+"kind": "世界の神話",
+"ch": "貝",
+"col": "#3a8aa8",
+"short": "ほら貝を吹いて波をあやつる、人魚の姿の海の神。",
+"keys": ["健康","厄除け"],
+"tags": ["世界の神話","ギリシャ神話"],
+"facts": [["分類","ギリシャ神話の神"],["父母","ポセイドンとアンピトリテ"],["姿","上半身が人、下半身が魚"],["持ち物","ほら貝"]],
+"gtitle": "司るもの",
+"hook": "<strong>ほら貝</strong>を吹いて、海の波をしずめたり起こしたりする神です。",
+"cards": [["海","海の守り","波をあやつる","#3a8aa8"],["伝","伝える力","ほら貝の音","#2f6fd6"],["守","航海安全","嵐をしずめる","#3a3a3a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "海の神ポセイドンの息子で、上半身が人間、下半身が魚という人魚のような姿をしています。ほら貝を吹くと、その音で海の波を荒らしたり、しずめたりできるといわれます。",
+"secs": [["海王星の衛星","海王星のいちばん大きな衛星は、トリトンと名づけられています。"],["トレヴィの泉","ローマのトレヴィの泉の彫刻には、ほら貝を吹くトリトンたちの姿があります。"]],
+"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["家族",[["ポセイドン","父","poseidon"]]],["海のなかま",[["人魚","日本の人魚","ningyo"],["海王星","衛星トリトン","neptune"]]]],
+"src": "ヘシオドス『神統記』、ホメロス、ギリシャ神話の伝承。",
+"prompt": "Classical Greek red-figure and Neoclassical painting style, Triton, a merman sea god blowing a great conch shell, waves rising around him, dolphins leaping, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

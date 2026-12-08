@@ -1,0 +1,22 @@
+{
+"no": "G15190",
+"id": "khepri",
+"name": "ケプリ",
+"yomi": "Khepri",
+"kind": "世界の神話",
+"ch": "甲",
+"col": "#3a6aa8",
+"short": "フンコロガシの姿で朝日をころがす、日の出の神。",
+"keys": ["開運","未来"],
+"tags": ["世界の神話","エジプト神話"],
+"facts": [["分類","エジプト神話の神"],["姿","スカラベ（フンコロガシ）、またはスカラベの頭の男性"],["表すもの","日の出、再生"]],
+"gtitle": "司るもの",
+"hook": "フンコロガシの姿で<strong>朝日をころがす</strong>、日の出の神です。",
+"cards": [["始","はじまり","日の出","#c99a00"],["再","再生","生まれ変わり","#3f9b3a"],["福","幸運","スカラベのお守り","#3a6aa8"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "スカラベ（フンコロガシ）の姿をした、朝の太陽の神です。フンコロガシがふんの玉をころがす様子が、太陽を空へ押し上げる姿に重ねられました。新しく生まれ変わる力の象徴として、スカラベのお守りが広く作られました。",
+"secs": [["ことばの意味","「ケプリ」は「生まれ出るもの」「なるもの」という意味で、変化と成長を表すと考えられています。"],["スカラベのお守り","スカラベの形のお守りは、再生と幸運の象徴として、生きている人にも死者にも使われました。"]],
+"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["太陽のなかま",[["ラー","太陽神","ra"],["アトゥム","夕日の神",""]]]],
+"src": "古代エジプトの神話と信仰。",
+"prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, Khepri, a great sacred scarab beetle rolling the golden morning sun up into a dawn sky, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

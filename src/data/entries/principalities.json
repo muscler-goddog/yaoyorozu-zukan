@@ -1,0 +1,22 @@
+{
+"no": "A00080",
+"id": "principalities",
+"name": "プリンシパリティ（権天使）",
+"yomi": "Principalities ／ けんてんし",
+"kind": "天使",
+"ch": "権",
+"col": "#3f8a6a",
+"short": "国や都市を守り、指導者を導く天使。",
+"keys": ["開運","勝運"],
+"tags": ["天使の九階級","第7位"],
+"facts": [["分類","天使"],["階級","第7位"],["役割","国や都市、民族を守り導く"],["持ち物","王冠、笏"]],
+"gtitle": "守護・ご加護",
+"hook": "国や町を<strong>まるごと守る</strong>、地域の守護天使です。",
+"cards": [["守","地域の守護","国や町を守る","#3f8a6a"],["導","導き","リーダーを助ける","#c99a00"],["結","団結","人々をまとめる","#2f6fd6"]],
+"gnote": {"$ref":"ANG"},
+"lead": "天使の九階級の第7位で、下位の三つの階級（権天使・大天使・天使）の最初に置かれます。国や都市、民族などの大きな集まりを守り、その指導者たちを導く天使とされます。",
+"secs": [["下位の三隊","権天使・大天使・天使の三つは、人間の世界にもっとも近く、直接はたらきかける天使たちと考えられました。"]],
+"rel": [["大天使",{"$ref":"RANG"}],["天使の九階級",[["セラフィム","第1位","seraphim"],["ケルビム","第2位","cherubim"],["ソロネ","第3位","thrones"],["ドミニオン","第4位","dominions"],["ヴァーチャー","第5位","virtues"],["パワー","第6位","powers"],["プリンシパリティ","第7位","principalities"]]]],
+"src": "偽ディオニシウス・アレオパギタ『天上位階論』（5〜6世紀）、新約聖書。",
+"prompt": "Renaissance oil painting with luminous light, an angel of the Principalities wearing a crown and holding a scepter, watching over a medieval city from the clouds, protective golden light, noble and serene, no text. --ar 3:4"
+}

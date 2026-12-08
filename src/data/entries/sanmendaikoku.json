@@ -1,0 +1,23 @@
+{
+"no": "B15700",
+"id": "sanmendaikoku",
+"name": "三面大黒天",
+"yomi": "さんめんだいこくてん",
+"kind": "仏",
+"ch": "三",
+"col": "#3a3a3a",
+"short": "大黒天・毘沙門天・弁財天の三つの顔をもつ福の神。",
+"keys": ["商売繁盛","勝運"],
+"tags": ["比叡山","福の神","豊臣秀吉"],
+"facts": [["分類","仏（天部）"],["三つの顔","中央：大黒天、右：毘沙門天、左：弁財天"],["ゆかり","比叡山延暦寺の大黒堂（伝教大師最澄の感得と伝わる）"],["信仰した人","豊臣秀吉が信仰したと伝わる"]],
+"gtitle": "ご利益",
+"hook": "ひとりで<strong>三倍の福</strong>。大黒・毘沙門・弁天の三つの顔をもつ神です。",
+"cards": [["財","金運","大黒天の福","#c99a00"],["勝","勝運","毘沙門天の力","#d23a1c"],["芸","芸と知恵","弁財天の才","#d6489a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "中央に大黒天、左右に毘沙門天と弁財天の顔をもつ、三つの顔の福の神です。比叡山を開いた伝教大師最澄が感得したと伝えられ、延暦寺の大黒堂にまつられています。一体で三つの神の福を授かることができるとして信仰されました。",
+"secs": [["出世大黒天","豊臣秀吉はこの三面大黒天を信仰して出世したといわれ、「出世大黒天」と呼ばれることもあります。"],["七福神","三面大黒天の三柱は、すべて七福神のメンバーでもあります。"]],
+"rel": [["ゆかりの神仏",[["大黒天","中央の顔","daikoku"],["毘沙門天","右の顔","bishamon"],["弁財天","左の顔","benzaiten"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Sanmen Daikokuten, a jolly three-faced deity with Daikoku in the center and Bishamon and Benzaiten faces at the sides, rice bales and treasure, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "三つの顔、打ち出の小槌"
+}

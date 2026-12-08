@@ -1,0 +1,23 @@
+{
+"no": "S00380",
+"id": "azurite",
+"name": "アズライト",
+"yomi": "Azurite ／ 藍銅鉱",
+"kind": "パワーストーン",
+"ch": "藍",
+"col": "#2a4ab0",
+"short": "深い藍色の銅の鉱物。古くから青い絵の具に使われてきた。",
+"keys": ["学業","心の安らぎ"],
+"tags": ["パワーストーン"],
+"facts": [["分類","パワーストーン"],["鉱物・成り立ち","藍銅鉱"],["硬さ","モース硬度3.5〜4"]],
+"gtitle": "言われている意味",
+"hook": "深い<strong>藍色</strong>の石。直感と洞察の石とされます。",
+"cards": [["智","洞察力","物事の本質を見る","#2a4ab0"],["閃","直感","ひらめき","#8e3fa8"],["安","落ち着き","深い青","#3f9b8a"]],
+"gnote": {"$ref":"SNOTE"},
+"lead": "銅をふくむ鉱物で、深い藍色が特徴です。日本画の青い岩絵具「群青」はアズライトから作られ、マラカイトと一緒に産出することもよくあります。",
+"secs": [["ルネサンスの青","ラピスラズリより手に入りやすい青い顔料として、ヨーロッパの絵画にも使われました。"]],
+"rel": [["パワーストーン",{"$ref":"RST"}],["銅の石",[["マラカイト","いっしょに産出する","malachite"],["ラピスラズリ","もう一つの青","lapis"]]]],
+"src": "鉱物学の資料、民間の言い伝え。",
+"prompt": "Elegant gemstone still life photography, soft studio light, dark velvet background, deep azure-blue azurite crystals with malachite green patches, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "藍色の結晶"
+}

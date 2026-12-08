@@ -1,0 +1,22 @@
+{
+"no": "G15260",
+"id": "hapi",
+"name": "ハピ",
+"yomi": "Hapi",
+"kind": "世界の神話",
+"ch": "溢",
+"col": "#3a8ab0",
+"short": "ナイル川の毎年の氾濫をもたらす、豊かさの神。",
+"keys": ["商売繁盛","健康"],
+"tags": ["世界の神話","エジプト神話"],
+"facts": [["分類","エジプト神話の神"],["表すもの","ナイル川の氾濫"],["姿","大きなおなかをした男性、頭にパピルスやハス"]],
+"gtitle": "司るもの",
+"hook": "毎年の<strong>ナイルの洪水</strong>で、エジプトに恵みを運ぶ神です。",
+"cards": [["実","豊作","大地をうるおす","#3f9b3a"],["商","豊かさ","あふれる恵み","#c99a00"],["水","水の恵み","ナイルの水","#2f6fd6"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "毎年夏に起こるナイル川の氾濫（洪水）そのものを表す神です。この洪水が運んでくる黒く肥えた土のおかげで、エジプトの畑は豊かな作物を実らせました。そのため、豊かさを表す大きなおなかをした男性の姿で描かれます。",
+"secs": [["恵みの洪水","古代エジプトでは、氾濫が少なすぎても多すぎても困るため、ちょうどよい水位になるようハピに祈りました。"],["上と下のエジプト","上エジプトのハスと、下エジプトのパピルスを結び合わせるハピの姿は、国の統一を表すシンボルでもありました。"]],
+"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["水のなかま",[["セベク","ナイルのワニの神","sobek"],["ガンガー","聖なる川の女神","ganga"]]]],
+"src": "古代エジプトの神話と信仰。",
+"prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, Hapi, a plump blue-green Nile god with papyrus on his head carrying offerings of fish and grain beside the flooding river, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

@@ -1,0 +1,23 @@
+{
+"no": "B06080",
+"id": "guze",
+"name": "救世観音",
+"yomi": "ぐぜかんのん",
+"kind": "仏",
+"ch": "救",
+"col": "#c8a040",
+"short": "法隆寺夢殿の秘仏。聖徳太子の等身の姿と伝わる。",
+"keys": ["心の安らぎ","厄除け"],
+"tags": ["法隆寺","夢殿","聖徳太子"],
+"facts": [["分類","仏（菩薩）"],["場所","法隆寺 夢殿（奈良）"],["時代","飛鳥時代"],["伝承","聖徳太子と同じ背たけでつくられた"],["公開","春と秋の特別期間のみ"]],
+"gtitle": "ご利益",
+"hook": "何百年も布に包まれていた、<strong>夢殿のひみつの観音さま</strong>です。",
+"cards": [["救","救い","世を救う観音","#3f9b8a"],["秘","神秘","長く隠された仏","#8e3fa8"],["安","心の安らぎ","静かなほほえみ","#2f6fd6"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "奈良・法隆寺の夢殿にまつられる観音菩薩立像で、聖徳太子と同じ背たけでつくられたと伝えられます。長いあいだ秘仏として白い布でぐるぐる巻きにされ、だれも見ることができませんでしたが、1884年、アメリカ人のフェノロサと岡倉天心が調査のために布を解き、その姿が明らかになりました。",
+"secs": [["布を解いた日","僧たちは「布を解けば天罰がある」とおそれましたが、フェノロサたちが長い布を取り去ると、ほとんど傷のない、金色の美しい像が現れたといわれます。"],["夢殿","夢殿は、聖徳太子の宮のあとに建てられた八角形のお堂で、国宝です。"]],
+"rel": [["法隆寺の観音",[["夢違観音","法隆寺","yumechigai"],["百済観音","法隆寺","kudara"]]],["ゆかりの仏",[["聖観音","観音","shokannon"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Guze Kannon, a slender golden standing bodhisattva with an enigmatic smile holding a jewel, half-unwrapped white cloth in an octagonal hall, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "宝珠、白い布"
+}

@@ -1,0 +1,23 @@
+{
+"no": "G00920",
+"id": "taketsunumi",
+"name": "賀茂建角身命（カモタケツヌミ）",
+"yomi": "かもたけつぬみのみこと",
+"kind": "神",
+"ch": "烏",
+"col": "#2a3a3a",
+"short": "下鴨神社の神。神武天皇を導いた八咫烏の化身とされる。",
+"keys": ["開運","勝運"],
+"tags": ["下鴨神社","八咫烏","導き"],
+"facts": [["分類","神（神道）"],["主な神社","賀茂御祖神社（下鴨神社、京都）"],["娘","玉依日売"],["孫","賀茂別雷命"],["伝承","八咫烏の姿で神武天皇を導いたとされる"]],
+"gtitle": "ご利益",
+"hook": "<strong>八咫烏</strong>に姿を変えて神武天皇を導いたといわれる、導きの神です。",
+"cards": [["導","導き","進む道を示す","#2f6fd6"],["勝","勝運","勝利への案内","#d23a1c"],["始","はじまり","京都を開いた","#c99a00"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "京都の下鴨神社にまつられる神で、娘の玉依日売とともに賀茂氏の祖神とされます。神武天皇が熊野から大和へ進むとき、八咫烏に姿を変えて道案内をしたと伝えられ、その後、京都の賀茂の地に移り住んだといわれます。",
+"secs": [["糺の森","下鴨神社をかこむ「糺の森」は、古代の山城の森の姿を今に伝える原生林です。"],["サッカーの守り","日本サッカー協会のシンボルの八咫烏にちなんで、サッカーの守り神としてもお参りする人がいます。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["八咫烏","化身","yatagarasu"],["神武天皇","導いた","jimmu"],["賀茂別雷命","孫","wakeikazuchi"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Kamo-Taketsunumi, an elder god transforming into a great three-legged crow leading the way through misty forests, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "八咫烏"
+}

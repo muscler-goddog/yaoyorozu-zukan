@@ -2,7 +2,7 @@
 
 ChatGPT・Claude Code共通。迷ったらこのファイル（GitHub main ブランチ上の最新版）を優先する。
 
-版番号：1.6  
+版番号：1.7  
 改訂日：2026-12-08
 
 版番号・改訂日・変更履歴を更新ごとに記録し、旧版を保持する（旧版は GitHub の変更履歴で管理する）。
@@ -28,8 +28,9 @@ ChatGPT・Claude Code共通。迷ったらこのファイル（GitHub main ブ�
 ## 3. データ追加の手順
 1. 候補を「名前・カテゴリ・別名・出典」で一覧にする（ChatGPTでも可）。
 2. Claude が名前・別名・読みの重複チェックを行う。
-3. Claude が id（半角英小文字）と図鑑番号を採番して登録。
+3. Claude が id（半角英小文字）と図鑑番号を採番して登録。登録は1件1ファイル（`src/data/entries/<id>.json`、図鑑番号は `no` に書く）。
 4. 検証（構文、全件読み込み、関連リンク切れ、サブカテゴリ漏れ、重複）を通してから公開。
+5. データ登録と WEB 公開は別工程とする。公開先の容量を理由に登録を止めない。
 
 ## 4. 画像
 
@@ -139,7 +140,7 @@ ChatGPT・Claude Code共通。迷ったらこのファイル（GitHub main ブ�
 
 ## 5. 公開
 - 公開URL：https://claude.ai/artifact/YEakCqBBbzkjAtEMzw9rGq（同じ Artifact を更新し続ける。新しい Artifact を作らない）
-- 公開は Claude が build → 検証 → 同じ Artifact に上書き公開。
+- 公開は Claude が build → 検証 → 同じ Artifact に上書き公開。build が書き出す `dist/` の全ファイルを、同じ相対パスのまま公開する（HTML・CSS・JS・データ・画像は別ファイル）。2回目以降は変更のあったファイルだけを送ればよい。
 
 ## 6. GitHub運用・作業分担
 
@@ -190,8 +191,10 @@ ChatGPT・Claude Code共通。迷ったらこのファイル（GitHub main ブ�
 - 参考画像、画像原本、生成IDなどの制作資産は、正本データとは区別して管理する。具体的な保管方法は別途決定する。
 
 ### 6.7 ソースの構成と編集
-- サイトのソースは分割して管理する。入口は `src/amaterasu.html`（HTMLの骨組みと `/*@include …*/` による読み込み順）とし、CSS は `src/css/`、JavaScript は `src/js/`、データは `src/data/` に置く。構成の一覧は README「ソースの構成」による。
-- ビルド（`scripts/build.py`）とローカルプレビューは `scripts/assemble.py` で1ファイルに組み立てる。公開版（`dist/index.html`）は従来どおり1ファイルとする。
+- サイトのソースは HTML・CSS・JavaScript・データ（JSON）・画像に分けて管理する。入口は `src/amaterasu.html`（HTMLの骨組みと `/*@include …*/` による読み込み順）とし、CSS は `src/css/`、JavaScript は `src/js/`、データは `src/data/`、画像は `img/` に置く。構成の一覧は README「ソースの構成」による。
+- 図鑑データは1件1ファイル（`src/data/entries/<id>.json`）とし、複数の項目で共有する一覧・注記・辞書は `src/data/shared.json` に置く。
+- ビルド（`scripts/build.py`）とローカルプレビュー（`preview.bat`）は `scripts/site_build.py` で公開用ファイル一式を作る。公開版は `dist/` に書き出し、Git では管理しない。
+- サイトは起動時に一覧用のデータ（`data/index.json`）だけを読み、詳細ページを開いたときにその項目の詳細データ（`data/d/*.json`）を読む。画像は表示するときに個別に読む。
 - 編集・push は変更が必要なファイルだけで行う。ソース全体を1ファイルにまとめ直したものをコミットしない。
 - `src/data/`（図鑑データ・図鑑番号など）はマスターデータとして扱い、更新は Claude Code が担当する（第6.2節）。ChatGPT は変更案を提示する。
 - 画像を Base64 でソースに直接書かない。デザイン用の画像は `img/embedded/` に置き、`@embed(img/embedded/ファイル名)` で参照する。
@@ -209,3 +212,4 @@ ChatGPT・Claude Code共通。迷ったらこのファイル（GitHub main ブ�
 | 1.4 | 2026-12-06 | ChatGPTによるWEBデザイン改修（HTML・CSS・JavaScript・素材）を許可。ChatGPT専用改修ブランチ（`chatgpt/<作業内容>`）での承認済み変更のコミット・push、プルリクエスト作成を許可。mainへの直接更新を禁止（1.3の.md直接更新も改修ブランチ経由に変更）。既存id・図鑑番号・マスターデータの変更禁止、作業前の最新版・コミットID確認を明記。Claude Codeの差分確認・競合確認・最終ビルド・動作検証・main統合の担当を追加。WEB公開は別工程。第6.3節新設、旧6.3〜6.5を6.4〜6.6に繰り下げ。 |
 | 1.5 | 2026-12-06 | ChatGPTの作業ブランチを `chatgpt` の1本に固定し、無断のブランチ作成を禁止。ChatGPTによる承認済みrules.md改定、検証・承認済みPRのmainへのマージ（merge commit方式）、マージ後の `chatgpt` のmain同期（fast-forward）を許可。Ver.1.4のMarkdown更新権限は維持。mainへの直接コミット・pushの禁止、マスターデータ更新はClaude Code担当を維持。既存 `chatgpt/<作業内容>` ブランチの統合・削除は別工程と明記。第6.3節を改題。 |
 | 1.6 | 2026-12-08 | ソースの分割に合わせ、第1章3の正本の表記を「src/ 一式（入口 src/amaterasu.html）」に変更。第6.7節「ソースの構成と編集」を新設（分割構成、組み立てと単一ファイルの公開版、変更ファイルだけの編集・push、src/data/ はClaude Code担当、画像のBase64直書き禁止と img/embedded/ の利用、読み込み順の維持、構成変更時の承認と資料更新）。 |
+| 1.7 | 2026-12-08 | 公開方式の分割に合わせ、第3章に1件1ファイルの登録とデータ登録・WEB公開の分離を追加。第5章に `dist/` 全ファイルの同一相対パスでの公開を追加。第6.7節を改定（データを JSON〈`src/data/entries/<id>.json`・`src/data/shared.json`〉に分離、公開版を1ファイルから `dist/` の複数ファイルに変更し Git 管理外に、詳細データ・画像の個別読み込み）。 |

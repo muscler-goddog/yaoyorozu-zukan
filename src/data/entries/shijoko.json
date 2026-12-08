@@ -1,0 +1,23 @@
+{
+"no": "B00160",
+"id": "shijoko",
+"name": "熾盛光如来",
+"yomi": "しじょうこうにょらい",
+"kind": "仏",
+"ch": "熾",
+"col": "#e06a1a",
+"short": "全身の毛穴から光を放つ仏頂尊。星の災いや天変地異をしずめる。",
+"keys": ["厄除け","未来"],
+"tags": ["星の災い","天台宗","仏頂尊"],
+"facts": [["分類","仏（如来・仏頂尊）"],["別名","熾盛光仏頂"],["特徴","全身の毛穴から燃えさかる光を放つ"],["修法","熾盛光法（天台宗の大切な秘法）"],["まわりに描かれるもの","九曜、十二宮、二十八宿などの星の神"]],
+"gtitle": "ご利益",
+"hook": "全身から<strong>燃えるような光</strong>を放って、星の災いをしずめる仏です。",
+"cards": [["守","厄除け","天変地異をしずめる","#3a3a3a"],["星","星回り","星の災いを除く","#e06a1a"],["光","光の力","燃えさかる光","#c99a00"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "仏の頭頂の力を表す仏頂尊の一つで、全身の毛穴から燃えさかる光を放つことから、この名があります。日食や彗星など、星の異変がもたらす災いをしずめる仏とされ、天台宗では国家の安泰を祈る大切な修法「熾盛光法」の本尊とされてきました。",
+"secs": [["星曼荼羅","熾盛光如来のまわりに、九曜や十二宮、二十八宿などの星の神々を描いた「熾盛光曼荼羅」がつくられました。"],["天台の秘法","熾盛光法は、天台宗の四箇大法の一つとして重んじられています。"]],
+"rel": [["星のつながり",[["九曜","まわりの星の神","kuyo"],["二十八宿","星宿","nijuhasshuku"],["一字金輪仏頂","仏頂尊","ichijikinrin"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Shijoko Nyorai, a radiant Buddha emitting blazing light from every pore seated on a lotus, encircled by star deities, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "全身から放つ光"
+}

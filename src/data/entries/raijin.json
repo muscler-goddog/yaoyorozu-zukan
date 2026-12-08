@@ -1,0 +1,21 @@
+{
+"no": "B15160",
+"id": "raijin",
+"name": "雷神",
+"yomi": "らいじん",
+"kind": "仏",
+"ch": "雷",
+"col": "#e0b020",
+"short": "太鼓を打ち鳴らして雷を落とす、雷の神さま。",
+"keys": ["開運","厄除け"],
+"tags": ["天部","雷の神","連鼓","三十三間堂"],
+"facts": [["分類","仏（天部）"],["姿","輪のようにつないだ太鼓（連鼓）を背負い、ばちで打つ"],["役割","千手観音の従者、二十八部衆とともに仏法を守る"],["有名な作品","俵屋宗達「風神雷神図屏風」（国宝）、三十三間堂の雷神像（国宝）"]],
+"hook": "背中の<strong>太鼓をドンドコ鳴らして</strong>雷を落とす、パワフルな雷の神さまです。",
+"cards": [["雨","恵みの雨","田畑をうるおす","#2f6fd6"],["厄","雷除け","落雷から守る","#e0b020"],["穂","五穀豊穣","実りをもたらす","#3f9b3a"]],
+"gnote": "雷は稲を実らせる「稲妻」ともいわれ、豊作をもたらすとも考えられてきました。",
+"lead": "雷をつかさどる神さまで、輪のようにつないだ太鼓を背負い、ばちで打ち鳴らして雷を起こします。風神とペアで、千手観音の従者として仏法を守ります。",
+"secs": [["風神雷神図屏風","俵屋宗達の「風神雷神図屏風」では、右に風神、左に雷神が描かれています。宗達は、平安時代の天神さま（菅原道真）の絵巻に描かれた雷神の姿を参考にしたといわれます。"],["稲妻","雷が多い年は豊作になるといわれ、雷の光は「稲の妻（つま）」＝稲を実らせるものと考えられて「稲妻」と呼ばれました。"]],
+"rel": [["ペア",[["風神","風の神","fujin"]]],["仕える仏",[["千手観音","三十三間堂の本尊","senju"]]]],
+"src": "三十三間堂の情報、文化遺産オンライン。",
+"prompt": "Classical Japanese Buddhist painting, mineral pigments and gold, Raijin, Japanese thunder god with pale skin and fierce joyful face, flying on dark storm clouds, beating a ring of small drums with drumsticks, lightning bolts crackling, inspired by Rinpa folding screens on gold leaf, white, gold and storm-gray palette, no text, no modern elements, no anime style. --ar 3:4"
+}

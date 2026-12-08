@@ -1,0 +1,23 @@
+{
+"no": "G20200",
+"id": "ganga",
+"name": "ガンガー",
+"yomi": "Ganga",
+"kind": "神",
+"ch": "河",
+"col": "#3aa0b0",
+"short": "ガンジス川そのものである女神。その水はすべての罪を清めるとされる。",
+"keys": ["健康","厄除け"],
+"tags": ["ガンジス川","沐浴","シヴァ"],
+"facts": [["分類","神（ヒンドゥー教）"],["正体","ガンジス川の女神"],["乗りもの","マカラ（ワニのような海獣）"],["神話","天から降りるとき、シヴァが髪で受け止めた"],["聖地","ヴァーラーナシー、ハリドワールなど"]],
+"gtitle": "ご利益",
+"hook": "天から降りてきた<strong>聖なる川</strong>の女神です。",
+"cards": [["浄","清め","罪を洗い流す","#3aa0b0"],["癒","癒やし","聖なる水","#3f9b8a"],["導","導き","魂を天へ","#2f6fd6"]],
+"gnote": {"$ref":"HNOTE"},
+"lead": "インドで最も聖なる川・ガンジス川そのものとされる女神です。もとは天を流れていましたが、地上に降りるとき、その勢いで大地がこわれないよう、シヴァが自分の髪の毛で受け止め、ゆっくりと流したといわれます。ガンジス川で沐浴すると罪が清められると信じられ、今も多くの人々が身を清めに訪れます。",
+"secs": [["ヴァーラーナシー","ガンジス川のほとりの聖地ヴァーラーナシーでは、毎晩、川に向かって火をかかげる祈りの儀式「ガンガー・アールティ」が行われます。"]],
+"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["ゆかりの神",[["シヴァ","髪で受け止めた","shiva"],["ヴァルナ","水の神","varuna"],["弁財天","川の女神から生まれた","benzaiten"]]]],
+"src": "ヴェーダ、叙事詩、プラーナ文献。",
+"prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Ganga, a serene river goddess descending from the heavens onto Shiva's flowing hair, riding a makara, sacred river at dawn with lamps, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "水がめ、マカラ"
+}

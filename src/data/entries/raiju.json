@@ -1,0 +1,23 @@
+{
+"no": "Y00240",
+"id": "raiju",
+"name": "雷獣",
+"yomi": "らいじゅう",
+"kind": "妖怪",
+"ch": "雷",
+"col": "#4a6aa8",
+"short": "雷とともに空から落ちてくる、イタチやネコのような獣の妖怪。",
+"keys": [],
+"tags": ["妖怪","雷","空から落ちる"],
+"facts": [["分類","妖怪"],["姿","イタチ、タヌキ、ネコに似た獣、鋭い爪"],["ふるまい","雷雨のときに雷とともに落ちてくる"],["記録","江戸時代の随筆や瓦版に多数"]],
+"gtitle": "伝わる力",
+"hook": "<strong>雷といっしょに落ちてくる</strong>ふしぎな獣。木に爪あとを残すといわれます。",
+"cards": [["雷","雷の力","空を駆ける獣","#4a6aa8"],["驚","ふしぎ","江戸の目撃談","#e0a020"],["守","雷よけ","とうもろこしを吊るす風習も","#3f9b3a"]],
+"gnote": {"$ref":"YNOTE"},
+"lead": "雷が落ちるとき、いっしょに空から落ちてくるとされた獣の妖怪です。イタチやネコに似た姿で、鋭い爪をもち、雷が落ちた木の爪あとは雷獣のしわざだといわれました。江戸時代には「雷獣を捕まえた」という話や絵がたくさん残されています。",
+"secs": [["正体は？","ハクビシンやテン、ムササビなどの動物が、雷のときに木から落ちてきたのを見間違えたのではないかという説があります。"]],
+"rel": [["妖怪",{"$ref":"RYO"}],["雷のつながり",[["雷神","日本の雷神","raijin"],["タケミカヅチ","雷の武神","takemikazuchi"]]]],
+"src": "各地の民間伝承、妖怪画。",
+"prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a fierce weasel-like thunder beast with sharp claws leaping down from storm clouds with a bolt of lightning onto a village rooftop, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
+"energy": [["勇気"],["怒り"]]
+}

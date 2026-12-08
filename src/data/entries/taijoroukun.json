@@ -1,0 +1,22 @@
+{
+"no": "G30030",
+"id": "taijoroukun",
+"name": "太上老君",
+"yomi": "たいじょうろうくん",
+"kind": "世界の神話",
+"ch": "老",
+"col": "#a8a8b8",
+"short": "老子が神格化された、道教の最高神の一人。不老不死の仙丹を練る。",
+"keys": ["健康","学業"],
+"tags": ["世界の神話","中国神話","道教","老子","仙丹"],
+"facts": [["分類","中国の神・仙人"],["正体","思想家・老子が神格化されたもの"],["位置づけ","道教の最高神「三清」の一人"],["持ち物","仙丹を練る八卦炉"]],
+"gtitle": "司るもの",
+"hook": "思想家・老子が<strong>神さま</strong>になった姿。不老不死の薬を作ります。",
+"cards": [["智","知恵","老子の教え","#a8a8b8"],["寿","長寿","仙丹の力","#3f9b8a"],["和","調和","自然に従う道","#2f6fd6"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "『道徳経（老子）』を書いたとされる古代の思想家・老子が神としてあがめられた姿で、道教の最高神「三清」の一人に数えられます。天界で八卦炉を使い、不老不死の薬「仙丹」を練っているといわれます。",
+"secs": [["孫悟空の目","『西遊記』では、天界で暴れた孫悟空が太上老君の八卦炉に49日間閉じこめられましたが、焼けるどころか煙で目が赤くなり、なんでも見通す「火眼金睛」を得たとされます。"]],
+"rel": [["中国の神々",{"$ref":"RCHN"}],["ゆかりの存在",[["孫悟空","八卦炉に入れた","songoku"],["伏羲","八卦の神","fukki"]]]],
+"src": "中国の古典（『西遊記』など）、道教の伝承。",
+"prompt": "Traditional Chinese gongbi painting style with fine lines and mineral colors, Taishang Laojun, a serene white-bearded sage riding a green ox among clouds, an alchemical eight-trigram furnace glowing nearby, original design not based on any manga, anime or game, no text. --ar 3:4"
+}

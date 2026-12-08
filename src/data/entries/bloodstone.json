@@ -1,0 +1,23 @@
+{
+"no": "S00330",
+"id": "bloodstone",
+"name": "ブラッドストーン",
+"yomi": "Bloodstone ／ 血石",
+"kind": "パワーストーン",
+"ch": "血",
+"col": "#2a5a3a",
+"short": "深い緑に赤い斑点が散る石。勇気と生命力の石とされる。",
+"keys": ["健康","勝運"],
+"tags": ["パワーストーン"],
+"facts": [["分類","パワーストーン"],["鉱物・成り立ち","カルセドニー（緑の玉髄に赤い斑点）"],["硬さ","モース硬度6.5〜7"]],
+"gtitle": "言われている意味",
+"hook": "深い緑に<strong>赤い斑点</strong>。勇気と生命力の石とされます。",
+"cards": [["命","生命力","血の石","#2a5a3a"],["勇","勇気","くじけない心","#d23a1c"],["守","お守り","古代の戦士の石","#c99a00"]],
+"gnote": {"$ref":"SNOTE"},
+"lead": "深い緑色のカルセドニーに、赤い斑点が散らばった石で、その赤い点が血のように見えることから「ブラッドストーン」と呼ばれます。古くから勇気や生命力のお守りとされ、海外では3月の誕生石としても知られています。",
+"secs": [["ヘリオトロープ","古くは「ヘリオトロープ（太陽を向く）」とも呼ばれ、水に入れると太陽を赤く見せると信じられていました。"]],
+"rel": [["パワーストーン",{"$ref":"RST"}],["3月の石",[["アクアマリン","3月の誕生石","aquamarine"]]]],
+"src": "鉱物学の資料、民間の言い伝え。",
+"prompt": "Elegant gemstone still life photography style, a polished dark green bloodstone with red speckles on a stone surface, soft studio light, dark velvet background, no text. --ar 3:4",
+"sym": "緑に赤い斑点"
+}

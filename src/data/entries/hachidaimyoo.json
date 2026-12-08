@@ -1,0 +1,23 @@
+{
+"no": "B10100",
+"id": "hachidaimyoo",
+"name": "八大明王",
+"yomi": "はちだいみょうおう",
+"kind": "仏",
+"ch": "八",
+"col": "#a83a2a",
+"short": "五大明王に三人を加えた、八人の明王。",
+"keys": ["厄除け","勝運"],
+"tags": ["明王","八方"],
+"facts": [["分類","仏（明王）"],["メンバーの例","降三世、大威徳、大笑、大輪、馬頭、無能勝、不動、歩擲（経典『大妙金剛経』による）"],["役割","八方位を守る"],["有名な寺","秋篠寺など"]],
+"gtitle": "ご利益",
+"hook": "八つの方角を守る、<strong>明王のオールスター</strong>です。",
+"cards": [["守","八方除け","八方位を守る","#3a3a3a"],["勝","勝運","煩悩に勝つ","#d23a1c"],["力","力強さ","怒りの守護","#c99a00"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "五大明王（不動・降三世・軍荼利・大威徳・金剛夜叉）を中心にした明王の考え方を広げ、八つの方角それぞれを守る八人の明王としたものです。経典によってメンバーは少しちがいますが、『大妙金剛経』では、八人の菩薩がそれぞれ怒りの姿の明王になったものと説かれています。",
+"secs": [["八大菩薩から","八大明王は、八大菩薩が人々を導くために姿を変えたもの（教令輪身）とされます。"],["無能勝明王","メンバーの無能勝明王は、お釈迦さまがさとりを開くときに悪魔をしりぞけた力を表すといわれます。"]],
+"rel": [["明王のなかま",[["不動明王","中心","fudo"],["降三世明王","メンバー","gozanze"],["大威徳明王","メンバー","daiitoku"],["馬頭観音","馬頭明王","batou"],["無能勝明王","メンバー","munosho"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, eight fierce wisdom kings standing in a circle facing the eight directions, flames and weapons, protective energy, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "八方の炎"
+}

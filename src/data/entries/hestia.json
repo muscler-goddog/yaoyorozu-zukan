@@ -1,0 +1,23 @@
+{
+"no": "G05100",
+"id": "hestia",
+"name": "ヘスティア",
+"yomi": "Hestia",
+"kind": "世界の神話",
+"ch": "炉",
+"col": "#e08a3a",
+"short": "かまどの火と家庭を守る女神。争いを好まない、もっともおだやかな神。",
+"keys": ["健康","心の安らぎ"],
+"tags": ["世界の神話","ギリシャ神話","かまど","家庭"],
+"facts": [["分類","ギリシャ神話の神"],["司るもの","かまどの火、家庭、平和"],["きょうだい","ゼウス、ヘラ、ポセイドン、ハデス、デメテル"],["ローマ神話","ウェスタ"]],
+"gtitle": "司るもの",
+"hook": "家のまんなかで燃える<strong>かまどの火</strong>の女神。家族の安らぎを守ります。",
+"cards": [["家","家内安全","家庭の中心","#e08a3a"],["安","心の安らぎ","おだやかな女神","#3f9b8a"],["和","平和","争いを好まない","#2f6fd6"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "ゼウスたちの長姉で、家のかまどの火と家庭を守る女神です。神々の争いには加わらず、いつもオリンポスの炉のそばにいたといわれます。家々では食事のたびに、まずヘスティアに最初のひと口を供えました。",
+"secs": [["ローマのウェスタ","ローマ神話ではウェスタと呼ばれ、神殿では聖なる火を絶やさず守る巫女たちが仕えていました。"]],
+"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの神",[["ゼウス","弟","zeus"],["カグツチ","日本の火の神","kagutsuchi"]]]],
+"src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
+"prompt": "Neoclassical oil painting style inspired by ancient Greek art, Hestia, a gentle veiled goddess tending a sacred hearth fire in a marble hall, warm golden glow, original design not based on any film or game character, no text. --ar 3:4",
+"sym": "かまどの火"
+}

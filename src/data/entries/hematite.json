@@ -1,0 +1,23 @@
+{
+"no": "S00430",
+"id": "hematite",
+"name": "ヘマタイト",
+"yomi": "Hematite ／ 赤鉄鉱",
+"kind": "パワーストーン",
+"ch": "鉄",
+"col": "#4a4a5a",
+"short": "金属のような銀黒色の、鉄の鉱物。勝負の石とされる。",
+"keys": ["勝運","健康"],
+"tags": ["パワーストーン"],
+"facts": [["分類","パワーストーン"],["鉱物・成り立ち","赤鉄鉱"],["硬さ","モース硬度5〜6.5"]],
+"gtitle": "言われている意味",
+"hook": "金属のように光る<strong>鉄の石</strong>。戦いと勝負の守りとされます。",
+"cards": [["勝","勝負運","戦いの石","#4a4a5a"],["地","地に足をつける","安定","#6a5a3a"],["活","活力","血の力","#d23a1c"]],
+"gnote": {"$ref":"SNOTE"},
+"lead": "鉄の酸化物でできた鉱物で、鉄の重要な原料です。表面は銀黒色に光りますが、すりつぶすと赤い粉になり、名前はギリシャ語の「血」に由来します。古代から赤い顔料として使われ、ラスコーの洞窟壁画の赤もヘマタイトなどの鉄の顔料だといわれます。",
+"secs": [["火星の赤","火星が赤いのは、地表の砂に酸化鉄がふくまれているからで、火星ではヘマタイトも見つかっています。"]],
+"rel": [["パワーストーン",{"$ref":"RST"}],["鉄と赤",[["火星","赤い惑星","mars"],["アレス","戦いの神","ares"]]]],
+"src": "鉱物学の資料、民間の言い伝え。",
+"prompt": "Elegant gemstone still life photography, soft studio light, dark velvet background, metallic silver-black polished hematite spheres reflecting light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "銀黒色の金属光沢"
+}

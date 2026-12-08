@@ -1,0 +1,23 @@
+{
+"no": "Y00080",
+"id": "zashiki",
+"name": "座敷童子",
+"yomi": "ざしきわらし",
+"kind": "妖怪",
+"ch": "童",
+"col": "#d6489a",
+"short": "家にすむ子どもの姿の妖怪。いる家は栄え、去ると家が傾くという。",
+"keys": ["開運","商売繁盛"],
+"tags": ["妖怪","家の守り","東北・岩手","遠野物語"],
+"facts": [["分類","妖怪（家の精霊）"],["姿","おかっぱ頭の子ども"],["すむ場所","古い家の座敷や蔵"],["伝わる地域","岩手県を中心とした東北地方"],["記録","柳田国男『遠野物語』"]],
+"gtitle": "伝わる力",
+"hook": "見えない<strong>小さな子ども</strong>が家にすみついていたら、それは幸運のしるし。福を呼ぶかわいい妖怪です。",
+"cards": [["福","家の繁栄","いる家は栄える","#d6489a"],["商","商売繁盛","旅館や商家で大切にされる","#c99a00"],["子","子どもの守り","子どもと遊ぶ","#3f9b8a"]],
+"gnote": {"$ref":"YNOTE"},
+"lead": "岩手県を中心とした東北地方に伝わる、家にすむ子どもの姿の妖怪です。座敷童子がいる家は栄え、いなくなると家が衰えるといわれ、福の神のように大切にされてきました。",
+"secs": [["遠野物語","民俗学者の柳田国男がまとめた『遠野物語』（1910年）には、座敷童子がいなくなった家が没落した話などが記録されています。"],["座敷童子に会える宿","岩手県には「座敷童子が出る」といわれる旅館があり、会えると幸運が訪れるとして、多くの人が泊まりに訪れています。"]],
+"rel": [["妖怪",{"$ref":"RYO"}]],
+"src": "柳田国男『遠野物語』、東北地方の民間伝承。",
+"prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a small child with a bob haircut in a red kimono peeking from behind a sliding paper door in an old farmhouse, a temari ball rolling on tatami, warm lantern light, aged washi paper texture, no text, no anime style. --ar 3:4",
+"energy": [["遊び心"],[]]
+}

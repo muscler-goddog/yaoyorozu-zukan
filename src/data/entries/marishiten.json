@@ -1,0 +1,23 @@
+{
+"no": "B15120",
+"id": "marishiten",
+"name": "摩利支天",
+"yomi": "まりしてん",
+"kind": "仏",
+"ch": "陽",
+"col": "#e07a1a",
+"short": "陽炎を神格化した、姿の見えない守護の女神。武士の守り本尊として人気。",
+"keys": ["勝運","厄除け","開運"],
+"tags": ["陽炎","武士の守護","イノシシ"],
+"facts": [["分類","仏（天部）"],["もとの神","マーリーチー（陽炎・光の女神）"],["乗りもの","イノシシ"],["主な寺","徳大寺（東京・上野）、建仁寺禅居庵（京都）"],["信仰した人","楠木正成、前田利家など戦国武将"]],
+"gtitle": "ご利益",
+"hook": "<strong>陽炎</strong>のように、だれにもつかまらず傷つけられない女神。勝負ごとの強い味方です。",
+"cards": [["勝","勝運・必勝","武士の守り本尊","#e07a1a"],["隠","災難よけ","姿を隠して身を守る","#5a6a8a"],["財","財運","開運の守り","#c99a00"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "陽炎（かげろう）を神格化した女神です。陽炎は目に見えても捕まえることができず、傷つけることもできないことから、敵に姿を見られず、災いから身を守ってくれる守護神として、戦国時代の武士たちにあつく信仰されました。イノシシに乗った姿で表されることが多い神さまです。",
+"secs": [["イノシシの神さま","イノシシに乗ることから、亥年の人の守り神や、イノシシ（猪）にちなんだお守りが授けられるお寺もあります。"]],
+"rel": [["勝負の守り",[["毘沙門天","戦いの守り","bishamon"],["八幡神","武運の神","hachiman"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting, gold leaf and mineral pigments, Marishiten, a shimmering goddess of heat haze with multiple arms holding a fan and weapons, riding a wild boar through a mirage of golden light, solemn and respectful, no text, no anime style. --ar 3:4",
+"sym": "陽炎、猪"
+}

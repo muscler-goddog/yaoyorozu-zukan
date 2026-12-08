@@ -1,0 +1,22 @@
+{
+"no": "G05250",
+"id": "hecate",
+"name": "ヘカテ",
+"yomi": "Hecate",
+"kind": "世界の神話",
+"ch": "炬",
+"col": "#6a4a8a",
+"short": "十字路と魔術と月の女神。たいまつを持ち、三つの顔をもつ。",
+"keys": ["厄除け","未来"],
+"tags": ["世界の神話","ギリシャ神話","魔術","十字路","月"],
+"facts": [["分類","ギリシャ神話の神"],["司るもの","魔術、十字路、夜、月、霊"],["姿","たいまつを持つ女神、三つの顔や体をもつ姿"],["お供","黒い犬"]],
+"gtitle": "司るもの",
+"hook": "<strong>たいまつ</strong>を手に十字路に立つ、魔術と夜の女神です。",
+"cards": [["導","道しるべ","十字路の守り","#6a4a8a"],["魔","魔術・神秘","夜の知恵","#8e3fa8"],["守","魔除け","悪霊をはらう","#3a3a3a"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "ティタン族の血をひく女神で、魔術や夜、十字路、月をつかさどります。三つの道が交わる場所に立ち、三つの顔で三方向を見張る姿で表されることがあります。デメテルが娘ペルセポネを探したとき、たいまつを持っていっしょに探したともいわれます。",
+"secs": [["十字路の供え物","古代ギリシャでは、月末の夜に十字路にヘカテへの食べ物を供える習わしがありました。"]],
+"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの神",[["ペルセポネ","探すのを手伝った","persephone"],["デメテル","いっしょに探した","demeter"],["アルテミス","月の女神","artemis"]]]],
+"src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
+"prompt": "Neoclassical oil painting style inspired by ancient Greek art, Hecate, a mysterious triple goddess holding twin torches at a moonlit crossroads, black hounds at her side, original design not based on any film or game character, no text. --ar 3:4"
+}

@@ -1,0 +1,23 @@
+{
+"no": "Y00310",
+"id": "daidarabotchi",
+"name": "だいだらぼっち",
+"yomi": "だいだらぼっち",
+"kind": "妖怪",
+"ch": "巨",
+"col": "#5a7a4a",
+"short": "山や湖を作ったといわれる、とてつもなく大きな巨人。",
+"keys": ["開運"],
+"tags": ["妖怪","巨人","国づくり"],
+"facts": [["分類","妖怪"],["姿","山をまたぐほどの巨人"],["伝承","土を運んで山を作り、足あとが湖や池になった"],["ゆかりの地名","東京の代田（だいた）など"]],
+"gtitle": "伝わる力",
+"hook": "富士山も琵琶湖も作ったという、<strong>山より大きな巨人</strong>です。",
+"cards": [["大","スケール","国をつくる力","#5a7a4a"],["始","はじまり","大地の形の由来","#3f9b3a"],["笑","おおらかさ","のんびりした巨人","#e0a020"]],
+"gnote": {"$ref":"YNOTE"},
+"lead": "日本各地に伝わる巨人で、山を運んだり、湖を掘ったりして、土地の形を作ったといわれます。土を掘ったあとが琵琶湖になり、その土を積み上げたのが富士山になったという話や、足あとが池や沼になったという話が各地に残っています。",
+"secs": [["地名に残る巨人","東京・世田谷の「代田」は、だいだらぼっちの足あとに由来するという言い伝えがあります。"]],
+"rel": [["妖怪",{"$ref":"RYO"}],["大地のつながり",[["オオヤマツミ","山の神","oyamatsumi"]]]],
+"src": "各地の民間伝承、妖怪画。",
+"prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a gentle colossal giant carrying a mountain on his back across the land, tiny villages below, Mount Fuji and a lake, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
+"energy": [["勇気"],[]]
+}

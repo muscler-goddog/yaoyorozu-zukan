@@ -1,0 +1,22 @@
+{
+"no": "M00060",
+"id": "genbu",
+"name": "玄武",
+"yomi": "げんぶ",
+"kind": "神獣・霊獣",
+"ch": "玄",
+"col": "#3a4a5a",
+"short": "北を守る四神。冬と黒色を表す、亀と蛇が合わさった姿。",
+"keys": ["健康","厄除け"],
+"tags": ["神獣・霊獣","四神","東洋","北"],
+"facts": [["分類","四神（方角の守り神）"],["方角","北"],["季節・色","冬・黒（玄）"],["地形","山"],["姿","亀に蛇が巻きついた姿"]],
+"gtitle": "ご利益",
+"hook": "<strong>亀と蛇</strong>が合体した、北の守り神。長寿と、どっしりした守りの力を表します。",
+"cards": [["守","北の守り","方位除け","#3a4a5a"],["寿","長寿","亀は万年","#3f9b3a"],["固","安定","山のような守り","#8a6a3a"]],
+"gnote": {"$ref":"BNOTE"},
+"lead": "四神の一つで、北の方角を守ります。亀に蛇が巻きついた姿で描かれ、季節は冬、色は黒を表します。「玄」は黒を意味する漢字です。",
+"secs": [["亀と蛇","長生きの象徴である亀と、脱皮して生まれ変わる蛇が合わさった玄武は、長寿や生命力の象徴とされます。"]],
+"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["四神",[["青龍","東","seiryu"],["朱雀","南","suzaku"],["白虎","西","byakko"]]],["北を守る仏",[["毘沙門天","四天王・北","bishamon"]]]],
+"src": "中国の五行思想、キトラ古墳壁画。",
+"prompt": "traditional East Asian ink and mineral pigment painting style, the Black Tortoise of the North, a great tortoise entwined with a serpent on a snowy mountain at night, ancient tomb mural style, original design, not based on any film, comic or game character, no text. --ar 3:4"
+}

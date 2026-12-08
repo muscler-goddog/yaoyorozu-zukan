@@ -1,0 +1,23 @@
+{
+"no": "G00910",
+"id": "wakeikazuchi",
+"name": "賀茂別雷命（カモワケイカヅチ）",
+"yomi": "かもわけいかづちのみこと",
+"kind": "神",
+"ch": "雷",
+"col": "#4a6ac8",
+"short": "上賀茂神社の神。若々しい雷の神で、葵祭で知られる。",
+"keys": ["厄除け","開運"],
+"tags": ["上賀茂神社","葵祭","雷"],
+"facts": [["分類","神（神道）"],["母","玉依日売（賀茂の玉依姫）"],["主な神社","賀茂別雷神社（上賀茂神社、京都）"],["お祭り","葵祭（5月15日）"]],
+"gtitle": "ご利益",
+"hook": "屋根をつきぬけて<strong>天へのぼった</strong>、若々しい雷の神です。",
+"cards": [["守","厄除け","雷で災いをはらう","#3a3a3a"],["開","開運","新しい力","#c99a00"],["始","はじまり","京都最古級の神","#2f6fd6"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "『山城国風土記』によると、賀茂の玉依日売が川で遊んでいると、流れてきた丹塗りの矢を拾い、それを床に置くと身ごもって男の子が生まれました。成長した子は、祖父の賀茂建角身命が開いた宴で「お前の父にこの酒を飲ませよ」と言われると、杯を天に向けて屋根をつきぬけ、天へのぼったといわれます。その子が賀茂別雷命です。",
+"secs": [["葵祭","葵祭は京都三大祭りの一つで、平安時代の装束をまとった行列が、下鴨神社と上賀茂神社へ向かいます。"],["立砂","上賀茂神社の細殿の前には、神が降りた山をかたどった円すい形の「立砂」があり、盛り塩のもとになったともいわれます。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["家族",[["賀茂建角身命","祖父","taketsunumi"],["大山咋神","父とする伝承も","oyamakui"]]],["雷のなかま",[["雷神","雷の神","raijin"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Kamo-Wakeikazuchi, a radiant youthful thunder god ascending through a shrine roof into the sky holding a cup, aoi leaves, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "雷、丹塗矢、葵"
+}

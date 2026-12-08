@@ -1,0 +1,23 @@
+{
+"no": "G20190",
+"id": "kubera",
+"name": "クベーラ",
+"yomi": "Kubera",
+"kind": "神",
+"ch": "財",
+"col": "#c8a030",
+"short": "北を守る財宝の神。夜叉たちの王。毘沙門天のもと。",
+"keys": ["商売繁盛","開運"],
+"tags": ["財宝","北","毘沙門天"],
+"facts": [["分類","神（ヒンドゥー教）"],["司るもの","財宝、富"],["方角","北"],["治める者たち","夜叉（ヤクシャ）"],["都","ヒマラヤのアラカー"],["仏教では","毘沙門天（多聞天）"]],
+"gtitle": "ご利益",
+"hook": "地下の<strong>財宝</strong>を守る、北の富の神です。",
+"cards": [["財","金運","財宝の神","#c8a030"],["守","北の守り","方位の守護神","#2f6fd6"],["福","豊かさ","富をもたらす","#c99a00"]],
+"gnote": {"$ref":"HNOTE"},
+"lead": "大地に眠る財宝を守る富の神で、ヒマラヤのアラカーという都に住み、夜叉（ヤクシャ）たちを従えて北の方角を守るとされます。おなかがふっくらした姿で、財布や宝の入ったつぼを持って表されます。仏教に入って毘沙門天（多聞天）になりました。",
+"secs": [["ラクシュミーとともに","富の女神ラクシュミーとともに、商売繁盛を願う人々にまつられています。"]],
+"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["仏教での姿",[["毘沙門天","仏教に入った姿","bishamon"],["夜叉","従える者たち","yasha"]]],["富の神",[["ラクシュミー","富の女神","lakshmi"],["大黒天","福の神","daikoku"]]]],
+"src": "ヴェーダ、叙事詩、プラーナ文献。",
+"prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Kubera, a jolly plump god of wealth with a jeweled crown holding a money bag and a pot of treasure, mongoose spitting jewels, golden palace, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "財布、宝のつぼ"
+}

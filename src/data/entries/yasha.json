@@ -1,0 +1,23 @@
+{
+"no": "B15590",
+"id": "yasha",
+"name": "夜叉",
+"yomi": "やしゃ",
+"kind": "仏",
+"ch": "夜",
+"col": "#5a3a3a",
+"short": "もとは森や山の精霊。仏教では毘沙門天に仕える守り神になった。",
+"keys": ["厄除け","商売繁盛"],
+"tags": ["八部衆","鬼神","毘沙門天"],
+"facts": [["分類","仏（天部・八部衆）"],["もとの姿","ヤクシャ（森や財宝を守る精霊）"],["主人","毘沙門天（クベーラ）"],["性格","恐ろしい鬼神とも、守り神とも"],["ことわざ","外面似菩薩 内心如夜叉"]],
+"gtitle": "ご利益",
+"hook": "恐ろしい鬼神から<strong>仏教の守り神</strong>になった、二つの顔をもつ存在です。",
+"cards": [["守","守護","毘沙門天の部下","#5a3a3a"],["財","財宝","宝を守る精霊","#c99a00"],["戒","戒め","心の中の夜叉","#3a3a3a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "インドで森や山、財宝を守る精霊ヤクシャが仏教に入ったもので、八部衆の一人です。人を食べる恐ろしい鬼神とされることもありましたが、仏教では毘沙門天に仕えて北の方角と仏の教えを守る存在になりました。インドの古い寺院の門には、ヤクシャやその女性形ヤクシーの像がよく彫られています。",
+"secs": [["外面似菩薩 内心如夜叉","「げめんじぼさつ ないしんにょやしゃ」。見た目は菩薩のようにやさしいのに、心の中は夜叉のように恐ろしい、という意味のことわざです。"],["夜叉神","比叡山や高野山など、各地のお寺に「夜叉神」をまつる場所があります。"]],
+"rel": [["八部衆",[["八部衆","グループ","hachibushu"],["阿修羅","戦いの神","ashura"],["迦楼羅","金色の鳥","karura"],["緊那羅","歌の神","kinnara"],["乾闥婆","香りの音楽神","kendatsuba"],["夜叉","鬼神","yasha"],["八大龍王","龍","hachidairyuo"]]],["ゆかりの存在",[["毘沙門天","主人","bishamon"],["クベーラ","インドの夜叉の王","kubera"],["大元帥明王","もと鬼神","daigensui"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Yasha, a powerful forest spirit guardian with wild hair and fangs standing protectively at a temple gate holding a club, half fearsome half noble, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "こん棒、牙"
+}

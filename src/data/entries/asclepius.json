@@ -1,0 +1,22 @@
+{
+"no": "G05310",
+"id": "asclepius",
+"name": "アスクレピオス",
+"yomi": "Asclepius",
+"kind": "世界の神話",
+"ch": "医",
+"col": "#3a8a6a",
+"short": "蛇の巻きついた杖を持つ、医術の神。",
+"keys": ["健康"],
+"tags": ["世界の神話","ギリシャ神話"],
+"facts": [["分類","ギリシャ神話の神"],["父","アポロン"],["師","ケンタウロスのケイロン"],["シンボル","蛇の巻きついた杖"],["星座","へびつかい座とされる"]],
+"gtitle": "司るもの",
+"hook": "<strong>蛇の巻きついた杖</strong>は、今も医療のシンボル。医術の神です。",
+"cards": [["癒","病気平癒","名医の神","#3f9b3a"],["健","健康","心と体","#3f9b8a"],["学","学び","医学の祖","#2f6fd6"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "アポロンの息子で、賢いケンタウロスのケイロンに医術を学び、死んだ人まで生き返らせるほどの名医になりました。しかし死の秩序を乱すとしてゼウスの雷に打たれ、のちに星座（へびつかい座）になったといわれます。",
+"secs": [["娘たち","娘のヒュギエイア（衛生）とパナケイア（万能薬）も、健康と治療の女神とされました。英語のハイジーン（衛生）はヒュギエイアに由来します。"],["医療のシンボル","アスクレピオスの杖（一匹の蛇が巻きついた杖）は、世界保健機関（WHO）のマークなど、医療のシンボルとして使われています。"]],
+"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["アポロン","父","apollo"],["ケンタウロス","師ケイロン","centaur"],["薬師如来","医療の仏","yakushi"]]]],
+"src": "ヘシオドス『神統記』、ホメロス、ギリシャ神話の伝承。",
+"prompt": "Classical Greek red-figure and Neoclassical painting style, Asclepius, a kind bearded healer holding a staff with a single serpent coiled around it in a temple of healing, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

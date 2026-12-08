@@ -1,0 +1,23 @@
+{
+"no": "B05090",
+"id": "fugen",
+"name": "普賢菩薩",
+"yomi": "ふげんぼさつ",
+"kind": "仏",
+"ch": "普",
+"col": "#5f7f9a",
+"short": "白い象に乗る、実践と慈悲の菩薩。辰・巳年の守り本尊。",
+"keys": ["守り本尊","願いごと","健康"],
+"tags": ["菩薩","白い象","辰・巳年の守り本尊","法華経"],
+"facts": [["分類","仏（菩薩）"],["梵名","サマンタバドラ（あまねく賢い）"],["姿","6本の牙をもつ白い象に乗る"],["役割","教えを実際に行う「実践」と慈悲"],["守り本尊","辰年・巳年生まれ"],["脇侍","釈迦三尊（文殊菩薩と）"],["長寿の姿","普賢延命菩薩"]],
+"hook": "文殊さまが「知恵」なら、普賢さまは<strong>「行動」</strong>。白い象に乗って、正しいことを実際にやりとげる力をくれます。",
+"cards": [["行","実践の力","思ったことを行動に","#5f7f9a"],["寿","延命長寿","普賢延命菩薩の力","#3f9b3a"],["女","女性の守り","法華経で女性の救いを説く","#d6489a"],["守","辰・巳年の守り本尊","辰・巳年生まれを一生守る","#8e3fa8"]],
+"gnote": "平安時代の女性たちに、とくに篤く信仰された菩薩です。",
+"lead": "「あまねく賢い」という意味の名前をもつ菩薩で、6本の牙をもつ白い象に乗っています。文殊菩薩の智慧に対して、教えを実際に行う「実践」と慈悲を表します。辰年・巳年生まれの守り本尊です。",
+"shingon": [["普賢菩薩の真言","オン・サンマヤ・サトバン","「サンマヤ」は誓い、「サトバン」は菩薩の心を表すといわれます"]],
+"shnote": "",
+"secs": [["白い象","普賢菩薩が乗る白い象には、6本の牙があります。白い象はインドで聖なる動物とされ、6本の牙は六つの修行（六波羅蜜）を表すといわれます。"],["法華経と女性","『法華経』の最後には、普賢菩薩が法華経を信じる人を守ると誓う場面があります。法華経が女性の成仏を説くことから、平安時代には貴族の女性たちに広く信仰され、優美な姿の普賢菩薩像がたくさん描かれました。"],["干支の守り本尊",{"$ref":"MAMORI"}]],
+"rel": [["釈迦三尊",[["釈迦如来","中尊","shaka"],["文殊菩薩","獅子に乗る","monju"]]],["干支の守り本尊",{"$ref":"R8"}],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["関係するお経",[["法華経","「だれもが仏になれる」と説く","hokekyo"],["華厳経","宇宙全体が光の仏の姿だと説く","kegonkyo"]]]],
+"src": "『法華経』普賢菩薩勧発品、『華厳経』。",
+"prompt": "Heian-period Japanese Buddhist painting, delicate cut-gold patterns and soft pastel colors, elegant and serene.\nFugen Bosatsu (Samantabhadra), graceful bodhisattva seated on a lotus atop a white elephant with six tusks, hands joined in prayer, flowing scarves, jeweled crown.\nBackground: pale blue-gray sky with drifting flower petals and soft halo.\nPale blue, white, rose and gold palette, no text, no modern elements, no anime style.\n--ar 3:4"
+}

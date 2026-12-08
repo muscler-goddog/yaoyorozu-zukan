@@ -1,0 +1,22 @@
+{
+"no": "B05890",
+"id": "yoryu",
+"name": "楊柳観音",
+"yomi": "ようりゅうかんのん",
+"kind": "仏",
+"ch": "柳",
+"col": "#6aa06a",
+"short": "柳の枝を持ち、病をいやす観音。三十三観音の筆頭。",
+"keys": ["健康","心の安らぎ"],
+"tags": ["三十三観音","柳","薬王観音"],
+"facts": [["分類","仏（菩薩）"],["持ち物","柳の枝、水の入った瓶"],["別名","薬王観音"],["ご利益","病気平癒"],["三十三観音","一番目"]],
+"gtitle": "ご利益",
+"hook": "<strong>柳の枝</strong>をそっと持つ、やさしい病気平癒の観音さまです。",
+"cards": [["癒","病気平癒","柳の薬効","#6aa06a"],["柔","しなやかさ","柳のように","#3f9b3a"],["安","安らぎ","おだやかな姿","#3f9b8a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "三十三観音の一番目とされる観音で、右手に柳の枝を持ち、水瓶をそばに置いた姿で表されます。柳の枝が風にしなやかになびくように、人々の願いにやさしく応えるといわれます。病をいやす力をもつとされ、「薬王観音」とも呼ばれます。",
+"secs": [["柳と薬","柳の樹皮には痛みをやわらげる成分がふくまれ、古くから薬として使われてきました。解熱鎮痛剤アスピリンも、柳の成分がもとになっています。"],["三十三間堂","京都の三十三間堂（蓮華王院）では、柳の枝で聖水をそそぐ「楊枝のお加持」が行われます。"]],
+"rel": [["三十三観音",[["三十三観音","グループ","sanjusankannon"],["水月観音","なかま","suigetsu"],["魚籃観音","なかま","gyoran"]]],["ゆかりの仏",[["薬王菩薩","薬の菩薩","yakuo"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Yoryu Kannon, a serene seated bodhisattva holding a willow branch beside a water vase on a rock by a stream, soft green willow leaves, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

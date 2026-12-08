@@ -1,0 +1,23 @@
+{
+"no": "B05080",
+"id": "monju",
+"name": "文殊菩薩",
+"yomi": "もんじゅぼさつ",
+"kind": "仏",
+"ch": "文",
+"col": "#3a62c4",
+"short": "「三人寄れば文殊の知恵」の、智慧の菩薩。卯年の守り本尊。",
+"keys": ["学業","守り本尊","願いごと"],
+"tags": ["菩薩","智慧の仏","卯年の守り本尊","受験の守り"],
+"facts": [["分類","仏（菩薩）"],["梵名","マンジュシュリー"],["姿","獅子に乗り、右手に剣、左手に経典"],["剣と経典","剣で迷いを断ち、経典で智慧を表す"],["守り本尊","卯年生まれ"],["脇侍","釈迦三尊（普賢菩薩と）"],["日本三文殊","安倍文殊院、智恩寺、大聖寺（亀岡文殊）"]],
+"hook": "ことわざ「三人寄れば文殊の知恵」でおなじみ、<strong>頭が良くなる仏さま</strong>の代表。受験生の強い味方です。",
+"cards": [["学","学業成就","勉強・受験","#3a62c4"],["智","智慧","正しく見きわめる力","#3f9b8a"],["合","合格祈願","試験・資格","#e86a10"],["守","卯年の守り本尊","卯年生まれを一生守る","#8e3fa8"]],
+"gnote": "合格祈願の絵馬が、日本三文殊のお寺にはたくさん奉納されています。",
+"lead": "智慧（ちえ）を象徴する菩薩で、ライオン（獅子）に乗り、迷いを断ち切る剣と、智慧を表す経典を持っています。卯年生まれの守り本尊で、受験の仏さまとしても人気です。",
+"shingon": [["文殊菩薩の真言","オン・アラハシャノウ","5つの音からなるので「五字真言」とも呼ばれます"]],
+"shnote": "",
+"secs": [["三人寄れば文殊の知恵","特別に頭の良い人でなくても、3人集まって相談すれば、文殊菩薩のような良い知恵が出る、ということわざです。それほど文殊菩薩は「智慧の代名詞」でした。"],["釈迦三尊","お釈迦さまの左右に、文殊菩薩（獅子）と普賢菩薩（白い象）が並ぶ「釈迦三尊」の形でもよく祀られます。文殊が智慧、普賢が実践を表します。"],["干支の守り本尊",{"$ref":"MAMORI"}]],
+"rel": [["釈迦三尊",[["釈迦如来","中尊","shaka"],["普賢菩薩","白い象に乗る","fugen"]]],["干支の守り本尊",{"$ref":"R8"}],["文殊の変化身",[["文殊の変化身","まとめ","monjuhenge"],["一字文殊菩薩","一字","ichijimonju"],["五字文殊菩薩","五字","gojimonju"],["六字文殊菩薩","六字","rokujimonju"],["八字文殊菩薩","八字","hachijimonju"],["善財童子","文殊にみちびかれた少年","zenzai"]]],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["関係するお経",[["維摩経","お坊さんではない大富豪の維摩","yuimakyo"],["華厳経","宇宙全体が光の仏の姿だと説く","kegonkyo"],["般若心経","「空」の教えを262字にまと","hannyashingyo"]]]],
+"src": "『華厳経』『維摩経』、安倍文殊院・智恩寺などの情報。",
+"prompt": "Classical Japanese Buddhist painting, gold line work and mineral pigments, wise and dignified.\nMonju Bosatsu (Manjushri), youthful bodhisattva seated on a lotus atop a powerful lion, holding an upright flaming sword in the right hand and a sutra scroll in the left, calm intelligent gaze, five topknots.\nBackground: deep blue sky with scrolls of wisdom and soft halo.\nBlue, gold and white palette, no text, no modern elements, no anime style.\n--ar 3:4"
+}

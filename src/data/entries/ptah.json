@@ -1,0 +1,22 @@
+{
+"no": "G15110",
+"id": "ptah",
+"name": "プタハ",
+"yomi": "Ptah",
+"kind": "世界の神話",
+"ch": "匠",
+"col": "#3a8a7a",
+"short": "ことばと心で世界をつくった、職人と創造の神。",
+"keys": ["商売繁盛","学業"],
+"tags": ["世界の神話","エジプト神話"],
+"facts": [["分類","エジプト神話の神"],["信仰の中心","メンフィス"],["司るもの","創造、職人、建築"],["姿","体にぴったりした衣、杖を持つ"]],
+"gtitle": "司るもの",
+"hook": "心で考え、<strong>ことばで世界をつくった</strong>、職人の守り神です。",
+"cards": [["技","ものづくり","職人の神","#c99a00"],["話","ことばの力","ことばで創造","#2f6fd6"],["学","学び","建築と技術","#3f9b8a"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "古代エジプトの都メンフィスで信仰された創造神で、心で考え、ことばで名前を呼ぶことによって世界をつくったといわれます。職人や建築家の守り神とされました。",
+"secs": [["聖牛アピス","メンフィスでは、聖なる牛アピスがプタハの魂の現れとして大切に飼われていました。"],["エジプトの名前","「エジプト」という名前は、メンフィスにあったプタハの神殿の呼び名から来たという説があります。"]],
+"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["ゆかりの神",[["セクメト","妻","sekhmet"]]]],
+"src": "古代エジプトの神話と信仰。",
+"prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, Ptah, a calm creator god in close-fitting robes holding a composite scepter in a temple of craftsmen, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

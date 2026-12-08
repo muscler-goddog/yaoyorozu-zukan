@@ -1,0 +1,23 @@
+{
+"no": "D10170",
+"id": "astaroth",
+"name": "アスタロト",
+"yomi": "Astaroth",
+"kind": "悪魔",
+"ch": "竜",
+"col": "#3a6a5a",
+"short": "竜に乗り、毒蛇を手にする地獄の大公爵。もとは女神アスタルテ。",
+"keys": [],
+"tags": ["ソロモン72柱","地獄の公爵","アスタルテ","ゴエティア"],
+"facts": [["分類","悪魔（ソロモン72柱の第29位）"],["地位","地獄の大公爵、40の軍団を率いる"],["姿","竜に乗り、右手に毒蛇を持つ天使の姿"],["もとの神","フェニキアの女神アスタルテ"],["伝承","過去と未来を知り、学問を授けるとされる"]],
+"gtitle": "象徴するもの",
+"hook": "竜にまたがり<strong>毒蛇を手にした</strong>、天使の姿の大公爵。過去と未来の秘密を知るといわれます。",
+"cards": [["知","知識","過去と未来を知る","#3a6a5a"],["学","学問","自由学芸を教えるとされる","#2f6fd6"],["堕","堕ちた神","女神から悪魔へ","#8e3fa8"]],
+"gnote": {"$ref":"DNOTE"},
+"lead": "ゴエティアの第29位で、40の軍団を率いる地獄の大公爵です。竜に乗り、右手に毒蛇を持った天使の姿で現れ、過去と未来の出来事を語り、学問を教えるとされます。",
+"secs": [["女神から悪魔へ","アスタロトの名前は、古代フェニキアで信仰された愛と豊穣の女神アスタルテ（旧約聖書ではアシュトレト）に由来すると考えられています。異教の女神が、キリスト教の悪魔学の中で男性の悪魔へと姿を変えました。"]],
+"rel": [["同じソロモン72柱",[["バエル","第1位の王","bael"],["アスモデウス","第32位の王アスモダイ","asmodeus"]]]],
+"src": "『レメゲトン』、悪魔学の文献。",
+"prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, Astaroth as a pale angelic demon duke riding a dark dragon through a stormy sky, holding a viper in his right hand, tattered wings, serene unsettling expression, jade, black and silver palette, not gory, no text, no modern elements, no anime style. --ar 3:4",
+"energy": [["知恵"],["おごり"]]
+}

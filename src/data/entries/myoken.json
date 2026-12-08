@@ -1,0 +1,23 @@
+{
+"no": "B05620",
+"id": "myoken",
+"name": "妙見菩薩",
+"yomi": "みょうけんぼさつ",
+"kind": "仏",
+"ch": "妙",
+"col": "#5a6ac8",
+"short": "北極星と北斗七星を神格化した菩薩。目の病や運勢を守る。",
+"keys": ["健康","未来"],
+"tags": ["北極星","北斗七星","千葉氏"],
+"facts": [["分類","仏（菩薩・天部）"],["もとになったもの","北極星、北斗七星"],["分類補足","菩薩と呼ばれるが、天部として扱われることもある"],["ご利益","眼病平癒、開運、方位除け"],["主な寺社","能勢妙見山（大阪）、千葉神社（千葉）など"]],
+"gtitle": "ご利益",
+"hook": "夜空の中心の<strong>北極星</strong>そのものの菩薩です。",
+"cards": [["見","眼病平癒","よく見える目","#5a6ac8"],["導","道しるべ","動かない星","#2f6fd6"],["未","運勢","星の巡り","#8e3fa8"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "北極星や北斗七星を神格化した、星の信仰から生まれたほとけです。「妙見」は、よく見通すという意味で、目の病を治す仏としても信仰されました。武士の千葉氏が守り神としてあつく信仰し、各地に妙見信仰が広まりました。明治の神仏分離で、多くの妙見社は天之御中主神をまつる神社になりました。",
+"secs": [["北辰","北極星は古くから「北辰（ほくしん）」と呼ばれ、天の中心として信仰されてきました。"]],
+"rel": [["星のつながり",[["北極星（ポラリス）","もとになった星","polaris"],["天之御中主神","神仏分離後の祭神","amenominakanushi"],["7","北斗七星","n7"],["九曜","星の神","kuyo"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Myoken Bosatsu, a dignified figure standing on a turtle-serpent under the Big Dipper and the pole star, holding a sword, night sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "北極星、北斗七星、剣"
+}

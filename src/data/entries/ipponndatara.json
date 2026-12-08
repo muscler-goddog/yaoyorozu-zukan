@@ -1,0 +1,23 @@
+{
+"no": "Y00490",
+"id": "ipponndatara",
+"name": "一本だたら",
+"yomi": "いっぽんだたら",
+"kind": "妖怪",
+"ch": "踏",
+"col": "#6a5a4a",
+"short": "一つ目で一本足の、山にすむ妖怪。",
+"keys": [],
+"tags": ["妖怪","一つ目一本足","山","鍛冶"],
+"facts": [["分類","妖怪"],["伝わる地域","熊野（和歌山・奈良）の山中など"],["姿","一つ目、一本足"],["現れる日","「果ての二十日」（12月20日）"],["関係が考えられるもの","鍛冶の神・天目一箇神"]],
+"gtitle": "伝わる力",
+"hook": "雪の上に<strong>一本足の足あと</strong>を残していく、山の妖怪です。",
+"cards": [["山","山の用心","12月20日は山に入らない","#6a5a4a"],["技","鍛冶","鍛冶の神とのつながり","#c99a00"],["驚","ふしぎ","一本足の足あと","#8e3fa8"]],
+"gnote": {"$ref":"YNOTE"},
+"lead": "熊野などの山中に伝わる、一つ目で一本足の妖怪です。12月20日の「果ての二十日」には山に現れるため、その日は山に入ってはいけないといわれました。雪の上に、直径30センチほどの一本足の足あとを残すともいわれます。",
+"secs": [["鍛冶との関係","「たたら」は製鉄のふいごのことで、片目と片足が不自由になりやすかった鍛冶職人や、一つ目の鍛冶の神・天目一箇神との関係が指摘されています。"]],
+"rel": [["妖怪",{"$ref":"RYO"}],["一つ目のなかま",[["一つ目小僧","一つ目","hitotsume"]]]],
+"src": "各地の民間伝承、妖怪画。",
+"prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, aged washi paper texture, a one-eyed one-legged mountain yokai hopping across snowy Kumano forest leaving single footprints, misty dawn, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"energy": [["勇気"],["孤独"]]
+}

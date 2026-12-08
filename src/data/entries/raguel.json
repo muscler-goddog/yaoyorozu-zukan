@@ -1,0 +1,23 @@
+{
+"no": "A00160",
+"id": "raguel",
+"name": "ラグエル",
+"yomi": "Raguel ／ 大天使ラグエル",
+"kind": "天使",
+"ch": "友",
+"col": "#5a8fd0",
+"short": "「神の友」。天使たちのふるまいを見守る、公正の天使。",
+"keys": ["厄除け","心の安らぎ"],
+"tags": ["大天使","エノク書","公正","調和"],
+"facts": [["分類","天使（大天使）"],["名前の意味","神の友"],["登場","エノク書"],["役割","光の世界（天体）に裁きを行う、天使たちを見守る"],["位置づけ","エチオピア正教会の七大天使の一人"]],
+"gtitle": "守護・ご加護",
+"hook": "名前は「神の友」。仲間どうしの<strong>もめごとを公平におさめる</strong>、調和と公正の天使です。",
+"cards": [["和","調和","人間関係を整える","#5a8fd0"],["正","公正","正しい裁き","#c99a00"],["友","友情","良い仲間","#3f9b6a"]],
+"gnote": "スピリチュアルの世界では、人間関係の調和を助ける天使として語られることがあります。",
+"lead": "名前は「神の友」という意味です。エノク書では、光の世界（天体）に対して裁きを行う天使とされ、天使たちのふるまいを見守る役目をもつとも考えられています。",
+"secs": [["エノク書のラグエル","エノク書20章では、7人の聖なる天使の一人として「光の世界に復讐を行う」と書かれています。のちの伝承では、天使たちが正しく働いているかを見張る、天の監督役ともされました。"],["七大天使",{"$ref":"SEVEN"}]],
+"rel": [["大天使",{"$ref":"RANG"}]],
+"src": "エノク書。",
+"prompt": "Renaissance oil painting with luminous light, Archangel Raguel standing with a balanced pair of scales and a shepherd's staff, sky-blue and silver robes, calm just expression, wings outspread among stars, blue, silver and white palette, no text, no modern elements, no anime style. --ar 3:4",
+"sym": "天秤、光の杖"
+}

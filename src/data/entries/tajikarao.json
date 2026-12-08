@@ -1,0 +1,23 @@
+{
+"no": "G00220",
+"id": "tajikarao",
+"name": "天手力男神（タヂカラオ）",
+"yomi": "あめのたぢからおのかみ",
+"kind": "神",
+"ch": "力",
+"col": "#a8501a",
+"short": "天岩戸を力いっぱい開けた、日本神話いちばんの力持ち。",
+"keys": ["勝運","開運"],
+"tags": ["天岩戸","力持ち","スポーツの神"],
+"facts": [["分類","神（神道）"],["神話","古事記・日本書紀"],["活躍","天岩戸を開いて天照大御神を外へ連れ出した"],["主な神社","戸隠神社 奥社（長野）、佐那神社（三重）"]],
+"gtitle": "ご利益",
+"hook": "天岩戸を<strong>ぐいっと開けた</strong>怪力の神さま。スポーツや力仕事の守り神です。",
+"cards": [["力","スポーツ・必勝","力の神","#a8501a"],["開","開運","閉ざされた戸を開く","#c99a00"],["守","厄除け","闇をはらう","#3f9b8a"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "天照大御神が天岩戸にこもったとき、岩戸のそばに隠れて待ち、天照大御神が少し戸を開けたすきに、その手を取って外へ引き出した力持ちの神です。そのあと岩戸は投げ飛ばされ、長野県の戸隠山になったという言い伝えもあります。",
+"secs": [["戸隠の伝説","投げられた岩戸が落ちたのが長野の戸隠山だといわれ、戸隠神社の奥社にまつられています。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["天岩戸のつながり",[["天照大御神","岩戸から連れ出した","amaterasu"],["アメノウズメ","岩戸の前で踊った","amenouzume"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Ame-no-Tajikarao, a mighty muscular god in ancient Kofun-period clothes heaving open a massive rock cave door as brilliant sunlight bursts out, sacred and dignified, no text, no anime style. --ar 3:4",
+"sym": "大きな岩戸、怪力"
+}

@@ -1,0 +1,23 @@
+{
+"no": "G00630",
+"id": "ukemochi",
+"name": "保食神（ウケモチ）",
+"yomi": "うけもちのかみ",
+"kind": "神",
+"ch": "保",
+"col": "#b88a4a",
+"short": "ツクヨミに殺され、その体から牛馬や五穀が生まれた食物の神。",
+"keys": ["商売繁盛","健康"],
+"tags": ["五穀","食物起源","日本書紀"],
+"facts": [["分類","神（神道）"],["登場","日本書紀"],["神話","ツクヨミに殺され、体から牛馬・粟・蚕・稗・稲・麦・豆が生まれた"],["その後","天照とツクヨミが昼と夜に分かれて住むきっかけになった"]],
+"gtitle": "ご利益",
+"hook": "<strong>昼と夜</strong>が分かれるきっかけになった、食べ物の神です。",
+"cards": [["食","食の恵み","五穀と牛馬","#b88a4a"],["実","豊作","田畑の守り","#3f9b3a"],["商","商売繁盛","稲荷信仰とも","#c99a00"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "日本書紀に登場する食物の神です。天照大御神の使いでやってきたツクヨミに、陸を向いて口からご飯を、海を向いて魚を、山を向いて獣を出してもてなしましたが、ツクヨミは汚らわしいと怒って殺してしまいます。その体から牛馬や五穀、蚕が生まれました。天照はこれを聞いて怒り、ツクヨミと二度と会わないことにしたため、昼と夜が分かれたといわれます。",
+"secs": [["お稲荷さま","保食神は、宇迦之御魂神とともに稲荷神社の祭神とされることもあります。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["食べ物の神",[["大宜都比売","古事記の似た話","ogetsuhime"],["宇迦之御魂神","稲荷の神","ukanomitama"]]],["ゆかりの神",[["月読命","殺した神","tsukuyomi"],["天照大御神","怒って昼夜を分けた","amaterasu"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Ukemochi, a kind deity offering rice, fish and game from mountains and seas, divided sky of day and night above, harvest motif, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "五穀、牛馬"
+}

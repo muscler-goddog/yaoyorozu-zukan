@@ -1,0 +1,22 @@
+{
+"no": "M00290",
+"id": "bahamut",
+"name": "バハムート",
+"yomi": "Bahamut",
+"kind": "神獣・霊獣",
+"ch": "魚",
+"col": "#2a5a8a",
+"short": "アラビアの伝承で、世界を背中に支える巨大な魚。",
+"keys": ["開運","未来"],
+"tags": ["神獣・霊獣","西洋"],
+"facts": [["分類","霊獣・幻獣"],["伝わる地域","アラビアの伝承"],["姿","とてつもなく巨大な魚"],["役割","牡牛の下で、世界を支える"],["名前の由来","旧約聖書のベヘモットとされる"]],
+"gtitle": "ご利益",
+"hook": "世界をまるごと<strong>背中に乗せた</strong>、想像もできないほど大きな魚です。",
+"cards": [["大","スケール","世界を支える","#2a5a8a"],["支","支える力","土台になる","#3f9b8a"],["神","神秘","想像を超える存在","#8e3fa8"]],
+"gnote": {"$ref":"BNOTE"},
+"lead": "アラビアの伝承で、世界を支える仕組みの一番下にいるとされる巨大な魚です。天使が大地を支え、その天使がルビーの岩の上に立ち、その岩を牡牛が支え、その牡牛がバハムートの上に乗っている、と語られます。あまりに大きく、その姿を見た人間は気を失ってしまうといわれます。",
+"secs": [["ゲームでは竜","日本では、ゲームの影響で巨大な竜の名前としても有名ですが、もとの伝承では魚の姿です。"]],
+"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["ベヘモット","名前のもと","behemoth"],["ヨルムンガンド","世界を囲む大蛇","jormungandr"]]]],
+"src": "アラビアの伝承、ボルヘス『幻獣辞典』。",
+"prompt": "Medieval bestiary illumination style with gold leaf, Bahamut, an unimaginably colossal fish swimming in a cosmic sea, carrying a great bull and a ruby mountain and the world upon its back, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

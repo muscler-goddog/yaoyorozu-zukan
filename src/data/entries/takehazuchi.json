@@ -1,0 +1,23 @@
+{
+"no": "G00870",
+"id": "takehazuchi",
+"name": "建葉槌命（タケハヅチ）",
+"yomi": "たけはづちのみこと",
+"kind": "神",
+"ch": "倭",
+"col": "#8a6a8a",
+"short": "機織りの神。星の神アマツミカボシを従えたといわれる。",
+"keys": ["商売繁盛","勝運"],
+"tags": ["倭文","機織り","静神社"],
+"facts": [["分類","神（神道）"],["別名","倭文神（しとりのかみ）、天羽槌雄神"],["司るもの","機織り"],["活躍","日本書紀で天津甕星を従えた"],["主な神社","静神社（茨城）、倭文神社（各地）"]],
+"gtitle": "ご利益",
+"hook": "武神でも勝てなかった星の神を従えた、<strong>機織りの神</strong>です。",
+"cards": [["技","ものづくり","機織りの神","#8a6a8a"],["勝","勝運","星の神に勝つ","#d23a1c"],["和","知恵の力","力でない勝ち方","#3f9b8a"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "古代の織物「倭文（しず・しどり）」を織る神で、機織りの神として信仰されています。日本書紀では、建御雷神と経津主神でも従えられなかった星の神・天津甕星を、この神が従えたと書かれています。武力ではなく、別の力で勝ったところがおもしろい神です。",
+"secs": [["倭文","倭文は、日本古来の文様を織りこんだ布のことで、各地に倭文神社が残っています。"],["天岩戸でも","『古語拾遺』では、天羽槌雄神として、天岩戸の前で文様のある布を織ったとも書かれています。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["天津甕星","従えた星の神","amatsumika"],["天棚機姫命","織物の神","tanabatahime"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Takehazuchi, a calm weaver god at an ancient loom weaving patterned cloth while a star glows above, subdued, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "機織り、倭文"
+}

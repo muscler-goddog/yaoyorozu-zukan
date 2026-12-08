@@ -1,0 +1,23 @@
+{
+"no": "B20150",
+"id": "anaritsu",
+"name": "阿那律",
+"yomi": "あなりつ",
+"kind": "仏",
+"ch": "眼",
+"col": "#5a6aa8",
+"short": "眠らない修行で目を失い、心の目を得た弟子。天眼第一。",
+"keys": ["学業","心の安らぎ"],
+"tags": ["羅漢","十大弟子"],
+"facts": [["分類","仏（羅漢・弟子）"],["十大弟子","天眼第一"],["関係","お釈迦さまのいとこ"]],
+"gtitle": "ご利益",
+"hook": "目を失っても、<strong>心の目</strong>ですべてを見通した弟子です。",
+"cards": [["見","見通す力","天眼第一","#2f6fd6"],["忍","がんばる力","眠らない修行","#d23a1c"],["癒","目の守り","眼病平癒","#3f9b3a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "十大弟子の一人で、お釈迦さまのいとこです。説法中に居眠りをしてお釈迦さまにしかられたことを深く反省し、それから眠らずに修行を続けたため、ついに目が見えなくなってしまいました。しかしそのかわりに、ふつうの目では見えないものまで見通す「天眼」を得て、「天眼第一」と呼ばれるようになりました。",
+"secs": [["針の穴","目が見えなくなった阿那律が針に糸を通せず困っていると、お釈迦さま自らが糸を通してあげた、というやさしい話が残っています。"],["眼の守り","この話から、阿那律は目の病気の守りとしても信仰されています。"]],
+"rel": [["羅漢",{"$ref":"RRAKAN"}],["十大弟子",[["十大弟子","グループ","juudaideshi"],["舎利弗","智慧第一","sharihotsu"],["目連","神通第一","mokuren"],["摩訶迦葉","頭陀第一","kasho"],["阿難","多聞第一","anan"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Aniruddha, a blind monk with closed eyes radiating inner sight, threading a needle with the Buddha's help, gentle light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "天眼、針と糸"
+}

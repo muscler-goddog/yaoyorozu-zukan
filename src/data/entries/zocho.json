@@ -1,0 +1,23 @@
+{
+"no": "B15050",
+"id": "zocho",
+"name": "増長天",
+"yomi": "ぞうちょうてん",
+"kind": "仏",
+"ch": "増",
+"col": "#c23a2a",
+"short": "矛を持ち、南を守る四天王の一尊。",
+"keys": ["商売繁盛","開運","厄除け"],
+"tags": ["天部","四天王","南","恵みを増やす"],
+"facts": [["分類","仏（天部）"],["梵名","ヴィルーダカ（成長する者）"],["方角","南"],["持ち物","矛（ほこ）"],["役割","恵みを増やし、育てる"]],
+"hook": "<strong>南の守り</strong>担当。名前のとおり、ものごとを「増やし、長く（大きく）」育ててくれる天です。",
+"cards": [["増","繁栄・成長","恵みを増やす","#c23a2a"],["商","商売繁盛","商いを育てる","#e86a10"],["厄","厄除け","悪から守る","#2f6fd6"]],
+"gnote": "名前の意味から、成長や繁栄を願う人に信仰されています。",
+"lead": "仏教の世界の中心・須弥山の南を守る四天王の一尊です。名前は「成長する者」という意味で、五穀を豊かに実らせ、恵みを増やすとされます。",
+"shingon": [["増長天の真言","オン・ビロダキャ・ヤキシャ・ヂハタエイ・ソワカ","増長天（ヴィルーダカ）の真言です"]],
+"shnote": "",
+"secs": [["四天王",{"$ref":"SHITEN"}]],
+"rel": [["四天王",{"$ref":"R4"}],["四天王を従える",[["帝釈天","神々の王","taishaku"]]]],
+"src": "仏典、東大寺・興福寺などの情報。",
+"prompt": "Classical Japanese Buddhist painting, mineral pigments and gold, Zochoten (Virudhaka), Guardian King of the South in fierce Chinese armor, holding a halberd, glaring expression, standing on a small demon, crimson and gold palette, flaming halo ring, no text, no modern elements, no anime style. --ar 3:4"
+}

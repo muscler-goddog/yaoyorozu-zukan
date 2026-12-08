@@ -1,0 +1,23 @@
+{
+"no": "A00180",
+"id": "remiel",
+"name": "レミエル",
+"yomi": "Remiel ／ イェラフメエル",
+"kind": "天使",
+"ch": "憐",
+"col": "#c97a8a",
+"short": "「神の憐れみ」。よみがえる者たちを見守る、希望の天使。",
+"keys": ["未来","心の安らぎ"],
+"tags": ["大天使","エノク書","よみがえり","希望"],
+"facts": [["分類","天使（大天使）"],["名前の意味","神の憐れみ（神の雷とする説も）"],["登場","エノク書、バルク黙示録（ラミエル）"],["役割","よみがえる者たちを見守る"],["別名","正教会ではイェラフメエル（エレミエル）"]],
+"gtitle": "守護・ご加護",
+"hook": "「神の憐れみ」という名前の、<strong>新しい始まり</strong>を見守る希望の天使です。",
+"cards": [["希","希望","もう一度立ち上がる","#c97a8a"],["憐","憐れみ","やさしさに包まれる","#d6489a"],["来","未来","終わりのあとの新しい始まり","#5a8fd0"]],
+"gnote": "落ちこんだときに、もう一度立ち上がる力をくれる天使として語られることがあります。",
+"lead": "エノク書20章で「神がよみがえる者たちの上に置いた」とされる天使です。世の終わりに人々がよみがえるとき、その魂を見守る役目をもつと考えられ、希望や新しい始まりの天使として親しまれています。",
+"secs": [["よみがえりの見守り役","レミエルは、死者がよみがえる終わりの日に、その人々を導く天使とされます。正教会で崇敬されるイェラフメエル（エレミエル）と同じ天使だとする考え方もあります。"],["七大天使",{"$ref":"SEVEN"}]],
+"rel": [["大天使",{"$ref":"RANG"}]],
+"src": "エノク書、バルク黙示録。",
+"prompt": "Renaissance oil painting with luminous light, Archangel Remiel at dawn raising a hand in blessing over souls rising from soft mist, rose and pearl robes, wings tinged with sunrise colors, merciful expression, rose, pearl and pale gold palette, no text, no modern elements, no anime style. --ar 3:4",
+"sym": "天秤、幻視の光"
+}

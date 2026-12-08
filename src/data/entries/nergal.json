@@ -1,0 +1,22 @@
+{
+"no": "G25120",
+"id": "nergal",
+"name": "ネルガル",
+"yomi": "Nergal",
+"kind": "世界の神話",
+"ch": "疫",
+"col": "#a83a2a",
+"short": "疫病と戦いと冥界の神。",
+"keys": ["勝運","厄除け"],
+"tags": ["世界の神話","メソポタミア神話"],
+"facts": [["分類","メソポタミア神話の神"],["司るもの","疫病、戦い、冥界"],["妻","エレシュキガル"],["シンボル","獅子の頭の杖"]],
+"gtitle": "司るもの",
+"hook": "疫病と戦い、そして<strong>冥界の王</strong>となった、おそろしい神です。",
+"cards": [["勝","勝運","戦いの神","#d23a1c"],["守","疫病除け","病をしずめる","#3f9b8a"],["強","強さ","真昼の灼熱","#e06a1a"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "疫病や戦争、真昼の灼熱をつかさどるおそろしい神で、のちに冥界の女王エレシュキガルの夫となり、冥界をともに治めたとされます。獅子の頭のついた杖をシンボルとします。",
+"secs": [["冥界の王へ","神話では、ネルガルは冥界へ行ってエレシュキガルと結ばれ、冥界の王となったと語られます。"],["火星","メソポタミアの天文学では、赤い火星がネルガルの星とされました。"]],
+"rel": [["メソポタミア神話の神々",{"$ref":"RMESO"}],["家族",[["エレシュキガル","妻","ereshkigal"]]],["ゆかりの存在",[["火星","ネルガルの星","mars"],["牛頭天王","疫病の神","gozutenno"]]]],
+"src": "シュメール・アッカドの粘土板文書、『ギルガメシュ叙事詩』『イナンナの冥界下り』。",
+"prompt": "Ancient Mesopotamian relief carving style with lapis and gold, Nergal, a fierce war god with a lion-headed mace standing in scorching desert heat before an underworld gate, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

@@ -1,0 +1,22 @@
+{
+"no": "M00200",
+"id": "kraken",
+"name": "クラーケン",
+"yomi": "Kraken",
+"kind": "神獣・霊獣",
+"ch": "蛸",
+"col": "#2a5a7a",
+"short": "北の海にすむ、島ほども大きいといわれた巨大な海の怪物。",
+"keys": ["厄除け"],
+"tags": ["神獣・霊獣","西洋"],
+"facts": [["分類","幻獣"],["伝わる地域","ノルウェーなど北欧の船乗りの伝承"],["姿","巨大なタコやイカ"],["大きさ","島とまちがえるほど"],["正体の候補","ダイオウイカ"]],
+"gtitle": "ご利益",
+"hook": "船ごと海に引きずりこむ、<strong>島ほど大きな</strong>北の海の怪物です。",
+"cards": [["海","海の神秘","深海のふしぎ","#2a5a7a"],["戒","用心","海へのおそれ","#3a3a3a"],["大","スケール","とてつもない大きさ","#8e3fa8"]],
+"gnote": {"$ref":"BNOTE"},
+"lead": "ノルウェーなど北欧の船乗りたちに伝わる巨大な海の怪物です。あまりに大きいため、海面に浮かんでいると島とまちがえるほどで、巨大な腕で船を海の底に引きずりこむといわれました。",
+"secs": [["ダイオウイカ","実在するダイオウイカは長さ10メートルをこえることもあり、クラーケンの伝説のもとになったと考えられています。"]],
+"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["海の怪物",[["レヴィアタン","聖書の海の怪物","leviathan"],["海坊主","日本の海の妖怪","umibozu"]]]],
+"src": "中世の動物寓意譚、ギリシャ神話、北欧の伝承。",
+"prompt": "Medieval bestiary illumination style with gold leaf, the Kraken, a gigantic squid with enormous tentacles rising from a stormy northern sea wrapping around a sailing ship, dramatic waves, original design not based on any film or game, no text. --ar 3:4"
+}

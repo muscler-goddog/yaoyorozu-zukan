@@ -1,0 +1,22 @@
+{
+"no": "B06070",
+"id": "fugenenmei",
+"name": "普賢延命菩薩",
+"yomi": "ふげんえんめいぼさつ",
+"kind": "仏",
+"ch": "延",
+"col": "#e8e0d0",
+"short": "複数の白象に乗る、長生きと災い除けの菩薩。",
+"keys": ["健康","厄除け"],
+"tags": ["延命","白象","密教"],
+"facts": [["分類","仏（菩薩）"],["もとの菩薩","普賢菩薩"],["姿","腕が2本または20本、一身三頭や四頭の白象に乗る"],["ご利益","延命、息災"]],
+"gtitle": "ご利益",
+"hook": "白い象たちに乗って、<strong>長生き</strong>をかなえる普賢さまです。",
+"cards": [["寿","延命","長生き","#3f9b3a"],["守","息災","災いを除く","#3a3a3a"],["力","力強さ","象の力","#c8a060"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "普賢菩薩のうち、とくに命を延ばし、災いを除く力をあらわした密教の菩薩です。ふつうの普賢菩薩が一頭の白象に乗るのに対して、頭が三つある象や、四頭の白象などに乗った姿で表されます。平安時代、貴族たちが長寿や安産を願ってさかんに修法を行いました。",
+"secs": [["二十本の腕","二十本の腕にさまざまな持ち物を持つ姿で描かれることもあり、その力強さを表しています。"],["普賢菩薩","普賢菩薩は、実践と慈悲の菩薩として、法華経の信仰とも深く結びついています。"]],
+"rel": [["ゆかりの仏",[["普賢菩薩","もとの菩薩","fugen"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Fugen Enmei Bosatsu, a serene bodhisattva seated on a lotus atop several white elephants with many arms holding implements, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

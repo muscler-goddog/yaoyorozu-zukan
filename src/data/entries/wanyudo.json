@@ -1,0 +1,23 @@
+{
+"no": "Y00270",
+"id": "wanyudo",
+"name": "輪入道",
+"yomi": "わにゅうどう",
+"kind": "妖怪",
+"ch": "輪",
+"col": "#c84a1a",
+"short": "燃える牛車の車輪に、大きな男の顔がついた妖怪。",
+"keys": [],
+"tags": ["妖怪","京都","炎","車輪"],
+"facts": [["分類","妖怪"],["姿","炎に包まれた車輪の真ん中に、いかつい男の顔"],["伝わる地域","京都"],["描いた人","鳥山石燕『今昔画図続百鬼』"]],
+"gtitle": "伝わる力",
+"hook": "炎をまとって<strong>ごろごろ転がる</strong>、大きな顔のついた車輪の妖怪です。",
+"cards": [["炎","炎の力","燃える車輪","#c84a1a"],["戒","戒め","のぞき見しない","#3a3a3a"],["守","魔除け","「此所勝母の里」のお札","#3f9b8a"]],
+"gnote": {"$ref":"YNOTE"},
+"lead": "炎に包まれた牛車の車輪の真ん中に、いかつい男の顔がついた妖怪です。京都の夜の通りを転がりまわり、その姿を見た者は魂を抜かれるといわれました。",
+"secs": [["のぞき見した女","ある女が戸のすき間から輪入道をのぞくと、「わが子を見よ」と言われ、振り返ると自分の子どもが引き裂かれていた、というこわい話があります。「此所勝母の里」と書いたお札を貼ると近寄らないとされました。"]],
+"rel": [["妖怪",{"$ref":"RYO"}],["車輪のなかま",[["付喪神","道具の妖怪","tsukumogami"]]]],
+"src": "各地の民間伝承、妖怪画。",
+"prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, Wanyudo, a burning oxcart wheel with a large fierce man's face at its hub rolling through a dark Kyoto street at night, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
+"energy": [["守護"],["怒り","恐れ"]]
+}

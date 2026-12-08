@@ -1,0 +1,22 @@
+{
+"no": "B05510",
+"id": "hae",
+"name": "葉衣観音",
+"yomi": "はえかんのん",
+"kind": "仏",
+"ch": "葉",
+"col": "#5aa04a",
+"short": "木の葉の衣をまとう、病気や災いを除く観音。",
+"keys": ["健康","厄除け"],
+"tags": ["胎蔵界","観音院","三十三観音"],
+"facts": [["分類","仏（菩薩）"],["位置","胎蔵界曼荼羅の観音院（被葉衣観音）"],["姿","木の葉をつづった衣をまとう"],["ゆかり","病気平癒、災い除け"]],
+"gtitle": "ご利益",
+"hook": "<strong>木の葉の衣</strong>をまとった、自然のめぐみのような観音さまです。",
+"cards": [["癒","病気平癒","葉の薬効","#5aa04a"],["守","厄除け","災いをしずめる","#c99a00"],["緑","自然","木の葉の衣","#3f9b3a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "木の葉をつづり合わせた衣をまとった観音で、胎蔵界曼荼羅の観音院に「被葉衣（ひようえ）観音」として描かれます。病気や災いを取り除き、国を安らかにするとして、密教で修法が行われました。三十三観音の一つにも数えられます。",
+"secs": [["葉の衣","葉の衣は、山で修行する人の姿や、草木の薬の力を思わせます。"]],
+"rel": [["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["観音院のなかま",[["白衣観音","観音院","byakue"],["多羅菩薩","観音院","tara"]]]],
+"src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, Hae Kannon, a serene bodhisattva wearing a robe woven of green leaves, seated in a forest glade with healing herbs, soft green light, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

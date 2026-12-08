@@ -1,0 +1,22 @@
+{
+"no": "G15130",
+"id": "hathor",
+"name": "ハトホル",
+"yomi": "Hathor",
+"kind": "世界の神話",
+"ch": "愛",
+"col": "#c94a6a",
+"short": "牛の角と太陽円盤をもつ、愛と音楽と喜びの女神。",
+"keys": ["縁結び","健康"],
+"tags": ["世界の神話","エジプト神話","愛の女神","牛"],
+"facts": [["分類","エジプト神話の神"],["姿","牛の角の間に太陽円盤をのせた女性、または牝牛"],["司るもの","愛、美、音楽、踊り、喜び、母性"],["主な神殿","デンデラのハトホル神殿"]],
+"gtitle": "司るもの",
+"hook": "牛の角と太陽をいただく<strong>愛と喜びの女神</strong>。音楽と踊りが大好きです。",
+"cards": [["愛","愛と美","愛の女神","#c94a6a"],["楽","音楽と踊り","喜びの女神","#e0a020"],["母","母性","やさしい牝牛","#3f9b8a"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "愛と美、音楽や踊り、喜びをつかさどる女神で、牛の角の間に太陽の円盤をのせた女性や、やさしい牝牛の姿で表されます。人々にとても親しまれた女神で、ギリシャ人はアフロディテと同じ女神と考えました。",
+"secs": [["セクメトとの関係","神話では、怒ったハトホルが獅子の女神セクメトの姿になって人間を襲った、という話もあります。"]],
+"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["ゆかりの存在",[["セクメト","怒りの姿","sekhmet"],["アフロディテ","同一視された","aphrodite"]]]],
+"src": "古代エジプトの神話と信仰。",
+"prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, profile view, Hathor, a joyful goddess with cow horns holding a sun disk, playing a sistrum among dancers, turquoise and gold, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

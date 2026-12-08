@@ -1,0 +1,23 @@
+{
+"no": "B10070",
+"id": "kujaku",
+"name": "孔雀明王",
+"yomi": "くじゃくみょうおう",
+"kind": "仏",
+"ch": "孔",
+"col": "#1f8f8a",
+"short": "孔雀に乗った、明王でただ一人のやさしい顔の仏。毒や災いを除く。",
+"keys": ["厄除け","健康"],
+"tags": ["明王","孔雀","やさしい顔","役小角"],
+"facts": [["分類","仏（明王）"],["梵名","マハーマーユーリー（偉大な孔雀）"],["姿","4本の手、孔雀に乗る"],["表情","明王で唯一の、おだやかな菩薩の顔"],["持ち物","孔雀の羽、蓮華、倶縁果、吉祥果"]],
+"hook": "明王なのに<strong>怒っていない</strong>、珍しい明王。毒蛇を食べる孔雀のように、毒や災いを取り除いてくれます。",
+"cards": [["毒","毒除け・病除け","毒や病を除く","#1f8f8a"],["厄","災難除け","災いを遠ざける","#d23a1c"],["雨","雨乞い・天候","祈雨の本尊","#2f6fd6"],["寿","延命","若返り・長寿","#3f9b3a"]],
+"gnote": "毒蛇を食べる孔雀の力から、あらゆる毒や災いを取り除く明王とされました。",
+"lead": "毒蛇を食べる孔雀を神格化した明王です。明王の中でただ一人、怒りではなくおだやかな菩薩の顔をしていて、孔雀の背に乗り、4本の手に孔雀の羽などを持っています。",
+"shingon": [["孔雀明王の真言","オン・マユラ・キランデイ・ソワカ","「マユラ」は孔雀のことです"]],
+"shnote": "",
+"secs": [["修験道と孔雀明王","修験道の祖・役小角（えんのおづぬ）は孔雀明王の呪文を唱えて修行し、空を飛ぶなどの不思議な力を身につけたと伝えられています。"],["孔雀経","孔雀明王の経典『孔雀経』は、蛇に咬まれたときの毒や病、災いを除く経典として、平安時代には雨乞いや病気平癒の祈りで盛んに読まれました。"]],
+"rel": [["怒っていない仲間",[["聖観音","やさしい顔の仏","shokannon"]]]],
+"src": "『大孔雀明王経』、修験道の資料。",
+"prompt": "Classical Japanese Buddhist painting, mineral pigments and gold, Kujaku Myoo (Mahamayuri), serene bodhisattva-faced wisdom king with four arms seated on the back of a magnificent peacock with spread tail feathers, holding a peacock feather and lotus, teal, emerald and gold palette, no text, no modern elements, no anime style. --ar 3:4"
+}

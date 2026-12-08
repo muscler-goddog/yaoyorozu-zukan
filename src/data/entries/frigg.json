@@ -1,0 +1,23 @@
+{
+"no": "G10020",
+"id": "frigg",
+"name": "フリッグ",
+"yomi": "Frigg",
+"kind": "世界の神話",
+"ch": "妃",
+"col": "#5a7ab0",
+"short": "オーディンの妻で、神々の女王。家庭と母の守り神。",
+"keys": ["縁結び","健康"],
+"tags": ["世界の神話","北欧神話","アース神族","家庭","金曜日"],
+"facts": [["分類","北欧神話の神（アース神族）"],["夫","オーディン"],["息子","バルドル"],["司るもの","結婚、家庭、母性、予知"],["曜日","金曜日（Friday）の由来とされる"]],
+"gtitle": "司るもの",
+"hook": "未来を見とおす力をもつ<strong>神々の女王</strong>。息子バルドルを守ろうとした、やさしい母です。",
+"cards": [["家","家庭円満","家族を守る","#5a7ab0"],["縁","結婚","夫婦の絆","#d6489a"],["予","予知","未来を知る","#8e3fa8"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "オーディンの妻で、神々の女王です。未来を見とおす力をもちながら、それを人に語らなかったといわれます。息子バルドルの死の夢を知ると、世界じゅうのものに「バルドルを傷つけない」と誓わせましたが、若いヤドリギだけは見のがしてしまいました。",
+"secs": [["金曜日","英語の金曜日（Friday）は「フリッグの日」が語源とされます。フレイヤと同じ女神だったとする説もあります。"]],
+"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["家族",[["オーディン","夫","odin"],["バルドル","息子","baldr"]]],["ゆかりの神",[["フレイヤ","同一説も","freyja"]]]],
+"src": "『詩のエッダ』、スノッリ『散文のエッダ』（13世紀）。",
+"prompt": "Epic Nordic illustration inspired by Viking-age carvings and Romantic painting, Frigg, a wise and gentle queen of the gods spinning golden clouds on a distaff in a hall of mist, falcon feathers and keys at her belt, original design not based on any film or comic character, no text. --ar 3:4",
+"sym": "糸車、鍵束"
+}

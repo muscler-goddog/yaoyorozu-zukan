@@ -1,0 +1,22 @@
+{
+"no": "G00150",
+"id": "omononushi",
+"name": "大物主神（オオモノヌシ）",
+"yomi": "おおものぬしのかみ",
+"kind": "神",
+"ch": "蛇",
+"col": "#3a5a4a",
+"short": "三輪山そのものを御神体とする、蛇の姿の神。酒造りの神としても有名。",
+"keys": ["健康","商売繁盛","縁結び"],
+"tags": ["三輪山","大神神社","蛇","酒造り"],
+"facts": [["分類","神（神道）"],["神話","古事記・日本書紀"],["姿","蛇の姿で現れるとされる"],["主な神社","大神神社（奈良）"],["特徴","本殿がなく、三輪山そのものを拝む"]],
+"gtitle": "ご利益",
+"hook": "山そのものが<strong>神さまのからだ</strong>。日本最古の神社ともいわれる大神神社の神さまです。",
+"cards": [["酒","酒造り","酒屋の杉玉の由来","#c99a00"],["癒","病気平癒","医薬の神","#3f9b6a"],["栄","国づくり・繁栄","大国主を助けた","#3a5a4a"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "奈良の三輪山にしずまる神で、オオクニヌシが国づくりに困っていたとき、海を照らして現れ「私をまつれば国づくりを助けよう」と告げたと古事記は伝えています。オオクニヌシと同じ神とする説もあります。蛇の姿で現れるとされ、大神神社では今も卵やお酒が供えられています。",
+"secs": [["本殿のない神社","大神神社には本殿がなく、拝殿から三輪山そのものを拝みます。これは神社の古い形を伝えるものといわれます。"],["杉玉","酒屋の軒先につるされる杉玉は、三輪山の杉にちなんだもので、大物主神が酒造りの神であることに由来するとされます。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["オオクニヌシ","国づくりを助けた","okuninushi"],["龍神","蛇・水の神","ryujin"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Omononushi, a mysterious deity manifesting as a great white serpent coiled around a sacred cedar on a forested cone-shaped mountain, a simple torii and sake offerings, sacred and dignified, no text, no anime style. --ar 3:4"
+}

@@ -1,0 +1,23 @@
+{
+"no": "Y00200",
+"id": "tsuchigumo",
+"name": "土蜘蛛",
+"yomi": "つちぐも",
+"kind": "妖怪",
+"ch": "蜘",
+"col": "#4a3a2a",
+"short": "源頼光に退治された巨大な蜘蛛の妖怪。",
+"keys": [],
+"tags": ["妖怪","源頼光","巨大蜘蛛","能"],
+"facts": [["分類","妖怪"],["姿","山のように大きな蜘蛛"],["有名な話","源頼光の土蜘蛛退治（『土蜘蛛草紙』、能『土蜘蛛』）"],["もとの意味","古代、朝廷に従わない地方の人々をさげすんだ呼び名でもあった"]],
+"gtitle": "伝わる力",
+"hook": "病に伏せる源頼光をおそった<strong>巨大な蜘蛛</strong>。千筋の糸を投げつける能の名場面でも有名です。",
+"cards": [["強","強敵","英雄に退治される","#4a3a2a"],["糸","からめとる","蜘蛛の糸","#c8c8d8"],["戒","戒め","病と災いのたとえ","#c99a00"]],
+"gnote": {"$ref":"YNOTE"},
+"lead": "平安時代の武将・源頼光と、その家来の四天王に退治されたという巨大な蜘蛛の妖怪です。病で寝こんでいた頼光の枕元に怪しい僧が現れて糸を投げかけ、頼光が名刀で切りつけると逃げ去り、血のあとをたどると巨大な土蜘蛛がいた、と語られます。",
+"secs": [["能『土蜘蛛』","能の『土蜘蛛』では、土蜘蛛が白い糸を何度も投げ広げる場面が見どころで、舞台いっぱいに糸が広がります。"],["古代の土蜘蛛","古事記や風土記では「土蜘蛛」は、朝廷に従わなかった各地の人々を指す呼び名として使われていました。"]],
+"rel": [["妖怪",{"$ref":"RYO"}],["頼光のつながり",[["鬼","酒呑童子も頼光が退治","oni"]]]],
+"src": "『土蜘蛛草紙』、能『土蜘蛛』、風土記。",
+"prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a gigantic earth spider yokai with glowing eyes in a dark cave, a samurai with a famous sword facing it as white silk threads stream through the air, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
+"energy": [["守護"],["怒り","孤独"]]
+}

@@ -1,0 +1,23 @@
+{
+"no": "G20110",
+"id": "agni",
+"name": "アグニ",
+"yomi": "Agni",
+"kind": "神",
+"ch": "火",
+"col": "#e05a1a",
+"short": "火の神。供え物を天の神々へ届ける、人と神の仲立ち。",
+"keys": ["厄除け","健康"],
+"tags": ["ヴェーダ","火","火天"],
+"facts": [["分類","神（ヒンドゥー教）"],["司るもの","火、祭りの火、家庭のかまど"],["役割","火に投じた供え物を神々に運ぶ"],["乗りもの","雄羊"],["仏教では","火天"]],
+"gtitle": "ご利益",
+"hook": "祈りを天に<strong>届けてくれる</strong>、火の神です。",
+"cards": [["浄","浄化","火で清める","#e05a1a"],["願","願いを届ける","人と神の仲立ち","#c99a00"],["家","家庭の守り","かまどの火","#d23a1c"]],
+"gnote": {"$ref":"HNOTE"},
+"lead": "古代インドで、インドラに次いで多くたたえられた火の神です。祭りの火にくべた供え物を、天の神々のもとへ運ぶ役目をもち、人と神の仲立ちをすると考えられました。家庭のかまどの火、太陽の火、雷の火など、あらゆる火の中にいるとされます。",
+"secs": [["護摩のもと","火に供え物を投じて祈るインドの儀式は、密教に取り入れられて「護摩」になりました。"],["英語のignite","ラテン語で火を表すignis（英語のigniteの語源）とアグニは、同じ古い言葉から来ているといわれます。"]],
+"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["仏教での姿",[["火天","十二天の火の神","katen"],["不動明王","護摩の本尊","fudo"]]],["火の神",[["火之迦具土神","日本の火の神","kagutsuchi"]]]],
+"src": "ヴェーダ、『マハーバーラタ』『ラーマーヤナ』、プラーナ文献。",
+"prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Agni, a radiant two-faced fire god with flames for hair riding a ram, holding a ladle above a sacred fire altar, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "炎、雄羊"
+}

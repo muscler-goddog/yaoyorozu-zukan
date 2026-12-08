@@ -1,0 +1,22 @@
+{
+"no": "B00100",
+"id": "hodo",
+"name": "宝幢如来",
+"yomi": "ほうどうにょらい",
+"kind": "仏",
+"ch": "幢",
+"col": "#d04a3a",
+"short": "胎蔵界の東に座る如来。さとりを求める心を起こすことを表す。",
+"keys": ["開運","勝運"],
+"tags": ["胎蔵界","中台八葉院","発心"],
+"facts": [["分類","仏（如来）"],["位置","胎蔵界曼荼羅の中台八葉院、東"],["表すもの","発心（さとりを求める心を起こす）"],["印","与願印"],["金剛界では","阿閦如来にあたるとされる"]],
+"gtitle": "ご利益",
+"hook": "「さとりたい」という<strong>最初の一歩</strong>を表す、東の如来です。",
+"cards": [["始","はじまり","最初の一歩","#d04a3a"],["勝","勝運","旗印をかかげる","#d23a1c"],["志","志","心を起こす","#c99a00"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "胎蔵界曼荼羅の中央、八枚の蓮の花びらの東に座る如来です。「幢」は旗のことで、さとりを求める心（菩提心）を旗のようにかかげて、あらゆる迷いに打ち勝つことを表します。胎蔵界の四仏は、発心・修行・菩提・涅槃という、さとりへの四つの段階を表しているとされます。",
+"secs": [["四つの段階","東の宝幢如来（発心）→南の開敷華王如来（修行）→西の無量寿如来（菩提）→北の天鼓雷音如来（涅槃）と、さとりへの道のりを順に表すと説明されます。"]],
+"rel": [["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["胎蔵界の四仏",[["開敷華王如来","南","kaifuke"],["阿弥陀如来","西（無量寿）","amida"],["天鼓雷音如来","北","tenkurai"]]]],
+"src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, Hodo Nyorai, a seated Buddha on a red lotus petal with a victory banner rising behind, eastern dawn light, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

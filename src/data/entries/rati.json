@@ -1,0 +1,23 @@
+{
+"no": "G20250",
+"id": "rati",
+"name": "ラティ",
+"yomi": "Rati",
+"kind": "神",
+"ch": "恋",
+"col": "#e88aa8",
+"short": "愛の神カーマの妻。恋の喜びと美の女神。",
+"keys": ["縁結び"],
+"tags": ["インド神話"],
+"facts": [["分類","神（ヒンドゥー教）"],["夫","カーマ"],["表すもの","恋の喜び、美しさ"]],
+"gtitle": "ご利益",
+"hook": "愛の神カーマの妻で、<strong>恋の喜び</strong>を表す女神です。",
+"cards": [["縁","恋愛","恋の喜び","#d6489a"],["美","美しさ","魅力","#c99a00"],["和","夫婦の絆","夫を待ち続ける","#3f9b8a"]],
+"gnote": {"$ref":"HNOTE"},
+"lead": "愛の神カーマの妻で、恋の喜びや美しさを表す女神です。夫のカーマがシヴァの怒りの炎で焼かれてしまったとき、ラティは深く嘆き悲しみました。その姿を見たシヴァの妻パールヴァティーのとりなしで、カーマはのちに生まれ変わり、二人はふたたび結ばれたといわれます。",
+"secs": [["生まれ変わり","カーマはクリシュナの息子プラデュムナとして生まれ変わり、ラティもふたたびその妻になったと語られます。"],["春の祭り","インドの春の祭りホーリーは、カーマとラティの物語と結びつけて語られることもあります。"]],
+"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["家族",[["カーマ","夫","kama"]]],["ゆかりの神",[["パールヴァティー","とりなした","parvati"],["アフロディテ","愛と美の女神","aphrodite"]]]],
+"src": "ヴェーダ、叙事詩、プラーナ文献。",
+"prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, Rati, a beautiful goddess of love and delight holding a lotus beside a sugarcane bow, spring blossoms, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "蓮"
+}

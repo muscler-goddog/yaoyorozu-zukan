@@ -1,0 +1,23 @@
+{
+"no": "G00380",
+"id": "toyotamahime",
+"name": "豊玉毘売（トヨタマビメ）",
+"yomi": "とよたまびめ",
+"kind": "神",
+"ch": "玉",
+"col": "#2a7a9a",
+"short": "海の神の娘。出産のとき、本当の姿（ワニ＝龍）を見られて海へ帰った。",
+"keys": ["縁結び","健康"],
+"tags": ["海の女神","安産","竜宮の姫"],
+"facts": [["分類","神（神道）"],["父","綿津見神"],["夫","火遠理命（山幸彦）"],["子","鵜葺草葺不合命（神武天皇の父）"],["主な神社","豊玉姫神社（鹿児島）、海神神社（対馬）"]],
+"gtitle": "ご利益",
+"hook": "海の宮のお姫さま。出産の姿を<strong>のぞかないで</strong>と頼んだ、安産の女神です。",
+"cards": [["産","安産・子育て","母となった女神","#2a7a9a"],["縁","縁結び","山幸彦との恋","#d6489a"],["海","海の恵み","海の宮の姫","#2f6fd6"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "海の神ワタツミの娘で、海の宮を訪れた山幸彦と結婚しました。子を生むために地上へ来たとき、「出産のあいだは決して見ないで」と頼みましたが、山幸彦がのぞくと、大きなワニ（サメや龍とも）の姿になっていました。恥ずかしく思った豊玉毘売は、子を残して海へ帰ってしまいます。",
+"secs": [["歌のやりとり","海へ帰ったあとも夫を恋しく思い、妹の玉依毘売に子育てを託して、歌を送りあったと伝えられています。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["家族",[["山幸彦","夫","hoori"],["ワタツミ","父","watatsumi"]]],["ゆかりの存在",[["龍神","竜宮の龍","ryujin"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Toyotama-hime, a beautiful sea princess in flowing blue-green robes with pearls, standing at a parturition hut on the shore, the shadow of a great dragon in the waves, sacred and dignified, no text, no anime style. --ar 3:4",
+"sym": "ワニ（サメ）、海の宮"
+}

@@ -1,0 +1,22 @@
+{
+"no": "G20180",
+"id": "skanda",
+"name": "スカンダ（ムルガン）",
+"yomi": "Skanda ／ Murugan",
+"kind": "神",
+"ch": "孔",
+"col": "#d06a2a",
+"short": "孔雀に乗る、若く勇ましい軍神。シヴァの息子で、韋駄天のもと。",
+"keys": ["勝運","健康"],
+"tags": ["軍神","孔雀","韋駄天"],
+"facts": [["分類","神（ヒンドゥー教）"],["別名","カールッティケーヤ、ムルガン（南インド）"],["父母","シヴァとパールヴァティー"],["乗りもの","孔雀"],["武器","槍（ヴェール）"],["仏教では","韋駄天"]],
+"gtitle": "ご利益",
+"hook": "孔雀にまたがる<strong>若き軍神</strong>。日本では足の速い韋駄天になりました。",
+"cards": [["勝","勝運","神々の軍の総大将","#d06a2a"],["速","速さ","韋駄天のもと","#2f6fd6"],["若","若さ","永遠の青年","#3f9b3a"]],
+"gnote": {"$ref":"HNOTE"},
+"lead": "シヴァとパールヴァティーの息子で、ガネーシャの兄弟にあたる軍神です。神々を苦しめた魔神ターラカを倒すために生まれ、神々の軍の総大将となりました。孔雀に乗り、槍を持つ若々しい姿で表されます。南インドやスリランカでは「ムルガン」の名で、とても人気のある神です。",
+"secs": [["韋駄天","スカンダは仏教に入って「韋駄天」となり、仏舎利を盗んだ鬼を追いかけて取り返したという話から、足の速い神として知られるようになりました。"],["ガネーシャとの競争","世界を一周する競争で、スカンダは孔雀に乗って世界を回りましたが、ガネーシャは両親のまわりを回って「両親こそ世界」と言って勝った、という話があります。"]],
+"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["家族",[["シヴァ","父","shiva"],["パールヴァティー","母","parvati"],["ガネーシャ","兄弟","ganesha"]]],["仏教での姿",[["韋駄天","仏教に入った姿","idaten"],["孔雀明王","孔雀のつながり","kujaku"]]]],
+"src": "ヴェーダ、『マハーバーラタ』『ラーマーヤナ』、プラーナ文献。",
+"prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Skanda, a youthful handsome warrior god riding a magnificent peacock and holding a gleaming spear, six radiant faces suggested, golden sky, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

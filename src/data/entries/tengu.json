@@ -1,0 +1,23 @@
+{
+"no": "Y00060",
+"id": "tengu",
+"name": "天狗",
+"yomi": "てんぐ",
+"kind": "妖怪",
+"ch": "天",
+"col": "#c23a2a",
+"short": "赤い顔に高い鼻。山にすみ、修験者の姿で空を飛ぶ山の神。",
+"keys": ["厄除け","開運","勝運"],
+"tags": ["妖怪","山の神","修験道","羽団扇"],
+"facts": [["分類","妖怪（山の神とも）"],["すみか","深い山"],["姿","赤い顔と高い鼻（鼻高天狗）、くちばしのある烏天狗"],["持ち物","羽団扇（はうちわ）"],["服装","山伏（修験者）の姿"],["有名な山","鞍馬山、高尾山、愛宕山"]],
+"gtitle": "伝わる力",
+"hook": "赤い顔に<strong>長い鼻</strong>、背中に羽。羽団扇をひとふりすれば嵐を起こす、山の大将です。",
+"cards": [["厄","魔除け・厄除け","悪いものを払う","#c23a2a"],["開","開運","運を開く","#c99a00"],["勝","武術・勝運","牛若丸の師匠","#2f6fd6"]],
+"gnote": {"$ref":"YNOTE"},
+"lead": "深い山にすみ、山伏（修験者）の姿で空を飛ぶとされる妖怪で、山の神として信仰されることもあります。赤い顔に高い鼻の「鼻高天狗」と、くちばしをもつ「烏天狗」がいます。",
+"secs": [["牛若丸と鞍馬の大天狗","京都・鞍馬山の大天狗（僧正坊）は、幼い牛若丸（のちの源義経）に剣術を教えたと伝えられます。鞍馬寺の本尊は毘沙門天です。"],["天狗になる","自慢して得意になることを「天狗になる」といいます。高い鼻が、うぬぼれた様子にたとえられたものです。"],["信仰の天狗","東京の高尾山（薬王院）などでは、天狗は本尊を守る存在としてまつられ、開運や魔除けを願う人々に親しまれています。"]],
+"rel": [["妖怪",{"$ref":"RYO"}],["鞍馬山の本尊",[["毘沙門天","鞍馬寺","bishamon"]]]],
+"src": "各地の天狗伝承、『義経記』。",
+"prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a mountain tengu with a red face and long nose wearing yamabushi ascetic robes and a small black cap, holding a feathered fan, wings spread, standing on a cliff among cedar trees and swirling clouds, aged washi paper texture, no text, no anime style. --ar 3:4",
+"energy": [[],["おごり"]]
+}

@@ -1,0 +1,23 @@
+{
+"no": "G10110",
+"id": "hel",
+"name": "ヘル",
+"yomi": "Hel",
+"kind": "世界の神話",
+"ch": "冥",
+"col": "#4a4a5a",
+"short": "半身が生者、半身が死者の姿の、冥界ヘルヘイムの女王。",
+"keys": ["未来"],
+"tags": ["世界の神話","北欧神話","冥界","ロキの子"],
+"facts": [["分類","北欧神話の神・存在"],["父","ロキ"],["きょうだい","フェンリル、ヨルムンガンド"],["治める場所","冥界ヘルヘイム"],["姿","体の半分が生きた肌、半分が青黒い"]],
+"gtitle": "司るもの",
+"hook": "体の<strong>半分が生、半分が死</strong>。冥界ヘルヘイムを治める女王です。",
+"cards": [["冥","死と再生","命のめぐり","#4a4a5a"],["静","静けさ","すべてが眠る国","#5a6a8a"],["公","公平","誰もが行く場所","#c99a00"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "ロキの娘で、オーディンによって冥界ヘルヘイムの支配者とされました。戦いで死んだ勇者以外の、病気や老いで亡くなった人々の魂を迎える国の女王です。英語の「ヘル（地獄）」は、彼女とその国の名前に由来するといわれます。",
+"secs": [["バルドルを返して","光の神バルドルが亡くなったとき、ヘルは「世界中のすべてが彼のために泣けば返そう」と言いましたが、一人だけ泣かなかった者がいたため、バルドルは戻れませんでした。"]],
+"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["家族",[["ロキ","父","loki"],["フェンリル","兄弟","fenrir"],["ヨルムンガンド","兄弟","jormungandr"]]],["冥界の王たち",[["ハデス","ギリシャの冥界の王","hades"]]]],
+"src": "『詩のエッダ』、スノッリ『散文のエッダ』（13世紀）。",
+"prompt": "Epic Nordic illustration inspired by Viking-age carvings and Romantic painting, Hel, a solemn queen of the underworld whose face is half pale and half shadow, seated on a throne in a misty cold hall, original design not based on any film or comic character, no text. --ar 3:4",
+"energy": [[],["孤独"]]
+}

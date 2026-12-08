@@ -1,0 +1,21 @@
+{
+"no": "B15150",
+"id": "fujin",
+"name": "風神",
+"yomi": "ふうじん",
+"kind": "仏",
+"ch": "風",
+"col": "#3f9b5a",
+"short": "風袋を肩にかついで空をかける、風の神さま。",
+"keys": ["開運","健康"],
+"tags": ["天部","風の神","風神雷神図屏風","三十三間堂"],
+"facts": [["分類","仏（天部）"],["もとの神","ヴァーユ（インドの風の神）"],["姿","風をためた大きな袋（風袋）をかつぐ"],["役割","千手観音の従者、二十八部衆とともに仏法を守る"],["有名な作品","俵屋宗達「風神雷神図屏風」（国宝）、三十三間堂の風神像（国宝）"]],
+"hook": "大きな袋に<strong>風をぎゅっと詰めこんで</strong>、空を自由にかけまわる風の神さまです。",
+"cards": [["穂","五穀豊穣","ちょうどよい風","#3f9b5a"],["福","福徳","福を運ぶ","#c99a00"],["厄","風害除け","暴風をしずめる","#2f6fd6"]],
+"gnote": "悪を懲らしめ、善を勧めて、暴風や雷をととのえる神として信仰されてきました。",
+"lead": "風をつかさどる神さまで、もとはインドの風の神ヴァーユです。仏教では千手観音の従者として仏法を守り、雷神とペアで表されます。",
+"secs": [["風神雷神図屏風","江戸時代はじめの絵師・俵屋宗達の「風神雷神図屏風」（国宝、京都・建仁寺）は、金地に緑の風神と白い雷神をユーモラスに描いた傑作です。のちに尾形光琳や酒井抱一もこの絵を写しました。宗達の風神は、それまでの赤い体ではなく、緑色に描かれています。"],["三十三間堂の風神","京都・三十三間堂では、1001体の千手観音の前の両端に風神・雷神の像（国宝、鎌倉時代）が立っています。お堂に入って最初に目にするのが風神です。"]],
+"rel": [["ペア",[["雷神","雷の神","raijin"]]],["仕える仏",[["千手観音","三十三間堂の本尊","senju"]]]],
+"src": "三十三間堂の情報、文化遺産オンライン。",
+"prompt": "Classical Japanese Buddhist painting, mineral pigments and gold, Fujin, Japanese wind god with green skin, wild white hair and a joyful fierce grin, flying on dark clouds while holding a huge billowing wind bag over his shoulders, inspired by Rinpa folding screens on gold leaf, green, gold and ink palette, no text, no modern elements, no anime style. --ar 3:4"
+}

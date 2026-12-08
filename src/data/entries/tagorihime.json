@@ -1,0 +1,23 @@
+{
+"no": "G00430",
+"id": "tagorihime",
+"name": "田心姫神（タゴリヒメ）",
+"yomi": "たごりひめのかみ",
+"kind": "神",
+"ch": "沖",
+"col": "#2a6a8a",
+"short": "宗像三女神の長女。玄界灘の沖ノ島にまつられる海の女神。",
+"keys": ["厄除け","開運"],
+"tags": ["宗像三女神","沖ノ島","世界遺産"],
+"facts": [["分類","神（神道）"],["姉妹","湍津姫神、市杵島姫命"],["まつる場所","宗像大社 沖津宮（沖ノ島）"],["沖ノ島","島全体が御神体。世界遺産"]],
+"gtitle": "ご利益",
+"hook": "玄界灘に浮かぶ<strong>神の島・沖ノ島</strong>にしずまる、宗像三女神の長女です。",
+"cards": [["海","海上・交通安全","道の神","#2a6a8a"],["守","国の守り","大陸との海の道","#c99a00"],["清","清らかさ","神の島","#3f9b8a"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "天照大御神とスサノオの誓約で生まれた宗像三女神の長女で、玄界灘の沖ノ島にある宗像大社沖津宮にまつられています。沖ノ島は島全体が御神体とされ、古代の祭祀の遺物が大量に見つかったことから「海の正倉院」と呼ばれ、世界遺産に登録されています。",
+"secs": [["神の島のおきて","沖ノ島には、島で見聞きしたことを口外してはならないなど、古くからの厳しいおきてが伝えられています。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["宗像三女神",[["イチキシマヒメ","妹","ichikishima"],["タギツヒメ","妹","tagitsuhime"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Tagori-hime, a dignified sea goddess in white robes standing on a sacred forested island in the rough Genkai Sea, mist and ancient ritual offerings, sacred and dignified, no text, no anime style. --ar 3:4",
+"sym": "海、宗像"
+}

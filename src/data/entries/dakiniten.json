@@ -1,0 +1,23 @@
+{
+"no": "B15130",
+"id": "dakiniten",
+"name": "荼枳尼天",
+"yomi": "だきにてん",
+"kind": "仏",
+"ch": "狐",
+"col": "#c9a040",
+"short": "白い狐に乗る天女の姿の仏。お稲荷さんと結びつき、商売繁盛の神として信仰された。",
+"keys": ["商売繁盛","開運","願いごと"],
+"tags": ["白狐","豊川稲荷","稲荷"],
+"facts": [["分類","仏（天部）"],["もとの神","ダーキニー（インドの女神・女鬼）"],["乗りもの","白い狐"],["主な寺","豊川稲荷（愛知・妙厳寺）、最上稲荷（岡山）"],["習合","稲荷神と同じとされた"]],
+"gtitle": "ご利益",
+"hook": "<strong>白い狐</strong>に乗った天女。お寺でまつられる「お稲荷さん」の正体です。",
+"cards": [["商","商売繁盛","豊川稲荷の本尊","#c9a040"],["財","財運","福を呼ぶ","#c99a00"],["願","願望成就","強い力","#d23a1c"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "インドでは人の心臓を食べる恐ろしい女鬼ダーキニーでしたが、仏教に取り入れられ、大日如来に仕える仏となりました。日本では白い狐に乗る天女の姿で表され、稲荷神と同じ神と考えられるようになりました。お寺でまつられるお稲荷さんの多くは、この荼枳尼天です。",
+"secs": [["豊川稲荷","愛知県の豊川稲荷は、正式には妙厳寺という曹洞宗のお寺で、本尊は荼枳尼天（豊川吒枳尼眞天）です。鳥居があっても神社ではなくお寺なのが特徴です。"]],
+"rel": [["ゆかりの存在",[["お稲荷さん","同じとされた","ukanomitama"],["九尾の狐","狐の大妖怪","kyubi"]]],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting, gold leaf and mineral pigments, Dakiniten, a graceful celestial maiden in flowing robes riding a magnificent white fox through clouds, holding a wish-granting jewel, golden rice ears around, solemn and respectful, no text, no anime style. --ar 3:4",
+"sym": "白狐、宝珠"
+}

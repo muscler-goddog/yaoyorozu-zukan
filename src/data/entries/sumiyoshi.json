@@ -1,0 +1,23 @@
+{
+"no": "G00420",
+"id": "sumiyoshi",
+"name": "住吉三神",
+"yomi": "すみよしさんじん",
+"kind": "神",
+"ch": "住",
+"col": "#2a5a9a",
+"short": "イザナギの禊から生まれた三柱の海の神。航海と和歌の神。",
+"keys": ["厄除け","学業"],
+"tags": ["海の神","住吉大社","和歌の神"],
+"facts": [["分類","神（神道）"],["三柱","底筒男命・中筒男命・表筒男命"],["生まれ","イザナギが禊をしたとき、海の底・中・表で生まれた"],["主な神社","住吉大社（大阪）をはじめ全国の住吉神社"]],
+"gtitle": "ご利益",
+"hook": "海の底・中・表を守る<strong>三柱の海の神</strong>。船旅と和歌の守り神です。",
+"cards": [["海","航海安全","船旅の守り","#2a5a9a"],["祓","お祓い","禊から生まれた神","#3f9b8a"],["歌","和歌・文芸","和歌の神","#8e3fa8"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "イザナギが黄泉の国から戻って海で禊をしたとき、海の底で底筒男命、中ほどで中筒男命、水面で表筒男命が生まれました。この三柱を住吉三神といい、航海の守り神として、大阪の住吉大社をはじめ全国の住吉神社にまつられています。",
+"secs": [["和歌の神","住吉の神は、平安時代から和歌の神としても信仰され、多くの歌人が住吉大社にお参りしました。"],["反り橋","住吉大社の大きく反った太鼓橋（反橋）は、渡るだけでお祓いになるといわれます。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["イザナギ","禊で生まれた","izanagi"],["ワタツミ","同じく禊で生まれた海の神","watatsumi"],["3","三柱","n3"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, three noble sea deities rising from layered ocean depths, the arched vermilion bridge of Sumiyoshi shrine in the background, pine trees and calm sea, sacred and dignified, no text, no anime style. --ar 3:4",
+"sym": "海、船"
+}

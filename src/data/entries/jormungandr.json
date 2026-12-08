@@ -1,0 +1,23 @@
+{
+"no": "G10130",
+"id": "jormungandr",
+"name": "ヨルムンガンド",
+"yomi": "Jörmungandr ／ ミズガルズの大蛇",
+"kind": "世界の神話",
+"ch": "蛇",
+"col": "#2a6a5a",
+"short": "世界をぐるりと取り巻くほど巨大な大蛇。トールの宿敵。",
+"keys": ["厄除け"],
+"tags": ["世界の神話","北欧神話","大蛇","ロキの子","ウロボロス"],
+"facts": [["分類","北欧神話の神・存在"],["父","ロキ"],["すみか","人間の世界ミズガルズを囲む海"],["特徴","自分の尾をくわえて世界を一周している"],["宿敵","トール"]],
+"gtitle": "司るもの",
+"hook": "人間の世界を<strong>ぐるっと一周</strong>して、自分のしっぽをくわえている大蛇です。",
+"cards": [["大","スケール","世界を囲む","#2a6a5a"],["巡","めぐり","尾をくわえる円環","#8e3fa8"],["強","強さ","トールのライバル","#d23a1c"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "ロキの子で、オーディンによって海に投げこまれ、そこで成長して人間の世界ミズガルズをぐるりと囲み、自分の尾をくわえるほど巨大になったといわれます。雷神トールの宿敵で、釣りの場面では、トールに釣り上げられかけたこともあります。",
+"secs": [["相討ち","ラグナロクでは、トールがヨルムンガンドを倒しますが、その毒を浴びて九歩あゆんだところで倒れると予言されています。"]],
+"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["トール","宿敵","thor"],["ロキ","父","loki"],["レヴィアタン","聖書の海の怪物","leviathan"]]]],
+"src": "『詩のエッダ』、スノッリ『散文のエッダ』（13世紀）。",
+"prompt": "Epic Nordic illustration inspired by Viking-age carvings and Romantic painting, Jormungandr, a world-encircling sea serpent biting its own tail beneath stormy waves, a tiny boat with a hammer-wielding god, original design not based on any film or comic character, no text. --ar 3:4",
+"sym": "自分の尾をくわえた大蛇"
+}

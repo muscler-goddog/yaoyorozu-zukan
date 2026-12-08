@@ -1,0 +1,23 @@
+{
+"no": "G05140",
+"id": "ares",
+"name": "アレス",
+"yomi": "Ares",
+"kind": "世界の神話",
+"ch": "戦",
+"col": "#c23a2a",
+"short": "荒々しい戦いの神。火星（マーズ）の名前の由来。",
+"keys": ["勝運"],
+"tags": ["世界の神話","ギリシャ神話","オリンポス十二神","戦い"],
+"facts": [["分類","ギリシャ神話の神（オリンポス十二神）"],["司るもの","戦い、勇気"],["息子たち","フォボス（恐怖）、ダイモス（敗走）"],["シンボル","かぶと、槍、盾"],["ローマ神話","マルス（マーズ）"]],
+"gtitle": "司るもの",
+"hook": "勇ましく戦う<strong>戦いの神</strong>。勝負の前に勇気をくれるといわれます。",
+"cards": [["勇","勇気","一歩ふみ出す力","#c23a2a"],["勝","勝負運","戦いの神","#3a3a3a"],["熱","情熱","燃えるエネルギー","#e86a10"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "ゼウスとヘラの息子で、荒々しい戦いの神です。ギリシャでは乱暴な神として描かれることが多いのですが、ローマ神話のマルスとしてはローマを守る重要な神とされ、大切に信仰されました。",
+"secs": [["火星と衛星","火星（マーズ）の名前はマルスに由来し、2つの衛星フォボスとダイモスは、アレスの息子たちの名前です。"],["3月の名前","英語の3月（March）は、ローマ神話のマルスに由来するといわれます。"]],
+"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["火星","マーズ","mars"],["アテナ","知恵の戦いの女神","athena"]]]],
+"src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
+"prompt": "Neoclassical oil painting style inspired by ancient Greek art, Ares, the fierce war god in a crested bronze helmet with spear and round shield, red cloak billowing, dramatic battlefield sky, marble temple and golden light, original design, not based on any film, comic or game character, no text. --ar 3:4",
+"energy": [[],["怒り"]]
+}

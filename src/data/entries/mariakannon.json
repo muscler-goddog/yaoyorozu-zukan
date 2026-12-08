@@ -1,0 +1,22 @@
+{
+"no": "B06030",
+"id": "mariakannon",
+"name": "マリア観音",
+"yomi": "まりあかんのん",
+"kind": "仏",
+"ch": "慈",
+"col": "#e8e8f0",
+"short": "江戸時代の隠れキリシタンが、聖母マリアとして祈った観音像。",
+"keys": ["心の安らぎ","縁結び"],
+"tags": ["隠れキリシタン","慈母観音","長崎"],
+"facts": [["分類","仏（菩薩）"],["時代","江戸時代"],["姿","子を抱いた白い磁器の慈母観音像など"],["信仰した人々","禁教下の隠れキリシタン"],["ゆかり","長崎、天草など"]],
+"gtitle": "ご利益",
+"hook": "見た目は観音さま。でも<strong>聖母マリア</strong>として祈られてきた、ひみつの像です。",
+"cards": [["安","心の安らぎ","祈りを守る","#3f9b8a"],["母","母の愛","聖母と慈母","#d6489a"],["忍","信じる力","ひそかな信仰","#5a5a7a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "江戸時代、キリスト教が禁止されていたころ、信仰を守り続けた隠れキリシタンたちは、子どもを抱いた観音像を聖母マリアに見立てて、ひそかに祈りをささげました。中国から伝わった白い磁器の慈母観音像などが使われ、このような像を「マリア観音」と呼んでいます。",
+"secs": [["世界遺産","「長崎と天草地方の潜伏キリシタン関連遺産」は、2018年に世界遺産に登録されました。"],["像のひみつ","像の裏に小さな十字が刻まれているなど、ひそかな工夫がされたものもあります。"]],
+"rel": [["観音のなかま",[["子安観音","子を抱く観音","koyasu"],["聖観音","観音","shokannon"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, a white porcelain Kannon holding an infant, placed secretly in a dim Japanese farmhouse alcove with candlelight, quiet devotion, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

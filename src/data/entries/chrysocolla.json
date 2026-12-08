@@ -1,0 +1,23 @@
+{
+"no": "S00390",
+"id": "chrysocolla",
+"name": "クリソコラ",
+"yomi": "Chrysocolla ／ 珪孔雀石",
+"kind": "パワーストーン",
+"ch": "珪",
+"col": "#2aa0a8",
+"short": "青緑の地球のような模様の石。おだやかさの石とされる。",
+"keys": ["縁結び","心の安らぎ"],
+"tags": ["パワーストーン"],
+"facts": [["分類","パワーストーン"],["鉱物・成り立ち","珪孔雀石"],["硬さ","モース硬度2〜4"]],
+"gtitle": "言われている意味",
+"hook": "<strong>地球</strong>のような青と緑。やさしさとおだやかさの石とされます。",
+"cards": [["安","おだやかさ","心をしずめる","#2aa0a8"],["優","やさしさ","女性性","#d6489a"],["話","伝える力","言葉を和らげる","#2f6fd6"]],
+"gnote": {"$ref":"SNOTE"},
+"lead": "銅をふくむ鉱物で、青と緑がまじり合った模様が地球のように見えることから「地球の石」と呼ばれることもあります。やわらかい石なので、ほかの石と混ぜて加工されることも多いです。",
+"secs": [["名前の由来","ギリシャ語で「金ののり」という意味で、昔は金をはり合わせるのに使われた物質の名前でした。"]],
+"rel": [["パワーストーン",{"$ref":"RST"}],["青緑の石",[["ターコイズ","空色の石","turquoise"],["マラカイト","銅の石","malachite"]]]],
+"src": "鉱物学の資料、民間の言い伝え。",
+"prompt": "Elegant gemstone still life photography, soft studio light, dark velvet background, swirling blue-green chrysocolla cabochon like a view of earth from space, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "青と緑の地球模様"
+}

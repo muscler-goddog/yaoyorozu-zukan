@@ -1,0 +1,21 @@
+{
+"no": "B05140",
+"id": "nikko",
+"name": "日光菩薩",
+"yomi": "にっこうぼさつ",
+"kind": "仏",
+"ch": "日",
+"col": "#e86a10",
+"short": "太陽の光で人々を照らす、薬師如来の脇侍。",
+"keys": ["健康","心の安らぎ"],
+"tags": ["菩薩","薬師三尊","太陽","月光菩薩と一対"],
+"facts": [["分類","仏（菩薩）"],["正式名","日光遍照菩薩"],["役割","薬師三尊の脇侍（月光菩薩と）"],["象徴","太陽、昼"],["持ち物","日輪（太陽の円盤）をのせた蓮華"],["有名な像","奈良・薬師寺金堂、京都・東寺金堂"]],
+"hook": "<strong>昼の太陽</strong>のように、一日じゅう人々を照らして守ってくれる菩薩です。",
+"cards": [["照","昼の守り","太陽の光で照らす","#e86a10"],["病","病気平癒","薬師如来とともに","#2a4fa8"],["安","身心安楽","体も心もやすらかに","#3f9b8a"]],
+"gnote": "単独よりも、薬師如来・月光菩薩と三尊でまつられます。",
+"lead": "薬師如来の左右に立つ二人の菩薩の一人で、太陽の光で世界を照らします。月光菩薩と一対になって、昼も夜も人々を守り、薬師如来とともに病気の苦しみから救うとされます。",
+"secs": [["薬師三尊","奈良・薬師寺金堂の薬師三尊像（国宝）は、日光・月光菩薩が少し腰をひねった美しい姿で知られます。京都・東寺の金堂の日光・月光菩薩は1603年に造られたもので、重要文化財に指定されています。"],["日光と月光の見分け方",{"$myth":[["日光菩薩","太陽（日輪）をのせた蓮華を持つ。昼を守る。"],["月光菩薩","月（月輪）をのせた蓮華を持つ。夜を守る。"]]}]],
+"rel": [["薬師三尊",[["薬師如来","中尊","yakushi"],["月光菩薩","夜を守る","gakko"]]],["関係するお経",[["薬師経","薬師如来が立てた十二の誓いと","yakushikyo"]]]],
+"src": "『薬師瑠璃光如来本願功徳経』、薬師寺・東寺の情報。",
+"prompt": "Classical Japanese Buddhist painting, warm gold and vermilion, radiant and gentle.\nNikko Bosatsu (Sunlight Bodhisattva), graceful standing bodhisattva in a slight hip-sway pose, holding a lotus stem topped with a red sun disc, jeweled crown, flowing scarves.\nBackground: morning sky with a large golden sun halo.\nOrange, vermilion and gold palette, no text, no modern elements, no anime style.\n--ar 3:4"
+}

@@ -1,0 +1,23 @@
+{
+"no": "B00140",
+"id": "kakoshichibutsu",
+"name": "過去七仏",
+"yomi": "かこしちぶつ",
+"kind": "仏",
+"ch": "七",
+"col": "#9a8a6a",
+"short": "お釈迦さまより前に現れた六人の仏と、お釈迦さまの七仏。",
+"keys": ["学業","心の安らぎ"],
+"tags": ["七仏通戒偈"],
+"facts": [["分類","仏（如来）"],["メンバー","毘婆尸仏、尸棄仏、毘舎浮仏、倶留孫仏、倶那含牟尼仏、迦葉仏、釈迦牟尼仏"],["有名な言葉","七仏通戒偈（諸悪莫作 衆善奉行 自浄其意 是諸仏教）"],["次の仏","弥勒菩薩（未来仏）"]],
+"gtitle": "ご利益",
+"hook": "お釈迦さまは七番目。<strong>昔から仏はくり返し現れてきた</strong>と考えられています。",
+"cards": [["継","受けつぐ","教えのリレー","#9a8a6a"],["正","正しい行い","七仏の共通の教え","#3f9b3a"],["未","未来","次は弥勒","#c99a00"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "仏教では、お釈迦さまの前にも、はるか昔から仏がこの世に現れては教えを説いてきたと考えられています。そのうち、お釈迦さまを含む七人の仏を「過去七仏」と呼びます。そしてお釈迦さまの次には、弥勒菩薩が未来の仏として現れるとされます。",
+"secs": [["七仏通戒偈","七仏がみな共通して説いた教えとされる詩で、「諸悪莫作 衆善奉行 自浄其意 是諸仏教」。現代語にすると「悪いことをせず、よいことをおこない、自分の心を清らかにする。これが仏たちの教えである」。"]],
+"rel": [["ゆかりの仏",[["釈迦如来","七番目の仏","shaka"],["弥勒菩薩","次の仏","miroku"],["賢劫十六尊","今の時代の仏たち","kengo16"],["7","七","n7"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, seven seated Buddhas in a row on lotus thrones fading back into ancient time, each with a different mudra, golden haloes, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "七体の仏"
+}

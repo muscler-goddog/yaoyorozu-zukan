@@ -1,0 +1,23 @@
+{
+"no": "D20020",
+"id": "pazuzu",
+"name": "パズズ",
+"yomi": "Pazuzu",
+"kind": "悪魔",
+"ch": "風",
+"col": "#6a5a3a",
+"short": "メソポタミアの熱風の悪霊。一方で、妊婦を守るお守りにもなった。",
+"keys": [],
+"tags": ["メソポタミア","悪霊","お守り","世界の悪魔"],
+"facts": [["分類","悪魔"],["起源","古代メソポタミア（アッシリア・バビロニア）"],["姿","犬（獅子）の顔、鷲の足、サソリの尾、4枚の翼"],["もたらすもの","熱風、飢饉、疫病"],["もう一つの顔","女悪霊ラマシュトゥを追い払う守り神"]],
+"gtitle": "象徴するもの",
+"hook": "熱風と疫病を運ぶ<strong>おそろしい風の悪霊</strong>。でも、その怖さで別の悪霊を追い払うお守りにもなりました。",
+"cards": [["風","嵐と熱風","乾いた西風","#6a5a3a"],["毒","毒をもって毒を制す","悪霊よけのお守り","#3f9b8a"],["守","妊婦と子の守り","ラマシュトゥを追い払う","#d6489a"]],
+"gnote": {"$ref":"DNOTE"},
+"lead": "古代メソポタミアで信じられていた風の悪霊の王で、南西から吹く熱風とともにイナゴや飢饉、病気を運んでくるとおそれられました。一方で、妊婦や赤ちゃんを襲う女悪霊ラマシュトゥを追い払う力があると信じられ、パズズの頭をかたどったお守りが作られました。",
+"secs": [["映画『エクソシスト』","1973年の映画『エクソシスト』では、少女にとりつく悪霊としてパズズの像が登場し、世界的に知られるようになりました。"],["お守りのパズズ","パズズの頭部の小さな像は、妊婦のお守りとして身につけられたり、家につるされたりしたことが、出土品からわかっています。"]],
+"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["アヌンナキ","メソポタミアの神々","anunnaki"],["アマビエ","疫病除けの妖怪","amabie"]]]],
+"src": "古代メソポタミアの護符・碑文。",
+"prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, Pazuzu, an ancient Mesopotamian wind demon with four wings, a lion-dog face, eagle talons and a scorpion tail, carved in the style of an Assyrian bronze relief, desert storm, mysterious rather than gory, no text. --ar 3:4",
+"energy": [["守護"],["怒り","恐れ"]]
+}

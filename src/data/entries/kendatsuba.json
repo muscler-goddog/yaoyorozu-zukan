@@ -1,0 +1,22 @@
+{
+"no": "B15580",
+"id": "kendatsuba",
+"name": "乾闥婆",
+"yomi": "けんだつば",
+"kind": "仏",
+"ch": "香",
+"col": "#5aa08a",
+"short": "香りだけを食べて生きる、天の音楽の神。八部衆の一人。",
+"keys": ["健康","心の安らぎ"],
+"tags": ["八部衆","香り","蜃気楼"],
+"facts": [["分類","仏（天部・八部衆）"],["もとの姿","ガンダルヴァ（インドの天の楽人）"],["食べもの","香り"],["姿","獅子のかぶとをかぶった姿など"],["関連する言葉","乾闥婆城＝蜃気楼"]],
+"gtitle": "ご利益",
+"hook": "<strong>香りだけを食べて</strong>生きる、ふしぎな天の音楽家です。",
+"cards": [["香","香り","香りを食べる","#5aa08a"],["楽","音楽","天の楽人","#e0a020"],["癒","癒やし","子どもの守り","#3f9b8a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "インドの天の楽人ガンダルヴァが仏教に入ったもので、八部衆の一人です。酒や肉を口にせず、香りだけを食べて生き、その身からも良い香りを放つといわれます。帝釈天に仕えて音楽を奏でる神です。興福寺の像では、獅子のかぶとをかぶった姿で表されています。",
+"secs": [["乾闥婆城","空中に現れる蜃気楼のことを、昔は「乾闥婆城（けんだつばじょう）」と呼びました。乾闥婆が空に城をつくって見せたものだと考えられたからです。"]],
+"rel": [["八部衆",[["八部衆","グループ","hachibushu"],["阿修羅","戦いの神","ashura"],["迦楼羅","金色の鳥","karura"],["緊那羅","歌の神","kinnara"],["乾闥婆","香りの音楽神","kendatsuba"],["夜叉","鬼神","yasha"],["八大龍王","龍","hachidairyuo"]]],["ゆかりの存在",[["帝釈天","仕える相手","taishaku"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Kendatsuba, a youthful celestial musician wearing a lion-head helmet surrounded by drifting incense smoke and a floating mirage castle, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

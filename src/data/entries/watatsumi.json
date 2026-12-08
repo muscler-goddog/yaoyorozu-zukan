@@ -1,0 +1,23 @@
+{
+"no": "G00340",
+"id": "watatsumi",
+"name": "綿津見神（ワタツミ）",
+"yomi": "わたつみのかみ",
+"kind": "神",
+"ch": "海",
+"col": "#1f5a9a",
+"short": "海の底の宮にすむ海の神。浦島太郎の竜宮のモデルともいわれる。",
+"keys": ["厄除け","商売繁盛"],
+"tags": ["海の神","竜宮","海幸山幸"],
+"facts": [["分類","神（神道）"],["神話","古事記・日本書紀"],["親","イザナギとイザナミ（禊で生まれたとも）"],["娘","豊玉毘売、玉依毘売"],["主な神社","志賀海神社（福岡）、海神神社（長崎・対馬）"]],
+"gtitle": "ご利益",
+"hook": "海の底の<strong>美しい宮殿</strong>にすむ海の神さま。航海の安全と大漁を守ります。",
+"cards": [["海","海上安全","船旅の守り","#1f5a9a"],["漁","大漁","海の恵み","#3f9b8a"],["潮","潮の満ち引き","潮満珠・潮干珠","#c99a00"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "海を治める神で、海の底に立派な宮殿をもつとされます。山幸彦（ホオリ）が兄の釣り針をなくして海の宮を訪れたとき、娘の豊玉毘売と結婚させ、潮の満ち引きをあやつる二つの珠を授けたと伝えられています。",
+"secs": [["海幸山幸","この海の宮の話は、のちの浦島太郎の竜宮城の物語のもとになったともいわれます。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["海のつながり",[["龍神","竜宮の龍神","ryujin"],["ポセイドン","ギリシャの海の神","poseidon"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Watatsumi, a noble sea god in flowing blue-green robes seated in a luminous palace at the bottom of the sea, fish and coral around, holding two glowing tide jewels, sacred and dignified, no text, no anime style. --ar 3:4",
+"sym": "海、潮満珠・潮干珠"
+}

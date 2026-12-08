@@ -1,0 +1,23 @@
+{
+"no": "M00040",
+"id": "suzaku",
+"name": "朱雀",
+"yomi": "すざく",
+"kind": "神獣・霊獣",
+"ch": "朱",
+"col": "#d23a1c",
+"short": "南を守る四神。夏と赤色、炎のように輝く鳥。",
+"keys": ["開運","厄除け"],
+"tags": ["神獣・霊獣","四神","東洋","南"],
+"facts": [["分類","四神（方角の守り神）"],["方角","南"],["季節・色","夏・赤"],["地形","平地や池"],["ゆかり","平安京の朱雀大路、朱雀門"]],
+"gtitle": "ご利益",
+"hook": "南を守る<strong>真っ赤な鳥</strong>。夏の炎のようなエネルギーで、運気を高めるといわれます。",
+"cards": [["守","南の守り","方位除け","#d23a1c"],["炎","情熱・活力","夏の力","#e86a10"],["名","名声","輝く羽","#c99a00"]],
+"gnote": {"$ref":"BNOTE"},
+"lead": "四神の一つで、南の方角を守る赤い鳥です。季節は夏、色は赤を表します。平安京のメインストリートは「朱雀大路」と呼ばれ、南の正門は「朱雀門」でした。",
+"secs": [["鳳凰との関係","朱雀は鳳凰と同じ鳥だと考えられることもありますが、四神の朱雀は方角の守り神としての役割をもつ点がちがいます。"]],
+"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["四神",[["青龍","東","seiryu"],["白虎","西","byakko"],["玄武","北","genbu"]]],["南を守る仏",[["増長天","四天王・南","zocho"]]]],
+"src": "中国の五行思想、キトラ古墳壁画。",
+"prompt": "traditional East Asian ink and mineral pigment painting style, the Vermilion Bird of the South, a crimson flame-feathered bird with wings spread over a summer pond, ancient tomb mural style, original design, not based on any film, comic or game character, no text. --ar 3:4",
+"sym": "赤い鳳、夏、南"
+}

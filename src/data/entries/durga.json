@@ -1,0 +1,22 @@
+{
+"no": "G20070",
+"id": "durga",
+"name": "ドゥルガー",
+"yomi": "Durga",
+"kind": "神",
+"ch": "虎",
+"col": "#d04a2a",
+"short": "獅子（または虎）に乗り、十本の腕で魔神を倒した戦いの女神。",
+"keys": ["勝運","厄除け"],
+"tags": ["シャクティ","水牛の魔神","ドゥルガー・プージャー"],
+"facts": [["分類","神（ヒンドゥー教）"],["名前の意味","近づきがたい者"],["姿","十本の腕に神々の武器を持ち、獅子や虎に乗る"],["倒した相手","水牛の魔神マヒシャースラ"],["お祭り","ドゥルガー・プージャー（秋）"]],
+"gtitle": "ご利益",
+"hook": "神々の力を集めて生まれた、<strong>十本の腕の戦う女神</strong>です。",
+"cards": [["勝","勝運","魔神に勝つ","#d04a2a"],["守","厄除け","悪をはらう","#c99a00"],["強","強さ","神々の力の結集","#d23a1c"]],
+"gnote": {"$ref":"HNOTE"},
+"lead": "どんな神にも倒せない水牛の魔神マヒシャースラが天界を支配したとき、神々の怒りの光が集まって生まれた女神です。神々からそれぞれの武器を授かり、十本の腕にそれを持ち、獅子に乗って戦い、ついに魔神を倒しました。シヴァの妻パールヴァティーの戦う姿ともされます。",
+"secs": [["ドゥルガー・プージャー","秋に行われるドゥルガー・プージャーは、とくにベンガル地方で盛大に祝われ、町じゅうに華やかなドゥルガー像がかざられます。"]],
+"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["ゆかりの神",[["カーリー","怒りから生まれた","kali"],["パールヴァティー","同じ女神の別の姿","parvati"],["シヴァ","夫","shiva"]]]],
+"src": "ヴェーダ、『マハーバーラタ』『ラーマーヤナ』、プラーナ文献。",
+"prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Durga, a radiant ten-armed warrior goddess riding a lion and holding the weapons of the gods, triumphant over a buffalo demon, golden light, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

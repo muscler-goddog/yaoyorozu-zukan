@@ -1,0 +1,23 @@
+{
+"no": "D10480",
+"id": "asmodeus",
+"name": "アスモデウス",
+"yomi": "Asmodeus ／ アスモダイ",
+"kind": "悪魔",
+"ch": "色",
+"col": "#8a2a5a",
+"short": "トビト記で大天使ラファエルに退治された、色欲の悪魔。",
+"keys": [],
+"tags": ["色欲","トビト記","ソロモン72柱","七つの大罪","キリスト教"],
+"facts": [["分類","悪魔"],["登場","トビト記、ソロモンの遺言、ゴエティア（32番目の王アスモダイ）"],["七つの大罪","色欲"],["姿","牛・人・雄羊の3つの頭をもつとされる"],["宿敵","大天使ラファエル"]],
+"gtitle": "象徴するもの",
+"hook": "旧約のトビト記で、<strong>大天使ラファエルに追い払われた</strong>悪魔。色欲の罪をつかさどります。",
+"cards": [["欲","色欲","七つの大罪","#8a2a5a"],["怒","怒り","名前の由来はペルシアの怒りの悪魔とも","#d23a1c"],["賭","賭けごと","伝承で賭博の守り手とも","#c99a00"]],
+"gnote": {"$ref":"DNOTE"},
+"lead": "旧約聖書（カトリック・正教会）のトビト記に登場する悪魔で、花嫁サラにとりつき、7人の花婿を次々と死なせました。大天使ラファエルの助けで追い払われ、エジプトの果てに縛られたと語られます。",
+"secs": [["トビト記のアスモデウス","若者トビアは、ラファエルに教わったとおり魚の心臓と肝臓を焼いて煙を立て、サラにとりついたアスモデウスを追い払いました。ラファエルが悪魔を追ってエジプトの奥地で縛りあげ、二人は無事に結婚します。"],["ソロモン王と悪魔","伝承では、ソロモン王は神から授かった指輪で悪魔たちを従え、エルサレム神殿の建設を手伝わせたといわれます。アスモデウスもその一人とされます。"],["七つの大罪と悪魔",{"$ref":"SINS"}]],
+"rel": [["七つの大罪の悪魔",{"$ref":"R7S"}],["宿敵",[["ラファエル","トビト記で追い払った","raphael"]]]],
+"src": "トビト記、『ソロモンの遺言』、ゴエティア。",
+"prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, Asmodeus as a three-headed demon king with the heads of a bull, a man and a ram, wearing a crown, riding through smoke, an angel's light approaching from the distance, magenta, black and smoke palette, not gory, no text, no modern elements, no anime style. --ar 3:4",
+"energy": [["愛・ご縁"],["欲","執着"]]
+}

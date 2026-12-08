@@ -1,0 +1,23 @@
+{
+"no": "G01040",
+"id": "tanokami",
+"name": "田の神",
+"yomi": "たのかみ",
+"kind": "神",
+"ch": "田",
+"col": "#6a9a3a",
+"short": "春に山から降りて田んぼを守り、秋に山へ帰る神。",
+"keys": ["商売繁盛","健康"],
+"tags": ["民間信仰","山の神","田の神さあ"],
+"facts": [["分類","神（神道・民間信仰）"],["信仰","全国の農村の民間信仰"],["めぐり","春は山から降りて田の神、秋は山に帰って山の神"],["鹿児島では","田の神さあ（タノカンサア）の石像"]],
+"gtitle": "ご利益",
+"hook": "春には山から降りてきて、<strong>田んぼを見守る</strong>神さまです。",
+"cards": [["実","豊作","田んぼの守り","#3f9b3a"],["巡","季節のめぐり","山と里を行き来","#3f9b8a"],["福","ほっこり","笑顔の石像","#c99a00"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "日本の農村で広く信じられてきた神で、春になると山から里へ降りてきて田んぼの神となり、稲の成長を見守ります。秋の収穫が終わると山へ帰って山の神にもどる、と考えられてきました。田植えや収穫のときには、田の神をむかえるお祭りが各地で行われます。",
+"secs": [["田の神さあ","鹿児島や宮崎では、しゃもじやおわんを持ったユーモラスな石像「田の神さあ（タノカンサア）」が田んぼのそばに置かれ、親しまれています。"],["あえのこと","石川県の奥能登には、目に見えない田の神を家に招いて、お風呂やごちそうでもてなす「あえのこと」という行事があります。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["実りの神",[["御年神","稲の実り","mitoshi"],["大山津見神","山の神","oyamatsumi"],["久延毘古","かかしの神","kuebiko"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, a cheerful rustic rice field deity in straw hat holding a rice paddle, smiling over green paddies at the foot of mountains, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "しゃもじ、田んぼ"
+}

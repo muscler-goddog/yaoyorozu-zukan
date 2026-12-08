@@ -1,0 +1,23 @@
+{
+"no": "G01090",
+"id": "amatsumara",
+"name": "天津麻羅（アマツマラ）",
+"yomi": "あまつまら",
+"kind": "神",
+"ch": "鉄",
+"col": "#7a5a4a",
+"short": "天岩戸の鏡づくりのため、天の金山の鉄で鍛えた鍛冶職人の神。",
+"keys": ["商売繁盛","勝運"],
+"tags": ["天岩戸","鍛冶","鏡"],
+"facts": [["分類","神（神道）"],["活躍","天岩戸の祭りで、鏡を作るための鉄を鍛えた"],["正体","鍛冶の職人"],["関係","天目一箇神と同じとする説"]],
+"gtitle": "ご利益",
+"hook": "天岩戸の大作戦を支えた、<strong>縁の下の鍛冶職人</strong>です。",
+"cards": [["技","ものづくり","鍛冶の神","#c99a00"],["支","支える力","裏方の力","#7a5a4a"],["勝","勝運","作戦を成功に","#d23a1c"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "天照大御神が天岩戸にこもったとき、神々は天の安の河原の堅い石と天の金山の鉄をとり、鍛冶の天津麻羅をさがしてきて、伊斯許理度売命に鏡を作らせたと古事記は書いています。神の名なのか鍛冶職人の名なのかはっきりしないふしぎな存在で、天目一箇神と同じだという説もあります。",
+"secs": [["麻羅","「まら」は古いことばで、一つ目の鍛冶師を意味したともいわれます。"],["鏡づくり","古代の鏡は青銅でつくられることが多く、鍛冶と鋳造の技術が欠かせませんでした。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["天岩戸の神々",[["伊斯許理度売命","鏡を作った","ishikoridome"],["思兼神","作戦を考えた","omoikane"]]],["鍛冶のなかま",[["天目一箇神","同じとする説","amenomahitotsu"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Amatsumara, a powerful smith deity hammering glowing iron on a heavenly riverbank anvil beside a goddess casting a mirror, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "鉄、鍛冶"
+}

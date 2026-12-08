@@ -1,0 +1,23 @@
+{
+"no": "G00460",
+"id": "tamanoya",
+"name": "玉祖命（タマノオヤ）",
+"yomi": "たまのおやのみこと",
+"kind": "神",
+"ch": "勾",
+"col": "#2a8a6a",
+"short": "三種の神器の八尺瓊勾玉を作った、玉造りの神。",
+"keys": ["商売繁盛","開運"],
+"tags": ["勾玉","三種の神器","宝石"],
+"facts": [["分類","神（神道）"],["活躍","天岩戸の前で八尺瓊勾玉を作った"],["天孫降臨","ニニギに従って地上へ降りた五柱の神の一柱"],["主な神社","玉祖神社（山口）"],["守るもの","宝石・眼鏡・レンズの業者"]],
+"gtitle": "ご利益",
+"hook": "三種の神器の<strong>勾玉</strong>を作った、宝石とアクセサリーの神さまです。",
+"cards": [["技","ものづくり","玉造りの技","#2a8a6a"],["美","美しさ","宝石の守り","#d6489a"],["商","商売繁盛","宝石・眼鏡の業者","#c99a00"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "天照大御神を天岩戸から出すための祭りで、八尺瓊勾玉（やさかにのまがたま）を作った玉造りの神です。のちに天孫降臨にも従いました。宝石や眼鏡、レンズを扱う人々の守り神としても信仰されています。",
+"secs": [["三種の神器","八尺瓊勾玉は、八咫鏡・草薙剣とならぶ三種の神器の一つです。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["ヒスイ","勾玉の石","jade"],["イシコリドメ","鏡を作った神","ishikoridome"],["3","三種の神器","n3"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Tamanoya, a skilled ancient craftsman deity polishing a glowing green magatama jewel, strings of jewels around, warm workshop light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "勾玉"
+}

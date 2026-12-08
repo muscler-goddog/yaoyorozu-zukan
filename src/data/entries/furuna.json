@@ -1,0 +1,23 @@
+{
+"no": "B20130",
+"id": "furuna",
+"name": "富楼那",
+"yomi": "ふるな",
+"kind": "仏",
+"ch": "説",
+"col": "#c88a3a",
+"short": "説法がいちばん上手だった弟子。説法第一。",
+"keys": ["学業","心の安らぎ"],
+"tags": ["羅漢","十大弟子"],
+"facts": [["分類","仏（羅漢・弟子）"],["十大弟子","説法第一"],["ことば","「富楼那の弁」は話のうまさのたとえ"]],
+"gtitle": "ご利益",
+"hook": "人の心にとどく<strong>話し方</strong>で、いちばん多くの人を導いた弟子です。",
+"cards": [["話","話す力","説法第一","#2f6fd6"],["勇","勇気","危険な地へも","#d23a1c"],["導","導き","人を教え導く","#c99a00"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "十大弟子の一人で、教えを人々に説く説法がいちばんすぐれていたことから「説法第一」と呼ばれました。乱暴な人が多いといわれる土地へ布教に行くとき、お釈迦さまに「もし殴られたら」と聞かれ、「殺されないだけありがたいと思います」と答えて、その覚悟を認められたという話が残っています。",
+"secs": [["富楼那の弁","話がとてもうまいことを、昔は「富楼那の弁」とたとえました。"],["法華経","法華経では、富楼那が未来に仏になるという予言を受ける場面があります。"]],
+"rel": [["羅漢",{"$ref":"RRAKAN"}],["十大弟子",[["十大弟子","グループ","juudaideshi"],["舎利弗","智慧第一","sharihotsu"],["目連","神通第一","mokuren"],["摩訶迦葉","頭陀第一","kasho"],["阿難","多聞第一","anan"]]],["ゆかりのお経",[["法華経","予言を受ける","hokekyo"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Purna, an eloquent monk teaching a crowd with animated gestures under a tree, listeners captivated, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "説法"
+}

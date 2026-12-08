@@ -1,0 +1,23 @@
+{
+"no": "G01170",
+"id": "konjin",
+"name": "金神",
+"yomi": "こんじん",
+"kind": "神",
+"ch": "金",
+"col": "#8a7a3a",
+"short": "その方角を犯すとたたるといわれた、おそれられた方位の神。",
+"keys": ["厄除け"],
+"tags": [],
+"facts": [["分類","神（神道・陰陽道）"],["信仰","陰陽道の方位神"],["いわれ","金神の方角で工事や引っ越しをするとたたりがあるとされた"],["のちの信仰","金光教の天地金乃神"]],
+"gtitle": "ご利益",
+"hook": "その方角を犯すと<strong>たたる</strong>と恐れられた、きびしい方位の神です。",
+"cards": [["守","厄除け","方位の災いを避ける","#3a3a3a"],["戒","戒め","慎重に動く","#8e3fa8"],["変","転じて福","守り神へ","#8a7a3a"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "陰陽道で、その年ごとに決まった方角にいるとされる神です。その方角に向かって家を建てたり、土を掘ったり、引っ越したりすると、家族に災いが起こるといわれ、とてもおそれられました。江戸時代には、金神の方角を避けるために、わざと別の方角を回って目的地に行く「方違え」なども行われました。",
+"secs": [["金光教","江戸時代の終わり、おそれられていた金神を、すべての人を守る「天地金乃神」としてまつり直したのが、金光教のはじまりです。"],["金神七殺","金神のたたりは家族七人に及ぶ「金神七殺」といわれ、強くおそれられました。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["方位の神",[["歳徳神","恵方の神","toshitoku"],["大将軍","方位の神","daishogun"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Konjin, a stern golden-armored direction deity standing in a shadowed compass direction among stars, ominous but protective, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "方角"
+}

@@ -1,0 +1,23 @@
+{
+"no": "G00470",
+"id": "ishikoridome",
+"name": "伊斯許理度売命（イシコリドメ）",
+"yomi": "いしこりどめのみこと",
+"kind": "神",
+"ch": "鏡",
+"col": "#a8a8b8",
+"short": "三種の神器の八咫鏡を作った、鏡づくりの女神。",
+"keys": ["開運","商売繁盛"],
+"tags": ["八咫鏡","鏡づくり","金属工芸"],
+"facts": [["分類","神（神道）"],["活躍","天岩戸の前で八咫鏡を作った"],["天孫降臨","ニニギに従った五柱の神の一柱"],["主な神社","鏡作坐天照御魂神社、鏡作伊多神社（奈良）"]],
+"gtitle": "ご利益",
+"hook": "天照大御神を映した<strong>八咫鏡</strong>を作った、鏡づくりの女神です。",
+"cards": [["技","ものづくり","金属工芸の祖","#a8a8b8"],["映","自分を見つめる","鏡の力","#2f6fd6"],["商","商売繁盛","職人の守り","#c99a00"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "天岩戸の祭りのために、八咫鏡を作ったとされる鏡づくりの女神です。天照大御神が岩戸を少し開けたとき、この鏡に映った自分の姿を見て、さらに身を乗り出したといわれます。天孫降臨にも従い、鏡づくりや金属工芸の祖神とされています。",
+"secs": [["鏡作りの里","奈良県田原本町には「鏡作」の名がつく神社がいくつもあり、古代に鏡づくりの集団が住んでいたと考えられています。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["天照大御神","鏡に映った","amaterasu"],["タマノオヤ","勾玉を作った神","tamanoya"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Ishikoridome, a dignified goddess artisan casting and polishing a large round bronze mirror that reflects brilliant sunlight, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "八咫鏡"
+}

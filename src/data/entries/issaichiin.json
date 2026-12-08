@@ -1,0 +1,22 @@
+{
+"no": "B00130",
+"id": "issaichiin",
+"name": "一切如来智印",
+"yomi": "いっさいにょらいちいん",
+"kind": "仏",
+"ch": "印",
+"col": "#e08a2a",
+"short": "炎に包まれた三角形で表される、すべての仏の智慧のしるし。",
+"keys": ["学業","厄除け"],
+"tags": ["胎蔵界","遍知院","三角形"],
+"facts": [["分類","仏（如来・尊形ではない象徴）"],["位置","胎蔵界曼荼羅の遍知院の中央"],["姿","炎に包まれた白い三角形"],["表すもの","すべての仏の智慧が、煩悩を焼き尽くすこと"]],
+"gtitle": "ご利益",
+"hook": "人の姿ではなく<strong>炎に包まれた三角形</strong>で描かれる、ふしぎなほとけです。",
+"cards": [["智","智慧","すべての仏の知恵","#e08a2a"],["浄","浄化","煩悩を焼く","#d23a1c"],["守","厄除け","炎の守り","#c99a00"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "胎蔵界曼荼羅の中央のすぐ上（東）にある遍知院の中心に描かれる、すべての如来の智慧を象徴するしるしです。人の姿ではなく、燃えさかる炎に包まれた三角形で表され、その智慧の炎が迷いや煩悩を焼き尽くすことを意味します。",
+"secs": [["三角形と火","密教では三角形は火を表す形で、護摩の炉にも三角形のものがあります。"]],
+"rel": [["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["遍知院のなかま",[["仏眼仏母","となりに座る","butsugen"],["准胝観音","七倶胝仏母","juntei"]]]],
+"src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, a luminous white triangle surrounded by blazing flames on a lotus at the center of a sacred mandala court, no figure, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

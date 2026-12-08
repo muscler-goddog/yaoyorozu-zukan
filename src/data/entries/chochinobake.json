@@ -1,0 +1,23 @@
+{
+"no": "Y00350",
+"id": "chochinobake",
+"name": "提灯お化け",
+"yomi": "ちょうちんおばけ",
+"kind": "妖怪",
+"ch": "灯",
+"col": "#e0a040",
+"short": "古い提灯が裂けて口になり、目が飛び出した道具の妖怪。",
+"keys": [],
+"tags": ["妖怪","付喪神","提灯"],
+"facts": [["分類","妖怪"],["分類補足","付喪神（道具の妖怪）の一つ"],["姿","提灯の裂け目が口になり、舌を出す"],["有名な絵","葛飾北斎『百物語 お岩さん』"]],
+"gtitle": "伝わる力",
+"hook": "古い提灯の破れ目が<strong>口になってベロリ</strong>。お化け屋敷の定番です。",
+"cards": [["物","物を大切に","古い道具の魂","#e0a040"],["夜","夜の明かり","暗がりの不思議","#3a3a5a"],["笑","ユーモア","おばけの定番","#e0a020"]],
+"gnote": {"$ref":"YNOTE"},
+"lead": "古くなった提灯の破れ目が口になり、目が飛び出して舌を出す、付喪神（道具の妖怪）の一つです。夜道で人を驚かすといわれ、お化け屋敷やお祭りの出し物でもおなじみです。",
+"secs": [["北斎のお岩さん","葛飾北斎の『百物語 お岩さん』では、『東海道四谷怪談』のお岩の顔が提灯に浮かび上がる姿が描かれています。"]],
+"rel": [["妖怪",{"$ref":"RYO"}],["道具の妖怪",[["付喪神","道具の妖怪","tsukumogami"],["唐傘お化け","傘の妖怪","karakasa"]]]],
+"src": "各地の民間伝承、妖怪画。",
+"prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, an old torn paper lantern with a gaping mouth, long tongue and bulging eyes glowing in a dark alley, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
+"energy": [["遊び心"],["恐れ"]]
+}

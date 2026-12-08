@@ -1,0 +1,23 @@
+{
+"no": "G30140",
+"id": "shikairyuo",
+"name": "四海竜王",
+"yomi": "しかいりゅうおう",
+"kind": "世界の神話",
+"ch": "海",
+"col": "#1f6a9a",
+"short": "東西南北の四つの海を治める竜の王たち。",
+"keys": ["厄除け","商売繁盛"],
+"tags": ["世界の神話","中国神話","竜王","海","雨"],
+"facts": [["分類","中国の神・仙人"],["四王","東海竜王・西海竜王・南海竜王・北海竜王"],["すまい","海の底の竜宮"],["役割","雨を降らせ、海を治める"]],
+"gtitle": "司るもの",
+"hook": "東西南北の<strong>四つの海</strong>を治める、竜の王さまたちです。",
+"cards": [["水","雨と水","雨を降らせる","#1f6a9a"],["海","航海安全","海の守り","#2f6fd6"],["財","財宝","竜宮の宝","#c99a00"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "中国の伝承で、東西南北の四つの海を治める竜の王たちです。海の底の竜宮に住み、玉皇大帝の命令で雨を降らせると考えられ、雨乞いの対象として信仰されました。",
+"secs": [["如意棒のふるさと","『西遊記』では、孫悟空が東海竜王の竜宮へ押しかけ、海の重しにしていた鉄の柱をもらって如意棒にしたといわれます。"]],
+"rel": [["中国の神々",{"$ref":"RCHN"}],["竜のつながり",[["孫悟空","如意棒をもらった","songoku"],["八大龍王","仏教の龍王","hachidairyuo"],["龍神","日本の龍神","ryujin"]]]],
+"src": "中国の古典（『西遊記』など）、道教の伝承。",
+"prompt": "Traditional Chinese gongbi painting style with fine lines and mineral colors, four dragon kings of the four seas in imperial robes rising from swirling waves around an undersea crystal palace, original design not based on any manga, anime or game, no text. --ar 3:4",
+"sym": "龍、宝珠、海の宮殿"
+}

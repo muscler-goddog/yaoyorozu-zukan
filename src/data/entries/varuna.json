@@ -1,0 +1,23 @@
+{
+"no": "G20130",
+"id": "varuna",
+"name": "ヴァルナ",
+"yomi": "Varuna",
+"kind": "神",
+"ch": "律",
+"col": "#2a5aa8",
+"short": "天空と水、そして宇宙の秩序を守る神。水天のもと。",
+"keys": ["厄除け","心の安らぎ"],
+"tags": ["秩序","水","水天"],
+"facts": [["分類","神（ヒンドゥー教）"],["ヴェーダでは","天空と宇宙の秩序（リタ）を守る神"],["のちの姿","海と水の神"],["乗りもの","マカラ（ワニのような海獣）"],["仏教では","水天"]],
+"gtitle": "ご利益",
+"hook": "宇宙の<strong>ルールと水</strong>を守る、おごそかな神です。",
+"cards": [["正","正しさ","秩序を守る","#2a5aa8"],["水","水の恵み","海と雨","#2f6fd6"],["戒","戒め","うそを見ぬく","#3a3a3a"]],
+"gnote": {"$ref":"HNOTE"},
+"lead": "『リグ・ヴェーダ』の時代には、天空にいて宇宙の秩序（リタ）を守り、人のうそや罪をすべて見ぬく、おごそかな神でした。のちには海や水をつかさどる神とされ、海の怪物マカラに乗った姿で表されます。仏教に入って十二天の水天になりました。",
+"secs": [["ミトラとヴァルナ","ヴァルナは契約の神ミトラとならんでたたえられることが多く、二柱で約束と秩序を守ると考えられていました。"]],
+"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["仏教での姿",[["水天","十二天","suiten"]]],["水のなかま",[["ガンガー","川の女神","ganga"],["綿津見神","日本の海の神","watatsumi"]]]],
+"src": "ヴェーダ、叙事詩、プラーナ文献。",
+"prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Varuna, a majestic deity of cosmic order and waters riding a makara sea creature holding a noose, star-filled sky above the ocean, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "縄、マカラ"
+}

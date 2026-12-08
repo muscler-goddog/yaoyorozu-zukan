@@ -1,0 +1,23 @@
+{
+"no": "B05600",
+"id": "yakuo",
+"name": "薬王菩薩",
+"yomi": "やくおうぼさつ",
+"kind": "仏",
+"ch": "薬",
+"col": "#3a9a7a",
+"short": "人々に良薬をほどこし、心と体の病をいやす菩薩。",
+"keys": ["健康"],
+"tags": ["法華経","良薬","二十五菩薩"],
+"facts": [["分類","仏（菩薩）"],["兄弟","薬上菩薩"],["登場","法華経「薬王菩薩本事品」など"],["ゆかり","阿弥陀来迎の二十五菩薩の一人"]],
+"gtitle": "ご利益",
+"hook": "<strong>よく効く薬</strong>で人々をいやす、医療の菩薩です。",
+"cards": [["癒","病気平癒","良薬を与える","#3a9a7a"],["心","心の病","心もいやす","#3f9b8a"],["献","ささげる心","すべてを捧げた","#c99a00"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "人々に良い薬をほどこして、心と体の病をいやす菩薩です。前世で、兄弟の薬上菩薩とともに、修行者たちに薬をささげた功徳によって菩薩になったといわれます。法華経では、前世で自らの身を灯明としてささげ、仏を供養するほどの深い信仰をもっていたと語られています。",
+"secs": [["薬王菩薩の功徳","法華経では、このお経の教えを聞くことは、病に苦しむ人にとっての良い薬のようなものだと説かれています。"]],
+"rel": [["ゆかりの仏",[["薬師如来","医療の如来","yakushi"],["二十五菩薩","メンバー","nijugobosatsu"]]],["ゆかりのお経",[["法華経","薬王菩薩本事品","hokekyo"]]],["法華経の仏",[["日月浄明徳仏","前世で供養した仏","nichigatsujomyotoku"],["雲雷音宿王華智仏","王子だったときの仏","unraionshukuoke"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Yakuo Bosatsu, a gentle bodhisattva offering a bowl of glowing medicinal herbs, healing light, two brothers, temple garden, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "薬"
+}

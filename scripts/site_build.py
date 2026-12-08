@@ -1,0 +1,222 @@
+"""八百万図鑑 公開用ファイルの組み立て（build.py と preview.py が使う）。
+
+src/（HTML・CSS・JS・データJSON）と img/ から、公開用のファイル一式を作る。
+
+  index.html        HTMLの骨組み（src/amaterasu.html から。CSS と JS は外部ファイルで読む）
+  style.css         src/css/style.css（@embed(img/embedded/…) は img/ui/… への参照に置き換え）
+  app.js            src/js/*.js を src/amaterasu.html の /*@include*/ の順につないだもの
+  data/shared.json  共有の一覧・注記（src/data/shared.json）
+  data/index.json   一覧・検索・占いに使う項目（起動時に読む）
+  data/d/<区分>.json 詳細ページ用の項目（開いたときに読む。図鑑番号200ごとに1ファイル）
+  img/<名前>_l.webp 図鑑の画像（img/*_l.webp を 480x640・WebP品質80 に縮小。従来と同じ処理）
+  img/ui/…          デザイン用画像（img/embedded/ をそのまま）
+
+ファイルの読み方は Reader で切り替える（手元のファイル／git のコミット）。
+"""
+import hashlib
+import io
+import json
+import re
+import subprocess
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+ENTRY = 'src/amaterasu.html'
+INCLUDE = re.compile(r'/\*@include ([\w./-]+)\*/')
+EMBED = re.compile(r'@embed\(img/embedded/([\w.-]+)\)')
+STYLE_BLOCK = re.compile(r'<style>\s*/\*@include ([\w./-]+)\*/\s*</style>')
+SCRIPT_BLOCK = re.compile(r'<script>\n\{\n(.*?)\n\}\n</script>', re.S)
+NOPFX = 'GBADYMKFUPCSN'
+# 詳細ページでだけ使う項目（起動時には読まない）
+DETAIL = ('gtitle', 'hook', 'gnote', 'lead', 'secs', 'rel', 'src', 'prompt',
+          'shingon', 'shnote', 'shtitle', 'shhook', 'kyo', 'ktitle', 'sym', 'prof')
+IMG_SIZE, IMG_QUALITY = (480, 640), 80
+
+
+class LocalReader:
+    """手元の作業中ファイル"""
+    def text(self, p):
+        with open(ROOT / p, encoding='utf-8', newline='') as fp:
+            return fp.read()
+
+    def bytes(self, p):
+        return (ROOT / p).read_bytes()
+
+    def list(self, d, suffix=''):
+        base = ROOT / d
+        return sorted(f'{d}/{f.name}' for f in base.iterdir() if f.is_file() and f.name.endswith(suffix)) if base.is_dir() else []
+
+    def key(self, p):
+        st = (ROOT / p).stat()
+        return f'{p}:{st.st_size}:{st.st_mtime_ns}'
+
+
+class GitReader:
+    """git のコミット（main・chatgpt などのプレビュー用）"""
+    def __init__(self, sha):
+        self.sha = sha
+        out = subprocess.run(['git', 'ls-tree', '-r', sha], cwd=ROOT, capture_output=True, check=True).stdout.decode('utf-8')
+        self.blobs = {}
+        for line in out.splitlines():
+            meta, path = line.split('\t', 1)
+            self.blobs[path.strip('"')] = meta.split()[2]
+
+    def bytes(self, p):
+        return subprocess.run(['git', 'cat-file', 'blob', self.blobs[p]], cwd=ROOT, capture_output=True, check=True).stdout
+
+    def text(self, p):
+        return self.bytes(p).decode('utf-8')
+
+    def many(self, paths):
+        """多数のファイルをまとめて読む"""
+        ids = '\n'.join(self.blobs[p] for p in paths) + '\n'
+        out = subprocess.run(['git', 'cat-file', '--batch'], cwd=ROOT, input=ids.encode(), capture_output=True, check=True).stdout
+        res, i = {}, 0
+        for p in paths:
+            j = out.index(b'\n', i)
+            size = int(out[i:j].split()[2])
+            res[p] = out[j + 1:j + 1 + size]
+            i = j + 1 + size + 1
+        return res
+
+    def list(self, d, suffix=''):
+        pre = d + '/'
+        return sorted(p for p in self.blobs if p.startswith(pre) and '/' not in p[len(pre):] and p.endswith(suffix))
+
+    def key(self, p):
+        return self.blobs[p]
+
+    def exists(self, p):
+        return p in self.blobs
+
+
+def h(b):
+    return hashlib.sha256(b).hexdigest()[:10]
+
+
+def dumps(o):
+    return json.dumps(o, ensure_ascii=False, separators=(',', ':'))
+
+
+def shard_key(no):
+    """詳細ファイルの区分：図鑑番号の頭文字＋番号を200で割った値（例 B00427 → B002）。番号が増えても既存の区分は変わらない"""
+    if not no:
+        return '_'
+    return f'{no[0]}{int(no[1:]) // 200:03d}'
+
+
+def sort_key(e):
+    no = e.get('no') or ''
+    return (NOPFX.index(no[0]) if no and no[0] in NOPFX else 99, no)
+
+
+def read_entries(r):
+    paths = r.list('src/data/entries', '.json')
+    raw = r.many(paths) if hasattr(r, 'many') else {p: r.bytes(p) for p in paths}
+    entries = []
+    for p in paths:
+        try:
+            e = json.loads(raw[p].decode('utf-8'))
+        except ValueError as ex:
+            raise ValueError(f'{p} の JSON が読めません：{ex}')
+        if e.get('id') + '.json' != Path(p).name:
+            raise ValueError(f'{p}：ファイル名と id（{e.get("id")}）が違います')
+        entries.append(e)
+    return entries
+
+
+def make_image(r, p, cache):
+    from PIL import Image
+    k = r.key(p)
+    if cache is not None and k in cache:
+        return cache[k]
+    with Image.open(io.BytesIO(r.bytes(p))) as im:
+        im.thumbnail(IMG_SIZE, Image.LANCZOS)
+        b = io.BytesIO()
+        im.save(b, 'WEBP', quality=IMG_QUALITY)
+    if cache is not None:
+        cache[k] = b.getvalue()
+    return b.getvalue()
+
+
+def build_site(r=None, img_cache=None):
+    """公開用ファイル一式を {パス: bytes} で返す"""
+    r = r or LocalReader()
+    out = {}
+    html = r.text(ENTRY)
+    inc = lambda m: (lambda t: t[:-1] if t.endswith('\n') else t)(r.text('src/' + m.group(1)))
+
+    # 画像
+    imgs = {}
+    for p in r.list('img', '_l.webp'):
+        name = Path(p).name
+        out['img/' + name] = make_image(r, p, img_cache)
+        imgs['img/' + name] = f'img/{name}?v={h(out["img/" + name])}'
+    for p in r.list('img/embedded'):
+        out['img/ui/' + Path(p).name] = r.bytes(p)
+    ui = lambda m: f'img/ui/{m.group(1)}?v={h(out["img/ui/" + m.group(1)])}'
+
+    # データ
+    entries = read_entries(r)
+    seen = {}
+    for e in entries:
+        if e.get('no'):
+            if e['no'] in seen:
+                raise ValueError(f'図鑑番号が重複しています：{e["no"]}（{seen[e["no"]]}・{e["id"]}）')
+            seen[e['no']] = e['id']
+    entries.sort(key=sort_key)
+    index, energy, where, shards = [], {}, {}, {}
+    for e in entries:
+        idx, det = {}, {}
+        for k, v in e.items():
+            if k == 'energy':
+                energy[e['id']] = v
+            elif k in DETAIL:
+                det[k] = v
+            else:
+                idx[k] = v
+        index.append(idx)
+        sk = shard_key(e.get('no'))
+        where[e['id']] = sk
+        shards.setdefault(sk, {})[e['id']] = det
+    out['data/shared.json'] = r.bytes('src/data/shared.json')
+    json.loads(out['data/shared.json'])  # 構文確認
+    out['data/index.json'] = dumps({'e': index, 'x': energy, 'd': where}).encode()
+    for sk, d in shards.items():
+        out[f'data/d/{sk}.json'] = dumps(d).encode()
+    ver = {p: h(b) for p, b in out.items() if p.startswith('data/')}
+
+    # CSS
+    m = STYLE_BLOCK.search(html)
+    if not m:
+        raise ValueError(f'{ENTRY} に <style>/*@include …*/</style> がありません')
+    css = EMBED.sub(ui, r.text('src/' + m.group(1)))
+    out['style.css'] = css.encode('utf-8')
+    html = html[:m.start()] + f'<link rel="stylesheet" href="style.css?v={h(out["style.css"])}">' + html[m.end():]
+
+    # JavaScript
+    m = SCRIPT_BLOCK.search(html)
+    if not m:
+        raise ValueError(f'{ENTRY} にスクリプトの読み込み順（<script>{{ … }}</script>）がありません')
+    body = EMBED.sub(ui, INCLUDE.sub(inc, m.group(1)))
+    app = ('/* 八百万図鑑 app.js：scripts/build.py が src/ から作るファイル。直接編集しない */\n'
+           '(()=>{\n'
+           f'const DATA_VER={dumps(ver)};\n'
+           f'const IMGS={dumps(imgs)};\n'
+           'const dataFetch=p=>fetch(p+(DATA_VER[p]?"?v="+DATA_VER[p]:""),{priority:"high"}).then(r=>{if(!r.ok)throw new Error(p+" "+r.status);return r.json()});\n'
+           'Promise.all([dataFetch("data/shared.json"),dataFetch("data/index.json")]).then(([DATA_SHARED_RAW,DATA_INDEX])=>{\n'
+           '{\n' + body + '\n}\n'
+           '},err=>{console.error(err);const a=document.getElementById("app");'
+           'if(a)a.innerHTML=\'<main class="wrap"><p>データを読み込めませんでした。ページを再読み込みしてください。</p></main>\'});\n'
+           '})();\n')
+    out['app.js'] = app.encode('utf-8')
+    html = html[:m.start()] + f'<script src="app.js?v={h(out["app.js"])}"></script>' + html[m.end():]
+    if '@embed(' in html or '@include' in html:
+        raise ValueError(f'{ENTRY} に置き換えられない @embed/@include が残っています')
+    out['index.html'] = html.encode('utf-8')
+    return out
+
+
+def is_split(r):
+    """データ分離後の構成か（src/data/entries/ がある）"""
+    return bool(r.list('src/data/entries', '.json'))

@@ -1,0 +1,23 @@
+{
+"no": "G00800",
+"id": "amanosagume",
+"name": "天探女（アメノサグメ）",
+"yomi": "あめのさぐめ",
+"kind": "神",
+"ch": "探",
+"col": "#5a3a5a",
+"short": "人の心をさぐり当てる女神。天邪鬼のもとになったともいわれる。",
+"keys": ["未来"],
+"tags": ["天邪鬼","占い","天若日子"],
+"facts": [["分類","神（神道）"],["登場","古事記（国譲りの場面）"],["性格","人の心をさぐり当てる、占いや予言をする女"],["のちの姿","天邪鬼のもとになったという説"]],
+"gtitle": "ご利益",
+"hook": "人の<strong>心の中をさぐる</strong>ふしぎな女神。天邪鬼のルーツともいわれます。",
+"cards": [["見","見ぬく力","心をさぐる","#5a3a5a"],["知","予言","先を読む","#8e3fa8"],["戒","戒め","言葉に注意","#3a3a3a"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "国譲りの使者として地上へ降りた天若日子に仕えていた女です。天から様子を見に来た雉の鳴女の声を聞くと、「この鳥は鳴き声が不吉なので、射殺してしまいましょう」と天若日子にすすめました。その結果、天若日子は返し矢で命を落とすことになります。名前は「天の心をさぐる女」という意味とされます。",
+"secs": [["天邪鬼","人の心を読んで、わざと逆のことをする妖怪「天邪鬼」は、天探女がもとになったともいわれます。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["天若日子","仕えた相手","amenowakahiko"],["天邪鬼","もとになったとも","amanojaku"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、『延喜式』、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Ame-no-Sagume, an enigmatic woman with knowing eyes listening to a pheasant on a tree branch, shadowy and mysterious, moonlit, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "鳴き声を聞く耳"
+}

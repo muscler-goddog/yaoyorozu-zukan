@@ -1,0 +1,23 @@
+{
+"no": "G00490",
+"id": "suseri",
+"name": "須勢理毘売（スセリビメ）",
+"yomi": "すせりびめ",
+"kind": "神",
+"ch": "勢",
+"col": "#a83a6a",
+"short": "スサノオの娘で、オオクニヌシの正妻。夫の試練を知恵で助けた。",
+"keys": ["縁結び","勝運"],
+"tags": ["出雲","夫婦","試練"],
+"facts": [["分類","神（神道）"],["父","須佐之男命"],["夫","大国主命"],["主な神社","出雲大社の御向社（島根）など"]],
+"gtitle": "ご利益",
+"hook": "父の試練から夫を助けた、<strong>情熱的で頼もしい妻</strong>の女神です。",
+"cards": [["縁","縁結び","ひとめぼれの恋","#a83a6a"],["守","守り","夫を守る知恵","#3f9b8a"],["勝","試練に勝つ","困難を乗りこえる","#d23a1c"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "スサノオの娘で、根の国を訪れたオオクニヌシとひとめで恋に落ちました。父スサノオはオオクニヌシに、蛇やむかでの部屋に寝かせるなどの試練を与えますが、スセリビメはそれを払う不思議な布（比礼）をこっそり渡して夫を助けました。最後は二人で根の国から逃げ出し、オオクニヌシの正妻になりました。",
+"secs": [["やきもちの歌","オオクニヌシにはたくさんの妻がいたため、スセリビメはとてもやきもちを焼いたと語られています。二人が仲直りする歌のやりとりも、古事記に残されています。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["家族",[["須佐之男命","父","susanoo"],["大国主命","夫","okuninushi"],["櫛名田比売","母とされることも","kushinada"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Suseri-bime, a spirited princess handing a magical shimmering scarf to her beloved in a dark underworld palace with serpents, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "比礼（ひれ）"
+}

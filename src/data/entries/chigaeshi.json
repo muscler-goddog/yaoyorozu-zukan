@@ -1,0 +1,23 @@
+{
+"no": "G01010",
+"id": "chigaeshi",
+"name": "道反之大神（チガエシノオオカミ）",
+"yomi": "ちがえしのおおかみ",
+"kind": "神",
+"ch": "塞",
+"col": "#6a6a6a",
+"short": "黄泉の入り口をふさいだ大岩そのものの神。",
+"keys": ["厄除け"],
+"tags": ["黄泉比良坂","岩","境の神"],
+"facts": [["分類","神（神道）"],["正体","千引の岩（千人で引くほどの大岩）"],["場所","黄泉比良坂"],["別名","黄泉戸大神（よみどのおおかみ）"]],
+"gtitle": "ご利益",
+"hook": "あの世とこの世の境を<strong>ふさぐ大岩</strong>が神になったものです。",
+"cards": [["守","厄除け","悪いものを通さない","#3a3a3a"],["固","ゆるがない","大岩の守り","#6a6a6a"],["断","区切り","過去との区切り","#2f6fd6"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "黄泉の国から逃げ帰ったイザナギは、追ってきたイザナミとの間を、千人で引くほどの大岩（千引の岩）でふさぎました。この岩は、悪いものを追い返したことから道反之大神と呼ばれ、神としてまつられました。この世とあの世の境を守る神とされます。",
+"secs": [["黄泉比良坂","島根県松江市（旧東出雲町）には「黄泉比良坂」とされる場所があり、大きな岩が置かれています。"],["境の神","村の境で悪いものを防ぐ道祖神とも、考え方が通じています。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["イザナギ・イザナミの物語",[["伊邪那岐命","","izanagi"],["伊邪那美命","","izanami"]]],["ゆかりの神",[["道祖神","境の神","dosojin"],["意富加牟豆美命","桃の神","okamuzumi"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Chigaeshi-no-Okami, an immense boulder sealing a dark slope to the underworld, faint divine light on its surface, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "千引の岩"
+}

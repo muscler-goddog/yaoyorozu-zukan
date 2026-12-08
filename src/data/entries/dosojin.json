@@ -1,0 +1,22 @@
+{
+"no": "G00710",
+"id": "dosojin",
+"name": "道祖神",
+"yomi": "どうそじん",
+"kind": "神",
+"ch": "道",
+"col": "#7a8a5a",
+"short": "村の境や道ばたで、悪いものが入ってくるのを防ぐ道の神。",
+"keys": ["厄除け","縁結び"],
+"tags": ["道","村の守り","どんど焼き"],
+"facts": [["分類","神（神道・神仏習合）"],["まつられる場所","村の境、峠、辻（交差点）"],["姿","石碑や石像。男女が並ぶ双体道祖神も多い"],["別名","さいの神、道陸神など"],["同一視","猿田毘古神"]],
+"gtitle": "ご利益",
+"hook": "村の入り口に立って<strong>悪いものを通さない</strong>、道ばたの守り神です。",
+"cards": [["守","厄除け","村を守る","#7a8a5a"],["道","旅の安全","道の神","#2f6fd6"],["縁","縁結び","仲良し夫婦の像","#d6489a"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "村の境や峠、道の分かれ目などにまつられ、外から病気や災いが入ってくるのを防ぐ神です。旅人の安全も守ります。長野県や群馬県などには、男女の神が手を取り合ったり寄りそったりする「双体道祖神」の石像がたくさん残っていて、縁結びや子孫繁栄の神としても親しまれています。",
+"secs": [["どんど焼き","小正月に正月飾りを燃やす「どんど焼き（さいの神）」は、道祖神のお祭りとして行われる地域が多いです。"],["猿田彦","天孫降臨で道案内をした猿田毘古神と、同じ神と考えられることもあります。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["道の神",[["猿田毘古神","道案内の神","sarutahiko"],["地蔵菩薩","道ばたの守り","jizo"],["塩椎神","道を教える神","shiotsuchi"]]]],
+"src": "各地の寺社の縁起、民間信仰。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, a pair of weathered stone dosojin figures of a man and woman holding hands at a rural crossroads in Shinano, mountains and flowers, warm afternoon, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

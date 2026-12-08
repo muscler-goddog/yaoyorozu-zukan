@@ -1,0 +1,23 @@
+{
+"no": "Y15020",
+"id": "hanakosan",
+"name": "トイレの花子さん",
+"yomi": "といれのはなこさん",
+"kind": "妖怪",
+"ch": "花",
+"col": "#c84a5a",
+"short": "学校の3番目のトイレに出るという、学校の怪談の代表的な存在。",
+"keys": [],
+"tags": ["妖怪","学校の怪談","都市伝説"],
+"facts": [["分類","妖怪"],["出る場所","学校の女子トイレの3番目の個室"],["呼び出し方","ノックして「花子さん、遊びましょう」と言う"],["姿","おかっぱ頭に赤いスカートの女の子"],["広まった時期","1980〜90年代に全国で有名に"]],
+"gtitle": "伝わる力",
+"hook": "「花子さん、遊びましょう」。<strong>学校のトイレ</strong>に出るといわれる女の子です。",
+"cards": [["遊","遊び心","子どもの怪談","#c84a5a"],["戒","戒め","ふざけすぎない","#3a3a3a"],["友","友だち","怪談で仲良く","#3f9b8a"]],
+"gnote": {"$ref":"YNOTE"},
+"lead": "学校の女子トイレの3番目の個室をノックして「花子さん、遊びましょう」と呼ぶと、「はーい」と返事がする、という学校の怪談です。おかっぱ頭に赤いスカートの女の子の姿で語られることが多く、1980年代から90年代にかけて、本や映画、テレビを通じて全国で知られるようになりました。",
+"secs": [["学校の怪談","音楽室の肖像画の目が動く、理科室の人体模型が走る、などとならぶ「学校の七不思議」の代表格です。"]],
+"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["口裂け女","昭和の都市伝説","kuchisakeonna"],["座敷童子","子どもの妖怪","zashiki"]]]],
+"src": "各地の民間伝承、妖怪画、現代の都市伝説。",
+"prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a girl with a bob haircut and red skirt faintly visible behind a school restroom stall door, dim afternoon light, spooky but child-friendly, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
+"energy": [["遊び心"],["孤独","恐れ"]]
+}

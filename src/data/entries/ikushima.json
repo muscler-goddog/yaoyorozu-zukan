@@ -1,0 +1,23 @@
+{
+"no": "G01140",
+"id": "ikushima",
+"name": "生島足島神",
+"yomi": "いくしまたるしまのかみ",
+"kind": "神",
+"ch": "島",
+"col": "#5a8a5a",
+"short": "日本の国土そのものの神。大地に生命と満ちたりた力を与える。",
+"keys": ["開運","健康"],
+"tags": [],
+"facts": [["分類","神（神道）"],["構成","生島大神（生命力）、足島大神（満ちたりた力）"],["主な神社","生島足島神社（長野・上田）"],["宮中","宮中の神祇官でもまつられた"]],
+"gtitle": "ご利益",
+"hook": "日本の<strong>国土そのもの</strong>を守る、大地の二柱の神です。",
+"cards": [["地","国土の守り","大地の神","#3f9b3a"],["寿","生命力","生きる力","#3f9b8a"],["満","満ちたりる","足りる力","#c99a00"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "日本の国土そのものを神としてまつったもので、生島大神は万物を生み育てる力、足島大神はすべてを満ちたりたものにする力を表すとされます。古代には宮中でもまつられ、天皇が即位するときにも大切にされた神です。",
+"secs": [["生島足島神社","長野県上田市の生島足島神社は、池に浮かぶ島に本殿があり、本殿の内部に床がなく大地そのものを神体としています。"],["武田信玄","戦国時代の武田信玄は、この神社に願文を奉納したことで知られています。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["大地の神",[["国之常立神","大地の根源","kuninotokotachi"],["大山津見神","山の神","oyamatsumi"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, two earth deities embodying the islands of Japan, green land rising from the sea with life flourishing, a shrine on a pond island, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "島、大地"
+}

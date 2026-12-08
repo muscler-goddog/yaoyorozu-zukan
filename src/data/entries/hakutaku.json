@@ -1,0 +1,22 @@
+{
+"no": "M00270",
+"id": "hakutaku",
+"name": "白澤",
+"yomi": "はくたく",
+"kind": "神獣・霊獣",
+"ch": "澤",
+"col": "#e0d8c8",
+"short": "あらゆる妖怪の知識をもつ、人の言葉を話す霊獣。",
+"keys": ["厄除け","学業","健康"],
+"tags": ["神獣・霊獣","東洋"],
+"facts": [["分類","霊獣・幻獣"],["姿","人の顔に獅子や牛のような体、体に多くの目をもつ姿で描かれることも"],["伝説","黄帝に1万1520種の妖怪の知識を教えた"],["お守り","「白澤図」は旅の魔除けとして使われた"]],
+"gtitle": "ご利益",
+"hook": "世の中の<strong>すべての妖怪</strong>を知っている、物知りの霊獣です。",
+"cards": [["智","知恵","すべてを知る","#e0d8c8"],["守","魔除け","白澤図のお守り","#3f9b8a"],["癒","病除け","疫病から守る","#2f6fd6"]],
+"gnote": {"$ref":"BNOTE"},
+"lead": "人の言葉を話す霊獣で、中国の伝説では、黄帝が東の海辺で出会ったとき、世の中の1万1520種類の妖怪や悪霊のことを教えたといわれます。黄帝はそれを図にまとめさせ、これが「白澤図」になったと伝えられます。",
+"secs": [["旅のお守り","江戸時代の日本では、白澤の絵を枕元に置いたり、旅に持って行ったりすると、悪い夢や災いをよけられると信じられていました。"]],
+"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["霊獣のなかま",[["麒麟","仁の霊獣","kirin"],["獏","悪夢を食べる","baku"]]]],
+"src": "中国の古典、江戸時代の民間信仰。",
+"prompt": "Medieval bestiary illumination style with gold leaf, Bai Ze, a wise white beast with a gentle human face and many eyes along its body, speaking to an ancient emperor beside the sea, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}
