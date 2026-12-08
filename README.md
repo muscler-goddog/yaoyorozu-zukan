@@ -67,6 +67,8 @@ HTML・CSS・JavaScript・データ（JSON）・画像を別々のファイル�
 | `src/js/elements.js` | 科学：元素の一覧データ（118件）、周期表の表示とカーソルで出る説明 | Claude Code |
 | `src/js/scenes.js` | 詳細ページの背景（SVG） | ChatGPT・Claude Code |
 | `src/js/top.js` | トップ・分類タブ・カード・一覧・お気に入り・家系図 | ChatGPT・Claude Code |
+| `src/js/symbols.js` | 図形のシンボル（一覧カードの印・詳細ページの紋章で漢字のかわりに描く） | Claude Code |
+| `src/js/heroart.js` | 詳細ページ上部の絵（専用の画像がない項目）：カテゴリごとの背景と中央の紋章 | Claude Code |
 | `src/js/mandala.js` | 曼荼羅の地図 | ChatGPT・Claude Code |
 | `src/js/entry.js` | 詳細ページ・プロフィール・登録データ一覧 | ChatGPT・Claude Code |
 | `src/js/tarot.js` | タロット（データ・表示・3枚引き） | ChatGPT・Claude Code |
