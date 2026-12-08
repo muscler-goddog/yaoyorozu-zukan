@@ -37,7 +37,14 @@ document.addEventListener("click",ev=>{
   vdSyncFav();
   return;
  }
- if(ev.target.closest("#fav-open")){
+ const spn=ev.target.closest("[data-spnav=zukan]");
+ if(spn){
+  const wasFav=vdFavMode;vdLeaveFav();
+  if(location.hash.slice(1))location.hash="";
+  else{if(wasFav)list();window.scrollTo(0,0)}
+  return;
+ }
+ if(ev.target.closest("#fav-open,[data-fav-open]")){
   vdFavMode=!vdFavMode;
   vdSyncFav();
   if(location.hash.slice(1))location.hash="";
@@ -83,3 +90,5 @@ if(backToTop){
  });
  updateBackToTop();
 }
+/* 画面幅がスマートフォン版とPC版の境目をまたいだら、一覧・詳細を描き直す */
+if(SP_MQ&&SP_MQ.addEventListener)SP_MQ.addEventListener("change",()=>{if($("cards")){renderTabs();list();paintTop()}else if(location.hash.slice(1))route()});

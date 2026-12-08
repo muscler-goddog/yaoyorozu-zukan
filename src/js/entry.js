@@ -74,11 +74,13 @@ const detailsMarkup=e=>{const k=kd(e);const set=DETAIL_SETS[k]||DETAIL_SETS["神
    o+=x[0]==="p"?`<p>${x[1]}</p>`:x[0]==="s"?`<h4>${x[1]}</h4><div>${x[2]}</div>`:x[1]}
   flush();return o};
  /* 文字だけの短い項目（facts の行と出典）は1つの枠にまとめ、文章や関連リンクのある項目だけ個別の枠で出す */
- const box=(label,tag,inner)=>`<div class="dtl-item"><h3 class="dtl-head"><span class="dtl-l">${esc(label)}</span>${tag?`<span class="dtl-tag">${esc(tag)}</span>`:""}</h3><div class="dtl-body">${inner}</div></div>`;
+ const box=(label,tag,inner,i)=>{const hd=`<span class="dtl-l">${esc(label)}</span>${tag?`<span class="dtl-tag">${esc(tag)}</span>`:""}`;
+  /* スマートフォン版は長い項目を折りたたむ（最初の項目だけ開いておく） */
+  return isSP()?`<details class="dtl-item dtl-fold"${i?"":" open"}><summary class="dtl-head">${hd}</summary><div class="dtl-body">${inner}</div></details>`:`<div class="dtl-item"><h3 class="dtl-head">${hd}</h3><div class="dtl-body">${inner}</div></div>`};
  const big=[],small=[];
  for(const [label,tag,...bs] of set){const xs=bs.flatMap(b=>B[b]||[]);if(!xs.length)continue;
   const short=bs.includes("source")||xs.every(x=>x[0]==="f");(short?small:big).push([label,tag,xs])}
- const items=big.map(([label,tag,xs])=>box(label,tag,body(xs))).join("")+(small.length?`<div class="dtl-item dtl-sum">${small.map(([label,tag,xs])=>`<div class="dtl-sub"><h4 class="dtl-subh"><span>${esc(label)}</span>${tag?`<span class="dtl-tag">${esc(tag)}</span>`:""}</h4>${body(xs)}</div>`).join("")}</div>`:"");
+ const items=big.map(([label,tag,xs],i)=>box(label,tag,body(xs),i)).join("")+(small.length?`<div class="dtl-item dtl-sum">${small.map(([label,tag,xs])=>`<div class="dtl-sub"><h4 class="dtl-subh"><span>${esc(label)}</span>${tag?`<span class="dtl-tag">${esc(tag)}</span>`:""}</h4>${body(xs)}</div>`).join("")}</div>`:"");
  return items?`<section class="dtl"><h2 class="ptitle">詳細情報</h2><div class="dtl-list">${items}</div><p class="pnote">※区分のタグは、宗教・神話・伝承・科学・占い・スピリチュアルなど情報の性質を示します。</p></section>`:""};
 
 const realPrompt=e=>{const strip=x=>String(x).replace(/<[^>]+>/g,"");
@@ -176,6 +178,8 @@ const paintTop=()=>{const sh=$("show");const T=TABS.find(t=>t[0]===tab)||TABS[0]
  $("tsub").innerHTML=th[1];
  document.querySelectorAll(".tchips button").forEach(b=>b.classList.toggle("on",b.dataset.jt===tab));
  if(!sh)return;
+ /* スマートフォン版はTOPの大きな絵を出さないので、絵も読み込まない */
+ if(isSP()){clearInterval(window._rot);window._il=[];sh.innerHTML="";return}
  let il=list.filter(e=>e.img);if(tab==="すべて"&&!good&&byId.amaterasu&&byId.amaterasu.img)il=[byId.amaterasu,...il.filter(e=>e.id!=="amaterasu")];
  const n=new Date().getDate(),pick=a=>a.map((e,i)=>[e,(i*7+n)%97]).sort((x,y)=>x[1]-y[1]).map(x=>x[0]);
  const others=pick(list.filter(e=>!e.img));

@@ -100,6 +100,21 @@ const card=e=>{
  const yomi=String(e.yomi||"").split("／")[0].trim();
  return `<a class="card vc em${seal?" seven-buddha-card":""}" data-kind="${esc(kd(e))}" href="#${e.id}" style="--c:${seal?seal.wash.slice(0,7):e.col};--k:${(TICON[kd(e)]||["","#c9a24a"])[1]};--frame-color:${cardDesign.theme(kd(e))[0]}${seal?`;--seal-ink:${seal.ink};--seal-wash:${seal.wash}`:""}">${cardDesign.frame(kd(e))}<span class="thumb emb" aria-hidden="true">${cardRing(e)}<span class="stamp" style="--c:${seal?seal.wash.slice(0,7):e.col}">${stamp}</span>${yomi?`<span class="emb-yomi${[...yomi].length>11?" long":""}">${esc(yomi)}</span>`:""}</span><small class="no">${e.no}</small><b>${fitName(e.name)}</b></a>`;
 };
+/* スマートフォン版の一覧行：シンボル・読み・名前・分類／中分類・矢印（画像は読み込まない） */
+const rowCls=new Map();
+const rowClass=e=>{if(rowCls.has(e.id))return rowCls.get(e.id);let v;
+ if(e.fortune)v=e.kind+(e.fsub?"／"+e.fsub:"");
+ else{const T=TABS.find(t=>t[0]!=="すべて"&&t[1](e)),S=T&&T[2].find(x=>x[1](e));v=T?T[0]+(S?"／"+S[0]:""):kd(e)}
+ rowCls.set(e.id,v);return v};
+const ROW_ARROW='<svg class="ri-arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>';
+const row=e=>{
+ if(e.fortune){const x=e.fortune.item,c=x.color||"#d8acd9";
+  return `<a class="ri" href="#${esc(e.id)}" data-kind="${esc(e.kind)}" style="--rc:${c};--sc:${c}"><span class="ri-sym" aria-hidden="true">${esc(x.symbol||"札")}</span><span class="ri-txt"><b class="ri-name">${esc(e.name)}</b><small class="ri-cat">${esc(rowClass(e))}</small></span>${ROW_ARROW}</a>`}
+ const k=kd(e),seal=Object.hasOwn(sevenBuddhaSeals,e.id)?sevenBuddhaSeals[e.id]:null;
+ const sym=seal?`<svg viewBox="22 16 176 176" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="2.4">${seal.art}</g></svg>`:esc(e.ch||"");
+ const yomi=String(e.yomi||"").split("／")[0].trim();
+ return `<a class="ri" href="#${esc(e.id)}" data-kind="${esc(k)}" style="--rc:${cardDesign.theme(k)[0]};--sc:${seal?seal.wash.slice(0,7):e.col}${seal?`;--si:${seal.ink}`:""}"><span class="ri-sym${seal?" seal":""}" aria-hidden="true">${sym}</span><span class="ri-txt">${yomi?`<small class="ri-yomi">${esc(yomi)}</small>`:""}<b class="ri-name">${esc(e.name)}</b><small class="ri-cat">${esc(rowClass(e))}</small></span>${ROW_ARROW}</a>`;
+};
 const curTab=()=>TABS.find(t=>t[0]===tab)||TABS[0];
 const TICON={"すべて":["全","#c9361b"],"神":["神","#c98a1a"],"仏":["仏","#b8862a"],"天使":["翼","#6a8ad0"],"悪魔":["魔","#a8203a"],"宇宙的存在":["星","#6a5ad0","宇宙"],"妖怪":["妖","#d0602a"],"神獣・霊獣":["獣","#2f9a6a","神獣"],"パワーストーン":["石","#9a5ad0","石"],"惑星":["惑","#3a6ad8"],"星座":["座","#4a5ab0"],"数字":["数","#d07a1a"],"タロットカード":["札","#b99ad9"],"神使":["使","#c87a3a"],"花":["花","#d06a9a"],"音・周波数":["音","#2a9aa0"],"チャクラ":["輪","#b0508a"],"気・オーラ":["気","#3fa88a"],"図形":["図","#8a6ad0"],"神具・法具":["具","#b8902a"],"縁起物":["福","#d0503a"],"元素":["元","#4a8ad8"]};
 const CAT={"すべて":"all","神":"kami","天使":"kami","仏":"hotoke","悪魔":"akuma","妖怪":"yokai","神獣・霊獣":"shinju","惑星":"cosmos","星座":"cosmos","宇宙的存在":"cosmos","数字":"kazu","タロットカード":"kazu","パワーストーン":"all","神使":"kami","花":"all","音・周波数":"cosmos","チャクラ":"cosmos","気・オーラ":"cosmos","図形":"kazu","神具・法具":"kami","縁起物":"kami","元素":"cosmos"};
@@ -115,9 +130,13 @@ const renderTabs=()=>{document.body&&document.body.dataset&&(document.body.datas
  const gF=e=>grp==="すべて"||GROUPS.find(g=>g[0]===grp)[1].includes(kindOf(e));
  $("tabs").innerHTML=[["すべて",null,"全","#c9361b"],...GROUPS].map(([n,cats,ic,col])=>{const c=allEntries().filter(e=>inGroup(e,n)).length;return `<button role="tab" data-g="${n}" aria-selected="${!isKinshipRoute()&&n===grp}" style="--c:${col}"><i aria-hidden="true">${ic}</i><span class="ln">${n}</span><span class="sn" aria-hidden="true">${n}</span><small>${c}</small></button>`}).join("")+(KINSHIP_ENABLED?`<button type="button" role="tab" data-kinship aria-selected="${isKinshipRoute()}" style="--c:#c5a675"><i aria-hidden="true">系</i><span class="ln">家系図</span><span class="sn" aria-hidden="true">家系図</span></button>`:"");
  const T=curTab();const cats=grp==="すべて"?TABS.slice(1).map(t=>t[0]):GROUPS.find(g=>g[0]===grp)[1];
- const row1=[["すべて",e=>gF(e)],...cats.map(c=>[c,TABS.find(t=>t[0]===c)[1]])].map(([n,f])=>{const c=allEntries().filter(e=>gF(e)&&f(e)).length;const ic=TICON[n]||["","#c9a24a"];return `<button data-c="${n}" aria-pressed="${n===tab}" style="--c:${ic[1]}">${n}<small>${c}</small></button>`}).join("");
- const row2=T[2].length&&tab!=="すべて"?[["すべて",T[1]],...T[2]].map(([n,f])=>{const c=allEntries().filter(e=>T[1](e)&&f(e)).length;const v=n==="すべて"?"":n;return `<button data-s="${v}" aria-pressed="${v===sub}">${n}<small>${c}</small></button>`}).join(""):"";
- $("subtabs").innerHTML=`<div class="crow">${row1}</div>${row2?`<div class="srow">${row2}</div>`:""}`;layerShiori();
+ const opt1=[["すべて",e=>gF(e)],...cats.map(c=>[c,TABS.find(t=>t[0]===c)[1]])].map(([n,f])=>[n,allEntries().filter(e=>gF(e)&&f(e)).length]);
+ const opt2=T[2].length&&tab!=="すべて"?[["すべて",T[1]],...T[2]].map(([n,f])=>[n,allEntries().filter(e=>T[1](e)&&f(e)).length]):[];
+ const row1=opt1.map(([n,c])=>{const ic=TICON[n]||["","#c9a24a"];return `<button data-c="${n}" aria-pressed="${n===tab}" style="--c:${ic[1]}">${n}<small>${c}</small></button>`}).join("");
+ const row2=opt2.map(([n,c])=>{const v=n==="すべて"?"":n;return `<button data-s="${v}" aria-pressed="${v===sub}">${n}<small>${c}</small></button>`}).join("");
+ /* スマートフォン版：カテゴリ・中分類はプルダウン（PCでは CSS で隠す） */
+ const spsel=`<div class="spsel"><label class="${tab!=="すべて"?"on":""}"><span>カテゴリ</span><select data-sp="c" aria-label="カテゴリ">${opt1.map(([n,c])=>`<option value="${esc(n)}"${n===tab?" selected":""}>${esc(n)}（${c}）</option>`).join("")}</select></label><label class="${sub?"on":""}"><span>中分類</span><select data-sp="s" aria-label="中分類"${opt2.length?"":" disabled"}>${opt2.length?opt2.map(([n,c])=>{const v=n==="すべて"?"":n;return `<option value="${esc(v)}"${v===sub?" selected":""}>${esc(n)}（${c}）</option>`}).join(""):`<option>${tab==="すべて"?"カテゴリを選択":"なし"}</option>`}</select></label></div>`;
+ $("subtabs").innerHTML=`${spsel}<div class="crow">${row1}</div>${row2?`<div class="srow">${row2}</div>`:""}`;layerShiori();
  $("subtabs").hidden=false;typeof paintTop==="function"&&paintTop();keepSel();};
 /* 中分類のしおり：折り返した2段目を1段目の下に重ねる（PC） */
 const layerShiori=()=>{const r=document.querySelector("#subtabs .crow");if(!r)return;const bs=[...r.querySelectorAll("button")];if(!bs.length)return;
@@ -128,20 +147,26 @@ const VD_FAV_KEY="yaoyorozu-favorites-v1",VD_BOOKMARK='<svg viewBox="0 0 24 28" 
 let vdFavorites=new Set(),vdFavMode=false,vdStorageOK=true;
 try{const a=JSON.parse(localStorage.getItem(VD_FAV_KEY)||"[]");if(Array.isArray(a))vdFavorites=new Set(a.filter(x=>typeof x==="string"))}catch(_){vdStorageOK=false}
 const vdFavButton=e=>`<button type="button" class="vd-bookmark vd-detail-fav" data-vd-fav="${esc(e.id)}" aria-pressed="${vdFavorites.has(e.id)}" aria-label="${vdFavorites.has(e.id)?"お気に入り解除":"お気に入り登録"}" title="${vdFavorites.has(e.id)?"お気に入り解除":"お気に入り登録"}">${VD_BOOKMARK}</button><span class="vd-storage" role="status" ${vdStorageOK?"hidden":""}>端末に保存できません</span>`;
-const vdSyncFav=()=>{$("fav-open").setAttribute("aria-pressed",String(vdFavMode));document.querySelectorAll("[data-vd-fav]").forEach(b=>{const yes=vdFavorites.has(b.dataset.vdFav),label=yes?"お気に入り解除":"お気に入り登録";b.setAttribute("aria-pressed",String(yes));b.setAttribute("aria-label",label);b.title=label});document.querySelectorAll(".vd-storage").forEach(b=>b.hidden=vdStorageOK)};
+/* スマートフォン版の画面下メニュー：いま見ている場所を示す */
+const spNavSync=()=>{const n=$("spnav");if(!n)return;const fav=vdFavMode&&!location.hash.slice(1);document.body.classList.toggle("vd-fav",fav);
+ n.querySelector("[data-spnav=zukan]").toggleAttribute("aria-current",!fav);if(!fav)n.querySelector("[data-spnav=zukan]").setAttribute("aria-current","page");
+ n.querySelector("[data-spnav=fav]").setAttribute("aria-pressed",String(fav))};
+const vdSyncFav=()=>{$("fav-open").setAttribute("aria-pressed",String(vdFavMode));spNavSync();document.querySelectorAll("[data-vd-fav]").forEach(b=>{const yes=vdFavorites.has(b.dataset.vdFav),label=yes?"お気に入り解除":"お気に入り登録";b.setAttribute("aria-pressed",String(yes));b.setAttribute("aria-label",label);b.title=label});document.querySelectorAll(".vd-storage").forEach(b=>b.hidden=vdStorageOK)};
 const vdLeaveFav=()=>{vdFavMode=false;vdSyncFav()};
 const vdScrollFav=()=>$("count")?.scrollIntoView({block:"start"});
 const CARD_BATCH_SIZE=36;
 let cardObserver=null;
 const stopCardObserver=()=>{cardObserver?.disconnect();cardObserver=null};
-const renderCardBatches=entries=>{
+let cardsShown=0; /* 表示済みの件数（一覧に戻ったときの位置の復元に使う） */
+const renderCardBatches=(entries,min=0)=>{
  stopCardObserver();
- const cards=$("cards"),more=$("cards-more");
+ const cards=$("cards"),more=$("cards-more"),sp=isSP(),size=sp?60:CARD_BATCH_SIZE;
+ cards.classList.toggle("rows",sp);
  let shown=0;
  const append=()=>{
-  const next=entries.slice(shown,shown+CARD_BATCH_SIZE);
-  cards.insertAdjacentHTML("beforeend",next.map(entry=>entry.fortune?entry.fortune.src.card(entry.fortune.item):card(entry)).join(""));
-  shown+=next.length;
+  const next=entries.slice(shown,Math.max(shown+size,min));min=0;
+  cards.insertAdjacentHTML("beforeend",next.map(entry=>sp?row(entry):entry.fortune?entry.fortune.src.card(entry.fortune.item):card(entry)).join(""));
+  shown+=next.length;cardsShown=shown;
   more.hidden=shown>=entries.length;
   if(more.hidden){
    if(document.activeElement===more)cards.lastElementChild?.focus({preventScroll:true});
@@ -154,12 +179,16 @@ const renderCardBatches=entries=>{
  if(!more.hidden&&typeof IntersectionObserver==="function"){
   const observer=new IntersectionObserver(([entry])=>{
    if(cardObserver===observer&&entry.isIntersecting)append();
-  },{rootMargin:"0px 240px 480px"});
+  },{rootMargin:sp?"0px 0px 1200px":"0px 240px 480px"});
   cardObserver=observer;
   observer.observe(more);
  }
 };
-const list=()=>{
+/* 詳細画面から一覧に戻ったとき、同じ条件なら表示件数とスクロール位置を戻す（router.js） */
+let listPos=null,listMinNext=0;
+const listSig=()=>JSON.stringify([grp,tab,sub,sub2,q,gs,ga,vdFavMode]);
+const list=()=>{const min=listMinNext;listMinNext=0;
+ {const sq=$("spq");if(sq&&document.activeElement!==sq&&sq.value!==q)sq.value=q;const sc=$("spcond");if(sc){const n=gs.length+ga.length;sc.querySelector("small").textContent=n?String(n):"";sc.classList.toggle("on",!!n)}}
  const r=vdFavMode?E.filter(e=>vdFavorites.has(e.id)):selected();
  $("active").innerHTML=!vdFavMode&&(q.trim()||gs.length||ga.length)?`<div class="actb">${q.trim()?`<button data-rm="q">「${esc(q.trim())}」<b>×</b></button>`:""}${ga.map(g=>`<button data-rma="${esc(g)}">属性：${esc(g)}<b>×</b></button>`).join("")}${gs.map(g=>`<button data-rm="${esc(g)}">${esc(g)}<b>×</b></button>`).join("")}<button class="actm" data-open-s>条件を変える</button></div>`:"";
  $("count").textContent=vdFavMode?`お気に入り（${r.length}）`:`${good?good+"／":""}${selLabel()}（${r.length}）`;
@@ -172,7 +201,7 @@ const list=()=>{
  const s2=!vdFavMode?fortuneSub2(tab,sub):[];
  $("tarot-list-filters").innerHTML=s2.length?`<div class="tarot-filters" role="group" aria-label="${esc(sub)}の内訳">${[["すべて",()=>true],...s2].map(([n,f])=>{const v=n==="すべて"?"":n;const c=allEntries().filter(e=>curTab()[1](e)&&curTab()[2].find(x=>x[0]===sub)[1](e)&&f(e)).length;return `<button type="button" data-sub2="${esc(v)}" aria-pressed="${v===sub2}">${n}<small>${c}</small></button>`}).join("")}</div>`:"";
  const ptab=!vdFavMode&&tab==="元素";$("cards").classList.toggle("ptab-on",ptab);
- if(ptab){stopCardObserver();$("cards-more").hidden=true;$("cards").innerHTML=periodicTable(new Set(r.filter(e=>e.fortune).map(e=>e.fortune.item.z)));fitPtab()}else renderCardBatches(r);
+ if(ptab){stopCardObserver();$("cards").classList.remove("rows");$("cards-more").hidden=true;$("cards").innerHTML=periodicTable(new Set(r.filter(e=>e.fortune).map(e=>e.fortune.item.z)));fitPtab()}else renderCardBatches(r,min);
  if(!r.length&&!ptab)$("cards").innerHTML=`<p class="empty">見つかりませんでした。ほかの言葉やタブで探してみてください。</p>`;
  if(vdFavMode&&!r.length)$("cards").innerHTML='<p class="empty">お気に入りはまだありません。</p>';
  for(const b of $("goods").children)b.setAttribute("aria-pressed",b.dataset.g===good);};
@@ -285,6 +314,7 @@ const top=(showKinship=false)=>{
 </div>
 <div class="show" id="show" aria-live="polite"></div>
 </div></header>
+<form class="spsearch" id="spsearch" role="search" action="#"><div class="wrap"><label class="spq"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input id="spq" type="search" enterkeyhint="search" autocomplete="off" placeholder="名前・キーワード" aria-label="名前・キーワードで探す" value="${esc(q)}"></label><button type="button" class="spcond" id="spcond" data-open-s aria-label="属性・テーマで絞り込む">絞り込み<small></small></button></div></form>
 <div class="tabbar"><div class="wrap"><div class="tabs" id="tabs" role="tablist" aria-label="種類"></div></div></div>
 <div class="band listtop" style="padding-top:0" ${showKinship?"hidden":""}><div class="wrap fl">
 <div class="chips subtabs" id="subtabs"></div>
@@ -297,6 +327,10 @@ const top=(showKinship=false)=>{
  renderTabs();
  document.querySelector(".tchips").addEventListener("click",e=>{const b=e.target.closest("button[data-jt]");if(!b)return;tab=b.dataset.jt;sub="";sub2="";save();renderTabs();list();document.querySelector(".tabbar").scrollIntoView({behavior:"smooth"})});
  $("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.disabled)return;if(KINSHIP_ENABLED&&b.hasAttribute("data-kinship")){location.hash=KINSHIP_HASH;return}vdLeaveFav();grp=b.dataset.g;tab="すべて";sub="";sub2="";save();if(showKinship){location.hash="";return}renderTabs();list()});
+ {let t=0;const sq=$("spq");const run=()=>{clearTimeout(t);if(q===sq.value)return;vdLeaveFav();q=sq.value;list()};
+  sq.addEventListener("input",()=>{clearTimeout(t);t=setTimeout(run,250)});
+  $("spsearch").addEventListener("submit",ev=>{ev.preventDefault();run();sq.blur()})}
+ $("subtabs").addEventListener("change",e=>{const s=e.target.closest("select[data-sp]");if(!s)return;vdLeaveFav();if(s.dataset.sp==="c"){tab=s.value;sub=""}else sub=s.value;sub2="";save();renderTabs();list()});
  $("subtabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;vdLeaveFav();if(b.dataset.c!==undefined){tab=b.dataset.c;sub=""}else sub=b.dataset.s;sub2="";save();renderTabs();list()});
  $("tarot-draw").addEventListener("click",event=>{
   const reset=event.target.closest("[data-tarot-reset]");
