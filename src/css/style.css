@@ -1032,3 +1032,36 @@ nav .navr{display:flex;align-items:center;gap:14px}
  .dtl-body dl{grid-template-columns:minmax(0,1fr);gap:2px}
  .dtl-body dd{margin-bottom:8px}
 }
+
+/* 2026-12-08 調整：TOP画は「すべて／すべて」のみ、カードのふりがな・紋章、詳細画の幅、ライト配色 */
+.thero[hidden]{display:none}
+.card.vc.em .stamp{width:68%}
+.card.vc.em.seven-buddha-card .stamp{width:68%}
+.card.vc.em .emb-yomi{bottom:-9px;width:100%;white-space:normal;text-wrap:balance;text-align:center;overflow:visible;line-height:1.25}
+.card.vc.em .emb-yomi.long{font-size:9px;letter-spacing:.04em}
+.card.vc.em b{margin-top:2px}
+@media(max-width:600px){
+ .card.vc.em .emb-yomi{bottom:-7px}
+ .card.vc.em .emb-yomi.long{font-size:7.5px;letter-spacing:0}
+}
+@media(min-width:1241px){
+ .hero{max-width:1200px;margin-inline:auto;box-shadow:0 0 0 1px rgba(201,162,74,.22)}
+}
+[data-theme="light"] .card.vc.em .stamp{
+ background:radial-gradient(circle at 50% 38%,color-mix(in srgb,var(--c) 14%,#fbfaf6),#f1efe8 74%);color:#3a3124;text-shadow:none;
+ box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--card-edge-accent) 70%,#8a7a5a),inset 0 0 0 5px #f6f4ee,inset 0 0 0 6px color-mix(in srgb,var(--card-edge-accent) 55%,#b8aa8a);
+}
+[data-theme="light"] .card.vc.em.seven-buddha-card .stamp{color:color-mix(in srgb,var(--seal-ink) 35%,#3a3124)}
+[data-theme="light"] .card.vc.em .thumb{color:color-mix(in srgb,var(--card-edge-accent) 55%,#5d6b63)}
+[data-theme="light"] .card.vc.em .emb-yomi{color:var(--mut)}
+[data-theme="light"] .card.vc.seven-buddha-card{background:linear-gradient(155deg,#fcfcfb,#f2f5f3 78%) padding-box,linear-gradient(var(--edge-metal),var(--edge-metal)) border-box}
+[data-theme="light"] .dtl{background:var(--panel);box-shadow:none}
+[data-theme="light"] .dtl-item{background:#fff}
+[data-theme="light"] .dtl-body dd,[data-theme="light"] .dtl-l{color:var(--ink)}
+[data-theme="light"] .card.vc.em b{text-shadow:none}
+[data-theme="light"] .card.vc.em .emb-ring{opacity:1;filter:saturate(1.3) brightness(.8)}
+@media(max-width:600px){
+ #color-theme-toggle{font-size:0;width:36px;min-height:36px;padding:0;display:inline-grid;place-items:center}
+ #color-theme-toggle::before{content:"☾";font-size:17px;line-height:1}
+ [data-theme="light"] #color-theme-toggle::before{content:"☀"}
+}

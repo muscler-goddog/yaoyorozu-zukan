@@ -144,7 +144,7 @@ const TH={"すべて":["#f0b43c",""],
 "数字":["#ff8a3a","1から9、13、108、666。<br>数字にまつわる縁起と意味。"]};
 const paintTop=()=>{const sh=$("show");const T=TABS.find(t=>t[0]===tab)||TABS[0],S=T[2].find(x=>x[0]===sub);
  const list=E.filter(e=>T[1](e)&&(!S||S[1](e))&&gmatch(e));const th=TH[tab]||TH["すべて"];
- const hero=document.querySelector(".thero");hero.style.setProperty("--tc",th[0]);const tb=document.querySelector(".tabbar");tb&&tb.style.setProperty("--tc",th[0]);
+ const hero=document.querySelector(".thero");hero.hidden=!(grp==="すべて"&&tab==="すべて");hero.style.setProperty("--tc",th[0]);const tb=document.querySelector(".tabbar");tb&&tb.style.setProperty("--tc",th[0]);
  $("kick").innerHTML=tab==="すべて"?"":`<span style="--c:${th[0]}">${esc(tab)}${S?" ／ "+esc(sub):""}${S&&sub2?" ／ "+esc(sub2):""}</span><b>${selected().length}</b> 項目`;
  $("tsub").innerHTML=th[1];
  document.querySelectorAll(".tchips button").forEach(b=>b.classList.toggle("on",b.dataset.jt===tab));
