@@ -16,7 +16,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "毎年夏に起こるナイル川の氾濫（洪水）そのものを表す神です。この洪水が運んでくる黒く肥えた土のおかげで、エジプトの畑は豊かな作物を実らせました。そのため、豊かさを表す大きなおなかをした男性の姿で描かれます。",
 "secs": [["恵みの洪水","古代エジプトでは、氾濫が少なすぎても多すぎても困るため、ちょうどよい水位になるようハピに祈りました。"],["上と下のエジプト","上エジプトのハスと、下エジプトのパピルスを結び合わせるハピの姿は、国の統一を表すシンボルでもありました。"]],
-"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["水のなかま",[["セベク","ナイルのワニの神","sobek"],["ガンガー","聖なる川の女神","ganga"]]]],
+"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["水のなかま",[["セベク","ナイルのワニの神","sobek"],["ガンガー","聖なる川の女神","ganga"],["レネヌテト","エジプト神話の神","renenutet"],["サテト","エジプト神話の神","satet"]]]],
 "src": "古代エジプトの神話と信仰。",
 "prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, Hapi, a plump blue-green Nile god with papyrus on his head carrying offerings of fish and grain beside the flooding river, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

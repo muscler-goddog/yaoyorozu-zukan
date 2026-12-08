@@ -16,7 +16,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "古代インドの太陽神で、七頭の馬が引く黄金の車に乗って、毎日東から西へ天をかけるといわれます。光と熱で世界を照らし、病をいやす力をもつとも考えられました。仏教に入って十二天の日天になりました。",
 "secs": [["コナーラクの太陽寺院","インド東部のコナーラクには、巨大な車輪と馬を彫りこんだ、スーリヤの車の形をした13世紀の寺院があり、世界遺産になっています。"],["太陽礼拝","ヨガの「太陽礼拝（スーリヤ・ナマスカーラ）」も、スーリヤに由来する名前です。"]],
-"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["仏教での姿",[["日天","十二天","nitten"]]],["太陽のなかま",[["天照大御神","日本の太陽神","amaterasu"],["ラー","エジプトの太陽神","ra"],["太陽","太陽","sun"]]]],
+"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["仏教での姿",[["日天","十二天","nitten"]]],["太陽のなかま",[["天照大御神","日本の太陽神","amaterasu"],["ラー","エジプトの太陽神","ra"],["太陽","太陽","sun"],["ラーフ","神","rahu"],["ミトラ","神","mitra"],["シャニ","神","shani"],["ブリハスパティ","神","brihaspati"],["シュクラ","神","shukra"],["ブダ","神","budha"],["マンガラ","神","mangala"]]]],
 "src": "ヴェーダ、叙事詩、プラーナ文献。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Surya, a radiant golden sun god riding a chariot pulled by seven horses across the dawn sky, lotus in hand, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "七頭の馬の車、太陽"

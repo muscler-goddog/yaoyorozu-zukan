@@ -16,7 +16,7 @@
 "gnote": {"$ref":"NNOTE"},
 "lead": "日本では「く」と読むと「苦」に通じるため、4とともに忌み数とされることがあります。一方、中国では「九」の発音が「久しい（長く続く）」と同じで、皇帝の数字ともいわれるおめでたい数です。",
 "secs": [["重陽の節句","中国の考え方では奇数は「陽」の数で、そのいちばん大きい9が重なる9月9日は「重陽の節句」として、長寿を願う日になりました。日本でも菊の節句として伝わっています。"]],
-"rel": [["数字",{"$ref":"RNUM"}],["九のつながり",[["九尾の狐","9本の尾","kyubi"]]]],
+"rel": [["数字",{"$ref":"RNUM"}],["九のつながり",[["九尾の狐","9本の尾","kyubi"],["10","数字","n10"],["18","数字","n18"],["19","数字","n19"]]]],
 "src": "日本・中国の言語文化の資料。",
 "prompt": "Symbolic decorative illustration, the numeral 9 in violet and gold with chrysanthemum flowers for the Chrysanthemum Festival, nine golden fox tails curling around it, no text except the numeral, no anime style. --ar 3:4",
 "energy": [["変化・再生"],["悲しみ"]],

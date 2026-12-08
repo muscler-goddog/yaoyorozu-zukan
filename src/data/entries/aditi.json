@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "『リグ・ヴェーダ』で「神々の母」とされる女神で、名前は「無限」を意味します。ミトラやヴァルナなど、アーディティヤと呼ばれる神々の母です。のちの神話では、インドラやヴィシュヌの化身ヴァーマナの母ともされます。",
 "secs": [["ヒンドゥー教","ヒンドゥー教の神々の物語は、聖典や地域によってさまざまに語られます。"]],
-"rel": [["ゆかりの存在",[["ヴァルナ","子","varuna"],["インドラ","子とされる","indra"],["ディティ","姉妹","diti"]]]],
+"rel": [["ゆかりの存在",[["ヴァルナ","子","varuna"],["インドラ","子とされる","indra"],["ディティ","姉妹","diti"],["カシュヤパ","夫","kashyapa"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, アディティ, Hindu deity in classical Indian painting style, 無限の空, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","遊び心"],[]],

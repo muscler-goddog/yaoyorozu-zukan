@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "愛と美と恋の女神です。ヘシオドスの『神統記』では、海の泡の中から生まれ、ホタテ貝に乗って島に流れ着いたとされます。ローマ神話ではウェヌス（ヴィーナス）と呼ばれ、金星の名前にもなりました。",
 "secs": [["黄金のリンゴ","「いちばん美しい女神へ」と書かれた黄金のリンゴをめぐって、ヘラ・アテナ・アフロディテが争いました。審判をまかされたトロイアの王子パリスは、世界一の美女を約束したアフロディテを選び、これがトロイア戦争のきっかけになったといわれます。"],["キューピッド","アフロディテの息子エロス（ローマ神話のクピド＝キューピッド）は、金の矢で射た相手を恋に落とすといわれます。"]],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["金星","ヴィーナス","venus"],["ローズクォーツ","愛の石","rosequartz"],["フレイヤ","北欧の愛の女神","freyja"]]]],
+"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["金星","ヴィーナス","venus"],["ローズクォーツ","愛の石","rosequartz"],["フレイヤ","北欧の愛の女神","freyja"],["ハルモニア","子","harmonia"]]]],
 "src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
 "prompt": "Neoclassical oil painting style inspired by ancient Greek art, Aphrodite, the goddess of love rising from sea foam on a scallop shell, roses and doves around her, soft pink dawn, marble temple and golden light, original design, not based on any film, comic or game character, no text. --ar 3:4"
 }

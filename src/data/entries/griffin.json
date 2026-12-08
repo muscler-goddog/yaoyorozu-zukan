@@ -16,7 +16,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "鷲の頭と翼、ライオンの体をもつ伝説の生き物です。古代ギリシャの記録では、遠い北の地で黄金を守っているとされました。鳥の王と獣の王が合わさった姿から、王の権威や勇気の象徴として、紋章や建物の飾りによく使われています。",
 "secs": [["紋章のグリフォン","ヨーロッパの家の紋章や、町のシンボルにもたびたび使われています。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["合体のなかま",[["鵺","日本の合体妖怪","nue"],["ペガサス","翼のある馬","pegasus"]]]],
+"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["合体のなかま",[["鵺","日本の合体妖怪","nue"],["ペガサス","翼のある馬","pegasus"],["ラマッス","メソポタミアの守護霊獣","lamassu"],["アンズー","メソポタミア神話の霊鳥","anzu"],["マンティコア","伝説の怪物","manticore"],["ペリュトン","幻獣","peryton"]]]],
 "src": "中世の動物寓意譚、ギリシャ神話、北欧の伝承。",
 "prompt": "Medieval bestiary illumination style with gold leaf, a majestic griffin with golden eagle head and wings and a lion body guarding a hoard of gold on a mountain peak, original design not based on any film or game, no text. --ar 3:4"
 }

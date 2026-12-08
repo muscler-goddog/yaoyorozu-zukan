@@ -16,7 +16,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "大地の女神ガイアから生まれた天空の神で、ガイアの夫となり、ティタン神族などを生みました。最初に世界を治めた神々の王ですが、生まれた子どもたちを地の底に閉じこめたため、ガイアの怒りを買い、息子クロノスに王の座を奪われました。",
 "secs": [["天王星","1781年に見つかった惑星は、サトゥルヌス（クロノス）の父の名前をとって、ウラヌス（天王星）と名づけられました。"],["世代交代","ウラノス→クロノス→ゼウスと、神々の王が子に倒されて交代していく物語は、ギリシャ神話の大きなテーマです。"]],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["家族",[["ガイア","妻","gaia"],["クロノス","息子","cronus"]]],["ゆかりの存在",[["天王星","名前の由来","uranus"]]]],
+"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["家族",[["ガイア","妻","gaia"],["クロノス","息子","cronus"]]],["ゆかりの存在",[["天王星","名前の由来","uranus"],["クリオス","子","crius"]]]],
 "src": "ヘシオドス『神統記』、ホメロス、ギリシャ神話の伝承。",
 "prompt": "Classical Greek red-figure and Neoclassical painting style, Uranus, a vast starry sky god arching over the sleeping earth goddess, cosmic blue and gold, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "星空"

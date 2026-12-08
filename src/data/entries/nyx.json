@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "世界のはじまりに、混沌（カオス）から生まれた夜の女神です。眠りのヒュプノス、死のタナトス、運命の女神モイライなど、多くの神々の母とされます。神々の王ゼウスでさえ、ニュクスを怒らせることをおそれたといわれます。",
 "secs": [["夜の女神の神殿","ニュクスは神殿をほとんどもたず、遠い世界の果ての館に住み、昼の女神ヘメラと交代で門を出入りしたと語られます。"],["夜の子どもたち","ニュクスの子どもたちには、夢、老い、争い、復讐（ネメシス）など、人の力ではどうにもならないものが多くいます。"]],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["家族",[["ヒュプノス","息子","hypnos"],["モイライ","娘たち","moirai"],["ネメシス","娘","nemesis"],["エレボス","きょうだい・夫","erebus"]]]],
+"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["家族",[["ヒュプノス","息子","hypnos"],["モイライ","娘たち","moirai"],["ネメシス","娘","nemesis"],["エレボス","きょうだい・夫","erebus"],["ヘメラ","子","hemera"],["アイテール","子","aether"]]]],
 "src": "ヘシオドス『神統記』、ホメロス、ギリシャ神話の伝承。",
 "prompt": "Classical Greek red-figure and Neoclassical painting style, Nyx, a majestic veiled goddess of night spreading dark wings full of stars over the world, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "星の翼、夜のベール"

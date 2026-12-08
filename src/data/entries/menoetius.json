@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ティターン神族イアペトスの子で、アトラスやプロメテウスの兄弟です。ヘシオドスは、そのおごりと並外れた力のために、ゼウスが雷で打ってエレボス（暗黒）へ落としたと語ります。ティターン神族とオリュンポスの神々との戦いで、ティターン側についたためとも伝わります。",
 "secs": [],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["イアペトス","父","iapetus"],["アトラス","兄弟","atlas"],["プロメテウス","兄弟","prometheus"],["ゼウス","罰した神","zeus"]]]],
+"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["イアペトス","父","iapetus"],["アトラス","兄弟","atlas"],["プロメテウス","兄弟","prometheus"],["ゼウス","罰した神","zeus"],["クリュメネ","親","clymene"]]]],
 "src": "ヘシオドス『神統記』、アポロドーロス『ビブリオテーケー』ほか。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Menoetius, a proud powerful young Titan with a defiant gaze, struck by a bolt of lightning from storm clouds above, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["おごり","怒り"]],

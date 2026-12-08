@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "神々の母アディティの姉妹で、神々と争ったアスラの一族ダイティヤの母とされる女神です。神々と魔族が同じ父をもつ兄弟であるという、インド神話の世界観を表す存在です。",
 "secs": [["ヒンドゥー教","ヒンドゥー教の神々の物語は、聖典や地域によってさまざまに語られます。"]],
-"rel": [["ゆかりの存在",[["アディティ","姉妹","aditi"],["阿修羅","アスラ","ashura"],["ダイティヤ","子孫","daitya"]]]],
+"rel": [["ゆかりの存在",[["アディティ","姉妹","aditi"],["阿修羅","アスラ","ashura"],["ダイティヤ","子孫","daitya"],["カシュヤパ","夫","kashyapa"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ディティ, Hindu deity in classical Indian painting style, 夜空, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁"],["嫉妬"]],

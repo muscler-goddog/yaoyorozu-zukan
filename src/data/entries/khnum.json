@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "牡羊の頭をもつ創造神で、陶工がろくろで器をつくるように、人間の子どもの体をつくって母親の胎内に宿らせると信じられました。ナイル川の水源を守る神ともされ、エレファンティネ島などでまつられました。",
 "secs": [["エジプト神話","古代エジプトの神々は、地域や時代によって役割や姿が変わりました。"]],
-"rel": [["ゆかりの存在",[["アヌケト","同じ地域の女神","anuket"]]]],
+"rel": [["ゆかりの存在",[["アヌケト","同じ地域の女神","anuket"],["ヘケト","エジプト神話の女神","heqet"],["サテト","エジプト神話の神","satet"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, クヌム, ancient Egyptian deity, ろくろ, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","豊かさ"],[]],

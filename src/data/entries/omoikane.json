@@ -16,7 +16,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "天照大御神が天岩戸にこもったとき、神々が集まって相談し、作戦を考えたのが思兼神です。鶏を鳴かせ、鏡や勾玉を用意し、アメノウズメに踊らせるという計画で、見事に天照大御神を外へ出すことに成功しました。",
 "secs": [["学問の神","知恵の神として、合格祈願や学業成就を願う人々にお参りされています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["天岩戸の神々",[["天照大御神","岩戸から出した","amaterasu"],["アメノウズメ","踊り手","amenouzume"],["タヂカラオ","力持ち","tajikarao"]]]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["天岩戸の神々",[["天照大御神","岩戸から出した","amaterasu"],["アメノウズメ","踊り手","amenouzume"],["タヂカラオ","力持ち","tajikarao"],["鳴女","神の使いの鳥","nakime"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Omoikane, a thoughtful wise deity in ancient robes planning before a rock cave as other gods gather with roosters, mirrors and jewels, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "知恵、作戦"

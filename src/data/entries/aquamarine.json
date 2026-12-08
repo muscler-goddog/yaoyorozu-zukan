@@ -16,7 +16,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "名前はラテン語で「海の水」という意味で、透明感のある水色の石です。エメラルドと同じベリルという鉱物のなかまです。3月の誕生石で、昔は船乗りが航海のお守りにしたといわれ、幸せな結婚を守る石ともされます。",
 "secs": [["人魚の宝","海の人魚の宝物だという言い伝えもあります。"]],
-"rel": [["パワーストーン",{"$ref":"RST"}],["ベリルのなかま",[["エメラルド","同じベリル","emerald"]]]],
+"rel": [["パワーストーン",{"$ref":"RST"}],["ベリルのなかま",[["エメラルド","同じベリル","emerald"],["モルガナイト","パワーストーン","morganite"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, a large clear sea-blue aquamarine crystal with ocean waves reflected, soft studio light, dark velvet background, no text. --ar 3:4",
 "sym": "海の青"

@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ティターンの一柱で、天を支えるアトラス、人間に火を与えたプロメテウス、パンドラを妻としたエピメテウスなどの父です。人間の祖先にあたる神ともいわれます。",
 "secs": [["ギリシャ神話","ギリシャ神話は、ヘシオドス『神統記』やホメロスの叙事詩などで語られています。"]],
-"rel": [["ゆかりの存在",[["プロメテウス","子","prometheus"],["アトラス","子","atlas"],["メノイティオス","子","menoetius"]]]],
+"rel": [["ゆかりの存在",[["プロメテウス","子","prometheus"],["アトラス","子","atlas"],["メノイティオス","子","menoetius"],["クリュメネ","妻","clymene"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, イアペトス, ancient Greek mythological figure, 巨神, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵"],[]],
