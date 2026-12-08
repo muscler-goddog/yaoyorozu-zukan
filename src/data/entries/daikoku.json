@@ -17,7 +17,7 @@
 "shingon": [["大黒天の真言","オン・マカキャラヤ・ソワカ","「マカキャラ」はマハーカーラ（大黒天）のことです"]],
 "shnote": "",
 "secs": [["こわい神から福の神へ","マハーカーラは、シヴァ神が世界を灰にするときの姿ともいわれる恐ろしい神でした。仏教では天部の守り神となり、日本では寺の台所を守る神として祀られるうちに、ふくよかな笑顔の福の神へと変わっていきました。"],["大国主命と重なる","「大黒（だいこく）」と「大国（だいこく）」の読みが同じことから、出雲の大国主命と重ねて信仰されるようになりました。大国主命が大きな袋を背負っていることも、姿が重なった理由の一つです。"],["七福神のこと",{"$ref":"SF7"}]],
-"rel": [["七福神",{"$ref":"R7"}],["インドの家族",[["シヴァ","もとの姿の神"],["パールヴァティー","シヴァの妻","parvati"]]],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}]],
+"rel": [["七福神",{"$ref":"R7"}],["インドの家族",[["シヴァ","もとの姿の神","shiva"],["パールヴァティー","シヴァの妻","parvati"]]],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}]],
 "src": "仏典、七福神信仰の資料、出雲大社などの情報。",
 "prompt": "Japanese ukiyo-e style painting, festive and warm.\nDaikokuten, Japanese god of wealth and harvest, plump smiling man with a soft black hood, carrying a large white treasure sack over his shoulder and holding a golden lucky mallet (uchide no kozuchi), standing on two straw rice bales, gold coins spilling out.\nBackground: auspicious clouds and treasure motifs.\nBlack, gold and warm red palette, no text, no modern elements, no anime style.\n--ar 3:4"
 }

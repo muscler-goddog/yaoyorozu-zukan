@@ -16,7 +16,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "60日に一度めぐってくる「庚申」の夜、人の体の中にいる三尸（さんし）という虫が、寝ている間に体から抜け出して天の神にその人の悪事を報告し、寿命を縮めると信じられていました。そこで人々は、庚申の夜は眠らずに集まって過ごす「庚申待」を行い、その本尊として青面金剛をまつりました。青い体に六本の腕をもち、足もとに三猿を従えた姿で表されます。",
 "secs": [["庚申塔","道ばたで見かける「庚申塔」は、庚申待を続けた記念に建てられた石塔で、青面金剛や三猿が彫られていることが多いです。"],["三猿","「見ざる・言わざる・聞かざる」の三猿は、悪いことを見ない・言わない・聞かないことで三尸の虫に報告させない、という意味ともいわれます。"]],
-"rel": [["ゆかりの存在",[["猿田毘古神","庚申と結びついた神","sarutahiko"],["帝釈天","庚申の日の縁日","taishaku"],["道祖神","道ばたの守り","dosojin"],["60","庚申は60日ごと",""]]]],
+"rel": [["ゆかりの存在",[["猿田毘古神","庚申と結びついた神","sarutahiko"],["帝釈天","庚申の日の縁日","taishaku"],["道祖神","道ばたの守り","dosojin"],["60","庚申は60日ごと","n60"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Shomen Kongo, a blue-skinned six-armed fierce guardian deity standing above three monkeys covering eyes, mouth and ears, roosters at the sides, stone roadside pillar, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

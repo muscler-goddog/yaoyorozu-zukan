@@ -1892,3 +1892,28 @@ ursaminor_con,C01340,こぐま座,こぐまざ,,,星座,星座（88星座）,こ
 vela_con,C01370,ほ座,ほざ,,,星座,星座（88星座）,ほ座 ほざ,data.json,2026-12-08
 volans_con,C01510,とびうお座,とびうおざ,,,星座,星座（88星座）,とびうお座 とびうおざ,data.json,2026-12-08
 vulpecula_con,C01580,こぎつね座,こぎつねざ,,,星座,星座（88星座）,こぎつね座 こぎつねざ,data.json,2026-12-08
+sengen,G00285,浅間大神,あさまのおおかみ ／ せんげんのおおかみ,,,神,神（神道・神仏習合）,浅間大神 あさまのおおかみ せんげんのおおかみ,src/data/entries,2026-12-08
+sol_norse,G10460,ソール（北欧神話）,Sól,北欧神話,,世界の神話,北欧神話の女神,ソール（北欧神話） ソール 北欧神話 Sól,src/data/entries,2026-12-08
+mani_norse,G10470,マーニ（北欧神話）,Máni,北欧神話,,世界の神話,北欧神話の神,マーニ（北欧神話） マーニ 北欧神話 Máni,src/data/entries,2026-12-08
+nanna_norse,G10295,ナンナ（北欧神話）,Nanna,北欧神話,,世界の神話,北欧神話の女神,ナンナ（北欧神話） ナンナ 北欧神話 Nanna,src/data/entries,2026-12-08
+leto,G05700,レト,Lētō,,,世界の神話,ギリシャ神話の女神,レト Lētō,src/data/entries,2026-12-08
+asteria,G05710,アステリア,Asteria,,,世界の神話,ギリシャ神話の女神,アステリア Asteria,src/data/entries,2026-12-08
+tethys,G05445,テテュス,Tēthys,,,世界の神話,ギリシャ神話の女神（ティターン神族）,テテュス Tēthys,src/data/entries,2026-12-08
+nereus,G05605,ネーレウス,Nēreus,,,世界の神話,ギリシャ神話の海の神,ネーレウス Nēreus,src/data/entries,2026-12-08
+doris,G05606,ドリス,Dōris,,,世界の神話,ギリシャ神話の女神（オケアニス）,ドリス Dōris,src/data/entries,2026-12-08
+eurynome,G05495,エウリュノメ,Eurynomē,,,世界の神話,ギリシャ神話の女神（オケアニス）,エウリュノメ Eurynomē,src/data/entries,2026-12-08
+erebus,G05006,エレボス,Erebos,,,世界の神話,ギリシャ神話の原初の神,エレボス Erebos,src/data/entries,2026-12-08
+menoetius,G05545,メノイティオス,Menoitios,,,世界の神話,ギリシャ神話の巨神（ティターン神族の子）,メノイティオス Menoitios,src/data/entries,2026-12-08
+chiron,G05705,ケイロン,Cheirōn,,,世界の神話,ギリシャ神話のケンタウロス,ケイロン Cheirōn,src/data/entries,2026-12-08
+mut,G15400,ムト,Mut,,,世界の神話,エジプト神話の女神,ムト Mut,src/data/entries,2026-12-08
+sita,G20165,シーター,しーたー ／ Sītā,,,神,神（ヒンドゥー教）,シーター しーたー Sītā,src/data/entries,2026-12-08
+lakshmana,G20166,ラクシュマナ,らくしゅまな ／ Lakṣmaṇa,,,神,神（ヒンドゥー教）,ラクシュマナ らくしゅまな Lakṣmaṇa,src/data/entries,2026-12-08
+daitya,G20335,ダイティヤ,Daitya,,,世界の神話,ヒンドゥー神話の種族（アスラ）,ダイティヤ Daitya,src/data/entries,2026-12-08
+vellamo,G45185,ヴェッラモ,Vellamo,,,世界の神話,フィンランド神話の女神,ヴェッラモ Vellamo,src/data/entries,2026-12-08
+mictecacihuatl,G70265,ミクテカシワトル,Mictecacihuatl,,,世界の神話,アステカ神話の女神,ミクテカシワトル Mictecacihuatl,src/data/entries,2026-12-08
+habaek,G50045,河伯,かはく ／ ハベク,,,世界の神話,朝鮮神話の神,河伯 かはく ハベク,src/data/entries,2026-12-08
+jumong,G50055,朱蒙（東明聖王）,しゅもう ／ チュモン,東明聖王,,世界の神話,朝鮮神話の英雄・始祖神,朱蒙（東明聖王） 朱蒙 東明聖王 しゅもう チュモン,src/data/entries,2026-12-08
+jiangyuan,G30515,姜嫄,きょうげん ／ Jiāng Yuán,,,世界の神話,中国神話の女神,姜嫄 きょうげん Jiāng Yuán,src/data/entries,2026-12-08
+mahapanthaka,B20105,摩訶槃特,まかはんどく,,,仏,仏（羅漢）,摩訶槃特 まかはんどく,src/data/entries,2026-12-08
+yuima,B25005,維摩詰（維摩居士）,ゆいまきつ ／ ゆいまこじ,維摩居士,,仏,仏（在家の菩薩・居士）,維摩詰（維摩居士） 維摩詰 維摩居士 ゆいまきつ ゆいまこじ,src/data/entries,2026-12-08
+n60,N00107,60,ろくじゅう,,,数字,数字,60 ろくじゅう,src/data/entries,2026-12-08

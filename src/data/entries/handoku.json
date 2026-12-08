@@ -16,7 +16,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "お釈迦さまの弟子の中で、いちばん物覚えが悪かったといわれる弟子です。お経を一句も覚えられず、兄にも見放されて泣いていると、お釈迦さまはほうきを渡し「ちりを払い、垢を除かん」と唱えながらそうじをするよう教えました。ひたすらそうじを続けるうちに、心のちりも払うことだと気づき、ついにさとりを開いたといわれます。",
 "secs": [["仏教の教え","「才能がなくても、ひとつのことをまっすぐ続ければ道はひらける」という、とても人気のある仏教説話です。"],["みょうが","周利槃特が亡くなったあと、墓から生えた草が「みょうが」で、自分の名前を荷物のように背負って歩いた（名を荷う）ことから「茗荷」と名づけられた、という言い伝えがあります。"]],
-"rel": [["羅漢",{"$ref":"RRAKAN"}],["ゆかりの仏",[["釈迦如来","師","shaka"],["十大弟子","弟子たち","juudaideshi"]]],["羅漢のなかま",[["十六羅漢","メンバーの一人","juroku_rakan"]]]],
+"rel": [["羅漢",{"$ref":"RRAKAN"}],["ゆかりの仏",[["釈迦如来","師","shaka"],["十大弟子","弟子たち","juudaideshi"]]],["羅漢のなかま",[["十六羅漢","メンバーの一人","juroku_rakan"],["摩訶槃特","兄","mahapanthaka"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf, solemn and respectful, Cudapanthaka, a humble monk sweeping a temple courtyard with a broom, sunlight revealing inner clarity, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [[],["迷い"]],

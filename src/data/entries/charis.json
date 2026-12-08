@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "優美、喜び、魅力をつかさどる女神たちで、ふつうは輝きのアグライア、喜びのエウプロシュネ、花盛りのタレイアの三人とされます。アフロディテに仕え、宴やお祝いに華やぎをそえるとされ、のちに「三美神」として多くの絵画に描かれました。",
 "secs": [["ギリシャ神話","ギリシャ神話は、ヘシオドス『神統記』やホメロスの叙事詩などで語られています。"]],
-"rel": [["ゆかりの存在",[["アフロディテ","仕える女神","aphrodite"],["ムーサ（ミューズ）","芸術の女神たち","muses"]]]],
+"rel": [["ゆかりの存在",[["アフロディテ","仕える女神","aphrodite"],["ムーサ（ミューズ）","芸術の女神たち","muses"],["エウリュノメ","母","eurynome"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, カリス, ancient Greek mythological figure, 三人の女神, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","遊び心"],[]],
