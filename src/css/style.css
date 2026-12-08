@@ -1126,3 +1126,9 @@ nav .navr{display:flex;align-items:center;gap:14px}
 [data-theme="light"] .sbody .sgrid.attr .st.on i{background:radial-gradient(circle at 50% 40%,color-mix(in srgb,var(--ec) 55%,#fff),color-mix(in srgb,var(--ec) 35%,#f1efe8) 78%);color:#1d1712}
 [data-theme="light"] .sbody .shd svg{stroke:var(--gold)}
 [data-theme="light"] .sbox .sgo{background:#f3f6f3;color:var(--ink);border-color:#83978c}
+
+/* 中分類のしおり：間隔を詰める（2026-12-08） */
+#subtabs .crow{gap:3px}
+#subtabs .crow button{padding:0 12px 0 34px}
+#subtabs .crow button::before{left:10px}
+@media(max-width:600px){#subtabs .crow button{padding:0 11px 0 32px}#subtabs .crow button::before{left:9px}}
