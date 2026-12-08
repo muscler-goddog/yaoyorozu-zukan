@@ -10,9 +10,12 @@ yaoyorozu-zukan/
 ├── README.md            このファイル
 ├── rules.md             共通ルール（正本・Ver.1.5）
 ├── data.json            マスターデータ（図鑑データ1,551件）
-├── src/amaterasu.html   サイトのソース（正本・画像なし。占い専用データ〈タロット78件〉を含む）
+├── src/                 サイトのソース（正本・分割済み。下記「ソースの構成」）
+│   ├── amaterasu.html   入口（HTMLの骨組み。各ファイルを /*@include*/ で読み込む）
+│   ├── css/  js/  data/
 ├── dist/index.html      公開版HTML（画像埋め込み済み）
 ├── img/                 リアル画像（<id>_real_l.webp、67点）、タロット画像（tarot-*_l.webp、3点）
+│   └── embedded/        デザイン用画像（背景・質感など9点。ビルド時にHTMLへ埋め込む）
 ├── scripts/             生成・追加・検証・ビルド用スクリプト
 ├── docs/                プロジェクト指示文・引き継ぎ資料・進捗管理表・作業成果物
 │   ├── phase0/          フェーズ0の成果物
@@ -32,7 +35,7 @@ yaoyorozu-zukan/
 | ルール | `rules.md`（Ver.1.5） |
 | データ | `data.json`（図鑑データ） |
 | 占い専用データ | `src/amaterasu.html` 内の `FORTUNE_SOURCES`（タロット78件。図鑑番号なし） |
-| サイトのソース | `src/amaterasu.html` |
+| サイトのソース | `src/`（入口 `src/amaterasu.html`） |
 | 公開版 | `dist/index.html` |
 
 ルールの詳細（id・図鑑番号を変更しない、データ追加の手順、画像の仕様など）は `rules.md` を参照してください。
@@ -42,6 +45,33 @@ yaoyorozu-zukan/
 WEB上の登録件数は **1,629件**（図鑑データ1,551件＋占い専用データ〈タロットカード78件：大アルカナ22・小アルカナ56〉）。
 件数は固定値ではなく、登録データから自動集計しています（TOP・分類ボタン・一覧・検索結果・登録データ一覧で共通）。
 詳細は `docs/八百万図鑑_引き継ぎ資料.md` の「2026-12-08 タロット統合・件数の共通集計」を参照してください。
+
+## ソースの構成（2026-12-08 分割）
+
+以前の1ファイル（約4.2MB）を分割した。ビルド（`scripts/build.py`）とローカルプレビュー（`preview.bat`）が
+`scripts/assemble.py` で1ファイルに組み立てるため、公開版（`dist/index.html`）の中身は分割前と同じ。
+
+| ファイル | 内容 | 主な担当 |
+|---|---|---|
+| `src/amaterasu.html` | 入口。HTMLの骨組みと読み込み順 | — |
+| `src/css/style.css` | 見た目（CSS全体） | ChatGPT・Claude Code |
+| `src/js/core.js` | 共通処理、ランキング等の小さな一覧 | ChatGPT・Claude Code |
+| `src/js/vocab.js` | テーマ・属性 | Claude Code |
+| `src/js/fortune.js` | 占い専用データの登録表 `FORTUNE_SOURCES`、大分類 `GROUPS` | Claude Code |
+| `src/js/scenes.js` | 詳細ページの背景（SVG） | ChatGPT・Claude Code |
+| `src/js/top.js` | トップ・分類タブ・カード・一覧・お気に入り・家系図 | ChatGPT・Claude Code |
+| `src/js/mandala.js` | 曼荼羅の地図 | ChatGPT・Claude Code |
+| `src/js/entry.js` | 詳細ページ・プロフィール・登録データ一覧 | ChatGPT・Claude Code |
+| `src/js/tarot.js` | タロット（データ・表示・3枚引き） | ChatGPT・Claude Code |
+| `src/js/router.js` | 画面の切り替え | ChatGPT・Claude Code |
+| `src/js/search.js` | 検索画面・テーマ切替・起動処理 | ChatGPT・Claude Code |
+| `src/data/entries.js` | 図鑑データ E（1,551件、約3MB） | Claude Code のみ |
+| `src/data/entries-extra.js` | 図鑑データの補足（関連・象徴・プロフィール等） | Claude Code のみ |
+| `src/data/numbers.js` | 図鑑番号（変更しない） | Claude Code のみ |
+| `img/embedded/*` | デザイン用画像。ソースでは `@embed(img/embedded/…)` と書く | ChatGPT・Claude Code |
+
+- 読み込み順は `src/amaterasu.html` の `/*@include …*/` の並び順。JavaScriptは1つのブロックとしてつながるため、ファイルの順番を入れ替えない。
+- ソースに画像を Base64 で直接書かない。画像は `img/embedded/` に置き、`@embed(…)` で参照する。
 
 ## ブランチ
 
