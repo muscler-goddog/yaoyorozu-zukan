@@ -21,7 +21,6 @@ const profile=e=>{const src=PROF[e.id]||e.facts;const k=kd(e);PSHOWN=new Set();c
  const al=[];for(const [a,v] of src)if(/^(別名|呼び名|別の書き方|ローマでの名|アッカド語名|シュメール名|漢訳名|梵名|正式名|中国語|英語名|略称|和名)$/.test(a)&&v&&!al.includes(v)){al.push(v);PSHOWN.add(v)}const m=e.name.match(/（(.+?)）/);if(m&&!al.some(a=>a.includes(m[1])))al.unshift(m[1]);
  const symRe=k==="仏"?/^(シンボル|姿|姿・持ち物|武器|印)$/:/^(シンボル|姿|姿・持ち物|持ち物|武器|印)$/;let sym=pick(symRe);if(!sym&&SYM[e.id])sym=SYM[e.id];const ride=pick(/(乗りもの|乗り物|使い|神使|聖獣|お供)/);if(ride)sym=(sym?sym+"／":"")+"使い・乗り物："+ride;
  const chip=(a,cls)=>a.map(x=>`<a class="pk${cls}" href="#" data-go="${esc(x)}">${esc(x)}</a>`).join("");
- const when=[e.sh[0]&&THP[e.sh[0]],e.en[0]&&ENP[e.en[0]]].filter(Boolean);
  const X=[];const add=(l,v)=>{if(v)X.push([l,esc(v)])};
  if(k==="神"){add("神格",pick(/^(神格|司るもの|役割|表すもの|守るもの|正体)$/));if(e.kind==="神"){add("御神徳",e.keys.join("、"));add("主な神社",pick(/^(主な神社|信仰の中心|主な寺社)$/,1))}else add("信仰の中心",pick(/^(信仰の中心)$/,1))}
  else if(k==="仏"){add("尊格",(c=>{const m=c.match(/仏（(.+?)）/);return m?m[1]:""})((e.facts[0]&&e.facts[0][1])||""));add("功徳",e.keys.join("、"));if(e.shingon&&e.shingon[0])add("真言",e.shingon[0][1]);add("持物",pick(/^(持ち物|持物)$/,1))}
@@ -43,12 +42,12 @@ const profile=e=>{const src=PROF[e.id]||e.facts;const k=kd(e);PSHOWN=new Set();c
  else if(k==="縁起物"){add("ご利益（言い伝え）",pick(/^ご利益（言い伝え）$/,1));add("ゆかりの行事・場所",pick(/^ゆかりの行事・場所$/,1))}
  else if(k==="宇宙的存在"){add("実際の天体",pick(/^(本物の天体|実際の金星)$/,1));add("語られている説",pick(/^(説の内容|スピリチュアル)$/,1))}
  const rows=[["名称",`<span class="nmw">${fitName(e.name,13)}</span>`],["読み方",esc(e.yomi)],["別名・異称",esc(al.join("、"))],["分類",esc(cl)],["系統・文化圏",esc(culture(e))],["属性",e.at.map(a=>`<a class="pk at" href="#" data-goa="${esc(a)}">${esc(a)}</a>`).join("")],["概要",esc(e.short)],["象徴",esc(sym)],...X,
-  ["テーマ",chip(e.en,"")+chip(e.sh," shd")],["こんなときに",when.map(w=>`<span class="wh">${esc(w)}</span>`).join("")],["関連項目",relList(e)]];
+  ["テーマ",chip(e.en,"")+chip(e.sh," shd")],["関連項目",relList(e)]];
  return rows.filter(r=>r[1])};
 
 const profileMarkup=e=>{
  const common=["分類","系統・文化圏","別名・異称","属性","概要","象徴"];
- const other=["テーマ","こんなときに","関連項目"];
+ const other=["テーマ","関連項目"];
  const rows=profile(e);
  const commonRows=common.map(label=>rows.find(([key])=>key===label)).filter(Boolean);
  const otherRows=rows.filter(([key])=>other.includes(key));
@@ -57,7 +56,7 @@ const profileMarkup=e=>{
  return `<section class="facts prof"><h2 class="ptitle">基本情報</h2><div class="prof-groups">${group("共通プロフィール",commonRows)}${group(kd(e)+"の固有プロフィール",specificRows)}${otherRows.length?group("その他の情報",otherRows," prof-group--other"):""}</div><p class="pnote">※属性とテーマは、伝承や象徴をもとにした図鑑独自の解釈です。</p></section>`;
 };
 
-/* 詳細情報：既存データを DETAIL_SETS の項目へ振り分けて、アコーディオンで表示（データのない項目は出さない） */
+/* 詳細情報：既存データを DETAIL_SETS の項目へ振り分けて、開いた状態で表示（データのない項目は出さない） */
 const detailsMarkup=e=>{const k=kd(e);const set=DETAIL_SETS[k]||DETAIL_SETS["神"];if(k==="タロットカード")return "";
  const used=new Set(set.flatMap(x=>x.slice(2)));const B={};const to=b=>used.has(b)?b:"trivia";
  const put=(b,x)=>{(B[to(b)]=B[to(b)]||[]).push(x)};
@@ -74,8 +73,13 @@ const detailsMarkup=e=>{const k=kd(e);const set=DETAIL_SETS[k]||DETAIL_SETS["神
   for(const x of xs){if(x[0]==="f"){dl.push(`<dt>${esc(x[1])}</dt><dd>${esc(x[2])}</dd>`);continue}flush();
    o+=x[0]==="p"?`<p>${x[1]}</p>`:x[0]==="s"?`<h4>${x[1]}</h4><div>${x[2]}</div>`:x[1]}
   flush();return o};
- const items=set.map(([label,tag,...bs])=>{const xs=bs.flatMap(b=>B[b]||[]);return xs.length?`<details class="dtl-item"><summary><span class="dtl-l">${esc(label)}</span>${tag?`<span class="dtl-tag">${esc(tag)}</span>`:""}</summary><div class="dtl-body">${body(xs)}</div></details>`:""}).join("");
- return items?`<section class="dtl"><h2 class="ptitle">詳細情報</h2><div class="dtl-list">${items}</div><p class="pnote">※右肩の区分は、宗教・神話・伝承・科学・占い・スピリチュアルなど情報の性質を示します。</p></section>`:""};
+ /* 文字だけの短い項目（facts の行と出典）は1つの枠にまとめ、文章や関連リンクのある項目だけ個別の枠で出す */
+ const box=(label,tag,inner)=>`<div class="dtl-item"><h3 class="dtl-head"><span class="dtl-l">${esc(label)}</span>${tag?`<span class="dtl-tag">${esc(tag)}</span>`:""}</h3><div class="dtl-body">${inner}</div></div>`;
+ const big=[],small=[];
+ for(const [label,tag,...bs] of set){const xs=bs.flatMap(b=>B[b]||[]);if(!xs.length)continue;
+  const short=bs.includes("source")||xs.every(x=>x[0]==="f");(short?small:big).push([label,tag,xs])}
+ const items=big.map(([label,tag,xs])=>box(label,tag,body(xs))).join("")+(small.length?`<div class="dtl-item dtl-sum">${small.map(([label,tag,xs])=>`<div class="dtl-sub"><h4 class="dtl-subh"><span>${esc(label)}</span>${tag?`<span class="dtl-tag">${esc(tag)}</span>`:""}</h4>${body(xs)}</div>`).join("")}</div>`:"");
+ return items?`<section class="dtl"><h2 class="ptitle">詳細情報</h2><div class="dtl-list">${items}</div><p class="pnote">※区分のタグは、宗教・神話・伝承・科学・占い・スピリチュアルなど情報の性質を示します。</p></section>`:""};
 
 const realPrompt=e=>{const strip=x=>String(x).replace(/<[^>]+>/g,"");
  const subj=String(e.prompt||"").replace(/--ar\s*\S+/g,"").replace(/original design not based on[^.]*?game/gi,"").split("\n").filter(l=>!/^\s*(background|deep|palette|style|composition)/i.test(l)).join(", ").split(/[,.]\s*/).map(x=>x.trim()).filter(x=>x&&!/painting|style|illustration|engraving|carving|photograph|woodblock|gold leaf|pigment|sacred and dignified|solemn|respectful|reverent|rich colors|eerie|gory|luminous|no text|no seals|chiaroscuro|nihonga|ukiyo|gongbi|ink wash|ink and|relief|tomb|knotwork|storybook|atlas|velvet|studio light|aged washi|^text$|^sacred and serene$|no modern elements/i.test(x)).join(", ");
