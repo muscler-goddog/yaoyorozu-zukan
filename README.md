@@ -64,6 +64,7 @@ HTML・CSS・JavaScript・データ（JSON）・画像を別々のファイル�
 | `src/js/data.js` | 図鑑データの読み込み（一覧用・詳細用）、光・影のエネルギー、図鑑番号順の並べ替え | Claude Code |
 | `src/js/vocab.js` | テーマ・属性 | Claude Code |
 | `src/js/fortune.js` | 占い専用データの登録表 `FORTUNE_SOURCES`、大分類 `GROUPS` | Claude Code |
+| `src/js/elements.js` | 科学：元素の一覧データ（118件）、周期表の表示とカーソルで出る説明 | Claude Code |
 | `src/js/scenes.js` | 詳細ページの背景（SVG） | ChatGPT・Claude Code |
 | `src/js/top.js` | トップ・分類タブ・カード・一覧・お気に入り・家系図 | ChatGPT・Claude Code |
 | `src/js/mandala.js` | 曼荼羅の地図 | ChatGPT・Claude Code |
