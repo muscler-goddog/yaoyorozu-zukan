@@ -86,7 +86,7 @@ const cardHash=t=>[...t].reduce((h,c)=>(h*31+c.codePointAt(0))>>>0,7);
 const cardRing=e=>{
  const g=cardDesign.glyph(kd(e)),h=cardHash(e.id),n=8,a0=h%45;
  let o="";for(let i=0;i<n;i++){const a=a0+i*360/n;
-  o+=`<g transform="rotate(${a}) translate(0 -82) rotate(-135) scale(.5)"><path d="${g}"/></g><circle r="1.6" transform="rotate(${a+180/n}) translate(0 -88)" fill="currentColor" stroke="none"/>`}
+  o+=`<g transform="rotate(${a}) translate(0 -81) rotate(-135) scale(.44) translate(-12 -12)"><path d="${g}"/></g><circle r="1.6" transform="rotate(${a+180/n}) translate(0 -88)" fill="currentColor" stroke="none"/>`}
  return `<svg class="emb-ring" viewBox="-100 -100 200 200" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle r="95" stroke-width=".9" opacity=".6"/><circle r="91" stroke-width=".5" opacity=".35"/><g stroke-width="1.6" opacity=".8">${o}</g><circle r="71" style="stroke:var(--c)" stroke-width="1.2" opacity=".75"/><circle r="75" style="stroke:var(--c)" stroke-width=".5" opacity=".5"/></svg>`};
 const card=e=>{
  const seal=Object.hasOwn(sevenBuddhaSeals,e.id)?sevenBuddhaSeals[e.id]:null;

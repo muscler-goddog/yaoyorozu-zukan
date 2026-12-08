@@ -1171,3 +1171,25 @@ nav .navr{display:flex;align-items:center;gap:14px}
  .sbox .sreset{grid-column:3;grid-row:1;min-height:40px}
 }
 .card.vc.em.seven-buddha-card .stamp{color:var(--seal-ink);background:radial-gradient(circle at 50% 38%,color-mix(in srgb,var(--c) 60%,#0b0907),#0b0907 78%)}
+
+/* 2026-12-08 調整：しおりは大分類バーの下層に／検索画面の項目を大きく／カードのホバー発光を強く */
+#subtabs .crow{isolation:isolate;z-index:0}
+#subtabs{position:relative;z-index:0}
+@media(min-width:1000px){
+ .sbody .shd svg{width:26px;height:26px}
+ .sbody .shd h3{font-size:16px}
+ .sbody .scat{gap:clamp(4px,.8vh,8px) 6px}
+ .sbody .scat button{min-height:clamp(30px,4.6vh,44px);font-size:clamp(13px,1.7vh,15px);padding-left:32px}
+ .sbody .scat button::before{left:10px;width:16px;height:16px;margin-top:-8px}
+ .sbody .sgrid.attr{gap:clamp(6px,1.2vh,12px) 8px}
+ .sbody .sgrid.attr .st i{max-width:clamp(42px,6.4vh,58px);font-size:clamp(17px,2.5vh,22px)}
+ .sbody .sgrid:not(.attr){gap:clamp(5px,1vh,9px) 6px}
+ .sbody .sgrid:not(.attr) .st{padding:clamp(2px,.5vh,5px) 12px clamp(2px,.5vh,5px) 4px}
+ .sbody .sgrid:not(.attr) .st i{width:clamp(19px,2.9vh,26px);max-width:clamp(19px,2.9vh,26px);font-size:clamp(11px,1.6vh,13px)}
+ .sbody .sgrid:not(.attr) .st span{font-size:clamp(12px,1.7vh,14.5px)}
+}
+.card.vc.em{transition:transform .25s,box-shadow .35s,filter .35s}
+.card.vc.em:hover,.card.vc.em:focus-visible{transform:translateY(-3px);filter:brightness(1.12);box-shadow:0 0 0 1px color-mix(in srgb,var(--card-edge-accent) 75%,transparent),0 0 18px color-mix(in srgb,var(--card-edge-accent) 55%,transparent),0 0 42px color-mix(in srgb,var(--c) 45%,transparent),0 12px 28px rgba(0,0,0,.55)}
+.card.vc.em:hover .stamp,.card.vc.em:focus-visible .stamp{box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--card-edge-accent) 80%,#0b0907),inset 0 0 0 5px #0b0907,inset 0 0 0 6px color-mix(in srgb,var(--card-edge-accent) 60%,#0b0907),0 0 30px color-mix(in srgb,var(--c) 65%,transparent),0 0 60px color-mix(in srgb,var(--c) 30%,transparent)}
+.card.vc.em:hover .emb-ring{filter:drop-shadow(0 0 6px color-mix(in srgb,var(--card-edge-accent) 70%,transparent))}
+[data-theme="light"] .card.vc.em:hover{filter:none;box-shadow:0 0 0 1px color-mix(in srgb,var(--card-edge-accent) 70%,transparent),0 0 20px color-mix(in srgb,var(--card-edge-accent) 45%,transparent),0 8px 20px #243e3433}
