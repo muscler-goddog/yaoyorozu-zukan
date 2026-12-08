@@ -16,7 +16,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "世界に悪がはびこったとき、維持の神ヴィシュヌは、さまざまな姿で地上に現れて世界を救うといわれます。大洪水から人類の祖を救った魚マツヤ、大地を海の底から牙で持ち上げた猪ヴァラーハ、人と獅子が合わさったナラシンハなど、十の姿があります。最後の化身カルキは、白い馬に乗って未来に現れるとされます。",
 "secs": [["ナラシンハ","「人にも獣にも、昼にも夜にも、家の中でも外でも殺されない」という力を得た魔王を、人獅子ナラシンハが夕暮れに家の敷居の上で倒した、という話が有名です。"],["ブッダも化身","ヒンドゥー教では、お釈迦さまもヴィシュヌの化身の一つとされることがあります。"]],
-"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["化身たち",[["ヴィシュヌ","もとの神","vishnu"],["ラーマ","第7の化身","rama"],["クリシュナ","第8の化身","krishna"],["釈迦如来","化身とされることも","shaka"]]]],
+"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["化身たち",[["ヴィシュヌ","もとの神","vishnu"],["ラーマ","第7の化身","rama"],["クリシュナ","第8の化身","krishna"],["釈迦如来","化身とされることも","shaka"],["マツヤ","神","matsya"],["クールマ","神","kurma"],["ヴァラーハ","神","varaha"],["バララーマ","神","balarama"]]]],
 "src": "ヴェーダ、叙事詩、プラーナ文献。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, the ten avatars of Vishnu arranged in a circle around him: fish, tortoise, boar, man-lion, dwarf, warriors, a flute player and a white horse rider, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "魚、亀、猪、人獅子など十の姿"

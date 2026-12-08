@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ロキの娘で、オーディンによって冥界ヘルヘイムの支配者とされました。戦いで死んだ勇者以外の、病気や老いで亡くなった人々の魂を迎える国の女王です。英語の「ヘル（地獄）」は、彼女とその国の名前に由来するといわれます。",
 "secs": [["バルドルを返して","光の神バルドルが亡くなったとき、ヘルは「世界中のすべてが彼のために泣けば返そう」と言いましたが、一人だけ泣かなかった者がいたため、バルドルは戻れませんでした。"]],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["家族",[["ロキ","父","loki"],["フェンリル","兄弟","fenrir"],["ヨルムンガンド","兄弟","jormungandr"]]],["冥界の王たち",[["ハデス","ギリシャの冥界の王","hades"]]]],
+"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["家族",[["ロキ","父","loki"],["フェンリル","兄弟","fenrir"],["ヨルムンガンド","兄弟","jormungandr"]]],["冥界の王たち",[["ハデス","ギリシャの冥界の王","hades"],["ヘルモーズ","北欧神話の神","hermod"]]]],
 "src": "『詩のエッダ』、スノッリ『散文のエッダ』（13世紀）。",
 "prompt": "Epic Nordic illustration inspired by Viking-age carvings and Romantic painting, Hel, a solemn queen of the underworld whose face is half pale and half shadow, seated on a throne in a misty cold hall, original design not based on any film or comic character, no text. --ar 3:4",
 "energy": [[],["孤独"]]

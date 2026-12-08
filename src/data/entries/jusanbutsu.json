@@ -16,7 +16,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "初七日から三十三回忌までの十三回の法要に、それぞれ一尊ずつ仏さまを当てはめたもので、室町時代ごろに日本で広まりました。初七日の不動明王に始まり、四十九日の薬師如来、一周忌の勢至菩薩などを経て、三十三回忌の虚空蔵菩薩まで、亡き人を仏さまが代わる代わる見守り導くとされます。",
 "secs": [["十三仏の掛軸","十三の仏さまを一幅に描いた掛軸は、法事や仏壇に飾られ、十三仏の真言を唱える習わしもあります。"]],
-"rel": [["ゆかりの仏",[["不動明王","初七日","fudo"],["薬師如来","四十九日","yakushi"],["阿弥陀如来","三回忌","amida"],["虚空蔵菩薩","三十三回忌","kokuzo"],["閻魔大王","冥界の王","enma"]]]],
+"rel": [["ゆかりの仏",[["不動明王","初七日","fudo"],["薬師如来","四十九日","yakushi"],["阿弥陀如来","三回忌","amida"],["虚空蔵菩薩","三十三回忌","kokuzo"],["閻魔大王","冥界の王","enma"],["十王","仏","juo"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, thirteen Buddhas and bodhisattvas arranged in tiers on a single hanging scroll, golden light, solemn and peaceful, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["安らぎ","守護"],["悲しみ"]],

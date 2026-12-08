@@ -16,7 +16,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "インドの大地の女神プリティヴィーが仏教に入ったもので、十二天の一つとして下の方角（大地）を守ります。お釈迦さまがさとりを開く直前、悪魔マーラにじゃまされたとき、お釈迦さまが大地に手をふれると、地天が現れてその修行の正しさを証明したといわれます。",
 "secs": [["兜跋毘沙門天","兜跋毘沙門天像では、毘沙門天を両手で支える女神が地天とされています。"]],
-"rel": [["十二天",{"$ref":"R12TEN"}],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["ゆかりの存在",[["毘沙門天","兜跋毘沙門天を支える","bishamon"],["天鼓雷音如来","触地印","tenkurai"],["ガイア","ギリシャの大地の女神","gaia"]]]],
+"rel": [["十二天",{"$ref":"R12TEN"}],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["ゆかりの存在",[["毘沙門天","兜跋毘沙門天を支える","bishamon"],["天鼓雷音如来","触地印","tenkurai"],["ガイア","ギリシャの大地の女神","gaia"],["プリトヴィー","神","prithvi"]]]],
 "src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, Chiten, an earth goddess emerging from the ground holding a bowl of flowers, rich soil and roots, warm ochre light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "花を盛った鉢"

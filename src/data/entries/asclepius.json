@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "アポロンの息子で、賢いケンタウロスのケイロンに医術を学び、死んだ人まで生き返らせるほどの名医になりました。しかし死の秩序を乱すとしてゼウスの雷に打たれ、のちに星座（へびつかい座）になったといわれます。",
 "secs": [["娘たち","娘のヒュギエイア（衛生）とパナケイア（万能薬）も、健康と治療の女神とされました。英語のハイジーン（衛生）はヒュギエイアに由来します。"],["医療のシンボル","アスクレピオスの杖（一匹の蛇が巻きついた杖）は、世界保健機関（WHO）のマークなど、医療のシンボルとして使われています。"]],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["アポロン","父","apollo"],["ケンタウロス","師ケイロン","centaur"],["薬師如来","医療の仏","yakushi"],["ケイロン","医術の師","chiron"]]]],
+"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["アポロン","父","apollo"],["ケンタウロス","師ケイロン","centaur"],["薬師如来","医療の仏","yakushi"],["ケイロン","医術の師","chiron"],["パナケイア","子","panacea"],["イアソー","子","iaso"],["イムホテプ","エジプト神話の神","imhotep"]]]],
 "src": "ヘシオドス『神統記』、ホメロス、ギリシャ神話の伝承。",
 "prompt": "Classical Greek red-figure and Neoclassical painting style, Asclepius, a kind bearded healer holding a staff with a single serpent coiled around it in a temple of healing, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

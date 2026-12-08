@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ヘシオドスの『神統記』で、世界のはじまりの混沌（カオス）のあとに生まれた大地の女神です。ひとりで天空ウラノスや山、海を生み、さらにウラノスとの間にティタン族などの神々を生みました。すべての神々と生き物の母とされます。",
 "secs": [["ガイア理論","地球を一つの生き物のように考える「ガイア理論」は、この女神の名前からとられています。"]],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの神",[["クロノス","息子","cronus"],["天王星","夫ウラノス","uranus"],["イザナミ","日本の母神","izanami"]]]],
+"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの神",[["クロノス","息子","cronus"],["天王星","夫ウラノス","uranus"],["イザナミ","日本の母神","izanami"],["ポントス","子","pontus"],["タルタロス","ギリシャ神話の原初の神・場所","tartarus"],["テュポン","子","typhon"],["クリオス","子","crius"]]]],
 "src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
 "prompt": "Neoclassical oil painting style inspired by ancient Greek art, Gaia, a vast motherly earth goddess emerging from green hills and forests, flowers and animals flowing from her robes, original design not based on any film or game character, no text. --ar 3:4",
 "sym": "大地、果実"

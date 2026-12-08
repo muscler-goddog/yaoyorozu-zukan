@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "世界のはじまり、氷の国と炎の国のあいだの深い裂け目で生まれた原初の巨人です。オーディンと兄弟たちはユミルを倒し、その肉から大地を、血から海を、骨から山を、頭蓋骨から空をつくったといわれます。",
 "secs": [["牝牛アウズンブラ","ユミルは、氷から生まれた牝牛アウズンブラの乳を飲んで育ちました。アウズンブラが塩辛い氷をなめると、そこからオーディンの祖父が現れたといわれます。"],["世界の材料","巨人の体から世界をつくる話は、中国の盤古の神話など、世界各地に見られます。"]],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["オーディン","倒した神","odin"],["だいだらぼっち","日本の巨人","daidarabotchi"]]]],
+"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["オーディン","倒した神","odin"],["だいだらぼっち","日本の巨人","daidarabotchi"],["アウズンブラ","北欧神話の原初の牝牛","audumbla"],["ヴィリ","北欧神話の神","vili"]]]],
 "src": "『詩のエッダ』、スノッリ『散文のエッダ』。",
 "prompt": "Epic Nordic illustration inspired by Viking-age carvings, Ymir, a colossal frost giant in the primordial void between ice and fire, the world forming from his body, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "氷、巨体"

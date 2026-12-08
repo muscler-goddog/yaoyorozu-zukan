@@ -16,7 +16,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "『法華経』の説法の場に集まったとされる八体の龍の王で、仏教の教えを守る守護神です。雨を降らせる力をもつとされ、日照りのときには雨乞いの対象としてあつく信仰されました。",
 "secs": [["娑伽羅龍王の娘","八大龍王の一人、娑伽羅龍王の娘は、8歳で悟りを開いたという「龍女成仏」の話で知られています。"]],
-"rel": [["龍のつながり",[["龍神","日本の龍神","ryujin"],["龍","神獣の龍","ryu"],["8","八体","n8"]]]],
+"rel": [["龍のつながり",[["龍神","日本の龍神","ryujin"],["龍","神獣の龍","ryu"],["8","八体","n8"],["ナーガ","神","naga"],["倶利伽羅龍王","仏","kurikara"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting, gold leaf and mineral pigments, eight majestic dragon kings rising from a churning sea around a lotus throne, rain clouds and lightning, Buddhist painting, solemn and respectful, no text, no anime style. --ar 3:4",
 "sym": "龍、雨、宝珠"

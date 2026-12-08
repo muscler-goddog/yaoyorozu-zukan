@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ヘシオドスによれば、世界のはじめにカオス（空隙）が生まれ、そこからエレボス（闇）とニュクス（夜）が生まれました。エレボスとニュクスのあいだには、天上の輝きアイテールと昼の女神ヘメラが生まれたとされます。のちには、地下の冥界の暗い場所の名前としても使われました。",
 "secs": [],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["カオス","生まれたところ","chaos"],["ニュクス","きょうだい・妻","nyx"],["ハデス","冥界の王","hades"]]]],
+"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["カオス","生まれたところ","chaos"],["ニュクス","きょうだい・妻","nyx"],["ハデス","冥界の王","hades"],["ヘメラ","子","hemera"],["アイテール","子","aether"]]]],
 "src": "ヘシオドス『神統記』、アポロドーロス『ビブリオテーケー』ほか。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Erebus, a primordial god of darkness as a vast shadowy figure emerging from swirling black mist, faint first light born from his hands, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生"],["恐れ","孤独"]],

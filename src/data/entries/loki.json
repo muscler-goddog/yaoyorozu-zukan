@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "巨人の血をひきながら神々の仲間となった、いたずら好きの神です。変身が得意で、ずる賢い知恵で神々を何度も困らせましたが、そのたびに知恵で問題を解決し、トールのハンマーなど神々の宝物を手に入れるきっかけも作りました。",
 "secs": [["バルドルの死","ロキは、光の神バルドルの唯一の弱点がヤドリギだと聞き出し、盲目の神ヘズをだましてヤドリギの枝でバルドルを射させました。この罪でロキは岩に縛られ、ラグナロクの日まで罰を受けることになります。"],["スレイプニルの母","ロキが雌馬に変身して産んだ子が、オーディンの8本足の馬スレイプニルだと伝えられています。"]],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの神",[["バルドル","死のきっかけを作った","baldr"],["オーディン","義兄弟","odin"],["ルシファー","神にそむいた天使","lucifer"]]]],
+"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの神",[["バルドル","死のきっかけを作った","baldr"],["オーディン","義兄弟","odin"],["ルシファー","神にそむいた天使","lucifer"],["ヘズ","北欧神話の神","hodr"],["ミョルニル","神具・法具","mjolnir"],["スリュム","北欧神話の巨人","thrym"],["シアチ","北欧神話の巨人","thiazi"]]]],
 "src": "『詩のエッダ』、スノッリ『散文のエッダ』（13世紀）。",
 "prompt": "Epic Nordic illustration inspired by Viking-age carvings and Romantic painting, Loki, the sly trickster god with a mischievous grin and green-and-gold garments, shapeshifting flames and a serpent coiling around him, aurora sky and fjord, original design, not based on any film, comic or game character, no text. --ar 3:4",
 "energy": [["遊び心","変化・再生"],["うそ","嫉妬"]],

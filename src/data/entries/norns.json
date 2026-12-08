@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "世界樹ユグドラシルの根元にあるウルズの泉のそばに住み、人や神々の運命を決める三人の女神です。名前はそれぞれ過去・現在・未来を表すと説明されることが多く、毎日泉の水と泥を世界樹にかけて、枯れないように守っているといわれます。",
 "secs": [["白い泉","ノルンたちが世界樹にかける泉の水はとても神聖で、触れたものは卵の内側の膜のように真っ白になるといわれます。"],["ギリシャのモイライ","ギリシャ神話のモイライと似た存在です。"]],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["運命の女神",[["モイライ","ギリシャの運命の女神","moirai"],["3","三人","n3"]]]],
+"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["運命の女神",[["モイライ","ギリシャの運命の女神","moirai"],["3","三人","n3"],["ユグドラシル","北欧神話の世界樹","yggdrasil"]]]],
 "src": "『詩のエッダ』、スノッリ『散文のエッダ』。",
 "prompt": "Epic Nordic illustration inspired by Viking-age carvings, the three Norns tending the roots of the world tree beside a sacred well, weaving fate, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "泉、世界樹の根"

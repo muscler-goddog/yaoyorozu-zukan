@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "正義と純潔の女神で、人間が神々とともに暮らした黄金時代には地上にいましたが、時代が下って人間が争いあうようになると、最後まで残ったのちに天に昇り、おとめ座になったと語られます。持っていた正義の天秤がてんびん座になったともいわれます。",
 "secs": [["ギリシャ神話","ギリシャ神話は、ヘシオドス『神統記』やホメロスの叙事詩などで語られています。"]],
-"rel": [["ゆかりの存在",[["ゼウス","父とされる","zeus"]]]],
+"rel": [["ゆかりの存在",[["ゼウス","父とされる","zeus"],["ホーライ","ギリシャ神話の女神たち","horae"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, アストライア, ancient Greek mythological figure, 正義の天秤, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化","知恵"],["うそ"]],

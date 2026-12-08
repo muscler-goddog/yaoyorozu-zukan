@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "北欧神話の最高神で、神々の父と呼ばれます。知恵を得るために、巨人ミーミルの泉の水を飲む代わりに片目をさしだしました。2羽のカラスを世界中に飛ばして情報を集め、戦死した勇者たちを宮殿ヴァルハラに迎えるといわれます。",
 "secs": [["ルーン文字","オーディンは世界樹ユグドラシルに9日9晩みずからをつるし、ルーン文字の秘密を手に入れたと伝えられます。"],["水曜日","英語の水曜日（Wednesday）は、オーディンの古い英語名「ウォーデン」の日という意味です。"]],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["8","8本足の馬スレイプニル","n8"],["9","9日9晩の試練","n9"],["ゼウス","ギリシャの神々の王","zeus"]]]],
+"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["8","8本足の馬スレイプニル","n8"],["9","9日9晩の試練","n9"],["ゼウス","ギリシャの神々の王","zeus"],["ヘズ","子","hodr"],["ユグドラシル","北欧神話の世界樹","yggdrasil"],["ブーリ","北欧神話の神","buri"],["ボル","親","borr"],["ベストラ","親","bestla"],["ヴィリ","兄弟","vili"],["ヴェー","兄弟","ve"],["ゲリ","神使","geri"],["フレキ","神使","freki"]]]],
 "src": "『詩のエッダ』、スノッリ『散文のエッダ』（13世紀）。",
 "prompt": "Epic Nordic illustration inspired by Viking-age carvings and Romantic painting, Odin, the one-eyed all-father with a long grey beard, wide-brimmed hat and spear, two ravens circling, the world tree behind, aurora sky and fjord, original design, not based on any film, comic or game character, no text. --ar 3:4"
 }

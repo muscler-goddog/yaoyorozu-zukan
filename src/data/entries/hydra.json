@@ -16,7 +16,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "ギリシャ神話で、レルネの沼にすんでいた九つの頭の水蛇です。頭を一つ切り落とすと、そこから新しい頭が二つ生えてきました。英雄ヘラクレスは、甥のイオラオスに切り口をたいまつで焼かせることで、頭が生えないようにして退治しました。",
 "secs": [["蟹座の由来","この戦いのとき、ヘラが送りこんだ大蟹がヘラクレスの足をはさみ、のちに蟹座になったといわれます。"],["ヒドラ","水辺にすむ小さな生き物ヒドラは、体を切っても再生することから、この怪物の名前がつけられました。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["ヘラクレス","退治した英雄","heracles"],["蟹座","戦いに加わった蟹","cancer"],["八岐大蛇（スサノオ）","日本の多頭の大蛇","susanoo"]]]],
+"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["ヘラクレス","退治した英雄","heracles"],["蟹座","戦いに加わった蟹","cancer"],["八岐大蛇（スサノオ）","日本の多頭の大蛇","susanoo"],["テュポン","親","typhon"],["エキドナ","親","echidna"]]]],
 "src": "ギリシャ神話、中世の動物寓意譚、ヨーロッパの伝承。",
 "prompt": "Medieval bestiary illumination style with gold leaf, the many-headed Hydra rising from a misty swamp, the hero with a torch and club fighting it, dramatic, original design not based on any film or game, no text. --ar 3:4"
 }

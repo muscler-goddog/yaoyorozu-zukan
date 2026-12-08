@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "古代エジプトでもっとも重要な神の一柱で、太陽そのものを神格化した存在です。ハヤブサの頭に太陽の円盤をのせた姿で描かれます。昼は太陽の船に乗って空を東から西へ渡り、夜は冥界を旅して怪物アペプと戦い、朝になると東の空からふたたび昇ると考えられていました。",
 "secs": [["ファラオとラー","エジプトの王（ファラオ）は「ラーの子」を名乗り、太陽神の力を受けついで国を治めると考えられていました。"],["アメン・ラー","新王国時代には、テーベの神アメンとひとつになり「アメン・ラー」として最高神の地位につきました。"]],
-"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["世界の太陽神",[["天照大御神","日本の太陽神","amaterasu"],["アポロン","ギリシャの光の神","apollo"],["太陽","太陽そのもの","sun"]]]],
+"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["世界の太陽神",[["天照大御神","日本の太陽神","amaterasu"],["アポロン","ギリシャの光の神","apollo"],["太陽","太陽そのもの","sun"],["ベンヌ","エジプト神話の聖鳥","bennu"]]]],
 "src": "古代エジプトの神話と信仰（ピラミッド・テキスト、死者の書など）。",
 "prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, the sun god Ra with a falcon head crowned by a blazing sun disk and cobra, sailing a golden solar barque across a starry blue sky, profile view, hieroglyph-like decorative borders without readable text, no text. --ar 3:4"
 }

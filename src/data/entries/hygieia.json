@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "医術の神アスクレピオスの娘で、健康と衛生をつかさどる女神です。病気の治療ではなく、病気を防ぐ清潔な暮らしを表し、「衛生（hygiene）」という言葉の語源となりました。蛇と杯の姿は、今も薬学のシンボルとして使われています。",
 "secs": [["ギリシャ神話","ギリシャ神話は、ヘシオドス『神統記』やホメロスの叙事詩などで語られています。"]],
-"rel": [["ゆかりの存在",[["アスクレピオス","父","asclepius"],["アポロン","祖父","apollo"]]]],
+"rel": [["ゆかりの存在",[["アスクレピオス","父","asclepius"],["アポロン","祖父","apollo"],["パナケイア","姉妹","panacea"],["イアソー","姉妹","iaso"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ヒュギエイア, ancient Greek mythological figure, 蛇と杯, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["癒やし","浄化"],["怠け"]],

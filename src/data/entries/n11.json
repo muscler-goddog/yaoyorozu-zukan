@@ -16,7 +16,7 @@
 "gnote": {"$ref":"NNOTE"},
 "lead": "数秘術（数占い）では、生年月日などから出した数を一けたになるまで足していきますが、11、22、33のぞろ目は特別な「マスターナンバー」として、足さずにそのまま扱う考え方があります。11は、直感やひらめきを表す数とされます。",
 "secs": [["数秘術について","数秘術は占いの一つで、科学的な根拠があるものではありません。"]],
-"rel": [["数字",{"$ref":"RNUM"}],["ゆかりの存在",[["22","マスターナンバー","n22"],["33","マスターナンバー","n33"],["エンジェルナンバー","スピリチュアルの数","angelnum"]]]],
+"rel": [["数字",{"$ref":"RNUM"}],["ゆかりの存在",[["22","マスターナンバー","n22"],["33","マスターナンバー","n33"],["エンジェルナンバー","スピリチュアルの数","angelnum"],["10","数字","n10"]]]],
 "src": "数学・文化史の資料、各地の民俗。",
 "prompt": "Symbolic decorative illustration, two luminous silver pillars forming the number 11 under a starry sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["迷い"]],

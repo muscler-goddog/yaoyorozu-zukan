@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "巨神族ティタンの一人で、名前は「先に考える者」という意味です。ゼウスが人間から火を取り上げたとき、天の火を盗み、ウイキョウの茎に隠して人間に与えました。そのため人間は文明を発展させることができたといわれます。",
 "secs": [["罰と解放","怒ったゼウスは、プロメテウスを山の岩に縛りつけ、毎日ワシに肝臓をついばませました。肝臓は毎晩元に戻るため苦しみは続きましたが、のちに英雄ヘラクレスがワシを射落として救い出しました。"]],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["ゼウス","罰を与えた","zeus"],["ヘラクレス","救い出した","heracles"]]]],
+"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["ゼウス","罰を与えた","zeus"],["ヘラクレス","救い出した","heracles"],["クラトス","ギリシャ神話の神","kratos"],["ビア","ギリシャ神話の神","bia"],["パンドラ","ギリシャ神話の登場人物","pandora"],["クリュメネ","親","clymene"]]]],
 "src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
 "prompt": "Neoclassical oil painting style inspired by ancient Greek art, Prometheus, a noble titan carrying a blazing torch down from the heavens to mankind, stormy sky, heroic pose, original design not based on any film or game character, no text. --ar 3:4",
 "energy": [["勇気"],[]],

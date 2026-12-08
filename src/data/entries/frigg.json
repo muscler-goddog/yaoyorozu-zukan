@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "オーディンの妻で、神々の女王です。未来を見とおす力をもちながら、それを人に語らなかったといわれます。息子バルドルの死の夢を知ると、世界じゅうのものに「バルドルを傷つけない」と誓わせましたが、若いヤドリギだけは見のがしてしまいました。",
 "secs": [["金曜日","英語の金曜日（Friday）は「フリッグの日」が語源とされます。フレイヤと同じ女神だったとする説もあります。"]],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["家族",[["オーディン","夫","odin"],["バルドル","息子","baldr"]]],["ゆかりの神",[["フレイヤ","同一説も","freyja"]]]],
+"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["家族",[["オーディン","夫","odin"],["バルドル","息子","baldr"]]],["ゆかりの神",[["フレイヤ","同一説も","freyja"],["スノトラ","北欧神話の女神","snotra"],["サーガ","北欧神話の女神","saga"],["フリーン","北欧神話の女神","hlin"],["ロヴン","北欧神話の女神","lofn"],["ヴァール","北欧神話の女神","var"],["ヴォル","北欧神話の女神","vor"],["シュン","北欧神話の女神","syn"],["ヘルモーズ","子","hermod"]]]],
 "src": "『詩のエッダ』、スノッリ『散文のエッダ』（13世紀）。",
 "prompt": "Epic Nordic illustration inspired by Viking-age carvings and Romantic painting, Frigg, a wise and gentle queen of the gods spinning golden clouds on a distaff in a hall of mist, falcon feathers and keys at her belt, original design not based on any film or comic character, no text. --ar 3:4",
 "sym": "糸車、鍵束"

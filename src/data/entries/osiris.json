@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "エジプトを治めていた王でしたが、弟セトにねたまれて殺され、体をばらばらにされました。妻イシスが体を集めて魔法でよみがえらせ、その後は冥界の王となって、死者を裁く神になったといわれます。緑色の肌は、植物がふたたび芽吹く再生の力を表しています。",
 "secs": [["ナイルの洪水と再生","毎年のナイル川の洪水と、そのあとに作物が芽生えることが、オシリスの死と復活に重ねられました。"]],
-"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["家族",[["イシス","妻","isis"],["ホルス","息子","horus"],["セト","弟・敵","set"]]]],
+"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["家族",[["イシス","妻","isis"],["ホルス","息子","horus"],["セト","弟・敵","set"],["アピス","神使","apis"],["ウプウアウト","エジプト神話の神","wepwawet"]]]],
 "src": "古代エジプトの神話と信仰（ピラミッド・テキスト、死者の書など）。",
 "prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, Osiris, a green-skinned god wrapped like a mummy wearing the tall white atef crown, holding a crook and flail, seated on a throne, profile view, decorative borders without readable text, no text. --ar 3:4"
 }

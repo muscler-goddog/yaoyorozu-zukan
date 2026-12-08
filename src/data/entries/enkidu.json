@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "『ギルガメシュ叙事詩』に登場し、女神アルルが粘土からつくり出した野人です。はじめは獣とともに暮らしていましたが、のちにウルクの王ギルガメシュと戦い、互いを認めあって無二の親友となりました。エンキドゥの死をきっかけに、ギルガメシュは永遠の命を求める旅に出ます。",
 "secs": [["メソポタミア神話","メソポタミアの神話は、楔形文字の粘土板に記されて伝わっています。"]],
-"rel": [["ゆかりの存在",[["ギルガメシュ","親友","gilgamesh"],["イナンナ","ウルクの女神","inanna"]]]],
+"rel": [["ゆかりの存在",[["ギルガメシュ","親友","gilgamesh"],["イナンナ","ウルクの女神","inanna"],["フンババ","メソポタミア神話の怪物・森の番人","humbaba"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, エンキドゥ, ancient Mesopotamian deity, 粘土の体, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","勇気"],["孤独","悲しみ"]],

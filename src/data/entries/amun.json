@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "名前は「隠れたもの」という意味で、目に見えない風や空気のような力の神でした。都テーベの守り神として力をもち、新王国時代には太陽神ラーと合わさって「アメン・ラー」となり、エジプトの最高神としてあがめられました。カルナックの大神殿はアメンにささげられたものです。",
 "secs": [["ツタンカーメン","ツタンカーメン王の名前は「アメンの生ける似姿」という意味です。"]],
-"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["ゆかりの神",[["ラー","合体した太陽神","ra"],["ゼウス","ギリシャ人は同一視した","zeus"],["ムト","妻","mut"]]]],
+"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["ゆかりの神",[["ラー","合体した太陽神","ra"],["ゼウス","ギリシャ人は同一視した","zeus"],["ムト","妻","mut"],["ミン","エジプト神話の神","min"]]]],
 "src": "古代エジプトの神話と信仰。",
 "prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, profile view, Amun, a regal god with a tall double-plumed crown and blue skin, a ram beside him, colossal temple columns of Karnak, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "二本の高い羽根の冠、雄羊"
