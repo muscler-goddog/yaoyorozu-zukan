@@ -26,8 +26,9 @@ const fitPtab=()=>{const w=document.querySelector(".ptab-wrap"),g=w&&w.querySele
  const cw=document.documentElement.clientWidth,pad=cw<700?6:16;w.style.width=(cw-pad*2)+"px";w.style.marginLeft="0";
  const left=w.getBoundingClientRect().left;w.style.marginLeft=(pad-left)+"px";
  const tb=document.querySelector(".tabbar"),top=tb?(parseFloat(getComputedStyle(tb).top)||0)+tb.offsetHeight:0,c=$("count"),ch=c?c.offsetHeight+16:0;
- const h=Math.max(cw<700?220:360,innerHeight-top-ch-16);const cellW=(cw-pad*2)/18,cellH=h/9.4;
- g.style.height=Math.min(h,cellW*1.25*9.4)+"px";g.style.setProperty("--cs",Math.min(cellW,cellH*1.15)+"px")};
+ const cellW=(cw-pad*2)/18,minH=cw<700?cellW*1.15:52;
+ const cellH=Math.max(minH,Math.min((innerHeight-top-ch-16)/9.4,cellW*1.1));
+ g.style.height=cellH*9.4+"px";g.style.setProperty("--cs",Math.min(cellW*.95,cellH*1.25)+"px");g.classList.toggle("short",cellH<62)};
 addEventListener("resize",()=>{clearTimeout(window._pt);window._pt=setTimeout(fitPtab,100)});
 const elementTip=x=>{const a=x.astro;
  const rows=[["原子番号",x.z],["種類",x.cls],["常温での状態",x.state],["属性",`<span class="el-at">${x.attr}</span>`],["名前の由来",esc(x.origin)],x.note?["ゆかり",esc(x.note)]:null,a?["占星術上の象徴",esc(ELEMENT_PLANET[a]+"："+(typeof ASTRO!=="undefined"?ASTRO[a]:""))]:null,x.z>=104?["ひとこと","ごく短い時間しか存在せず、性質の多くは予測です"]:null].filter(Boolean);
