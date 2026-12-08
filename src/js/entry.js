@@ -73,8 +73,13 @@ const detailsMarkup=e=>{const k=kd(e);const set=DETAIL_SETS[k]||DETAIL_SETS["神
   for(const x of xs){if(x[0]==="f"){dl.push(`<dt>${esc(x[1])}</dt><dd>${esc(x[2])}</dd>`);continue}flush();
    o+=x[0]==="p"?`<p>${x[1]}</p>`:x[0]==="s"?`<h4>${x[1]}</h4><div>${x[2]}</div>`:x[1]}
   flush();return o};
- const items=set.map(([label,tag,...bs])=>{const xs=bs.flatMap(b=>B[b]||[]);return xs.length?`<div class="dtl-item"><h3 class="dtl-head"><span class="dtl-l">${esc(label)}</span>${tag?`<span class="dtl-tag">${esc(tag)}</span>`:""}</h3><div class="dtl-body">${body(xs)}</div></div>`:""}).join("");
- return items?`<section class="dtl"><h2 class="ptitle">詳細情報</h2><div class="dtl-list">${items}</div><p class="pnote">※右肩の区分は、宗教・神話・伝承・科学・占い・スピリチュアルなど情報の性質を示します。</p></section>`:""};
+ /* 文字だけの短い項目（facts の行と出典）は1つの枠にまとめ、文章や関連リンクのある項目だけ個別の枠で出す */
+ const box=(label,tag,inner)=>`<div class="dtl-item"><h3 class="dtl-head"><span class="dtl-l">${esc(label)}</span>${tag?`<span class="dtl-tag">${esc(tag)}</span>`:""}</h3><div class="dtl-body">${inner}</div></div>`;
+ const big=[],small=[];
+ for(const [label,tag,...bs] of set){const xs=bs.flatMap(b=>B[b]||[]);if(!xs.length)continue;
+  const short=bs.includes("source")||xs.every(x=>x[0]==="f");(short?small:big).push([label,tag,xs])}
+ const items=big.map(([label,tag,xs])=>box(label,tag,body(xs))).join("")+(small.length?`<div class="dtl-item dtl-sum">${small.map(([label,tag,xs])=>`<div class="dtl-sub"><h4 class="dtl-subh"><span>${esc(label)}</span>${tag?`<span class="dtl-tag">${esc(tag)}</span>`:""}</h4>${body(xs)}</div>`).join("")}</div>`:"");
+ return items?`<section class="dtl"><h2 class="ptitle">詳細情報</h2><div class="dtl-list">${items}</div><p class="pnote">※区分のタグは、宗教・神話・伝承・科学・占い・スピリチュアルなど情報の性質を示します。</p></section>`:""};
 
 const realPrompt=e=>{const strip=x=>String(x).replace(/<[^>]+>/g,"");
  const subj=String(e.prompt||"").replace(/--ar\s*\S+/g,"").replace(/original design not based on[^.]*?game/gi,"").split("\n").filter(l=>!/^\s*(background|deep|palette|style|composition)/i.test(l)).join(", ").split(/[,.]\s*/).map(x=>x.trim()).filter(x=>x&&!/painting|style|illustration|engraving|carving|photograph|woodblock|gold leaf|pigment|sacred and dignified|solemn|respectful|reverent|rich colors|eerie|gory|luminous|no text|no seals|chiaroscuro|nihonga|ukiyo|gongbi|ink wash|ink and|relief|tomb|knotwork|storybook|atlas|velvet|studio light|aged washi|^text$|^sacred and serene$|no modern elements/i.test(x)).join(", ");
