@@ -1,7 +1,7 @@
 {
  "project": "八百万図鑑",
  "exported": "2026-12-02",
- "count": 1751,
+ "count": 1760,
  "entries": [
   {
    "no": "G00010",
@@ -12135,6 +12135,16 @@
        "amida"
       ]
      ]
+    ],
+    [
+     "名前の似た仏",
+     [
+      [
+       "宝相如来",
+       "法華経で二千人の弟子が成る別の仏",
+       "hosonyorai"
+      ]
+     ]
     ]
    ],
    "src": "『仏説阿弥陀経』（鳩摩羅什訳、大正蔵 T366）六方段、各寺院の縁起。",
@@ -15067,6 +15077,11 @@
        "sharihotsu"
       ],
       [
+       "華足安行如来",
+       "次に仏となる堅満菩薩の未来の姿",
+       "kesokuangyo"
+      ],
+      [
        "釈迦如来",
        "未来の成仏を予言した仏",
        "shaka"
@@ -15076,6 +15091,11 @@
     [
      "法華経で授記された仏",
      [
+      [
+       "華足安行如来",
+       "堅満菩薩の未来の姿",
+       "kesokuangyo"
+      ],
       [
        "光明如来",
        "摩訶迦葉の未来の姿",
@@ -15095,6 +15115,46 @@
        "多摩羅跋栴檀香如来",
        "目連の未来の姿",
        "tamarabasendanko"
+      ],
+      [
+       "法明如来",
+       "富楼那の未来の姿",
+       "homyonyorai"
+      ],
+      [
+       "普明如来",
+       "憍陳如と五百人の阿羅漢の未来の姿",
+       "fumyonyorai"
+      ],
+      [
+       "山海慧自在通王如来",
+       "阿難の未来の姿",
+       "sankaienyorai"
+      ],
+      [
+       "蹈七宝華如来",
+       "羅睺羅の未来の姿",
+       "toshippokenyorai"
+      ],
+      [
+       "宝相如来",
+       "学・無学の二千人の未来の姿",
+       "hosonyorai"
+      ],
+      [
+       "天王如来",
+       "提婆達多の未来の姿",
+       "tennonyorai"
+      ],
+      [
+       "一切衆生喜見如来",
+       "摩訶波闍波提の未来の姿",
+       "issaishujokiken"
+      ],
+      [
+       "具足千万光相如来",
+       "耶輸陀羅の未来の姿",
+       "gusokusenmanko"
       ]
      ]
     ],
@@ -15111,6 +15171,178 @@
    ],
    "src": "『妙法蓮華経』（鳩摩羅什訳、大正蔵 T262）譬喩品第三。",
    "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, a Buddha (tathagata) of the future with ushnisha and tightly curled hair, in simple monastic robes, seated on a lotus pedestal and preaching, radiant halo, Kekō Nyorai, the Buddha Flower-Light, a land with ground of lapis lazuli crossed by eight roads bordered with golden cords, jeweled trees and flowers, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "en": [
+    "慈悲",
+    "変容",
+    "直感",
+    "幸運"
+   ],
+   "sh": [
+    "自己受容"
+   ],
+   "at": [
+    "光"
+   ]
+  },
+  {
+   "no": "B00445",
+   "id": "kesokuangyo",
+   "name": "華足安行如来",
+   "yomi": "けそくあんぎょうにょらい",
+   "kind": "仏",
+   "ch": "足",
+   "col": "#c89a50",
+   "short": "『法華経』で、華光如来の次に仏となると予言された堅満菩薩の未来の姿。",
+   "keys": [
+    "未来",
+    "願いごと"
+   ],
+   "tags": [
+    "如来",
+    "法華経",
+    "未来仏"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（如来）"
+    ],
+    [
+     "登場",
+     "『法華経』譬喩品第三"
+    ],
+    [
+     "もとの姿",
+     "堅満菩薩"
+    ],
+    [
+     "国土",
+     "華光如来の国と同じとされる"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>華足安行如来</strong>は、華光如来（舎利弗の未来の姿）のあとを継いで仏となると予言された仏です。",
+   "cards": [
+    [
+     "未",
+     "未来",
+     "先を見通す",
+     "#8e3fa8"
+    ],
+    [
+     "願",
+     "願いごと",
+     "願いをかなえる",
+     "#c99a00"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "『法華経』譬喩品で、お釈迦さまは舎利弗が未来に華光如来となることを予言し、さらに華光如来が堅満菩薩に「次に仏となり、華足安行と名のるだろう」と予言することを語ります。予言の中で、さらに次の仏が予言される場面です。",
+   "secs": [
+    [
+     "国土",
+     "お経には、華足安行如来の国も華光如来の国と同じようであると説かれています。それ以上のくわしい記述はありません。"
+    ]
+   ],
+   "rel": [
+    [
+     "ゆかりの存在",
+     [
+      [
+       "華光如来",
+       "この仏の次に仏となる",
+       "kekonyorai"
+      ],
+      [
+       "釈迦如来",
+       "未来の成仏を予言した仏",
+       "shaka"
+      ]
+     ]
+    ],
+    [
+     "法華経で授記された仏",
+     [
+      [
+       "華光如来",
+       "舎利弗の未来の姿",
+       "kekonyorai"
+      ],
+      [
+       "光明如来",
+       "摩訶迦葉の未来の姿",
+       "komyonyorai"
+      ],
+      [
+       "名相如来",
+       "須菩提の未来の姿",
+       "myosonyorai"
+      ],
+      [
+       "閻浮那提金光如来",
+       "迦旃延の未来の姿",
+       "enbunadaikonko"
+      ],
+      [
+       "多摩羅跋栴檀香如来",
+       "目連の未来の姿",
+       "tamarabasendanko"
+      ],
+      [
+       "法明如来",
+       "富楼那の未来の姿",
+       "homyonyorai"
+      ],
+      [
+       "普明如来",
+       "憍陳如と五百人の阿羅漢の未来の姿",
+       "fumyonyorai"
+      ],
+      [
+       "山海慧自在通王如来",
+       "阿難の未来の姿",
+       "sankaienyorai"
+      ],
+      [
+       "蹈七宝華如来",
+       "羅睺羅の未来の姿",
+       "toshippokenyorai"
+      ],
+      [
+       "宝相如来",
+       "学・無学の二千人の未来の姿",
+       "hosonyorai"
+      ],
+      [
+       "天王如来",
+       "提婆達多の未来の姿",
+       "tennonyorai"
+      ],
+      [
+       "一切衆生喜見如来",
+       "摩訶波闍波提の未来の姿",
+       "issaishujokiken"
+      ],
+      [
+       "具足千万光相如来",
+       "耶輸陀羅の未来の姿",
+       "gusokusenmanko"
+      ]
+     ]
+    ],
+    [
+     "ゆかりのお経",
+     [
+      [
+       "法華経",
+       "登場するお経",
+       "hokekyo"
+      ]
+     ]
+    ]
+   ],
+   "src": "『妙法蓮華経』（鳩摩羅什訳、大正蔵 T262）譬喩品第三。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, a Buddha (tathagata) of the future with ushnisha and tightly curled hair, in simple monastic robes, seated on a lotus pedestal and preaching, radiant halo, Kesoku Angyō Nyorai, the Buddha Flower-Feet Peaceful-Walk, walking gently with lotus flowers blooming beneath each step, a land of lapis lazuli, original design not based on any manga, anime, film or game, no text. --ar 3:4",
    "en": [
     "慈悲",
     "変容",
@@ -15225,6 +15457,11 @@
        "kekonyorai"
       ],
       [
+       "華足安行如来",
+       "堅満菩薩の未来の姿",
+       "kesokuangyo"
+      ],
+      [
        "名相如来",
        "須菩提の未来の姿",
        "myosonyorai"
@@ -15238,6 +15475,46 @@
        "多摩羅跋栴檀香如来",
        "目連の未来の姿",
        "tamarabasendanko"
+      ],
+      [
+       "法明如来",
+       "富楼那の未来の姿",
+       "homyonyorai"
+      ],
+      [
+       "普明如来",
+       "憍陳如と五百人の阿羅漢の未来の姿",
+       "fumyonyorai"
+      ],
+      [
+       "山海慧自在通王如来",
+       "阿難の未来の姿",
+       "sankaienyorai"
+      ],
+      [
+       "蹈七宝華如来",
+       "羅睺羅の未来の姿",
+       "toshippokenyorai"
+      ],
+      [
+       "宝相如来",
+       "学・無学の二千人の未来の姿",
+       "hosonyorai"
+      ],
+      [
+       "天王如来",
+       "提婆達多の未来の姿",
+       "tennonyorai"
+      ],
+      [
+       "一切衆生喜見如来",
+       "摩訶波闍波提の未来の姿",
+       "issaishujokiken"
+      ],
+      [
+       "具足千万光相如来",
+       "耶輸陀羅の未来の姿",
+       "gusokusenmanko"
       ]
      ]
     ],
@@ -15368,6 +15645,11 @@
        "kekonyorai"
       ],
       [
+       "華足安行如来",
+       "堅満菩薩の未来の姿",
+       "kesokuangyo"
+      ],
+      [
        "光明如来",
        "摩訶迦葉の未来の姿",
        "komyonyorai"
@@ -15381,6 +15663,46 @@
        "多摩羅跋栴檀香如来",
        "目連の未来の姿",
        "tamarabasendanko"
+      ],
+      [
+       "法明如来",
+       "富楼那の未来の姿",
+       "homyonyorai"
+      ],
+      [
+       "普明如来",
+       "憍陳如と五百人の阿羅漢の未来の姿",
+       "fumyonyorai"
+      ],
+      [
+       "山海慧自在通王如来",
+       "阿難の未来の姿",
+       "sankaienyorai"
+      ],
+      [
+       "蹈七宝華如来",
+       "羅睺羅の未来の姿",
+       "toshippokenyorai"
+      ],
+      [
+       "宝相如来",
+       "学・無学の二千人の未来の姿",
+       "hosonyorai"
+      ],
+      [
+       "天王如来",
+       "提婆達多の未来の姿",
+       "tennonyorai"
+      ],
+      [
+       "一切衆生喜見如来",
+       "摩訶波闍波提の未来の姿",
+       "issaishujokiken"
+      ],
+      [
+       "具足千万光相如来",
+       "耶輸陀羅の未来の姿",
+       "gusokusenmanko"
       ]
      ]
     ],
@@ -15507,6 +15829,11 @@
        "kekonyorai"
       ],
       [
+       "華足安行如来",
+       "堅満菩薩の未来の姿",
+       "kesokuangyo"
+      ],
+      [
        "光明如来",
        "摩訶迦葉の未来の姿",
        "komyonyorai"
@@ -15520,6 +15847,46 @@
        "多摩羅跋栴檀香如来",
        "目連の未来の姿",
        "tamarabasendanko"
+      ],
+      [
+       "法明如来",
+       "富楼那の未来の姿",
+       "homyonyorai"
+      ],
+      [
+       "普明如来",
+       "憍陳如と五百人の阿羅漢の未来の姿",
+       "fumyonyorai"
+      ],
+      [
+       "山海慧自在通王如来",
+       "阿難の未来の姿",
+       "sankaienyorai"
+      ],
+      [
+       "蹈七宝華如来",
+       "羅睺羅の未来の姿",
+       "toshippokenyorai"
+      ],
+      [
+       "宝相如来",
+       "学・無学の二千人の未来の姿",
+       "hosonyorai"
+      ],
+      [
+       "天王如来",
+       "提婆達多の未来の姿",
+       "tennonyorai"
+      ],
+      [
+       "一切衆生喜見如来",
+       "摩訶波闍波提の未来の姿",
+       "issaishujokiken"
+      ],
+      [
+       "具足千万光相如来",
+       "耶輸陀羅の未来の姿",
+       "gusokusenmanko"
       ]
      ]
     ],
@@ -15654,6 +16021,11 @@
        "kekonyorai"
       ],
       [
+       "華足安行如来",
+       "堅満菩薩の未来の姿",
+       "kesokuangyo"
+      ],
+      [
        "光明如来",
        "摩訶迦葉の未来の姿",
        "komyonyorai"
@@ -15667,6 +16039,46 @@
        "閻浮那提金光如来",
        "迦旃延の未来の姿",
        "enbunadaikonko"
+      ],
+      [
+       "法明如来",
+       "富楼那の未来の姿",
+       "homyonyorai"
+      ],
+      [
+       "普明如来",
+       "憍陳如と五百人の阿羅漢の未来の姿",
+       "fumyonyorai"
+      ],
+      [
+       "山海慧自在通王如来",
+       "阿難の未来の姿",
+       "sankaienyorai"
+      ],
+      [
+       "蹈七宝華如来",
+       "羅睺羅の未来の姿",
+       "toshippokenyorai"
+      ],
+      [
+       "宝相如来",
+       "学・無学の二千人の未来の姿",
+       "hosonyorai"
+      ],
+      [
+       "天王如来",
+       "提婆達多の未来の姿",
+       "tennonyorai"
+      ],
+      [
+       "一切衆生喜見如来",
+       "摩訶波闍波提の未来の姿",
+       "issaishujokiken"
+      ],
+      [
+       "具足千万光相如来",
+       "耶輸陀羅の未来の姿",
+       "gusokusenmanko"
       ]
      ]
     ],
@@ -15683,6 +16095,1449 @@
    ],
    "src": "『妙法蓮華経』（鳩摩羅什訳、大正蔵 T262）授記品第六。",
    "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, a Buddha (tathagata) of the future with ushnisha and tightly curled hair, in simple monastic robes, seated on a lotus pedestal and preaching, radiant halo, Tamarabatsu Sendankō Nyorai, the Buddha of Tamala-leaf and Sandalwood Fragrance, drifting fragrant smoke and pearl flowers scattered on a ground of crystal, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "en": [
+    "慈悲",
+    "変容",
+    "直感",
+    "幸運"
+   ],
+   "sh": [
+    "自己受容"
+   ],
+   "at": [
+    "光"
+   ]
+  },
+  {
+   "no": "B00490",
+   "id": "homyonyorai",
+   "name": "法明如来",
+   "yomi": "ほうみょうにょらい",
+   "kind": "仏",
+   "ch": "法",
+   "col": "#d0a040",
+   "short": "『法華経』で、説法第一の富楼那が遠い未来に成ると予言された仏。",
+   "keys": [
+    "未来",
+    "願いごと"
+   ],
+   "tags": [
+    "如来",
+    "法華経",
+    "未来仏"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（如来）"
+    ],
+    [
+     "登場",
+     "『法華経』五百弟子受記品第八"
+    ],
+    [
+     "もとの姿",
+     "富楼那（お釈迦さまの弟子）"
+    ],
+    [
+     "国",
+     "善浄"
+    ],
+    [
+     "時代（劫）",
+     "宝明"
+    ],
+    [
+     "寿命",
+     "はかりしれない長さ（無量阿僧祇劫）"
+    ],
+    [
+     "国土",
+     "恒河の砂の数ほどの三千大千世界をひとつの国とする"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>法明如来</strong>は、説法第一の弟子・富楼那が遠い未来に成ると予言された仏です。",
+   "cards": [
+    [
+     "未",
+     "未来",
+     "先を見通す",
+     "#8e3fa8"
+    ],
+    [
+     "願",
+     "願いごと",
+     "願いをかなえる",
+     "#c99a00"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "『法華経』五百弟子受記品で、お釈迦さまは、富楼那が多くの仏のもとで教えを説きつづけ、やがてこの世界で悟りをひらいて「法明如来」と名のると予言します。",
+   "secs": [
+    [
+     "善浄という国",
+     "法明如来の国は「善浄」、時代は「宝明」と呼ばれます。恒河（ガンジス川）の砂の数ほどの三千大千世界をひとつの仏の国とし、七宝の大地は手のひらのように平らだと説かれます。"
+    ],
+    [
+     "寿命と教え",
+     "寿命ははかりしれないほど長く（無量阿僧祇劫）、教えも非常に長く世に残るとされます。"
+    ]
+   ],
+   "rel": [
+    [
+     "ゆかりの存在",
+     [
+      [
+       "富楼那",
+       "この仏になると予言された弟子",
+       "furuna"
+      ],
+      [
+       "釈迦如来",
+       "未来の成仏を予言した仏",
+       "shaka"
+      ]
+     ]
+    ],
+    [
+     "法華経で授記された仏",
+     [
+      [
+       "華光如来",
+       "舎利弗の未来の姿",
+       "kekonyorai"
+      ],
+      [
+       "華足安行如来",
+       "堅満菩薩の未来の姿",
+       "kesokuangyo"
+      ],
+      [
+       "光明如来",
+       "摩訶迦葉の未来の姿",
+       "komyonyorai"
+      ],
+      [
+       "名相如来",
+       "須菩提の未来の姿",
+       "myosonyorai"
+      ],
+      [
+       "閻浮那提金光如来",
+       "迦旃延の未来の姿",
+       "enbunadaikonko"
+      ],
+      [
+       "多摩羅跋栴檀香如来",
+       "目連の未来の姿",
+       "tamarabasendanko"
+      ],
+      [
+       "普明如来",
+       "憍陳如と五百人の阿羅漢の未来の姿",
+       "fumyonyorai"
+      ],
+      [
+       "山海慧自在通王如来",
+       "阿難の未来の姿",
+       "sankaienyorai"
+      ],
+      [
+       "蹈七宝華如来",
+       "羅睺羅の未来の姿",
+       "toshippokenyorai"
+      ],
+      [
+       "宝相如来",
+       "学・無学の二千人の未来の姿",
+       "hosonyorai"
+      ],
+      [
+       "天王如来",
+       "提婆達多の未来の姿",
+       "tennonyorai"
+      ],
+      [
+       "一切衆生喜見如来",
+       "摩訶波闍波提の未来の姿",
+       "issaishujokiken"
+      ],
+      [
+       "具足千万光相如来",
+       "耶輸陀羅の未来の姿",
+       "gusokusenmanko"
+      ]
+     ]
+    ],
+    [
+     "ゆかりのお経",
+     [
+      [
+       "法華経",
+       "登場するお経",
+       "hokekyo"
+      ]
+     ]
+    ]
+   ],
+   "src": "『妙法蓮華経』（鳩摩羅什訳、大正蔵 T262）五百弟子受記品第八。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, a Buddha (tathagata) of the future with ushnisha and tightly curled hair, in simple monastic robes, seated on a lotus pedestal and preaching, radiant halo, Hōmyō Nyorai, the Buddha Dharma-Radiance, a vast flat land of seven treasures smooth as the palm of a hand, countless worlds shining, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "en": [
+    "慈悲",
+    "変容",
+    "直感",
+    "幸運"
+   ],
+   "sh": [
+    "自己受容"
+   ],
+   "at": [
+    "光",
+    "金"
+   ]
+  },
+  {
+   "no": "B00500",
+   "id": "fumyonyorai",
+   "name": "普明如来",
+   "yomi": "ふみょうにょらい",
+   "kind": "仏",
+   "ch": "普",
+   "col": "#e0b850",
+   "short": "『法華経』で、憍陳如と五百人の阿羅漢がみな同じ名で成ると予言された仏。",
+   "keys": [
+    "未来",
+    "願いごと"
+   ],
+   "tags": [
+    "如来",
+    "法華経",
+    "未来仏"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（如来）"
+    ],
+    [
+     "登場",
+     "『法華経』五百弟子受記品第八"
+    ],
+    [
+     "もとの姿",
+     "憍陳如と、優楼頻螺迦葉・伽耶迦葉ら五百人の阿羅漢"
+    ],
+    [
+     "寿命",
+     "六万劫（偈による）"
+    ],
+    [
+     "教えが残る長さ",
+     "正法は寿命の二倍、像法はさらにその二倍（偈による）"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>普明如来</strong>は、憍陳如と五百人の阿羅漢が、みな同じ名で成ると予言された仏です。",
+   "cards": [
+    [
+     "未",
+     "未来",
+     "先を見通す",
+     "#8e3fa8"
+    ],
+    [
+     "願",
+     "願いごと",
+     "願いをかなえる",
+     "#c99a00"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "『法華経』五百弟子受記品で、お釈迦さまは、弟子の憍陳如が六万二千億の仏を供養したのち仏となり「普明如来」と名のると予言します。さらに、優楼頻螺迦葉・伽耶迦葉ら五百人の阿羅漢も、みな仏となって同じ「普明」の名をもつと告げます。",
+   "secs": [
+    [
+     "名前のいわれ",
+     "お経の偈（詩の部分）では、この仏はつねに大きな光明を放ち、その名は十方に聞こえ、すべての人に敬われ、つねにこの上ない道を説くので「普明」と呼ばれると説かれます。"
+    ],
+    [
+     "五百人へ順に",
+     "五百人の比丘は順番に仏となり、前の仏が次の仏に予言を授けていくとされます。国土・寿命・教えの残る長さは憍陳如の場合と同じだと説かれます。"
+    ]
+   ],
+   "rel": [
+    [
+     "ゆかりの存在",
+     [
+      [
+       "釈迦如来",
+       "未来の成仏を予言した仏",
+       "shaka"
+      ]
+     ]
+    ],
+    [
+     "法華経で授記された仏",
+     [
+      [
+       "華光如来",
+       "舎利弗の未来の姿",
+       "kekonyorai"
+      ],
+      [
+       "華足安行如来",
+       "堅満菩薩の未来の姿",
+       "kesokuangyo"
+      ],
+      [
+       "光明如来",
+       "摩訶迦葉の未来の姿",
+       "komyonyorai"
+      ],
+      [
+       "名相如来",
+       "須菩提の未来の姿",
+       "myosonyorai"
+      ],
+      [
+       "閻浮那提金光如来",
+       "迦旃延の未来の姿",
+       "enbunadaikonko"
+      ],
+      [
+       "多摩羅跋栴檀香如来",
+       "目連の未来の姿",
+       "tamarabasendanko"
+      ],
+      [
+       "法明如来",
+       "富楼那の未来の姿",
+       "homyonyorai"
+      ],
+      [
+       "山海慧自在通王如来",
+       "阿難の未来の姿",
+       "sankaienyorai"
+      ],
+      [
+       "蹈七宝華如来",
+       "羅睺羅の未来の姿",
+       "toshippokenyorai"
+      ],
+      [
+       "宝相如来",
+       "学・無学の二千人の未来の姿",
+       "hosonyorai"
+      ],
+      [
+       "天王如来",
+       "提婆達多の未来の姿",
+       "tennonyorai"
+      ],
+      [
+       "一切衆生喜見如来",
+       "摩訶波闍波提の未来の姿",
+       "issaishujokiken"
+      ],
+      [
+       "具足千万光相如来",
+       "耶輸陀羅の未来の姿",
+       "gusokusenmanko"
+      ]
+     ]
+    ],
+    [
+     "ゆかりのお経",
+     [
+      [
+       "法華経",
+       "登場するお経",
+       "hokekyo"
+      ]
+     ]
+    ]
+   ],
+   "src": "『妙法蓮華経』（鳩摩羅什訳、大正蔵 T262）五百弟子受記品第八。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, a Buddha (tathagata) of the future with ushnisha and tightly curled hair, in simple monastic robes, seated on a lotus pedestal and preaching, radiant halo, Fumyō Nyorai, the Buddha Universal-Radiance, emitting great light in all ten directions, many monks in the background awaiting their turn, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "en": [
+    "慈悲",
+    "変容",
+    "直感",
+    "幸運"
+   ],
+   "sh": [
+    "自己受容"
+   ],
+   "at": [
+    "光",
+    "木"
+   ]
+  },
+  {
+   "no": "B00510",
+   "id": "sankaienyorai",
+   "name": "山海慧自在通王如来",
+   "yomi": "さんかいえじざいつうおうにょらい",
+   "kind": "仏",
+   "ch": "海",
+   "col": "#3a8ac0",
+   "short": "『法華経』で、多聞第一の阿難が遠い未来に成ると予言された仏。",
+   "keys": [
+    "未来",
+    "願いごと"
+   ],
+   "tags": [
+    "如来",
+    "法華経",
+    "未来仏"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（如来）"
+    ],
+    [
+     "登場",
+     "『法華経』授学無学人記品第九"
+    ],
+    [
+     "もとの姿",
+     "阿難（お釈迦さまの弟子）"
+    ],
+    [
+     "国",
+     "常立勝幡"
+    ],
+    [
+     "時代（劫）",
+     "妙音遍満"
+    ],
+    [
+     "寿命",
+     "はかりしれない長さ（無量千万億阿僧祇劫）"
+    ],
+    [
+     "教えが残る長さ",
+     "正法は寿命の二倍、像法はさらにその二倍"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>山海慧自在通王如来</strong>は、多聞第一の弟子・阿難が遠い未来に成ると予言された仏です。",
+   "cards": [
+    [
+     "未",
+     "未来",
+     "先を見通す",
+     "#8e3fa8"
+    ],
+    [
+     "願",
+     "願いごと",
+     "願いをかなえる",
+     "#c99a00"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "『法華経』授学無学人記品で、お釈迦さまは阿難に「あなたは未来に仏となり、山海慧自在通王如来と名のるだろう」と告げます。",
+   "secs": [
+    [
+     "常立勝幡という国",
+     "この仏の国は「常立勝幡」、時代は「妙音遍満」と呼ばれます。国土は清らかで、瑠璃の大地だと説かれます。"
+    ],
+    [
+     "寿命と教え",
+     "寿命ははかりしれないほど長く（無量千万億阿僧祇劫）、正しい教えはその二倍、それに似た教えはさらにその二倍のあいだ世に残るとされます。"
+    ]
+   ],
+   "rel": [
+    [
+     "ゆかりの存在",
+     [
+      [
+       "阿難",
+       "この仏になると予言された弟子",
+       "anan"
+      ],
+      [
+       "蹈七宝華如来",
+       "国土や寿命が同じとされる仏",
+       "toshippokenyorai"
+      ],
+      [
+       "釈迦如来",
+       "未来の成仏を予言した仏",
+       "shaka"
+      ]
+     ]
+    ],
+    [
+     "法華経で授記された仏",
+     [
+      [
+       "華光如来",
+       "舎利弗の未来の姿",
+       "kekonyorai"
+      ],
+      [
+       "華足安行如来",
+       "堅満菩薩の未来の姿",
+       "kesokuangyo"
+      ],
+      [
+       "光明如来",
+       "摩訶迦葉の未来の姿",
+       "komyonyorai"
+      ],
+      [
+       "名相如来",
+       "須菩提の未来の姿",
+       "myosonyorai"
+      ],
+      [
+       "閻浮那提金光如来",
+       "迦旃延の未来の姿",
+       "enbunadaikonko"
+      ],
+      [
+       "多摩羅跋栴檀香如来",
+       "目連の未来の姿",
+       "tamarabasendanko"
+      ],
+      [
+       "法明如来",
+       "富楼那の未来の姿",
+       "homyonyorai"
+      ],
+      [
+       "普明如来",
+       "憍陳如と五百人の阿羅漢の未来の姿",
+       "fumyonyorai"
+      ],
+      [
+       "蹈七宝華如来",
+       "羅睺羅の未来の姿",
+       "toshippokenyorai"
+      ],
+      [
+       "宝相如来",
+       "学・無学の二千人の未来の姿",
+       "hosonyorai"
+      ],
+      [
+       "天王如来",
+       "提婆達多の未来の姿",
+       "tennonyorai"
+      ],
+      [
+       "一切衆生喜見如来",
+       "摩訶波闍波提の未来の姿",
+       "issaishujokiken"
+      ],
+      [
+       "具足千万光相如来",
+       "耶輸陀羅の未来の姿",
+       "gusokusenmanko"
+      ]
+     ]
+    ],
+    [
+     "ゆかりのお経",
+     [
+      [
+       "法華経",
+       "登場するお経",
+       "hokekyo"
+      ]
+     ]
+    ]
+   ],
+   "src": "『妙法蓮華経』（鳩摩羅什訳、大正蔵 T262）授学無学人記品第九。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, a Buddha (tathagata) of the future with ushnisha and tightly curled hair, in simple monastic robes, seated on a lotus pedestal and preaching, radiant halo, Sankaie Jizai Tsūō Nyorai, the Buddha of Mountain-and-Sea Wisdom, vast mountains and oceans in the background, a pure land of lapis lazuli, victory banners standing, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "en": [
+    "慈悲",
+    "変容",
+    "直感",
+    "幸運"
+   ],
+   "sh": [
+    "自己受容"
+   ],
+   "at": [
+    "水",
+    "土"
+   ]
+  },
+  {
+   "no": "B00520",
+   "id": "toshippokenyorai",
+   "name": "蹈七宝華如来",
+   "yomi": "とうしっぽうけにょらい",
+   "kind": "仏",
+   "ch": "蹈",
+   "col": "#c86a8a",
+   "short": "『法華経』で、お釈迦さまの子・羅睺羅が遠い未来に成ると予言された仏。",
+   "keys": [
+    "未来",
+    "願いごと"
+   ],
+   "tags": [
+    "如来",
+    "法華経",
+    "未来仏"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（如来）"
+    ],
+    [
+     "登場",
+     "『法華経』授学無学人記品第九"
+    ],
+    [
+     "もとの姿",
+     "羅睺羅（お釈迦さまの子、弟子）"
+    ],
+    [
+     "国土・寿命など",
+     "山海慧自在通王如来と同じとされる"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>蹈七宝華如来</strong>は、お釈迦さまの子・羅睺羅が遠い未来に成ると予言された仏です。",
+   "cards": [
+    [
+     "未",
+     "未来",
+     "先を見通す",
+     "#8e3fa8"
+    ],
+    [
+     "願",
+     "願いごと",
+     "願いをかなえる",
+     "#c99a00"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "『法華経』授学無学人記品で、お釈迦さまは羅睺羅に「あなたは未来に仏となり、蹈七宝華如来と名のるだろう」と告げます。羅睺羅は、十の世界を細かな塵にしたほどの数の仏を供養し、いつもそれらの仏の長男となるとされます。",
+   "secs": [
+    [
+     "阿難の仏と同じ",
+     "蹈七宝華如来の国土のかざり、寿命、教えを受ける弟子、正法と像法の長さは、阿難が成る山海慧自在通王如来とまったく同じだと説かれます。"
+    ]
+   ],
+   "rel": [
+    [
+     "ゆかりの存在",
+     [
+      [
+       "羅睺羅",
+       "この仏になると予言された弟子",
+       "ragora"
+      ],
+      [
+       "山海慧自在通王如来",
+       "国土や寿命が同じとされる仏",
+       "sankaienyorai"
+      ],
+      [
+       "釈迦如来",
+       "未来の成仏を予言した仏",
+       "shaka"
+      ]
+     ]
+    ],
+    [
+     "法華経で授記された仏",
+     [
+      [
+       "華光如来",
+       "舎利弗の未来の姿",
+       "kekonyorai"
+      ],
+      [
+       "華足安行如来",
+       "堅満菩薩の未来の姿",
+       "kesokuangyo"
+      ],
+      [
+       "光明如来",
+       "摩訶迦葉の未来の姿",
+       "komyonyorai"
+      ],
+      [
+       "名相如来",
+       "須菩提の未来の姿",
+       "myosonyorai"
+      ],
+      [
+       "閻浮那提金光如来",
+       "迦旃延の未来の姿",
+       "enbunadaikonko"
+      ],
+      [
+       "多摩羅跋栴檀香如来",
+       "目連の未来の姿",
+       "tamarabasendanko"
+      ],
+      [
+       "法明如来",
+       "富楼那の未来の姿",
+       "homyonyorai"
+      ],
+      [
+       "普明如来",
+       "憍陳如と五百人の阿羅漢の未来の姿",
+       "fumyonyorai"
+      ],
+      [
+       "山海慧自在通王如来",
+       "阿難の未来の姿",
+       "sankaienyorai"
+      ],
+      [
+       "宝相如来",
+       "学・無学の二千人の未来の姿",
+       "hosonyorai"
+      ],
+      [
+       "天王如来",
+       "提婆達多の未来の姿",
+       "tennonyorai"
+      ],
+      [
+       "一切衆生喜見如来",
+       "摩訶波闍波提の未来の姿",
+       "issaishujokiken"
+      ],
+      [
+       "具足千万光相如来",
+       "耶輸陀羅の未来の姿",
+       "gusokusenmanko"
+      ]
+     ]
+    ],
+    [
+     "ゆかりのお経",
+     [
+      [
+       "法華経",
+       "登場するお経",
+       "hokekyo"
+      ]
+     ]
+    ]
+   ],
+   "src": "『妙法蓮華経』（鳩摩羅什訳、大正蔵 T262）授学無学人記品第九。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, a Buddha (tathagata) of the future with ushnisha and tightly curled hair, in simple monastic robes, seated on a lotus pedestal and preaching, radiant halo, Tōshippōke Nyorai, the Buddha Who Treads on Seven-Treasure Flowers, standing on lotus flowers made of seven treasures, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "en": [
+    "慈悲",
+    "変容",
+    "直感",
+    "幸運"
+   ],
+   "sh": [
+    "自己受容"
+   ],
+   "at": [
+    "光"
+   ]
+  },
+  {
+   "no": "B00530",
+   "id": "hosonyorai",
+   "name": "宝相如来",
+   "yomi": "ほうそうにょらい",
+   "kind": "仏",
+   "ch": "宝",
+   "col": "#b8a040",
+   "short": "『法華経』で、学・無学の二千人の弟子がみな同じ名で成ると予言された仏。",
+   "keys": [
+    "未来",
+    "願いごと"
+   ],
+   "tags": [
+    "如来",
+    "法華経",
+    "未来仏"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（如来）"
+    ],
+    [
+     "登場",
+     "『法華経』授学無学人記品第九"
+    ],
+    [
+     "もとの姿",
+     "学・無学の二千人の弟子"
+    ],
+    [
+     "場所",
+     "十方の国々でそれぞれ仏となる"
+    ],
+    [
+     "寿命",
+     "一劫"
+    ],
+    [
+     "注意",
+     "『阿弥陀経』の宝相仏とは別の仏"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>宝相如来</strong>は、二千人の弟子がそろって成ると予言された仏です。",
+   "cards": [
+    [
+     "未",
+     "未来",
+     "先を見通す",
+     "#8e3fa8"
+    ],
+    [
+     "願",
+     "願いごと",
+     "願いをかなえる",
+     "#c99a00"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "『法華経』授学無学人記品で、お釈迦さまは、まだ学ぶ段階の人（学）と学び終えた人（無学）あわせて二千人の弟子が、未来に十方の国々で同時に仏となり、みな「宝相如来」という同じ名をもつと予言します。",
+   "secs": [
+    [
+     "みな同じ",
+     "二千の宝相如来の寿命はいずれも一劫で、国土のかざり、弟子たち、正法と像法の長さもすべて同じだと説かれます。"
+    ],
+    [
+     "宝相仏とのちがい",
+     "『阿弥陀経』の六方段で西方の仏として名前があがる「宝相仏」とは、別の経典に出る別の仏です。"
+    ]
+   ],
+   "rel": [
+    [
+     "ゆかりの存在",
+     [
+      [
+       "宝相仏",
+       "名前の似た別の仏（阿弥陀経）",
+       "hosobutsu"
+      ],
+      [
+       "釈迦如来",
+       "未来の成仏を予言した仏",
+       "shaka"
+      ]
+     ]
+    ],
+    [
+     "法華経で授記された仏",
+     [
+      [
+       "華光如来",
+       "舎利弗の未来の姿",
+       "kekonyorai"
+      ],
+      [
+       "華足安行如来",
+       "堅満菩薩の未来の姿",
+       "kesokuangyo"
+      ],
+      [
+       "光明如来",
+       "摩訶迦葉の未来の姿",
+       "komyonyorai"
+      ],
+      [
+       "名相如来",
+       "須菩提の未来の姿",
+       "myosonyorai"
+      ],
+      [
+       "閻浮那提金光如来",
+       "迦旃延の未来の姿",
+       "enbunadaikonko"
+      ],
+      [
+       "多摩羅跋栴檀香如来",
+       "目連の未来の姿",
+       "tamarabasendanko"
+      ],
+      [
+       "法明如来",
+       "富楼那の未来の姿",
+       "homyonyorai"
+      ],
+      [
+       "普明如来",
+       "憍陳如と五百人の阿羅漢の未来の姿",
+       "fumyonyorai"
+      ],
+      [
+       "山海慧自在通王如来",
+       "阿難の未来の姿",
+       "sankaienyorai"
+      ],
+      [
+       "蹈七宝華如来",
+       "羅睺羅の未来の姿",
+       "toshippokenyorai"
+      ],
+      [
+       "天王如来",
+       "提婆達多の未来の姿",
+       "tennonyorai"
+      ],
+      [
+       "一切衆生喜見如来",
+       "摩訶波闍波提の未来の姿",
+       "issaishujokiken"
+      ],
+      [
+       "具足千万光相如来",
+       "耶輸陀羅の未来の姿",
+       "gusokusenmanko"
+      ]
+     ]
+    ],
+    [
+     "ゆかりのお経",
+     [
+      [
+       "法華経",
+       "登場するお経",
+       "hokekyo"
+      ]
+     ]
+    ]
+   ],
+   "src": "『妙法蓮華経』（鳩摩羅什訳、大正蔵 T262）授学無学人記品第九。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, a Buddha (tathagata) of the future with ushnisha and tightly curled hair, in simple monastic robes, seated on a lotus pedestal and preaching, radiant halo, Hōsō Nyorai, the Buddha Jewel-Form, many identical radiant buddhas appearing in lands of the ten directions, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "en": [
+    "慈悲",
+    "変容",
+    "直感",
+    "幸運"
+   ],
+   "sh": [
+    "自己受容"
+   ],
+   "at": [
+    "光"
+   ]
+  },
+  {
+   "no": "B00540",
+   "id": "tennonyorai",
+   "name": "天王如来",
+   "yomi": "てんのうにょらい",
+   "kind": "仏",
+   "ch": "天",
+   "col": "#8a5ac0",
+   "short": "『法華経』で、提婆達多が遠い未来に成ると予言された仏。",
+   "keys": [
+    "未来",
+    "願いごと"
+   ],
+   "tags": [
+    "如来",
+    "法華経",
+    "未来仏"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（如来）"
+    ],
+    [
+     "登場",
+     "『法華経』提婆達多品第十二"
+    ],
+    [
+     "もとの姿",
+     "提婆達多"
+    ],
+    [
+     "世界",
+     "天道"
+    ],
+    [
+     "世にいる期間",
+     "二十中劫"
+    ],
+    [
+     "教えが残る長さ",
+     "正法二十中劫"
+    ],
+    [
+     "舎利",
+     "七宝の塔（高さ六十由旬）にまつられる"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>天王如来</strong>は、提婆達多が遠い未来に成ると予言された仏です。",
+   "cards": [
+    [
+     "未",
+     "未来",
+     "先を見通す",
+     "#8e3fa8"
+    ],
+    [
+     "願",
+     "願いごと",
+     "願いをかなえる",
+     "#c99a00"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "『法華経』提婆達多品で、お釈迦さまは、遠い昔の前世で自分に法華経を教えた仙人（阿私仙）が提婆達多であり、その善き友（善知識）のおかげで自分は仏になれたと語ります。そして提婆達多も、はかりしれない時を経て仏となり「天王如来」と名のると予言します。",
+   "secs": [
+    [
+     "天道という世界",
+     "天王如来の世界は「天道」と呼ばれ、天王如来は二十中劫のあいだ世にとどまって、数えきれない人々を導くと説かれます。"
+    ],
+    [
+     "七宝の塔",
+     "天王如来が亡くなったあと、正しい教えは二十中劫のあいだ残り、その全身の舎利は高さ六十由旬、縦横四十由旬の七宝の塔にまつられるとされます。"
+    ]
+   ],
+   "rel": [
+    [
+     "ゆかりの存在",
+     [
+      [
+       "釈迦如来",
+       "未来の成仏を予言した仏",
+       "shaka"
+      ]
+     ]
+    ],
+    [
+     "法華経で授記された仏",
+     [
+      [
+       "華光如来",
+       "舎利弗の未来の姿",
+       "kekonyorai"
+      ],
+      [
+       "華足安行如来",
+       "堅満菩薩の未来の姿",
+       "kesokuangyo"
+      ],
+      [
+       "光明如来",
+       "摩訶迦葉の未来の姿",
+       "komyonyorai"
+      ],
+      [
+       "名相如来",
+       "須菩提の未来の姿",
+       "myosonyorai"
+      ],
+      [
+       "閻浮那提金光如来",
+       "迦旃延の未来の姿",
+       "enbunadaikonko"
+      ],
+      [
+       "多摩羅跋栴檀香如来",
+       "目連の未来の姿",
+       "tamarabasendanko"
+      ],
+      [
+       "法明如来",
+       "富楼那の未来の姿",
+       "homyonyorai"
+      ],
+      [
+       "普明如来",
+       "憍陳如と五百人の阿羅漢の未来の姿",
+       "fumyonyorai"
+      ],
+      [
+       "山海慧自在通王如来",
+       "阿難の未来の姿",
+       "sankaienyorai"
+      ],
+      [
+       "蹈七宝華如来",
+       "羅睺羅の未来の姿",
+       "toshippokenyorai"
+      ],
+      [
+       "宝相如来",
+       "学・無学の二千人の未来の姿",
+       "hosonyorai"
+      ],
+      [
+       "一切衆生喜見如来",
+       "摩訶波闍波提の未来の姿",
+       "issaishujokiken"
+      ],
+      [
+       "具足千万光相如来",
+       "耶輸陀羅の未来の姿",
+       "gusokusenmanko"
+      ]
+     ]
+    ],
+    [
+     "ゆかりのお経",
+     [
+      [
+       "法華経",
+       "登場するお経",
+       "hokekyo"
+      ]
+     ]
+    ]
+   ],
+   "src": "『妙法蓮華経』（鳩摩羅什訳、大正蔵 T262）提婆達多品第十二。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, a Buddha (tathagata) of the future with ushnisha and tightly curled hair, in simple monastic robes, seated on a lotus pedestal and preaching, radiant halo, Tennō Nyorai, the Buddha Heavenly-King, a land called the Heavenly Way, a towering seven-treasure stupa in the distance, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "en": [
+    "慈悲",
+    "変容",
+    "直感",
+    "幸運"
+   ],
+   "sh": [
+    "自己受容"
+   ],
+   "at": [
+    "光"
+   ]
+  },
+  {
+   "no": "B00550",
+   "id": "issaishujokiken",
+   "name": "一切衆生喜見如来",
+   "yomi": "いっさいしゅじょうきけんにょらい",
+   "kind": "仏",
+   "ch": "喜",
+   "col": "#d06a6a",
+   "short": "『法華経』で、お釈迦さまの養母・摩訶波闍波提が成ると予言された仏。",
+   "keys": [
+    "未来",
+    "願いごと"
+   ],
+   "tags": [
+    "如来",
+    "法華経",
+    "未来仏"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（如来）"
+    ],
+    [
+     "登場",
+     "『法華経』勧持品第十三"
+    ],
+    [
+     "もとの姿",
+     "摩訶波闍波提（お釈迦さまの養母、比丘尼）"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>一切衆生喜見如来</strong>は、お釈迦さまを育てた摩訶波闍波提が成ると予言された仏です。",
+   "cards": [
+    [
+     "未",
+     "未来",
+     "先を見通す",
+     "#8e3fa8"
+    ],
+    [
+     "願",
+     "願いごと",
+     "願いをかなえる",
+     "#c99a00"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "『法華経』勧持品で、お釈迦さまは摩訶波闍波提に、未来に六万八千億の仏の教えのもとで大法師となり、やがて仏となって「一切衆生喜見如来」と名のると予言します。法華経で女性の弟子が授記を受ける場面です。",
+   "secs": [
+    [
+     "六千人の比丘尼とともに",
+     "勧持品では、摩訶波闍波提とともにいた六千人の学・無学の比丘尼たちも、ともに法師となると告げられます。そして一切衆生喜見仏と六千の菩薩が、順に予言を受けて悟りに至るとされます。お経には、この仏の国や寿命の記述はありません。"
+    ]
+   ],
+   "rel": [
+    [
+     "ゆかりの存在",
+     [
+      [
+       "釈迦如来",
+       "未来の成仏を予言した仏",
+       "shaka"
+      ]
+     ]
+    ],
+    [
+     "法華経で授記された仏",
+     [
+      [
+       "華光如来",
+       "舎利弗の未来の姿",
+       "kekonyorai"
+      ],
+      [
+       "華足安行如来",
+       "堅満菩薩の未来の姿",
+       "kesokuangyo"
+      ],
+      [
+       "光明如来",
+       "摩訶迦葉の未来の姿",
+       "komyonyorai"
+      ],
+      [
+       "名相如来",
+       "須菩提の未来の姿",
+       "myosonyorai"
+      ],
+      [
+       "閻浮那提金光如来",
+       "迦旃延の未来の姿",
+       "enbunadaikonko"
+      ],
+      [
+       "多摩羅跋栴檀香如来",
+       "目連の未来の姿",
+       "tamarabasendanko"
+      ],
+      [
+       "法明如来",
+       "富楼那の未来の姿",
+       "homyonyorai"
+      ],
+      [
+       "普明如来",
+       "憍陳如と五百人の阿羅漢の未来の姿",
+       "fumyonyorai"
+      ],
+      [
+       "山海慧自在通王如来",
+       "阿難の未来の姿",
+       "sankaienyorai"
+      ],
+      [
+       "蹈七宝華如来",
+       "羅睺羅の未来の姿",
+       "toshippokenyorai"
+      ],
+      [
+       "宝相如来",
+       "学・無学の二千人の未来の姿",
+       "hosonyorai"
+      ],
+      [
+       "天王如来",
+       "提婆達多の未来の姿",
+       "tennonyorai"
+      ],
+      [
+       "具足千万光相如来",
+       "耶輸陀羅の未来の姿",
+       "gusokusenmanko"
+      ]
+     ]
+    ],
+    [
+     "ゆかりのお経",
+     [
+      [
+       "法華経",
+       "登場するお経",
+       "hokekyo"
+      ]
+     ]
+    ]
+   ],
+   "src": "『妙法蓮華経』（鳩摩羅什訳、大正蔵 T262）勧持品第十三。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, a Buddha (tathagata) of the future with ushnisha and tightly curled hair, in simple monastic robes, seated on a lotus pedestal and preaching, radiant halo, Issai Shujō Kiken Nyorai, the Buddha Whom All Beings Rejoice to See, gentle compassionate presence, many nuns listening, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "en": [
+    "慈悲",
+    "変容",
+    "直感",
+    "幸運"
+   ],
+   "sh": [
+    "自己受容"
+   ],
+   "at": [
+    "水",
+    "光"
+   ]
+  },
+  {
+   "no": "B00560",
+   "id": "gusokusenmanko",
+   "name": "具足千万光相如来",
+   "yomi": "ぐそくせんまんこうそうにょらい",
+   "kind": "仏",
+   "ch": "光",
+   "col": "#e0a040",
+   "short": "『法華経』で、羅睺羅の母・耶輸陀羅が成ると予言された仏。",
+   "keys": [
+    "未来",
+    "願いごと"
+   ],
+   "tags": [
+    "如来",
+    "法華経",
+    "未来仏"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（如来）"
+    ],
+    [
+     "登場",
+     "『法華経』勧持品第十三"
+    ],
+    [
+     "もとの姿",
+     "耶輸陀羅（羅睺羅の母、比丘尼）"
+    ],
+    [
+     "国",
+     "善国"
+    ],
+    [
+     "寿命",
+     "はかりしれない長さ（無量阿僧祇劫）"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>具足千万光相如来</strong>は、羅睺羅の母・耶輸陀羅が成ると予言された仏です。",
+   "cards": [
+    [
+     "未",
+     "未来",
+     "先を見通す",
+     "#8e3fa8"
+    ],
+    [
+     "願",
+     "願いごと",
+     "願いをかなえる",
+     "#c99a00"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "『法華経』勧持品で、お釈迦さまは耶輸陀羅に、未来に百千万億の仏の教えのもとで菩薩の行をおさめて大法師となり、やがて「善国」で仏となって「具足千万光相如来」と名のると予言します。",
+   "secs": [
+    [
+     "善国という国",
+     "この仏は「善国」で仏となり、寿命ははかりしれないほど長い（無量阿僧祇劫）と説かれます。"
+    ]
+   ],
+   "rel": [
+    [
+     "ゆかりの存在",
+     [
+      [
+       "羅睺羅",
+       "子",
+       "ragora"
+      ],
+      [
+       "釈迦如来",
+       "未来の成仏を予言した仏",
+       "shaka"
+      ]
+     ]
+    ],
+    [
+     "法華経で授記された仏",
+     [
+      [
+       "華光如来",
+       "舎利弗の未来の姿",
+       "kekonyorai"
+      ],
+      [
+       "華足安行如来",
+       "堅満菩薩の未来の姿",
+       "kesokuangyo"
+      ],
+      [
+       "光明如来",
+       "摩訶迦葉の未来の姿",
+       "komyonyorai"
+      ],
+      [
+       "名相如来",
+       "須菩提の未来の姿",
+       "myosonyorai"
+      ],
+      [
+       "閻浮那提金光如来",
+       "迦旃延の未来の姿",
+       "enbunadaikonko"
+      ],
+      [
+       "多摩羅跋栴檀香如来",
+       "目連の未来の姿",
+       "tamarabasendanko"
+      ],
+      [
+       "法明如来",
+       "富楼那の未来の姿",
+       "homyonyorai"
+      ],
+      [
+       "普明如来",
+       "憍陳如と五百人の阿羅漢の未来の姿",
+       "fumyonyorai"
+      ],
+      [
+       "山海慧自在通王如来",
+       "阿難の未来の姿",
+       "sankaienyorai"
+      ],
+      [
+       "蹈七宝華如来",
+       "羅睺羅の未来の姿",
+       "toshippokenyorai"
+      ],
+      [
+       "宝相如来",
+       "学・無学の二千人の未来の姿",
+       "hosonyorai"
+      ],
+      [
+       "天王如来",
+       "提婆達多の未来の姿",
+       "tennonyorai"
+      ],
+      [
+       "一切衆生喜見如来",
+       "摩訶波闍波提の未来の姿",
+       "issaishujokiken"
+      ]
+     ]
+    ],
+    [
+     "ゆかりのお経",
+     [
+      [
+       "法華経",
+       "登場するお経",
+       "hokekyo"
+      ]
+     ]
+    ]
+   ],
+   "src": "『妙法蓮華経』（鳩摩羅什訳、大正蔵 T262）勧持品第十三。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, a Buddha (tathagata) of the future with ushnisha and tightly curled hair, in simple monastic robes, seated on a lotus pedestal and preaching, radiant halo, Gusoku Senman Kōsō Nyorai, the Buddha Endowed with Ten Million Radiant Marks, countless rays of light around the halo, original design not based on any manga, anime, film or game, no text. --ar 3:4",
    "en": [
     "慈悲",
     "変容",
@@ -318534,6 +320389,16 @@
        "kasho"
       ]
      ]
+    ],
+    [
+     "未来の仏",
+     [
+      [
+       "山海慧自在通王如来",
+       "法華経で予言された未来の姿",
+       "sankaienyorai"
+      ]
+     ]
     ]
    ],
    "src": "仏典、各寺院の縁起。",
@@ -319559,6 +321424,16 @@
        "hokekyo"
       ]
      ]
+    ],
+    [
+     "未来の仏",
+     [
+      [
+       "法明如来",
+       "法華経で予言された未来の姿",
+       "homyonyorai"
+      ]
+     ]
     ]
    ],
    "src": "仏典、各寺院の縁起。",
@@ -320359,6 +322234,16 @@
        "十六羅漢",
        "メンバー",
        "juroku_rakan"
+      ]
+     ]
+    ],
+    [
+     "未来の仏",
+     [
+      [
+       "蹈七宝華如来",
+       "法華経で予言された未来の姿",
+       "toshippokenyorai"
       ]
      ]
     ]
