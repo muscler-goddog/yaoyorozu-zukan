@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "河の神・河伯の娘で、日の光に照らされて身ごもり、卵から高句麗の建国者・朱蒙（東明聖王）を生んだと語られます。のちには穀物の女神としても敬われました。",
 "secs": [["朝鮮の神話","朝鮮の建国神話は、13世紀の『三国遺事』などに記されています。"]],
-"rel": [["ゆかりの存在",[["檀君","朝鮮の建国神話","dangun"]]]],
+"rel": [["ゆかりの存在",[["檀君","朝鮮の建国神話","dangun"],["河伯","父","habaek"],["朱蒙","子","jumong"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, 柳花, ancient Korean mythological figure, traditional Korean painting, 柳と河, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","豊かさ"],[]],

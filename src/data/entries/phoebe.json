@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ティターンの女神で、名前は「輝くもの」を意味します。コイオスとのあいだにレトを生み、アポロンとアルテミスの祖母となりました。アイスキュロスの悲劇では、デルポイの神託所を受け継ぎ、孫のアポロンに譲ったと語られます。",
 "secs": [["ギリシャ神話","ギリシャ神話は、ヘシオドス『神統記』やホメロスの叙事詩などで語られています。"]],
-"rel": [["ゆかりの存在",[["コイオス","夫","coeus"],["アポロン","孫","apollo"],["アルテミス","孫","artemis"]]]],
+"rel": [["ゆかりの存在",[["コイオス","夫","coeus"],["アポロン","孫","apollo"],["アルテミス","孫","artemis"],["レト","娘","leto"],["アステリア","娘","asteria"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ポイベー, ancient Greek mythological figure, 明るい月, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感","知恵"],[]],

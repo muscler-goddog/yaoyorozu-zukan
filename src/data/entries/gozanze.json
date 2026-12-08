@@ -17,7 +17,7 @@
 "shingon": [["降三世明王の真言","オン・ソンバ・ニソンバ・ウン・バザラ・ウン・ハッタ","悪を打ち破る力をあらわす真言です"]],
 "shnote": "",
 "secs": [["シヴァを踏むわけ","密教の物語では、大自在天（シヴァ）は自分こそが世界の主だとおごり、仏の教えに従いませんでした。降三世明王はこれを降参させ、のちに大自在天も仏教の守り神になったとされます。仏教がインドの神々よりも上に立つことを示す姿だといわれます。"],["五大明王",{"$ref":"GODAI"}]],
-"rel": [["五大明王",{"$ref":"R5M"}],["足元の神々",[["パールヴァティー","烏摩妃として踏まれる","parvati"],["シヴァ","大自在天として踏まれる"]]],["金剛界曼荼羅のほとけ",{"$ref":"RKONGO"}],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}]],
+"rel": [["五大明王",{"$ref":"R5M"}],["足元の神々",[["パールヴァティー","烏摩妃として踏まれる","parvati"],["シヴァ","大自在天として踏まれる","shiva"]]],["金剛界曼荼羅のほとけ",{"$ref":"RKONGO"}],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}]],
 "src": "『金剛頂経』、東寺講堂の情報。",
 "prompt": "Classical Japanese Buddhist painting, mineral pigments and gold, Gozanze Myoo (Trailokyavijaya), fierce blue-skinned wisdom king with four faces and eight arms holding vajra, bell, bow and arrow, flaming halo, standing on two fallen Hindu deities, deep blue and fiery orange palette, no text, no modern elements, no anime style. --ar 3:4"
 }

@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "海の老人ネーレウスの娘たち（ネレイデス）の一人です。オウィディウスの『変身物語』では、一つ目の巨人ポリュペモスに想いを寄せられますが、若者アキスを愛していました。",
 "secs": [["アキスの川","嫉妬したポリュペモスが岩を投げてアキスを押しつぶすと、ガラテイアはアキスを川の神に変えたと語られます。"]],
-"rel": [["ギリシャの神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["キュクロプス","ポリュペモスの一族","cyclops"],["アンピトリテ","姉妹のネレイス","amphitrite"]]]],
+"rel": [["ギリシャの神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["キュクロプス","ポリュペモスの一族","cyclops"],["アンピトリテ","姉妹のネレイス","amphitrite"],["ネーレウス","父","nereus"],["ドリス","母","doris"]]]],
 "src": "ヘシオドス『神統記』、オウィディウス『変身物語』13巻。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Galateia, a sea nymph with pearl-white skin riding the waves on a dolphin, sea foam around her, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁"],["嫉妬"]],

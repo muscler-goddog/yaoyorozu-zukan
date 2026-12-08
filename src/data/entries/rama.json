@@ -16,7 +16,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "ヴィシュヌ神の化身の一つで、インドの叙事詩『ラーマーヤナ』の主人公です。妻のシーターを魔王ラーヴァナにさらわれ、猿の英雄ハヌマーンたちの助けを借りて、海に橋をかけてランカー島へわたり、ラーヴァナを倒してシーターを取り戻しました。正義を守る理想の王として、今もインドで深く敬われています。",
 "secs": [["ディーワーリー","光の祭り「ディーワーリー」は、ラーマが都に帰ってきたとき、人々が灯りをともして迎えたことに由来するともいわれます。"],["アジアのラーマーヤナ","『ラーマーヤナ』は東南アジアにも広まり、タイの「ラーマキエン」など、各地で劇や踊りになっています。"]],
-"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["ゆかりの存在",[["ハヌマーン","忠実な仲間","hanuman"],["ラークシャサ","ラーヴァナの一族","rakshasa"],["ヴィシュヌ","化身のもと","vishnu"],["クリシュナ","同じくヴィシュヌの化身","krishna"]]]],
+"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["ゆかりの存在",[["ハヌマーン","忠実な仲間","hanuman"],["ラークシャサ","ラーヴァナの一族","rakshasa"],["ヴィシュヌ","化身のもと","vishnu"],["クリシュナ","同じくヴィシュヌの化身","krishna"],["シーター","妻","sita"],["ラクシュマナ","弟","lakshmana"]]]],
 "src": "ヴェーダ、『マハーバーラタ』『ラーマーヤナ』、プラーナ文献。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Rama, a noble green-blue skinned prince archer drawing a great bow beside a stone bridge across the sea, monkey warriors behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],[]],
