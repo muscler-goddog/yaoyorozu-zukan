@@ -16,7 +16,7 @@ const TABS=[
  ["花",e=>e.kind==="花",[["日本の花",e=>e.tags.includes("日本の花")],["仏教の花",e=>e.tags.includes("仏教の花")],["世界の花",e=>e.tags.includes("世界の花")]]],
  ["パワーストーン",e=>e.kind==="パワーストーン",[["誕生石",e=>e.tags.some(t=>t.endsWith("月の誕生石"))],["そのほか",e=>!e.tags.some(t=>t.endsWith("月の誕生石"))]]],
  ["惑星",e=>e.kind==="惑星",[["太陽系",e=>!e.tags.includes("恒星")],["星",e=>e.tags.includes("恒星")]]],
- ["星座",e=>e.kind==="星座",[["火",e=>e.tags.includes("火のサイン")],["地",e=>e.tags.includes("地のサイン")],["風",e=>e.tags.includes("風のサイン")],["水",e=>e.tags.includes("水のサイン")]]],
+ ["星座",e=>e.kind==="星座",[["火",e=>e.tags.includes("火のサイン")],["地",e=>e.tags.includes("地のサイン")],["風",e=>e.tags.includes("風のサイン")],["水",e=>e.tags.includes("水のサイン")],["88星座",e=>e.tags.includes("88星座")]]],
  ["数字",e=>e.kind==="数字",[["一けたの数",e=>/^n[0-9]$/.test(e.id)],["縁起の良い数",e=>["n1","n3","n5","n7","n8"].includes(e.id)],["忌み数",e=>["n4","n9","n13","n666"].includes(e.id)],["宗教・スピリチュアル",e=>["n108","n666","angelnum","n11","n12","n22","n33"].includes(e.id)]]],
  ["音・周波数",e=>e.kind==="音・周波数",[["音",e=>e.tags.includes("音")],["周波数",e=>e.tags.includes("周波数")]]],
  ["チャクラ",e=>e.kind==="チャクラ",[]],
