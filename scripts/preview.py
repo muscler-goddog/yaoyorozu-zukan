@@ -3,11 +3,11 @@
   http://127.0.0.1:8000/          一覧（各版のコミットID）
   http://127.0.0.1:8000/main      GitHub main の最新版
   http://127.0.0.1:8000/chatgpt   GitHub chatgpt の最新版
-  http://127.0.0.1:8000/local     手元の作業中ファイル（src/amaterasu.html）
+  http://127.0.0.1:8000/local     手元の作業中ファイル（src/ 一式）
 
-画像の埋め込みは build.py と同じ処理（480x640・WebP品質80、img/ の *_l.webp）。
+ソースの組み立て（assemble.py）と画像の埋め込みは build.py と同じ処理（480x640・WebP品質80、img/ の *_l.webp）。
 変更を検知すると自動で再ビルドし、開いているページを自動リロードする。
-  local         : src/amaterasu.html の保存を2秒ごとに確認
+  local         : src/ の各ファイルと img/embedded/ の保存を2秒ごとに確認
   main/chatgpt  : 60秒ごとに git fetch して更新を確認
 ファイルは書き出さない（dist/ は変更しない）。
 """
@@ -24,8 +24,9 @@ from pathlib import Path
 
 from PIL import Image
 
+from assemble import assemble, sources
+
 ROOT = Path(__file__).resolve().parent.parent
-SRC = ROOT / 'src' / 'amaterasu.html'
 IMG_DIR = ROOT / 'img'
 MARKER = 'const U=p=>'
 REFS = {'main': 'origin/main', 'chatgpt': 'origin/chatgpt'}
@@ -40,6 +41,20 @@ _img = {'sig': None, 'map': None}
 def git(*a, raw=False):
     out = subprocess.run(['git', *a], cwd=ROOT, capture_output=True, text=True, encoding='utf-8').stdout
     return out if raw else out.strip()
+
+
+def git_bytes(*a):
+    return subprocess.run(['git', *a], cwd=ROOT, capture_output=True, check=True).stdout
+
+
+def assemble_at(sha):
+    """コミット sha のソースを組み立てる（分割前の版もそのまま扱える）"""
+    return assemble(lambda p: git_bytes('show', f'{sha}:{p}').decode('utf-8'),
+                    lambda p: git_bytes('show', f'{sha}:{p}'))
+
+
+def local_sig():
+    return str(sorted((str(f), f.stat().st_mtime_ns) for f in sources()))
 
 
 def images():
@@ -58,8 +73,9 @@ def images():
     return _img['map']
 
 
-def build(name, src, ver, commit):
+def build(name, make_src, ver, commit):
     try:
+        src = make_src()
         if src.count(MARKER) != 1:
             raise ValueError(f'埋め込み位置 "{MARKER}" が {src.count(MARKER)} 件')
         html = src.replace(MARKER, 'const IMGS=' + images() + ';\n' + MARKER, 1)
@@ -83,10 +99,10 @@ def watch(fetch):
             for name, ref in REFS.items():
                 sha = git('rev-parse', '--short', ref)
                 if sha and state.get(name, {}).get('ver') != sha:
-                    build(name, git('show', f'{sha}:src/amaterasu.html', raw=True), sha, sha)
-            mt = str(SRC.stat().st_mtime_ns)
+                    build(name, lambda: assemble_at(sha), sha, sha)
+            mt = local_sig()
             if state.get('local', {}).get('ver') != mt:
-                build('local', SRC.read_text(encoding='utf-8'), mt, '作業中（' + git('rev-parse', '--abbrev-ref', 'HEAD') + '）')
+                build('local', assemble, mt, '作業中（' + git('rev-parse', '--abbrev-ref', 'HEAD') + '）')
         except Exception as e:
             print('監視エラー：', e)
         time.sleep(2)

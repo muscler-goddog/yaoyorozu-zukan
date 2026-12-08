@@ -1,4 +1,4 @@
-"""八百万図鑑 build: src/amaterasu.html に img/ の画像を埋め込み dist/index.html を出力する。"""
+"""八百万図鑑 build: src/ を組み立て（assemble.py）、img/ の画像を埋め込み dist/index.html を出力する。"""
 import argparse
 import base64
 import io
@@ -8,8 +8,9 @@ from pathlib import Path
 
 from PIL import Image
 
+from assemble import assemble
+
 ROOT = Path(__file__).resolve().parent.parent  # リポジトリのルート
-SRC = ROOT / 'src' / 'amaterasu.html'
 IMG_DIR = ROOT / 'img'
 DEFAULT_OUT = ROOT / 'dist' / 'index.html'
 MARKER = 'const U=p=>'
@@ -20,9 +21,7 @@ def main():
     ap.add_argument('--out', type=Path, default=DEFAULT_OUT, help='出力先（既定: dist/index.html）')
     args = ap.parse_args()
 
-    # newline='' で改行をそのまま保持する
-    with open(SRC, encoding='utf-8', newline='') as fp:
-        s = fp.read()
+    s = assemble()  # src/amaterasu.html と分割ファイルから1ファイルに組み立てる（改行はそのまま）
 
     n = s.count(MARKER)
     if n != 1:
