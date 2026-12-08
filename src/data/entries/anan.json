@@ -16,7 +16,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "お釈迦さまのいとこで、25年ほどもそば近くで仕え、教えをいちばん多く聞いたことから「多聞第一」と呼ばれました。お釈迦さまの死後、教えをまとめる会議で、聞いたお経をすべて暗唱しました。多くのお経が「如是我聞（私はこのように聞きました）」で始まるのは、阿難が語った形になっているからです。",
 "secs": [["美男の弟子","阿難はとても美しい顔立ちだったといわれ、そのため女性に慕われて修行のさまたげになった、という話も伝わっています。"],["女性の出家","阿難がお釈迦さまに願い出たことで、女性の出家が認められるようになったと伝えられています。"]],
-"rel": [["羅漢",{"$ref":"RRAKAN"}],["ゆかりの仏",[["釈迦如来","師","shaka"],["十大弟子","弟子たち","juudaideshi"]]],["羅漢のなかま",[["摩訶迦葉","師兄","kasho"]]]],
+"rel": [["羅漢",{"$ref":"RRAKAN"}],["ゆかりの仏",[["釈迦如来","師","shaka"],["十大弟子","弟子たち","juudaideshi"]]],["羅漢のなかま",[["摩訶迦葉","師兄","kasho"]]],["未来の仏",[["山海慧自在通王如来","法華経で予言された未来の姿","sankaienyorai"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf, solemn and respectful, Ananda, a gentle young monk with folded hands listening attentively beside the Buddha, memorizing every word, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "合掌"

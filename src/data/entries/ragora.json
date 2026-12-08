@@ -16,7 +16,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "お釈迦さまが出家する前に生まれた実の息子です。幼くして出家し、仏教で最初の少年の修行者になったといわれます。戒律を人知れずきちんと守り、目立たないところでこつこつと修行を続けたことから「密行第一」と呼ばれました。十六羅漢の一人でもあります。",
 "secs": [["名前の意味","「羅睺羅（ラーフラ）」は「さまたげ」を意味するともいわれ、出家をしようとしていたお釈迦さまが、生まれた子に「さまたげが生まれた」と言ったという話もあります。"],["足を洗った水","幼いころの羅睺羅に、お釈迦さまは足を洗った水を示して「汚れた器には食べ物を入れられない」と、うそをつかないことの大切さを教えたといわれます。"]],
-"rel": [["羅漢",{"$ref":"RRAKAN"}],["十大弟子",[["十大弟子","グループ","juudaideshi"],["舎利弗","智慧第一","sharihotsu"],["目連","神通第一","mokuren"],["摩訶迦葉","頭陀第一","kasho"],["阿難","多聞第一","anan"]]],["家族",[["釈迦如来","父","shaka"]]],["羅漢のなかま",[["十六羅漢","メンバー","juroku_rakan"]]]],
+"rel": [["羅漢",{"$ref":"RRAKAN"}],["十大弟子",[["十大弟子","グループ","juudaideshi"],["舎利弗","智慧第一","sharihotsu"],["目連","神通第一","mokuren"],["摩訶迦葉","頭陀第一","kasho"],["阿難","多聞第一","anan"]]],["家族",[["釈迦如来","父","shaka"]]],["羅漢のなかま",[["十六羅漢","メンバー","juroku_rakan"]]],["未来の仏",[["蹈七宝華如来","法華経で予言された未来の姿","toshippokenyorai"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Rahula, a young earnest monk quietly practicing meditation alone at dawn, the Buddha watching kindly from afar, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "密行"
