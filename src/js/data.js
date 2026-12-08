@@ -11,7 +11,7 @@ const SYM={},PROF={};
 /* 光・影のエネルギー（キーワードと個別指定 energy から） */
 {const X=DATA_INDEX.x;for(const e of E){const x=X[e.id]||[[],[]];const l=[...new Set([...e.keys.map(k=>KM[k]).filter(Boolean),...x[0]])];e.en=LIGHT.map(a=>a[0]).filter(n=>l.includes(n));e.sh=SHADOW.map(a=>a[0]).filter(n=>x[1].includes(n))}}
 /* 図鑑番号順（若い番号ほど格が高い） */
-const NOPFX="GBADYMKFUPCSNVW";
+const NOPFX="GBADYMKFUPCSNVWQZHE";
 for(const e of E)e.no=e.no||"";
 E.sort((a,b)=>{const pa=a.no?NOPFX.indexOf(a.no[0]):99,pb=b.no?NOPFX.indexOf(b.no[0]):99;return pa-pb||(a.no<b.no?-1:a.no>b.no?1:0)});
 /* 詳細の読み込み */
