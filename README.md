@@ -9,7 +9,7 @@
 yaoyorozu-zukan/
 ├── README.md            このファイル
 ├── rules.md             共通ルール（正本・Ver.1.5）
-├── data.json            マスターデータ（図鑑データ1,551件）
+├── data.json            マスターデータ（図鑑データ1,570件）
 ├── src/                 サイトのソース（正本・分割済み。下記「ソースの構成」）
 │   ├── amaterasu.html   入口（HTMLの骨組み。各ファイルを /*@include*/ で読み込む）
 │   ├── css/  js/  data/
@@ -42,7 +42,7 @@ yaoyorozu-zukan/
 
 ## 登録件数（2026-12-08時点）
 
-WEB上の登録件数は **1,629件**（図鑑データ1,551件＋占い専用データ〈タロットカード78件：大アルカナ22・小アルカナ56〉）。
+WEB上の登録件数は **1,648件**（図鑑データ1,570件＋占い専用データ〈タロットカード78件：大アルカナ22・小アルカナ56〉）。
 件数は固定値ではなく、登録データから自動集計しています（TOP・分類ボタン・一覧・検索結果・登録データ一覧で共通）。
 詳細は `docs/八百万図鑑_引き継ぎ資料.md` の「2026-12-08 タロット統合・件数の共通集計」を参照してください。
 
@@ -65,7 +65,7 @@ WEB上の登録件数は **1,629件**（図鑑データ1,551件＋占い専用�
 | `src/js/tarot.js` | タロット（データ・表示・3枚引き） | ChatGPT・Claude Code |
 | `src/js/router.js` | 画面の切り替え | ChatGPT・Claude Code |
 | `src/js/search.js` | 検索画面・テーマ切替・起動処理 | ChatGPT・Claude Code |
-| `src/data/entries.js` | 図鑑データ E（1,551件、約3MB） | Claude Code のみ |
+| `src/data/entries.js` | 図鑑データ E（1,570件、約3MB） | Claude Code のみ |
 | `src/data/entries-extra.js` | 図鑑データの補足（関連・象徴・プロフィール等） | Claude Code のみ |
 | `src/data/numbers.js` | 図鑑番号（変更しない） | Claude Code のみ |
 | `src/data/details.js` | 詳細情報（アコーディオン）の項目定義と振り分け辞書・個別追記用 `DETAILS` | Claude Code のみ |

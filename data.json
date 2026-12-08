@@ -1,7 +1,7 @@
 {
  "project": "八百万図鑑",
  "exported": "2026-12-02",
- "count": 1551,
+ "count": 1570,
  "entries": [
   {
    "no": "G00010",
@@ -869,6 +869,26 @@
      ]
     ],
     [
+     "お釈迦さまの姿と過去",
+     [
+      [
+       "涅槃仏（寝釈迦）",
+       "亡くなるときの姿",
+       "nehanbutsu"
+      ],
+      [
+       "大通智勝仏",
+       "王子だったときの父",
+       "daitsuchisho"
+      ],
+      [
+       "威音王仏",
+       "常不軽菩薩の時代の仏",
+       "ionno"
+      ]
+     ]
+    ],
+    [
      "胎蔵界曼荼羅のほとけ",
      [
       [
@@ -1471,6 +1491,31 @@
        "不空成就如来",
        "北",
        "fukujoju"
+      ]
+     ]
+    ],
+    [
+     "ゆかりの過去仏",
+     [
+      [
+       "世自在王仏",
+       "法蔵菩薩の師",
+       "sejizaio"
+      ],
+      [
+       "大通智勝仏",
+       "王子だったときの父",
+       "daitsuchisho"
+      ],
+      [
+       "善光寺如来",
+       "善光寺の秘仏本尊",
+       "zenkojinyorai"
+      ],
+      [
+       "五如来",
+       "甘露王如来として",
+       "gonyorai"
       ]
      ]
     ],
@@ -8595,6 +8640,1474 @@
    "at": [
     "光",
     "木"
+   ]
+  },
+  {
+   "no": "B00300",
+   "id": "nichigatsutomyo",
+   "name": "日月灯明仏",
+   "yomi": "にちがつとうみょうぶつ",
+   "kind": "仏",
+   "ch": "明",
+   "col": "#d8a840",
+   "short": "『法華経』の最初の章に登場する、同じ名前で二万人も続いたはるか昔の仏。",
+   "keys": [
+    "学業",
+    "未来"
+   ],
+   "tags": [
+    "如来",
+    "法華経",
+    "過去仏"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（如来）"
+    ],
+    [
+     "登場",
+     "『法華経』序品第一"
+    ],
+    [
+     "特徴",
+     "同じ「日月灯明」という名前の仏が二万人続いた"
+    ],
+    [
+     "ゆかり",
+     "最後の日月灯明仏のもとで、妙光菩薩（いまの文殊菩薩）が法華経を説いた"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>日月灯明仏</strong>は、法華経のはじまりで文殊菩薩が思い出す、はるか昔の仏です。",
+   "cards": [
+    [
+     "学",
+     "学業",
+     "知恵と学び",
+     "#2f6fd6"
+    ],
+    [
+     "未",
+     "未来",
+     "先を見通す",
+     "#8e3fa8"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "『法華経』の最初の章（序品）で、文殊菩薩が語る昔話に登場する仏です。はかりしれない昔に「日月灯明」という仏が現れ、そのあとも同じ名前の仏が次々に現れて、二万人も続いたとされます。その最後の日月灯明仏は、出家する前に八人の王子をもっていました。",
+   "secs": [
+    [
+     "文殊菩薩の思い出",
+     "お釈迦さまが法華経を説く前に不思議な光を放ったとき、文殊菩薩は「昔、日月灯明仏が同じ光を放ったあとに法華経を説くのを見た」と語ります。そのとき教えを伝えた妙光菩薩は、ほかならぬ文殊菩薩自身だったとされます。"
+    ]
+   ],
+   "rel": [
+    [
+     "ゆかりの存在",
+     [
+      [
+       "文殊菩薩",
+       "妙光菩薩として教えを伝えた",
+       "monju"
+      ],
+      [
+       "弥勒菩薩",
+       "序品で文殊にたずねた",
+       "miroku"
+      ],
+      [
+       "釈迦如来",
+       "法華経を説く仏",
+       "shaka"
+      ]
+     ]
+    ],
+    [
+     "ゆかりのお経",
+     [
+      [
+       "法華経",
+       "登場するお経",
+       "hokekyo"
+      ]
+     ]
+    ]
+   ],
+   "src": "『妙法蓮華経』（鳩摩羅什訳、大正蔵 T262）序品第一、各寺院の縁起。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, a Buddha (tathagata) of the distant past with ushnisha and tightly curled hair, in simple monastic robes, seated on a lotus pedestal and preaching, radiant halo, Nichigatsu Tomyo Buddha, the Buddha Sun-Moon-Lamp, gentle light of sun and moon in the sky behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "en": [
+    "慈悲",
+    "智慧",
+    "成長",
+    "直感"
+   ],
+   "sh": [
+    "自己受容",
+    "迷い"
+   ],
+   "at": [
+    "光"
+   ]
+  },
+  {
+   "no": "B00310",
+   "id": "daitsuchisho",
+   "name": "大通智勝仏",
+   "yomi": "だいつうちしょうぶつ",
+   "kind": "仏",
+   "ch": "通",
+   "col": "#c89a3a",
+   "short": "十六人の王子がのちに仏となり、その中に阿弥陀如来とお釈迦さまがいたとされる、はるか昔の仏。",
+   "keys": [
+    "学業",
+    "未来"
+   ],
+   "tags": [
+    "如来",
+    "法華経",
+    "過去仏",
+    "十六王子"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（如来）"
+    ],
+    [
+     "登場",
+     "『法華経』化城喩品第七"
+    ],
+    [
+     "子どもたち",
+     "出家する前に十六人の王子がいた（第一王子は智積）"
+    ],
+    [
+     "王子のその後",
+     "十六人ともに仏となり、西の阿弥陀如来、東の阿閦如来、第十六のお釈迦さまなどになった"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>大通智勝仏</strong>は、お釈迦さまや阿弥陀如来が、むかし王子として教えを受けた仏です。",
+   "cards": [
+    [
+     "学",
+     "学業",
+     "知恵と学び",
+     "#2f6fd6"
+    ],
+    [
+     "未",
+     "未来",
+     "先を見通す",
+     "#8e3fa8"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "『法華経』の化城喩品（けじょうゆほん）で、お釈迦さまが語るはかりしれない昔の仏です。大通智勝仏には出家する前に十六人の王子がいて、王子たちも出家して法華経を学び、のちにそれぞれ仏になりました。東の阿閦如来、西の阿弥陀如来もその一人で、第十六の王子がいまのお釈迦さまだとされます。",
+   "secs": [
+    [
+     "まぼろしの城のたとえ",
+     "同じ章では、宝の場所をめざす旅の途中で、疲れた人々のために導き手が仮の城（化城）を出して休ませるたとえ話が説かれます。仏はまず休める目標を示し、最後にほんとうの悟りへ導く、という意味です。"
+    ]
+   ],
+   "rel": [
+    [
+     "十六王子から生まれた仏",
+     [
+      [
+       "阿閦如来",
+       "東の仏になった王子",
+       "ashuku"
+      ],
+      [
+       "阿弥陀如来",
+       "西の仏になった王子",
+       "amida"
+      ],
+      [
+       "釈迦如来",
+       "第十六の王子",
+       "shaka"
+      ]
+     ]
+    ],
+    [
+     "ゆかりのお経",
+     [
+      [
+       "法華経",
+       "登場するお経",
+       "hokekyo"
+      ]
+     ]
+    ]
+   ],
+   "src": "『妙法蓮華経』（鳩摩羅什訳、大正蔵 T262）化城喩品第七、各寺院の縁起。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, a Buddha (tathagata) of the distant past with ushnisha and tightly curled hair, in simple monastic robes, seated on a lotus pedestal and preaching, radiant halo, Daitsu Chisho Buddha, sixteen princes kneeling far below in reverence, a distant phantom city on the horizon, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "en": [
+    "慈悲",
+    "智慧",
+    "変容",
+    "成長",
+    "直感"
+   ],
+   "sh": [
+    "自己受容",
+    "迷い"
+   ],
+   "at": [
+    "光"
+   ]
+  },
+  {
+   "no": "B00320",
+   "id": "ionno",
+   "name": "威音王仏",
+   "yomi": "いおんのうぶつ",
+   "kind": "仏",
+   "ch": "威",
+   "col": "#b88a4a",
+   "short": "常不軽菩薩が修行した時代の仏。同じ名前の仏が二万億も続いたとされる。",
+   "keys": [
+    "心の安らぎ",
+    "縁結び"
+   ],
+   "tags": [
+    "如来",
+    "法華経",
+    "過去仏"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（如来）"
+    ],
+    [
+     "登場",
+     "『法華経』常不軽菩薩品第二十"
+    ],
+    [
+     "特徴",
+     "同じ「威音王」という名前の仏が二万億続いた"
+    ],
+    [
+     "ゆかり",
+     "最初の威音王仏が亡くなったあとの時代に、常不軽菩薩が人々を礼拝した"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>威音王仏</strong>は、だれのことも軽んじない常不軽菩薩が生きた時代の仏です。",
+   "cards": [
+    [
+     "安",
+     "心の安らぎ",
+     "おだやかに",
+     "#3f9b8a"
+    ],
+    [
+     "縁",
+     "縁結び",
+     "よい出会い",
+     "#d6489a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "『法華経』の常不軽菩薩品に登場する、はかりしれない昔の仏です。威音王仏のあとにも同じ名前の仏が次々に現れ、二万億も続いたとされます。最初の威音王仏が亡くなったあと、教えがおとろえた時代に、常不軽菩薩という僧が現れました。",
+   "secs": [
+    [
+     "常不軽菩薩",
+     "常不軽菩薩は、出会う人すべてに「あなたがたはみな菩薩の道を歩み、仏になる人です」と言って礼拝しました。悪口を言われても石を投げられても、礼拝をやめなかったとされます。この常不軽菩薩は、お釈迦さまの前世の姿だと説かれます。"
+    ]
+   ],
+   "rel": [
+    [
+     "ゆかりの存在",
+     [
+      [
+       "常不軽菩薩",
+       "この仏の時代の菩薩",
+       "jofukyo"
+      ],
+      [
+       "釈迦如来",
+       "常不軽菩薩の生まれ変わり",
+       "shaka"
+      ]
+     ]
+    ],
+    [
+     "ゆかりのお経",
+     [
+      [
+       "法華経",
+       "登場するお経",
+       "hokekyo"
+      ]
+     ]
+    ]
+   ],
+   "src": "『妙法蓮華経』（鳩摩羅什訳、大正蔵 T262）常不軽菩薩品第二十、各寺院の縁起。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, a Buddha (tathagata) of the distant past with ushnisha and tightly curled hair, in simple monastic robes, seated on a lotus pedestal and preaching, radiant halo, Ion-o Buddha, the Buddha of Majestic Voice, a dignified resonant presence with waves of golden sound-light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "en": [
+    "愛",
+    "慈悲",
+    "調和"
+   ],
+   "sh": [
+    "自己受容",
+    "傲慢",
+    "人間関係"
+   ],
+   "at": [
+    "光"
+   ]
+  },
+  {
+   "no": "B00330",
+   "id": "nichigatsujomyotoku",
+   "name": "日月浄明徳仏",
+   "yomi": "にちがつじょうみょうとくぶつ",
+   "kind": "仏",
+   "ch": "浄",
+   "col": "#d89a4a",
+   "short": "薬王菩薩の前世の姿である一切衆生憙見菩薩が、身を燈して供養した仏。",
+   "keys": [
+    "健康",
+    "心の安らぎ"
+   ],
+   "tags": [
+    "如来",
+    "法華経",
+    "過去仏"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（如来）"
+    ],
+    [
+     "登場",
+     "『法華経』薬王菩薩本事品第二十三"
+    ],
+    [
+     "ゆかり",
+     "一切衆生憙見菩薩（のちの薬王菩薩）がこの仏のもとで修行した"
+    ],
+    [
+     "供養",
+     "菩薩は身を燈し、生まれ変わってからは両腕を燈して供養した"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>日月浄明徳仏</strong>は、薬王菩薩が前世で命をかけて供養した仏です。",
+   "cards": [
+    [
+     "健",
+     "健康",
+     "心と体",
+     "#3f9b3a"
+    ],
+    [
+     "安",
+     "心の安らぎ",
+     "おだやかに",
+     "#3f9b8a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "『法華経』の薬王菩薩本事品に登場する、はかりしれない昔の仏です。この仏のもとで、一切衆生憙見菩薩（いっさいしゅじょうきけんぼさつ）が法華経を聞いて修行し、深い悟りを得ました。この菩薩が、いまの薬王菩薩だとされます。",
+   "secs": [
+    [
+     "身を燈す供養",
+     "一切衆生憙見菩薩は、日月浄明徳仏と法華経に感謝して、自分の体に火をともして供養したと説かれます。のちに生まれ変わり、仏が亡くなったあとには両腕をともして供養しました。これは命をかけた深い感謝を表す物語として語られます。"
+    ]
+   ],
+   "rel": [
+    [
+     "ゆかりの存在",
+     [
+      [
+       "薬王菩薩",
+       "一切衆生憙見菩薩の今の姿",
+       "yakuo"
+      ],
+      [
+       "薬上菩薩",
+       "薬王菩薩の弟",
+       "yakujo"
+      ]
+     ]
+    ],
+    [
+     "ゆかりのお経",
+     [
+      [
+       "法華経",
+       "登場するお経",
+       "hokekyo"
+      ]
+     ]
+    ]
+   ],
+   "src": "『妙法蓮華経』（鳩摩羅什訳、大正蔵 T262）薬王菩薩本事品第二十三、各寺院の縁起。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, a Buddha (tathagata) of the distant past with ushnisha and tightly curled hair, in simple monastic robes, seated on a lotus pedestal and preaching, radiant halo, Nichigatsu Jomyotoku Buddha, pure radiance of sun and moon, soft flames of offering-lamps glowing reverently far below, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "en": [
+    "慈悲",
+    "癒やし",
+    "調和",
+    "変容",
+    "生命力"
+   ],
+   "sh": [
+    "執着",
+    "自己受容",
+    "過去"
+   ],
+   "at": [
+    "光"
+   ]
+  },
+  {
+   "no": "B00340",
+   "id": "jokeshukuochi",
+   "name": "浄華宿王智仏",
+   "yomi": "じょうけしゅくおうちぶつ",
+   "kind": "仏",
+   "ch": "華",
+   "col": "#c87a9a",
+   "short": "妙音菩薩が住む、東の浄光荘厳という世界の仏。",
+   "keys": [
+    "心の安らぎ",
+    "学業"
+   ],
+   "tags": [
+    "如来",
+    "法華経"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（如来）"
+    ],
+    [
+     "登場",
+     "『法華経』妙音菩薩品第二十四"
+    ],
+    [
+     "住む世界",
+     "東方の浄光荘厳世界"
+    ],
+    [
+     "ゆかり",
+     "この世界の妙音菩薩が、娑婆世界のお釈迦さまのもとへやって来た"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>浄華宿王智仏</strong>は、美しい声の妙音菩薩が住む、東の世界の仏です。",
+   "cards": [
+    [
+     "安",
+     "心の安らぎ",
+     "おだやかに",
+     "#3f9b8a"
+    ],
+    [
+     "学",
+     "学業",
+     "知恵と学び",
+     "#2f6fd6"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "『法華経』の妙音菩薩品に登場する仏です。東の方角のはるか遠くにある「浄光荘厳（じょうこうしょうごん）」という世界にいて、法華経を説いているとされます。この世界に住む妙音菩薩が、お釈迦さまの放った光を見て、娑婆世界（わたしたちの世界）へやって来る物語が説かれます。",
+   "secs": [
+    [
+     "妙音菩薩",
+     "妙音菩薩は、さまざまな姿に身を変えて人々を救う菩薩です。浄華宿王智仏は、娑婆世界へ出かける妙音菩薩に、その世界やそこの仏・菩薩を軽んじてはいけないと教えたとされます。"
+    ]
+   ],
+   "rel": [
+    [
+     "ゆかりの存在",
+     [
+      [
+       "釈迦如来",
+       "妙音菩薩が会いに行った仏",
+       "shaka"
+      ]
+     ]
+    ],
+    [
+     "ゆかりのお経",
+     [
+      [
+       "法華経",
+       "登場するお経",
+       "hokekyo"
+      ]
+     ]
+    ]
+   ],
+   "src": "『妙法蓮華経』（鳩摩羅什訳、大正蔵 T262）妙音菩薩品第二十四、各寺院の縁起。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, a Buddha (tathagata) of the distant past with ushnisha and tightly curled hair, in simple monastic robes, seated on a lotus pedestal and preaching, radiant halo, Joke Shukuochi Buddha, the Buddha of Pure Flower Constellation-King Wisdom, lotus blossoms and gentle starlight around, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "en": [
+    "慈悲",
+    "調和",
+    "智慧",
+    "成長"
+   ],
+   "sh": [
+    "自己受容"
+   ],
+   "at": [
+    "光"
+   ]
+  },
+  {
+   "no": "B00350",
+   "id": "unraionshukuoke",
+   "name": "雲雷音宿王華智仏",
+   "yomi": "うんらいおんしゅくおうけちぶつ",
+   "kind": "仏",
+   "ch": "雲",
+   "col": "#7a8ab0",
+   "short": "妙荘厳王とその二人の王子を導いた、はるか昔の仏。",
+   "keys": [
+    "縁結び",
+    "心の安らぎ"
+   ],
+   "tags": [
+    "如来",
+    "法華経",
+    "過去仏"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（如来）"
+    ],
+    [
+     "登場",
+     "『法華経』妙荘厳王本事品第二十七"
+    ],
+    [
+     "ゆかり",
+     "妙荘厳王、王妃の浄徳夫人、二人の王子（浄蔵・浄眼）"
+    ],
+    [
+     "王子のその後",
+     "二人の王子は、いまの薬王菩薩と薬上菩薩とされる"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>雲雷音宿王華智仏</strong>は、子どもたちに導かれて王が仏の教えに出会った物語の仏です。",
+   "cards": [
+    [
+     "縁",
+     "縁結び",
+     "よい出会い",
+     "#d6489a"
+    ],
+    [
+     "安",
+     "心の安らぎ",
+     "おだやかに",
+     "#3f9b8a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "『法華経』の妙荘厳王本事品に登場する、はかりしれない昔の仏です。この仏の時代に、妙荘厳王という王がいて、王妃の浄徳夫人と、浄蔵・浄眼という二人の王子がいました。仏の教えを信じていなかった王は、子どもたちに導かれて、この仏のもとで出家したとされます。",
+   "secs": [
+    [
+     "父を導いた王子たち",
+     "二人の王子は、父の王のために空中に浮かぶなどの不思議な力を見せ、王の心を仏の教えに向けさせました。王はのちに、子どもたちは自分を導いてくれた「善知識（よき導き手）」だと語ったとされます。二人の王子は、いまの薬王菩薩と薬上菩薩だと説かれます。"
+    ]
+   ],
+   "rel": [
+    [
+     "ゆかりの存在",
+     [
+      [
+       "薬王菩薩",
+       "王子・浄蔵の今の姿",
+       "yakuo"
+      ],
+      [
+       "薬上菩薩",
+       "王子・浄眼の今の姿",
+       "yakujo"
+      ]
+     ]
+    ],
+    [
+     "ゆかりのお経",
+     [
+      [
+       "法華経",
+       "登場するお経",
+       "hokekyo"
+      ]
+     ]
+    ]
+   ],
+   "src": "『妙法蓮華経』（鳩摩羅什訳、大正蔵 T262）妙荘厳王本事品第二十七、各寺院の縁起。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, a Buddha (tathagata) of the distant past with ushnisha and tightly curled hair, in simple monastic robes, seated on a lotus pedestal and preaching, radiant halo, Unraion Shukuoke Chi Buddha, majestic clouds with soft thunder-light, a king and two young princes bowing far below, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "en": [
+    "愛",
+    "慈悲",
+    "調和",
+    "智慧"
+   ],
+   "sh": [
+    "自己受容",
+    "人間関係",
+    "迷い"
+   ],
+   "at": [
+    "雷",
+    "光"
+   ]
+  },
+  {
+   "no": "B00360",
+   "id": "sejizaio",
+   "name": "世自在王仏",
+   "yomi": "せじざいおうぶつ",
+   "kind": "仏",
+   "ch": "師",
+   "col": "#d08a3a",
+   "short": "法蔵菩薩（のちの阿弥陀如来）が師とし、四十八の誓いを立てるきっかけとなった仏。",
+   "keys": [
+    "願いごと",
+    "学業"
+   ],
+   "tags": [
+    "如来",
+    "浄土教",
+    "過去仏",
+    "四十八願"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（如来）"
+    ],
+    [
+     "別名",
+     "世饒王仏"
+    ],
+    [
+     "登場",
+     "『無量寿経』巻上"
+    ],
+    [
+     "ゆかり",
+     "阿弥陀如来が法蔵菩薩として修行していたときの師"
+    ],
+    [
+     "教えたこと",
+     "多くの仏の国のようすを示し、法蔵菩薩が四十八願を立てるきっかけになった"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>世自在王仏</strong>は、阿弥陀如来がまだ修行中だったころの先生です。",
+   "cards": [
+    [
+     "願",
+     "願いごと",
+     "願いをかなえる",
+     "#c99a00"
+    ],
+    [
+     "学",
+     "学業",
+     "知恵と学び",
+     "#2f6fd6"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "『無量寿経』に登場する、はかりしれない昔の仏です。錠光如来（燃灯仏）から数えて多くの仏が次々に現れたあと、この仏が世に出たとされます。ある国王がこの仏の教えを聞いて出家し、法蔵菩薩となりました。この法蔵菩薩が、のちの阿弥陀如来です。",
+   "secs": [
+    [
+     "四十八の誓い",
+     "法蔵菩薩が「すぐれた仏の国をつくりたい」と願うと、世自在王仏は多くの仏の国のようすを説き示しました。法蔵菩薩はそれをもとに長いあいだ考え、すべての人を救うための四十八の誓い（四十八願）を立てたとされます。"
+    ]
+   ],
+   "rel": [
+    [
+     "ゆかりの存在",
+     [
+      [
+       "阿弥陀如来",
+       "弟子の法蔵菩薩のちの姿",
+       "amida"
+      ],
+      [
+       "燃灯仏",
+       "錠光如来としてさらに昔の仏",
+       "nentobutsu"
+      ]
+     ]
+    ],
+    [
+     "ゆかりのお経",
+     [
+      [
+       "無量寿経",
+       "登場するお経",
+       "muryojukyo"
+      ]
+     ]
+    ]
+   ],
+   "src": "『無量寿経』巻上（康僧鎧訳、大正蔵 T360）、『新纂浄土宗大辞典』「世自在王仏」、各寺院の縁起。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, a Buddha (tathagata) of the distant past with ushnisha and tightly curled hair, in simple monastic robes, seated on a lotus pedestal and preaching, radiant halo, Sejizai-o Buddha, teaching a kneeling young monk Hozo Bosatsu far below, visions of many radiant pure lands floating in the sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "en": [
+    "慈悲",
+    "智慧",
+    "成長",
+    "幸運"
+   ],
+   "sh": [
+    "自己受容",
+    "迷い"
+   ],
+   "at": [
+    "光"
+   ]
+  },
+  {
+   "no": "B00370",
+   "id": "gonyorai",
+   "name": "五如来（施餓鬼の五如来）",
+   "yomi": "ごにょらい",
+   "kind": "仏",
+   "ch": "五",
+   "col": "#8a6ab0",
+   "short": "お盆などの施餓鬼会で名前をとなえ、餓鬼を救うとされる五人の如来。",
+   "keys": [
+    "厄除け",
+    "心の安らぎ"
+   ],
+   "tags": [
+    "如来",
+    "施餓鬼",
+    "お盆",
+    "供養"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（如来）"
+    ],
+    [
+     "メンバー",
+     "宝勝如来、妙色身如来、甘露王如来、広博身如来、離怖畏如来"
+    ],
+    [
+     "もとになるお経",
+     "不空訳『施諸餓鬼飲食及水法』"
+    ],
+    [
+     "まつられ方",
+     "施餓鬼会で、五如来の名を書いた幡（五如来幡）を祭壇に立てる"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>五如来</strong>は、飢えに苦しむ餓鬼を救うために、施餓鬼会で名前がとなえられる仏たちです。",
+   "cards": [
+    [
+     "守",
+     "厄除け",
+     "災いを遠ざける",
+     "#5a6a8a"
+    ],
+    [
+     "安",
+     "心の安らぎ",
+     "おだやかに",
+     "#3f9b8a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "お盆の時期などに行われる施餓鬼会（せがきえ）で、本尊としてまつられる五人の如来です。五如来の名をとなえると、餓鬼の罪が消えて福が生まれ、美しく大きな体を得て、苦しみの身から離れられると説かれます。",
+   "secs": [
+    [
+     "五如来幡",
+     "施餓鬼会では、「南無宝勝如来」のように五如来の名を書いた五色の幡を祭壇に立てます。色は上から青（緑）・黄・赤・白・黒（紫）の順にするのが習わしです。"
+    ],
+    [
+     "宝勝如来と甘露王如来",
+     "五如来のうち宝勝如来は宝生如来と、甘露王如来は阿弥陀如来と同じ仏と考えられることがあるため、この図鑑ではそれぞれの別名としてまとめています。"
+    ]
+   ],
+   "rel": [
+    [
+     "五如来",
+     [
+      [
+       "五如来",
+       "グループ",
+       "gonyorai"
+      ],
+      [
+       "宝勝如来",
+       "宝生如来の別名",
+       "hosho"
+      ],
+      [
+       "妙色身如来",
+       "醜い姿を美しく",
+       "myoshikishin"
+      ],
+      [
+       "甘露王如来",
+       "阿弥陀如来の別名",
+       "amida"
+      ],
+      [
+       "広博身如来",
+       "のどを広げる",
+       "kobakushin"
+      ],
+      [
+       "離怖畏如来",
+       "恐れを除く",
+       "rifui"
+      ]
+     ]
+    ],
+    [
+     "ゆかりの仏",
+     [
+      [
+       "多宝如来",
+       "施餓鬼の幡に書かれることもある",
+       "taho"
+      ]
+     ]
+    ]
+   ],
+   "src": "不空訳『施諸餓鬼飲食及水法』（大正蔵 T1315）、『新纂浄土宗大辞典』「五如来」「五如来幡」、各寺院の縁起。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, five Buddhas (tathagatas) together with ushnisha and curled hair, in simple robes, seated in a gentle row on lotus pedestals, five-colored banners (blue, yellow, red, white, purple) hanging beside them, compassionate light reaching down toward hungry spirits, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "en": [
+    "慈悲",
+    "癒やし",
+    "守護",
+    "調和"
+   ],
+   "sh": [
+    "不安",
+    "執着",
+    "欲望",
+    "過去"
+   ],
+   "at": [
+    "光"
+   ]
+  },
+  {
+   "no": "B00372",
+   "id": "myoshikishin",
+   "name": "妙色身如来",
+   "yomi": "みょうしきしんにょらい",
+   "kind": "仏",
+   "ch": "妙",
+   "col": "#d8a8c0",
+   "short": "施餓鬼の五如来の一人。餓鬼のみにくい姿を、美しい姿に変えるとされる如来。",
+   "keys": [
+    "心の安らぎ",
+    "厄除け"
+   ],
+   "tags": [
+    "如来",
+    "施餓鬼",
+    "五如来"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（如来）"
+    ],
+    [
+     "グループ",
+     "施餓鬼の五如来"
+    ],
+    [
+     "はたらき",
+     "餓鬼のみにくい姿を、美しく整った姿に変える"
+    ],
+    [
+     "もとになるお経",
+     "不空訳『施諸餓鬼飲食及水法』"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>妙色身如来</strong>は、施餓鬼の五如来の一人。餓鬼のみにくい姿を、美しく整った姿に変えるとされます。",
+   "cards": [
+    [
+     "安",
+     "心の安らぎ",
+     "おだやかに",
+     "#3f9b8a"
+    ],
+    [
+     "守",
+     "厄除け",
+     "災いを遠ざける",
+     "#5a6a8a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "お盆などの施餓鬼会で名前がとなえられる五如来の一人です。施餓鬼会では「醜い姿を破って、美しい姿をそなえさせる」と、この仏のはたらきがたたえられます。伝承は施餓鬼の儀式の中のものが中心で、くわしい姿や物語はあまり伝わっていません。",
+   "secs": [
+    [
+     "施餓鬼会",
+     "施餓鬼会は、飢えや渇きに苦しむ餓鬼に食べ物や水をほどこし、供養する法会です。祭壇には五如来の名を書いた幡が立てられます。"
+    ]
+   ],
+   "rel": [
+    [
+     "五如来",
+     [
+      [
+       "五如来",
+       "グループ",
+       "gonyorai"
+      ],
+      [
+       "宝勝如来",
+       "宝生如来の別名",
+       "hosho"
+      ],
+      [
+       "妙色身如来",
+       "醜い姿を美しく",
+       "myoshikishin"
+      ],
+      [
+       "甘露王如来",
+       "阿弥陀如来の別名",
+       "amida"
+      ],
+      [
+       "広博身如来",
+       "のどを広げる",
+       "kobakushin"
+      ],
+      [
+       "離怖畏如来",
+       "恐れを除く",
+       "rifui"
+      ]
+     ]
+    ],
+    [
+     "ゆかりの仏",
+     [
+      [
+       "多宝如来",
+       "施餓鬼の幡に書かれることもある",
+       "taho"
+      ]
+     ]
+    ]
+   ],
+   "src": "不空訳『施諸餓鬼飲食及水法』（大正蔵 T1315）、『新纂浄土宗大辞典』「五如来」「五如来幡」、各寺院の縁起。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, a compassionate Buddha (tathagata) with ushnisha and curled hair, in simple robes, standing on a lotus pedestal, a five-colored banner nearby, gentle rosy light transforming withered figures into graceful forms, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "en": [
+    "慈悲",
+    "癒やし",
+    "守護",
+    "調和",
+    "変容"
+   ],
+   "sh": [
+    "不安",
+    "自己受容"
+   ],
+   "at": [
+    "光"
+   ]
+  },
+  {
+   "no": "B00374",
+   "id": "kobakushin",
+   "name": "広博身如来",
+   "yomi": "こうばくしんにょらい",
+   "kind": "仏",
+   "ch": "博",
+   "col": "#c89a5a",
+   "short": "施餓鬼の五如来の一人。餓鬼の細いのどを広げ、食べ物を受けられるようにするとされる如来。",
+   "keys": [
+    "健康",
+    "心の安らぎ"
+   ],
+   "tags": [
+    "如来",
+    "施餓鬼",
+    "五如来"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（如来）"
+    ],
+    [
+     "グループ",
+     "施餓鬼の五如来"
+    ],
+    [
+     "はたらき",
+     "餓鬼の細いのどを広げ、食べ物や飲み物を受けられるようにする"
+    ],
+    [
+     "もとになるお経",
+     "不空訳『施諸餓鬼飲食及水法』"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>広博身如来</strong>は、施餓鬼の五如来の一人。餓鬼の細いのどを広げ、食べ物や飲み物を受けられるようにするとされます。",
+   "cards": [
+    [
+     "健",
+     "健康",
+     "心と体",
+     "#3f9b3a"
+    ],
+    [
+     "安",
+     "心の安らぎ",
+     "おだやかに",
+     "#3f9b8a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "お盆などの施餓鬼会で名前がとなえられる五如来の一人です。施餓鬼会では「のどを大きく広げて、飲み物や食べ物を受けられるようにする」と、この仏のはたらきがたたえられます。伝承は施餓鬼の儀式の中のものが中心で、くわしい姿や物語はあまり伝わっていません。",
+   "secs": [
+    [
+     "施餓鬼会",
+     "施餓鬼会は、飢えや渇きに苦しむ餓鬼に食べ物や水をほどこし、供養する法会です。祭壇には五如来の名を書いた幡が立てられます。"
+    ]
+   ],
+   "rel": [
+    [
+     "五如来",
+     [
+      [
+       "五如来",
+       "グループ",
+       "gonyorai"
+      ],
+      [
+       "宝勝如来",
+       "宝生如来の別名",
+       "hosho"
+      ],
+      [
+       "妙色身如来",
+       "醜い姿を美しく",
+       "myoshikishin"
+      ],
+      [
+       "甘露王如来",
+       "阿弥陀如来の別名",
+       "amida"
+      ],
+      [
+       "広博身如来",
+       "のどを広げる",
+       "kobakushin"
+      ],
+      [
+       "離怖畏如来",
+       "恐れを除く",
+       "rifui"
+      ]
+     ]
+    ],
+    [
+     "ゆかりの仏",
+     [
+      [
+       "多宝如来",
+       "施餓鬼の幡に書かれることもある",
+       "taho"
+      ]
+     ]
+    ]
+   ],
+   "src": "不空訳『施諸餓鬼飲食及水法』（大正蔵 T1315）、『新纂浄土宗大辞典』「五如来」「五如来幡」、各寺院の縁起。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, a compassionate Buddha (tathagata) with ushnisha and curled hair, in simple robes, standing on a lotus pedestal, a five-colored banner nearby, a vast embracing presence, offerings of food and water glowing softly, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "en": [
+    "慈悲",
+    "癒やし",
+    "豊かさ",
+    "調和",
+    "生命力"
+   ],
+   "sh": [
+    "自己受容",
+    "欲望"
+   ],
+   "at": [
+    "光"
+   ]
+  },
+  {
+   "no": "B00375",
+   "id": "rifui",
+   "name": "離怖畏如来",
+   "yomi": "りふいにょらい",
+   "kind": "仏",
+   "ch": "畏",
+   "col": "#7a9ab0",
+   "short": "施餓鬼の五如来の一人。餓鬼の恐れをすべて取り除くとされる如来。",
+   "keys": [
+    "心の安らぎ",
+    "厄除け"
+   ],
+   "tags": [
+    "如来",
+    "施餓鬼",
+    "五如来"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（如来）"
+    ],
+    [
+     "グループ",
+     "施餓鬼の五如来"
+    ],
+    [
+     "はたらき",
+     "餓鬼の恐れをすべて取り除き、餓鬼の世界から離れさせる"
+    ],
+    [
+     "もとになるお経",
+     "不空訳『施諸餓鬼飲食及水法』"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>離怖畏如来</strong>は、施餓鬼の五如来の一人。餓鬼の恐れをすべて取り除き、餓鬼の世界から離れさせるとされます。",
+   "cards": [
+    [
+     "安",
+     "心の安らぎ",
+     "おだやかに",
+     "#3f9b8a"
+    ],
+    [
+     "守",
+     "厄除け",
+     "災いを遠ざける",
+     "#5a6a8a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "お盆などの施餓鬼会で名前がとなえられる五如来の一人です。施餓鬼会では「恐れをすべて取り除いて、餓鬼の世界から離れさせる」と、この仏のはたらきがたたえられます。伝承は施餓鬼の儀式の中のものが中心で、くわしい姿や物語はあまり伝わっていません。",
+   "secs": [
+    [
+     "施餓鬼会",
+     "施餓鬼会は、飢えや渇きに苦しむ餓鬼に食べ物や水をほどこし、供養する法会です。祭壇には五如来の名を書いた幡が立てられます。"
+    ]
+   ],
+   "rel": [
+    [
+     "五如来",
+     [
+      [
+       "五如来",
+       "グループ",
+       "gonyorai"
+      ],
+      [
+       "宝勝如来",
+       "宝生如来の別名",
+       "hosho"
+      ],
+      [
+       "妙色身如来",
+       "醜い姿を美しく",
+       "myoshikishin"
+      ],
+      [
+       "甘露王如来",
+       "阿弥陀如来の別名",
+       "amida"
+      ],
+      [
+       "広博身如来",
+       "のどを広げる",
+       "kobakushin"
+      ],
+      [
+       "離怖畏如来",
+       "恐れを除く",
+       "rifui"
+      ]
+     ]
+    ],
+    [
+     "ゆかりの仏",
+     [
+      [
+       "多宝如来",
+       "施餓鬼の幡に書かれることもある",
+       "taho"
+      ]
+     ]
+    ]
+   ],
+   "src": "不空訳『施諸餓鬼飲食及水法』（大正蔵 T1315）、『新纂浄土宗大辞典』「五如来」「五如来幡」、各寺院の縁起。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, a compassionate Buddha (tathagata) with ushnisha and curled hair, in simple robes, standing on a lotus pedestal, a five-colored banner nearby, calm fearless serenity, darkness dissolving into dawn light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "en": [
+    "慈悲",
+    "守護",
+    "調和"
+   ],
+   "sh": [
+    "恐れ",
+    "不安",
+    "自己受容"
+   ],
+   "at": [
+    "光"
+   ]
+  },
+  {
+   "no": "B00380",
+   "id": "zenkojinyorai",
+   "name": "善光寺如来",
+   "yomi": "ぜんこうじにょらい",
+   "kind": "仏",
+   "ch": "光",
+   "col": "#d8a040",
+   "short": "長野・善光寺の本尊で、百済から伝わった日本最古の仏像とされる絶対秘仏の阿弥陀三尊。",
+   "keys": [
+    "心の安らぎ",
+    "願いごと"
+   ],
+   "tags": [
+    "如来",
+    "阿弥陀",
+    "善光寺",
+    "秘仏",
+    "一光三尊"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（如来）"
+    ],
+    [
+     "正式名",
+     "一光三尊阿弥陀如来"
+    ],
+    [
+     "場所",
+     "善光寺（長野県長野市）"
+    ],
+    [
+     "伝来",
+     "欽明天皇13年（552）、仏教伝来のときに百済から伝わったとされる（『善光寺縁起』）"
+    ],
+    [
+     "姿",
+     "一つの光背の中に阿弥陀如来と二人の菩薩が並ぶ「一光三尊」"
+    ],
+    [
+     "拝観",
+     "絶対秘仏で、だれも姿を拝むことはできない。七年に一度、写しの前立本尊が御開帳される"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>善光寺如来</strong>は、だれも見ることができない絶対秘仏。それでも「一生に一度は善光寺参り」と多くの人に信仰されてきました。",
+   "cards": [
+    [
+     "安",
+     "心の安らぎ",
+     "おだやかに",
+     "#3f9b8a"
+    ],
+    [
+     "願",
+     "願いごと",
+     "願いをかなえる",
+     "#c99a00"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "長野の善光寺の本尊で、正式には「一光三尊阿弥陀如来」といいます。『善光寺縁起』によると、インドから百済へ渡り、欽明天皇13年（552）の仏教伝来のときに日本へ伝えられた、日本最古の仏像だとされます。のちに本田善光が信濃へお連れし、皇極天皇元年（642）に今の地へ移されたと伝えられます。",
+   "secs": [
+    [
+     "絶対秘仏と前立本尊",
+     "御本尊は内々陣の瑠璃壇の厨子におさめられた絶対秘仏で、だれも姿を拝むことはできません。代わりに、鎌倉時代に御本尊をそっくり写してつくられたと伝わる「前立本尊」が、七年に一度の御開帳で公開されます。"
+    ],
+    [
+     "回向柱",
+     "御開帳のときには本堂の前に高さ約10メートルの回向柱が立てられ、前立本尊と「善の綱」で結ばれます。柱にふれると、前立本尊にふれたのと同じご利益があるとされます。"
+    ],
+    [
+     "お戒壇巡り",
+     "瑠璃壇の床下にある真っ暗な回廊を手さぐりで巡り、途中の「極楽の錠前」にふれると、真上の御本尊と縁を結び、極楽往生の約束をいただけるとされます。"
+    ]
+   ],
+   "rel": [
+    [
+     "ゆかりの仏",
+     [
+      [
+       "阿弥陀如来",
+       "同じ仏",
+       "amida"
+      ],
+      [
+       "見返り阿弥陀",
+       "阿弥陀の姿",
+       "mikaeri"
+      ],
+      [
+       "賓頭盧尊者",
+       "善光寺のおびんずるさま",
+       "binzuru"
+      ]
+     ]
+    ]
+   ],
+   "src": "『善光寺縁起』、善光寺公式サイト（「紹介」「内々陣」、令和9年前立本尊御開帳特設サイト）。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, an Amida triad within one single boat-shaped halo, a standing Amida Buddha at the center with two small attendant bodhisattvas, ancient and venerable, soft golden light in a dim sacred hall, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "en": [
+    "慈悲",
+    "調和",
+    "幸運"
+   ],
+   "sh": [
+    "自己受容",
+    "悲しみ"
+   ],
+   "at": [
+    "光"
+   ]
+  },
+  {
+   "no": "B00390",
+   "id": "nehanbutsu",
+   "name": "涅槃仏（寝釈迦）",
+   "yomi": "ねはんぶつ",
+   "kind": "仏",
+   "ch": "寝",
+   "col": "#8a7ab0",
+   "short": "お釈迦さまが亡くなる（涅槃に入る）ときの、横になった姿をあらわした仏。",
+   "keys": [
+    "心の安らぎ",
+    "未来"
+   ],
+   "tags": [
+    "如来",
+    "釈迦",
+    "涅槃",
+    "涅槃会"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（如来）"
+    ],
+    [
+     "別名",
+     "寝釈迦、涅槃像"
+    ],
+    [
+     "あらわす場面",
+     "お釈迦さまが80歳で亡くなり、涅槃に入るとき"
+    ],
+    [
+     "姿",
+     "横になった姿"
+    ],
+    [
+     "行事",
+     "涅槃会（2月15日）"
+    ],
+    [
+     "日本の古い例",
+     "法隆寺の塑像（711年）"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>涅槃仏</strong>は、お釈迦さまが静かに横になり、この世の生を終えるときの姿です。",
+   "cards": [
+    [
+     "安",
+     "心の安らぎ",
+     "おだやかに",
+     "#3f9b8a"
+    ],
+    [
+     "未",
+     "未来",
+     "先を見通す",
+     "#8e3fa8"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "お釈迦さまが亡くなり、すべての苦しみから離れた「涅槃（ねはん）」に入るときの姿をあらわした仏です。横になった姿の像や絵は、仏教が広まったあらゆる国でつくられてきました。日本では、奈良の法隆寺にある711年の塑像（土でつくった像）が古い例として知られています。",
+   "secs": [
+    [
+     "涅槃会",
+     "お釈迦さまが亡くなった日とされる2月15日には、多くの寺で涅槃会が行われ、涅槃のようすを描いた涅槃図がかけられます。"
+    ],
+    [
+     "誕生仏と涅槃仏",
+     "花まつりの誕生仏がお釈迦さまの生まれたときの姿なら、涅槃仏は最後のときの姿です。悲しみの場面でありながら、すべての苦しみから解き放たれた安らかな姿としてもあがめられてきました。"
+    ]
+   ],
+   "rel": [
+    [
+     "ゆかりの仏",
+     [
+      [
+       "釈迦如来",
+       "同じ仏",
+       "shaka"
+      ],
+      [
+       "誕生釈迦仏",
+       "生まれたときの姿",
+       "tanjobutsu"
+      ]
+     ]
+    ],
+    [
+     "ゆかりのお経",
+     [
+      [
+       "涅槃経",
+       "涅槃を説くお経",
+       "nehangyo"
+      ]
+     ]
+    ]
+   ],
+   "src": "JAANUS（日本建築・美術用語辞典）「nehan-zu 涅槃図」、仏典、各寺院の縁起。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, the reclining Buddha Shakyamuni entering parinirvana, lying peacefully on his side on a low platform beneath twin sala trees, serene closed eyes, tranquil and compassionate, soft evening light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "en": [
+    "慈悲",
+    "調和",
+    "変容",
+    "直感"
+   ],
+   "sh": [
+    "執着",
+    "自己受容",
+    "悲しみ"
+   ],
+   "at": [
+    "光"
    ]
   },
   {
@@ -21270,6 +22783,46 @@
        "yakushikyo"
       ]
      ]
+    ],
+    [
+     "七仏薬師のメンバー",
+     [
+      [
+       "善名称吉祥王如来",
+       "第1",
+       "zenmyosho"
+      ],
+      [
+       "宝月智厳光音自在王如来",
+       "第2",
+       "hogatchigon"
+      ],
+      [
+       "金色宝光妙行成就如来",
+       "第3",
+       "konjikihoko"
+      ],
+      [
+       "無憂最勝吉祥如来",
+       "第4",
+       "muusaisho"
+      ],
+      [
+       "法海雷音如来",
+       "第5",
+       "hokairaion"
+      ],
+      [
+       "法海勝慧遊戯神通如来",
+       "第6",
+       "hokaishoe"
+      ],
+      [
+       "薬師如来",
+       "第7（薬師瑠璃光如来）",
+       "yakushi"
+      ]
+     ]
     ]
    ],
    "src": "仏典、各寺院の縁起。",
@@ -21285,6 +22838,864 @@
     "自己受容"
    ],
    "at": [
+    "光"
+   ]
+  },
+  {
+   "no": "B00221",
+   "id": "zenmyosho",
+   "name": "善名称吉祥王如来",
+   "yomi": "ぜんみょうしょうきちじょうおうにょらい",
+   "kind": "仏",
+   "ch": "善",
+   "col": "#3a8ac8",
+   "short": "七仏薬師の第1。病・貧しさ・恐れなど八つの苦しみから救うと誓った如来。",
+   "keys": [
+    "健康",
+    "厄除け"
+   ],
+   "tags": [
+    "如来",
+    "七仏薬師",
+    "病気平癒"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（如来）"
+    ],
+    [
+     "グループ",
+     "七仏薬師の第1"
+    ],
+    [
+     "住む世界",
+     "東方の光勝世界（この世界から四ガンジス川の砂の数ほどの仏国土を過ぎたところ）"
+    ],
+    [
+     "誓い",
+     "8つの大願"
+    ],
+    [
+     "もとになるお経",
+     "『薬師瑠璃光七仏本願功徳経』"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>善名称吉祥王如来</strong>は、七仏薬師の第1。8つの大きな誓いで人々を苦しみから救う仏です。",
+   "cards": [
+    [
+     "健",
+     "健康",
+     "心と体",
+     "#3f9b3a"
+    ],
+    [
+     "守",
+     "厄除け",
+     "災いを遠ざける",
+     "#5a6a8a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "薬師瑠璃光如来を含む「七仏薬師」の第1の仏です。お経によると、東の方角へ四ガンジス川の砂の数ほどの仏の国を過ぎたところにある「光勝」という世界にいて、菩薩として修行していたときに8つの大きな願いを立てました。その誓いは、病気や体の不自由、悪い行いによる苦しみ、衣食の不足、とらわれの身、猛獣などへの恐れ、争い、海での嵐といった苦しみから人々を救うというものです。",
+   "secs": [
+    [
+     "名前をとなえる",
+     "お経では、苦しんでいる人が心をこめてこの仏の名前をとなえれば、その苦しみから離れられると説かれています。"
+    ],
+    [
+     "七仏薬師",
+     "七仏薬師は、薬師瑠璃光如来と、東の方角にいる六人の如来をあわせた七人です。平安時代には、病気平癒や安産を祈る「七仏薬師法」がさかんに行われました。"
+    ]
+   ],
+   "rel": [
+    [
+     "七仏薬師",
+     [
+      [
+       "七仏薬師",
+       "グループ",
+       "shichibutsuyakushi"
+      ],
+      [
+       "善名称吉祥王如来",
+       "第1",
+       "zenmyosho"
+      ],
+      [
+       "宝月智厳光音自在王如来",
+       "第2",
+       "hogatchigon"
+      ],
+      [
+       "金色宝光妙行成就如来",
+       "第3",
+       "konjikihoko"
+      ],
+      [
+       "無憂最勝吉祥如来",
+       "第4",
+       "muusaisho"
+      ],
+      [
+       "法海雷音如来",
+       "第5",
+       "hokairaion"
+      ],
+      [
+       "法海勝慧遊戯神通如来",
+       "第6",
+       "hokaishoe"
+      ],
+      [
+       "薬師如来",
+       "第7（薬師瑠璃光如来）",
+       "yakushi"
+      ]
+     ]
+    ],
+    [
+     "ゆかりのお経",
+     [
+      [
+       "薬師経",
+       "薬師のお経",
+       "yakushikyo"
+      ]
+     ]
+    ]
+   ],
+   "src": "『薬師瑠璃光七仏本願功徳経』（義浄訳、大正蔵 T451）、各寺院の縁起。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, a serene Buddha (tathagata) of the Eastern pure lands with ushnisha and tightly curled hair, wearing simple monastic robes, seated in meditation on a lotus pedestal before a large halo of soft lapis-blue light, one of the Seven Medicine Buddhas, 善名称吉祥王如来, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "en": [
+    "慈悲",
+    "癒やし",
+    "守護",
+    "生命力"
+   ],
+   "sh": [
+    "恐れ",
+    "不安",
+    "自己受容"
+   ],
+   "at": [
+    "光"
+   ]
+  },
+  {
+   "no": "B00222",
+   "id": "hogatchigon",
+   "name": "宝月智厳光音自在王如来",
+   "yomi": "ほうがっちごんこうおんじざいおうにょらい",
+   "kind": "仏",
+   "ch": "月",
+   "col": "#4a7ab8",
+   "short": "七仏薬師の第2。暮らしの苦しみや出産の苦しみ、旅の危険から救うと誓った如来。",
+   "keys": [
+    "健康",
+    "厄除け"
+   ],
+   "tags": [
+    "如来",
+    "七仏薬師",
+    "病気平癒"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（如来）"
+    ],
+    [
+     "グループ",
+     "七仏薬師の第2"
+    ],
+    [
+     "住む世界",
+     "東方の妙宝世界（この世界から五ガンジス川の砂の数ほどの仏国土を過ぎたところ）"
+    ],
+    [
+     "誓い",
+     "8つの大願"
+    ],
+    [
+     "もとになるお経",
+     "『薬師瑠璃光七仏本願功徳経』"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>宝月智厳光音自在王如来</strong>は、七仏薬師の第2。8つの大きな誓いで人々を苦しみから救う仏です。",
+   "cards": [
+    [
+     "健",
+     "健康",
+     "心と体",
+     "#3f9b3a"
+    ],
+    [
+     "守",
+     "厄除け",
+     "災いを遠ざける",
+     "#5a6a8a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "薬師瑠璃光如来を含む「七仏薬師」の第2の仏です。お経によると、東の方角へ五ガンジス川の砂の数ほどの仏の国を過ぎたところにある「妙宝」という世界にいて、菩薩として修行していたときに8つの大きな願いを立てました。その誓いは、生活の苦しさ、寒さ暑さや飢え渇き、出産の苦しみ、盗賊や旅の危険、夜の鬼神による害などから人々を救うというものです。",
+   "secs": [
+    [
+     "名前をとなえる",
+     "お経では、苦しんでいる人が心をこめてこの仏の名前をとなえれば、その苦しみから離れられると説かれています。"
+    ],
+    [
+     "七仏薬師",
+     "七仏薬師は、薬師瑠璃光如来と、東の方角にいる六人の如来をあわせた七人です。平安時代には、病気平癒や安産を祈る「七仏薬師法」がさかんに行われました。"
+    ]
+   ],
+   "rel": [
+    [
+     "七仏薬師",
+     [
+      [
+       "七仏薬師",
+       "グループ",
+       "shichibutsuyakushi"
+      ],
+      [
+       "善名称吉祥王如来",
+       "第1",
+       "zenmyosho"
+      ],
+      [
+       "宝月智厳光音自在王如来",
+       "第2",
+       "hogatchigon"
+      ],
+      [
+       "金色宝光妙行成就如来",
+       "第3",
+       "konjikihoko"
+      ],
+      [
+       "無憂最勝吉祥如来",
+       "第4",
+       "muusaisho"
+      ],
+      [
+       "法海雷音如来",
+       "第5",
+       "hokairaion"
+      ],
+      [
+       "法海勝慧遊戯神通如来",
+       "第6",
+       "hokaishoe"
+      ],
+      [
+       "薬師如来",
+       "第7（薬師瑠璃光如来）",
+       "yakushi"
+      ]
+     ]
+    ],
+    [
+     "ゆかりのお経",
+     [
+      [
+       "薬師経",
+       "薬師のお経",
+       "yakushikyo"
+      ]
+     ]
+    ]
+   ],
+   "src": "『薬師瑠璃光七仏本願功徳経』（義浄訳、大正蔵 T451）、各寺院の縁起。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, a serene Buddha (tathagata) of the Eastern pure lands with ushnisha and tightly curled hair, wearing simple monastic robes, seated in meditation on a lotus pedestal before a large halo of soft lapis-blue light, one of the Seven Medicine Buddhas, 宝月智厳光音自在王如来, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "en": [
+    "慈悲",
+    "癒やし",
+    "守護",
+    "生命力"
+   ],
+   "sh": [
+    "恐れ",
+    "不安",
+    "自己受容"
+   ],
+   "at": [
+    "光"
+   ]
+  },
+  {
+   "no": "B00223",
+   "id": "konjikihoko",
+   "name": "金色宝光妙行成就如来",
+   "yomi": "こんじきほうこうみょうぎょうじょうじゅにょらい",
+   "kind": "仏",
+   "ch": "金",
+   "col": "#c8a040",
+   "short": "七仏薬師の第3。悪い行いの報いや貧しさ、争いから救うと誓った如来。",
+   "keys": [
+    "厄除け",
+    "心の安らぎ"
+   ],
+   "tags": [
+    "如来",
+    "七仏薬師",
+    "病気平癒"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（如来）"
+    ],
+    [
+     "グループ",
+     "七仏薬師の第3"
+    ],
+    [
+     "住む世界",
+     "東方の円満香積世界（この世界から六ガンジス川の砂の数ほどの仏国土を過ぎたところ）"
+    ],
+    [
+     "誓い",
+     "4つの大願"
+    ],
+    [
+     "もとになるお経",
+     "『薬師瑠璃光七仏本願功徳経』"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>金色宝光妙行成就如来</strong>は、七仏薬師の第3。4つの大きな誓いで人々を苦しみから救う仏です。",
+   "cards": [
+    [
+     "守",
+     "厄除け",
+     "災いを遠ざける",
+     "#5a6a8a"
+    ],
+    [
+     "安",
+     "心の安らぎ",
+     "おだやかに",
+     "#3f9b8a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "薬師瑠璃光如来を含む「七仏薬師」の第3の仏です。お経によると、東の方角へ六ガンジス川の砂の数ほどの仏の国を過ぎたところにある「円満香積」という世界にいて、菩薩として修行していたときに4つの大きな願いを立てました。その誓いは、命を奪うなどの悪い行いによる短命や災い、盗みの報いによる貧しさ、うらみ合い、戒めを破った罪の苦しみから人々を救うというものです。",
+   "secs": [
+    [
+     "名前をとなえる",
+     "お経では、苦しんでいる人が心をこめてこの仏の名前をとなえれば、その苦しみから離れられると説かれています。"
+    ],
+    [
+     "七仏薬師",
+     "七仏薬師は、薬師瑠璃光如来と、東の方角にいる六人の如来をあわせた七人です。平安時代には、病気平癒や安産を祈る「七仏薬師法」がさかんに行われました。"
+    ]
+   ],
+   "rel": [
+    [
+     "七仏薬師",
+     [
+      [
+       "七仏薬師",
+       "グループ",
+       "shichibutsuyakushi"
+      ],
+      [
+       "善名称吉祥王如来",
+       "第1",
+       "zenmyosho"
+      ],
+      [
+       "宝月智厳光音自在王如来",
+       "第2",
+       "hogatchigon"
+      ],
+      [
+       "金色宝光妙行成就如来",
+       "第3",
+       "konjikihoko"
+      ],
+      [
+       "無憂最勝吉祥如来",
+       "第4",
+       "muusaisho"
+      ],
+      [
+       "法海雷音如来",
+       "第5",
+       "hokairaion"
+      ],
+      [
+       "法海勝慧遊戯神通如来",
+       "第6",
+       "hokaishoe"
+      ],
+      [
+       "薬師如来",
+       "第7（薬師瑠璃光如来）",
+       "yakushi"
+      ]
+     ]
+    ],
+    [
+     "ゆかりのお経",
+     [
+      [
+       "薬師経",
+       "薬師のお経",
+       "yakushikyo"
+      ]
+     ]
+    ]
+   ],
+   "src": "『薬師瑠璃光七仏本願功徳経』（義浄訳、大正蔵 T451）、各寺院の縁起。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, a serene Buddha (tathagata) of the Eastern pure lands with ushnisha and tightly curled hair, wearing simple monastic robes, seated in meditation on a lotus pedestal before a large halo of soft lapis-blue light, one of the Seven Medicine Buddhas, 金色宝光妙行成就如来, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "en": [
+    "慈悲",
+    "守護",
+    "浄化",
+    "調和"
+   ],
+   "sh": [
+    "不安",
+    "自己受容",
+    "怒り"
+   ],
+   "at": [
+    "光"
+   ]
+  },
+  {
+   "no": "B00224",
+   "id": "muusaisho",
+   "name": "無憂最勝吉祥如来",
+   "yomi": "むうさいしょうきちじょうにょらい",
+   "kind": "仏",
+   "ch": "憂",
+   "col": "#5a9ac0",
+   "short": "七仏薬師の第4。憂いや悲しみにとらわれた人を救うと誓った、「憂いのない」世界の如来。",
+   "keys": [
+    "心の安らぎ",
+    "厄除け"
+   ],
+   "tags": [
+    "如来",
+    "七仏薬師",
+    "病気平癒"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（如来）"
+    ],
+    [
+     "グループ",
+     "七仏薬師の第4"
+    ],
+    [
+     "住む世界",
+     "東方の無憂世界（この世界から七ガンジス川の砂の数ほどの仏国土を過ぎたところ）"
+    ],
+    [
+     "誓い",
+     "4つの大願"
+    ],
+    [
+     "もとになるお経",
+     "『薬師瑠璃光七仏本願功徳経』"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>無憂最勝吉祥如来</strong>は、七仏薬師の第4。4つの大きな誓いで人々を苦しみから救う仏です。",
+   "cards": [
+    [
+     "安",
+     "心の安らぎ",
+     "おだやかに",
+     "#3f9b8a"
+    ],
+    [
+     "守",
+     "厄除け",
+     "災いを遠ざける",
+     "#5a6a8a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "薬師瑠璃光如来を含む「七仏薬師」の第4の仏です。お経によると、東の方角へ七ガンジス川の砂の数ほどの仏の国を過ぎたところにある「無憂」という世界にいて、菩薩として修行していたときに4つの大きな願いを立てました。その誓いは、いつも憂いや苦しみにしばられている人、地獄の苦しみを受ける人、衣食に困る人、夜叉などの鬼神に苦しめられる人を救うというものです。",
+   "secs": [
+    [
+     "名前をとなえる",
+     "お経では、苦しんでいる人が心をこめてこの仏の名前をとなえれば、その苦しみから離れられると説かれています。"
+    ],
+    [
+     "七仏薬師",
+     "七仏薬師は、薬師瑠璃光如来と、東の方角にいる六人の如来をあわせた七人です。平安時代には、病気平癒や安産を祈る「七仏薬師法」がさかんに行われました。"
+    ],
+    [
+     "名前の意味",
+     "「無憂」は憂いがないという意味で、この仏の世界の名前にもなっています。"
+    ]
+   ],
+   "rel": [
+    [
+     "七仏薬師",
+     [
+      [
+       "七仏薬師",
+       "グループ",
+       "shichibutsuyakushi"
+      ],
+      [
+       "善名称吉祥王如来",
+       "第1",
+       "zenmyosho"
+      ],
+      [
+       "宝月智厳光音自在王如来",
+       "第2",
+       "hogatchigon"
+      ],
+      [
+       "金色宝光妙行成就如来",
+       "第3",
+       "konjikihoko"
+      ],
+      [
+       "無憂最勝吉祥如来",
+       "第4",
+       "muusaisho"
+      ],
+      [
+       "法海雷音如来",
+       "第5",
+       "hokairaion"
+      ],
+      [
+       "法海勝慧遊戯神通如来",
+       "第6",
+       "hokaishoe"
+      ],
+      [
+       "薬師如来",
+       "第7（薬師瑠璃光如来）",
+       "yakushi"
+      ]
+     ]
+    ],
+    [
+     "ゆかりのお経",
+     [
+      [
+       "薬師経",
+       "薬師のお経",
+       "yakushikyo"
+      ]
+     ]
+    ]
+   ],
+   "src": "『薬師瑠璃光七仏本願功徳経』（義浄訳、大正蔵 T451）、各寺院の縁起。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, a serene Buddha (tathagata) of the Eastern pure lands with ushnisha and tightly curled hair, wearing simple monastic robes, seated in meditation on a lotus pedestal before a large halo of soft lapis-blue light, one of the Seven Medicine Buddhas, 無憂最勝吉祥如来, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "en": [
+    "慈悲",
+    "癒やし",
+    "守護",
+    "調和"
+   ],
+   "sh": [
+    "不安",
+    "自己受容",
+    "悲しみ"
+   ],
+   "at": [
+    "光"
+   ]
+  },
+  {
+   "no": "B00225",
+   "id": "hokairaion",
+   "name": "法海雷音如来",
+   "yomi": "ほうかいらいおんにょらい",
+   "kind": "仏",
+   "ch": "雷",
+   "col": "#3a6aa8",
+   "short": "七仏薬師の第5。まちがった考えや悪い仲間から人々を守ると誓った如来。",
+   "keys": [
+    "厄除け",
+    "学業"
+   ],
+   "tags": [
+    "如来",
+    "七仏薬師",
+    "病気平癒"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（如来）"
+    ],
+    [
+     "グループ",
+     "七仏薬師の第5"
+    ],
+    [
+     "住む世界",
+     "東方の法幢世界（この世界から八ガンジス川の砂の数ほどの仏国土を過ぎたところ）"
+    ],
+    [
+     "誓い",
+     "4つの大願"
+    ],
+    [
+     "もとになるお経",
+     "『薬師瑠璃光七仏本願功徳経』"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>法海雷音如来</strong>は、七仏薬師の第5。4つの大きな誓いで人々を苦しみから救う仏です。",
+   "cards": [
+    [
+     "守",
+     "厄除け",
+     "災いを遠ざける",
+     "#5a6a8a"
+    ],
+    [
+     "学",
+     "学業",
+     "知恵と学び",
+     "#2f6fd6"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "薬師瑠璃光如来を含む「七仏薬師」の第5の仏です。お経によると、東の方角へ八ガンジス川の砂の数ほどの仏の国を過ぎたところにある「法幢」という世界にいて、菩薩として修行していたときに4つの大きな願いを立てました。その誓いは、まちがった考えにとらわれて仏の教えを信じられない人、悪い仲間に近づいて悪い道に落ちそうな人、暮らしに困る人、争いや武器で傷つく人を救うというものです。",
+   "secs": [
+    [
+     "名前をとなえる",
+     "お経では、苦しんでいる人が心をこめてこの仏の名前をとなえれば、その苦しみから離れられると説かれています。"
+    ],
+    [
+     "七仏薬師",
+     "七仏薬師は、薬師瑠璃光如来と、東の方角にいる六人の如来をあわせた七人です。平安時代には、病気平癒や安産を祈る「七仏薬師法」がさかんに行われました。"
+    ]
+   ],
+   "rel": [
+    [
+     "七仏薬師",
+     [
+      [
+       "七仏薬師",
+       "グループ",
+       "shichibutsuyakushi"
+      ],
+      [
+       "善名称吉祥王如来",
+       "第1",
+       "zenmyosho"
+      ],
+      [
+       "宝月智厳光音自在王如来",
+       "第2",
+       "hogatchigon"
+      ],
+      [
+       "金色宝光妙行成就如来",
+       "第3",
+       "konjikihoko"
+      ],
+      [
+       "無憂最勝吉祥如来",
+       "第4",
+       "muusaisho"
+      ],
+      [
+       "法海雷音如来",
+       "第5",
+       "hokairaion"
+      ],
+      [
+       "法海勝慧遊戯神通如来",
+       "第6",
+       "hokaishoe"
+      ],
+      [
+       "薬師如来",
+       "第7（薬師瑠璃光如来）",
+       "yakushi"
+      ]
+     ]
+    ],
+    [
+     "ゆかりのお経",
+     [
+      [
+       "薬師経",
+       "薬師のお経",
+       "yakushikyo"
+      ]
+     ]
+    ]
+   ],
+   "src": "『薬師瑠璃光七仏本願功徳経』（義浄訳、大正蔵 T451）、各寺院の縁起。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, a serene Buddha (tathagata) of the Eastern pure lands with ushnisha and tightly curled hair, wearing simple monastic robes, seated in meditation on a lotus pedestal before a large halo of soft lapis-blue light, one of the Seven Medicine Buddhas, 法海雷音如来, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "en": [
+    "慈悲",
+    "守護",
+    "智慧",
+    "成長"
+   ],
+   "sh": [
+    "不安",
+    "自己受容",
+    "迷い"
+   ],
+   "at": [
+    "水",
+    "光"
+   ]
+  },
+  {
+   "no": "B00226",
+   "id": "hokaishoe",
+   "name": "法海勝慧遊戯神通如来",
+   "yomi": "ほうかいしょうえゆげじんずうにょらい",
+   "kind": "仏",
+   "ch": "遊",
+   "col": "#2a6a9a",
+   "short": "七仏薬師の第6。悪い行いや戦い、とらわれの苦しみから救うと誓った如来。",
+   "keys": [
+    "厄除け",
+    "心の安らぎ"
+   ],
+   "tags": [
+    "如来",
+    "七仏薬師",
+    "病気平癒"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（如来）"
+    ],
+    [
+     "グループ",
+     "七仏薬師の第6"
+    ],
+    [
+     "住む世界",
+     "東方の善住宝海世界（この世界から九ガンジス川の砂の数ほどの仏国土を過ぎたところ）"
+    ],
+    [
+     "誓い",
+     "4つの大願"
+    ],
+    [
+     "もとになるお経",
+     "『薬師瑠璃光七仏本願功徳経』"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>法海勝慧遊戯神通如来</strong>は、七仏薬師の第6。4つの大きな誓いで人々を苦しみから救う仏です。",
+   "cards": [
+    [
+     "守",
+     "厄除け",
+     "災いを遠ざける",
+     "#5a6a8a"
+    ],
+    [
+     "安",
+     "心の安らぎ",
+     "おだやかに",
+     "#3f9b8a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "薬師瑠璃光如来を含む「七仏薬師」の第6の仏です。お経によると、東の方角へ九ガンジス川の砂の数ほどの仏の国を過ぎたところにある「善住宝海」という世界にいて、菩薩として修行していたときに4つの大きな願いを立てました。その誓いは、悪い仕事や戦いによる害、十の悪い行いの報い、とらわれや刑罰の苦しみ、まちがった考えによる苦しみから人々を救うというものです。",
+   "secs": [
+    [
+     "名前をとなえる",
+     "お経では、苦しんでいる人が心をこめてこの仏の名前をとなえれば、その苦しみから離れられると説かれています。"
+    ],
+    [
+     "七仏薬師",
+     "七仏薬師は、薬師瑠璃光如来と、東の方角にいる六人の如来をあわせた七人です。平安時代には、病気平癒や安産を祈る「七仏薬師法」がさかんに行われました。"
+    ]
+   ],
+   "rel": [
+    [
+     "七仏薬師",
+     [
+      [
+       "七仏薬師",
+       "グループ",
+       "shichibutsuyakushi"
+      ],
+      [
+       "善名称吉祥王如来",
+       "第1",
+       "zenmyosho"
+      ],
+      [
+       "宝月智厳光音自在王如来",
+       "第2",
+       "hogatchigon"
+      ],
+      [
+       "金色宝光妙行成就如来",
+       "第3",
+       "konjikihoko"
+      ],
+      [
+       "無憂最勝吉祥如来",
+       "第4",
+       "muusaisho"
+      ],
+      [
+       "法海雷音如来",
+       "第5",
+       "hokairaion"
+      ],
+      [
+       "法海勝慧遊戯神通如来",
+       "第6",
+       "hokaishoe"
+      ],
+      [
+       "薬師如来",
+       "第7（薬師瑠璃光如来）",
+       "yakushi"
+      ]
+     ]
+    ],
+    [
+     "ゆかりのお経",
+     [
+      [
+       "薬師経",
+       "薬師のお経",
+       "yakushikyo"
+      ]
+     ]
+    ]
+   ],
+   "src": "『薬師瑠璃光七仏本願功徳経』（義浄訳、大正蔵 T451）、各寺院の縁起。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, a serene Buddha (tathagata) of the Eastern pure lands with ushnisha and tightly curled hair, wearing simple monastic robes, seated in meditation on a lotus pedestal before a large halo of soft lapis-blue light, one of the Seven Medicine Buddhas, 法海勝慧遊戯神通如来, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "en": [
+    "慈悲",
+    "守護",
+    "浄化",
+    "調和"
+   ],
+   "sh": [
+    "恐れ",
+    "不安",
+    "自己受容"
+   ],
+   "at": [
+    "水",
     "光"
    ]
   },
@@ -73456,6 +75867,21 @@
        "hokekyo"
       ]
      ]
+    ],
+    [
+     "法華経の仏",
+     [
+      [
+       "日月浄明徳仏",
+       "前世で供養した仏",
+       "nichigatsujomyotoku"
+      ],
+      [
+       "雲雷音宿王華智仏",
+       "王子だったときの仏",
+       "unraionshukuoke"
+      ]
+     ]
     ]
    ],
    "src": "仏典、各寺院の縁起。",
@@ -74614,6 +77040,16 @@
        "法華経",
        "常不軽菩薩品",
        "hokekyo"
+      ]
+     ]
+    ],
+    [
+     "法華経の仏",
+     [
+      [
+       "威音王仏",
+       "この菩薩の時代の仏",
+       "ionno"
       ]
      ]
     ]
@@ -118034,6 +120470,16 @@
        "薬師如来",
        "癒やしの仏",
        "yakushi"
+      ]
+     ]
+    ],
+    [
+     "法華経の仏",
+     [
+      [
+       "雲雷音宿王華智仏",
+       "王子だったときの仏",
+       "unraionshukuoke"
       ]
      ]
     ]
