@@ -551,6 +551,10 @@ nav .navr{display:flex;align-items:center;gap:14px}
 #subtabs .crow button[data-c="数字"],.sbody .scat button[data-c="数字"]{--mc:#d2a8de;--mot:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none' stroke='%23d2a8de' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='20' cy='20' r='16'/%3E%3Cpath d='M20 4L33.9 28H6.1z'/%3E%3Cpath d='M20 36L6.1 12h27.8z'/%3E%3Ccircle cx='20' cy='20' r='5'/%3E%3C/svg%3E")}
 #subtabs .crow button[data-c="音・周波数"],.sbody .scat button[data-c="音・周波数"]{--mc:#7fd6d8;--mot:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none' stroke='%237fd6d8' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 20c3-10 6-10 8.5 0s5.5 10 8.5 0 6-10 8.5 0 5.5 10 8.5 0'/%3E%3Cpath d='M3 20h34' opacity='.5'/%3E%3C/svg%3E")}
 #subtabs .crow button[data-c="チャクラ"],.sbody .scat button[data-c="チャクラ"]{--mc:#e0a6cc;--mot:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none' stroke='%23e0a6cc' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='20' cy='20' r='5'/%3E%3Cpath d='M20 4q5 6 0 11q-5-5 0-11M20 36q5-6 0-11q-5 5 0 11M4 20q6-5 11 0q-5 5-11 0M36 20q-6-5-11 0q5 5 11 0'/%3E%3Ccircle cx='20' cy='20' r='16' opacity='.5'/%3E%3C/svg%3E")}
+#subtabs .crow button[data-c="気・オーラ"],.sbody .scat button[data-c="気・オーラ"]{--mc:#8fdcc0;--mot:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none' stroke='%238fdcc0' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 30c4-8 12-6 12-14s-6-10-10-6M20 34c6-6 14-4 14-12s-8-12-14-6'/%3E%3Ccircle cx='20' cy='20' r='17' opacity='.4'/%3E%3C/svg%3E")}
+#subtabs .crow button[data-c="図形"],.sbody .scat button[data-c="図形"]{--mc:#c8a8f4;--mot:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none' stroke='%23c8a8f4' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='20' cy='20' r='8'/%3E%3Ccircle cx='20' cy='12' r='8'/%3E%3Ccircle cx='20' cy='28' r='8'/%3E%3Ccircle cx='13' cy='16' r='8'/%3E%3Ccircle cx='27' cy='16' r='8'/%3E%3Ccircle cx='13' cy='24' r='8'/%3E%3Ccircle cx='27' cy='24' r='8'/%3E%3C/svg%3E")}
+#subtabs .crow button[data-c="神具・法具"],.sbody .scat button[data-c="神具・法具"]{--mc:#e8d08a;--mot:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none' stroke='%23e8d08a' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='20' cy='14' r='9'/%3E%3Ccircle cx='20' cy='14' r='5'/%3E%3Cpath d='M20 23v13M15 30h10'/%3E%3C/svg%3E")}
+#subtabs .crow button[data-c="縁起物"],.sbody .scat button[data-c="縁起物"]{--mc:#f0a890;--mot:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none' stroke='%23f0a890' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 34c-8-4-13-10-13-17a7 7 0 0 1 13-3 7 7 0 0 1 13 3c0 7-5 13-13 17z'/%3E%3Cpath d='M20 14v14M14 21h12' opacity='.6'/%3E%3C/svg%3E")}
 /* 中分類のしおり：既存の装飾を活かし、下端の形だけを調整 */
 #subtabs .crow button{
  border-radius:0 0 9px 9px;
@@ -597,6 +601,10 @@ nav .navr{display:flex;align-items:center;gap:14px}
 :is(.card.vc,.kin-node)[data-kind="数字"]{--subcategory-edge-color:#d4b687}
 :is(.card.vc,.kin-node)[data-kind="音・周波数"]{--subcategory-edge-color:#9fd2d4}
 :is(.card.vc,.kin-node)[data-kind="チャクラ"]{--subcategory-edge-color:#d6a2c4}
+:is(.card.vc,.kin-node)[data-kind="気・オーラ"]{--subcategory-edge-color:#a8d8c0}
+:is(.card.vc,.kin-node)[data-kind="図形"]{--subcategory-edge-color:#c8b0ec}
+:is(.card.vc,.kin-node)[data-kind="神具・法具"]{--subcategory-edge-color:#e0cc98}
+:is(.card.vc,.kin-node)[data-kind="縁起物"]{--subcategory-edge-color:#eab0a0}
 /* 大分類の和紙・墨・金箔 */
 .tabbar{
  --paper-tone:#242119;
@@ -614,6 +622,7 @@ nav .navr{display:flex;align-items:center;gap:14px}
 .tabbar:has(#tabs [aria-selected="true"][data-g="占い"]){--paper-tone:#362614}
 .tabbar:has(#tabs [aria-selected="true"][data-g="エネルギー"]){--paper-tone:#16302f}
 .tabbar:has(#tabs [aria-selected="true"][data-g="科学"]){--paper-tone:#16223a}
+.tabbar:has(#tabs [aria-selected="true"][data-g="神秘"]){--paper-tone:#261d34}
 .tabbar::after{
  bottom:0;
  background:url("@embed(img/embedded/tabbar-edge.png)") repeat-x;
