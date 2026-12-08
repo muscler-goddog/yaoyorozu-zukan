@@ -1221,24 +1221,26 @@ nav .navr{display:flex;align-items:center;gap:14px}
 /* ---------- 科学：元素の周期表 ---------- */
 #subtabs .crow button[data-c="元素"],.sbody .scat button[data-c="元素"]{--mc:#9cc0f0;--mot:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none' stroke='%239cc0f0' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='20' cy='20' r='3'/%3E%3Cellipse cx='20' cy='20' rx='16' ry='6'/%3E%3Cellipse cx='20' cy='20' rx='16' ry='6' transform='rotate(60 20 20)'/%3E%3Cellipse cx='20' cy='20' rx='16' ry='6' transform='rotate(-60 20 20)'/%3E%3C/svg%3E")}
 #cards.ptab-on{display:block}
-.ptab-wrap{width:min(100%,calc((100vh - 240px) * 1.75));margin:0 auto}
-.ptab{display:grid;grid-template-columns:repeat(18,minmax(0,1fr));grid-template-rows:repeat(7,auto) .5fr repeat(2,auto);gap:3px}
-.ptab .el{position:relative;aspect-ratio:1/1.12;min-width:0;border-radius:4px;padding:2px 3px;cursor:pointer;
+.ptab-wrap{width:100%;position:relative}
+.ptab{display:grid;grid-template-columns:repeat(18,minmax(0,1fr));grid-template-rows:repeat(7,1fr) .4fr repeat(2,1fr);gap:3px;height:70vh;--cs:60px}
+.ptab .el{position:relative;min-width:0;min-height:0;border-radius:4px;padding:3px 4px;cursor:pointer;
  background:linear-gradient(160deg,color-mix(in srgb,var(--ec) 34%,#0b0e18),color-mix(in srgb,var(--ec) 14%,#07090f));
- border:1px solid color-mix(in srgb,var(--ec) 55%,transparent);color:#f4f1ea;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;
+ border:1px solid color-mix(in srgb,var(--ec) 55%,transparent);color:#f4f1ea;display:grid;grid-template-rows:auto 1fr auto;justify-items:center;align-items:center;overflow:hidden;
  transition:transform .12s,box-shadow .12s,opacity .2s}
-.ptab .el small{position:absolute;top:1px;left:3px;font-size:clamp(5px,.75vw,10px);opacity:.75;line-height:1.2}
-.ptab .el b{font-size:clamp(9px,1.55vw,20px);line-height:1;color:color-mix(in srgb,var(--ec) 45%,#fff);font-family:Georgia,"Times New Roman",serif}
-.ptab .el span{font-size:clamp(4px,.68vw,9px);line-height:1.1;margin-top:2px;white-space:nowrap;opacity:.85;max-width:100%;overflow:hidden;text-overflow:clip}
-.ptab .el:hover,.ptab .el:focus-visible{transform:scale(1.18);z-index:2;box-shadow:0 0 0 1px var(--ec),0 0 14px color-mix(in srgb,var(--ec) 70%,transparent);outline:none}
+.ptab .el small{justify-self:start;font-size:calc(var(--cs)*.17);opacity:.75;line-height:1}
+.ptab .el b{font-size:calc(var(--cs)*.4);line-height:1;color:color-mix(in srgb,var(--ec) 45%,#fff);font-family:Georgia,"Times New Roman",serif}
+.ptab .el span{font-size:calc(var(--cs)*.16);line-height:1.1;white-space:nowrap;opacity:.85;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.ptab.short .el{grid-template-rows:auto 1fr}.ptab.short .el span{display:none}.ptab.short .el.ph span{display:block}
+.ptab .el:hover,.ptab .el:focus-visible{transform:scale(1.15);z-index:2;box-shadow:0 0 0 1px var(--ec),0 0 14px color-mix(in srgb,var(--ec) 70%,transparent);outline:none}
 .ptab .el.dim{opacity:.22}
-.ptab .el.ph{cursor:default;background:none;border-style:dashed;opacity:.5}
-.ptab .el.ph span{font-size:clamp(4px,.62vw,9px)}
-.ptab-leg{display:flex;flex-wrap:wrap;gap:4px 14px;justify-content:center;margin:12px 0 4px;font-size:12px;color:var(--mut,#b8b0a0)}
+.ptab .el.ph{cursor:default;background:none;border-style:dashed;opacity:.5;display:flex;justify-content:center}
+.ptab .el.ph span{font-size:calc(var(--cs)*.15)}
+.ptab-info{grid-row:1/4;grid-column:3/13;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:0 2%;min-height:0;overflow:hidden}
+.ptab-leg{display:flex;flex-wrap:wrap;gap:4px 14px;justify-content:center;font-size:clamp(9px,calc(var(--cs)*.2),14px);color:var(--mut,#b8b0a0)}
 .ptab-leg span{display:inline-flex;align-items:center;gap:5px}
-.ptab-leg i{width:11px;height:11px;border-radius:2px;background:var(--ec);display:inline-block}
-.ptab-note{font-size:12px;text-align:center;color:var(--mut,#b8b0a0);margin:6px 0 0}
-@media (max-width:700px){.ptab{gap:1.5px}.ptab .el{border-radius:2px;padding:0}.ptab .el span,.ptab .el small{display:none}.ptab .el b{font-size:clamp(7px,2.6vw,12px)}.ptab .el:hover{transform:none}}
+.ptab-leg i{width:1em;height:1em;border-radius:2px;background:var(--ec);display:inline-block}
+.ptab-note{font-size:clamp(8px,calc(var(--cs)*.17),13px);text-align:center;color:var(--mut,#b8b0a0);margin:.6em 0 0}
+@media (max-width:700px){.ptab{gap:1.5px}.ptab .el{border-radius:2px;padding:0;display:flex;justify-content:center}.ptab .el span,.ptab .el small,.ptab-note{display:none}.ptab .el b{font-size:calc(var(--cs)*.5)}.ptab .el:hover{transform:none}.ptab-leg{gap:2px 6px;font-size:8px}}
 .el-card{position:relative;border-radius:10px;padding:14px 8px;min-height:150px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;
  background:linear-gradient(160deg,color-mix(in srgb,var(--ec) 30%,#0b0e18),#07090f);border:1px solid color-mix(in srgb,var(--ec) 55%,transparent);color:#f4f1ea}
 .el-card small{position:absolute;top:8px;left:10px;opacity:.75}

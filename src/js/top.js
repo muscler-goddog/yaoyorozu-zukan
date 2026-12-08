@@ -168,7 +168,7 @@ const list=()=>{
  const s2=!vdFavMode?fortuneSub2(tab,sub):[];
  $("tarot-list-filters").innerHTML=s2.length?`<div class="tarot-filters" role="group" aria-label="${esc(sub)}の内訳">${[["すべて",()=>true],...s2].map(([n,f])=>{const v=n==="すべて"?"":n;const c=allEntries().filter(e=>curTab()[1](e)&&curTab()[2].find(x=>x[0]===sub)[1](e)&&f(e)).length;return `<button type="button" data-sub2="${esc(v)}" aria-pressed="${v===sub2}">${n}<small>${c}</small></button>`}).join("")}</div>`:"";
  const ptab=!vdFavMode&&tab==="元素";$("cards").classList.toggle("ptab-on",ptab);
- if(ptab){stopCardObserver();$("cards-more").hidden=true;$("cards").innerHTML=periodicTable(new Set(r.map(e=>e.fortune.item.z)))}else renderCardBatches(r);
+ if(ptab){stopCardObserver();$("cards-more").hidden=true;$("cards").innerHTML=periodicTable(new Set(r.filter(e=>e.fortune).map(e=>e.fortune.item.z)));fitPtab()}else renderCardBatches(r);
  if(!r.length&&!ptab)$("cards").innerHTML=`<p class="empty">見つかりませんでした。ほかの言葉やタブで探してみてください。</p>`;
  if(vdFavMode&&!r.length)$("cards").innerHTML='<p class="empty">お気に入りはまだありません。</p>';
  for(const b of $("goods").children)b.setAttribute("aria-pressed",b.dataset.g===good);};
