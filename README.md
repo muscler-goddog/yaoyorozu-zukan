@@ -68,6 +68,7 @@ WEB上の登録件数は **1,629件**（図鑑データ1,551件＋占い専用�
 | `src/data/entries.js` | 図鑑データ E（1,551件、約3MB） | Claude Code のみ |
 | `src/data/entries-extra.js` | 図鑑データの補足（関連・象徴・プロフィール等） | Claude Code のみ |
 | `src/data/numbers.js` | 図鑑番号（変更しない） | Claude Code のみ |
+| `src/data/details.js` | 詳細情報（アコーディオン）の項目定義と振り分け辞書・個別追記用 `DETAILS` | Claude Code のみ |
 | `img/embedded/*` | デザイン用画像。ソースでは `@embed(img/embedded/…)` と書く | ChatGPT・Claude Code |
 
 - 読み込み順は `src/amaterasu.html` の `/*@include …*/` の並び順。JavaScriptは1つのブロックとしてつながるため、ファイルの順番を入れ替えない。
