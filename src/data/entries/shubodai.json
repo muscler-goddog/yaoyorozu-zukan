@@ -16,7 +16,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "十大弟子の一人で、「空」の教えをいちばん深く理解したことから「解空第一」と呼ばれました。人と争うことがなく、おだやかな人柄だったともいわれます。金剛般若経は、お釈迦さまと須菩提の問答で進むお経です。",
 "secs": [["無諍第一","争いのない心で生きたことから「無諍第一」とも呼ばれます。"],["渡海文殊","渡海文殊のお供の最勝老人は、須菩提とされることもあります。"]],
-"rel": [["羅漢",{"$ref":"RRAKAN"}],["十大弟子",[["十大弟子","グループ","juudaideshi"],["舎利弗","智慧第一","sharihotsu"],["目連","神通第一","mokuren"],["摩訶迦葉","頭陀第一","kasho"],["阿難","多聞第一","anan"]]],["ゆかりのお経",[["金剛般若経","聞き手","kongokyo"]]]],
+"rel": [["羅漢",{"$ref":"RRAKAN"}],["十大弟子",[["十大弟子","グループ","juudaideshi"],["舎利弗","智慧第一","sharihotsu"],["目連","神通第一","mokuren"],["摩訶迦葉","頭陀第一","kasho"],["阿難","多聞第一","anan"]]],["ゆかりのお経",[["金剛般若経","聞き手","kongokyo"]]],["未来の仏",[["名相如来","法華経で予言された未来の姿","myosonyorai"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Subhuti, a serene contemplative monk seated in meditation, surrounded by soft emptiness and light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "空"
