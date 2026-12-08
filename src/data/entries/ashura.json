@@ -1,0 +1,22 @@
+{
+"no": "B15520",
+"id": "ashura",
+"name": "阿修羅",
+"yomi": "あしゅら",
+"kind": "仏",
+"ch": "修",
+"col": "#b5502a",
+"short": "戦いの神から仏教の守り神へ。3つの顔と6本の腕をもつ。",
+"keys": ["勝運","心の安らぎ"],
+"tags": ["天部","八部衆","3つの顔と6本の腕","興福寺"],
+"facts": [["分類","仏（天部・八部衆）"],["もとの神","アスラ（インドの神々の敵）"],["姿","3つの顔と6本の腕"],["グループ","八部衆（仏教を守る8つの種族）"],["有名な像","奈良・興福寺の阿修羅像（国宝）"]],
+"hook": "かつては神々と戦い続けた<strong>戦いの神</strong>。仏教に出会って、仏を守る側になりました。少年のような興福寺の像は大人気です。",
+"cards": [["勝","勝運","戦う力","#b5502a"],["心","心の成長","怒りを乗りこえる","#3f9b8a"],["守","仏法の守護","正しいものを守る","#2f6fd6"]],
+"gnote": "六道の一つ「修羅道」は、争いが絶えない阿修羅の世界のことです。",
+"lead": "もとはインド神話で神々と戦うアスラで、帝釈天と激しい戦いを繰り返したとされます。仏教ではお釈迦さまの教えに触れて、仏法を守る八部衆の一員になりました。",
+"secs": [["興福寺の阿修羅像","奈良・興福寺の阿修羅像（国宝、奈良時代）は、3つの顔と細い6本の腕をもち、少年のような悩ましげな表情で知られます。戦いの神でありながら、悔い改めて仏に向かう心を表しているともいわれます。"],["修羅場","激しい争いの場を「修羅場」というのは、阿修羅が帝釈天と戦い続けた場所に由来します。"]],
+"rel": [["戦った相手",[["帝釈天","神々の王","taishaku"]]],["修羅道を救う観音",[["十一面観音","修羅道の担当","juichimen"]]]],
+"src": "仏典、興福寺の情報。",
+"prompt": "Classical Japanese Buddhist painting, mineral pigments and gold, Ashura, youthful guardian deity with three faces and six slender arms, the upper hands holding a sun disc and a moon disc, wistful earnest expression, standing on a lotus, terracotta red, ochre and gold palette, inspired by Nara-period dry-lacquer sculpture, no text, no modern elements, no anime style. --ar 3:4",
+"energy": [["勇気"],["怒り"]]
+}

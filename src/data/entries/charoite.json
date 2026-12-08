@@ -1,0 +1,23 @@
+{
+"no": "S00420",
+"id": "charoite",
+"name": "チャロアイト",
+"yomi": "Charoite",
+"kind": "パワーストーン",
+"ch": "渦",
+"col": "#9a5ac0",
+"short": "紫のうずまき模様の石。ロシアの一か所でしか採れない。",
+"keys": ["心の安らぎ","未来"],
+"tags": ["パワーストーン"],
+"facts": [["分類","パワーストーン"],["鉱物・成り立ち","チャロ石"],["硬さ","モース硬度5〜6"]],
+"gtitle": "言われている意味",
+"hook": "<strong>紫のうずまき</strong>模様。不安をやわらげる癒やしの石とされます。",
+"cards": [["癒","癒やし","不安をやわらげる","#9a5ac0"],["変","変化","前へ進む力","#8e3fa8"],["安","安心","心の安定","#3f9b8a"]],
+"gnote": {"$ref":"SNOTE"},
+"lead": "ロシアのシベリア、チャラ川の近くでしか採れない鉱物で、1970年代に発表されました。紫色の地に、白や黒のうずまくような繊維状の模様が入るのが特徴です。",
+"secs": [["名前の由来","産地のチャラ川にちなんで名づけられたといわれます。"]],
+"rel": [["パワーストーン",{"$ref":"RST"}],["三大ヒーリングストーン",[["スギライト","三大","sugilite"],["ラリマー","三大","larimar"]]]],
+"src": "鉱物学の資料、民間の言い伝え。",
+"prompt": "Elegant gemstone still life photography, soft studio light, dark velvet background, swirling lavender and purple charoite with silky white fibers, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "紫のうずまき"
+}

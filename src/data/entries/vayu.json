@@ -1,0 +1,23 @@
+{
+"no": "G20230",
+"id": "vayu",
+"name": "ヴァーユ",
+"yomi": "Vayu",
+"kind": "神",
+"ch": "息",
+"col": "#6ab0c8",
+"short": "風と息（いのち）の神。風天のもと。",
+"keys": ["健康"],
+"tags": ["インド神話"],
+"facts": [["分類","神（ヒンドゥー教）"],["司るもの","風、息"],["乗りもの","カモシカ"],["息子","ハヌマーン、ビーマ"],["仏教では","風天"]],
+"gtitle": "ご利益",
+"hook": "すべての生きものの<strong>息</strong>をつかさどる、風の神です。",
+"cards": [["健","健康","いのちの息","#3f9b3a"],["風","風の力","速くて強い","#5ab0c8"],["家","家族","ハヌマーンの父","#c99a00"]],
+"gnote": {"$ref":"HNOTE"},
+"lead": "風と、生きものの息（プラーナ）をつかさどる神です。猿の英雄ハヌマーンや、叙事詩『マハーバーラタ』の怪力の英雄ビーマの父とされます。仏教に入って十二天の風天になりました。",
+"secs": [["ハヌマーンの父","赤ん坊のハヌマーンがインドラに打たれたとき、怒ったヴァーユが世界から風（空気）を止めたため、神々はあわててハヌマーンに力を授けたといわれます。"],["プラーナ","ヨガでいう「プラーナ（生命エネルギー）」も、息や風と深く結びついた考え方です。"]],
+"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["仏教での姿",[["風天","十二天","futen"]]],["家族",[["ハヌマーン","息子","hanuman"]]]],
+"src": "ヴェーダ、叙事詩、プラーナ文献。",
+"prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, Vayu, a swift wind god with a fluttering banner riding a deer across rippling grass and clouds, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "風の旗、カモシカ"
+}

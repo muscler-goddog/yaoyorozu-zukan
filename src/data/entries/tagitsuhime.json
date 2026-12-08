@@ -1,0 +1,23 @@
+{
+"no": "G00440",
+"id": "tagitsuhime",
+"name": "湍津姫神（タギツヒメ）",
+"yomi": "たぎつひめのかみ",
+"kind": "神",
+"ch": "湍",
+"col": "#3a7aa8",
+"short": "宗像三女神の次女。大島の中津宮にまつられる、たぎつ流れの女神。",
+"keys": ["縁結び","厄除け"],
+"tags": ["宗像三女神","大島","七夕"],
+"facts": [["分類","神（神道）"],["姉妹","田心姫神、市杵島姫命"],["まつる場所","宗像大社 中津宮（筑前大島）"],["ゆかり","中津宮の七夕伝説"]],
+"gtitle": "ご利益",
+"hook": "激しく流れる<strong>水の勢い</strong>をもつ、宗像三女神の次女です。",
+"cards": [["海","海上安全","道の神","#3a7aa8"],["縁","縁結び","七夕の宮","#d6489a"],["勢","勢い","たぎつ流れ","#2f6fd6"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "宗像三女神の次女で、名前の「たぎつ」は水が激しく流れる様子を表すといわれます。筑前大島にある宗像大社中津宮にまつられています。",
+"secs": [["七夕の宮","中津宮の境内には天の川と呼ばれる川が流れ、牽牛社と織女社があることから、七夕伝説の地として知られています。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["宗像三女神",[["タゴリヒメ","姉","tagorihime"],["イチキシマヒメ","妹","ichikishima"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Tagitsu-hime, a lively water goddess in flowing blue robes standing by a rushing stream on an island shrine, Milky Way above, sacred and dignified, no text, no anime style. --ar 3:4",
+"sym": "海、宗像"
+}

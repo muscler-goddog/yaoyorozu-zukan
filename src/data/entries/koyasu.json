@@ -1,0 +1,22 @@
+{
+"no": "B06020",
+"id": "koyasu",
+"name": "子安観音",
+"yomi": "こやすかんのん",
+"kind": "仏",
+"ch": "安",
+"col": "#e88aa8",
+"short": "赤ちゃんを抱いた姿の、安産と子育ての観音。",
+"keys": ["健康","縁結び"],
+"tags": ["安産","子育て","民間信仰"],
+"facts": [["分類","仏（菩薩）"],["姿","赤ちゃんを抱く女性の姿の観音"],["ご利益","安産、子授け、子育て"],["信仰","全国の寺院や民間で広く"]],
+"gtitle": "ご利益",
+"hook": "赤ちゃんを<strong>やさしく抱いた</strong>、安産と子育ての観音さまです。",
+"cards": [["産","安産","無事に生まれる","#e88aa8"],["育","子育て","すこやかな成長","#3f9b3a"],["母","母の愛","やさしいまなざし","#d6489a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "赤ちゃんを抱いた姿で表される観音で、安産や子授け、子育ての観音として、全国のお寺や村々で信仰されてきました。観音経で、観音を念じれば望む子が授かると説かれていることも、信仰が広まった理由の一つです。",
+"secs": [["子安神","日本には子安観音のほかにも、子安地蔵や子安神など、安産と子育てを守る神仏がたくさんまつられています。"],["底抜けひしゃく","安産祈願では、水がすっと抜けるように「お産が軽くすむ」ことを願って、底の抜けたひしゃくを奉納する風習があります。"]],
+"rel": [["観音のなかま",[["聖観音","観音","shokannon"],["マリア観音","子を抱く観音","mariakannon"],["鬼子母神","子どもの守り","kishimojin"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Koyasu Kannon, a gentle motherly bodhisattva holding a sleeping infant in her arms, soft white and pink light, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

@@ -1,0 +1,23 @@
+{
+"no": "Y00500",
+"id": "hihi",
+"name": "狒々",
+"yomi": "ひひ",
+"kind": "妖怪",
+"ch": "猿",
+"col": "#8a5a3a",
+"short": "人間より大きな、年を経た猿の妖怪。",
+"keys": [],
+"tags": ["妖怪","大猿","山"],
+"facts": [["分類","妖怪"],["姿","人より大きな猿"],["伝承","村に娘を差し出させる山の神として恐れられた"],["退治の話","岩見重太郎の狒々退治など"]],
+"gtitle": "伝わる力",
+"hook": "山にすむ<strong>巨大な猿</strong>の妖怪。英雄に退治される話が各地に残っています。",
+"cards": [["山","山の力","山の主","#8a5a3a"],["勇","勇気","退治の物語","#d23a1c"],["戒","戒め","おごりの末路","#3a3a3a"]],
+"gnote": {"$ref":"YNOTE"},
+"lead": "年を経て人間よりも大きくなった猿の妖怪です。山の神のようにふるまって、村人に娘を差し出させたという話が各地にあり、旅の武芸者がそれを退治する物語がたくさん伝わっています。",
+"secs": [["岩見重太郎","講談で有名な豪傑・岩見重太郎は、狒々を退治して村の娘を救ったといわれます。"],["猿の神","一方で、日吉大社のように猿を神の使いとする信仰もあります。"]],
+"rel": [["妖怪",{"$ref":"RYO"}],["山のなかま",[["覚","猿のような山の妖怪","satori"],["ハヌマーン","インドの猿の神","hanuman"]]]],
+"src": "各地の民間伝承、妖怪画。",
+"prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, aged washi paper texture, a giant old baboon-like mountain spirit looming in a dark forest shrine, a brave wandering swordsman facing it, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"energy": [["勇気"],["おごり","欲"]]
+}

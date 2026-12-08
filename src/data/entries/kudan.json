@@ -1,0 +1,23 @@
+{
+"no": "Y00250",
+"id": "kudan",
+"name": "件",
+"yomi": "くだん",
+"kind": "妖怪",
+"ch": "件",
+"col": "#8a6a4a",
+"short": "牛の体に人の顔。生まれてすぐ予言をして死ぬという妖怪。",
+"keys": ["未来"],
+"tags": ["妖怪","予言獣","人面牛"],
+"facts": [["分類","妖怪"],["姿","人の顔をした牛（牛の顔の人とも）"],["ふるまい","生まれてすぐに予言をして、数日で死ぬ"],["記録","江戸時代末の瓦版など"]],
+"gtitle": "伝わる力",
+"hook": "生まれてすぐ<strong>必ず当たる予言</strong>をして、すぐに死んでしまうという妖怪です。",
+"cards": [["予","予言","必ず当たる","#8a6a4a"],["戒","戒め","災いへの備え","#3a3a3a"],["守","厄除け","絵を貼るとお守りに","#3f9b8a"]],
+"gnote": {"$ref":"YNOTE"},
+"lead": "牛から生まれる、人の顔をした妖怪です。生まれてすぐに豊作や疫病、戦争などの予言をして、数日のうちに死んでしまうといわれ、その予言は必ず当たると信じられていました。アマビエと同じ「予言獣」の仲間で、件の絵を貼ると災いを避けられるともいわれました。",
+"secs": [["「よって件の如し」","昔の証文の結びの言葉「よって件（くだん）の如し」は、「件の予言のように間違いない」という意味だ、という俗説がありますが、本当の語源は「前に述べたとおり」という意味の「件」です。"]],
+"rel": [["妖怪",{"$ref":"RYO"}],["予言獣のなかま",[["アマビエ","疫病除けの予言獣","amabie"]]]],
+"src": "各地の民間伝承、妖怪画。",
+"prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a calf with a solemn human face lying in a straw barn, villagers gathering to hear its prophecy, lantern light, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
+"energy": [[],["恐れ"]]
+}

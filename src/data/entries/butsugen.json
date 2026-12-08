@@ -1,0 +1,23 @@
+{
+"no": "B05460",
+"id": "butsugen",
+"name": "仏眼仏母",
+"yomi": "ぶつげんぶつも",
+"kind": "仏",
+"ch": "眼",
+"col": "#e0c8a0",
+"short": "仏の眼を神格化した、すべての仏を生む母とされるほとけ。",
+"keys": ["健康","学業"],
+"tags": ["胎蔵界","遍知院","仏母"],
+"facts": [["分類","仏（菩薩）"],["位置","胎蔵界曼荼羅の遍知院"],["表すもの","仏の眼、仏の智慧"],["別名","仏眼尊、虚空眼"],["有名な作品","高山寺（京都）の仏眼仏母像（国宝・明恵上人ゆかり）"]],
+"gtitle": "ご利益",
+"hook": "仏さまの<strong>眼</strong>そのものを表す、すべての仏の母です。",
+"cards": [["見","見通す力","仏の眼","#e0c8a0"],["母","母性","仏を生む母","#d6489a"],["健","眼の健康","眼病平癒","#3f9b8a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "仏の眼、つまり物事をありのままに見通す智慧を、女性のほとけとして表したものです。すべての仏はこの智慧から生まれるため、「仏母（仏の母）」と呼ばれます。胎蔵界曼荼羅では遍知院に描かれます。",
+"secs": [["明恵上人","鎌倉時代の高僧・明恵上人は仏眼仏母を母のように慕い、その画像に「母御前」と書き添えたと伝えられます。この画像は国宝として京都の高山寺に伝わります。"]],
+"rel": [["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["ゆかりの仏",[["一切如来智印","遍知院の中心","issaichiin"],["大日如来","仏眼の本体とも","dainichi"]]]],
+"src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, Butsugen Butsumo, a serene white-robed female Buddha seated on a lotus with gentle half-closed eyes, a moon halo, pure and luminous, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "仏の眼、白い衣"
+}

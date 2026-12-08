@@ -1,0 +1,22 @@
+{
+"no": "G15100",
+"id": "thoth",
+"name": "トート",
+"yomi": "Thoth",
+"kind": "世界の神話",
+"ch": "知",
+"col": "#2a6aa8",
+"short": "トキの頭をもつ知恵と文字の神。神々の書記で、月の神でもある。",
+"keys": ["学業","未来"],
+"tags": ["世界の神話","エジプト神話","知恵","文字","月"],
+"facts": [["分類","エジプト神話の神"],["姿","トキ（鳥）の頭、またはヒヒ"],["司るもの","知恵、文字、計算、魔術、月"],["役割","神々の書記、心臓の計量の記録係"]],
+"gtitle": "司るもの",
+"hook": "文字と計算を発明した<strong>知恵の神さま</strong>。勉強の守り神です。",
+"cards": [["学","学問・知恵","文字の発明者","#2a6aa8"],["記","記録・記憶","神々の書記","#c99a00"],["月","月のめぐり","暦の神","#8fa8c8"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "トキという鳥の頭をもつ、知恵と文字の神です。ヒエログリフ（神聖文字）や計算、暦を発明したとされ、神々の書記として働きました。死者の心臓を羽とはかる「心臓の計量」では、その結果を記録する役目をもっています。",
+"secs": [["ヘルメスとの合体","ギリシャ人はトートを伝令の神ヘルメスと同じと考え、のちに「ヘルメス・トリスメギストス（三倍偉大なヘルメス）」という神秘的な人物像が生まれました。"]],
+"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["ゆかりの存在",[["アヌビス","心臓の計量","anubis"],["ヘルメス","同一視された","hermes"],["文殊菩薩","知恵の仏","monju"]]]],
+"src": "古代エジプトの神話と信仰（ピラミッド・テキスト、死者の書など）。",
+"prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, Thoth, an ibis-headed god of wisdom holding a reed pen and a scribe's palette, a crescent moon disk on his head, recording on papyrus, profile view, decorative borders without readable text, no text. --ar 3:4"
+}

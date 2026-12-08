@@ -1,0 +1,22 @@
+{
+"no": "M00180",
+"id": "griffin",
+"name": "グリフォン",
+"yomi": "Griffin",
+"kind": "神獣・霊獣",
+"ch": "鷲",
+"col": "#c98a2a",
+"short": "鷲の頭と翼、ライオンの体をもつ、黄金を守る幻獣。",
+"keys": ["勝運","商売繁盛"],
+"tags": ["神獣・霊獣","西洋"],
+"facts": [["分類","幻獣"],["姿","上半身が鷲、下半身がライオン"],["役割","黄金や宝を守る"],["象徴","王権、勇気、見張り"]],
+"gtitle": "ご利益",
+"hook": "空の王・鷲と、陸の王・ライオンが合体した<strong>最強の見張り番</strong>です。",
+"cards": [["守","守護","宝の番人","#c98a2a"],["勇","勇気","王者の力","#d23a1c"],["財","財運","黄金を守る","#c99a00"]],
+"gnote": {"$ref":"BNOTE"},
+"lead": "鷲の頭と翼、ライオンの体をもつ伝説の生き物です。古代ギリシャの記録では、遠い北の地で黄金を守っているとされました。鳥の王と獣の王が合わさった姿から、王の権威や勇気の象徴として、紋章や建物の飾りによく使われています。",
+"secs": [["紋章のグリフォン","ヨーロッパの家の紋章や、町のシンボルにもたびたび使われています。"]],
+"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["合体のなかま",[["鵺","日本の合体妖怪","nue"],["ペガサス","翼のある馬","pegasus"]]]],
+"src": "中世の動物寓意譚、ギリシャ神話、北欧の伝承。",
+"prompt": "Medieval bestiary illumination style with gold leaf, a majestic griffin with golden eagle head and wings and a lion body guarding a hoard of gold on a mountain peak, original design not based on any film or game, no text. --ar 3:4"
+}

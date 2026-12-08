@@ -1,0 +1,23 @@
+{
+"no": "D20050",
+"id": "krampus",
+"name": "クランプス",
+"yomi": "Krampus",
+"kind": "悪魔",
+"ch": "角",
+"col": "#5a2a1a",
+"short": "聖ニコラウスといっしょに来て、悪い子をこらしめるアルプスの角のある怪物。",
+"keys": [],
+"tags": ["アルプス","クリスマス","民間伝承","世界の悪魔"],
+"facts": [["分類","悪魔"],["伝わる地域","オーストリア、南ドイツなどアルプス地方"],["姿","山羊のような角、長い舌、鎖と枝の束"],["現れる日","12月5日の夜（クランプスナハト）"],["相棒","聖ニコラウス（サンタクロースのモデル）"]],
+"gtitle": "象徴するもの",
+"hook": "サンタのもとになった聖人の<strong>こわい相棒</strong>。悪い子をこらしめに来る角の怪物です。",
+"cards": [["戒","戒め","よい子でいよう","#5a2a1a"],["祭","お祭り","クランプス行進","#c99a00"],["冬","冬の伝統","アルプスの冬","#2f6fd6"]],
+"gnote": {"$ref":"DNOTE"},
+"lead": "オーストリアなどアルプス地方に伝わる、山羊のような角と長い舌をもつ毛むくじゃらの怪物です。12月6日の聖ニコラウスの日の前夜に、よい子にプレゼントを配る聖ニコラウスといっしょにやってきて、悪い子を枝の束でこらしめるといわれます。",
+"secs": [["クランプスナハト","12月5日の夜には、クランプスに仮装した人々が町をねり歩くお祭りが今も行われています。"],["日本のなまはげ","大晦日に「泣く子はいねがー」とやってくる秋田のなまはげと、よく似た役割をもっています。"]],
+"rel": [["悪魔たち",{"$ref":"RDEM"}],["こわい来訪者",[["鬼","日本の鬼","oni"]]]],
+"src": "アルプス地方の民間伝承。",
+"prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, Krampus, a shaggy horned alpine creature with a long tongue carrying birch switches and chains beside a kindly bishop saint in a snowy village, mysterious rather than gory, no seals or sigils, no text. --ar 3:4",
+"energy": [["守護"],["怒り","怠け"]]
+}

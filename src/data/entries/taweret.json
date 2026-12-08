@@ -1,0 +1,22 @@
+{
+"no": "G15250",
+"id": "taweret",
+"name": "タウエレト",
+"yomi": "Taweret",
+"kind": "世界の神話",
+"ch": "産",
+"col": "#4a9a8a",
+"short": "カバの姿をした、お産と子どもの守り神。",
+"keys": ["健康","縁結び"],
+"tags": ["世界の神話","エジプト神話"],
+"facts": [["分類","エジプト神話の神"],["姿","カバの頭と体に、ライオンの足、ワニの尾"],["守るもの","妊婦、お産、子ども"]],
+"gtitle": "司るもの",
+"hook": "ちょっとこわい見た目で、<strong>お母さんと赤ちゃん</strong>を守る女神です。",
+"cards": [["産","安産","お産の守り","#e88aa8"],["育","子育て","子どもの守り","#3f9b3a"],["守","厄除け","こわい顔で守る","#3a3a3a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "カバの体に、ライオンの足、ワニの尾をもつ、ふしぎな姿の女神です。おそろしい見た目で悪いものを追いはらい、妊婦やお産、生まれた子どもを守ると信じられ、家庭でとても大切にされました。名前は「偉大な女」という意味です。",
+"secs": [["ベスとともに","おどけた顔の神ベスといっしょに、家庭やお産の守り神として、ベッドや家具に描かれました。"],["北の空","タウエレトの姿は、古代エジプトの星座の一つとしても描かれています。"]],
+"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["守り神",[["ベス","いっしょに守る神","bes"],["子安観音","安産の観音","koyasu"],["鬼子母神","子どもの守り","kishimojin"]]]],
+"src": "古代エジプトの神話と信仰。",
+"prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, Taweret, a protective hippopotamus goddess standing upright with lion paws and a crocodile tail, gentle maternal glow, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

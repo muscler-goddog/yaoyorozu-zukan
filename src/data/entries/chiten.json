@@ -1,0 +1,23 @@
+{
+"no": "B15470",
+"id": "chiten",
+"name": "地天",
+"yomi": "ちてん",
+"kind": "仏",
+"ch": "地",
+"col": "#a07a3a",
+"short": "十二天の一つ、大地を守る女神。お釈迦さまのさとりの証人。",
+"keys": ["厄除け"],
+"tags": ["十二天","胎蔵界","外金剛部院"],
+"facts": [["分類","仏（天部）"],["もとの神","プリティヴィー（インドの大地の女神）"],["方角","下（大地）（十二天）"],["乗りもの","—（大地から現れる）"],["曼荼羅","胎蔵界曼荼羅の外金剛部院"]],
+"gtitle": "ご利益",
+"hook": "お釈迦さまのさとりを<strong>大地から証明</strong>した、大地の女神です。",
+"cards": [["地","大地の恵み","実りと安定","#a07a3a"],["固","安定","ゆるがない土台","#6a5a3a"],["証","証人","さとりを見届けた","#c99a00"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "インドの大地の女神プリティヴィーが仏教に入ったもので、十二天の一つとして下の方角（大地）を守ります。お釈迦さまがさとりを開く直前、悪魔マーラにじゃまされたとき、お釈迦さまが大地に手をふれると、地天が現れてその修行の正しさを証明したといわれます。",
+"secs": [["兜跋毘沙門天","兜跋毘沙門天像では、毘沙門天を両手で支える女神が地天とされています。"]],
+"rel": [["十二天",{"$ref":"R12TEN"}],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["ゆかりの存在",[["毘沙門天","兜跋毘沙門天を支える","bishamon"],["天鼓雷音如来","触地印","tenkurai"],["ガイア","ギリシャの大地の女神","gaia"]]]],
+"src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, Chiten, an earth goddess emerging from the ground holding a bowl of flowers, rich soil and roots, warm ochre light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "花を盛った鉢"
+}

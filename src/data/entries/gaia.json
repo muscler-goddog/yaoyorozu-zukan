@@ -1,0 +1,23 @@
+{
+"no": "G05010",
+"id": "gaia",
+"name": "ガイア",
+"yomi": "Gaia",
+"kind": "世界の神話",
+"ch": "地",
+"col": "#5a8a3a",
+"short": "すべてを生み出した大地の母なる女神。",
+"keys": ["健康","商売繁盛"],
+"tags": ["世界の神話","ギリシャ神話","大地","原初の神","母神"],
+"facts": [["分類","ギリシャ神話の神"],["分類補足","原初の神"],["司るもの","大地"],["子","天空ウラノス、海、山、ティタン族など"],["ローマ神話","テルス"]],
+"gtitle": "司るもの",
+"hook": "すべての命の<strong>お母さん</strong>。大地そのものの女神です。",
+"cards": [["母","母なる大地","すべての源","#5a8a3a"],["実","実り","大地の恵み","#c99a00"],["守","守り","命を支える","#3f9b8a"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "ヘシオドスの『神統記』で、世界のはじまりの混沌（カオス）のあとに生まれた大地の女神です。ひとりで天空ウラノスや山、海を生み、さらにウラノスとの間にティタン族などの神々を生みました。すべての神々と生き物の母とされます。",
+"secs": [["ガイア理論","地球を一つの生き物のように考える「ガイア理論」は、この女神の名前からとられています。"]],
+"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの神",[["クロノス","息子","cronus"],["天王星","夫ウラノス","uranus"],["イザナミ","日本の母神","izanami"]]]],
+"src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
+"prompt": "Neoclassical oil painting style inspired by ancient Greek art, Gaia, a vast motherly earth goddess emerging from green hills and forests, flowers and animals flowing from her robes, original design not based on any film or game character, no text. --ar 3:4",
+"sym": "大地、果実"
+}

@@ -1,0 +1,22 @@
+{
+"no": "B05500",
+"id": "bikuchi",
+"name": "毘倶胝菩薩",
+"yomi": "びくちぼさつ",
+"kind": "仏",
+"ch": "眉",
+"col": "#c86a4a",
+"short": "観音の額のしわ（眉をひそめた所）から生まれた、怒りの表情の菩薩。",
+"keys": ["厄除け","勝運"],
+"tags": ["胎蔵界","観音院"],
+"facts": [["分類","仏（菩薩）"],["位置","胎蔵界曼荼羅の観音院"],["名前の意味","しわ、眉をひそめること"],["姿","三つの目、四本の腕、怒りの表情"]],
+"gtitle": "ご利益",
+"hook": "観音さまが<strong>眉をひそめた</strong>ところから生まれた、こわい顔のやさしい菩薩です。",
+"cards": [["守","厄除け","怒りで悪をしりぞける","#c86a4a"],["勝","勝運","迷いに打ち勝つ","#d23a1c"],["慈","慈悲","怒りの中の慈悲","#d6489a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "観音菩薩が、言うことを聞かない者たちを見て眉をひそめたとき、その額のしわから生まれたとされる菩薩です。三つの目と四本の腕をもち、怒った表情をしていますが、その怒りは人々を正しい道に導くための慈悲から来ています。胎蔵界曼荼羅の観音院に描かれます。",
+"secs": [["やさしさと厳しさ","おだやかな多羅菩薩と、怒りの毘倶胝菩薩は、観音の慈悲がもつやさしさと厳しさの両面を表しているともいえます。"]],
+"rel": [["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["観音院のなかま",[["多羅菩薩","涙から生まれた","tara"],["馬頭観音","怒りの観音","batou"]]]],
+"src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, Bikuchi Bosatsu, a three-eyed four-armed bodhisattva with a stern frowning face, born from a furrowed brow, protective flames, red and gold, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

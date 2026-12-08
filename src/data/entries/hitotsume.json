@@ -1,0 +1,23 @@
+{
+"no": "Y00330",
+"id": "hitotsume",
+"name": "一つ目小僧",
+"yomi": "ひとつめこぞう",
+"kind": "妖怪",
+"ch": "目",
+"col": "#5a6a8a",
+"short": "顔に大きな目がひとつだけある、小坊主の姿の妖怪。",
+"keys": ["厄除け"],
+"tags": ["妖怪","小坊主","事八日"],
+"facts": [["分類","妖怪"],["姿","大きな目がひとつの、子どもの坊さん"],["現れる日","関東では「事八日（12月8日・2月8日）」とも"],["対策","目の多いざるを軒先にかかげる"]],
+"gtitle": "伝わる力",
+"hook": "顔のまんなかに<strong>大きな目がひとつ</strong>。急に現れて人をおどかす小坊主です。",
+"cards": [["驚","おどろき","急にぺろり","#5a6a8a"],["守","厄除け","ざるで追い払う","#3f9b8a"],["笑","愛嬌","どこかかわいい","#e0a020"]],
+"gnote": {"$ref":"YNOTE"},
+"lead": "大きな目がひとつだけついた、子どもの坊さんの姿の妖怪です。人をおどかすだけで、害はあまりないとされます。関東地方では、事八日（12月8日と2月8日）に一つ目の妖怪がやってくるといわれ、目がたくさんあるざるを軒先にかかげて追い払う風習がありました。",
+"secs": [["ざるの魔除け","一つ目の妖怪は、目のたくさんあるざるを見ると、目の数に負けて逃げていくと考えられていました。"]],
+"rel": [["妖怪",{"$ref":"RYO"}],["目の妖怪",[["目目連","障子の目","mokumokuren"]]]],
+"src": "各地の民間伝承、妖怪画。",
+"prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a small one-eyed bald boy monk in a simple kimono licking his lips at dusk on a village road, a bamboo basket hung under the eaves, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
+"energy": [["遊び心"],[]]
+}

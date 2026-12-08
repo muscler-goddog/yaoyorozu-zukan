@@ -1,0 +1,23 @@
+{
+"no": "G30150",
+"id": "hassen",
+"name": "八仙",
+"yomi": "はっせん",
+"kind": "世界の神話",
+"ch": "仙",
+"col": "#c98a3a",
+"short": "八人の個性豊かな仙人たち。めでたい絵柄として人気。",
+"keys": ["健康","開運"],
+"tags": ["世界の神話","中国神話","仙人","八仙過海","吉祥"],
+"facts": [["分類","中国の神・仙人"],["メンバー","呂洞賓、鉄拐李、漢鍾離、張果老、何仙姑、藍采和、韓湘子、曹国舅"],["有名な話","八仙過海（八人がそれぞれの術で海を渡る）"]],
+"gtitle": "司るもの",
+"hook": "それぞれ特技をもつ<strong>8人の仙人チーム</strong>。長寿とめでたさのシンボルです。",
+"cards": [["寿","長寿","不老不死の仙人","#c98a3a"],["才","才能","それぞれの得意技","#2f6fd6"],["福","福","めでたい絵柄","#c99a00"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "中国の道教で人気のある8人の仙人で、それぞれが瓢箪や扇、笛、蓮の花などの持ち物と特技をもっています。宴に向かう途中、8人がそれぞれの術を使って海を渡ったという「八仙過海」の話が有名で、「それぞれが得意を生かす」たとえにもなっています。",
+"secs": [["縁起物","八仙は長寿と福を表すめでたい図柄として、陶磁器や刺しゅう、年画などによく描かれます。"]],
+"rel": [["中国の神々",{"$ref":"RCHN"}],["ゆかりの存在",[["西王母","蟠桃会に招かれる","seioubo"],["8","八人","n8"],["福禄寿","仙人の姿の福神","fukurokuju"]]]],
+"src": "中国の古典（『西遊記』など）、道教の伝承。",
+"prompt": "Traditional Chinese gongbi painting style with fine lines and mineral colors, the Eight Immortals crossing the sea each on a magical object - gourd, fan, flute, lotus - waves and clouds, festive, original design not based on any manga, anime or game, no text. --ar 3:4",
+"sym": "それぞれの持ち物（ひょうたん、扇など）"
+}

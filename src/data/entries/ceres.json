@@ -1,0 +1,23 @@
+{
+"no": "P00110",
+"id": "ceres",
+"name": "ケレス",
+"yomi": "Ceres",
+"kind": "惑星",
+"ch": "穀",
+"col": "#a89060",
+"short": "火星と木星の間の小惑星帯でいちばん大きな天体。準惑星の一つ。",
+"keys": ["商売繁盛"],
+"tags": ["惑星（太陽系の天体）","準惑星","小惑星帯"],
+"facts": [["分類","準惑星"],["発見","1801年、ジュゼッペ・ピアッツィ"],["場所","火星と木星の間の小惑星帯"],["名前の由来","ローマ神話の農業の女神ケレス（デメテル）"],["分類の変化","2006年に準惑星に"]],
+"gtitle": "象徴するもの",
+"hook": "小惑星帯でいちばん大きな<strong>実りの女神の星</strong>です。",
+"cards": [["実","実り","穀物の女神の名","#a89060"],["始","はじまり","最初に見つかった小惑星","#3f9b8a"],["変","変化","分類が何度も変わった","#8e3fa8"]],
+"gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
+"lead": "火星と木星の間にある小惑星帯の中で、いちばん大きな天体です。1801年にイタリアの天文学者ピアッツィが発見し、最初は惑星、その後は小惑星とされ、2006年の定義の見直しで冥王星やエリスとともに準惑星になりました。",
+"secs": [["シリアル","名前のもとのローマの女神ケレスは、「シリアル（穀物）」の語源でもあります。"]],
+"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["デメテル","ギリシャ名の女神","demeter"],["冥王星","同じ準惑星","pluto"]]]],
+"src": "天文学の資料、各地の神話と伝承。",
+"prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the dwarf planet Ceres with bright white spots in its craters floating in the asteroid belt, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "小惑星帯、麦の穂"
+}

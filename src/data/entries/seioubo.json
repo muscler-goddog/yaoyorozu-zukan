@@ -1,0 +1,22 @@
+{
+"no": "G30080",
+"id": "seioubo",
+"name": "西王母",
+"yomi": "せいおうぼ",
+"kind": "世界の神話",
+"ch": "桃",
+"col": "#e06a8a",
+"short": "不老不死の桃の園をもつ、仙女たちの女王。",
+"keys": ["健康","縁結び"],
+"tags": ["世界の神話","中国神話","仙女","不老不死","蟠桃"],
+"facts": [["分類","中国の神・仙人"],["すまい","西方の崑崙山"],["持ち物","不老不死の桃（蟠桃）"],["役割","女仙たちの長"]],
+"gtitle": "司るもの",
+"hook": "3000年に一度実る<strong>不老不死の桃</strong>の持ち主。長寿の女神さまです。",
+"cards": [["寿","長寿","不老不死の桃","#e06a8a"],["美","美と若さ","仙女の女王","#d6489a"],["縁","縁結び","七夕の織姫の祖母とも","#3f9b8a"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "西の果ての崑崙山にすむ女神で、すべての女の仙人の長とされます。古い書物『山海経』では、ヒョウの尾と虎の歯をもつ恐ろしい姿で描かれていましたが、のちに気品ある美しい女神の姿で語られるようになりました。",
+"secs": [["蟠桃会","西王母の桃の園には、3000年に一度実る不老不死の桃があり、その桃をふるまう宴「蟠桃会」が開かれます。『西遊記』では、孫悟空がこの桃を盗み食いして大騒ぎになります。"]],
+"rel": [["中国の神々",{"$ref":"RCHN"}],["ゆかりの存在",[["孫悟空","桃を盗み食いした","songoku"],["玉皇大帝","天界の皇帝","gyokkotei"]]]],
+"src": "中国の古典（『山海経』『淮南子』『三国志演義』『西遊記』など）、各地の廟の由緒。",
+"prompt": "Traditional Chinese gongbi painting style with fine lines and mineral colors, Xiwangmu, the Queen Mother of the West, an elegant celestial queen in flowing robes in a garden of immortal peaches atop Mount Kunlun, cranes and clouds, original design not based on any manga, anime or game, no text. --ar 3:4"
+}

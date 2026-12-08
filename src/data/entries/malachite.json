@@ -1,0 +1,23 @@
+{
+"no": "S00280",
+"id": "malachite",
+"name": "マラカイト",
+"yomi": "Malachite ／ 孔雀石",
+"kind": "パワーストーン",
+"ch": "孔",
+"col": "#1f8a5a",
+"short": "孔雀の羽のような緑のしま模様の石。魔除けの石とされる。",
+"keys": ["厄除け","健康"],
+"tags": ["パワーストーン"],
+"facts": [["分類","パワーストーン（鉱物）"],["鉱物","マラカイト（孔雀石）"],["硬さ","モース硬度3.5〜4"]],
+"gtitle": "言われている意味",
+"hook": "<strong>孔雀の羽</strong>のような緑のしま模様。昔から魔除けに使われた石です。",
+"cards": [["守","魔除け","危険を知らせる","#1f8a5a"],["癒","癒やし","心身の疲れ","#3f9b8a"],["変","変化","古いものを手放す","#8e3fa8"]],
+"gnote": {"$ref":"SNOTE"},
+"lead": "銅をふくむ鉱物で、濃い緑とうすい緑のしま模様が、孔雀の羽のように見えることから和名を「孔雀石」といいます。古代エジプトでは、すりつぶしてアイシャドウの顔料にも使われました。",
+"secs": [["日本画の緑","岩絵具の「岩緑青」は、マラカイトをくだいて作られます。"]],
+"rel": [["パワーストーン",{"$ref":"RST"}],["緑の石",[["エメラルド","緑の宝石","emerald"]]]],
+"src": "鉱物学の資料、民間の言い伝え。",
+"prompt": "Elegant gemstone still life photography style, polished malachite with swirling bands of deep green like peacock feathers, soft studio light, dark velvet background, no text. --ar 3:4",
+"sym": "緑の同心円模様"
+}

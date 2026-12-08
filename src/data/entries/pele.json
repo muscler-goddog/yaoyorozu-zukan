@@ -1,0 +1,23 @@
+{
+"no": "G65010",
+"id": "pele",
+"name": "ペレ",
+"yomi": "Pele",
+"kind": "世界の神話",
+"ch": "火",
+"col": "#e04a1a",
+"short": "ハワイの火山にすむ、火と溶岩の女神。",
+"keys": ["厄除け","未来"],
+"tags": ["世界の神話","中南米・太平洋","ハワイ","火山","溶岩"],
+"facts": [["分類","ハワイの神"],["すまい","ハワイ島キラウエア火山のハレマウマウ火口"],["司るもの","火山、火、溶岩"],["ゆかり","ペレの髪・ペレの涙（火山ガラス）"]],
+"gtitle": "司るもの",
+"hook": "ハワイの<strong>火山の火口</strong>にすむ、情熱的な火の女神です。",
+"cards": [["熱","情熱","燃える力","#e04a1a"],["創","大地の創造","溶岩が島をつくる","#3f9b3a"],["敬","自然への敬意","持ち出してはいけない石","#c99a00"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "ハワイ島のキラウエア火山の火口にすむと信じられている火山の女神です。気性が激しく、怒ると溶岩を流すといわれますが、溶岩は新しい大地を生み出す力でもあります。今も多くのハワイの人々に敬われています。",
+"secs": [["溶岩を持ち帰らない","ハワイの溶岩や石を持ち帰ると、ペレのたたりで不運が起きるという言い伝えがあり、旅行者から石が送り返されてくることもあるそうです。"],["ペレの髪","火山から噴き出してできる、金色の細い糸のような火山ガラスは「ペレの髪」と呼ばれます。"]],
+"rel": [["中南米・太平洋の神々",{"$ref":"RAME"}],["火の神々",[["カグツチ","日本の火の神","kagutsuchi"],["ヘパイストス","ギリシャの火山の神","hephaestus"]]]],
+"src": "ハワイの神話と伝承。",
+"prompt": "Polynesian-inspired painterly illustration with tapa cloth patterns, Pele, a powerful Hawaiian volcano goddess with flowing hair made of lava and fire rising from a glowing crater, molten rivers and night sky, respectful and original, not based on any animated film, no text. --ar 3:4",
+"sym": "溶岩、火山の炎"
+}

@@ -1,0 +1,23 @@
+{
+"no": "B15730",
+"id": "naraenten",
+"name": "那羅延天",
+"yomi": "ならえんてん",
+"kind": "仏",
+"ch": "那",
+"col": "#2a6aa8",
+"short": "ヴィシュヌ神が仏教に入った、怪力の守り神。",
+"keys": ["勝運","健康"],
+"tags": ["ヴィシュヌ","怪力","仁王"],
+"facts": [["分類","仏（天部）"],["もとの神","ヴィシュヌ（ナーラーヤナ）"],["乗りもの","迦楼羅"],["ゆかり","仁王の阿形は「那羅延堅固」とも呼ばれる"]],
+"gtitle": "ご利益",
+"hook": "ものすごい<strong>怪力</strong>で仏法を守る、ヴィシュヌ神の仏教での姿です。",
+"cards": [["力","怪力","強い体","#d23a1c"],["健","健康","強い体","#3f9b3a"],["守","守護","仏法を守る","#3a3a3a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "インドのヴィシュヌ神の別名ナーラーヤナが仏教に入った姿で、たいへんな怪力をもつ守り神とされます。迦楼羅に乗った姿で表され、金剛界曼荼羅の二十天や、千手観音の二十八部衆にも数えられます。寺の門を守る仁王のうち、口を開けた阿形の像は「那羅延堅固」と呼ばれることがあります。",
+"secs": [["那羅延の力","「那羅延力」ということばは、とてつもない力のたとえとして使われました。"],["那羅延堅固と密迹金剛","仁王の阿形を那羅延堅固、吽形を密迹金剛と呼ぶことがあります。"]],
+"rel": [["ゆかりの存在",[["ヴィシュヌ","もとの神","vishnu"],["迦楼羅","乗りもの","karura"],["金剛力士（仁王）","阿形","nio"],["二十八部衆","メンバー","nijuhachibushu"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Naraenten, a powerful blue-skinned guardian deity riding a golden garuda bird, holding a discus, mighty muscles, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "迦楼羅、円盤"
+}

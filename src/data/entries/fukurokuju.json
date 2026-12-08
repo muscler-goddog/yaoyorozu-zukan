@@ -1,0 +1,21 @@
+{
+"no": "G30100",
+"id": "fukurokuju",
+"name": "福禄寿",
+"yomi": "ふくろくじゅ",
+"kind": "神",
+"ch": "禄",
+"col": "#3a8fb0",
+"short": "長い頭とあごひげの仙人。幸福・財産・長寿をまとめて授ける。",
+"keys": ["開運","健康","願いごと"],
+"tags": ["七福神","道教の神","長い頭","鶴"],
+"facts": [["分類","神（道教）・七福神"],["名前の意味","福（幸福）・禄（財産や身分）・寿（長寿）"],["姿","長い頭、長いあごひげ、大きな耳たぶ"],["持ち物","宝珠、巻物をつけた杖"],["お供","鶴"],["七福（天海）","人望"],["正体","南極老人星の化身とも"]],
+"hook": "<strong>幸せ・お金・長生き</strong>の三つを名前にぜんぶ持っている、よくばりセットの神さまです。",
+"cards": [["福","幸福","幸せに恵まれる","#d6489a"],["禄","財運・出世","お金と地位","#c99a00"],["寿","長寿","元気に長生き","#3f9b3a"],["望","招徳人望","人に慕われる","#3a8fb0"]],
+"gnote": "名前にはないものの、いちばん有名なご利益は「招徳人望（人に慕われる人徳）」だとされます。",
+"lead": "中国の道教で理想とされた三つの幸せ「福・禄・寿」を、一人の姿にした神さまです。長い頭の仙人の姿で、鶴を連れて描かれます。寿老人と同じ神だとする説もあります。",
+"secs": [["福禄寿と寿老人の見分け方",{"$myth":[["福禄寿","とても長い頭、鶴、巻物をつけた杖、宝珠。"],["寿老人","白いひげに頭巾、鹿、桃、うちわ、巻物つきの杖。"]]}],["南極老人星","福禄寿も寿老人も、南の空に見える「南極老人星（カノープス）」の化身とされます。日本からは冬に南の地平線近くに低く見えるだけで、見ると長生きできるといわれました。"],["七福神のこと",{"$ref":"SF7"}]],
+"rel": [["七福神",{"$ref":"R7"}],["同じ神とされる",[["寿老人","南極老人星の化身","jurojin"]]]],
+"src": "道教の資料、七福神信仰の資料。",
+"prompt": "Japanese ukiyo-e style painting, serene and auspicious.\nFukurokuju, Taoist god of happiness, wealth and longevity, kindly old sage with an extremely tall elongated forehead, long white beard and large earlobes, holding a staff with a scroll tied to it, a white crane flying beside him.\nBackground: pine trees, soft clouds, pale blue sky.\nSky blue, white and gold palette, no text, no modern elements, no anime style.\n--ar 3:4"
+}

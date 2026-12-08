@@ -1,0 +1,22 @@
+{
+"no": "G05170",
+"id": "hermes",
+"name": "ヘルメス",
+"yomi": "Hermes",
+"kind": "世界の神話",
+"ch": "使",
+"col": "#3f9b8a",
+"short": "翼のサンダルで世界をかける、神々の使者。旅と商売の神。",
+"keys": ["商売繁盛","学業"],
+"tags": ["世界の神話","ギリシャ神話","オリンポス十二神","使者"],
+"facts": [["分類","ギリシャ神話の神（オリンポス十二神）"],["司るもの","伝令、旅、商売、泥棒、言葉"],["持ち物","ケリュケイオン（蛇が巻きついた杖）、翼のサンダル"],["役目","死者の魂を冥界に案内する"],["ローマ神話","メルクリウス（マーキュリー）"]],
+"gtitle": "司るもの",
+"hook": "<strong>翼のサンダル</strong>で世界中をかけまわる、神々の使者。商売と旅の神です。",
+"cards": [["商","商売繁盛","商人の守り神","#c99a00"],["旅","旅の安全","旅人の守り","#3f9b8a"],["話","話す力","言葉と交渉","#2f6fd6"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "ゼウスの息子で、翼のついたサンダルと帽子を身につけ、神々の言葉を伝えてまわる使者の神です。旅人や商人、羊飼い、そして泥棒の守り神でもあります。足の速さから、水星（マーキュリー）の名前の由来になりました。",
+"secs": [["生まれた日に大いたずら","ヘルメスは生まれたその日にゆりかごを抜け出し、アポロンの牛を盗みました。しかし、亀の甲羅で作った竪琴をアポロンに贈って仲直りしたと伝えられます。"],["ブランド名にも","ヘルメスの名前は、フランス語読みの「エルメス」として有名なブランドの名前にもなっています（創業者の名前に由来）。"]],
+"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["水星","マーキュリー","mercury"],["ガブリエル","神のメッセンジャー","gabriel"]]]],
+"src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
+"prompt": "Neoclassical oil painting style inspired by ancient Greek art, Hermes, the swift messenger god with winged sandals and winged cap, holding a caduceus staff entwined with two serpents, flying over clouds, marble temple and golden light, original design, not based on any film, comic or game character, no text. --ar 3:4"
+}

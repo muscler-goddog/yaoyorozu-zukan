@@ -1,0 +1,23 @@
+{
+"no": "G01180",
+"id": "daishogun",
+"name": "大将軍",
+"yomi": "だいしょうぐん",
+"kind": "神",
+"ch": "将",
+"col": "#8a3a3a",
+"short": "3年ごとに方角を移る方位の神。京都の大将軍八神社が有名。",
+"keys": ["厄除け","勝運"],
+"tags": [],
+"facts": [["分類","神（神道・陰陽道）"],["信仰","陰陽道の方位神（金星の精とも）"],["いわれ","3年間同じ方角にとどまり、その方角は「三年ふさがり」"],["主な神社","大将軍八神社（京都）"]],
+"gtitle": "ご利益",
+"hook": "<strong>3年間</strong>同じ方角にとどまる、陰陽道の武の神です。",
+"cards": [["守","厄除け","方位の災いを避ける","#3a3a3a"],["勝","勝運","武の神","#d23a1c"],["固","慎重さ","3年待つ","#8e3fa8"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "陰陽道の方位の神で、金星の精ともいわれます。3年ごとにいる方角を移り、その方角に向かって工事や引っ越しをすることは、3年間ずっと避けるべきとされ「三年ふさがり」と呼ばれました。平安京では、都を守るために四方に大将軍をまつったといわれます。",
+"secs": [["大将軍八神社","京都の大将軍八神社には、平安時代の大将軍神像が80体ほど伝わり、日本でも珍しい神像の宝庫です。"],["星の神","大将軍は金星（太白星）と結びつけられ、星の信仰とも関係があります。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["方位の神",[["歳徳神","恵方の神","toshitoku"],["金神","方位の神","konjin"]]],["星のつながり",[["金星","大将軍の星","venus"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Daishogun, an armored warrior deity of directions standing guard at a corner of an ancient capital under the evening star, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "方角、金星"
+}

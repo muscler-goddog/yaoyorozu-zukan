@@ -1,0 +1,23 @@
+{
+"no": "G00450",
+"id": "nigihayahi",
+"name": "饒速日命（ニギハヤヒ）",
+"yomi": "にぎはやひのみこと",
+"kind": "神",
+"ch": "磐",
+"col": "#4a6a9a",
+"short": "神武天皇より先に、天の岩舟に乗って大和へ降りたといわれる神。",
+"keys": ["開運","勝運"],
+"tags": ["天磐船","物部氏の祖","天降り"],
+"facts": [["分類","神（神道）"],["降りた乗り物","天磐船（あめのいわふね）"],["子孫","物部氏の祖神とされる"],["主な神社","石切劔箭神社、磐船神社（大阪）"]],
+"gtitle": "ご利益",
+"hook": "<strong>空飛ぶ岩の船</strong>に乗って、神武天皇より先に大和へ降りた神さまです。",
+"cards": [["始","新しい門出","天から降りた神","#4a6a9a"],["勝","勝運","物部氏の武の守り","#d23a1c"],["癒","病気平癒","石切さん","#3f9b8a"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "天から天磐船という岩の船に乗って河内・大和の地に降りたと伝えられる神です。神武天皇が東征してきたとき、自分も天の神の子孫であることを示し、神武天皇に従ったといわれます。古代の豪族・物部氏の祖先とされます。",
+"secs": [["石切さん","大阪の石切劔箭神社は「石切さん」と呼ばれ、できものの神さまとして親しまれ、お百度参りをする人が絶えません。"],["磐船神社","大阪の磐船神社には、ニギハヤヒが乗ってきたという巨大な岩「天の磐船」が御神体としてまつられています。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["神武天皇","従った天皇","jimmu"],["ニニギ","同じく天降った神","ninigi"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Nigihayahi, a noble sky deity descending from heaven on a massive floating rock boat over misty mountains, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "天磐船"
+}

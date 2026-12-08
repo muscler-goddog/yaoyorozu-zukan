@@ -1,0 +1,23 @@
+{
+"no": "G00180",
+"id": "takeminakata",
+"name": "建御名方神（タケミナカタ）",
+"yomi": "たけみなかたのかみ",
+"kind": "神",
+"ch": "諏",
+"col": "#5a6a3a",
+"short": "諏訪大社にまつられる、風と水と武勇の神。御柱祭で知られる。",
+"keys": ["勝運","厄除け","商売繁盛"],
+"tags": ["諏訪大社","御柱祭","武勇"],
+"facts": [["分類","神（神道）"],["神話","古事記"],["父","大国主命"],["主な神社","諏訪大社（長野）と全国の諏訪神社"],["祭り","御柱祭（7年目ごと、寅と申の年）"]],
+"gtitle": "ご利益",
+"hook": "タケミカヅチと力くらべをした、<strong>諏訪の勇ましい神さま</strong>。勝負ごとや風・水の守り神です。",
+"cards": [["勝","勝負運","武勇の神","#5a6a3a"],["風","風と水","農業の守り","#2f6fd6"],["守","厄除け","諏訪の総鎮守","#c99a00"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "オオクニヌシの子で、国譲りのときにタケミカヅチと力くらべをして敗れ、信濃の諏訪まで退き、そこで鎮まった神です。諏訪大社の神として、風や水をつかさどる農業の神、武勇の神としてあつく信仰されました。",
+"secs": [["御柱祭","7年目ごと（寅と申の年）に、山から切り出した大木を人の力で運び、社殿の四隅に建てる勇壮な祭りで、坂を一気に滑り下りる「木落し」が有名です。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["タケミカヅチ","力くらべの相手","takemikazuchi"],["オオクニヌシ","父","okuninushi"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Takeminakata, a fierce noble warrior god in ancient armor standing on a frozen lake under a winter sky, massive sacred tree pillars behind him, sacred and dignified, no text, no anime style. --ar 3:4",
+"sym": "御柱、諏訪湖"
+}

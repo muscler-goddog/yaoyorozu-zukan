@@ -1,0 +1,23 @@
+{
+"no": "B00200",
+"id": "mikaeri",
+"name": "見返り阿弥陀",
+"yomi": "みかえりあみだ",
+"kind": "仏",
+"ch": "返",
+"col": "#c8a040",
+"short": "左後ろをふり返った姿の阿弥陀如来。京都・永観堂の本尊。",
+"keys": ["心の安らぎ","未来"],
+"tags": ["永観堂","阿弥陀"],
+"facts": [["分類","仏（如来）"],["正式","木造阿弥陀如来立像（みかえり阿弥陀）"],["場所","禅林寺 永観堂（京都）"],["伝説","「永観、おそし」とふり返った"]],
+"gtitle": "ご利益",
+"hook": "「<strong>永観、おそし</strong>」とふり返った、やさしい阿弥陀さまです。",
+"cards": [["導","導き","待っていてくれる","#2f6fd6"],["安","心の安らぎ","見守るまなざし","#3f9b8a"],["縁","寄りそい","遅れる人を待つ","#d6489a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "京都・永観堂（禅林寺）の本尊で、左後ろをふり返った、めずらしい姿の阿弥陀如来立像です。平安時代、僧の永観が念仏を唱えながら阿弥陀さまのまわりを歩いていると、阿弥陀さまが須弥壇から下りて永観を先導して歩き始めました。おどろいて立ち止まった永観に、阿弥陀さまはふり返って「永観、おそし」と声をかけたといわれます。",
+"secs": [["ふり返る意味","この姿は、遅れる人を待ち、すべての人を見捨てないという、阿弥陀さまのやさしさを表しているといわれます。"],["紅葉の名所","永観堂は「もみじの永観堂」と呼ばれる紅葉の名所としても有名です。"]],
+"rel": [["ゆかりの仏",[["阿弥陀如来","同じ仏","amida"],["五劫思惟阿弥陀","阿弥陀の姿","gokoshiyui"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Mikaeri Amida, a standing golden Buddha gracefully turning to look back over the left shoulder, autumn maple leaves, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "ふり返る姿"
+}

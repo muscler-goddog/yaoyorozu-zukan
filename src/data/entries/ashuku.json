@@ -1,0 +1,23 @@
+{
+"no": "B00050",
+"id": "ashuku",
+"name": "阿閦如来",
+"yomi": "あしゅくにょらい",
+"kind": "仏",
+"ch": "閦",
+"col": "#1f6fb5",
+"short": "東を守る如来。どんなときも怒りに負けない「動じない心」の仏。",
+"keys": ["心の安らぎ","厄除け"],
+"tags": ["如来","金剛界五仏","東の仏","動じない心"],
+"facts": [["分類","仏（如来）"],["別名","阿閦鞞仏"],["梵名","アクショービヤ（動じない者）"],["方角","東"],["智慧","大円鏡智"],["色","青"],["乗り物","象"],["印","触地印"],["住まい","東方妙喜世界"]],
+"hook": "名前そのものが「動じない者」。<strong>どんなことにも心がゆれない</strong>、イライラに負けない強い心を応援してくれる仏さまです。",
+"cards": [["静","怒りを鎮める","心を乱されない","#1f6fb5"],["鏡","大円鏡智","ありのままを映す智慧","#3f9b8a"],["払","迷いを払う","煩悩に負けない","#8e3fa8"]],
+"gnote": "単独で祀られることは少なく、金剛界五仏（五智如来）の一尊として出会えます。",
+"lead": "金剛界曼荼羅の五仏のうち、東を守る如来です。修行時代に、どんなことがあっても怒りの心を起こさないと誓い、その誓いをやりとげて仏になったとされます。",
+"shingon": [["阿閦如来の真言","オン・アキシュビヤ・ウン","「アキシュビヤ」は阿閦如来の名前（アクショービヤ）です"]],
+"shnote": "",
+"secs": [["五智如来と五つの智慧","金剛界曼荼羅の中心には、5つの智慧を表す5人の如来がいます。<div class=\"myth\"><div><h3>大日如来（中央）</h3><p>法界体性智：すべての智慧のおおもと</p></div><div><h3>阿閦如来（東）</h3><p>大円鏡智：鏡のようにありのままを映す</p></div><div><h3>宝生如来（南）</h3><p>平等性智：すべてを分けへだてなく見る</p></div><div><h3>阿弥陀如来（西）</h3><p>妙観察智：一人ひとりの違いを見きわめる</p></div><div><h3>不空成就如来（北）</h3><p>成所作智：なすべきことをやりとげる</p></div></div>"],["鏡のような智慧","阿閦如来の「大円鏡智」は、くもりのない大きな丸い鏡のように、すべてをありのままに映す智慧です。"],["会える場所","京都・東寺の講堂（立体曼荼羅）や五重塔の内部に、五智如来の一尊として祀られています。京都・安祥寺の五智如来像（平安時代）も知られています。"]],
+"rel": [["金剛界五仏",{"$ref":"R5"}],["金剛界曼荼羅のほとけ",{"$ref":"RKONGO"}]],
+"src": "『金剛頂経』、東寺の情報。",
+"prompt": "Japanese esoteric Buddhist mandala painting, gold line work, deep blue, still and powerful.\nAshuku Nyorai (Akshobhya), Buddha of the East, seated in full lotus with the right hand touching the earth, calm unshakable expression, blue radiant halo, small elephants beneath the throne.\nBackground: mandala circle, eastern dawn light, vajra motifs.\nBlue, gold and white palette, symmetrical, no text, no modern elements, no anime style.\n--ar 3:4"
+}

@@ -1,0 +1,23 @@
+{
+"no": "G00560",
+"id": "amenohiwashi",
+"name": "天日鷲命（アメノヒワシ）",
+"yomi": "あめのひわしのみこと",
+"kind": "神",
+"ch": "鷲",
+"col": "#8a6a3a",
+"short": "天岩戸の前で弦楽器を奏でると鷲が止まったという神。酉の市の神。",
+"keys": ["商売繁盛","開運"],
+"tags": ["天岩戸","酉の市","麻・木綿"],
+"facts": [["分類","神（神道）"],["活躍","天岩戸で、弦を鳴らすと鷲がとまったという"],["司るもの","麻や穀（かじ）の栽培、紡織"],["主な神社","鷲神社（東京・浅草）、忌部神社（徳島）など"]],
+"gtitle": "ご利益",
+"hook": "<strong>酉の市</strong>で熊手を買う、あのおとりさまの神さまです。",
+"cards": [["商","商売繁盛","酉の市の熊手","#8a6a3a"],["福","開運","福をかきこむ","#c99a00"],["技","ものづくり","布と麻の神","#3f9b8a"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "天照大御神が天岩戸にこもったとき、弦楽器を奏でると、その先に鷲がとまったことから、縁起のよい鳥として「鷲」の名がついたといわれます。阿波（徳島）の忌部氏の祖神で、麻や穀を植えて布を織る技術を広めた神とされます。",
+"secs": [["酉の市","11月の酉の日に東京・浅草の鷲神社などで開かれる「酉の市」では、福をかきこむ縁起熊手が売られ、商売繁盛を願う人でにぎわいます。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["天岩戸の神々",[["布刀玉命","ともに働いた","futodama"],["天宇受売命","踊った","amenouzume"]]],["鳥のなかま",[["八咫烏","導きの鳥","yatagarasu"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Ame-no-Hiwashi, a cheerful god playing a stringed instrument while a great eagle perches on its tip, festive bamboo rakes and lanterns, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "鷲、熊手"
+}

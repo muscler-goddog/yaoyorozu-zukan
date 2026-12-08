@@ -1,0 +1,23 @@
+{
+"no": "B30010",
+"id": "kongokai",
+"name": "金剛界曼荼羅",
+"yomi": "こんごうかいまんだら",
+"kind": "仏",
+"ch": "剛",
+"col": "#c8a040",
+"short": "大日如来の「智慧」の世界を、九つの区画で表した曼荼羅。",
+"keys": ["学業","開運"],
+"tags": ["曼荼羅","密教","九会"],
+"facts": [["分類","仏（曼荼羅）"],["もとになるお経","『金剛頂経』"],["表すもの","大日如来の智慧（ち）"],["形","九つの正方形の区画（九会）"],["描かれるほとけ","約1461尊"],["対になる曼荼羅","胎蔵界曼荼羅"]],
+"gtitle": "ご利益",
+"hook": "大日如来の<strong>智慧</strong>を表す、九マスの曼荼羅です。",
+"cards": [["智","智慧","さとりの知恵","#c8a040"],["固","かたい心","ダイヤモンドの心","#2f6fd6"],["道","さとりへの道","九つの段階","#8e3fa8"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "「金剛」はダイヤモンドのことで、どんなものにも壊されない大日如来の智慧を表します。画面は九つの区画（九会）に分かれ、中央の成身会には大日如来と四仏、それを囲む多くの菩薩たちが整然とならびます。胎蔵界曼荼羅と一組で「両界曼荼羅」と呼ばれ、真言宗の寺院では本堂の西側にかけられます。",
+"secs": [["九会","中央の成身会から始まり、うずを巻くように九つの会が配置されています。中心から外へ向かう道と、外から中心へ向かう道の両方で読むことができます。"],["空海が持ち帰った","空海は唐の長安で師の恵果から両界曼荼羅を授かり、日本に持ち帰りました。"]],
+"rel": [["曼荼羅",[["胎蔵界曼荼羅","対になる曼荼羅","taizokai"]]],["金剛界曼荼羅のほとけ",{"$ref":"RKONGO"}],["関係するお経",[["金剛頂経","金剛界曼荼羅のもとになった、","kongochokyo"]]]],
+"src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, the nine-square Diamond Realm mandala with Dainichi Nyorai at the center surrounded by countless bodhisattvas in geometric order, gold lines on deep indigo, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "九つの区画、金剛杵"
+}

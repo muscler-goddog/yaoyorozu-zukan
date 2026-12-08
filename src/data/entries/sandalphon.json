@@ -1,0 +1,23 @@
+{
+"no": "A00150",
+"id": "sandalphon",
+"name": "サンダルフォン",
+"yomi": "Sandalphon",
+"kind": "天使",
+"ch": "祈",
+"col": "#3a8f6a",
+"short": "人々の祈りを集めて神に届ける、とても背の高い天使。",
+"keys": ["願いごと","心の安らぎ"],
+"tags": ["大天使","ユダヤ神秘主義","祈りを運ぶ","音楽"],
+"facts": [["分類","天使（大天使）"],["登場","タルムード、ミドラシュ、カバラの文献"],["役割","人々の祈りを集め、神に届ける"],["伝承","預言者エリヤが天に上げられ天使になった姿とも"],["特徴","天から地上まで届くほど背が高いとされる"]],
+"gtitle": "守護・ご加護",
+"hook": "人々の<strong>祈りを集めて花冠にし</strong>、神さまに届けるという、やさしい天使です。",
+"cards": [["祈","祈りを届ける","願いを天へ","#3a8f6a"],["音","音楽","祈りの歌","#2f6fd6"],["地","大地とのつながり","地上に近い天使","#8a6a4a"]],
+"gnote": "スピリチュアルの世界では、音楽や大地にまつわる天使として語られることがあります。",
+"lead": "ユダヤ教の文献に登場する天使で、人々の祈りを集めて神に届けるとされます。とても背が高く、地上から天まで届くほどだとも語られます。預言者エリヤが火の戦車で天に上げられて天使になった姿だという伝承もあります。",
+"secs": [["祈りの花冠","伝承では、サンダルフォンは人々の祈りを集めて花冠を編み、それを神の頭にのせるといわれます。"],["エリヤとエノク","火の戦車で天に上げられた預言者エリヤがサンダルフォンに、天に上げられたエノクがメタトロンになったとされ、二人は兄弟の天使とも呼ばれます。"]],
+"rel": [["大天使",{"$ref":"RANG"}],["兄弟とされる天使",[["メタトロン","エノクが天使になった姿","metatron"]]]],
+"src": "タルムード、ミドラシュ、カバラの文献。",
+"prompt": "Renaissance oil painting with luminous light, Archangel Sandalphon, immensely tall angel whose feet touch the earth and head reaches the heavens, weaving a garland of glowing flowers from rising prayers, green and gold robes, soft music notes of light, emerald, gold and earth palette, no text, no modern elements, no anime style. --ar 3:4",
+"sym": "音楽、祈りの花冠"
+}

@@ -1,0 +1,22 @@
+{
+"no": "G00690",
+"id": "sanbokojin",
+"name": "三宝荒神",
+"yomi": "さんぼうこうじん",
+"kind": "神",
+"ch": "荒",
+"col": "#c84a2a",
+"short": "仏・法・僧の三宝を守る、かまどと火の神。",
+"keys": ["厄除け","商売繁盛"],
+"tags": ["かまど","火の神","神仏習合"],
+"facts": [["分類","神（神道・神仏習合）"],["守るもの","仏・法・僧の三宝"],["姿","三つの顔と六本の腕をもつ忿怒の姿"],["信仰","台所のかまど、火の神"],["主な寺","清荒神清澄寺（兵庫）、立里荒神社（奈良）など"]],
+"gtitle": "ご利益",
+"hook": "台所の火を守る<strong>荒神さま</strong>。不浄をきらう、きびしくもありがたい神です。",
+"cards": [["守","火の用心","かまどの守り","#c84a2a"],["家","家内安全","台所の神","#c99a00"],["浄","清め","不浄をはらう","#3f9b8a"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "仏・法・僧という仏教の三つの宝（三宝）を守る神で、日本で生まれた信仰です。不浄をきらうことから、火を使う清らかな場所である台所のかまどの神としてまつられるようになりました。三つの顔と六本の腕をもつ、怒りの表情で表されます。",
+"secs": [["荒神松","台所の荒神さまには、松の枝（荒神松）をお供えする習わしがあります。"],["清荒神","兵庫の清荒神清澄寺は、かまどの神・荒神さまの総本山として知られ、家のかまど神のお札をいただく人でにぎわいます。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["火とかまどの神",[["竈神","中国のかまどの神","kamadogami"],["火之迦具土神","火の神","kagutsuchi"],["烏枢沙摩明王","トイレの明王","ususama"]]]],
+"src": "各地の寺社の縁起、民間信仰。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Sanbo Kojin, a fierce three-faced six-armed guardian deity standing in flames above a traditional kitchen hearth with pine branches, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

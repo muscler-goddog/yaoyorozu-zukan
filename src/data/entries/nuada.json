@@ -1,0 +1,22 @@
+{
+"no": "G35080",
+"id": "nuada",
+"name": "ヌアザ",
+"yomi": "Nuada ／ アガートラム",
+"kind": "世界の神話",
+"ch": "銀",
+"col": "#a8b0c0",
+"short": "戦いで片腕を失い、銀の義手をつけた神々の王。",
+"keys": ["勝運","健康"],
+"tags": ["世界の神話","ケルト神話","銀の腕","光の剣"],
+"facts": [["分類","ケルト神話の神"],["一族","トゥアハ・デ・ダナーン"],["別名","アガートラム（銀の腕）"],["持ち物","光の剣（クラウ・ソラス）"]],
+"gtitle": "司るもの",
+"hook": "銀の義手で王に返り咲いた<strong>不屈の神々の王</strong>です。",
+"cards": [["再","再起","くじけない心","#a8b0c0"],["勝","勝運","光の剣","#d23a1c"],["技","技術","銀の義手","#c99a00"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "アイルランド神話の神々トゥアハ・デ・ダナーンの王です。戦いで片腕を失ったため、「体に欠けのある者は王になれない」というおきてにより王位を退きました。医術の神が作った銀の義手をつけ、のちにさらに本物の腕を取り戻して、王に返り咲いたといわれます。",
+"secs": [["四つの宝","トゥアハ・デ・ダナーンが持ってきた四つの宝の一つ、敵を必ず倒す光の剣は、ヌアザの剣とされます。"]],
+"rel": [["ケルト神話の神々",{"$ref":"RCELT"}],["ゆかりの存在",[["ルー","王位をゆずった","lugh"],["ダグザ","一族の長老","dagda"],["テュール","同じく片腕を失った神","tyr"]]]],
+"src": "アイルランドの『来寇の書』、ウェールズの『マビノギオン』。",
+"prompt": "Celtic Revival painting with intricate knotwork borders, misty landscape, Nuada, a noble Celtic king with a gleaming silver arm holding a sword of light before a stone circle, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

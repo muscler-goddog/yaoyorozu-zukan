@@ -1,0 +1,22 @@
+{
+"no": "G35070",
+"id": "manannan",
+"name": "マナナン・マク・リル",
+"yomi": "Manannán mac Lir",
+"kind": "世界の神話",
+"ch": "波",
+"col": "#2a6a9a",
+"short": "海の神で、波の馬車で海を駆ける。死後の楽園「常若の国」の主ともいわれる。",
+"keys": ["厄除け","未来"],
+"tags": ["世界の神話","ケルト神話","海の神","常若の国","マン島"],
+"facts": [["分類","ケルト神話の神"],["司るもの","海、霧、異界への道"],["乗りもの","波の上を走る馬（アンヴァル）や戦車"],["持ち物","霧のマント、ひとりでに進む船"],["ゆかりの地","マン島（名前の由来とも）"]],
+"gtitle": "司るもの",
+"hook": "<strong>波の上を走る馬</strong>で海を駆ける海の神。霧のマントで姿を隠します。",
+"cards": [["海","海上安全","海の守り","#2a6a9a"],["霧","守りの霧","姿を隠すマント","#9ab0c8"],["異","異界への導き","常若の国の主","#8e3fa8"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "アイルランドとマン島に伝わる海の神です。波の上を陸のように走る馬や、ひとりでに進む船、姿を隠す霧のマントを持っていました。海のかなたにある不老不死の楽園「ティル・ナ・ノーグ（常若の国）」の主とされることもあります。",
+"secs": [["マン島","イギリスとアイルランドの間にあるマン島の名前は、マナナンに由来するという説があり、島を霧で守る神として親しまれています。"]],
+"rel": [["ケルト神話の神々",{"$ref":"RCELT"}],["海の神々",[["ポセイドン","ギリシャの海の神","poseidon"],["ワタツミ","日本の海の神","watatsumi"]]]],
+"src": "アイルランドの神話（『来寇の書』『マグ・トゥレドの戦い』など）、ウェールズの『マビノギオン』、ガリアの碑文。",
+"prompt": "Celtic mythological painting in the style of Celtic Revival art (late 19th century) with intricate knotwork borders, Manannan mac Lir, a mysterious sea god in a shimmering cloak of mist riding a white horse galloping across ocean waves, a misty island on the horizon, misty green Irish landscape, original design, no text. --ar 3:4"
+}

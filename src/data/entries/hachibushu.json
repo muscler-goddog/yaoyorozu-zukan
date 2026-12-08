@@ -1,0 +1,23 @@
+{
+"no": "B15510",
+"id": "hachibushu",
+"name": "八部衆",
+"yomi": "はちぶしゅう",
+"kind": "仏",
+"ch": "八",
+"col": "#8a6a4a",
+"short": "仏の教えを守る八種類の神々。興福寺の阿修羅像もその一人。",
+"keys": ["厄除け","勝運"],
+"tags": ["興福寺","仏法守護"],
+"facts": [["分類","仏（天部・八部衆）"],["メンバー","天、龍、夜叉、乾闥婆、阿修羅、迦楼羅、緊那羅、摩睺羅伽"],["もとは","インドの神々や精霊"],["有名な像","興福寺（奈良）の八部衆立像（国宝・阿修羅像をふくむ）"]],
+"gtitle": "ご利益",
+"hook": "もとはインドの神々や精霊。<strong>仏の教えを守るチーム</strong>になった八種類の神々です。",
+"cards": [["守","守護","仏法を守る","#8a6a4a"],["和","チームワーク","八種の神々","#3f9b8a"],["力","多様な力","それぞれの得意","#c99a00"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "お釈迦さまの教えを聞いて仏教の守り神になった、八種類の神々や精霊です。天、龍、夜叉、乾闥婆、阿修羅、迦楼羅、緊那羅、摩睺羅伽の八つで、もとはインドで信仰されていた神々や、戦いの神、音楽の神、鳥の王、蛇の神などです。",
+"secs": [["興福寺の八部衆","奈良・興福寺の八部衆立像は、奈良時代につくられた乾漆像で国宝です。少年のような表情の阿修羅像がとくに有名です。"],["摩睺羅伽","摩睺羅伽（まごらが）は大きな蛇の神で、蛇の冠をかぶった姿で表されます。"]],
+"rel": [["八部衆",[["八部衆","グループ","hachibushu"],["阿修羅","戦いの神","ashura"],["迦楼羅","金色の鳥","karura"],["緊那羅","歌の神","kinnara"],["乾闥婆","香りの音楽神","kendatsuba"],["夜叉","鬼神","yasha"],["八大龍王","龍","hachidairyuo"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, eight guardian deities of Buddhism standing in a row, a youthful three-faced warrior, a bird-headed figure, a dragon crowned figure and others, Nara temple, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "八種の神々"
+}

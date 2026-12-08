@@ -1,0 +1,23 @@
+{
+"no": "G05320",
+"id": "nemesis",
+"name": "ネメシス",
+"yomi": "Nemesis",
+"kind": "世界の神話",
+"ch": "罰",
+"col": "#5a4a6a",
+"short": "おごり高ぶる者に罰を与える、天罰の女神。",
+"keys": ["厄除け"],
+"tags": ["世界の神話","ギリシャ神話"],
+"facts": [["分類","ギリシャ神話の神"],["母","ニュクスとされる"],["役割","傲慢（ヒュブリス）への罰"],["持ち物","天秤、剣、むちなど"]],
+"gtitle": "司るもの",
+"hook": "おごり高ぶる者には<strong>必ず報い</strong>を。天罰の女神です。",
+"cards": [["正","正しさ","バランスを守る","#2f6fd6"],["戒","戒め","おごらない心","#3a3a3a"],["守","厄除け","悪いことを返す","#5a4a6a"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "人が幸運におごり、神をも恐れぬふるまいをすると、その報いとして罰を与える女神です。美しい青年ナルキッソスが水に映る自分に恋をして動けなくなったのも、ネメシスの罰だったといわれます。",
+"secs": [["ナルキッソス","ネメシスの罰で水に映る自分に恋をしたナルキッソスは、その場で花になったといわれ、スイセンの英語名ナルシサスや「ナルシスト」の語源になりました。"],["宿敵","英語の「ネメシス」は、宿敵や、逃れられない天罰という意味で使われます。"]],
+"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["家族",[["ニュクス","母","nyx"]]]],
+"src": "ヘシオドス『神統記』、ホメロス、ギリシャ神話の伝承。",
+"prompt": "Classical Greek red-figure and Neoclassical painting style, Nemesis, a stern winged goddess holding scales and a sword, a youth gazing at his reflection in a pool, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"energy": [[],["おごり"]]
+}

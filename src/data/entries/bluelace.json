@@ -1,0 +1,23 @@
+{
+"no": "S00440",
+"id": "bluelace",
+"name": "ブルーレースアゲート",
+"yomi": "Blue Lace Agate ／ 空色縞瑪瑙",
+"kind": "パワーストーン",
+"ch": "縞",
+"col": "#8ab8e0",
+"short": "レースのようなしま模様の水色の石。おだやかな会話の石とされる。",
+"keys": ["心の安らぎ","縁結び"],
+"tags": ["パワーストーン"],
+"facts": [["分類","パワーストーン"],["鉱物・成り立ち","瑪瑙（カルセドニー）"],["硬さ","モース硬度6.5〜7"]],
+"gtitle": "言われている意味",
+"hook": "空色の<strong>レース模様</strong>。おだやかに話せるよう助けてくれる石とされます。",
+"cards": [["話","会話","やさしく伝える","#8ab8e0"],["安","おだやかさ","心をしずめる","#3f9b8a"],["和","調和","人間関係","#d6489a"]],
+"gnote": {"$ref":"SNOTE"},
+"lead": "水色と白のしま模様が、レースのように重なった瑪瑙です。南アフリカやナミビアが主な産地です。やさしい色合いから、パワーストーンの世界では、おだやかなコミュニケーションを助ける石とされます。",
+"secs": [["瑪瑙のなかま","天眼石やカーネリアンと同じ、瑪瑙・カルセドニーのなかまです。"]],
+"rel": [["パワーストーン",{"$ref":"RST"}],["瑪瑙のなかま",[["天眼石","瑪瑙","tengan"],["カーネリアン","玉髄","carnelian"]]]],
+"src": "鉱物学の資料、民間の言い伝え。",
+"prompt": "Elegant gemstone still life photography, soft studio light, dark velvet background, pale sky-blue banded blue lace agate slice with delicate white lace patterns, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "水色のレース模様"
+}

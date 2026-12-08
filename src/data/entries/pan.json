@@ -1,0 +1,23 @@
+{
+"no": "G05210",
+"id": "pan",
+"name": "パン",
+"yomi": "Pan",
+"kind": "世界の神話",
+"ch": "笛",
+"col": "#6a8a3a",
+"short": "山羊の足と角をもつ、野山と羊飼いの神。「パニック」の語源。",
+"keys": ["健康","心の安らぎ"],
+"tags": ["世界の神話","ギリシャ神話","牧神","葦笛","パニック"],
+"facts": [["分類","ギリシャ神話の神"],["司るもの","野山、羊飼い、家畜、音楽"],["姿","上半身は人、下半身と角は山羊"],["父","ヘルメス"],["持ち物","葦笛（パンフルート）"]],
+"gtitle": "司るもの",
+"hook": "野山で<strong>葦笛</strong>を吹く、山羊の足の陽気な神さまです。",
+"cards": [["楽","音楽","パンフルートの神","#6a8a3a"],["自","自然","野山と動物の守り","#3f9b3a"],["驚","おどろかす力","パニックの語源","#e0a020"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "野山と羊飼い、家畜を守る神で、上半身は人間、下半身と角は山羊の姿をしています。妖精シュリンクスに恋をして追いかけたとき、彼女は葦に姿を変えてしまい、パンはその葦で笛を作ったといわれます。これが「パンフルート」です。",
+"secs": [["パニック","パンが急に大声を出して人々や動物をおびえさせたことから、突然の恐怖を「パニック」と呼ぶようになったといわれます。"]],
+"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["ヘルメス","父","hermes"],["山羊座","山羊座の由来とも","capricorn"]]]],
+"src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
+"prompt": "Neoclassical oil painting style inspired by ancient Greek art, Pan, a cheerful goat-legged horned god playing reed pipes in a sunlit Arcadian meadow with goats and nymphs, original design not based on any film or game character, no text. --ar 3:4",
+"energy": [["遊び心"],["恐れ"]]
+}

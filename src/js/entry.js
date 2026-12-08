@@ -157,12 +157,12 @@ const paintTop=()=>{const sh=$("show");const T=TABS.find(t=>t[0]===tab)||TABS[0]
   for(let R=1;R<=4;R++){const per=Math.ceil(N/R);let hp=Math.min(H/(1+(R-1)*.6),(W/per)*1.55/.75);if(hp>H*1.0)hp=H;const sc=hp*(per>1?1:1);if(!best||sc>best.hp)best={R,per,hp}}
   const {R,per,hp}=best;let h=rays,k=0;const rows=[];for(let r=0;r<R;r++)rows.push(il.slice(r*per,(r+1)*per));
   rows.reverse().forEach((row,ri)=>{const back=R-1-ri;row.forEach((e,i)=>{const n=row.length,x=back%2?(i+1)/(n+1)*100:(i+.5)/n*100,b=back*hp*.6;
-   h+=`<a class="ch grp" href="#${e.id}" style="--x:${x.toFixed(2)}%;--b:${b.toFixed(0)}px;--h:${hp.toFixed(0)}px;--z:${10-back}" aria-label="${esc(e.name)}" title="${esc(e.name)}"><img src="${U(e.img.replace(".webp","_l.webp"))}" alt="${esc(e.name)}のイラスト"></a>`})});
+   h+=`<a class="ch grp" href="#${e.id}" style="--x:${x.toFixed(2)}%;--b:${b.toFixed(0)}px;--h:${hp.toFixed(0)}px;--z:${10-back}" aria-label="${esc(e.name)}" title="${esc(e.name)}"><img src="${U(e.img.replace(".webp","_l.webp"))}" alt="${esc(e.name)}のイラスト" loading="lazy" decoding="async"></a>`})});
   sh.classList.add("swap");setTimeout(()=>{sh.innerHTML=h;sh.classList.remove("swap")},sh.innerHTML?180:0);window._il=[];rot();return}
  const P=[[50,0,92,5],[20,6,70,4],[80,6,70,4]];const ch=il.slice(0,3);let h=rays;
  if(ch.length===1)P[0]=[50,0,92,5];
  const ord=ch.length===2?[[34,2,86,5],[70,4,80,4]]:P;
- h+=ch.map((e,i)=>`<a class="ch" href="#${e.id}" style="--x:${ord[i][0]}%;--b:${ord[i][1]}%;--h:${ord[i][2]}%;--z:${ord[i][3]}" aria-label="${esc(e.name)}"><img src="${U(e.img.replace(".webp","_l.webp"))}" alt="${esc(e.name)}のイラスト"></a>`).join("");
+ h+=ch.map((e,i)=>`<a class="ch" href="#${e.id}" style="--x:${ord[i][0]}%;--b:${ord[i][1]}%;--h:${ord[i][2]}%;--z:${ord[i][3]}" aria-label="${esc(e.name)}"><img src="${U(e.img.replace(".webp","_l.webp"))}" alt="${esc(e.name)}のイラスト" loading="lazy" decoding="async"></a>`).join("");
  if(ch.length<3){const B=ch.length===0?[[50,46,150,-4],[22,26,104,-8],[78,24,110,6],[26,72,92,5],[74,74,96,-6]]:ch.length===1?[[14,30,96,-8],[86,30,100,6]]:[[88,22,90,6]];
   h+=others.slice(0,B.length).map((e,i)=>`<a class="stamp big" href="#${e.id}" style="--c:${e.col};--x:${B[i][0]}%;--y:${B[i][1]}%;--s:${B[i][2]}px;--r:${B[i][3]}deg" aria-label="${esc(e.name)}"><span>${e.ch}</span><small>${esc(e.name.replace(/（.*/,""))}</small></a>`).join("")}
  else{const st=others.slice(0,2),SP=[[2,2,-8],[90,0,6]];h+=st.map((e,i)=>`<a class="stamp" href="#${e.id}" style="--c:${e.col};--x:${SP[i][0]}%;--y:${SP[i][1]}%;--r:${SP[i][2]}deg" aria-label="${esc(e.name)}">${e.ch}</a>`).join("")}

@@ -1,0 +1,23 @@
+{
+"no": "B10090",
+"id": "daigensui",
+"name": "大元帥明王",
+"yomi": "たいげんすいみょうおう",
+"kind": "仏",
+"ch": "帥",
+"col": "#4a3a6a",
+"short": "国を守る力が最も強いとされる明王。「帥」を読まない特別な読み方をする。",
+"keys": ["厄除け","勝運"],
+"tags": ["国家鎮護","秋篠寺","秘仏"],
+"facts": [["分類","仏（明王）"],["読み方","たいげんすいみょうおう（「帥」は読まないのが習わし）"],["もとの姿","アータヴァカ（森にすむ鬼神）"],["信仰","国家を守る秘法の本尊"],["有名な像","秋篠寺（奈良）の秘仏（毎年6月6日に公開）"]],
+"gtitle": "ご利益",
+"hook": "国を守る力では<strong>明王の中で最強</strong>ともいわれる、秘密の明王です。",
+"cards": [["守","国の守り","国家鎮護","#4a3a6a"],["勝","勝運","敵を退ける","#d23a1c"],["秘","神秘","めったに見られない","#8e3fa8"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "もとはインドの森にすむ鬼神アータヴァカで、お釈迦さまに教えられて仏教の守り神となりました。国を守る力がとても強いとされ、平安時代からは宮中で、国の平和を祈る「大元帥法」という秘法の本尊としてまつられました。この秘法はとても大切にされ、ふつうの人は像を見ることも許されなかったといわれます。",
+"secs": [["秋篠寺","奈良の秋篠寺の大元帥明王像は、ふだんは公開されない秘仏で、毎年6月6日だけ公開されます。全身に蛇を巻きつけた、迫力ある姿です。"]],
+"rel": [["明王のなかま",[["不動明王","明王の代表","fudo"],["孔雀明王","明王","kujaku"],["愛染明王","明王","aizen"]]],["ゆかりの存在",[["夜叉","もとは鬼神","yasha"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Daigensui Myoo, a fierce multi-armed wisdom king with serpents coiled around his body and flaming halo, guarding a capital, dark violet, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "蛇、多くの腕"
+}

@@ -1,0 +1,23 @@
+{
+"no": "G01100",
+"id": "iwamado",
+"name": "櫛石窓神・豊石窓神",
+"yomi": "くしいわまどのかみ・とよいわまどのかみ",
+"kind": "神",
+"ch": "門",
+"col": "#6a6a5a",
+"short": "天孫降臨にお供した、門を守る二柱の神。",
+"keys": ["厄除け","商売繁盛"],
+"tags": [],
+"facts": [["分類","神（神道）"],["別名","天石門別神（あめのいわとわけのかみ）"],["役割","御門（入り口）の守り神"],["活躍","天孫降臨でニニギに従った"]],
+"gtitle": "ご利益",
+"hook": "家や宮殿の<strong>門を守る</strong>、二柱の門番の神です。",
+"cards": [["守","厄除け","入り口を守る","#3a3a3a"],["家","家内安全","家の門","#c99a00"],["商","商売繁盛","店の入り口","#c99a00"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "ニニギが地上へ降りるとき、三種の神器とともにお供した神で、古事記では「天石門別神」とも呼ばれます。宮殿の門を守る神とされ、悪いものが入ってこないよう見張る二柱の門番の神として、櫛石窓神と豊石窓神と呼ばれます。",
+"secs": [["門の神","宮中の祭りでは、宮殿の四方の門でこの神々をまつり、外からの災いを防いだといわれます。"],["随神","神社の門に置かれる、弓矢を持った「随神（ずいしん）」の像は、この神々とされることもあります。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["邇邇芸命","お供した","ninigi"],["道祖神","境を守る神","dosojin"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, two dignified guardian deities standing at either side of an ancient palace gate holding bows, morning light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "門"
+}

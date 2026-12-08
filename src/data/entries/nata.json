@@ -1,0 +1,22 @@
+{
+"no": "G30240",
+"id": "nata",
+"name": "哪吒",
+"yomi": "なた ／ Nezha",
+"kind": "世界の神話",
+"ch": "輪",
+"col": "#e04a3a",
+"short": "風火輪に乗り、乾坤圏をあやつる少年の神。",
+"keys": ["勝運","厄除け"],
+"tags": ["世界の神話","中国神話","封神演義","風火輪"],
+"facts": [["分類","中国の神・仙人"],["登場","『封神演義』『西遊記』"],["持ち物","風火輪（火を吹く車輪）、乾坤圏（金の輪）、混天綾（赤い布）、火尖槍"],["特徴","蓮の花と葉で体を作り直してよみがえった"]],
+"gtitle": "司るもの",
+"hook": "火を吹く車輪で空を飛ぶ、<strong>やんちゃな少年神</strong>です。",
+"cards": [["勝","勝運","戦う少年神","#e04a3a"],["再","再生","蓮の体で復活","#3f9b8a"],["守","子どもの守り","子どもの神","#d6489a"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "中国の神話や小説に登場する少年の神です。『封神演義』では、竜王の息子を倒したことで騒ぎを起こし、責任をとって自ら命を絶ちますが、師匠の太乙真人によって蓮の花と葉で体を作り直してよみがえり、戦いで大活躍しました。足に火を吹く車輪「風火輪」をつけて空を飛びます。",
+"secs": [["台湾の人気者","台湾などでは「三太子」と呼ばれ、お祭りでは大きな人形が踊るなど、子どもの守り神として親しまれています。"]],
+"rel": [["中国の神々",{"$ref":"RCHN"}],["ゆかりの存在",[["四海竜王","竜王の息子と戦った","shikairyuo"],["孫悟空","天界で戦った","songoku"]]]],
+"src": "『封神演義』『西遊記』など中国の古典、民間信仰。",
+"prompt": "Traditional Chinese gongbi painting with fine lines and mineral colors, Nezha, a fierce young boy god riding flaming wind-fire wheels with a red silk sash and golden ring, lotus petals swirling, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

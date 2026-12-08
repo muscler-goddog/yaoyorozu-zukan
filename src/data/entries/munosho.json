@@ -1,0 +1,23 @@
+{
+"no": "B10130",
+"id": "munosho",
+"name": "無能勝明王",
+"yomi": "むのうしょうみょうおう",
+"kind": "仏",
+"ch": "勝",
+"col": "#3a6a5a",
+"short": "だれにも負けない力をもつ明王。お釈迦さまのさとりをじゃました悪魔をしりぞけた。",
+"keys": ["勝運","厄除け"],
+"tags": ["釈迦院","八大明王"],
+"facts": [["分類","仏（明王）"],["名前の意味","だれも勝つことのできない者"],["位置","胎蔵界曼荼羅の釈迦院"],["関係","釈迦如来の怒りの姿とされる"]],
+"gtitle": "ご利益",
+"hook": "名前は<strong>「だれにも負けない」</strong>。悪魔をしりぞけた明王です。",
+"cards": [["勝","勝運","負けない力","#d23a1c"],["守","厄除け","悪魔をしりぞける","#3a3a3a"],["志","志","さとりを守る","#c99a00"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "お釈迦さまがさとりを開こうとしていたとき、悪魔（魔王マーラ）がさまざまにじゃまをしました。そのとき、悪魔をしりぞけた力を明王の姿で表したのが無能勝明王だといわれます。胎蔵界曼荼羅の釈迦院に描かれ、八大明王の一人にも数えられます。",
+"secs": [["マーラとの戦い","お釈迦さまがさとりを開く直前の悪魔との対決は「降魔成道」と呼ばれ、多くの仏教美術に描かれてきました。"],["無能勝","「無能勝」は「無能」ではなく、「よく勝つ者なし（だれも勝てない）」という意味です。"]],
+"rel": [["ゆかりの存在",[["釈迦如来","化身のもと","shaka"],["魔羅（マーラ）","しりぞけた悪魔","mara"],["八大明王","メンバー","hachidaimyoo"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Munosho Myoo, a fierce four-faced wisdom king trampling shadowy demons beneath the bodhi tree, protective flames, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "悪魔をしりぞける力"
+}

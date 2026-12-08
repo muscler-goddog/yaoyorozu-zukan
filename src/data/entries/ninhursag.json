@@ -1,0 +1,23 @@
+{
+"no": "G25130",
+"id": "ninhursag",
+"name": "ニンフルサグ",
+"yomi": "Ninhursag",
+"kind": "世界の神話",
+"ch": "母",
+"col": "#7a8a4a",
+"short": "山と大地と出産の母神。",
+"keys": ["健康","縁結び"],
+"tags": ["世界の神話","メソポタミア神話"],
+"facts": [["分類","メソポタミア神話の神"],["名前の意味","聖なる山の女主人"],["司るもの","大地、出産、母性"]],
+"gtitle": "司るもの",
+"hook": "<strong>聖なる山</strong>の女主人。生きもののお産を守る母なる女神です。",
+"cards": [["産","安産","お産の守り","#e88aa8"],["癒","癒やし","病をいやす","#3f9b3a"],["母","母性","すべての母","#d6489a"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "「聖なる山の女主人」という名をもつ大地の母神で、生きものの誕生と出産を見守ります。神話では、エンキが禁じられた植物を食べて病気になったとき、ニンフルサグが八柱の神を生んで、その病をいやしたと語られます。",
+"secs": [["楽園ディルムン","エンキとニンフルサグの神話の舞台は、病も老いもない楽園ディルムンで、現在のバーレーン付近とも考えられています。"],["母なる女神","メソポタミアの王たちは、ニンフルサグの乳で育てられたと称することがありました。"]],
+"rel": [["メソポタミア神話の神々",{"$ref":"RMESO"}],["ゆかりの神",[["エンキ","いやした相手","enki"],["ガイア","ギリシャの大地の母","gaia"]]]],
+"src": "シュメール・アッカドの粘土板文書、『ギルガメシュ叙事詩』『イナンナの冥界下り』。",
+"prompt": "Ancient Mesopotamian relief carving style with lapis and gold, Ninhursag, a motherly earth goddess with a horned crown seated on sacred mountains surrounded by animals and flowers, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "角の冠、山"
+}

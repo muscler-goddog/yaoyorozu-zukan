@@ -1,0 +1,22 @@
+{
+"no": "M00170",
+"id": "yatagarasu",
+"name": "八咫烏",
+"yomi": "やたがらす",
+"kind": "神獣・霊獣",
+"ch": "烏",
+"col": "#2a2a3a",
+"short": "神武天皇を導いた三本足の霊鳥。サッカー日本代表のシンボルでもある。",
+"keys": ["開運","勝運"],
+"tags": ["神獣・霊獣","東洋","導きの神","熊野"],
+"facts": [["分類","霊鳥（神の使い）"],["姿","三本足のカラス"],["神話","神武東征で熊野から大和へ道案内をした"],["ゆかり","熊野三山、日本サッカー協会のシンボル"]],
+"gtitle": "ご利益",
+"hook": "迷ったときに<strong>正しい道へ導いてくれる</strong>、三本足の神の使いです。",
+"cards": [["導","導き","道案内の鳥","#2a2a3a"],["勝","勝利","サッカー日本代表のエンブレム","#2f6fd6"],["守","守護","熊野の神の使い","#d23a1c"]],
+"gnote": {"$ref":"BNOTE"},
+"lead": "神武天皇が熊野の山中で道に迷ったとき、天から遣わされて大和まで道案内をした霊鳥です。三本の足をもつ姿で描かれ、熊野三山では神の使いとして大切にされています。日本サッカー協会のシンボルマークにも使われています。",
+"secs": [["三本足の意味","三本足が何を表すかははっきりしていませんが、熊野本宮大社では「天・地・人」を表すなどと説明されています。中国の太陽にすむ三本足のカラス（金烏）との関係を指摘する説もあります。"]],
+"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["神武天皇","導いた","jimmu"],["3","三本足","n3"]]]],
+"src": "『古事記』『日本書紀』、熊野三山の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Yatagarasu, a sacred three-legged black crow with golden sun disk behind it flying over misty Kumano mountain forests at dawn, sacred and dignified, no text, no anime style. --ar 3:4"
+}

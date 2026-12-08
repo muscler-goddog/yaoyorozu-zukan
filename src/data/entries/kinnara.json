@@ -1,0 +1,22 @@
+{
+"no": "B15570",
+"id": "kinnara",
+"name": "緊那羅",
+"yomi": "きんなら",
+"kind": "仏",
+"ch": "歌",
+"col": "#8a6ac8",
+"short": "美しい声で歌い、楽器を奏でる、半分人で半分鳥（馬）の音楽の神。八部衆の一人。",
+"keys": ["縁結び","学業"],
+"tags": ["八部衆","音楽","歌"],
+"facts": [["分類","仏（天部・八部衆）"],["もとの姿","キンナラ（インドの天の楽人）"],["姿","人の体に鳥の下半身、または馬の頭など、伝承によりさまざま"],["特徴","美しい歌声"]],
+"gtitle": "ご利益",
+"hook": "うっとりするような<strong>歌声</strong>をもつ、天の音楽家です。",
+"cards": [["楽","音楽・歌","天の歌い手","#8a6ac8"],["美","美しさ","うっとりする声","#d6489a"],["和","調和","歌で心をつなぐ","#3f9b8a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "インドで天の音楽家とされたキンナラが仏教に入ったもので、八部衆の一人です。とても美しい声で歌い、楽器を奏でて仏をたたえるといわれます。姿は、上半身が人で下半身が鳥、あるいは頭が馬など、伝承によってさまざまです。興福寺の像では、額に一本の角と三つ目の目をもつ姿で表されています。",
+"secs": [["乾闥婆と緊那羅","乾闥婆とともに、帝釈天に仕える天の音楽家とされます。"]],
+"rel": [["八部衆",[["八部衆","グループ","hachibushu"],["阿修羅","戦いの神","ashura"],["迦楼羅","金色の鳥","karura"],["緊那羅","歌の神","kinnara"],["乾闥婆","香りの音楽神","kendatsuba"],["夜叉","鬼神","yasha"],["八大龍王","龍","hachidairyuo"]]],["音楽のなかま",[["弁財天","音楽の女神","benzaiten"],["八供養菩薩","歌と舞","hachikuyo"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Kinnara, a celestial musician with a human upper body and bird-like lower body singing and playing a stringed instrument among clouds, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

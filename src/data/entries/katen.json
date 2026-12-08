@@ -1,0 +1,23 @@
+{
+"no": "B15430",
+"id": "katen",
+"name": "火天",
+"yomi": "かてん",
+"kind": "仏",
+"ch": "火",
+"col": "#e04a1a",
+"short": "十二天の一つ、南東を守る火の神。護摩の炎の神でもある。",
+"keys": ["厄除け"],
+"tags": ["十二天","胎蔵界","外金剛部院"],
+"facts": [["分類","仏（天部）"],["もとの神","アグニ（インドの火の神）"],["方角","南東（十二天）"],["乗りもの","青い羊"],["曼荼羅","胎蔵界曼荼羅の外金剛部院"]],
+"gtitle": "ご利益",
+"hook": "護摩の<strong>炎</strong>そのものの神さま。南東を守ります。",
+"cards": [["浄","浄化","炎で清める","#e04a1a"],["守","厄除け","南東の守り","#c99a00"],["願","願いを届ける","護摩の火","#d23a1c"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "インドの火の神アグニが仏教に入ったもので、十二天の一つとして南東の方角を守ります。インドでは、火に供え物を投げ入れると、火の神アグニが天の神々に届けてくれると考えられていました。密教の護摩も、この考えをもとにしています。",
+"secs": [["護摩と火天","護摩をたくときには、はじめに火天をまつって炎に供養をささげます。"]],
+"rel": [["十二天",{"$ref":"R12TEN"}],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["火の神",[["カグツチ","日本の火の神","kagutsuchi"],["不動明王","護摩の本尊","fudo"]]]],
+"src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, Katen, an ascetic-looking fire deity with flames as a halo holding a flask, riding a blue ram amid sacred goma fire, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "炎、青い羊"
+}

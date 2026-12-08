@@ -1,0 +1,23 @@
+{
+"no": "B00070",
+"id": "fukujoju",
+"name": "不空成就如来",
+"yomi": "ふくうじょうじゅにょらい",
+"kind": "仏",
+"ch": "成",
+"col": "#2f8a5e",
+"short": "北を守る如来。やるべきことを、むだなくやりとげる智慧の仏。",
+"keys": ["願いごと","勝運"],
+"tags": ["如来","金剛界五仏","北の仏","やりとげる力"],
+"facts": [["分類","仏（如来）"],["梵名","アモーガシッディ（むだなく成しとげる者）"],["方角","北"],["智慧","成所作智"],["色","緑"],["印","施無畏印"],["シンボル","羯磨杵（十字の金剛杵）"]],
+"hook": "「不空」＝むだにならない、「成就」＝やりとげる。<strong>決めたことを最後までやりとげる</strong>力をくれる仏さまです。",
+"cards": [["成","目標達成","やるべきことをやりとげる","#2f8a5e"],["畏","恐れを除く","不安をとりのぞく","#2f6fd6"],["行","行動力","むだなく動く力","#e86a10"]],
+"gnote": "単独の像はとても珍しく、金剛界五仏のセットで祀られます。",
+"lead": "金剛界五仏のうち、北を守る如来です。なすべきことを確実にやりとげる「成所作智（じょうしょさち）」を表し、手のひらを前に向けて恐れを取り除く「施無畏印」を結びます。",
+"shingon": [["不空成就如来の真言","オン・アボキャシッデイ・アク","「アボキャシッデイ」は不空成就如来の名前（アモーガシッディ）です"]],
+"shnote": "",
+"secs": [["五智如来と五つの智慧",{"$ref":"GOCHI"}],["施無畏印","右手を上げて手のひらを前に向けるしぐさで、「恐れなくてよい」という意味です。"],["会える場所","京都・東寺の講堂や五重塔など、五智如来をそろえて祀るお寺で出会えます。"]],
+"rel": [["金剛界五仏",{"$ref":"R5"}],["金剛界曼荼羅のほとけ",{"$ref":"RKONGO"}]],
+"src": "『金剛頂経』、東寺の情報。",
+"prompt": "Japanese esoteric Buddhist mandala painting, gold line work, emerald green, focused and calm.\nFukujoju Nyorai (Amoghasiddhi), Buddha of the North, seated in full lotus with the right hand raised palm-forward in the fearless mudra, a crossed double vajra glowing above, green radiant halo.\nBackground: mandala circle, northern night sky turning to dawn.\nEmerald, gold and white palette, symmetrical, no text, no modern elements, no anime style.\n--ar 3:4"
+}

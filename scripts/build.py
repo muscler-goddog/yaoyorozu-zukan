@@ -1,53 +1,42 @@
-"""八百万図鑑 build: src/ を組み立て（assemble.py）、img/ の画像を埋め込み dist/index.html を出力する。"""
+"""八百万図鑑 build：src/ と img/ から公開用ファイル一式を dist/ に書き出す（scripts/site.py）。
+
+  python scripts/build.py              dist/ に書き出す（dist/ の中身は作り直す）
+  python scripts/build.py --out DIR    書き出し先を変える
+
+公開（Artifact への反映）は別工程。dist/ の中身をそのまま同じ相対パスで公開する。
+"""
 import argparse
-import base64
-import io
-import json
+import shutil
 import sys
 from pathlib import Path
 
-from PIL import Image
+from site_build import build_site
 
-from assemble import assemble
-
-ROOT = Path(__file__).resolve().parent.parent  # リポジトリのルート
-IMG_DIR = ROOT / 'img'
-DEFAULT_OUT = ROOT / 'dist' / 'index.html'
-MARKER = 'const U=p=>'
+ROOT = Path(__file__).resolve().parent.parent
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--out', type=Path, default=DEFAULT_OUT, help='出力先（既定: dist/index.html）')
-    args = ap.parse_args()
-
-    s = assemble()  # src/amaterasu.html と分割ファイルから1ファイルに組み立てる（改行はそのまま）
-
-    n = s.count(MARKER)
-    if n != 1:
-        sys.exit(f'ERROR: 埋め込み位置 "{MARKER}" が {n} 件（1件である必要があります）')
-    if 'const IMGS=' in s:
-        sys.exit('ERROR: 入力HTMLに既に const IMGS= があります')
-
-    files = sorted(IMG_DIR.glob('*_l.webp'), key=lambda p: p.name)
-    if not files:
-        sys.exit(f'ERROR: 画像がありません: {IMG_DIR}')
-
-    m = {}
-    for f in files:  # サイズ・品質・処理は従来と同一
-        with Image.open(f) as im:
-            im.thumbnail((480, 640), Image.LANCZOS)
-            b = io.BytesIO()
-            im.save(b, 'WEBP', quality=80)
-        m['img/' + f.name] = 'data:image/webp;base64,' + base64.b64encode(b.getvalue()).decode()
-
-    s = s.replace(MARKER, 'const IMGS=' + json.dumps(m) + ';\n' + MARKER, 1)
-
-    out = args.out.resolve()
-    out.parent.mkdir(parents=True, exist_ok=True)
-    with open(out, 'w', encoding='utf-8', newline='\n') as fp:
-        fp.write(s)
-    print(len(m), out.stat().st_size // 1024, 'KB', '->', out)
+    ap.add_argument('--out', type=Path, default=ROOT / 'dist', help='書き出し先（既定: dist/）')
+    a = ap.parse_args()
+    files = build_site()
+    out = a.out.resolve()
+    if out.exists():
+        if out == ROOT or ROOT not in out.parents and not (out / 'index.html').exists():
+            sys.exit(f'ERROR: {out} は書き出し先にできません（空のフォルダか以前の書き出し先を指定してください）')
+        shutil.rmtree(out)
+    for p, b in files.items():
+        f = out / p
+        f.parent.mkdir(parents=True, exist_ok=True)
+        f.write_bytes(b)
+    total = sum(len(b) for b in files.values())
+    print(f'{len(files)} ファイル・合計 {total // 1024:,} KB -> {out}')
+    for p in ('index.html', 'style.css', 'app.js', 'data/index.json', 'data/shared.json'):
+        print(f'  {p:18s} {len(files[p]) // 1024:,} KB')
+    d = [len(b) for p, b in files.items() if p.startswith('data/d/')]
+    i = [len(b) for p, b in files.items() if p.startswith('img/')]
+    print(f'  data/d/*.json      {len(d)} ファイル・最大 {max(d) // 1024:,} KB')
+    print(f'  img/               {len(i)} ファイル・合計 {sum(i) // 1024:,} KB')
 
 
 if __name__ == '__main__':

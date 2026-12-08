@@ -8,12 +8,16 @@
 ```
 yaoyorozu-zukan/
 ├── README.md            このファイル
-├── rules.md             共通ルール（正本・Ver.1.5）
-├── data.json            マスターデータ（図鑑データ1,626件）
-├── src/                 サイトのソース（正本・分割済み。下記「ソースの構成」）
+├── rules.md             共通ルール（正本・Ver.1.7）
+├── data.json            マスターデータの書き出し（図鑑データ1,746件。サイトは読まない）
+├── src/                 サイトのソース（正本。下記「ソースの構成」）
 │   ├── amaterasu.html   入口（HTMLの骨組み。各ファイルを /*@include*/ で読み込む）
-│   ├── css/  js/  data/
-├── dist/index.html      公開版HTML（画像埋め込み済み）
+│   ├── css/  js/
+│   └── data/
+│       ├── entries/     図鑑データ（1件1ファイル：<id>.json）
+│       ├── shared.json  共有の一覧・注記・辞書
+│       └── details.js   詳細情報の項目定義
+├── dist/                公開版（scripts/build.py が書き出す。Git 管理外）
 ├── img/                 リアル画像（<id>_real_l.webp、67点）、タロット画像（tarot-*_l.webp、3点）
 │   └── embedded/        デザイン用画像（背景・質感など9点。ビルド時にHTMLへ埋め込む）
 ├── scripts/             生成・追加・検証・ビルド用スクリプト
@@ -32,30 +36,32 @@ yaoyorozu-zukan/
 
 | 対象 | ファイル |
 |---|---|
-| ルール | `rules.md`（Ver.1.5） |
+| ルール | `rules.md`（Ver.1.7） |
 | データ | `data.json`（図鑑データ） |
 | 占い専用データ | `src/amaterasu.html` 内の `FORTUNE_SOURCES`（タロット78件。図鑑番号なし） |
 | サイトのソース | `src/`（入口 `src/amaterasu.html`） |
-| 公開版 | `dist/index.html` |
+| 図鑑データ（サイトが読むもの） | `src/data/entries/<id>.json`・`src/data/shared.json` |
+| 公開版 | `dist/`（ビルドで作る。Git 管理外） |
 
 ルールの詳細（id・図鑑番号を変更しない、データ追加の手順、画像の仕様など）は `rules.md` を参照してください。
 
-## 登録件数（2026-12-08時点・菩薩21件・如来19件・六方段の諸仏35件追加後）
+## 登録件数（2026-12-08時点・菩薩21件・如来19件・六方段の諸仏35件・調査台帳の未登録候補120件追加後）
 
-WEB上の登録件数は **1,704件**（図鑑データ1,626件＋占い専用データ〈タロットカード78件：大アルカナ22・小アルカナ56〉）。
+WEB上の登録件数は **1,824件**（図鑑データ1,746件＋占い専用データ〈タロットカード78件：大アルカナ22・小アルカナ56〉）。
 件数は固定値ではなく、登録データから自動集計しています（TOP・分類ボタン・一覧・検索結果・登録データ一覧で共通）。
 詳細は `docs/八百万図鑑_引き継ぎ資料.md` の「2026-12-08 タロット統合・件数の共通集計」を参照してください。
 
-## ソースの構成（2026-12-08 分割）
+## ソースの構成（2026-12-08 データ・公開版も分離）
 
-以前の1ファイル（約4.2MB）を分割した。ビルド（`scripts/build.py`）とローカルプレビュー（`preview.bat`）が
-`scripts/assemble.py` で1ファイルに組み立てるため、公開版（`dist/index.html`）の中身は分割前と同じ。
+HTML・CSS・JavaScript・データ（JSON）・画像を別々のファイルで管理する。公開版も1ファイルにまとめず、
+`scripts/build.py` が `dist/` に複数ファイルとして書き出す。公開ページの容量（1ファイル16MiB）に縛られず登録を増やせる。
 
 | ファイル | 内容 | 主な担当 |
 |---|---|---|
 | `src/amaterasu.html` | 入口。HTMLの骨組みと読み込み順 | — |
 | `src/css/style.css` | 見た目（CSS全体） | ChatGPT・Claude Code |
-| `src/js/core.js` | 共通処理、ランキング等の小さな一覧 | ChatGPT・Claude Code |
+| `src/js/core.js` | 共通処理 | ChatGPT・Claude Code |
+| `src/js/data.js` | 図鑑データの読み込み（一覧用・詳細用）、光・影のエネルギー、図鑑番号順の並べ替え | Claude Code |
 | `src/js/vocab.js` | テーマ・属性 | Claude Code |
 | `src/js/fortune.js` | 占い専用データの登録表 `FORTUNE_SOURCES`、大分類 `GROUPS` | Claude Code |
 | `src/js/scenes.js` | 詳細ページの背景（SVG） | ChatGPT・Claude Code |
@@ -63,16 +69,40 @@ WEB上の登録件数は **1,704件**（図鑑データ1,626件＋占い専用�
 | `src/js/mandala.js` | 曼荼羅の地図 | ChatGPT・Claude Code |
 | `src/js/entry.js` | 詳細ページ・プロフィール・登録データ一覧 | ChatGPT・Claude Code |
 | `src/js/tarot.js` | タロット（データ・表示・3枚引き） | ChatGPT・Claude Code |
-| `src/js/router.js` | 画面の切り替え | ChatGPT・Claude Code |
+| `src/js/router.js` | 画面の切り替え（詳細データの読み込み待ちを含む） | ChatGPT・Claude Code |
 | `src/js/search.js` | 検索画面・テーマ切替・起動処理 | ChatGPT・Claude Code |
-| `src/data/entries.js` | 図鑑データ E（1,626件、約3MB） | Claude Code のみ |
-| `src/data/entries-extra.js` | 図鑑データの補足（関連・象徴・プロフィール等） | Claude Code のみ |
-| `src/data/numbers.js` | 図鑑番号（変更しない） | Claude Code のみ |
+| `src/data/entries/<id>.json` | 図鑑データ（1件1ファイル、1,746件）。`no` は図鑑番号（変更しない） | Claude Code のみ |
+| `src/data/shared.json` | 複数の項目で共有する一覧（`RJP` など）・注記（`MNOTE` など）・エネルギーの辞書 | Claude Code のみ |
 | `src/data/details.js` | 詳細情報（アコーディオン）の項目定義と振り分け辞書・個別追記用 `DETAILS` | Claude Code のみ |
+| `img/<id>_real_l.webp` など | 図鑑の画像（ビルドで 480×640 に縮小して公開） | Claude Code |
 | `img/embedded/*` | デザイン用画像。ソースでは `@embed(img/embedded/…)` と書く | ChatGPT・Claude Code |
 
 - 読み込み順は `src/amaterasu.html` の `/*@include …*/` の並び順。JavaScriptは1つのブロックとしてつながるため、ファイルの順番を入れ替えない。
 - ソースに画像を Base64 で直接書かない。画像は `img/embedded/` に置き、`@embed(…)` で参照する。
+- 図鑑データの値のうち `{"$ref":"RJP"}` は `shared.json` の同名の値、`{"$myth":[[見出し,本文],…]}` は神話の囲み（`myth()`）を表す。
+
+### 図鑑データ1件のファイル（`src/data/entries/<id>.json`）
+
+- ファイル名は id と同じにする。`no`（図鑑番号）・`id`・`name`・`yomi`・`kind` などの項目は従来の entries.js と同じ。
+- `energy`（光・影の個別指定）、`sym`（象徴）、`prof`（プロフィールの上書き）は、以前 entries-extra.js にあった辞書を項目ごとに移したもの。
+- 旧形式（entries.js・entries-extra.js・numbers.js・core.js の定数）からの変換は `node scripts/convert_entries.mjs` で行った。旧形式が残るブランチを取り込むときにも同じスクリプトで作り直せる（`--check` で変換結果が旧形式と一致するかだけ確かめる）。
+
+### ビルドと公開版（`dist/`）
+
+`python scripts/build.py` で `dist/` に次のファイルを書き出す（`scripts/site_build.py`）。
+
+| ファイル | 内容 | 読み込むとき |
+|---|---|---|
+| `index.html` | HTMLの骨組み | 最初 |
+| `style.css`・`app.js` | CSS・JavaScript（`src/` をつないだもの） | 最初 |
+| `data/index.json` | 一覧・検索・占いに使う項目 | 最初 |
+| `data/shared.json` | 共有の一覧・注記 | 最初 |
+| `data/d/<区分>.json` | 詳細ページ用の項目（図鑑番号200ごとに1ファイル） | 詳細ページを開いたとき |
+| `img/…` | 図鑑の画像・デザイン用画像 | 表示するとき |
+
+- ファイル名に付く `?v=…` は内容から作る版番号。変更したファイルだけ新しく読み込まれる。
+- 公開は `dist/` の全ファイルを同じ相対パスで Artifact に送る（rules.md 第5章）。データ登録（`src/data/` の更新と GitHub への push）と公開は別工程。
+- ローカルプレビュー（`preview.bat`）も同じ組み立て方で表示する。データ分離前のコミット（main・chatgpt が古い場合）は従来の1ファイル方式で表示する。
 
 ## ブランチ
 

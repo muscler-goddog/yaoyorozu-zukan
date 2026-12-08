@@ -1,0 +1,22 @@
+{
+"no": "G05120",
+"id": "apollo",
+"name": "アポロン",
+"yomi": "Apollo",
+"kind": "世界の神話",
+"ch": "琴",
+"col": "#e0a020",
+"short": "光と音楽、予言と医術の神。竪琴を奏でる美しい神。",
+"keys": ["学業","健康","未来"],
+"tags": ["世界の神話","ギリシャ神話","オリンポス十二神","太陽"],
+"facts": [["分類","ギリシャ神話の神（オリンポス十二神）"],["司るもの","光、音楽、詩、予言、医術、弓"],["双子","アルテミス"],["シンボル","竪琴（リラ）、月桂樹、弓"],["神託所","デルフォイ"]],
+"gtitle": "司るもの",
+"hook": "竪琴をかなでる<strong>光の神</strong>。音楽も予言も医術もこなす、オールマイティーな神です。",
+"cards": [["芸","芸術・音楽","竪琴の名手","#e0a020"],["予","予言","デルフォイの神託","#8e3fa8"],["癒","医術・健康","医術の神の父","#3f9b8a"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "ゼウスの息子で、アルテミスの双子の兄弟です。光、音楽、詩、予言、医術など多くのことを司り、のちには太陽神ヘリオスと重ねられて太陽の神ともされました。デルフォイの神殿で人々に神託（神のお告げ）を授けました。",
+"secs": [["月桂冠","アポロンに追いかけられた妖精ダフネは月桂樹に姿を変えました。アポロンはその枝で冠を作り、それが勝利者にささげる「月桂冠」の始まりとされます。"],["アポロ計画","人類を初めて月に送ったアメリカの「アポロ計画」は、この神の名前からとられています。"]],
+"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["アルテミス","双子のきょうだい","artemis"],["太陽","太陽神とされる","sun"],["天照大御神","日本の太陽神","amaterasu"],["リラ","竪琴の星座","lyra"]]]],
+"src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
+"prompt": "Neoclassical oil painting style inspired by ancient Greek art, Apollo, the radiant god of light and music playing a golden lyre, a laurel wreath on his head, sun rays behind him, marble temple and golden light, original design, not based on any film, comic or game character, no text. --ar 3:4"
+}

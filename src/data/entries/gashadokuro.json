@@ -1,0 +1,23 @@
+{
+"no": "Y00280",
+"id": "gashadokuro",
+"name": "がしゃどくろ",
+"yomi": "がしゃどくろ",
+"kind": "妖怪",
+"ch": "骨",
+"col": "#d8d0c0",
+"short": "夜道に現れる巨大な骸骨の妖怪。名前は昭和になってから広まった。",
+"keys": [],
+"tags": ["妖怪","巨大な骸骨","昭和の妖怪"],
+"facts": [["分類","妖怪"],["姿","見上げるほど巨大な骸骨"],["ふるまい","夜中にガシャガシャと音を立てて歩く"],["イメージのもと","歌川国芳『相馬の古内裏』（江戸時代）の巨大骸骨"],["名前","昭和の妖怪本で広まったとされる"]],
+"gtitle": "伝わる力",
+"hook": "ガシャガシャと音を立てて夜道を歩く、<strong>見上げるほど巨大な骸骨</strong>です。",
+"cards": [["驚","圧倒的な迫力","巨大な姿","#d8d0c0"],["戒","戒め","弔われない魂","#3a3a3a"],["新","新しい妖怪","昭和に生まれた名前","#8e3fa8"]],
+"gnote": {"$ref":"YNOTE"},
+"lead": "見上げるほど巨大な骸骨の妖怪で、夜中にガシャガシャと音を立てて歩きまわり、人をおそうといわれます。古くからの言い伝えではなく、昭和になってから妖怪の本で紹介されて広まった、比較的新しい妖怪と考えられています。",
+"secs": [["国芳の大骸骨","江戸時代の浮世絵師・歌川国芳の『相馬の古内裏』には、妖術使いの滝夜叉姫が呼び出した巨大な骸骨が描かれていて、がしゃどくろのイメージとしてよく使われます。"]],
+"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["鬼","日本の妖怪の代表","oni"]]]],
+"src": "各地の民間伝承、妖怪画。",
+"prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a colossal skeleton looming over the roof of a ruined Heian-era palace at night, peering down at warriors, dramatic composition, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
+"energy": [[],["悲しみ","孤独"]]
+}

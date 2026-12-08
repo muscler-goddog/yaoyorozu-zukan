@@ -1,0 +1,22 @@
+{
+"no": "G00700",
+"id": "ugajin",
+"name": "宇賀神",
+"yomi": "うがじん",
+"kind": "神",
+"ch": "宇",
+"col": "#c8a040",
+"short": "頭が人、体がとぐろを巻いた蛇の、福と財の神。弁財天の頭上にのる。",
+"keys": ["商売繁盛","開運"],
+"tags": ["蛇","財運","弁財天"],
+"facts": [["分類","神（神道・神仏習合）"],["姿","おじいさんの頭に、とぐろを巻いた白蛇の体"],["信仰","穀物と財の神"],["弁財天との関係","宇賀弁財天の頭の上にのる"],["ゆかりの地","銭洗弁財天宇賀福神社（鎌倉）など"]],
+"gtitle": "ご利益",
+"hook": "おじいさんの顔をした<strong>白蛇</strong>の、福の神です。",
+"cards": [["財","金運","銭洗いの福","#c8a040"],["実","豊作","穀物の神","#3f9b3a"],["福","開運","白蛇の福","#c99a00"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "頭は人（おじいさんや女性）、体はとぐろを巻いた蛇という、ふしぎな姿の神です。穀物や財の神とされ、中世以降、弁財天と結びついて「宇賀弁財天」として、その頭の上にのった姿で表されるようになりました。名前は稲荷神の宇迦之御魂神と関係があるともいわれます。",
+"secs": [["銭洗弁財天","鎌倉の銭洗弁財天宇賀福神社では、湧き水でお金を洗うと何倍にもなって返ってくるといわれ、多くの人が訪れます。"],["白蛇","白い蛇は弁財天や宇賀神の使いとされ、見ると縁起がよいといわれます。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["弁財天","頭上にのる","benzaiten"],["宇迦之御魂神","名前のつながり","ukanomitama"],["龍神","蛇と龍","ryujin"]]]],
+"src": "各地の寺社の縁起、民間信仰。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Ugajin, a serene old man's face atop a coiled white serpent body resting on a lotus with coins and rice, gentle glow, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

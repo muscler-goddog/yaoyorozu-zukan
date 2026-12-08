@@ -1,0 +1,22 @@
+{
+"no": "G30250",
+"id": "jirou",
+"name": "二郎神",
+"yomi": "じろうしん ／ 二郎真君",
+"kind": "世界の神話",
+"ch": "眼",
+"col": "#4a6a8a",
+"short": "額に第三の目をもつ神将。孫悟空と互角に戦った。",
+"keys": ["勝運","厄除け"],
+"tags": ["世界の神話","中国神話","三つ目","哮天犬"],
+"facts": [["分類","中国の神・仙人"],["特徴","額の第三の目"],["お供","神犬・哮天犬"],["武器","三尖両刃刀"],["活躍","『西遊記』で孫悟空を捕らえた"]],
+"gtitle": "司るもの",
+"hook": "<strong>額の第三の目</strong>ですべてを見抜く、最強クラスの神将です。",
+"cards": [["見","見抜く力","第三の目","#4a6a8a"],["勝","勝運","孫悟空と互角","#d23a1c"],["水","治水","洪水を治めた","#2f6fd6"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "額に真実を見抜く第三の目をもつ神で、神犬・哮天犬を連れています。『西遊記』では、天界で暴れた孫悟空と、互いに変化の術を競いながら戦い、ついに捕らえるのに力を貸しました。四川では、治水の英雄として信仰されてきました。",
+"secs": [["変化合戦","孫悟空が雀や魚、廟などに化けて逃げると、二郎神はそれを見抜いて鷹や鷺に化けて追いかけるという、変身合戦の場面が有名です。"]],
+"rel": [["中国の神々",{"$ref":"RCHN"}],["ゆかりの存在",[["孫悟空","戦った相手","songoku"],["玉皇大帝","天界の皇帝","gyokkotei"],["シヴァ","同じく第三の目","shiva"]]]],
+"src": "『封神演義』『西遊記』など中国の古典、民間信仰。",
+"prompt": "Traditional Chinese gongbi painting with fine lines and mineral colors, Erlang Shen, a handsome armored god with a third eye on his forehead, holding a three-pointed double-edged blade, a celestial hound at his side, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

@@ -1,0 +1,23 @@
+{
+"no": "B10040",
+"id": "daiitoku",
+"name": "大威徳明王",
+"yomi": "だいいとくみょうおう",
+"kind": "仏",
+"ch": "威",
+"col": "#3a3f8f",
+"short": "6つの顔・6本の手・6本の足で水牛に乗る、西を守る明王。",
+"keys": ["勝運","厄除け"],
+"tags": ["明王","五大明王","西","水牛"],
+"facts": [["分類","仏（明王）"],["梵名","ヤマーンタカ（死の神ヤマを倒す者）"],["方角","西（五大明王）"],["本体","阿弥陀如来の化身"],["姿","6つの顔、6本の手、6本の足"],["乗り物","青い水牛"]],
+"hook": "顔も手も足も<strong>6つずつ</strong>！ 大きな水牛に乗って、死の神さえも倒してしまう最強クラスの明王です。",
+"cards": [["勝","戦勝・勝運","勝負に勝つ","#3a3f8f"],["厄","悪を退ける","災いを払う","#d23a1c"],["六","六道を守る","6つの世界を見守る","#3f9b8a"]],
+"gnote": "古くから戦いに勝つための祈りでまつられてきました。",
+"lead": "梵名は「死の神ヤマ（閻魔）を倒す者」という意味です。6つの顔・6本の手・6本の足をもち、青い水牛に乗る姿で表されます。6つずつの顔と手足は、六道すべてを見守り、救うことを表すとされます。",
+"shingon": [["大威徳明王の真言","オン・シュチリ・キャラロハ・ウン・ケン・ソワカ","悪を打ち払う大威徳明王の真言です"]],
+"shnote": "",
+"secs": [["五大明王",{"$ref":"GODAI"}]],
+"rel": [["五大明王",{"$ref":"R5M"}],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}]],
+"src": "『大日経』、東寺講堂の情報。",
+"prompt": "Classical Japanese Buddhist painting, mineral pigments and gold, Daiitoku Myoo (Yamantaka), wrathful wisdom king with six faces, six arms and six legs riding a great blue water buffalo, holding swords and a wheel, flaming halo, indigo and fiery red palette, no text, no modern elements, no anime style. --ar 3:4"
+}

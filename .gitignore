@@ -10,3 +10,6 @@ desktop.ini
 .DS_Store
 # Local Python environment (preview / build)
 .venv/
+
+# 公開版（scripts/build.py が書き出す）
+dist/

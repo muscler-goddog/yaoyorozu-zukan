@@ -1,0 +1,22 @@
+{
+"no": "B05900",
+"id": "gyoran",
+"name": "魚籃観音",
+"yomi": "ぎょらんかんのん",
+"kind": "仏",
+"ch": "魚",
+"col": "#3a8ab0",
+"short": "魚の入ったかごを持つ、美しい娘の姿の観音。三十三観音の一つ。",
+"keys": ["縁結び","商売繁盛"],
+"tags": ["三十三観音","魚","中国の伝説"],
+"facts": [["分類","仏（菩薩）"],["持ち物","魚の入ったかご（籃）"],["姿","美しい娘、または魚に乗る姿"],["伝説","唐の時代、魚売りの娘に姿を変えて教えを広めた"],["ゆかり","東京・三田の魚籃坂、魚籃寺"]],
+"gtitle": "ご利益",
+"hook": "魚のかごを持った<strong>美しい娘</strong>に姿を変えた観音さまです。",
+"cards": [["縁","縁結び","娘の姿で現れる","#3a8ab0"],["海","漁業","海の守り","#2f6fd6"],["導","導き","教えを広める","#c99a00"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "中国・唐の時代、仏教の教えがまだ広まっていない土地に、魚のかごを持った美しい娘が現れました。多くの若者が結婚を申しこむと、娘は「観音経を暗唱できた人と結婚します」と言い、さらにお経を次々と覚えさせました。最後に一人と結婚することになりましたが、娘はその日のうちに亡くなり、のちに観音菩薩の化身だったとわかった、と伝えられます。",
+"secs": [["魚籃坂","東京・港区の魚籃坂は、坂の途中に魚籃観音をまつる魚籃寺があることから名づけられました。"]],
+"rel": [["三十三観音",[["三十三観音","グループ","sanjusankannon"],["楊柳観音","なかま","yoryu"]]],["ゆかりのお経",[["観音経","娘が覚えさせたお経","kannongyo"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Gyoran Kannon, a beautiful young woman in Tang-dynasty dress holding a bamboo basket with a fish, standing on a large carp over waves, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

@@ -1,0 +1,23 @@
+{
+"no": "G00790",
+"id": "amenomahitotsu",
+"name": "天目一箇神（アメノマヒトツ）",
+"yomi": "あめのまひとつのかみ",
+"kind": "神",
+"ch": "鍛",
+"col": "#8a4a2a",
+"short": "一つ目の鍛冶の神。刀や斧をつくった。",
+"keys": ["商売繁盛","勝運"],
+"tags": ["鍛冶","一つ目","製鉄"],
+"facts": [["分類","神（神道）"],["特徴","一つ目"],["活躍","天岩戸の祭りや、オオクニヌシをまつるための刀や斧をつくった（日本書紀・古語拾遺）"],["主な神社","多度大社の一目連神社（三重）など"]],
+"gtitle": "ご利益",
+"hook": "<strong>一つ目</strong>で火を見つめる、刀と鉄の神さまです。",
+"cards": [["技","ものづくり","鍛冶の神","#8a4a2a"],["勝","勝運","刀の力","#d23a1c"],["財","商売繁盛","職人の守り","#c99a00"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "鍛冶の神で、名前のとおり目が一つの神とされます。鍛冶職人が炉の火の色を片目で見つめ続けたことと関係があると考えられています。日本書紀などでは、神々の祭りのための刀や斧、鉄の鐸をつくったと書かれています。",
+"secs": [["一目連","三重の多度大社にまつられる「一目連」は、天目一箇神と同じ神とされ、風雨をつかさどる龍神としても信仰されています。"],["一本だたら","一つ目一本足の妖怪「一本だたら」は、天目一箇神が零落した姿だという説もあります。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["鍛冶のなかま",[["金山毘古神","金属の神","kanayama"],["一本だたら","関係が考えられる妖怪","ipponndatara"],["一つ目小僧","一つ目の妖怪","hitotsume"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、『延喜式』、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Ame-no-Mahitotsu, a powerful one-eyed smith god forging a sacred sword at a glowing furnace, sparks like stars, dark smithy, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "一つ目、刀、斧"
+}

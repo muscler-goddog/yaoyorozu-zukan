@@ -1,0 +1,23 @@
+{
+"no": "B15450",
+"id": "futen",
+"name": "風天",
+"yomi": "ふうてん",
+"kind": "仏",
+"ch": "嵐",
+"col": "#6aa0b0",
+"short": "十二天の一つ、北西を守る風の神。",
+"keys": ["厄除け"],
+"tags": ["十二天","胎蔵界","外金剛部院"],
+"facts": [["分類","仏（天部）"],["もとの神","ヴァーユ（インドの風の神）"],["方角","北西（十二天）"],["乗りもの","鹿（またはカモシカ）"],["曼荼羅","胎蔵界曼荼羅の外金剛部院"]],
+"gtitle": "ご利益",
+"hook": "<strong>風の旗</strong>をはためかせて駆ける、十二天の風の神です。",
+"cards": [["風","風の力","勢いをつける","#6aa0b0"],["健","健康","息・いのちの風","#3f9b3a"],["守","厄除け","北西の守り","#c99a00"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "インドの風の神ヴァーユが仏教に入ったもので、十二天の一つとして北西を守ります。風になびく旗のついた鉾を持ち、鹿に乗るおだやかな老人の姿で表されることが多いです。俵屋宗達の『風神雷神図』の風神とはまた別の、上品な姿の風の神です。",
+"secs": [["風神とのちがい","雷神とセットで描かれる鬼の姿の風神とは、別の系統の神です。"]],
+"rel": [["十二天",{"$ref":"R12TEN"}],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["風のなかま",[["風神","鬼の姿の風神","fujin"]]]],
+"src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, Futen, a dignified elderly wind deity holding a spear with a fluttering banner riding a deer across cloud-swept sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "風になびく旗、鹿"
+}

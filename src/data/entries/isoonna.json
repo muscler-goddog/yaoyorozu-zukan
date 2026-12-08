@@ -1,0 +1,23 @@
+{
+"no": "Y00390",
+"id": "isoonna",
+"name": "磯女",
+"yomi": "いそおんな",
+"kind": "妖怪",
+"ch": "磯",
+"col": "#3a6a6a",
+"short": "九州などの海辺に現れる、長い髪の女の妖怪。",
+"keys": [],
+"tags": ["妖怪","海辺","九州"],
+"facts": [["分類","妖怪"],["伝わる地域","九州の沿岸部など"],["姿","長い黒髪の美しい女、下半身がはっきりしない"],["ふるまい","海辺で人に近づき、長い髪で引きよせる"]],
+"gtitle": "伝わる力",
+"hook": "海辺の岩場に立つ、<strong>長い黒髪の女</strong>。うかつに近づいてはいけません。",
+"cards": [["海","海辺の用心","磯での注意","#3a6a6a"],["戒","戒め","知らない人について行かない","#3a3a3a"],["神","海の神秘","海の不思議","#2f6fd6"]],
+"gnote": {"$ref":"YNOTE"},
+"lead": "九州などの海辺に伝わる女の妖怪で、長い黒髪をもち、磯の岩場などに現れるといわれます。声をかけてきても近づくと、長い髪で人をからめとってしまうといわれ、漁師たちに恐れられました。",
+"secs": [["お盆と大晦日","お盆や大晦日の夜に現れやすいといわれ、その日は海に出ないようにする地方もありました。"]],
+"rel": [["妖怪",{"$ref":"RYO"}],["海の妖怪",[["船幽霊","海の幽霊","funayurei"],["人魚","海の妖怪","ningyo"]]]],
+"src": "各地の民間伝承、妖怪画。",
+"prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a mysterious woman with very long flowing black hair standing on wet seaside rocks under moonlight, mist over the waves, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
+"energy": [[],["孤独","恐れ"]]
+}

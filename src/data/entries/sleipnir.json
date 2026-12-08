@@ -1,0 +1,22 @@
+{
+"no": "M00310",
+"id": "sleipnir",
+"name": "スレイプニル",
+"yomi": "Sleipnir",
+"kind": "神獣・霊獣",
+"ch": "駿",
+"col": "#8a8a9a",
+"short": "オーディンが乗る、八本の足をもつ最速の馬。",
+"keys": ["勝運","開運"],
+"tags": ["神獣・霊獣","西洋"],
+"facts": [["分類","霊獣・幻獣"],["主人","オーディン"],["姿","八本の足をもつ灰色の馬"],["母","ロキ（雌馬に変身して生んだ）"],["能力","空も海も冥界も駆ける"]],
+"gtitle": "ご利益",
+"hook": "<strong>八本の足</strong>で天も地も冥界も駆けぬける、世界一速い馬です。",
+"cards": [["速","スピード","最速の馬","#8a8a9a"],["導","導き","どこへでも行ける","#2f6fd6"],["勝","勝運","主神の愛馬","#c99a00"]],
+"gnote": {"$ref":"BNOTE"},
+"lead": "北欧神話の主神オーディンの愛馬で、八本の足をもつ灰色の馬です。どの馬よりも速く、空や海の上、さらには死者の国まで駆けることができるといわれます。いたずら神ロキが雌馬に化けて生んだという、ふしぎな生まれをもっています。",
+"secs": [["ヘルモーズの旅","光の神バルドルが亡くなったとき、神ヘルモーズはスレイプニルに乗って死者の国へ向かい、バルドルを返してくれるよう頼みに行きました。"]],
+"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["オーディン","主人","odin"],["ロキ","母","loki"],["8","八本の足","n8"],["ペガサス","翼の馬","pegasus"]]]],
+"src": "『詩のエッダ』『散文のエッダ』。",
+"prompt": "Medieval bestiary illumination style with gold leaf, Sleipnir, a powerful grey eight-legged horse galloping across the sky over a rainbow bridge carrying a cloaked one-eyed rider, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

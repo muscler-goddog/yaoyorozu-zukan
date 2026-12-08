@@ -1,0 +1,22 @@
+{
+"no": "G25150",
+"id": "nabu",
+"name": "ナブ",
+"yomi": "Nabu",
+"kind": "世界の神話",
+"ch": "書",
+"col": "#3a5a9a",
+"short": "書記と知恵の神。運命の粘土板に記録する。",
+"keys": ["学業"],
+"tags": ["世界の神話","メソポタミア神話"],
+"facts": [["分類","メソポタミア神話の神"],["父","マルドゥク"],["シンボル","書記の尖筆、粘土板"],["信仰の中心","ボルシッパ"]],
+"gtitle": "司るもの",
+"hook": "神々が決めた運命を<strong>粘土板に記す</strong>、書記と知恵の神です。",
+"cards": [["学","学業","書記の神","#2f6fd6"],["智","知恵","知識をつかさどる","#3f9b8a"],["未","運命","運命の記録","#8e3fa8"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "マルドゥクの息子で、書記と知恵の神です。神々が決めた運命を粘土板に書き記す役目をもち、書記や学者たちに信仰されました。新年祭では、ナブの像がとなりの町からバビロンへ運ばれました。",
+"secs": [["水星","バビロニアでは、水星がナブの星とされました。"],["王の名前","バビロニアの王ネブカドネザルの名前は「ナブよ、わが長子を守りたまえ」という意味だといわれます。"]],
+"rel": [["メソポタミア神話の神々",{"$ref":"RMESO"}],["家族",[["マルドゥク","父","marduk"]]],["知恵のなかま",[["トト","エジプトの知恵の神","thoth"]]]],
+"src": "シュメール・アッカドの粘土板文書、『ギルガメシュ叙事詩』『イナンナの冥界下り』。",
+"prompt": "Ancient Mesopotamian relief carving style with lapis and gold, Nabu, a wise scribe god holding a stylus and clay tablet with cuneiform under a star-filled Babylonian sky, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

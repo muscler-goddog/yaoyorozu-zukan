@@ -1,0 +1,23 @@
+{
+"no": "B00210",
+"id": "seiryojishaka",
+"name": "清凉寺式釈迦如来",
+"yomi": "せいりょうじしきしゃかにょらい",
+"kind": "仏",
+"ch": "生",
+"col": "#a87a5a",
+"short": "生きているお釈迦さまを写したと信じられた、「生身の釈迦」。",
+"keys": ["健康","学業"],
+"tags": ["清凉寺","生身仏","奝然"],
+"facts": [["分類","仏（如来）"],["場所","清凉寺（京都・嵯峨）"],["伝来","奝然が985年に宋から持ち帰った"],["特徴","縄目のような髪、波のような衣のひだ"],["胎内","絹でできた五臓六腑が納められていた"]],
+"gtitle": "ご利益",
+"hook": "<strong>生きたお釈迦さま</strong>の姿を写したと信じられた仏像です。",
+"cards": [["健","健康","五臓をもつ仏","#3f9b3a"],["学","学び","本物の姿","#2f6fd6"],["縁","親しみ","生身の仏","#3f9b8a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "お釈迦さまが生きていたとき、インドの王が姿を写させた像がもとになったと伝えられる仏像で、平安時代の僧・奝然が中国（宋）で模刻させて日本に持ち帰りました。京都・嵯峨の清凉寺の本尊で、「生身（しょうじん）の釈迦」と呼ばれ、この像をまねた「清凉寺式」の釈迦像が全国でつくられました。",
+"secs": [["体の中の内臓","1953年の調査で、像の中から、絹でつくられた五臓六腑の模型が見つかり、まさに「生きた仏」としてつくられていたことがわかりました。"],["縄目の髪","ふつうの螺髪（巻き毛）ではなく、縄を巻いたような髪の形が特徴です。"]],
+"rel": [["ゆかりの仏",[["釈迦如来","同じ仏","shaka"],["釈迦三尊","釈迦の形","shakasanzon"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, a standing Buddha with rope-like coiled hair and rippling concentric robe folds in Indian Gandhara style, gentle presence, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "縄目の髪、波の衣"
+}

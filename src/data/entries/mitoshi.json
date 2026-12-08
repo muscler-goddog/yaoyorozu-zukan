@@ -1,0 +1,23 @@
+{
+"no": "G01030",
+"id": "mitoshi",
+"name": "御年神（ミトシ）",
+"yomi": "みとしのかみ",
+"kind": "神",
+"ch": "稔",
+"col": "#c8a030",
+"short": "大年神の子。稲の実りを守る神。",
+"keys": ["商売繁盛","健康"],
+"tags": ["稲","実り","年"],
+"facts": [["分類","神（神道）"],["父","大年神"],["司るもの","稲の実り"],["主な神社","葛木御歳神社（奈良）"]],
+"gtitle": "ご利益",
+"hook": "毎年の<strong>稲の実り</strong>を見守る、お正月の神さまの子です。",
+"cards": [["実","豊作","稲の実り","#3f9b3a"],["始","新年","お正月の神","#c99a00"],["商","商売繁盛","豊かさ","#c8a030"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "大年神の子で、父と同じく稲の実りをつかさどる神です。「年（とし）」は稲の実りを表すことばで、毎年の豊作を祈る祈年祭（としごいのまつり）などで大切にまつられてきました。お正月の年神さまとして迎えられることもあります。",
+"secs": [["古語拾遺の話","『古語拾遺』には、御歳神の怒りで田の苗が枯れたとき、白い猪・白い馬・白いにわとりをささげて祈ると、苗がよみがえったという話があります。"],["祈年祭","2月の祈年祭は、その年の豊作を祈るお祭りで、全国の神社で行われます。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["家族",[["大年神","父","otoshi"]]],["実りの神",[["宇迦之御魂神","稲の神","ukanomitama"],["田の神","田んぼの神","tanokami"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Mitoshi, a young harvest god walking through golden rice terraces with a white boar, horse and rooster, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "稲穂"
+}

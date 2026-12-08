@@ -1,0 +1,22 @@
+{
+"no": "B15750",
+"id": "zennishi",
+"name": "善膩師童子",
+"yomi": "ぜんにしどうじ",
+"kind": "仏",
+"ch": "善",
+"col": "#e0a070",
+"short": "毘沙門天の子とされる、かわいらしい少年の童子。",
+"keys": ["縁結び","開運"],
+"tags": ["毘沙門天","鞍馬寺","童子"],
+"facts": [["分類","仏（天部・童子）"],["父母","毘沙門天と吉祥天とされる"],["有名な像","鞍馬寺 毘沙門天三尊像（京都、国宝）"],["姿","両手を合わせたかわいらしい少年"]],
+"gtitle": "ご利益",
+"hook": "毘沙門天と吉祥天の子とされる、<strong>かわいらしい少年</strong>です。",
+"cards": [["縁","家族の縁","仏の家族","#d6489a"],["福","開運","福の神の子","#c99a00"],["育","子どもの守り","すこやかに","#3f9b3a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "毘沙門天の子とされる童子で、毘沙門天と吉祥天とともに三尊としてまつられることがあります。京都の鞍馬寺には、毘沙門天を中心に、左に吉祥天、右に善膩師童子を配した平安時代の三尊像が伝わり、国宝に指定されています。合掌したり、蓮の花を持ったりする、かわいらしい少年の姿で表されます。",
+"secs": [["仏の家族","毘沙門天・吉祥天・善膩師童子の三尊は、仏教の神々の「家族」として親しまれています。"],["鞍馬山","鞍馬寺のある鞍馬山は、牛若丸（源義経）が天狗から武芸を習ったという伝説の山でもあります。"]],
+"rel": [["家族",[["毘沙門天","父","bishamon"],["吉祥天","母","kichijoten"]]],["ゆかりの存在",[["哪吒","毘沙門天の子とも","nata"],["天狗","鞍馬山の天狗","tengu"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Zennishi Doji, an adorable young boy attendant with palms joined, standing beside an armored guardian and a graceful goddess, mountain temple, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

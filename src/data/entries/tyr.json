@@ -1,0 +1,23 @@
+{
+"no": "G10060",
+"id": "tyr",
+"name": "テュール",
+"yomi": "Týr",
+"kind": "世界の神話",
+"ch": "剣",
+"col": "#5a6a8a",
+"short": "約束のために片腕を失った、勇気と法の軍神。火曜日の由来。",
+"keys": ["勝運","厄除け"],
+"tags": ["世界の神話","北欧神話","軍神","火曜日","片腕"],
+"facts": [["分類","北欧神話の神・存在"],["司るもの","戦い、勇気、法と誓い"],["曜日","火曜日（Tuesday＝テュールの日）"],["特徴","フェンリルにかまれて右腕を失った"]],
+"gtitle": "司るもの",
+"hook": "仲間のために<strong>片腕をさしだした</strong>、もっとも勇敢な神です。",
+"cards": [["勇","勇気","いちばん勇敢な神","#5a6a8a"],["約","誓い・正義","約束を守る","#c99a00"],["勝","勝運","軍神","#d23a1c"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "北欧神話の軍神で、もっとも勇敢な神とされます。神々が狼フェンリルを魔法のひもで縛ろうとしたとき、フェンリルは「だまさない証拠に誰かが口に手を入れろ」と言いました。ただ一人テュールが右手を入れ、ひもが解けないとわかったフェンリルにかみちぎられてしまいました。",
+"secs": [["火曜日","英語の火曜日（Tuesday）は「テュールの日」という意味です。"]],
+"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["フェンリル","腕を失った相手","fenrir"],["アレス","ギリシャの軍神","ares"]]]],
+"src": "『詩のエッダ』、スノッリ『散文のエッダ』（13世紀）。",
+"prompt": "Epic Nordic illustration inspired by Viking-age carvings and Romantic painting, Tyr, a stoic one-handed war god in Norse armor holding a sword, a giant wolf bound by a glowing ribbon behind him, original design not based on any film or comic character, no text. --ar 3:4",
+"sym": "片腕、剣"
+}

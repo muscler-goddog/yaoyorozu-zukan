@@ -1,0 +1,23 @@
+{
+"no": "A00210",
+"id": "chamuel",
+"name": "チャミュエル",
+"yomi": "Chamuel ／ カマエル",
+"kind": "天使",
+"ch": "慕",
+"col": "#d6489a",
+"short": "「神を探す者」。愛と人間関係を見守る天使。",
+"keys": ["縁結び","心の安らぎ"],
+"tags": ["大天使","愛と人間関係","偽ディオニシウスの七大天使","カマエル"],
+"facts": [["分類","天使（大天使）"],["名前の意味","神を探す者（神は温めた、とする説も）"],["別名","カマエル"],["登場","偽ディオニシウスに帰される七大天使リスト"],["スピリチュアルでの色","ピンク（近代のスピリチュアルな解説による）"]],
+"gtitle": "守護・ご加護",
+"hook": "名前は「神を探す者」。<strong>大切な人やなくしたもの</strong>を見つける手助けをしてくれる、愛の天使です。",
+"cards": [["縁","良縁・人間関係","人とのつながり","#d6489a"],["愛","自分を愛する心","やさしさ","#e0503a"],["探","さがしもの","なくしたものを見つける","#3f9b8a"]],
+"gnote": "ご加護のテーマや色は、主に近代以降のスピリチュアルな解説によるものです。",
+"lead": "名前は「神を探す者」という意味とされる天使で、カマエルとも呼ばれます。偽ディオニシウスに帰される七大天使のリストに名前があり、近代のスピリチュアルの世界では、愛と人間関係を見守る天使として人気があります。",
+"secs": [["名前の謎","チャミュエルとカマエルを同じ天使とするか、別の天使とするかは、資料によって違います。カマエルは中世の魔術書では火星の天使とされることもあります。"],["七大天使",{"$ref":"SEVEN"}]],
+"rel": [["大天使",{"$ref":"RANG"}]],
+"src": "ユダヤ教・キリスト教の天使論。",
+"prompt": "Renaissance oil painting with luminous light, Archangel Chamuel embracing a soft glowing heart of pink light, rose-pink and white robes, tender compassionate expression, wings with rosy feathers, petals drifting, pink, rose and pearl palette, no text, no modern elements, no anime style. --ar 3:4",
+"sym": "ハート、ピンクの光"
+}

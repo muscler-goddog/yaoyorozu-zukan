@@ -1,0 +1,23 @@
+{
+"no": "Y00360",
+"id": "karakasa",
+"name": "唐傘お化け",
+"yomi": "からかさおばけ",
+"kind": "妖怪",
+"ch": "傘",
+"col": "#c94a3a",
+"short": "一本足でぴょんぴょん跳ねる、一つ目の古い傘の妖怪。",
+"keys": [],
+"tags": ["妖怪","付喪神","一本足"],
+"facts": [["分類","妖怪"],["分類補足","付喪神（道具の妖怪）の一つ"],["姿","一つ目、長い舌、柄が一本足になった古い傘"],["イメージの広まり","江戸時代のおもちゃ絵やかるた"]],
+"gtitle": "伝わる力",
+"hook": "一本足で<strong>ぴょんぴょん</strong>。ベロを出したにぎやかな傘のお化けです。",
+"cards": [["物","物を大切に","捨てられた傘の魂","#c94a3a"],["遊","遊び心","おばけかるたの人気者","#e0a020"],["雨","雨の日","雨の夜の楽しみ","#2f6fd6"]],
+"gnote": {"$ref":"YNOTE"},
+"lead": "古い傘が妖怪になったもので、一つ目と長い舌をもち、柄の部分が一本足になってぴょんぴょん跳ねまわる姿で知られます。古くからの伝承というより、江戸時代のおもちゃ絵や「おばけかるた」などで人気になった妖怪です。",
+"secs": [["百鬼夜行絵巻","室町時代の百鬼夜行絵巻にも、傘の妖怪らしきものが描かれていて、道具の妖怪の代表になりました。"]],
+"rel": [["妖怪",{"$ref":"RYO"}],["道具の妖怪",[["付喪神","道具の妖怪","tsukumogami"],["提灯お化け","提灯の妖怪","chochinobake"]]]],
+"src": "各地の民間伝承、妖怪画。",
+"prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a cheerful one-eyed paper umbrella yokai hopping on a single leg with its tongue out in the rain, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
+"energy": [["遊び心"],["孤独"]]
+}

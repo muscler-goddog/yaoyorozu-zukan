@@ -1,0 +1,23 @@
+{
+"no": "B05320",
+"id": "hachikuyo",
+"name": "八供養菩薩",
+"yomi": "はちくようぼさつ",
+"kind": "仏",
+"ch": "供",
+"col": "#d68ab0",
+"short": "花や香、歌や舞で仏をもてなす、金剛界の八人の菩薩。",
+"keys": ["縁結び","学業"],
+"tags": ["金剛界","供養"],
+"facts": [["分類","仏（菩薩）"],["内の四供養","金剛嬉（喜び）、金剛鬘（花かざり）、金剛歌（歌）、金剛舞（舞）"],["外の四供養","金剛香（お香）、金剛華（花）、金剛燈（灯明）、金剛塗（塗香）"],["しくみ","内の四人は大日如来から四仏へ、外の四人は四仏から大日如来への供養を表す"]],
+"gtitle": "ご利益",
+"hook": "歌って、舞って、花と香りでおもてなし。<strong>仏さまのおもてなし係</strong>です。",
+"cards": [["楽","芸事","歌と舞","#d68ab0"],["美","美しさ","花と香り","#d6489a"],["敬","敬う心","供養の心","#c99a00"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "金剛界曼荼羅で、仏たちが互いに供養しあう（もてなしあう）様子を表した八人の女性の菩薩です。内側の四人は大日如来が四仏をもてなすために、外側の四人は四仏が大日如来へのお返しとしてもてなすために現れたとされます。",
+"secs": [["お寺の供え物","お寺で仏前に供えられる香、花、灯明、塗香は、外の四供養菩薩のはたらきとつながっています。"],["芸能の守り","金剛歌・金剛舞は、歌や踊りなど芸事の上達を願う人にも親しまれています。"]],
+"rel": [["金剛界曼荼羅のほとけ",{"$ref":"RKONGO"}],["ゆかりの存在",[["四摂菩薩","成身会のなかま","shisho"],["弁財天","芸能の守り","benzaiten"]]],["内の四供養",[["金剛嬉菩薩","喜び","kongoki"],["金剛鬘菩薩","花かざり","kongoman"],["金剛歌菩薩","歌","kongoka"],["金剛舞菩薩","舞","kongobu"]]]],
+"src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, eight graceful female bodhisattvas offering flowers, incense, lamps, garlands, song and dance to the Buddhas in a Diamond Realm mandala, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "花、香、灯明、歌と舞"
+}

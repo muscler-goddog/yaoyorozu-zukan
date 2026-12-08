@@ -1,0 +1,23 @@
+{
+"no": "Y05040",
+"id": "sanso",
+"name": "山魈",
+"yomi": "さんしょう",
+"kind": "妖怪",
+"ch": "魈",
+"col": "#6a5a3a",
+"short": "一本足で山にすむ、いたずら好きの妖怪。",
+"keys": [],
+"tags": ["中国妖怪"],
+"facts": [["分類","妖怪（中国）"],["姿","一本足の小さな人、または猿のような姿"],["すみか","山の中"],["弱点","爆竹の音"]],
+"gtitle": "伝わる力",
+"hook": "<strong>一本足</strong>で山にすむ、いたずら好きの妖怪です。",
+"cards": [["山","山の用心","山の小屋を守る","#3f9b3a"],["守","魔除け","爆竹で追いはらう","#d23a1c"],["笑","いたずら","塩を盗む","#e0a020"]],
+"gnote": {"$ref":"YNOTE"},
+"lead": "中国の山にすむ妖怪で、一本足の小さな人のような姿とも、猿のような姿ともいわれます。夜、山小屋にやってきては塩や食べ物を盗むなど、いたずらをするといわれます。爆竹の音をきらうとされ、ここから魔よけの爆竹の習わしが生まれたという説もあります。",
+"secs": [["山の神とも","地域によっては、山魈は山の神のように敬われ、まつられることもありました。"],["マンドリル","アフリカにすむ猿の一種マンドリルは、漢字で「山魈」と書かれます。"]],
+"rel": [["中国妖怪",{"$ref":"RCYO"}],["山の妖怪",[["一本だたら","日本の一本足の妖怪","ipponndatara"],["狒々","山の大猿","hihi"]]]],
+"src": "中国の志怪小説、民間伝承。",
+"prompt": "Traditional Chinese ink and gongbi painting, eerie but not gory, a small one-legged mischievous mountain spirit sneaking into a hut to steal salt, bamboo forest at night, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"energy": [["遊び心"],["欲"]]
+}

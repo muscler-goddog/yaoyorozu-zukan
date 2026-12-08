@@ -1,0 +1,23 @@
+{
+"no": "Y00430",
+"id": "mokumokuren",
+"name": "目目連",
+"yomi": "もくもくれん",
+"kind": "妖怪",
+"ch": "瞳",
+"col": "#6a6a7a",
+"short": "破れた障子の格子いっぱいに、たくさんの目が浮かぶ妖怪。",
+"keys": [],
+"tags": ["妖怪","障子","目"],
+"facts": [["分類","妖怪"],["姿","障子の一マスごとに目が浮かぶ"],["すみか","空き家や古い屋敷"],["描いた人","鳥山石燕『今昔百鬼拾遺』"]],
+"gtitle": "伝わる力",
+"hook": "破れた障子のマスというマスに<strong>目がぎょろり</strong>。だれも住まない家の妖怪です。",
+"cards": [["見","見られている","いつも見守る目","#6a6a7a"],["家","家の手入れ","住まいを大切に","#3f9b8a"],["戒","戒め","のぞき見しない","#3a3a3a"]],
+"gnote": {"$ref":"YNOTE"},
+"lead": "空き家や古い屋敷の破れた障子の格子一つひとつに、たくさんの目が浮かんでこちらを見ている妖怪です。鳥山石燕が描いたことで知られ、碁打ちの念が碁盤の目から移ったものとも説明されています。",
+"secs": [["目の妖怪","一つ目小僧や百々目鬼など、日本には目にまつわる妖怪がたくさんいます。"]],
+"rel": [["妖怪",{"$ref":"RYO"}],["目の妖怪",[["一つ目小僧","大きな一つ目","hitotsume"]]]],
+"src": "各地の民間伝承、妖怪画。",
+"prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, an abandoned old room whose torn shoji paper screen is covered with many staring eyes in every lattice square, dim moonlight, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
+"energy": [["直感"],["恐れ"]]
+}

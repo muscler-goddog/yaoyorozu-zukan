@@ -1,0 +1,23 @@
+{
+"no": "D10680",
+"id": "barbatos",
+"name": "バルバトス",
+"yomi": "Barbatos",
+"kind": "悪魔",
+"ch": "鳥",
+"col": "#3a6a3a",
+"short": "鳥や獣の言葉がわかる、狩人の姿の伯爵。ソロモン72柱の8番。",
+"keys": [],
+"tags": ["ソロモン72柱"],
+"facts": [["分類","悪魔"],["ソロモン72柱","8番（伯爵・公爵）"],["姿","狩人の姿、4人の王と楽隊を連れて現れる"],["象徴","鳥や獣の言葉、隠された宝、友情の回復"]],
+"gtitle": "象徴するもの",
+"hook": "<strong>鳥や獣の言葉</strong>がわかるという、狩人の姿の悪魔です。",
+"cards": [["話","動物の言葉","鳥の声がわかる","#3a6a3a"],["財","隠された宝","宝を見つける","#c99a00"],["和","和解","友情を取り戻す","#3f9b8a"]],
+"gnote": {"$ref":"DNOTE"},
+"lead": "ソロモン72柱の8番目で、伯爵と公爵の位をもつとされる悪魔です。狩人の姿で、4人の王と楽隊を連れて現れるといわれます。鳥のさえずりや犬の鳴き声など、動物の言葉を理解させ、魔法で隠された宝のありかを教え、仲たがいした友を和解させると書かれています。",
+"secs": [["ゲームの名前","ゲームやアニメのキャラクターの名前にも使われることがある、人気の悪魔です。"]],
+"rel": [["悪魔たち",{"$ref":"RDEM"}],["動物のなかま",[["ストラス","フクロウの悪魔","stolas"]]]],
+"src": "17世紀の魔術書『ゴエティア（レメゲトン）』、ヨーハン・ヴァイヤー『悪魔の偽王国』（1577年）。",
+"prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, mysterious rather than gory, no seals or sigils, a hunter in green with a horn standing in a twilight forest surrounded by birds and beasts that seem to speak, four shadowy kings behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"energy": [["知恵","愛・ご縁"],["孤独"]]
+}

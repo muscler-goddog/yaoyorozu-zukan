@@ -1,0 +1,23 @@
+{
+"no": "A00060",
+"id": "virtues",
+"name": "ヴァーチャー（力天使）",
+"yomi": "Virtues ／ りきてんし",
+"kind": "天使",
+"ch": "徳",
+"col": "#e0b040",
+"short": "奇跡を起こす力をもち、人々に勇気と恵みを与える天使。",
+"keys": ["健康","願いごと"],
+"tags": ["天使の九階級","第5位"],
+"facts": [["分類","天使"],["階級","第5位"],["役割","奇跡を起こす、自然を動かす"],["イメージ","昇天するキリストに付き添った天使とも"]],
+"gtitle": "守護・ご加護",
+"hook": "<strong>奇跡</strong>を起こす力をもつ天使。くじけそうな心に勇気をくれます。",
+"cards": [["奇","奇跡","不思議な力","#e0b040"],["勇","勇気","心を強くする","#d23a1c"],["恵","恵み","自然の恵み","#3f9b3a"]],
+"gnote": {"$ref":"ANG"},
+"lead": "天使の九階級の第5位で、奇跡を起こしたり、自然の力をあやつったりする天使とされます。人々に勇気や恵みを与える存在と考えられました。名前の「ヴァーチャー」は、ラテン語で「力・徳」を意味します。",
+"secs": [["昇天の天使","伝統的な解釈では、キリストが天に昇るときに付き添った二人の天使がこの階級に属するとも考えられました。"]],
+"rel": [["大天使",{"$ref":"RANG"}],["天使の九階級",[["セラフィム","第1位","seraphim"],["ケルビム","第2位","cherubim"],["ソロネ","第3位","thrones"],["ドミニオン","第4位","dominions"],["ヴァーチャー","第5位","virtues"],["パワー","第6位","powers"],["プリンシパリティ","第7位","principalities"]]]],
+"src": "偽ディオニシウス・アレオパギタ『天上位階論』（5〜6世紀）、新約聖書。",
+"prompt": "Renaissance oil painting with luminous light, a radiant angel of virtue surrounded by golden light performing a miracle, flowers blooming and light pouring onto the earth, noble and serene, no text. --ar 3:4",
+"sym": "奇跡の光"
+}

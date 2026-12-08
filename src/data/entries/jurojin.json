@@ -1,0 +1,21 @@
+{
+"no": "G30110",
+"id": "jurojin",
+"name": "寿老人",
+"yomi": "じゅろうじん",
+"kind": "神",
+"ch": "寿",
+"col": "#c2572e",
+"short": "鹿を連れた白ひげの老人。長寿と家内安全の神さま。",
+"keys": ["健康","心の安らぎ","願いごと"],
+"tags": ["七福神","道教の神","南極星の化身","鹿"],
+"facts": [["分類","神（道教）・七福神"],["正体","南極老人星の化身"],["姿","白いひげ、頭巾"],["持ち物","巻物をつけた杖、うちわ、桃"],["お供","鹿"],["七福（天海）","寿命"],["同一視","福禄寿"]],
+"hook": "鹿を連れてのんびり歩く、<strong>長生きの専門家</strong>。家族みんなが健康で長生きできるよう見守ってくれます。",
+"cards": [["寿","長寿延命","元気に長生き","#3f9b3a"],["癒","諸病平癒","病気が治る","#2a4fa8"],["家","家内安全","家族の平和","#e86a10"]],
+"gnote": "見ると寿命が延びるといわれた、南極星の化身です。",
+"lead": "中国の道教の神さまで、見ると寿命が延びるといわれた南極老人星の化身とされます。白いひげの老人の姿で、長寿の象徴の鹿を連れています。福禄寿と同じ神とされることも多くあります。",
+"secs": [["持ち物の意味",{"$myth":[["鹿","長寿の象徴。千年以上生きた鹿ともいわれます。"],["桃","中国では不老長寿の果物です。"],["巻物","人の寿命が書かれているともいわれます。"],["うちわ","災いを払います。"]]}],["七福神から外れることも","福禄寿と同じ神とされることから、地域によっては寿老人の代わりに吉祥天や猩猩が七福神に入ることもあります。"],["七福神のこと",{"$ref":"SF7"}]],
+"rel": [["七福神",{"$ref":"R7"}],["同じ神とされる",[["福禄寿","南極老人星の化身","fukurokuju"]]]],
+"src": "道教の資料、七福神信仰の資料。",
+"prompt": "Japanese ukiyo-e style painting, gentle and warm.\nJurojin, Taoist god of longevity, kind old man with a long white beard and a scholar's hood, holding a tall staff with a scroll tied to it and a fan, a spotted deer walking beside him, a peach tree with ripe peaches.\nBackground: autumn hills, soft clouds.\nPersimmon orange, soft green and gold palette, no text, no modern elements, no anime style.\n--ar 3:4"
+}

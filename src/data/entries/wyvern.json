@@ -1,0 +1,22 @@
+{
+"no": "M00300",
+"id": "wyvern",
+"name": "ワイバーン",
+"yomi": "Wyvern",
+"kind": "神獣・霊獣",
+"ch": "翼",
+"col": "#5a7a4a",
+"short": "二本の足と翼をもつ竜。ヨーロッパの紋章によく描かれる。",
+"keys": ["勝運"],
+"tags": ["神獣・霊獣","西洋"],
+"facts": [["分類","霊獣・幻獣"],["姿","二本の後ろ足と翼、蛇のような尾"],["ドラゴンとの違い","前足がなく、翼が前足を兼ねる"],["よく見られる場所","ヨーロッパの紋章"]],
+"gtitle": "ご利益",
+"hook": "翼と二本の足をもつ、<strong>紋章でおなじみ</strong>の竜です。",
+"cards": [["勇","勇ましさ","戦いの紋章","#5a7a4a"],["守","守護","家や町のシンボル","#c99a00"],["翔","飛躍","空をかける","#2f6fd6"]],
+"gnote": {"$ref":"BNOTE"},
+"lead": "二本の後ろ足と大きな翼、とがった尾をもつ竜で、四本の脚をもつドラゴンとは区別されます。中世以降のヨーロッパで、家の紋章や町のシンボルとしてよく使われました。",
+"secs": [["尾の毒","尾の先に毒針をもつと描かれることもあります。"]],
+"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["竜のなかま",[["ドラゴン","四本足の竜","dragon"],["龍","東洋の龍","ryu"]]]],
+"src": "中世ヨーロッパの紋章学。",
+"prompt": "Medieval bestiary illumination style with gold leaf, a green two-legged winged wyvern perched on a castle tower as a living heraldic emblem, banner flags and medieval sky, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

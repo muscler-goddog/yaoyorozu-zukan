@@ -1,0 +1,23 @@
+{
+"no": "G05160",
+"id": "hephaestus",
+"name": "ヘパイストス",
+"yomi": "Hephaestus",
+"kind": "世界の神話",
+"ch": "鍛",
+"col": "#8a5a3a",
+"short": "火山の工房で神々の武器や宝を作った、鍛冶と工芸の神。",
+"keys": ["商売繁盛","学業"],
+"tags": ["世界の神話","ギリシャ神話","鍛冶","ものづくり","オリンポス十二神"],
+"facts": [["分類","ギリシャ神話の神"],["司るもの","鍛冶、火、工芸、火山"],["両親","ゼウスとヘラ（ヘラだけの子とも）"],["妻","アフロディテ"],["ローマ神話","ウルカヌス（ボルケーノの語源）"]],
+"gtitle": "司るもの",
+"hook": "火山の工房でハンマーをふるう<strong>ものづくりの神</strong>。職人さんの守り神です。",
+"cards": [["技","ものづくり・技術","最高の職人","#8a5a3a"],["火","火の力","火山の炉","#d23a1c"],["根","努力","足が不自由でも腕一本","#3f9b8a"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "鍛冶と工芸の神で、火山の地下の工房で、ゼウスの雷やアキレウスの盾など、神々や英雄の道具を作りました。生まれつき足が不自由で、母ヘラにオリンポスから投げ落とされたという話もありますが、その腕で神々に認められました。",
+"secs": [["ボルケーノ","ローマ神話のウルカヌスは、英語で火山を意味する「ボルケーノ」の語源です。"]],
+"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの神",[["アフロディテ","妻","aphrodite"],["ゼウス","雷を作った","zeus"]]]],
+"src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
+"prompt": "Neoclassical oil painting style inspired by ancient Greek art, Hephaestus, a strong bearded smith god hammering glowing metal at an anvil inside a volcano forge, sparks flying, original design not based on any film or game character, no text. --ar 3:4",
+"sym": "ハンマー、金床"
+}

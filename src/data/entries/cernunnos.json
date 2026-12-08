@@ -1,0 +1,22 @@
+{
+"no": "G35060",
+"id": "cernunnos",
+"name": "ケルヌンノス",
+"yomi": "Cernunnos",
+"kind": "世界の神話",
+"ch": "鹿",
+"col": "#6a5a2a",
+"short": "鹿の角をもつ森と動物の神。ガリア（今のフランス）の遺物に姿が残る。",
+"keys": ["商売繁盛","健康"],
+"tags": ["世界の神話","ケルト神話","角のある神","森と動物","ガリア"],
+"facts": [["分類","ケルト神話の神"],["地域","ガリア（今のフランスなど）を中心とした大陸のケルト"],["姿","鹿の角、首輪（トルク）、あぐらをかいて座る"],["そばにいる動物","鹿、角のある蛇"],["有名な遺物","グンデストルップの大釜（デンマーク出土）"]],
+"gtitle": "司るもの",
+"hook": "頭に<strong>立派な鹿の角</strong>。森の動物たちにかこまれて座る、自然と豊かさの神です。",
+"cards": [["森","自然・森","動物の王","#6a5a2a"],["豊","豊かさ","実りと富","#c99a00"],["巡","生命のめぐり","角は毎年生えかわる","#3f9b3a"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "鹿の角をもつ姿で表される、大陸のケルト人の神です。神話の物語はほとんど残っていませんが、パリで見つかった1世紀ごろの石柱に「ケルヌンノス」の名前とともに角のある神が刻まれており、この名で呼ばれています。森や動物、豊かさの神だったと考えられています。",
+"secs": [["グンデストルップの大釜","デンマークで見つかった銀の大釜には、あぐらをかいて座り、首輪と角のある蛇を手にした角のある神が描かれていて、ケルヌンノスの姿として有名です。"]],
+"rel": [["ケルト神話の神々",{"$ref":"RCELT"}],["ゆかりの存在",[["フレイ","北欧の豊穣の神","freyr"],["ダグザ","アイルランドの父なる神","dagda"]]]],
+"src": "ガリアの碑文（パリの船乗りの柱）、グンデストルップの大釜。",
+"prompt": "Celtic mythological painting in the style of Celtic Revival art (late 19th century) with intricate knotwork borders, Cernunnos, a calm antlered forest god sitting cross-legged in a mossy glade holding a golden torc and a horned serpent, deer and wolves resting around him, misty green Irish landscape, original design, no text. --ar 3:4"
+}

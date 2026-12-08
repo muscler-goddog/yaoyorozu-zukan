@@ -1,0 +1,22 @@
+{
+"no": "G15040",
+"id": "osiris",
+"name": "オシリス",
+"yomi": "Osiris",
+"kind": "世界の神話",
+"ch": "冥",
+"col": "#2a8a5a",
+"short": "死んでよみがえった冥界の王。緑の肌は再生と豊かさのしるし。",
+"keys": ["健康","商売繁盛","未来"],
+"tags": ["世界の神話","エジプト神話","冥界の王","再生"],
+"facts": [["分類","エジプト神話の神"],["姿","ミイラのように包まれた体、緑の肌、白い冠、杖と殻竿"],["妻","イシス"],["息子","ホルス"],["役割","冥界の王、死者を裁く"]],
+"gtitle": "司るもの",
+"hook": "一度死んで<strong>よみがえった</strong>冥界の王。ナイルの実りと再生のシンボルです。",
+"cards": [["再","再生・復活","よみがえりの神","#2a8a5a"],["実","豊作","ナイルの恵み","#c99a00"],["正","公正な裁き","死者の王","#2a4aa8"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "エジプトを治めていた王でしたが、弟セトにねたまれて殺され、体をばらばらにされました。妻イシスが体を集めて魔法でよみがえらせ、その後は冥界の王となって、死者を裁く神になったといわれます。緑色の肌は、植物がふたたび芽吹く再生の力を表しています。",
+"secs": [["ナイルの洪水と再生","毎年のナイル川の洪水と、そのあとに作物が芽生えることが、オシリスの死と復活に重ねられました。"]],
+"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["家族",[["イシス","妻","isis"],["ホルス","息子","horus"],["セト","弟・敵","set"]]]],
+"src": "古代エジプトの神話と信仰（ピラミッド・テキスト、死者の書など）。",
+"prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, Osiris, a green-skinned god wrapped like a mummy wearing the tall white atef crown, holding a crook and flail, seated on a throne, profile view, decorative borders without readable text, no text. --ar 3:4"
+}

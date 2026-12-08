@@ -1,0 +1,23 @@
+{
+"no": "B10030",
+"id": "gundari",
+"name": "軍荼利明王",
+"yomi": "ぐんだりみょうおう",
+"kind": "仏",
+"ch": "軍",
+"col": "#2f8a4a",
+"short": "体に蛇を巻きつけた、南を守る明王。",
+"keys": ["厄除け","健康"],
+"tags": ["明王","五大明王","南","蛇"],
+"facts": [["分類","仏（明王）"],["梵名","クンダリー（とぐろを巻くもの）"],["方角","南（五大明王）"],["本体","宝生如来の化身"],["姿","1つの顔に3つの目、8本の手"],["特徴","体に蛇を巻きつけている"]],
+"hook": "体中に<strong>蛇を巻きつけた</strong>迫力の明王。悪いものや病気を、不死の甘露の力で払ってくれます。",
+"cards": [["厄","厄除け","災いを払う","#2f8a4a"],["病","病気平癒","延命の甘露","#2a4fa8"],["払","煩悩を払う","4つの心の汚れを断つ","#d23a1c"]],
+"gnote": "別名を「甘露軍荼利」といい、不死の霊薬（甘露）の力を持つとされます。",
+"lead": "体に蛇を巻きつけ、3つの目と8本の手をもつ明王です。巻きついた蛇は、我癡・我見・我慢・我愛という4つの煩悩を表すとされます。",
+"shingon": [["軍荼利明王の真言","オン・アミリテイ・ウン・ハッタ","「アミリテイ」は不死の甘露（アムリタ）のことです"]],
+"shnote": "",
+"secs": [["五大明王",{"$ref":"GODAI"}]],
+"rel": [["五大明王",{"$ref":"R5M"}]],
+"src": "『陀羅尼集経』、東寺講堂の情報。",
+"prompt": "Classical Japanese Buddhist painting, mineral pigments and gold, Gundari Myoo (Kundali), fierce green wisdom king with three eyes and eight arms, snakes coiled around his arms, neck and ankles, flaming halo, standing on lotuses, emerald green and flame orange palette, no text, no modern elements, no anime style. --ar 3:4"
+}

@@ -1,0 +1,23 @@
+{
+"no": "G00750",
+"id": "amatsumika",
+"name": "天津甕星（アマツミカボシ）",
+"yomi": "あまつみかぼし",
+"kind": "神",
+"ch": "星",
+"col": "#8a8ad8",
+"short": "日本書紀で、最後まで天の神に従わなかった星の神。",
+"keys": ["勝運","未来"],
+"tags": ["星の神","金星","まつろわぬ神"],
+"facts": [["分類","神（神道）"],["別名","天香香背男（あめのかがせお）"],["登場","日本書紀（国譲りの場面）"],["正体","金星などの明るい星とする説がある"],["主な神社","大甕神社（茨城）など"]],
+"gtitle": "ご利益",
+"hook": "日本神話ではめずらしい<strong>星の神さま</strong>。最後まで従わなかった強い神です。",
+"cards": [["星","星の力","明るく輝く星","#8a8ad8"],["勝","勝運","強い神","#d23a1c"],["自","自分をつらぬく","まつろわぬ心","#8e3fa8"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "日本書紀で、建御雷神と経津主神が地上を平定したとき、最後まで従わなかった星の神です。武神たちでも倒せず、倭文神（しとりのかみ）の建葉槌命によってようやく従えられたと書かれています。日本神話には星の神がほとんど登場しないため、とてもめずらしい存在です。",
+"secs": [["大甕神社","茨城の大甕神社には、アマツミカボシが化けたとされる巨大な岩「宿魂石」があり、その上に本殿が建っています。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["建御雷神","従えようとした","takemikazuchi"],["経津主神","従えようとした","futsunushi"]]],["星のなかま",[["金星","明けの明星","venus"],["九曜","星の神","kuyo"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、『延喜式』、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Amatsu-Mikaboshi, a proud luminous star god standing on a great rock under a brilliant morning star, cosmic blue and silver, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "明るい星"
+}

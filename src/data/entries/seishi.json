@@ -1,0 +1,23 @@
+{
+"no": "B05130",
+"id": "seishi",
+"name": "勢至菩薩",
+"yomi": "せいしぼさつ",
+"kind": "仏",
+"ch": "勢",
+"col": "#4f8f4f",
+"short": "智慧の光で迷いを照らす、阿弥陀如来の右腕。午年の守り本尊。",
+"keys": ["守り本尊","学業","心の安らぎ"],
+"tags": ["菩薩","阿弥陀三尊","午年の守り本尊","智慧の光"],
+"facts": [["分類","仏（菩薩）"],["正式名","大勢至菩薩"],["梵名","マハースターマプラープタ（大いなる力を得た者）"],["姿","頭の宝冠に水瓶、合掌"],["役割","阿弥陀三尊の脇侍（観音菩薩と）"],["守り本尊","午年生まれ"]],
+"hook": "一歩ふみ出すと<strong>世界がゆれる</strong>ほど大きな力をもつ、智慧の菩薩です。午年生まれの人をずっと守っています。",
+"cards": [["智","智慧の光","すべてを照らす","#4f8f4f"],["迷","迷いを払う","正しい道へ導く","#2f6fd6"],["守","午年の守り本尊","午年生まれを一生守る","#8e3fa8"],["往","極楽往生","阿弥陀と迎えに来る","#d9822b"]],
+"gnote": "観音菩薩の「慈悲」と並んで、阿弥陀如来の「智慧」を表す菩薩です。",
+"lead": "阿弥陀如来の右に立つ菩薩で、左の観音菩薩が慈悲を表すのに対し、勢至菩薩は智慧の光ですべての人を照らし、迷いや苦しみから救うとされます。午年生まれの守り本尊です。",
+"shingon": [["勢至菩薩の真言","オン・サンザンザンサク・ソワカ","「サク」は勢至菩薩を表す音（種子）です"]],
+"shnote": "",
+"secs": [["観音との見分け方",{"$myth":[["勢至菩薩","頭の宝冠に水瓶をのせ、両手を合わせている。"],["観音菩薩","頭の宝冠に小さな仏（化仏）をのせ、蓮台を持っていることが多い。"]]}],["法然と勢至菩薩","浄土宗を開いた法然の幼い名前は「勢至丸」でした。そのため法然は、勢至菩薩の生まれ変わりだともいわれました。"],["干支の守り本尊",{"$ref":"MAMORI"}]],
+"rel": [["阿弥陀三尊",[["阿弥陀如来","中尊","amida"],["聖観音","左の脇侍","shokannon"]]],["干支の守り本尊",{"$ref":"R8"}],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["関係するお経",[["観無量寿経","王妃の悲劇から始まり、極楽と","kanmuryojukyo"]]]],
+"src": "『観無量寿経』、浄土宗の資料。",
+"prompt": "Heian-period Japanese Buddhist painting, soft greens and gold, calm and luminous.\nSeishi Bosatsu (Mahasthamaprapta), bodhisattva standing on a lotus with hands joined in prayer, a small water vase on the front of the jeweled crown, gentle radiant light emanating from the body, flowing scarves.\nBackground: sage green sky with clouds and soft rays.\nSage green, gold and ivory palette, no text, no modern elements, no anime style.\n--ar 3:4"
+}

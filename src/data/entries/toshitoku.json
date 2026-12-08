@@ -1,0 +1,22 @@
+{
+"no": "G01160",
+"id": "toshitoku",
+"name": "歳徳神",
+"yomi": "としとくじん",
+"kind": "神",
+"ch": "恵",
+"col": "#e0a020",
+"short": "その年の福をもたらす神。この神がいる方角が「恵方」。",
+"keys": ["開運","商売繁盛"],
+"tags": [],
+"facts": [["分類","神（神道・陰陽道）"],["別名","年神、恵方神"],["ゆかり","恵方（その年の縁起のよい方角）"],["姿","美しい姫の姿で描かれることが多い"]],
+"gtitle": "ご利益",
+"hook": "この神がいる方角が<strong>恵方</strong>。その年の福の神です。",
+"cards": [["福","開運","一年の福","#c99a00"],["始","新年","お正月の神","#d23a1c"],["導","方角","恵方を向く","#2f6fd6"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "陰陽道で、その年の福徳をつかさどる神です。毎年いる方角が変わり、その方角は「恵方」と呼ばれて、何をするにも縁起がよいとされました。お正月に迎える年神（大年神）と同じ神とも考えられ、恵方に向けて歳徳棚という神棚をまつる地域もあります。",
+"secs": [["恵方巻","節分に恵方を向いて太巻きを丸かぶりする「恵方巻」も、この恵方の考え方にもとづいています。"],["恵方参り","お正月に、その年の恵方にある神社やお寺にお参りする「恵方参り」が、初詣のはじまりの一つともいわれます。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["大年神","年神","otoshi"],["金神","方位の神","konjin"],["大将軍","方位の神","daishogun"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Toshitoku-jin, a beautiful auspicious goddess in Heian robes descending from the lucky direction with New Year pine and treasures, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

@@ -1,0 +1,23 @@
+{
+"no": "G10190",
+"id": "ymir",
+"name": "ユミル",
+"yomi": "Ymir",
+"kind": "世界の神話",
+"ch": "巨",
+"col": "#8a9ab0",
+"short": "世界のはじまりにいた原初の巨人。その体から世界がつくられた。",
+"keys": ["開運"],
+"tags": ["世界の神話","北欧神話"],
+"facts": [["分類","北欧神話の神"],["生まれ","氷と炎が出会った場所から生まれた"],["最期","オーディンたちに倒された"]],
+"gtitle": "司るもの",
+"hook": "その体から<strong>大地も海も空も</strong>つくられた、原初の巨人です。",
+"cards": [["始","はじまり","世界の始まり","#c99a00"],["大","スケール","世界そのもの","#6a7a9a"],["生","生み出す力","体から世界が","#3f9b3a"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "世界のはじまり、氷の国と炎の国のあいだの深い裂け目で生まれた原初の巨人です。オーディンと兄弟たちはユミルを倒し、その肉から大地を、血から海を、骨から山を、頭蓋骨から空をつくったといわれます。",
+"secs": [["牝牛アウズンブラ","ユミルは、氷から生まれた牝牛アウズンブラの乳を飲んで育ちました。アウズンブラが塩辛い氷をなめると、そこからオーディンの祖父が現れたといわれます。"],["世界の材料","巨人の体から世界をつくる話は、中国の盤古の神話など、世界各地に見られます。"]],
+"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["オーディン","倒した神","odin"],["だいだらぼっち","日本の巨人","daidarabotchi"]]]],
+"src": "『詩のエッダ』、スノッリ『散文のエッダ』。",
+"prompt": "Epic Nordic illustration inspired by Viking-age carvings, Ymir, a colossal frost giant in the primordial void between ice and fire, the world forming from his body, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "氷、巨体"
+}

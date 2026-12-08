@@ -1,0 +1,22 @@
+{
+"no": "G10080",
+"id": "freyr",
+"name": "フレイ",
+"yomi": "Freyr",
+"kind": "世界の神話",
+"ch": "穣",
+"col": "#3f9b3a",
+"short": "太陽と雨、豊作と平和をもたらす豊穣の神。",
+"keys": ["商売繁盛","縁結び","健康"],
+"tags": ["世界の神話","北欧神話","ヴァン神族","豊穣"],
+"facts": [["分類","北欧神話の神（ヴァン神族）"],["司るもの","豊作、太陽の光と雨、平和、繁栄"],["妹","フレイヤ"],["持ち物","黄金のイノシシ・グリンブルスティ、たためる船スキーズブラズニル"],["治める国","妖精の国アールヴヘイム"]],
+"gtitle": "司るもの",
+"hook": "太陽と雨をめぐらせて<strong>豊作と平和</strong>をもたらす、実りの神です。",
+"cards": [["実","豊作・繁栄","実りの神","#3f9b3a"],["和","平和","争いのない世","#2f6fd6"],["縁","愛と結婚","巨人の娘ゲルズとの恋","#d6489a"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "フレイヤの兄で、太陽の光と雨を司り、豊作と平和、繁栄をもたらす神です。黄金の毛をもつイノシシ「グリンブルスティ」に乗り、たたむとポケットに入るほど小さくなる魔法の船をもっています。",
+"secs": [["ひと目ぼれの代償","フレイは巨人の娘ゲルズにひと目ぼれし、結婚のために、ひとりでに戦う魔法の剣を手放しました。そのため、ラグナロクでは剣を持たずに戦うことになると予言されています。"]],
+"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["フレイヤ","妹","freyja"],["太陽","太陽の光の神","sun"]]]],
+"src": "『詩のエッダ』、スノッリ『散文のエッダ』（13世紀）。",
+"prompt": "Epic Nordic illustration inspired by Viking-age carvings and Romantic painting, Freyr, the god of harvest with a golden wreath of wheat, riding a shining golden-bristled boar across sunny fields, aurora sky and fjord, original design, not based on any film, comic or game character, no text. --ar 3:4"
+}

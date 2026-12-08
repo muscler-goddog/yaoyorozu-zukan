@@ -1,0 +1,22 @@
+{
+"no": "B06010",
+"id": "shokyo",
+"name": "青頸観音",
+"yomi": "しょうきょうかんのん",
+"kind": "仏",
+"ch": "頸",
+"col": "#3a5aa8",
+"short": "毒を飲んで人々を救ったため、首が青くなった観音。三十三観音の一つ。",
+"keys": ["健康","厄除け"],
+"tags": ["三十三観音","毒消し"],
+"facts": [["分類","仏（菩薩）"],["姿","青い首"],["由来","インドのシヴァ神の神話（ニーラカンタ＝青い首の者）"],["ご利益","毒や災いを除く"]],
+"gtitle": "ご利益",
+"hook": "世界を救うため<strong>毒を飲みこんだ</strong>、首の青い観音さまです。",
+"cards": [["癒","毒消し","病や毒を除く","#3f9b3a"],["救","救い","身をていして守る","#3f9b8a"],["守","厄除け","災いを飲みこむ","#3a3a3a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "首が青い観音で、三十三観音の一つです。インド神話で、神々が不老不死の薬を作るために海をかきまぜたとき、世界をほろぼすほどの猛毒が出てきたので、シヴァ神がそれを飲みこんで人々を救い、そのために喉が青くなったという話がもとになっているといわれます。",
+"secs": [["ニーラカンタ","シヴァ神の別名ニーラカンタは「青い首の者」という意味です。"],["観音の大悲","人々の苦しみを自分が引き受ける姿は、観音の大きな慈悲を表しています。"]],
+"rel": [["三十三観音",[["三十三観音","グループ","sanjusankannon"]]],["ゆかりの神",[["シヴァ","もとの神話","shiva"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Shokyo Kannon, a compassionate bodhisattva with a softly glowing blue throat seated on a rock, cosmic ocean behind, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

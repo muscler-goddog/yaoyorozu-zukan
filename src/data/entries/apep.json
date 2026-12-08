@@ -1,0 +1,23 @@
+{
+"no": "G15200",
+"id": "apep",
+"name": "アペプ",
+"yomi": "Apep ／ アポフィス",
+"kind": "世界の神話",
+"ch": "蛇",
+"col": "#4a2a4a",
+"short": "太陽の船を毎晩おそう、混沌の大蛇。",
+"keys": ["厄除け"],
+"tags": ["世界の神話","エジプト神話"],
+"facts": [["分類","エジプト神話の神"],["姿","巨大な蛇"],["敵","太陽神ラー"],["表すもの","混沌、闇"]],
+"gtitle": "司るもの",
+"hook": "毎晩<strong>太陽の船</strong>をおそう、混沌と闇の大蛇です。",
+"cards": [["守","厄除け","闇に打ち勝つ","#3a3a3a"],["戒","戒め","混沌への用心","#4a2a4a"],["勝","勝運","毎晩の勝利","#d23a1c"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "夜のあいだ冥界を進む太陽神ラーの船を、毎晩待ちぶせしておそう巨大な蛇です。混沌と闇そのものを表し、ラーやセトたちとの戦いに敗れては、また次の夜によみがえると考えられました。日食や嵐は、アペプが一時的に勝ったしるしとされました。",
+"secs": [["アペプを退ける儀式","神官たちはアペプの姿をろうや紙で作って、踏みつけたり燃やしたりする儀式で、太陽の旅の安全を祈りました。"],["小惑星アポフィス","地球に接近することで知られる小惑星「アポフィス」は、アペプのギリシャ語名からつけられました。"]],
+"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["ゆかりの神",[["ラー","戦う相手","ra"],["セト","船を守る","set"],["ヨルムンガンド","北欧の大蛇","jormungandr"]]]],
+"src": "古代エジプトの神話と信仰。",
+"prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, Apep, a colossal shadowy serpent rising from dark underworld waters to attack a glowing solar boat, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"energy": [[],["恐れ"]]
+}

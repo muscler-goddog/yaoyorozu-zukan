@@ -1,0 +1,23 @@
+{
+"no": "G00850",
+"id": "yasakatome",
+"name": "八坂刀売神（ヤサカトメ）",
+"yomi": "やさかとめのかみ",
+"kind": "神",
+"ch": "諏",
+"col": "#5a8ab0",
+"short": "諏訪大社下社の女神。タケミナカタの妻。",
+"keys": ["縁結び","健康"],
+"tags": ["諏訪大社","御神渡り","夫婦"],
+"facts": [["分類","神（神道）"],["夫","建御名方神"],["主な神社","諏訪大社 下社（春宮・秋宮）"],["ゆかり","諏訪湖の御神渡り"]],
+"gtitle": "ご利益",
+"hook": "冬の諏訪湖に<strong>恋の通り道</strong>ができる、と語られる女神です。",
+"cards": [["縁","縁結び","夫婦の通い路","#d6489a"],["和","夫婦円満","諏訪の夫婦神","#3f9b8a"],["水","水の恵み","湖の女神","#5a8ab0"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "長野の諏訪大社の下社にまつられる女神で、上社の建御名方神の妻とされます。古事記や日本書紀には登場しませんが、諏訪の地で古くから信仰されてきました。湖の女神とも、養蚕や機織りの女神ともいわれます。",
+"secs": [["御神渡り","真冬に諏訪湖が全面凍結すると、氷が盛り上がって湖を横切る筋ができることがあります。これは上社の男神が、下社の女神のもとへ通った跡だといわれ、「御神渡り（おみわたり）」と呼ばれます。"],["御柱祭","諏訪大社では、7年に一度（数えで）、巨木を山から引き出して社殿の四隅に立てる「御柱祭」が行われます。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["建御名方神","夫","takeminakata"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Yasakatome, a graceful lake goddess walking across a frozen lake on a ridge of upheaved ice under winter moonlight, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "諏訪湖、御神渡り"
+}

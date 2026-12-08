@@ -1,0 +1,23 @@
+{
+"no": "B15440",
+"id": "rasetsuten",
+"name": "羅刹天",
+"yomi": "らせつてん",
+"kind": "仏",
+"ch": "刹",
+"col": "#5a2a3a",
+"short": "十二天の一つ、南西を守る神。もとは人を食う鬼・羅刹の王。",
+"keys": ["厄除け"],
+"tags": ["十二天","胎蔵界","外金剛部院"],
+"facts": [["分類","仏（天部）"],["もとの神","ニルリティ（破壊の神）、羅刹"],["方角","南西（十二天）"],["乗りもの","白い獅子"],["曼荼羅","胎蔵界曼荼羅の外金剛部院"]],
+"gtitle": "ご利益",
+"hook": "恐ろしい鬼の王が、<strong>仏教の守り神</strong>になった姿です。",
+"cards": [["守","厄除け","鬼門の裏を守る","#5a2a3a"],["力","力","鬼の王の強さ","#d23a1c"],["戒","戒め","悪をしりぞける","#3a3a3a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "インドで人を食べる恐ろしい鬼とされた羅刹の王が、仏教に取り入れられて守り神になったもので、十二天の一つとして南西を守ります。よろいを着て剣を持ち、白い獅子に乗る姿で表されます。南西は「裏鬼門」にあたり、その方角を守る神ともいえます。",
+"secs": [["羅刹","羅刹は、もとはインドの鬼の一族で、毘沙門天に従う守り神にもなりました。"]],
+"rel": [["十二天",{"$ref":"R12TEN"}],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["ゆかりの存在",[["ラークシャサ","インドの羅刹","rakshasa"],["毘沙門天","羅刹を従える","bishamon"]]]],
+"src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, Rasetsuten, a fierce armored guardian deity with a sword riding a white lion, dark storm clouds, protective rather than menacing, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "剣、白い獅子"
+}

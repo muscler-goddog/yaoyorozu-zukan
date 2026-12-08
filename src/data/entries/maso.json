@@ -1,0 +1,23 @@
+{
+"no": "G80090",
+"id": "maso",
+"name": "媽祖",
+"yomi": "まそ",
+"kind": "世界の神話",
+"ch": "媽",
+"col": "#c94a6a",
+"short": "海で人々を救った少女が神になった、航海安全の女神。",
+"keys": ["厄除け","健康"],
+"tags": ["世界の神話","中国神話","海の女神","航海安全","天上聖母"],
+"facts": [["分類","中国の神・仙人"],["実在とされる人物","宋代、福建の林黙娘（10世紀）"],["神としての名","天上聖母、天后"],["お供","千里眼と順風耳"],["日本の主な廟","横浜媽祖廟"]],
+"gtitle": "司るもの",
+"hook": "嵐の海で<strong>船乗りを救った</strong>少女が神さまに。海の安全を守る女神です。",
+"cards": [["海","航海安全","海の守り","#c94a6a"],["救","救い","困った人を助ける","#3f9b8a"],["家","家内安全","母のような守り","#d6489a"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "10世紀の中国・福建の漁村に生まれた林黙娘という少女が、不思議な力で嵐の海から漁師や家族を救ったと伝えられ、若くして亡くなったあと、海の女神としてまつられるようになりました。台湾や東南アジア、沖縄などで広く信仰されています。",
+"secs": [["千里眼と順風耳","媽祖のそばには、遠くまで見える「千里眼」と、遠くの音を聞きとる「順風耳」という二人の鬼神が仕えています。"]],
+"rel": [["中国の神々",{"$ref":"RCHN"}],["海の守り",[["ワタツミ","日本の海の神","watatsumi"],["龍神","水の神","ryujin"]]]],
+"src": "中国の古典（『山海経』『淮南子』『三国志演義』『西遊記』など）、各地の廟の由緒。",
+"prompt": "Traditional Chinese gongbi painting style with fine lines and mineral colors, Mazu, a kind young sea goddess in an imperial phoenix crown and red robes standing above stormy waves calming the sea for fishing boats, two guardian spirits beside her, original design not based on any manga, anime or game, no text. --ar 3:4",
+"sym": "赤い衣、千里眼と順風耳"
+}

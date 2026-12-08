@@ -1,0 +1,22 @@
+{
+"no": "B15610",
+"id": "shukongoshin",
+"name": "執金剛神",
+"yomi": "しゅこんごうじん",
+"kind": "仏",
+"ch": "執",
+"col": "#6a4a3a",
+"short": "金剛杵を持って仏を守る神。仁王（金剛力士）のもとになった。",
+"keys": ["厄除け","勝運"],
+"tags": ["金剛杵","仁王","東大寺"],
+"facts": [["分類","仏（天部）"],["持ち物","金剛杵"],["姿","よろいを着た一体の武神"],["関係","二体に分かれて仁王（金剛力士）になった"],["有名な像","東大寺法華堂（三月堂）の秘仏（毎年12月16日に公開）"]],
+"gtitle": "ご利益",
+"hook": "金剛杵を手に仏を守る、<strong>仁王さまの原型</strong>です。",
+"cards": [["守","厄除け","仏を守る","#6a4a3a"],["勝","勝運","武神の力","#d23a1c"],["固","ゆるがない","金剛の心","#2f6fd6"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "金剛杵という武器を手に持って、仏を守る神です。インドではお釈迦さまのそばにいつも付き従う守護者とされました。もとは一体の神でしたが、寺の門を守る二体の仁王（金剛力士）は、この執金剛神が二つに分かれたものだと考えられています。",
+"secs": [["東大寺の秘仏","東大寺法華堂の執金剛神立像は奈良時代の塑像で、ふだんは非公開の秘仏です。毎年12月16日の良弁僧正の命日だけ公開され、当時の色彩がよく残っています。"]],
+"rel": [["ゆかりの存在",[["金剛力士（仁王）","二体に分かれた姿","nio"],["金剛薩埵","金剛杵を持つ菩薩","kongosatta"],["インドラ","ヴァジュラの神","indra"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Shukongoshin, a fierce armored guardian deity raising a vajra above his head, vivid ancient colors, dim temple hall, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

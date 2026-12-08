@@ -1,0 +1,23 @@
+{
+"no": "G01020",
+"id": "okamuzumi",
+"name": "意富加牟豆美命（オオカムヅミ）",
+"yomi": "おおかむづみのみこと",
+"kind": "神",
+"ch": "桃",
+"col": "#e88aa0",
+"short": "黄泉の軍勢を追いはらった桃の実に、イザナギが与えた神の名。",
+"keys": ["厄除け","健康"],
+"tags": ["桃","魔除け","黄泉比良坂"],
+"facts": [["分類","神（神道）"],["正体","桃の実"],["活躍","黄泉の軍勢に投げつけられ、追いはらった"],["イザナギのことば","苦しむ人々を助けよ"]],
+"gtitle": "ご利益",
+"hook": "鬼を追いはらった<strong>桃の実</strong>が、神さまの名前をもらいました。",
+"cards": [["守","魔除け","邪気を払う","#3a3a3a"],["健","健康","桃の生命力","#3f9b3a"],["救","助け","苦しむ人を救う","#e88aa0"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "黄泉比良坂まで逃げてきたイザナギは、坂のふもとに生えていた桃の木から実を三つとって投げつけ、追ってきた黄泉の軍勢を追い返しました。イザナギは桃に「私を助けたように、人々が苦しむときにも助けておくれ」と言い、オオカムヅミという名を与えたといわれます。",
+"secs": [["桃と魔除け","桃は中国でも古くから邪気をはらう果物とされ、桃太郎が鬼退治をするお話にもつながっていると考えられています。"],["ひな祭り","ひな祭りに桃の花をかざるのも、魔除けの意味があるといわれます。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["イザナギ・イザナミの物語",[["伊邪那岐命","","izanagi"],["伊邪那美命","","izanami"]]],["ゆかりの存在",[["八雷神","追いはらった","yaikazuchi"],["鬼","桃と鬼","oni"],["西王母","不老の桃","seioubo"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Okamuzumi, three glowing sacred peaches on a branch at the foot of a dark slope, shadows fleeing from their light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "桃の実"
+}

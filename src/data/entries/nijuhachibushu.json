@@ -1,0 +1,23 @@
+{
+"no": "B15630",
+"id": "nijuhachibushu",
+"name": "二十八部衆",
+"yomi": "にじゅうはちぶしゅう",
+"kind": "仏",
+"ch": "廿",
+"col": "#8a6a4a",
+"short": "千手観音につき従い、信じる人を守る二十八の神々。",
+"keys": ["厄除け","勝運"],
+"tags": ["千手観音","三十三間堂"],
+"facts": [["分類","仏（天部）"],["主人","千手観音"],["メンバーの例","那羅延堅固、密迹金剛、婆藪仙人、摩和羅女、迦楼羅王、阿修羅王、毘沙門天、大弁功徳天など"],["有名な像","三十三間堂（京都、鎌倉時代、国宝）"]],
+"gtitle": "ご利益",
+"hook": "<strong>千手観音</strong>を守る、二十八人の個性ゆたかな神々です。",
+"cards": [["守","守護","千手観音の眷属","#3a3a3a"],["和","チーム","二十八人の力","#3f9b8a"],["勝","勝運","さまざまな力","#d23a1c"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "千手観音を信じる人々を守る二十八の神々で、千手観音の眷属（家来）とされます。インドの神々や鬼神、仙人、女神などさまざまな存在がいて、阿修羅や迦楼羅など八部衆と重なるメンバーもいます。京都の三十三間堂には、1001体の千手観音とともに、二十八部衆の像がずらりとならんでいます。",
+"secs": [["三十三間堂","三十三間堂の二十八部衆像は鎌倉時代につくられ、風神・雷神像とあわせて国宝に指定されています。"],["婆藪仙人","やせこけた老人の婆藪仙人など、ほかの仏像にはない、人間らしい姿の像も見どころです。"]],
+"rel": [["ゆかりの存在",[["千手観音","主人","senju"],["風神","いっしょにまつられる","fujin"],["雷神","いっしょにまつられる","raijin"],["八部衆","重なる神々","hachibushu"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, twenty-eight diverse guardian deities lined up before a hall of a thousand golden Kannon statues, warriors, sages and goddesses, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "二十八の守り神"
+}

@@ -1,0 +1,22 @@
+{
+"no": "B05990",
+"id": "ryuzu",
+"name": "龍頭観音",
+"yomi": "りゅうずかんのん",
+"kind": "仏",
+"ch": "龍",
+"col": "#2a8a7a",
+"short": "雲の上の龍に乗った観音。三十三観音の一つ。",
+"keys": ["厄除け","勝運"],
+"tags": ["三十三観音","龍"],
+"facts": [["分類","仏（菩薩）"],["姿","雲の中の龍の背に乗る"],["由来","観音経で、天や龍の姿で教えを説くこと"]],
+"gtitle": "ご利益",
+"hook": "雲間の<strong>龍の背</strong>に乗って現れる、勇ましい観音さまです。",
+"cards": [["守","厄除け","龍の守り","#3a3a3a"],["勝","勝運","龍の勢い","#d23a1c"],["昇","上昇","運気上昇","#2a8a7a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "雲の中を進む龍の背に乗った姿の観音で、三十三観音の一つです。観音経で、観音菩薩は救う相手に合わせて天や龍の姿にもなって教えを説くとされることから生まれた姿です。水墨画の題材として多く描かれました。",
+"secs": [["龍と観音","龍は水や雨をつかさどる霊獣で、龍頭観音は雨乞いや水難除けの観音としても信仰されました。"],["浅草寺","東京の浅草寺の境内には、龍の口から水が出る手水舎の上に龍神像がまつられています。"]],
+"rel": [["三十三観音",[["三十三観音","グループ","sanjusankannon"],["滝見観音","なかま","takimi"]]],["ゆかりの存在",[["龍","龍","ryu"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Ryuzu Kannon, a serene bodhisattva standing on the back of a coiling dragon riding through clouds, ink and gold, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

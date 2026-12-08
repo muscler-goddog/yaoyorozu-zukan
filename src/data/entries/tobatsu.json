@@ -1,0 +1,22 @@
+{
+"no": "B15710",
+"id": "tobatsu",
+"name": "兜跋毘沙門天",
+"yomi": "とばつびしゃもんてん",
+"kind": "仏",
+"ch": "兜",
+"col": "#5a5a7a",
+"short": "大地の女神に両足を支えられて立つ、異国風のよろいの毘沙門天。",
+"keys": ["勝運","厄除け"],
+"tags": ["毘沙門天","地天","東寺"],
+"facts": [["分類","仏（天部）"],["姿","西域風の長いよろい、高い冠"],["足もと","地天女と二体の鬼"],["有名な像","東寺（京都、唐時代、国宝）"],["伝承","平安京の羅城門の楼上に安置されていたといわれる"]],
+"gtitle": "ご利益",
+"hook": "大地の女神に<strong>足を支えられて</strong>立つ、都を守る毘沙門天です。",
+"cards": [["守","国の守り","都を守る","#3a3a3a"],["勝","勝運","武神の力","#d23a1c"],["固","ゆるがない","大地に立つ","#5a5a7a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "西域（中央アジア）風の長いよろいを着て、大地の女神・地天女の手のひらの上に立つ、特別な姿の毘沙門天です。中国の西域の兜跋国に現れて、敵を退けたという伝説にちなむ名前ともいわれます。都や国を外敵から守る仏として信仰されました。",
+"secs": [["羅城門の毘沙門","京都・東寺の兜跋毘沙門天像は唐の時代につくられたもので、もとは平安京の正門・羅城門の上にまつられていたと伝えられます。"],["地天女","足もとの女神は、大地の女神・地天とされます。"]],
+"rel": [["ゆかりの存在",[["毘沙門天","もとの姿","bishamon"],["地天","支える女神","chiten"],["クベーラ","インドの姿","kubera"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Tobatsu Bishamonten, a tall armored guardian in long Central Asian armor standing on the upturned palms of an earth goddess, two small demons at her side, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

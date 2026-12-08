@@ -1,0 +1,22 @@
+{
+"no": "G10200",
+"id": "surtr",
+"name": "スルト",
+"yomi": "Surtr",
+"kind": "世界の神話",
+"ch": "炎",
+"col": "#e04a1a",
+"short": "炎の国ムスペルヘイムの巨人。世界の終わりに世界を焼きつくす。",
+"keys": ["勝運","厄除け"],
+"tags": ["世界の神話","北欧神話"],
+"facts": [["分類","北欧神話の神"],["すみか","炎の国ムスペルヘイム"],["武器","炎の剣"],["役割","ラグナロクで世界を焼きつくす"]],
+"gtitle": "司るもの",
+"hook": "<strong>炎の剣</strong>で世界の終わりに世界を焼きつくす、炎の巨人です。",
+"cards": [["勝","強さ","最強の炎","#d23a1c"],["浄","リセット","焼いて新しく","#e06a1a"],["守","炎の国の守り","国境を守る","#3a3a3a"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "炎の国ムスペルヘイムを守る巨人で、炎の剣を持っています。世界の終わりの戦い「ラグナロク」では、炎の巨人たちを率いて神々と戦い、豊穣の神フレイを倒し、最後には世界全体を炎で焼きつくすといわれます。",
+"secs": [["ムスペルヘイム","炎の国ムスペルヘイムの熱が、氷の国ニヴルヘイムの氷とまじわって、世界のはじまりの生命が生まれたといわれます。"],["その後","焼けた世界からは、やがて新しい緑の大地が現れると語られています。"]],
+"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["フレイ","戦う相手","freyr"],["火之迦具土神","日本の火の神","kagutsuchi"]]]],
+"src": "『詩のエッダ』、スノッリ『散文のエッダ』。",
+"prompt": "Epic Nordic illustration inspired by Viking-age carvings, Surtr, a towering fire giant wielding a blazing sword over a burning world at Ragnarok, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

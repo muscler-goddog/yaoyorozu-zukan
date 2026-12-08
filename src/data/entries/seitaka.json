@@ -1,0 +1,22 @@
+{
+"no": "B15690",
+"id": "seitaka",
+"name": "制吒迦童子",
+"yomi": "せいたかどうじ",
+"kind": "仏",
+"ch": "吒",
+"col": "#c84a2a",
+"short": "不動明王の右に立つ、赤い肌のやんちゃな童子。",
+"keys": ["勝運","厄除け"],
+"tags": ["不動明王","八大童子"],
+"facts": [["分類","仏（天部・童子）"],["位置","不動明王の向かって左（不動の右脇侍）"],["姿","赤い肌、金剛棒を持つ、いたずらっぽい表情"],["相棒","矜羯羅童子"]],
+"gtitle": "ご利益",
+"hook": "赤い肌に<strong>金剛棒</strong>を持つ、ちょっぴり生意気な少年です。",
+"cards": [["勝","勝運","元気な力","#d23a1c"],["守","厄除け","悪をはらう","#3a3a3a"],["自","自分らしさ","個性を大切に","#c99a00"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "不動明王の脇侍として、矜羯羅童子と左右に並ぶ少年の姿の童子です。赤い肌で金剛棒を持ち、口をとがらせたような、少し反抗的でいたずらっぽい表情をしているのが特徴です。不動明王に仕える八大童子の一人でもあります。",
+"secs": [["運慶の名作","高野山・金剛峯寺の制吒迦童子像は、生き生きとした少年の表情で、運慶の傑作として知られています。"],["名前の意味","「制吒迦」は、言うことを聞かない、自分の考えをもつ従者という意味だといわれます。"]],
+"rel": [["不動明王の童子",[["不動明王","仕える主","fudo"],["矜羯羅童子","相棒","kongara"],["慧光童子","八大童子","ekodoji"],["慧喜童子","八大童子","ekidoji"],["阿耨達童子","八大童子","anokutatsudoji"],["指徳童子","八大童子","shitokudoji"],["烏倶婆誐童子","八大童子","ugubagadoji"],["清浄比丘","八大童子","shojobiku"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Seitaka Doji, a spirited red-skinned boy attendant gripping a vajra staff with a mischievous pout beside flames, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

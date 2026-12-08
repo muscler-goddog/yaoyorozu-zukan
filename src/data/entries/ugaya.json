@@ -1,0 +1,23 @@
+{
+"no": "G00500",
+"id": "ugaya",
+"name": "鵜葺草葺不合命（ウガヤフキアエズ）",
+"yomi": "うがやふきあえずのみこと",
+"kind": "神",
+"ch": "鵜",
+"col": "#5a7a8a",
+"short": "産屋の屋根を鵜の羽でふき終わる前に生まれた神。神武天皇の父。",
+"keys": ["健康","縁結び"],
+"tags": ["安産","日向"],
+"facts": [["分類","神（神道）"],["父母","火遠理命（山幸彦）と豊玉毘売"],["妻","玉依毘売"],["子","神武天皇など"],["主な神社","鵜戸神宮（宮崎）"]],
+"gtitle": "ご利益",
+"hook": "産屋が完成する前に生まれた、<strong>安産と子育て</strong>の神さまです。",
+"cards": [["産","安産","すぐに生まれた神","#5a7a8a"],["育","子育て","叔母に育てられた","#d6489a"],["家","家族","神武天皇の父","#c99a00"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "山幸彦と、海の神の娘・豊玉毘売の子です。海辺に鵜の羽で屋根をふいた産屋を建てていたところ、屋根をふき終わらないうちに生まれたため、この名前がつけられました。母が海へ帰ってしまったあとは、母の妹の玉依毘売に育てられ、のちに彼女と結婚して神武天皇の父になりました。",
+"secs": [["鵜戸神宮","宮崎の鵜戸神宮は、海に面した洞窟の中に本殿がある神社で、産屋の跡と伝えられています。崖の下の亀石のくぼみに「運玉」を投げ入れる願かけが有名です。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["家族",[["火遠理命","父","hoori"],["豊玉毘売","母","toyotamahime"],["玉依毘売","妻・育ての親","tamayori"],["神武天皇","子","jimmu"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, a newborn divine child glowing in a seaside cave birthing hut with a half-finished roof of cormorant feathers, waves outside, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "鵜の羽の産屋"
+}

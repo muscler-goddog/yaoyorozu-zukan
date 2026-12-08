@@ -1,0 +1,23 @@
+{
+"no": "D00120",
+"id": "behemoth",
+"name": "ベヘモット",
+"yomi": "Behemoth",
+"kind": "悪魔",
+"ch": "獣",
+"col": "#5a4a3a",
+"short": "旧約聖書ヨブ記に登場する、陸の巨大な獣。",
+"keys": [],
+"tags": ["旧約聖書","巨獣","キリスト教"],
+"facts": [["分類","悪魔"],["登場","旧約聖書ヨブ記40章"],["姿","カバやゾウにたとえられる巨大な獣"],["対になる存在","海の怪物レヴィアタン"],["後世の扱い","中世以降、暴食の悪魔ともされた"]],
+"gtitle": "象徴するもの",
+"hook": "<strong>陸の最強の獣</strong>。海のレヴィアタンと対になる存在です。",
+"cards": [["大","スケール","陸でいちばん大きい","#5a4a3a"],["強","力","神の創造の力","#d23a1c"],["戒","戒め","おごりへの警告","#3a3a3a"]],
+"gnote": {"$ref":"DNOTE"},
+"lead": "旧約聖書ヨブ記40章で、神が自ら作った最高の生き物として語る、陸の巨大な獣です。カバやゾウのような姿にたとえられ、海の怪物レヴィアタンと対になる存在とされます。中世以降の悪魔学では、暴食をつかさどる悪魔としても描かれました。",
+"secs": [["バハムート","アラビアの伝承の巨大な魚バハムートの名前は、ベヘモットに由来するといわれます。"]],
+"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["レヴィアタン","海の怪物","leviathan"],["バハムート","名前のもと","bahamut"]]]],
+"src": "旧約聖書ヨブ記、中世の悪魔学。",
+"prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, mysterious rather than gory, no seals or sigils, Behemoth, a colossal ancient land beast resembling a giant hippopotamus with an iron-like hide wading through a primordial river, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"energy": [["豊かさ","勇気"],["欲","怠け"]]
+}

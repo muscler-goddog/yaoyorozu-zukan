@@ -1,0 +1,23 @@
+{
+"no": "G00960",
+"id": "mikumari",
+"name": "水分神（ミクマリ）",
+"yomi": "みくまりのかみ",
+"kind": "神",
+"ch": "分",
+"col": "#3a9ab0",
+"short": "山から流れる水を田に分け配る神。「みこもり」から子守りの神にも。",
+"keys": ["健康","商売繁盛"],
+"tags": ["水","農業","子授け"],
+"facts": [["分類","神（神道）"],["種類","天之水分神、国之水分神"],["親","速秋津日子神・速秋津比売神"],["主な神社","吉野水分神社（奈良）、葛城水分神社など"],["ご利益","水の恵み、子授け・子育て"]],
+"gtitle": "ご利益",
+"hook": "田んぼへ<strong>水を分ける</strong>神さまが、子どもを授ける神さまにも。",
+"cards": [["水","水の恵み","水を分け配る","#3a9ab0"],["産","子授け","みこもりの神","#e88aa8"],["実","豊作","田んぼの守り","#3f9b3a"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "「水分（みくまり）」とは、山から流れ出た水が分かれるところのことで、そこにまつられた水の分配の神です。古事記では、河口の神・速秋津日子と速秋津比売の子とされます。「みくまり」がなまって「みこもり（御子守）」となり、子授けや子育ての神としても信仰されるようになりました。",
+"secs": [["本居宣長","江戸時代の国学者・本居宣長は、両親が吉野水分神社に祈って授かった子だといわれ、宣長は生涯この神社をうやまったと伝えられます。"],["吉野の桜","吉野水分神社は、吉野山の桜の名所「上千本」の近くにあります。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["水のなかま",[["速開都比売","親","hayaakitsu"],["罔象女神","水の女神","mizuhanome"],["高龗神","雨の龍神","takaokami"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Mikumari, a gentle water deity at a mountain stream dividing into channels toward rice terraces, a child sleeping nearby, cherry blossoms, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "水の分かれ目"
+}

@@ -1,0 +1,23 @@
+{
+"no": "G00200",
+"id": "futsunushi",
+"name": "経津主神（フツヌシ）",
+"yomi": "ふつぬしのかみ",
+"kind": "神",
+"ch": "剣",
+"col": "#4a6a9a",
+"short": "建御雷神とともに国譲りを成しとげた剣の神。香取神宮の祭神。",
+"keys": ["勝運","厄除け"],
+"tags": ["国譲り","香取神宮","剣"],
+"facts": [["分類","神（神道）"],["活躍","建御雷神とともに出雲へ行き、国譲りを成しとげた"],["主な神社","香取神宮（千葉）"],["名前の意味","剣で物を断ち切る「ふつ」という音からとも"]],
+"gtitle": "ご利益",
+"hook": "鹿島の建御雷神とならぶ、<strong>剣と武道の神</strong>です。",
+"cards": [["勝","勝運","武道の神","#4a6a9a"],["断","断ち切る","迷いを断つ","#3a3a3a"],["守","国の守り","東国の守護","#c99a00"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "日本書紀で、建御雷神とともに出雲へ派遣され、オオクニヌシに国を譲らせた神です。名前は剣で物をふっつりと断ち切る音を表すともいわれ、剣の神とされます。千葉の香取神宮にまつられ、茨城の鹿島神宮の建御雷神とともに、武道の神として信仰されてきました。",
+"secs": [["香取と鹿島","利根川をはさんで向かい合う香取神宮と鹿島神宮は、古くから東国を守る神社とされ、剣道や柔道の道場には両神宮の名前を書いたかけ軸がかけられることがあります。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["建御雷神","ともに国譲り","takemikazuchi"],["大国主命","国を譲った","okuninushi"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Futsunushi, a dignified warrior god in ancient armor holding a long straight sword, standing by a wide river at sunrise, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "剣"
+}
