@@ -5,11 +5,13 @@ if(document.addEventListener&&$("smodal")&&$("smodal").addEventListener){let tq=
  const SIC={cat:'<path d="M6 9h28M9 13h22M12 13v22M28 13v22M10 22h20"/><path d="M4 7q16-4 32 0"/>',attr:'<circle cx="20" cy="20" r="15"/><path d="M20 7l11.3 19.5H8.7zM20 33L8.7 13.5h22.6z"/><circle cx="20" cy="20" r="4"/>',theme:'<path d="M20 34C8 25 4 18 7 12c3-5 10-5 13 1 3-6 10-6 13-1 3 6-1 13-13 22z"/><path d="M20 13l3 8-3 6-3-6z"/>'};
  const shd=(k,t,s)=>`<div class="shd"><svg viewBox="0 0 40 40" aria-hidden="true">${SIC[k]}</svg><h3><span class="dia"></span>${t}</h3><p>${s}</p></div>`;
  const ssel=()=>{const o=[...(tt!=="すべて"?[tt]:[]),...tat,...tg];const el=$("ssel");if(el)el.textContent="選択中："+(o.length?o.join("・"):"なし")};
- const draw=()=>{$("sbody").innerHTML=`<h3 class="sqh"><span class="dia"></span>フリーワード</h3><input id="sq" type="search" placeholder="名前やキーワードでさがす" value="${esc(tq)}">
+ const SWIDE=()=>window.matchMedia&&matchMedia("(min-width:1000px)").matches;
+ const draw=()=>{const ft=document.querySelector(".sbox footer");if(ft)ft.append($("sgo"),$("sreset"));$("sbody").innerHTML=`<h3 class="sqh"><span class="dia"></span>フリーワード</h3><input id="sq" type="search" placeholder="名前やキーワードでさがす" value="${esc(tq)}">
 <div class="scols"><section class="scol">${shd("cat","カテゴリ","どの世界から探すか")}<div class="scat">${TABS.map(([n])=>`<button data-c="${n}" aria-pressed="${n===tt}">${n}</button>`).join("")}</div></section>
 <section class="scol">${shd("attr","属性","惹かれるエネルギー")}<div class="sgrid attr">${ATTR.map(atile).join("")}</div></section>
 <section class="scol">${shd("theme","テーマ","今の自分と向き合う")}<div class="sgrid">${[...NE,...NT].map(tile).join("")}</div></section></div><p class="shint">属性・テーマは複数えらべます。同じ項目の中ではどれかに当てはまるもの、カテゴリ・属性・テーマはすべてに当てはまるものを表示します。</p>`;
   ssel();
+  if(SWIDE()){const q0=$("sq"),row=document.createElement("div");row.className="sqrow";q0.before(row);row.append(q0,$("sgo"),$("sreset"))}
   $("sq").addEventListener("input",e=>{tq=e.target.value})};
  const open=()=>{tat=[...ga];tq=q;tt=tab;tg=[...gs];draw();$("smodal").hidden=false;document.documentElement.style.overflow="hidden";setTimeout(()=>$("smodal").classList.add("show"),10)};
  const close=()=>{$("smodal").classList.remove("show");document.documentElement.style.overflow="";setTimeout(()=>$("smodal").hidden=true,220)};
