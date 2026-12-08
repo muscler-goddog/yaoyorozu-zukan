@@ -16,7 +16,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "十大弟子の一人で、お釈迦さまの短いことばを、くわしくわかりやすく解説するのが得意だったことから「論議第一」と呼ばれました。故郷のアヴァンティ地方で教えを広め、多くの人を弟子にしたといわれます。",
 "secs": [["老婆の話","貧しさに苦しむ老婆に「貧しさを売りなさい」と教え、水を一杯ささげることで功徳を積ませた、という話が伝わっています。"],["解説の名手","お経の中には、お釈迦さまの短い教えを迦旃延がくわしく説明する場面が多く出てきます。"]],
-"rel": [["羅漢",{"$ref":"RRAKAN"}],["十大弟子",[["十大弟子","グループ","juudaideshi"],["舎利弗","智慧第一","sharihotsu"],["目連","神通第一","mokuren"],["摩訶迦葉","頭陀第一","kasho"],["阿難","多聞第一","anan"]]]],
+"rel": [["羅漢",{"$ref":"RRAKAN"}],["十大弟子",[["十大弟子","グループ","juudaideshi"],["舎利弗","智慧第一","sharihotsu"],["目連","神通第一","mokuren"],["摩訶迦葉","頭陀第一","kasho"],["阿難","多聞第一","anan"]]],["未来の仏",[["閻浮那提金光如来","法華経で予言された未来の姿","enbunadaikonko"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Katyayana, a scholarly monk explaining teachings to students with a calm raised hand, scrolls and a quiet grove, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "論議"

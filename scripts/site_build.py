@@ -26,7 +26,7 @@ INCLUDE = re.compile(r'/\*@include ([\w./-]+)\*/')
 EMBED = re.compile(r'@embed\(img/embedded/([\w.-]+)\)')
 STYLE_BLOCK = re.compile(r'<style>\s*/\*@include ([\w./-]+)\*/\s*</style>')
 SCRIPT_BLOCK = re.compile(r'<script>\n\{\n(.*?)\n\}\n</script>', re.S)
-NOPFX = 'GBADYMKFUPCSN'
+NOPFX = 'GBADYMKFUPCSNVWQZHE'
 # 詳細ページでだけ使う項目（起動時には読まない）
 DETAIL = ('gtitle', 'hook', 'gnote', 'lead', 'secs', 'rel', 'src', 'prompt',
           'shingon', 'shnote', 'shtitle', 'shhook', 'kyo', 'ktitle', 'sym', 'prof')
