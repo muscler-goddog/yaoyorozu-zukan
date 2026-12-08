@@ -549,6 +549,8 @@ nav .navr{display:flex;align-items:center;gap:14px}
 #subtabs .crow button[data-c="星座"],.sbody .scat button[data-c="星座"]{--mc:#6f7ff0;--mot:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none' stroke='%236f7ff0' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 31l9-12 8 4 8-15 5 9'/%3E%3Ccircle cx='5' cy='31' r='1.8'/%3E%3Ccircle cx='14' cy='19' r='1.8'/%3E%3Ccircle cx='22' cy='23' r='1.8'/%3E%3Ccircle cx='30' cy='8' r='1.8'/%3E%3Ccircle cx='35' cy='17' r='1.8'/%3E%3C/svg%3E")}
 #subtabs .crow button[data-c="タロットカード"],.sbody .scat button[data-c="タロットカード"]{--mc:#b99ad9;--mot:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2040%2040'%20fill%3D'none'%20stroke%3D'%23b99ad9'%20stroke-width%3D'1.5'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%3E%3Crect%20x%3D'9'%20y%3D'4'%20width%3D'22'%20height%3D'32'%20rx%3D'3'%2F%3E%3Cpath%20d%3D'M20%2011l2.5%206.5L29%2020l-6.5%202.5L20%2029l-2.5-6.5L11%2020l6.5-2.5z'%2F%3E%3C%2Fsvg%3E")}
 #subtabs .crow button[data-c="数字"],.sbody .scat button[data-c="数字"]{--mc:#d2a8de;--mot:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none' stroke='%23d2a8de' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='20' cy='20' r='16'/%3E%3Cpath d='M20 4L33.9 28H6.1z'/%3E%3Cpath d='M20 36L6.1 12h27.8z'/%3E%3Ccircle cx='20' cy='20' r='5'/%3E%3C/svg%3E")}
+#subtabs .crow button[data-c="音・周波数"],.sbody .scat button[data-c="音・周波数"]{--mc:#7fd6d8;--mot:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none' stroke='%237fd6d8' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 20c3-10 6-10 8.5 0s5.5 10 8.5 0 6-10 8.5 0 5.5 10 8.5 0'/%3E%3Cpath d='M3 20h34' opacity='.5'/%3E%3C/svg%3E")}
+#subtabs .crow button[data-c="チャクラ"],.sbody .scat button[data-c="チャクラ"]{--mc:#e0a6cc;--mot:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none' stroke='%23e0a6cc' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='20' cy='20' r='5'/%3E%3Cpath d='M20 4q5 6 0 11q-5-5 0-11M20 36q5-6 0-11q-5 5 0 11M4 20q6-5 11 0q-5 5-11 0M36 20q-6-5-11 0q5 5 11 0'/%3E%3Ccircle cx='20' cy='20' r='16' opacity='.5'/%3E%3C/svg%3E")}
 /* 中分類のしおり：既存の装飾を活かし、下端の形だけを調整 */
 #subtabs .crow button{
  border-radius:0 0 9px 9px;
@@ -593,6 +595,8 @@ nav .navr{display:flex;align-items:center;gap:14px}
 :is(.card.vc,.kin-node)[data-kind="パワーストーン"]{--subcategory-edge-color:#b4a1d5}
 :is(.card.vc,.kin-node)[data-kind="星座"]{--subcategory-edge-color:#a3b7eb}
 :is(.card.vc,.kin-node)[data-kind="数字"]{--subcategory-edge-color:#d4b687}
+:is(.card.vc,.kin-node)[data-kind="音・周波数"]{--subcategory-edge-color:#9fd2d4}
+:is(.card.vc,.kin-node)[data-kind="チャクラ"]{--subcategory-edge-color:#d6a2c4}
 /* 大分類の和紙・墨・金箔 */
 .tabbar{
  --paper-tone:#242119;
@@ -608,6 +612,7 @@ nav .navr{display:flex;align-items:center;gap:14px}
 .tabbar:has(#tabs [aria-selected="true"][data-g="宇宙"]){--paper-tone:#192638}
 .tabbar:has(#tabs [aria-selected="true"][data-g="自然"]){--paper-tone:#252f1d}
 .tabbar:has(#tabs [aria-selected="true"][data-g="占い"]){--paper-tone:#362614}
+.tabbar:has(#tabs [aria-selected="true"][data-g="エネルギー"]){--paper-tone:#16302f}
 .tabbar::after{
  bottom:0;
  background:url("@embed(img/embedded/tabbar-edge.png)") repeat-x;

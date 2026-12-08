@@ -10,7 +10,7 @@ const culture=e=>{const k=kd(e),c=(e.facts[0]&&e.facts[0][1])||"",t=e.tags,T=TAB
  if(k==="悪魔")return {"ソロモン72柱":"西洋魔術（ゴエティア）","キリスト教悪魔":"キリスト教","グリモワール系":"西洋魔術（魔導書）","堕天使":"ユダヤ教・キリスト教","世界の悪魔":"世界の伝承"}[sn]||"";
  if(k==="妖怪")return {"日本妖怪":"日本の民間伝承","中国妖怪":"中国の伝承","欧州妖精":"ヨーロッパの民間伝承","都市伝説":"現代の都市伝説","精霊":"西洋の伝承・錬金術"}[sn]||"";
  if(k==="神獣・霊獣")return sn==="西洋"?"西洋の神話・伝承":"東アジアの神話・伝承";
- if(k==="神使")return "日本の神社信仰";if(k==="花")return t.includes("仏教の花")?"仏教":t.includes("日本の花")?"日本の文化・信仰":"世界の神話・伝承";if(k==="惑星")return "天文学（太陽系）";if(k==="星座")return "西洋占星術";if(k==="パワーストーン")return "鉱物・石の文化";if(k==="宇宙的存在")return "天文学／スピリチュアル思想";
+ if(k==="神使")return "日本の神社信仰";if(k==="花")return t.includes("仏教の花")?"仏教":t.includes("日本の花")?"日本の文化・信仰":"世界の神話・伝承";if(k==="惑星")return "天文学（太陽系）";if(k==="星座")return "西洋占星術";if(k==="パワーストーン")return "鉱物・石の文化";if(k==="宇宙的存在")return "天文学／スピリチュアル思想";if(k==="音・周波数")return t.includes("スピリチュアル")?"スピリチュアル思想（科学的な裏付けなし）":t.includes("宗教")?"物理学（音響）／宗教・文化":"物理学";if(k==="チャクラ")return "インドのヨーガ・タントラ／近代スピリチュアル思想";
  return ""};
 const relList=e=>{const g=e.rel||[];const use=g.length>1&&Array.isArray(g[0][1])&&g[0][1].length>8?g.slice(1):g;const o=[],seen=new Set([e.id]);
  for(const [,a] of use)for(const it of a||[]){const id=it[2];if(id&&byId[id]&&!seen.has(id)){seen.add(id);o.push(it)}}
@@ -35,6 +35,8 @@ const profile=e=>{const src=PROF[e.id]||e.facts;const k=kd(e);PSHOWN=new Set();c
  else if(k==="神使"){add("仕える神",pick(/^仕える神$/,1));add("主な神社",pick(/^主な神社$/,1))}
  else if(k==="花"){add("季節",pick(/^季節$/,1));add("主な花言葉（諸説あり）",pick(/^主な花言葉（諸説あり）$/,1));add("ゆかりの神話・伝承",pick(/^ゆかりの神話・伝承$/,1))}
  else if(k==="パワーストーン"){add("鉱物",pick(/^(鉱物|鉱物名|鉱物・成り立ち|主な鉱物)$/,1));add("硬度",pick(/^(硬さ|硬度)$/,1));add("誕生石",pick(/^誕生石$/,1))}
+ else if(k==="音・周波数"){add("科学的な事実",pick(/^科学的な事実$/,1));add("スピリチュアルでの説",pick(/^スピリチュアルでの説$/,1))}
+ else if(k==="チャクラ"){add("位置（伝統）",pick(/^位置（伝統）$/,1));add("元素（伝統）",pick(/^元素（伝統）$/,1));add("色（近代の対応）",pick(/^色（近代の対応）$/,1))}
  else if(k==="宇宙的存在"){add("実際の天体",pick(/^(本物の天体|実際の金星)$/,1));add("語られている説",pick(/^(説の内容|スピリチュアル)$/,1))}
  const rows=[["名称",`<span class="nmw">${fitName(e.name,13)}</span>`],["読み方",esc(e.yomi)],["別名・異称",esc(al.join("、"))],["分類",esc(cl)],["系統・文化圏",esc(culture(e))],["属性",e.at.map(a=>`<a class="pk at" href="#" data-goa="${esc(a)}">${esc(a)}</a>`).join("")],["概要",esc(e.short)],["象徴",esc(sym)],...X,
   ["テーマ",chip(e.en,"")+chip(e.sh," shd")],["こんなときに",when.map(w=>`<span class="wh">${esc(w)}</span>`).join("")],["関連項目",relList(e)]];
@@ -141,7 +143,9 @@ const TH={"すべて":["#f0b43c",""],
 "パワーストーン":["#c88aff","水晶、アメジスト、ヒスイ…。<br>石に込められてきた意味を知る。"],
 "惑星":["#5a8aff","太陽から冥王星まで。<br>星の科学と、神話の名前の由来。"],
 "星座":["#8a9aff","牡羊座から魚座まで十二星座。<br>星座の神話と、占星術での意味。"],
-"数字":["#ff8a3a","1から9、13、108、666。<br>数字にまつわる縁起と意味。"]};
+"数字":["#ff8a3a","1から9、13、108、666。<br>数字にまつわる縁起と意味。"],
+"音・周波数":["#5ac8cc","音叉、倍音、鐘、シューマン共振。<br>音と周波数の科学と、語られている説。"],
+"チャクラ":["#e07ab8","ムーラダーラからサハスラーラまで。<br>ヨーガの伝統と、近代に加わった考え。"]};
 const paintTop=()=>{const sh=$("show");const T=TABS.find(t=>t[0]===tab)||TABS[0],S=T[2].find(x=>x[0]===sub);
  const list=E.filter(e=>T[1](e)&&(!S||S[1](e))&&gmatch(e));const th=TH[tab]||TH["すべて"];
  const hero=document.querySelector(".thero");hero.hidden=!(grp==="すべて"&&tab==="すべて");hero.style.setProperty("--tc",th[0]);const tb=document.querySelector(".tabbar");tb&&tb.style.setProperty("--tc",th[0]);
