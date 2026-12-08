@@ -5636,8 +5636,9 @@ const rot=()=>{clearInterval(window._rot);const L=window._il||[];if(L.length<=3)
  window._rot=setInterval(()=>{const a=[...document.querySelectorAll(".show a.ch")];if(!a.length){clearInterval(window._rot);return}i=(i+1)%L.length;
   a.forEach(x=>x.classList.add("fade"));setTimeout(()=>{a.forEach((x,j)=>{const e=L[(i+j)%L.length];x.href="#"+e.id;x.setAttribute("aria-label",e.name);const im=x.querySelector("img");im.src=U(e.img.replace(".webp","_l.webp"));im.alt=e.name+"のイラスト"});requestAnimationFrame(()=>a.forEach(x=>x.classList.remove("fade")))},650)},5000)};
 /* ---------- router ---------- */
-const dataPage=()=>{const tsv=E.map(e=>e.name).join("\n");
- $("app").innerHTML=`<main class="wrap dpage"><h1>登録データ一覧（テスト）</h1><p>全${E.length}件。名前を1行に1件ずつ並べています。「コピー」で全件コピーできます。</p><div class="dbtn"><button id="dcopy" class="sgo">コピー</button><span id="dmsg"></span></div><textarea id="dtsv" readonly spellcheck="false">${esc(tsv)}</textarea></main>`;
+const dataPage=()=>{const all=allEntries(),fe=fortuneEntries(),tsv=all.map(e=>e.name).join("\n");
+ const fb=FORTUNE_SOURCES.map(src=>`${src.cat}${fe.filter(e=>e.fortune.src===src).length}件`).join("・");
+ $("app").innerHTML=`<main class="wrap dpage"><h1>登録データ一覧（テスト）</h1><p>全${all.length}件（図鑑${E.length}件${fb?"＋"+fb:""}）。名前を1行に1件ずつ並べています。「コピー」で全件コピーできます。</p><div class="dbtn"><button id="dcopy" class="sgo">コピー</button><span id="dmsg"></span></div><textarea id="dtsv" readonly spellcheck="false">${esc(tsv)}</textarea></main>`;
  $("dcopy").addEventListener("click",async()=>{const t=$("dtsv");try{await navigator.clipboard.writeText(t.value);$("dmsg").textContent="コピーしました"}catch(_){t.select();document.execCommand&&document.execCommand("copy");$("dmsg").textContent="選択しました（コピーできない場合は長押しでコピー）"}})};
 const tarotArcana=[
  ["愚者","崖際の旅人と白い犬","自由・出発","未知へ踏み出す","準備不足や無鉄砲さ","何を小さく試せる？"],
