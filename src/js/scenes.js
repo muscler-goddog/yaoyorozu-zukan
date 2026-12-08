@@ -1912,6 +1912,19 @@ ${mt("1200 420 L1100 300 L1020 360 L960 320 L900 420 L900 560 L1200 560","#6a3b7
 <path d="M360 230 L330 268 L350 266 L362 284 L378 262 L392 270Z" fill="#fff" opacity=".9"/><path d="M140 280 L118 306 L138 304 L150 318 L162 300Z" fill="#fff" opacity=".85"/>
 <g transform="translate(820 250)"><circle r="230" fill="#fff" opacity=".06"/></g>
 <path d="M0 560 L0 470 Q300 450 600 480 Q900 500 1200 470 L1200 560Z" fill="#2c4f6a"/><path d="M0 500 Q600 520 1200 500" stroke="#ffd9e8" stroke-width="2" fill="none" opacity=".35"/>
-${lo}`}
+${lo}`},
+tuningfork:()=>kz("tuningfork","#06101a","#1e3a4a","#cfe8f4","叉"),
+overtone:()=>kz("overtone","#080a1a","#2a2e5a","#c8ccff","倍"),
+singingbowl:()=>kz("singingbowl","#120c04","#4a3a1a","#f4d890","鉢"),
+kane:()=>kz("kane","#0c0a06","#3a3222","#e8d8b0","鐘"),
+solfeggio:()=>kz("solfeggio","#0e0614","#3e2456","#e8c8f8","律"),
+schumann:()=>kz("schumann","#020a14","#123a5a","#a8dcf0","響"),
+muladhara:()=>kz("muladhara","#140404","#4a1414","#ffb0a0","地"),
+svadhisthana:()=>kz("svadhisthana","#140a02","#4a2a10","#ffc890","水"),
+manipura:()=>kz("manipura","#141002","#4a3e10","#fff0a0","火"),
+anahata:()=>kz("anahata","#04120a","#14402a","#b8f0c8","風"),
+vishuddha:()=>kz("vishuddha","#020a16","#123056","#b0d8ff","空"),
+ajna:()=>kz("ajna","#06061a","#22225a","#c8c8ff","眼"),
+sahasrara:()=>kz("sahasrara","#0e0616","#3a1e56","#f0d8ff","千")
 };
 
