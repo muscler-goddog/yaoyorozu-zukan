@@ -111,8 +111,12 @@ const renderTabs=()=>{document.body&&document.body.dataset&&(document.body.datas
  const T=curTab();const cats=grp==="すべて"?TABS.slice(1).map(t=>t[0]):GROUPS.find(g=>g[0]===grp)[1];
  const row1=[["すべて",e=>gF(e)],...cats.map(c=>[c,TABS.find(t=>t[0]===c)[1]])].map(([n,f])=>{const c=allEntries().filter(e=>gF(e)&&f(e)).length;const ic=TICON[n]||["","#c9a24a"];return `<button data-c="${n}" aria-pressed="${n===tab}" style="--c:${ic[1]}">${n}<small>${c}</small></button>`}).join("");
  const row2=T[2].length&&tab!=="すべて"?[["すべて",T[1]],...T[2]].map(([n,f])=>{const c=allEntries().filter(e=>T[1](e)&&f(e)).length;const v=n==="すべて"?"":n;return `<button data-s="${v}" aria-pressed="${v===sub}">${n}<small>${c}</small></button>`}).join(""):"";
- $("subtabs").innerHTML=`<div class="crow">${row1}</div>${row2?`<div class="srow">${row2}</div>`:""}`;
+ $("subtabs").innerHTML=`<div class="crow">${row1}</div>${row2?`<div class="srow">${row2}</div>`:""}`;layerShiori();
  $("subtabs").hidden=false;typeof paintTop==="function"&&paintTop();keepSel();};
+/* 中分類のしおり：折り返した2段目を1段目の下に重ねる（PC） */
+const layerShiori=()=>{const r=document.querySelector("#subtabs .crow");if(!r)return;const bs=[...r.querySelectorAll("button")];if(!bs.length)return;
+ bs.forEach(b=>b.classList.remove("lower"));const t0=bs[0].offsetTop;bs.forEach((b,i)=>{b.style.zIndex=String(bs.length-i);if(b.offsetTop>t0+4)b.classList.add("lower")})};
+window.addEventListener("resize",()=>{clearTimeout(window._ls);window._ls=setTimeout(layerShiori,120)});
 const keepSel=()=>{for(const r of document.querySelectorAll("#tabs,#subtabs .crow,#subtabs .srow")){const b=r.querySelector("[aria-selected=true],[aria-pressed=true]");if(b&&r.scrollWidth>r.clientWidth+2){const x=b.getBoundingClientRect(),y=r.getBoundingClientRect();r.scrollLeft+=x.left-y.left-(y.width-x.width)/2}}};
 const VD_FAV_KEY="yaoyorozu-favorites-v1",VD_BOOKMARK='<svg viewBox="0 0 24 28" aria-hidden="true"><path d="M5 2H19V25L12 19L5 25Z"/></svg>';
 let vdFavorites=new Set(),vdFavMode=false,vdStorageOK=true;

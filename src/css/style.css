@@ -1132,3 +1132,12 @@ nav .navr{display:flex;align-items:center;gap:14px}
 #subtabs .crow button{padding:0 12px 0 34px}
 #subtabs .crow button::before{left:10px}
 @media(max-width:600px){#subtabs .crow button{padding:0 11px 0 32px}#subtabs .crow button::before{left:9px}}
+/* 中分類のしおり：PCは2段（2段目は1段目の下層に差し込む） */
+@media(min-width:601px){
+ #subtabs .crow{flex-wrap:wrap;overflow:visible;row-gap:0;padding-bottom:10px}
+ #subtabs .crow button{margin-bottom:-10px}
+ #subtabs .crow button.lower{padding-top:10px;min-height:54px;filter:brightness(.82)}
+ #subtabs .crow button.lower:hover,#subtabs .crow button.lower[aria-pressed=true]{filter:none}
+ #subtabs .crow+.srow{margin-top:10px}
+ #subtabs .crow:not(:has(.lower)){padding-bottom:0}#subtabs .crow:not(:has(.lower)) button{margin-bottom:0}
+}
