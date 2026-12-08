@@ -16,7 +16,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "十大弟子の一人で、教えを人々に説く説法がいちばんすぐれていたことから「説法第一」と呼ばれました。乱暴な人が多いといわれる土地へ布教に行くとき、お釈迦さまに「もし殴られたら」と聞かれ、「殺されないだけありがたいと思います」と答えて、その覚悟を認められたという話が残っています。",
 "secs": [["富楼那の弁","話がとてもうまいことを、昔は「富楼那の弁」とたとえました。"],["法華経","法華経では、富楼那が未来に仏になるという予言を受ける場面があります。"]],
-"rel": [["羅漢",{"$ref":"RRAKAN"}],["十大弟子",[["十大弟子","グループ","juudaideshi"],["舎利弗","智慧第一","sharihotsu"],["目連","神通第一","mokuren"],["摩訶迦葉","頭陀第一","kasho"],["阿難","多聞第一","anan"]]],["ゆかりのお経",[["法華経","予言を受ける","hokekyo"]]]],
+"rel": [["羅漢",{"$ref":"RRAKAN"}],["十大弟子",[["十大弟子","グループ","juudaideshi"],["舎利弗","智慧第一","sharihotsu"],["目連","神通第一","mokuren"],["摩訶迦葉","頭陀第一","kasho"],["阿難","多聞第一","anan"]]],["ゆかりのお経",[["法華経","予言を受ける","hokekyo"]]],["未来の仏",[["法明如来","法華経で予言された未来の姿","homyonyorai"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Purna, an eloquent monk teaching a crowd with animated gestures under a tree, listeners captivated, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "説法"
