@@ -1,0 +1,23 @@
+{
+"no": "G80080",
+"id": "kanu",
+"name": "関羽（関帝）",
+"yomi": "かんう ／ かんてい",
+"kind": "世界の神話",
+"ch": "義",
+"col": "#c0302a",
+"short": "三国志の英雄が神になった姿。義理と商売繁盛の神として世界中で信仰される。",
+"keys": ["商売繁盛","勝運"],
+"tags": ["世界の神話","中国神話","三国志","関帝廟","武神・財神"],
+"facts": [["分類","中国の神・仙人"],["実在の人物","三国時代・蜀の武将（？〜220年）"],["神としての名","関聖帝君（関帝）"],["特徴","長いひげ、赤い顔、青龍偃月刀"],["日本の主な廟","横浜中華街関帝廟、神戸関帝廟"]],
+"gtitle": "司るもの",
+"hook": "義理堅さで知られる<strong>三国志の英雄</strong>。今では商売の神さまとして世界中にまつられています。",
+"cards": [["商","商売繁盛","財の神","#c0302a"],["義","義理・誠実","約束を守る心","#2f6fd6"],["勝","勝運","武の神","#3a3a3a"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "中国の三国時代に劉備に仕えた武将で、長いひげと赤い顔、大きな刀「青龍偃月刀」で知られます。主君への忠義と信義を貫いたことから、死後に神としてまつられるようになりました。",
+"secs": [["なぜ商売の神？","信義を重んじたことが商人の信用に通じることや、そろばんを発明したという伝説などから、華僑の人々の間で商売繁盛の神としてあつく信仰され、世界中の中華街に関帝廟が建てられました。"]],
+"rel": [["中国の神々",{"$ref":"RCHN"}],["ゆかりの存在",[["八幡神","日本の武の神","hachiman"],["毘沙門天","武と財の神","bishamon"]]]],
+"src": "中国の古典（『山海経』『淮南子』『三国志演義』『西遊記』など）、各地の廟の由緒。",
+"prompt": "Traditional Chinese gongbi painting style with fine lines and mineral colors, Guan Yu as Guan Di, a noble red-faced general with a long flowing beard holding a crescent-bladed glaive, green robes, dignified temple setting, original design not based on any manga, anime or game, no text. --ar 3:4",
+"sym": "青龍偃月刀、赤い顔、長いひげ"
+}

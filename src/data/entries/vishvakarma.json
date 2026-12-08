@@ -1,0 +1,23 @@
+{
+"no": "G20260",
+"id": "vishvakarma",
+"name": "ヴィシュヴァカルマン",
+"yomi": "Vishvakarma",
+"kind": "神",
+"ch": "匠",
+"col": "#c88a3a",
+"short": "神々の宮殿や武器を作った、宇宙の建築家。",
+"keys": ["商売繁盛","学業"],
+"tags": ["インド神話"],
+"facts": [["分類","神（ヒンドゥー教）"],["役割","神々の建築家、職人の神"],["作ったもの","神々の宮殿、空飛ぶ車、インドラの武器など"],["お祭り","ヴィシュヴァカルマ・プージャー（9月）"]],
+"gtitle": "ご利益",
+"hook": "神々の都も武器も作った、<strong>宇宙の建築家</strong>です。",
+"cards": [["技","ものづくり","職人の神","#c99a00"],["学","設計","建築の知恵","#2f6fd6"],["商","商売繁盛","工場の守り","#c99a00"]],
+"gnote": {"$ref":"HNOTE"},
+"lead": "神々のための宮殿や都、空飛ぶ車、武器などを作った、天の建築家であり職人の神です。インドラの雷の武器ヴァジュラも、ヴィシュヴァカルマンが作ったといわれます。インドでは今も、職人や工場で働く人々の守り神として信仰されています。",
+"secs": [["道具のお祭り","9月のヴィシュヴァカルマ・プージャーの日には、工場や仕事場で機械や道具を清め、花を飾ってお祈りします。"],["黄金の都","叙事詩に登場する黄金の都ランカーも、ヴィシュヴァカルマンが建てたと語られます。"]],
+"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["ゆかりの神",[["インドラ","武器を作った","indra"]]],["ものづくりの神",[["プタハ","エジプトの職人の神","ptah"],["ヘパイストス","ギリシャの鍛冶神","hephaestus"]]]],
+"src": "ヴェーダ、叙事詩、プラーナ文献。",
+"prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, Vishvakarma, a wise bearded divine architect holding tools and a scroll of plans before golden celestial palaces, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "道具、設計図"
+}

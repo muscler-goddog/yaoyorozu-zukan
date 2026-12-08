@@ -1,0 +1,22 @@
+{
+"no": "G15050",
+"id": "isis",
+"name": "イシス",
+"yomi": "Isis",
+"kind": "世界の神話",
+"ch": "翼",
+"col": "#3a6aa8",
+"short": "魔術と愛の女神。夫オシリスをよみがえらせ、息子ホルスを守った母神。",
+"keys": ["縁結び","健康"],
+"tags": ["世界の神話","エジプト神話","母神","魔術","オシリス神話","翼"],
+"facts": [["分類","エジプト神話の神"],["姿","頭に玉座の形の冠、大きな翼を広げる"],["夫","オシリス"],["子","ホルス"],["司るもの","魔術、母性、癒やし"],["広がり","ギリシャ・ローマ世界でも広く信仰された"]],
+"gtitle": "司るもの",
+"hook": "ばらばらにされた夫をよみがえらせた、<strong>愛と魔術の女神</strong>。母と子の守り神です。",
+"cards": [["愛","夫婦愛・家族","オシリスへの愛","#d6489a"],["子","子育て・母性","ホルスを守った","#e88aa8"],["癒","癒やし・魔術","強力な魔法の使い手","#3a6aa8"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "古代エジプトでもっとも人気のあった女神の一柱です。弟セトに殺されて体をばらばらにされた夫オシリスの体を探し集め、魔術でよみがえらせました。その後、息子ホルスを生み、セトから隠して育てたことから、母と子の守り神としてあつく信仰されました。",
+"secs": [["ナイルの洪水","イシスが夫オシリスを思って流した涙が、ナイル川の毎年の洪水になったという言い伝えもあります。"],["世界へ広がった信仰","イシス信仰はエジプトを越えてギリシャやローマ帝国にも広がり、ヨーロッパ各地に神殿が建てられました。"]],
+"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["ゆかりの神",[["ホルス","息子","horus"],["イザナミ","日本の母神","izanami"]]]],
+"src": "古代エジプトの神話と信仰（ピラミッド・テキスト、死者の書など）。",
+"prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, Isis, a graceful goddess with outstretched rainbow-feathered wings and a throne-shaped crown, protecting a child, lotus flowers and the Nile at dusk, profile view, hieroglyph-like decorative borders without readable text, no text. --ar 3:4"
+}

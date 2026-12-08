@@ -1,0 +1,22 @@
+{
+"no": "B00150",
+"id": "ichijikinrin",
+"name": "一字金輪仏頂",
+"yomi": "いちじきんりんぶっちょう",
+"kind": "仏",
+"ch": "輪",
+"col": "#e0b030",
+"short": "仏の頭のてっぺんの智慧を表す仏頂尊の中で最高とされる仏。",
+"keys": ["開運","願いごと"],
+"tags": ["仏頂尊","密教","金輪"],
+"facts": [["分類","仏（如来・仏頂尊）"],["種類","仏頂尊（仏の頭頂の功徳を表す仏）"],["真言","「ボロン」の一字"],["持ち物","金色の輪（輪宝）"],["有名な像","中尊寺（岩手）の一字金輪仏頂（秘仏）"]],
+"gtitle": "ご利益",
+"hook": "<strong>たった一字</strong>の真言にすべての力がこもる、仏頂尊の王です。",
+"cards": [["王","最高の力","仏頂尊の王","#e0b030"],["願","願いごと","すべての願い","#c99a00"],["守","守り","ほかの修法を圧倒する","#d23a1c"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "仏の頭のてっぺんの盛り上がり（肉髻）に宿る、すぐれた智慧と功徳を仏の姿にしたものを「仏頂尊」といい、一字金輪仏頂はその中で最も力が強いとされます。真言は「ボロン」というたった一字で、この仏の修法を行うと、近くで行われるほかの修法の力がすべて消えてしまうといわれるほどです。大日如来の姿で、金色の輪を持って表されます。",
+"secs": [["人肌の大日","岩手の中尊寺に伝わる一字金輪仏頂像は、まるで生きているような肌の色から「人肌の大日」と呼ばれる秘仏です。"]],
+"rel": [["ゆかりの仏",[["大日如来","同じ姿","dainichi"],["釈迦如来","仏頂のもと","shaka"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Ichiji Kinrin, a radiant golden Buddha in princely crown holding a golden wheel seated on a lotus within a sun disc, intense light, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

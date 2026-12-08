@@ -1,4 +1,5 @@
 const route=()=>{stopCardObserver();if(isKinshipRoute()){$("back").hidden=true;top(true);document.title="家系図｜八百万図鑑";window.scrollTo(0,0);return}const id=location.hash.slice(1),e=byId[id];
+ if(e&&!detailReady(e)){loadDetail(e).then(()=>{if(location.hash.slice(1)===id)route()},()=>dataError(route));return}
  const tarotItem=id.startsWith("tarot/")?tarotById.get(id.slice(6)):null;
  if(tarotItem){$("back").hidden=true;$("app").innerHTML=tarotDetailMarkup(tarotItem);document.title=tarotItem.name+"｜八百万図鑑";window.scrollTo(0,0);return}
  if(id==="tarot"){$("back").hidden=true;$("app").innerHTML=tarotMarkup();bindTarotGroups();document.title="タロットカード｜八百万図鑑";window.scrollTo(0,0);return}

@@ -1,0 +1,22 @@
+{
+"no": "A00130",
+"id": "raphael",
+"name": "ラファエル",
+"yomi": "Raphael ／ 大天使ラファエル",
+"kind": "天使",
+"ch": "癒",
+"col": "#3f9b6a",
+"short": "旅人を守り、病を癒やす「神の薬」の天使。",
+"keys": ["健康","縁結び","心の安らぎ"],
+"tags": ["大天使","癒やし","旅の守り","トビト記"],
+"facts": [["分類","天使（大天使）"],["名前の意味","神は癒やす"],["登場","トビト記（カトリック・正教会の旧約聖書）"],["役割","癒やしと旅の導き"],["シンボル","杖、魚、旅人の姿"],["祝日","9月29日（カトリック）"],["守護","旅人、病人、医療従事者、目の不自由な人、良縁を求める人"]],
+"gtitle": "守護・ご加護",
+"hook": "名前の意味は「神は癒やす」。<strong>旅の道づれになって、体と心を治してくれる</strong>やさしい天使です。",
+"cards": [["癒","癒やし","体と心の病","#3f9b6a"],["旅","旅の安全","旅人を守る","#2f6fd6"],["縁","良縁","結婚の守り","#d6489a"],["医","医療の守り","医師・看護師","#3f8f86"]],
+"gnote": {"$ref":"ANG"},
+"lead": "名前は「神は癒やす」という意味です。旧約聖書『トビト記』で、若者トビアの旅に人の姿でつき添い、悪魔を追い払い、父トビトの目を治した天使として登場します。旅人、病人、医療に関わる人の守護聖人です。",
+"secs": [["トビアとラファエル","『トビト記』では、目の見えなくなった父トビトの使いで旅に出た息子トビアに、ラファエルが人間の姿で同行します。旅の途中で捕まえた魚の内臓を使って、花嫁サラにとりついた悪魔を追い払い、最後に父の目を治すと、自分が「神の前に立つ7人の天使の一人」だと明かしました。"],["七大天使",{"$ref":"SEVEN"}]],
+"rel": [["大天使",{"$ref":"RANG"}]],
+"src": "トビト記、カトリック教会の聖人暦。",
+"prompt": "Renaissance oil painting with luminous light, Archangel Raphael walking beside the young traveler Tobias on a country road, green and gold robes, large soft wings, holding a pilgrim's staff, the boy carrying a fish, warm morning light, emerald, gold and earth palette, no text, no modern elements, no anime style. --ar 3:4"
+}

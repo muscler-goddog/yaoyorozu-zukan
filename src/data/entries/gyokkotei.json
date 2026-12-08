@@ -1,0 +1,23 @@
+{
+"no": "G30040",
+"id": "gyokkotei",
+"name": "玉皇大帝",
+"yomi": "ぎょくこうたいてい",
+"kind": "世界の神話",
+"ch": "帝",
+"col": "#c99a1a",
+"short": "道教で天界を治める最高神。神々の皇帝。",
+"keys": ["開運","願いごと"],
+"tags": ["世界の神話","中国神話","道教","天界の皇帝"],
+"facts": [["分類","中国の神・仙人"],["信仰","道教・民間信仰"],["役割","天界の最高神、神々と人間の運命を治める"],["誕生日","旧暦1月9日とされる"]],
+"gtitle": "司るもの",
+"hook": "天界の<strong>宮殿</strong>で、神々と人間の世界をまとめる皇帝の神です。",
+"cards": [["王","統率・リーダーシップ","天の皇帝","#c99a1a"],["願","願いごと","天に届く祈り","#c99a00"],["正","正義","善悪を裁く","#2f6fd6"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "道教や中国の民間信仰で、天界を治める最高の神です。地上の皇帝と同じように、天の宮廷で多くの神々を役人のように従え、人間の善い行いと悪い行いを見ているとされます。",
+"secs": [["十二支の決め方","十二支の動物の順番は、玉皇大帝が動物たちにレースをさせて決めたという民話があります。"]],
+"rel": [["中国の神々",{"$ref":"RCHN"}],["ゆかりの存在",[["西王母","天界の女神","seioubo"],["孫悟空","天界で大暴れした","songoku"]]]],
+"src": "中国の古典（『山海経』『淮南子』『三国志演義』『西遊記』など）、各地の廟の由緒。",
+"prompt": "Traditional Chinese gongbi painting style with fine lines and mineral colors, the Jade Emperor, a dignified heavenly emperor in golden imperial robes and beaded crown seated on a throne among clouds, celestial officials around, original design not based on any manga, anime or game, no text. --ar 3:4",
+"sym": "笏、天の宮殿"
+}

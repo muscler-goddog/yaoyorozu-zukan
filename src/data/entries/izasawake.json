@@ -1,0 +1,23 @@
+{
+"no": "G01130",
+"id": "izasawake",
+"name": "伊奢沙別命（気比大神）",
+"yomi": "いざさわけのみこと",
+"kind": "神",
+"ch": "気",
+"col": "#3a7a8a",
+"short": "越前の気比神宮の神。食べものの神で、応神天皇と名前を交換したという。",
+"keys": ["商売繁盛","健康"],
+"tags": [],
+"facts": [["分類","神（神道）"],["別名","気比大神、御食津大神"],["主な神社","氣比神宮（福井・敦賀）"],["伝説","皇太子時代の応神天皇と名前を交換した"]],
+"gtitle": "ご利益",
+"hook": "海の幸を授ける、北陸の<strong>食べものの大神</strong>です。",
+"cards": [["食","食の恵み","海の幸","#c99a00"],["海","航海安全","北陸の海","#2f6fd6"],["縁","不思議な縁","名前の交換","#d6489a"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "福井県敦賀の氣比神宮にまつられる神で、食べもの（御食）の神とされます。古事記によると、のちの応神天皇が皇太子だったころ敦賀を訪れると、この神が夢に現れて名前を交換しようと言いました。翌朝、浜にはお礼として傷ついたイルカがたくさん打ち上げられていたといわれます。",
+"secs": [["北陸道総鎮守","氣比神宮は「北陸道総鎮守」と呼ばれ、松尾芭蕉も『おくのほそ道』の旅で訪れて句を詠んでいます。"],["大鳥居","氣比神宮の大鳥居は、日本三大木造鳥居の一つに数えられています。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["八幡神","応神天皇","hachiman"],["豊受大御神","食べものの神","toyouke"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Izasawake, a dignified sea deity on a northern shore offering abundant seafood, a great vermilion torii by the bay, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "海の幸"
+}

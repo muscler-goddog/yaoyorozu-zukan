@@ -1,0 +1,22 @@
+{
+"no": "B00120",
+"id": "tenkurai",
+"name": "天鼓雷音如来",
+"yomi": "てんくらいおんにょらい",
+"kind": "仏",
+"ch": "鼓",
+"col": "#4a6a9a",
+"short": "胎蔵界の北に座る如来。天の太鼓のように教えを響かせる。",
+"keys": ["学業","心の安らぎ"],
+"tags": ["胎蔵界","中台八葉院","涅槃"],
+"facts": [["分類","仏（如来）"],["位置","胎蔵界曼荼羅の中台八葉院、北"],["表すもの","涅槃（さとりの完成とやすらぎ）"],["印","触地印"],["金剛界では","不空成就如来にあたるとされる"]],
+"gtitle": "ご利益",
+"hook": "<strong>天の太鼓</strong>のように、さとりの教えを世界に響かせる北の如来です。",
+"cards": [["響","伝える力","太鼓のように響く","#4a6a9a"],["安","やすらぎ","涅槃の静けさ","#3a3f8f"],["学","学び","教えを聞く","#2f6fd6"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "胎蔵界曼荼羅の中央、蓮の花びらの北に座る如来です。名前の「天鼓」は、打たなくても自然に鳴りひびく天の太鼓のことで、さとりの教えが自然に人々に届くことを表しています。右手で大地にふれる触地印を結びます。",
+"secs": [["触地印","お釈迦さまがさとりを開く直前、悪魔に「大地が証人だ」と示した印と同じ形です。"]],
+"rel": [["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["胎蔵界の四仏",[["宝幢如来","東","hodo"],["開敷華王如来","南","kaifuke"],["阿弥陀如来","西（無量寿）","amida"]]]],
+"src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, Tenku Raion Nyorai, a calm seated Buddha touching the earth, a great celestial drum glowing in the night sky behind, northern stars, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

@@ -1,0 +1,23 @@
+{
+"no": "G00060",
+"id": "kuninotokotachi",
+"name": "国之常立神（クニノトコタチ）",
+"yomi": "くにのとこたちのかみ",
+"kind": "神",
+"ch": "国",
+"col": "#6a5a3a",
+"short": "大地が永遠に立つことを表す、神世七代の最初の神。",
+"keys": ["開運","厄除け"],
+"tags": ["神世七代","大地の根源","独神"],
+"facts": [["分類","神（神道）"],["グループ","神世七代の最初の神"],["日本書紀","本文で最初に現れる神（国常立尊）"],["名前の意味","国（大地）が永遠に立つ"],["主な神社","玉置神社（奈良）、御嶽神社など"]],
+"gtitle": "ご利益",
+"hook": "大地を<strong>ゆるぎなく支える</strong>、国の根っこの神さまです。",
+"cards": [["固","安定","ゆるがない大地","#6a5a3a"],["始","はじまり","国の根源","#3f9b8a"],["守","厄除け","国土の守り","#c99a00"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "古事記では別天津神のあとに現れる「神世七代」の最初の神で、日本書紀の本文では天地が分かれたとき最初に現れた神とされます。名前は「国（大地）が永遠に立ち続ける」という意味で、天之常立神と対になる大地の根源の神です。",
+"secs": [["天と地の対","天の土台を表す天之常立神に対して、国之常立神は大地の土台を表すと考えられています。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["天之常立神","天の土台の神","amenotokotachi"],["天之御中主神","宇宙の中心","amenominakanushi"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Kuni-no-Tokotachi, an ancient solemn deity standing like a mountain rising from primordial earth and sea, golden mist, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "大地、柱"
+}

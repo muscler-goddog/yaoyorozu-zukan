@@ -1,0 +1,23 @@
+{
+"no": "G00120",
+"id": "oshihomimi",
+"name": "天忍穂耳命（アメノオシホミミ）",
+"yomi": "あめのおしほみみのみこと",
+"kind": "神",
+"ch": "穂",
+"col": "#c89a2a",
+"short": "天照大御神の長男。地上へ降りるはずが、息子ニニギに役目をゆずった。",
+"keys": ["勝運","開運"],
+"tags": ["天孫降臨","誓約"],
+"facts": [["分類","神（神道）"],["生まれ","天照とスサノオの誓約（うけい）で生まれた"],["子","邇邇芸命、天火明命"],["主な神社","英彦山神宮（福岡）、阿賀神社（滋賀）など"]],
+"gtitle": "ご利益",
+"hook": "天照大御神の長男で、<strong>天孫降臨のバトン</strong>を息子にわたした神です。",
+"cards": [["勝","勝運","正しく勝つ","#c89a2a"],["実","実り","豊かな稲穂","#3f9b3a"],["継","受けつぐ","次の世代へ","#c99a00"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "天照大御神とスサノオが、誓約（うけい）という占いをしたとき、天照の勾玉から生まれた五柱の男神の長男です。地上の国を治めるよう命じられましたが、準備をしているうちに息子のニニギが生まれたため、ニニギに役目をゆずりました。正式な名前は「正勝吾勝勝速日天忍穂耳命」と、「勝」がいくつも入っています。",
+"secs": [["勝の字","名前に「正しく勝った、私が勝った、速く勝つ」という意味が込められていることから、勝運の神として信仰されています。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["家族",[["天照大御神","母","amaterasu"],["邇邇芸命","子","ninigi"],["思兼神","妻の兄弟とも","omoikane"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Ame-no-Oshihomimi, a noble young god in white robes standing on a floating bridge of heaven with ripe golden rice ears, looking down at the earth, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "稲穂、勝"
+}

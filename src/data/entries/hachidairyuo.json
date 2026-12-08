@@ -1,0 +1,23 @@
+{
+"no": "B15310",
+"id": "hachidairyuo",
+"name": "八大龍王",
+"yomi": "はちだいりゅうおう",
+"kind": "仏",
+"ch": "龍",
+"col": "#1f7a7a",
+"short": "仏教を守る八体の龍の王。雨を降らせる力をもつ。",
+"keys": ["開運","商売繁盛","厄除け"],
+"tags": ["龍王","法華経","雨乞い"],
+"facts": [["分類","仏（天部）"],["グループ","八部衆の龍のなかま"],["主な龍王","難陀、跋難陀、娑伽羅、和修吉、徳叉迦、阿那婆達多、摩那斯、優鉢羅"],["登場","『法華経』の説法の場に集まった"]],
+"gtitle": "ご利益",
+"hook": "仏教を守る<strong>八体の龍の王さま</strong>。雨を降らせ、作物を実らせます。",
+"cards": [["水","雨・水の恵み","雨乞いの守り","#1f7a7a"],["守","仏法の守護","教えを守る","#c99a00"],["財","財運","龍の宝珠","#3f9b8a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "『法華経』の説法の場に集まったとされる八体の龍の王で、仏教の教えを守る守護神です。雨を降らせる力をもつとされ、日照りのときには雨乞いの対象としてあつく信仰されました。",
+"secs": [["娑伽羅龍王の娘","八大龍王の一人、娑伽羅龍王の娘は、8歳で悟りを開いたという「龍女成仏」の話で知られています。"]],
+"rel": [["龍のつながり",[["龍神","日本の龍神","ryujin"],["龍","神獣の龍","ryu"],["8","八体","n8"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting, gold leaf and mineral pigments, eight majestic dragon kings rising from a churning sea around a lotus throne, rain clouds and lightning, Buddhist painting, solemn and respectful, no text, no anime style. --ar 3:4",
+"sym": "龍、雨、宝珠"
+}

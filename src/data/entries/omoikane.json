@@ -1,0 +1,23 @@
+{
+"no": "G00230",
+"id": "omoikane",
+"name": "思兼神（オモイカネ）",
+"yomi": "おもいかねのかみ",
+"kind": "神",
+"ch": "思",
+"col": "#2a6aa8",
+"short": "天岩戸の作戦を考えた、知恵の神。",
+"keys": ["学業","開運"],
+"tags": ["知恵の神","天岩戸","作戦参謀"],
+"facts": [["分類","神（神道）"],["名前の意味","多くの人の思いを兼ね備える"],["活躍","天岩戸から天照大御神を出す作戦を考えた"],["主な神社","戸隠神社 中社（長野）、秩父神社（埼玉）"]],
+"gtitle": "ご利益",
+"hook": "天岩戸作戦を考えた<strong>神さま界の名参謀</strong>。受験や仕事のアイデアの守り神です。",
+"cards": [["智","知恵・学業","アイデアの神","#2a6aa8"],["策","計画","うまくいく段取り","#c99a00"],["和","まとめ役","みんなの思いをまとめる","#3f9b8a"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "天照大御神が天岩戸にこもったとき、神々が集まって相談し、作戦を考えたのが思兼神です。鶏を鳴かせ、鏡や勾玉を用意し、アメノウズメに踊らせるという計画で、見事に天照大御神を外へ出すことに成功しました。",
+"secs": [["学問の神","知恵の神として、合格祈願や学業成就を願う人々にお参りされています。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["天岩戸の神々",[["天照大御神","岩戸から出した","amaterasu"],["アメノウズメ","踊り手","amenouzume"],["タヂカラオ","力持ち","tajikarao"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Omoikane, a thoughtful wise deity in ancient robes planning before a rock cave as other gods gather with roosters, mirrors and jewels, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "知恵、作戦"
+}

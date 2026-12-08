@@ -1,0 +1,22 @@
+{
+"no": "M00080",
+"id": "houou",
+"name": "鳳凰",
+"yomi": "ほうおう",
+"kind": "神獣・霊獣",
+"ch": "鳳",
+"col": "#d23a6a",
+"short": "よい政治が行われる世に現れるという、五色に輝く聖なる鳥。",
+"keys": ["開運","縁結び"],
+"tags": ["神獣・霊獣","東洋","瑞鳥","平等院鳳凰堂"],
+"facts": [["分類","霊鳥（瑞鳥）"],["起源","古代中国"],["名前","「鳳」がオス、「凰」がメス"],["姿","五色に輝く羽、長い尾"],["身近なところ","10円玉の平等院鳳凰堂の屋根"]],
+"gtitle": "ご利益",
+"hook": "天下が平和なときにだけ現れる、<strong>五色に輝く聖なる鳥</strong>。夫婦円満のシンボルでもあります。",
+"cards": [["瑞","吉兆","よいことの前ぶれ","#d23a6a"],["和","夫婦円満","鳳と凰のつがい","#c99a00"],["平","平和","天下太平","#3f9b8a"]],
+"gnote": {"$ref":"BNOTE"},
+"lead": "古代中国で生まれた想像上の鳥で、すぐれた天子が現れて世の中が平和になると姿を見せるとされる、めでたい鳥（瑞鳥）です。「鳳」がオス、「凰」がメスで、仲のよい夫婦の象徴にもなりました。",
+"secs": [["10円玉の鳳凰","京都・宇治の平等院鳳凰堂の屋根には、一対の金色の鳳凰が飾られています。10円玉に描かれているのがこの鳳凰堂です。"],["桐と竹","鳳凰は桐の木にだけとまり、竹の実だけを食べるといわれ、「桐に鳳凰」はおめでたい図柄として着物や工芸品によく使われます。"]],
+"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ほかの聖なる鳥",[["フェニックス","西洋の不死鳥","phoenix"],["朱雀","四神の南の鳥","suzaku"]]]],
+"src": "中国の古典、平等院。",
+"prompt": "traditional East Asian ink and mineral pigment painting style, a radiant five-colored phoenix-like sacred bird with long flowing tail feathers perched on a paulownia tree, golden clouds, original design, not based on any film, comic or game character, no text. --ar 3:4"
+}

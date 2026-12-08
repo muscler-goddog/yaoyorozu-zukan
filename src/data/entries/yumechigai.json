@@ -1,0 +1,23 @@
+{
+"no": "B06090",
+"id": "yumechigai",
+"name": "夢違観音",
+"yomi": "ゆめちがいかんのん",
+"kind": "仏",
+"ch": "夢",
+"col": "#a8a0d0",
+"short": "悪い夢をよい夢に変えてくれるという、法隆寺の観音さま。",
+"keys": ["心の安らぎ","厄除け"],
+"tags": ["法隆寺","悪夢","白鳳"],
+"facts": [["分類","仏（菩薩）"],["場所","法隆寺 大宝蔵院（奈良）"],["時代","白鳳時代"],["素材","銅造"],["指定","国宝"]],
+"gtitle": "ご利益",
+"hook": "<strong>こわい夢</strong>を、よい夢に変えてくれる観音さまです。",
+"cards": [["夢","よい夢","悪夢を変える","#8e3fa8"],["安","心の安らぎ","安心して眠る","#3f9b8a"],["守","厄除け","悪いことを避ける","#3a3a3a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "奈良・法隆寺に伝わる白鳳時代の銅造の観音菩薩立像で、国宝です。悪い夢を見たときにこの観音さまに祈ると、よい夢に変えてくれるといわれ、「夢違（ゆめちがい）観音」と呼ばれるようになりました。ふっくらとした顔のやさしい表情が特徴です。",
+"secs": [["夢と仏教","昔の人は夢を神仏からのお告げと考え、悪い夢は災いの前ぶれとしておそれていました。"],["獏とともに","悪夢を食べるという獏も、同じように悪い夢から人を守る存在として信仰されました。"]],
+"rel": [["法隆寺の観音",[["救世観音","法隆寺","guze"],["百済観音","法隆寺","kudara"]]],["夢のなかま",[["獏","悪夢を食べる","baku"],["モルペウス","夢の神","morpheus"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Yumechigai Kannon, a small serene bronze bodhisattva with a gentle round face standing amid soft night clouds turning into dawn, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "ふっくらした顔"
+}

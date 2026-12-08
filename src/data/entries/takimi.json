@@ -1,0 +1,22 @@
+{
+"no": "B06000",
+"id": "takimi",
+"name": "滝見観音",
+"yomi": "たきみかんのん",
+"kind": "仏",
+"ch": "滝",
+"col": "#4a8ac8",
+"short": "岩の上に座り、流れ落ちる滝をながめる観音。三十三観音の一つ。",
+"keys": ["心の安らぎ","厄除け"],
+"tags": ["三十三観音","滝"],
+"facts": [["分類","仏（菩薩）"],["姿","岩の上に座って滝をながめる"],["由来","観音経「火の坑も池に変わる」の一節とも"]],
+"gtitle": "ご利益",
+"hook": "岩に腰かけて<strong>滝の音</strong>に耳をすます、くつろいだ観音さまです。",
+"cards": [["安","心の安らぎ","滝の音","#3f9b8a"],["浄","清め","流れる水","#2f6fd6"],["守","厄除け","火の災いを消す","#3a3a3a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "岩の上にゆったりと腰かけ、流れ落ちる滝をながめている姿の観音で、三十三観音の一つです。観音経に「火の坑に落とされても、観音の力を念ずれば池に変わる」という一節があり、そこから生まれた姿ともいわれます。くつろいだ雰囲気から、禅宗の水墨画で好んで描かれました。",
+"secs": [["滝の行","滝は昔から修行や心身を清める場とされ、各地の滝に観音や不動明王がまつられています。"],["水月観音と","水辺でくつろぐ姿の観音として、水月観音とも似ています。"]],
+"rel": [["三十三観音",[["三十三観音","グループ","sanjusankannon"],["水月観音","なかま","suigetsu"],["龍頭観音","なかま","ryuzu"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Takimi Kannon, a relaxed bodhisattva seated on a rock gazing at a tall waterfall cascading through misty cliffs, ink wash, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

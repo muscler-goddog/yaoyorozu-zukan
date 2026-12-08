@@ -1,0 +1,23 @@
+{
+"no": "Y00090",
+"id": "yukionna",
+"name": "雪女",
+"yomi": "ゆきおんな",
+"kind": "妖怪",
+"ch": "雪",
+"col": "#5a8fc0",
+"short": "雪の夜にあらわれる、白い着物の美しい女の妖怪。",
+"keys": [],
+"tags": ["妖怪","雪の夜","小泉八雲","怪談"],
+"facts": [["分類","妖怪（雪の精）"],["あらわれる時","雪の降る夜、吹雪"],["姿","白い着物、透きとおるような白い肌、長い黒髪"],["有名な話","小泉八雲『怪談』の「雪女」"]],
+"gtitle": "伝わる力",
+"hook": "吹雪の夜に現れる、<strong>白い着物の美しい女</strong>。冷たい息で命をうばう、はかなくも恐ろしい妖怪です。",
+"cards": [["冬","冬の厳しさ","雪国の自然への畏れ","#5a8fc0"],["約","約束","「誰にも話すな」という約束","#8e3fa8"],["哀","愛とかなしみ","人間との恋の物語","#d6489a"]],
+"gnote": {"$ref":"YNOTE"},
+"lead": "雪の降る夜に現れるとされる、白い着物を着た美しい女の妖怪です。冷たい息で人を凍らせるといわれ、雪国の厳しい自然への畏れから生まれたと考えられています。小泉八雲の『怪談』で、世界にも知られるようになりました。",
+"secs": [["小泉八雲の「雪女」","吹雪の山小屋で雪女に出会った若者は、「今夜のことを誰にも話さなければ命は助ける」と言われます。やがて彼は美しい娘と結婚して子どもにも恵まれますが、ある夜、妻にその夜の話をしてしまい…という物語です。"]],
+"rel": [["妖怪",{"$ref":"RYO"}]],
+"src": "小泉八雲『怪談』、東北・北陸の民間伝承。",
+"prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a pale beautiful woman in a white kimono with long black hair standing in a snowstorm at night, her breath turning to frost, a small mountain hut in the distance, blue and white palette, aged washi paper texture, no text, no anime style. --ar 3:4",
+"energy": [["浄化"],["孤独","恐れ"]]
+}

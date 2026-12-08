@@ -1,0 +1,22 @@
+{
+"no": "B00170",
+"id": "gokoshiyui",
+"name": "五劫思惟阿弥陀",
+"yomi": "ごこうしゆいあみだ",
+"kind": "仏",
+"ch": "髪",
+"col": "#a88a5a",
+"short": "考えに考えぬいて、髪がもりもりに伸びた姿の阿弥陀さま。",
+"keys": ["学業","心の安らぎ"],
+"tags": ["阿弥陀","アフロ","五劫"],
+"facts": [["分類","仏（如来）"],["姿","大きくふくらんだ螺髪（巻き毛）"],["由来","法蔵菩薩が五劫のあいだ考え続けたとき"],["有名な像","五劫院（奈良）、東大寺勧進所、金戒光明寺（京都）など"]],
+"gtitle": "ご利益",
+"hook": "考えすぎて<strong>髪がもりもり</strong>に。じっくり考えぬいた阿弥陀さまです。",
+"cards": [["学","学業","考えぬく力","#2f6fd6"],["忍","根気","五劫の思索","#3f9b8a"],["笑","親しみ","ユニークな姿","#e0a020"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "阿弥陀如来が仏になる前、法蔵菩薩として、すべての人を救う方法を「五劫」という気の遠くなるほど長い時間考え続けた姿を表した仏像です。その間に髪が伸び続けたため、頭が大きくふくらんだ姿で表されます。その姿から、親しみをこめて「アフロ仏」と呼ばれることもあります。",
+"secs": [["一劫","一劫は、40里四方の大きな岩に、100年に一度天女が舞い降りて衣でなでて、その岩がすり切れてなくなっても終わらないほど長い時間とされます。"],["合掌","五劫思惟阿弥陀は、ふつうの阿弥陀如来とちがって、合掌した姿で表されることが多いです。"]],
+"rel": [["ゆかりの仏",[["阿弥陀如来","同じ仏","amida"]]],["ゆかりのお経",[["無量寿経","法蔵菩薩の物語","muryojukyo"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Gokoshiyui Amida, a serene Buddha with an enormously voluminous rounded mass of curled hair, hands in prayer, seated in deep thought, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

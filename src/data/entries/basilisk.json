@@ -1,0 +1,22 @@
+{
+"no": "M00210",
+"id": "basilisk",
+"name": "バジリスク",
+"yomi": "Basilisk",
+"kind": "神獣・霊獣",
+"ch": "蛇",
+"col": "#4a6a2a",
+"short": "にらむだけで相手を倒すといわれた「蛇の王」。",
+"keys": ["厄除け"],
+"tags": ["神獣・霊獣","西洋"],
+"facts": [["分類","幻獣"],["姿","頭に王冠のような模様のある蛇（のちに雄鶏と蛇が合わさった姿も）"],["力","視線や息で命を奪う"],["弱点","イタチ、雄鶏の鳴き声、鏡"]],
+"gtitle": "ご利益",
+"hook": "にらまれたらおしまい！ <strong>視線だけで相手を倒す</strong>、蛇の王です。",
+"cards": [["威","威厳","蛇の王","#4a6a2a"],["戒","戒め","見つめる力","#3a3a3a"],["守","魔除け","鏡ではね返す","#3f9b8a"]],
+"gnote": {"$ref":"BNOTE"},
+"lead": "古代ローマの博物学者プリニウスなどが記録した伝説の蛇で、名前はギリシャ語で「小さな王」という意味です。頭に王冠のような模様があり、その視線や息だけで生き物の命を奪うといわれました。中世になると、雄鶏の頭と蛇の体をもつ姿でも描かれるようになりました。",
+"secs": [["鏡で倒す","バジリスクは自分の姿を鏡で見ると、自分の視線で倒れてしまうという言い伝えがあります。"]],
+"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["蛇のなかま",[["ヨルムンガンド","北欧の大蛇","jormungandr"],["オオモノヌシ","日本の蛇神","omononushi"]]]],
+"src": "中世の動物寓意譚、ギリシャ神話、北欧の伝承。",
+"prompt": "Medieval bestiary illumination style with gold leaf, a basilisk, a crowned serpent king with glowing eyes coiled on desert rocks, a knight raising a polished mirror shield, medieval illumination, original design not based on any film or game, no text. --ar 3:4"
+}

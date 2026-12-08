@@ -1,0 +1,22 @@
+{
+"no": "G05110",
+"id": "athena",
+"name": "アテナ",
+"yomi": "Athena",
+"kind": "世界の神話",
+"ch": "智",
+"col": "#5a7a9a",
+"short": "知恵と戦略の女神。アテネの守り神。",
+"keys": ["学業","勝運"],
+"tags": ["世界の神話","ギリシャ神話","オリンポス十二神","知恵"],
+"facts": [["分類","ギリシャ神話の神（オリンポス十二神）"],["司るもの","知恵、戦略、工芸、都市の守り"],["生まれ","ゼウスの頭から武装した姿で生まれた"],["シンボル","フクロウ、オリーブ、盾"],["神殿","アテネのパルテノン神殿"]],
+"gtitle": "司るもの",
+"hook": "<strong>知恵と作戦</strong>の女神。フクロウを連れて、かしこく戦う人を応援します。",
+"cards": [["智","知恵・学問","フクロウは知恵の鳥","#5a7a9a"],["勝","作戦勝ち","ちから任せではない勝利","#c99a00"],["技","ものづくり","機織りと工芸","#8a6a3a"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "ゼウスの頭から、よろいを着た大人の姿で生まれたという知恵と戦略の女神です。乱暴な戦いの神アレスとは反対に、作戦と知恵で勝つ戦いを守ります。ギリシャの都市アテネの守り神で、パルテノン神殿はアテナにささげられた神殿です。",
+"secs": [["知恵のフクロウ","アテナのそばにいるフクロウは知恵のシンボルとされ、今でも学問や知恵の象徴として世界中で使われています。"],["英雄たちの味方","アテナはペルセウスやオデュッセウスなど、知恵と勇気をもつ英雄たちを助けたことで知られます。"]],
+"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["知恵の仏",[["文殊菩薩","知恵の仏","monju"]]],["ゆかりの存在",[["ペガサス","黄金の手綱","pegasus"]]]],
+"src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
+"prompt": "Neoclassical oil painting style inspired by ancient Greek art, Athena, the wise goddess in a crested bronze helmet holding a shield and spear, an owl on her shoulder, olive branches and the Parthenon, marble temple and golden light, original design, not based on any film, comic or game character, no text. --ar 3:4"
+}

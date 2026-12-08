@@ -1,0 +1,23 @@
+{
+"no": "G00770",
+"id": "takaokami",
+"name": "高龗神（タカオカミ）",
+"yomi": "たかおかみのかみ",
+"kind": "神",
+"ch": "龗",
+"col": "#2a5a8a",
+"short": "雨と水をつかさどる龍神。貴船神社の祭神。",
+"keys": ["健康","縁結び"],
+"tags": ["龍神","雨","貴船神社"],
+"facts": [["分類","神（神道）"],["生まれ","イザナギが斬ったカグツチの血から生まれた"],["対の神","闇龗神（クラオカミ）"],["司るもの","雨、水"],["主な神社","貴船神社（京都）、丹生川上神社 上社（奈良）"]],
+"gtitle": "ご利益",
+"hook": "雨をふらせ、やませる<strong>水の龍神</strong>です。",
+"cards": [["雨","雨と水","雨乞い・雨止め","#2a5a8a"],["縁","縁結び","貴船の水占","#d6489a"],["浄","清め","清らかな水","#3f9b8a"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "イザナギが火の神カグツチを斬ったとき、剣の柄にたまった血から生まれた神で、「龗（おかみ）」は龍のことです。山の上の龍神である高龗神と、谷の底の龍神である闇龗神は、ともに雨と水をつかさどる神とされます。京都の貴船神社の祭神で、昔から雨乞いには黒い馬を、雨止めには白い馬を奉納したといわれます。",
+"secs": [["絵馬のはじまり","生きた馬の代わりに板に馬の絵を描いて奉納したのが、絵馬のはじまりの一つといわれます。"],["水占みくじ","貴船神社では、おみくじを水に浮かべると文字が浮かび上がる「水占（みずうら）みくじ」が有名です。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["龍神","龍の神","ryujin"],["火之迦具土神","その血から生まれた","kagutsuchi"],["罔象女神","水の女神","mizuhanome"],["石長比売","貴船の結社","iwanaga"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、『延喜式』、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Takaokami, a majestic blue water dragon god coiling above a mountain shrine in summer rain, red lanterns and a white and black horse, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "龍、雨"
+}

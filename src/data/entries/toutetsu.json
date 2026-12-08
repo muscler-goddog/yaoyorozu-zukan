@@ -1,0 +1,23 @@
+{
+"no": "M00280",
+"id": "toutetsu",
+"name": "饕餮",
+"yomi": "とうてつ",
+"kind": "神獣・霊獣",
+"ch": "饕",
+"col": "#7a5a2a",
+"short": "何でも食べつくす、四凶と呼ばれる怪物の一つ。古代の青銅器の文様にもなった。",
+"keys": ["厄除け"],
+"tags": ["神獣・霊獣","東洋"],
+"facts": [["分類","霊獣・幻獣"],["分類補足","四凶（饕餮・窮奇・檮杌・渾沌）の一つ"],["性質","貪欲で何でも食べつくす"],["文様","殷・周の青銅器の「饕餮文」"]],
+"gtitle": "ご利益",
+"hook": "なんでも<strong>食べつくす</strong>四凶の怪物。古代の青銅器の顔の模様でも有名です。",
+"cards": [["守","魔除け","悪いものも食べる","#7a5a2a"],["戒","戒め","欲ばりすぎない","#3a3a3a"],["力","強い力","古代の守り","#c99a00"]],
+"gnote": {"$ref":"BNOTE"},
+"lead": "中国の古い伝承で、世に害をなした四つの悪い怪物「四凶」の一つで、何でもむさぼり食う貪欲な怪物とされます。殷や周の時代の青銅器には、大きな目と角をもつ獣の顔の模様が多く刻まれていて、「饕餮文」と呼ばれています。",
+"secs": [["魔除けとして","何でも食べてしまう力から、悪いものも食べてしまう魔除けとして、器に刻まれたとも考えられています。"]],
+"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["獏","悪夢を食べる霊獣","baku"]]]],
+"src": "『春秋左氏伝』、殷周の青銅器。",
+"prompt": "Medieval bestiary illumination style with gold leaf, a stylized ancient bronze taotie mask motif with huge eyes and curling horns glowing on a ritual cauldron, dark museum light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "饕餮文（大きな目の獣面）"
+}

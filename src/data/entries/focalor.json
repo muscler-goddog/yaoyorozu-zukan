@@ -1,0 +1,23 @@
+{
+"no": "D10690",
+"id": "focalor",
+"name": "フォカロル",
+"yomi": "Focalor",
+"kind": "悪魔",
+"ch": "嵐",
+"col": "#2a4a6a",
+"short": "グリフォンの翼をもつ男の姿の公爵。風と海をあやつる。ソロモン72柱の41番。",
+"keys": [],
+"tags": ["ソロモン72柱"],
+"facts": [["分類","悪魔"],["ソロモン72柱","41番（公爵）"],["姿","グリフォンの翼をもつ男"],["象徴","風と海、嵐"],["望み","1000年後に天の第七の座へ戻ることを望んでいる"]],
+"gtitle": "象徴するもの",
+"hook": "グリフォンの翼で<strong>風と海</strong>をあやつる、嵐の公爵です。",
+"cards": [["嵐","風と海の力","嵐を呼ぶ","#2a4a6a"],["戒","海の用心","航海への警告","#3a3a3a"],["希","希望","天へ戻る望み","#c99a00"]],
+"gnote": {"$ref":"DNOTE"},
+"lead": "ソロモン72柱の41番目で、公爵の位をもつとされる悪魔です。グリフォンの翼をもつ男の姿で現れ、風と海をあやつり、船を沈めることができるといわれます。1000年たったら天の第七の座に戻れることを望んでいるとも書かれています。",
+"secs": [["海の悪魔","フォルネウスとならぶ海の悪魔です。"]],
+"rel": [["悪魔たち",{"$ref":"RDEM"}],["海のなかま",[["フォルネウス","海の悪魔","forneus"],["マルコシアス","同じく天に戻る望み","marchosias"]]]],
+"src": "17世紀の魔術書『ゴエティア（レメゲトン）』、ヨーハン・ヴァイヤー『悪魔の偽王国』（1577年）。",
+"prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, mysterious rather than gory, no seals or sigils, a man with great griffin wings hovering over a stormy sea, waves rising and a ship tossing below, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"energy": [["変化・再生"],["怒り"]]
+}

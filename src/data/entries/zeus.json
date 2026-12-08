@@ -1,0 +1,22 @@
+{
+"no": "G05050",
+"id": "zeus",
+"name": "ゼウス",
+"yomi": "Zeus",
+"kind": "世界の神話",
+"ch": "雷",
+"col": "#c99a00",
+"short": "オリンポスの神々の王。雷をあやつる天空の神。",
+"keys": ["勝運","開運"],
+"tags": ["世界の神話","ギリシャ神話","オリンポス十二神","雷"],
+"facts": [["分類","ギリシャ神話の神（オリンポス十二神）"],["司るもの","天空、雷、神々と人間の秩序"],["すまい","オリンポス山"],["持ち物","雷霆（らいてい＝いなずま）、ワシ"],["ローマ神話","ユピテル（ジュピター）"]],
+"gtitle": "司るもの",
+"hook": "雷を投げる<strong>神々の王さま</strong>。オリンポス山の頂上から世界を治めます。",
+"cards": [["王","リーダーシップ","神々と人間の王","#c99a00"],["雷","力","いなずまの武器","#2f6fd6"],["正","正義と秩序","約束を守らせる","#3f9b8a"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "ギリシャ神話の最高神で、オリンポス山にすむ神々の王です。父クロノスを倒して世界の支配者となり、兄のポセイドンに海を、ハデスに冥界をまかせ、自分は天空を治めました。雷を武器にし、ワシを使いとします。",
+"secs": [["ティタノマキア","ゼウスは兄弟たちと力を合わせ、父クロノスが率いる巨神族ティタンとの10年にわたる戦い「ティタノマキア」に勝って、神々の王になりました。"],["木星の名前","ゼウスはローマ神話ではユピテル（英語でジュピター）と呼ばれ、太陽系最大の惑星・木星の英語名になっています。"]],
+"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["木星","ジュピター","jupiter"],["帝釈天","同じ雷の王インドラ","taishaku"],["雷神","日本の雷の神","raijin"]]]],
+"src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
+"prompt": "Neoclassical oil painting style inspired by ancient Greek art, Zeus, the king of the gods with a flowing white beard, holding a crackling thunderbolt on the summit of Mount Olympus, an eagle beside him, marble temple and golden light, original design, not based on any film, comic or game character, no text. --ar 3:4"
+}

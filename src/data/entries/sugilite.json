@@ -1,0 +1,23 @@
+{
+"no": "S00410",
+"id": "sugilite",
+"name": "スギライト",
+"yomi": "Sugilite ／ 杉石",
+"kind": "パワーストーン",
+"ch": "杉",
+"col": "#8a3aa8",
+"short": "日本人の名前がついた紫の石。癒やしの石とされる。",
+"keys": ["健康","心の安らぎ"],
+"tags": ["パワーストーン"],
+"facts": [["分類","パワーストーン"],["鉱物・成り立ち","杉石"],["硬さ","モース硬度5.5〜6.5"]],
+"gtitle": "言われている意味",
+"hook": "日本人の名前がついた<strong>深い紫</strong>の石。世界三大ヒーリングストーンの一つといわれます。",
+"cards": [["癒","癒やし","心と体の疲れ","#8a3aa8"],["守","守護","悪いものから守る","#3a3a3a"],["安","安らぎ","紫の静けさ","#3f9b8a"]],
+"gnote": {"$ref":"SNOTE"},
+"lead": "1944年に愛媛県の岩城島で岩石学者の杉健一たちが発見した鉱物で、発見者にちなんで「杉石（スギライト）」と名づけられました。発見されたものは黄色っぽいものでしたが、のちに南アフリカで鮮やかな紫色のものが見つかり、宝石として人気になりました。",
+"secs": [["三大ヒーリングストーン","パワーストーンの世界では、ラリマー、チャロアイトと並んで「世界三大ヒーリングストーン」と呼ばれることがあります。"]],
+"rel": [["パワーストーン",{"$ref":"RST"}],["三大ヒーリングストーン",[["ラリマー","三大","larimar"],["チャロアイト","三大","charoite"]]]],
+"src": "鉱物学の資料、民間の言い伝え。",
+"prompt": "Elegant gemstone still life photography, soft studio light, dark velvet background, rich royal purple sugilite polished stone with dark veins, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "深い紫"
+}

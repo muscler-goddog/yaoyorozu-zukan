@@ -1,0 +1,23 @@
+{
+"no": "D00060",
+"id": "lilith",
+"name": "リリス",
+"yomi": "Lilith",
+"kind": "悪魔",
+"ch": "夜",
+"col": "#3a2a5a",
+"short": "アダムの最初の妻だったという伝説をもつ、夜の魔女。",
+"keys": [],
+"tags": ["夜の魔女","アダムの最初の妻","ユダヤの伝承","フクロウ","キリスト教"],
+"facts": [["分類","悪魔（女性の夜の霊）"],["登場","イザヤ書34章14節、タルムード、『ベン・シラのアルファベット』"],["伝説","アダムの最初の妻"],["シンボル","夜、フクロウ"],["もとになった存在","メソポタミアの夜の魔物リリトゥ"]],
+"gtitle": "象徴するもの",
+"hook": "伝説では<strong>アダムの最初の妻</strong>。従うことを拒んでエデンを去った、夜の魔女です。",
+"cards": [["夜","夜と闇","夜にあらわれる霊","#3a2a5a"],["自","自立","従うことを拒んだ女性","#d6489a"],["魔","魔性","人を惑わす力","#8e3fa8"]],
+"gnote": {"$ref":"DNOTE"},
+"lead": "旧約聖書イザヤ書34章14節に一度だけ名前の出てくる夜の魔物で、メソポタミアの夜の魔物リリトゥがもとになったと考えられています。中世の『ベン・シラのアルファベット』では、アダムの最初の妻として語られます。",
+"secs": [["アダムの最初の妻","『ベン・シラのアルファベット』によると、リリスはアダムと同じく土から造られたため、アダムに従うことを拒み、神の名を唱えてエデンを飛び去りました。その後、神は新たにエバを造ったといわれます。"],["近代のリリス","19世紀以降、リリスは絵画や文学で「男性に従わない女性」の象徴として描かれ、20世紀にはフェミニズムのシンボルとしても取り上げられました。"]],
+"rel": [["対になる存在",[["サタン","中世の伝承では関係づけられることも","satan"]]]],
+"src": "イザヤ書、タルムード、『ベン・シラのアルファベット』。",
+"prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, Lilith as a mysterious woman of the night with long flowing dark hair, standing in a moonlit wilderness, an owl perched nearby, a serpent coiling at her feet, Pre-Raphaelite style, indigo, violet and silver palette, not gory, no text, no modern elements, no anime style. --ar 3:4",
+"energy": [["変化・再生","勇気"],["孤独","怒り"]]
+}

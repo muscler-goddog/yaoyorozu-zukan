@@ -1,0 +1,23 @@
+{
+"no": "B06050",
+"id": "enmeijizo",
+"name": "延命地蔵",
+"yomi": "えんめいじぞう",
+"kind": "仏",
+"ch": "寿",
+"col": "#8a7a6a",
+"short": "命を延ばし、災いを除くお地蔵さま。",
+"keys": ["健康","厄除け"],
+"tags": ["地蔵","長寿"],
+"facts": [["分類","仏（菩薩）"],["ご利益","延命、長寿、子どもの成長"],["お経","『延命地蔵経』"],["まつられる場所","全国の寺院、町角"]],
+"gtitle": "ご利益",
+"hook": "<strong>長生き</strong>と健やかな成長を見守る、お地蔵さまです。",
+"cards": [["寿","長寿","命を延ばす","#3f9b3a"],["育","子育て","子どもの守り","#e88aa8"],["守","厄除け","災いを除く","#3a3a3a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "人々の命を延ばし、災いを除いてくれる地蔵菩薩で、日本でとくに広く信仰されています。中国でつくられたとされる『延命地蔵経』では、地蔵菩薩を信じる人は寿命がのび、病気や災いから守られると説かれています。子どもの成長を見守る仏としても親しまれています。",
+"secs": [["地蔵盆","京都など関西では、8月下旬に町内のお地蔵さまを飾り、子どもたちのために行う「地蔵盆」というお祭りがあります。"],["前かけ","お地蔵さまに赤い前かけをかけるのは、子どもの健やかな成長を願う気持ちの表れだといわれます。"]],
+"rel": [["地蔵のなかま",[["地蔵菩薩","もとの菩薩","jizo"],["とげぬき地蔵","巣鴨の延命地蔵","togenuki"],["勝軍地蔵","地蔵","shogunjizo"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, a smiling stone Jizo with a red bib at a neighborhood street corner shrine decorated with lanterns, children nearby, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "錫杖、宝珠、赤い前かけ"
+}

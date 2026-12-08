@@ -1,0 +1,23 @@
+{
+"no": "Y00480",
+"id": "nuppeppo",
+"name": "ぬっぺふほふ",
+"yomi": "ぬっぺっぽう",
+"kind": "妖怪",
+"ch": "肉",
+"col": "#d8b8a8",
+"short": "目も鼻もはっきりしない、肉のかたまりのような妖怪。",
+"keys": [],
+"tags": ["妖怪","肉のかたまり","肉人"],
+"facts": [["分類","妖怪"],["姿","しわだらけの肉のかたまりに、小さな手足"],["描いた人","鳥山石燕『画図百鬼夜行』"],["関連する話","徳川家康の駿府城に現れたという「肉人」"]],
+"gtitle": "伝わる力",
+"hook": "のそのそ歩く<strong>肉のかたまり</strong>。目も鼻もはっきりしない、ふしぎな妖怪です。",
+"cards": [["驚","おどろき","正体不明","#d8b8a8"],["笑","愛嬌","のんびりした姿","#e0a020"],["寿","長寿？","肉を食べると力がつくとも","#3f9b3a"]],
+"gnote": {"$ref":"YNOTE"},
+"lead": "しわだらけの肉のかたまりに、短い手足がついたような姿の妖怪です。廃寺や墓場などに現れ、のそのそと歩くといわれます。鳥山石燕が描いたことで知られますが、くわしい言い伝えはほとんど残っていません。",
+"secs": [["駿府の肉人","江戸時代の記録には、徳川家康がいた駿府城の庭に、指のない手をもつ肉のかたまりのような「肉人」が現れ、城の外へ追い出したという話があります。"]],
+"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの妖怪",[["のっぺらぼう","顔のない妖怪","nopperabo"]]]],
+"src": "各地の民間伝承、妖怪画。",
+"prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, aged washi paper texture, a wrinkled blob-like flesh yokai with tiny arms and legs waddling through a ruined temple courtyard at night, odd and comical, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"energy": [["遊び心"],["怠け"]]
+}

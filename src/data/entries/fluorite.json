@@ -1,0 +1,23 @@
+{
+"no": "S00320",
+"id": "fluorite",
+"name": "フローライト",
+"yomi": "Fluorite ／ 蛍石",
+"kind": "パワーストーン",
+"ch": "蛍",
+"col": "#8a6ad0",
+"short": "紫や緑が混ざり合う透明な石。熱すると光る「蛍石」。",
+"keys": ["学業","心の安らぎ"],
+"tags": ["パワーストーン"],
+"facts": [["分類","パワーストーン（鉱物）"],["鉱物","蛍石"],["硬さ","モース硬度4"]],
+"gtitle": "言われている意味",
+"hook": "熱すると<strong>蛍のように光る</strong>、知性と集中の石とされます。",
+"cards": [["智","知性","頭をすっきり","#8a6ad0"],["集","集中力","勉強の守り","#2f6fd6"],["安","安らぎ","やさしい色","#3f9b8a"]],
+"gnote": {"$ref":"SNOTE"},
+"lead": "フッ素とカルシウムからなる鉱物で、加熱すると青白く光ることから和名を「蛍石」といいます。紫、緑、青などの色が層になって混じり合うものが多く、とても美しい石です。紫外線を当てると光る「蛍光（フルオレッセンス）」という言葉は、この石の名前から生まれました。",
+"secs": [["割れやすい","八面体にきれいに割れる性質があり、八面体の形にした標本も人気です。"]],
+"rel": [["パワーストーン",{"$ref":"RST"}],["勉強の守り",[["アメジスト","紫の石","amethyst"],["文殊菩薩","知恵の仏","monju"]]]],
+"src": "鉱物学の資料、民間の言い伝え。",
+"prompt": "Elegant gemstone still life photography style, a translucent octahedral fluorite crystal with purple and green bands glowing, soft studio light, dark velvet background, no text. --ar 3:4",
+"sym": "紫と緑の八面体"
+}

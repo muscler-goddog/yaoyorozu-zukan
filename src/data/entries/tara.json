@@ -1,0 +1,23 @@
+{
+"no": "B05490",
+"id": "tara",
+"name": "多羅菩薩",
+"yomi": "たらぼさつ",
+"kind": "仏",
+"ch": "多",
+"col": "#3f9b6a",
+"short": "観音の目からこぼれた涙から生まれた、救いの女性の菩薩。",
+"keys": ["縁結び","厄除け"],
+"tags": ["胎蔵界","観音院","ターラー"],
+"facts": [["分類","仏（菩薩）"],["位置","胎蔵界曼荼羅の観音院"],["もとの名","ターラー（救う女性、の意）"],["誕生","観音が人々の苦しみを見て流した涙から生まれたとされる"],["チベット","緑ターラー、白ターラーとして広く信仰される"]],
+"gtitle": "ご利益",
+"hook": "観音さまの<strong>涙</strong>から生まれた、救いの女神のような菩薩です。",
+"cards": [["救","救い","すぐに駆けつける","#3f9b6a"],["慈","慈悲","涙から生まれた","#d6489a"],["守","厄除け","八つの恐れから守る","#3f9b3a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "観音菩薩が、救っても救ってもなくならない人々の苦しみを見て流した涙から生まれたといわれる女性の菩薩です。サンスクリット語の名前「ターラー」には「救う者」「星」などの意味があります。日本では胎蔵界曼荼羅の観音院に描かれ、チベット仏教ではとくに人気が高く、緑ターラーや白ターラーとして信仰されています。",
+"secs": [["二十一ターラー","チベットでは、色や姿のちがう二十一人のターラーがいると考えられ、それぞれに祈りの言葉があります。"]],
+"rel": [["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["観音院のなかま",[["毘倶胝菩薩","もう一方の涙・眉から","bikuchi"],["白衣観音","観音院","byakue"],["聖観音","観音","shokannon"]]]],
+"src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, Tara, a youthful compassionate female bodhisattva with green-tinted skin seated with one leg extended on a lotus, born from a teardrop, jade green and gold, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "緑の肌、蓮、涙"
+}

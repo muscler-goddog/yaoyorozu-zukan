@@ -1,0 +1,22 @@
+{
+"no": "B15600",
+"id": "jinja",
+"name": "深沙大将",
+"yomi": "じんじゃだいしょう",
+"kind": "仏",
+"ch": "沙",
+"col": "#8a6a2a",
+"short": "砂漠で玄奘三蔵を助けた守り神。『西遊記』の沙悟浄のモデル。",
+"keys": ["厄除け","健康"],
+"tags": ["玄奘","西遊記","深大寺"],
+"facts": [["分類","仏（天部）"],["伝説","インドへ向かう玄奘三蔵を砂漠で守った"],["のちの姿","『西遊記』の沙悟浄のモデルとされる"],["ゆかり","深大寺（東京）の寺名の由来"],["姿","怒りの顔、象の皮のはかま"]],
+"gtitle": "ご利益",
+"hook": "砂漠で三蔵法師を救った、<strong>沙悟浄のルーツ</strong>の守り神です。",
+"cards": [["守","旅の守り","砂漠の守護","#8a6a2a"],["癒","病除け","疫病を払う","#3f9b8a"],["導","導き","長い旅を支える","#c99a00"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "7世紀、唐の僧・玄奘三蔵が、教えを求めてインドへ向かう途中、砂漠で水を失って倒れたとき、夢に現れて励まし、命を救ったといわれる守り神です。この話がもとになって、のちの小説『西遊記』では、三蔵法師のお供をする河童のような妖怪・沙悟浄になったと考えられています。",
+"secs": [["深大寺","東京・調布の深大寺は、深沙大将にちなんで名づけられたといわれます。そばの名所としても有名です。"],["日本の沙悟浄","日本では沙悟浄は河童の姿で描かれることが多いですが、中国の原作では河童ではなく、川にすむ妖怪です。"]],
+"rel": [["ゆかりの存在",[["孫悟空","西遊記の仲間","songoku"],["河童","日本での沙悟浄の姿","kappa"],["十大弟子","仏の弟子","juudaideshi"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Jinja Taisho, a fierce desert guardian deity with elephant-skin trousers appearing in a dream to a weary pilgrim monk lying in the sand, starry desert night, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

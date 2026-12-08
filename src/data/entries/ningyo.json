@@ -1,0 +1,23 @@
+{
+"no": "Y00260",
+"id": "ningyo",
+"name": "人魚",
+"yomi": "にんぎょ",
+"kind": "妖怪",
+"ch": "魚",
+"col": "#3a8aaa",
+"short": "上半身が人、下半身が魚の海の妖怪。その肉を食べると長生きするといわれた。",
+"keys": ["健康","未来"],
+"tags": ["妖怪","海","八百比丘尼","長寿"],
+"facts": [["分類","妖怪"],["姿","上半身が人、下半身が魚（日本では顔だけ人の魚の姿も）"],["伝承","肉を食べると不老長寿になる"],["有名な話","八百比丘尼（800年生きた尼）"]],
+"gtitle": "伝わる力",
+"hook": "その肉を食べると<strong>800年生きる</strong>？ 日本の人魚は、ちょっとこわい不思議な存在です。",
+"cards": [["寿","長寿","八百比丘尼の伝説","#3a8aaa"],["海","海の神秘","海のふしぎ","#2f6fd6"],["吉","吉凶の前ぶれ","現れると何かが起こる","#c99a00"]],
+"gnote": {"$ref":"YNOTE"},
+"lead": "上半身が人、下半身が魚の姿をした海の妖怪です。日本では古くから記録があり、人魚が現れるのは何かの前ぶれだと考えられました。また、人魚の肉を食べると年をとらなくなるという言い伝えがあります。",
+"secs": [["八百比丘尼","若狭（福井）などに伝わる話で、知らずに人魚の肉を食べた娘が、何百年たっても若いままで、尼となって各地を巡り、800歳で亡くなったといわれます。"]],
+"rel": [["妖怪",{"$ref":"RYO"}],["海のなかま",[["アマビエ","海から現れた予言獣","amabie"],["海坊主","海の妖怪","umibozu"]]]],
+"src": "各地の民間伝承、妖怪画。",
+"prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a Japanese mermaid with long black hair resting on a sea rock at dusk, gentle waves, a fishing village in the distance, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
+"energy": [["直感"],["欲"]]
+}

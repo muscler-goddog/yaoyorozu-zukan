@@ -1,0 +1,22 @@
+{
+"no": "G10280",
+"id": "ran",
+"name": "ラーン",
+"yomi": "Rán",
+"kind": "世界の神話",
+"ch": "網",
+"col": "#3a5a7a",
+"short": "網で船乗りを海の底へ引き入れる、海の女神。",
+"keys": ["厄除け"],
+"tags": ["世界の神話","北欧神話"],
+"facts": [["分類","北欧神話の神"],["夫","エーギル"],["持ち物","網"],["娘","九人の波の乙女"]],
+"gtitle": "司るもの",
+"hook": "大きな<strong>網</strong>で、海に落ちた人を集める海の女神です。",
+"cards": [["海","海の力","海のこわさ","#2f6fd6"],["戒","戒め","海への敬意","#3a3a3a"],["守","航海安全","金を持って船に","#c99a00"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "海の巨人エーギルの妻で、大きな網を持ち、海でおぼれた人をその網で集めて、海の底の館へ連れていくといわれます。ロキは、ラーンから網を借りて、小人アンドヴァリを捕まえたことがあります。",
+"secs": [["金を持って","船乗りたちは、ラーンの館で歓迎されるよう、少しの金を身につけて航海に出たという言い伝えがあります。"],["こわさと敬い","海のこわさを表す女神として、船乗りたちにおそれられ、うやまわれました。"]],
+"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["家族",[["エーギル","夫","aegir"]]],["ゆかりの存在",[["ロキ","網を借りた","loki"],["船幽霊","日本の海の怪","funayurei"]]]],
+"src": "『詩のエッダ』、スノッリ『散文のエッダ』。",
+"prompt": "Epic Nordic illustration inspired by Viking-age carvings, Ran, a pale sea goddess casting a great net through dark green waves beneath a storm, eerie but not frightening, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

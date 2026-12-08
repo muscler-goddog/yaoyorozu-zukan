@@ -1,0 +1,22 @@
+{
+"no": "G05070",
+"id": "poseidon",
+"name": "ポセイドン",
+"yomi": "Poseidon",
+"kind": "世界の神話",
+"ch": "海",
+"col": "#2f6fd6",
+"short": "三叉の矛で海と地震をあやつる海の神。",
+"keys": ["厄除け"],
+"tags": ["世界の神話","ギリシャ神話","オリンポス十二神","海"],
+"facts": [["分類","ギリシャ神話の神（オリンポス十二神）"],["司るもの","海、地震、馬"],["持ち物","三叉の矛（トライデント）"],["兄弟","ゼウス、ハデス"],["ローマ神話","ネプトゥヌス（ネプチューン）"]],
+"gtitle": "司るもの",
+"hook": "三つまたの<strong>矛</strong>をひとふりすれば、大波も地震も思いのまま。海の王さまです。",
+"cards": [["海","海の安全","航海の守り","#2f6fd6"],["力","大きな力","地震と嵐","#3a3a5a"],["馬","馬の守り","馬を生んだ神","#8a6a3a"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "ゼウスの兄で、海を治める神です。三叉の矛（トライデント）を持ち、海を荒れさせたり静めたり、地震を起こしたりするといわれます。馬を生み出した神でもあり、天馬ペガサスの父とされます。",
+"secs": [["アテナとの勝負","アテネの町の守り神の座をめぐって、ポセイドンは塩水の泉を、アテナはオリーブの木を贈りました。人々はオリーブを選び、町はアテナのものになったと伝えられます。"],["海王星の名前","ローマ神話ではネプトゥヌスと呼ばれ、深い青色の惑星・海王星（ネプチューン）の名前になっています。"]],
+"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["海王星","ネプチューン","neptune"],["ペガサス","息子の天馬","pegasus"],["オリオン","息子とされる狩人","orion"]]]],
+"src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
+"prompt": "Neoclassical oil painting style inspired by ancient Greek art, Poseidon, the powerful sea god with a trident rising from crashing waves, white horses of sea foam around him, marble temple and golden light, original design, not based on any film, comic or game character, no text. --ar 3:4"
+}

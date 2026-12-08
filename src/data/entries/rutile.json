@@ -1,0 +1,23 @@
+{
+"no": "S00270",
+"id": "rutile",
+"name": "ルチルクォーツ",
+"yomi": "Rutilated Quartz ／ 針入り水晶",
+"kind": "パワーストーン",
+"ch": "針",
+"col": "#e0c060",
+"short": "水晶の中に金色の針が入った石。金運の石として人気。",
+"keys": ["商売繁盛","開運"],
+"tags": ["パワーストーン"],
+"facts": [["分類","パワーストーン（鉱物）"],["鉱物","石英＋ルチル（金紅石）"],["硬さ","モース硬度7"]],
+"gtitle": "言われている意味",
+"hook": "水晶の中に<strong>金色の針</strong>がきらきら。金運の石として大人気です。",
+"cards": [["財","金運","黄金の針","#e0c060"],["閃","ひらめき","アンテナのような針","#8e3fa8"],["勝","勝負運","決断力","#d23a1c"]],
+"gnote": {"$ref":"SNOTE"},
+"lead": "水晶の中に、ルチル（金紅石）という鉱物の細い針のような結晶が入りこんだ石です。金色の針が光るものが多く、パワーストーンの世界では金運を高める石として人気があります。",
+"secs": [["ヴィーナスの髪","ヨーロッパでは、ルチル入りの水晶を「ヴィーナスの髪の毛」と呼ぶこともあります。"]],
+"rel": [["パワーストーン",{"$ref":"RST"}],["石英のなかま",[["水晶","石英","crystal"]]],["金運",[["タイガーアイ","金運の石","tigereye"]]]],
+"src": "鉱物学の資料、民間の言い伝え。",
+"prompt": "Elegant gemstone still life photography style, a clear quartz with golden needle-like rutile threads sparkling inside, soft studio light, dark velvet background, no text. --ar 3:4",
+"sym": "金の針が入った水晶"
+}

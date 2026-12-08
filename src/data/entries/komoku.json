@@ -1,0 +1,23 @@
+{
+"no": "B15060",
+"id": "komoku",
+"name": "広目天",
+"yomi": "こうもくてん",
+"kind": "仏",
+"ch": "広",
+"col": "#7a8fa6",
+"short": "筆と巻物を持ち、西を守る四天王の一尊。",
+"keys": ["学業","厄除け"],
+"tags": ["天部","四天王","西","広い目"],
+"facts": [["分類","仏（天部）"],["梵名","ヴィルーパークシャ（さまざまな目をもつ者）"],["方角","西"],["持ち物","筆と巻物（または羂索）"],["役割","広い目で世界を見通し、記録する"]],
+"hook": "<strong>西の守り</strong>担当。四天王の中でただ一人、武器ではなく<strong>筆と巻物</strong>を持っている、知性派の天です。",
+"cards": [["見","見通す力","広い目で見る","#7a8fa6"],["学","学業・文章","筆と巻物の力","#2f6fd6"],["厄","厄除け","悪から守る","#d23a1c"]],
+"gnote": "筆と巻物で、人々の行いを記録しているともいわれます。",
+"lead": "仏教の世界の中心・須弥山の西を守る四天王の一尊です。名前は「さまざまな目をもつ者」という意味で、広い目で世界を見通すとされます。日本の像では、筆と巻物を持つ姿がよく知られています。",
+"shingon": [["広目天の真言","オン・ビロバクシャ・ナギャ・ヂハタエイ・ソワカ","広目天（ヴィルーパークシャ）の真言です"]],
+"shnote": "",
+"secs": [["四天王",{"$ref":"SHITEN"}],["東大寺戒壇堂の広目天","奈良・東大寺戒壇堂の四天王像（国宝）の広目天は、筆と巻物を手に、眉をひそめて遠くを見つめる姿で、とくに人気があります。"]],
+"rel": [["四天王",{"$ref":"R4"}],["四天王を従える",[["帝釈天","神々の王","taishaku"]]]],
+"src": "仏典、東大寺の情報。",
+"prompt": "Classical Japanese Buddhist painting, mineral pigments and gold, Komokuten (Virupaksha), Guardian King of the West in Chinese armor, holding a writing brush and a scroll, calm piercing gaze, standing on a small demon, silver-gray, white and gold palette, no text, no modern elements, no anime style. --ar 3:4"
+}

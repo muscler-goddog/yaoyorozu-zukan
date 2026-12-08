@@ -1,0 +1,22 @@
+{
+"no": "G15120",
+"id": "maat",
+"name": "マアト",
+"yomi": "Maat",
+"kind": "世界の神話",
+"ch": "理",
+"col": "#d0b040",
+"short": "真理と正義と宇宙の秩序を表す女神。頭に羽根をつける。",
+"keys": ["厄除け","心の安らぎ"],
+"tags": ["世界の神話","エジプト神話"],
+"facts": [["分類","エジプト神話の神"],["表すもの","真理、正義、秩序"],["シンボル","ダチョウの羽根"]],
+"gtitle": "司るもの",
+"hook": "頭の<strong>一枚の羽根</strong>が、真理と正義のしるしの女神です。",
+"cards": [["正","正しさ","真理と正義","#2f6fd6"],["和","調和","宇宙の秩序","#3f9b8a"],["戒","戒め","心の重さ","#3a3a3a"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "真理と正義、そして宇宙の正しい秩序そのものを表す女神で、頭にダチョウの羽根をつけています。古代エジプトでは、死者の心臓をマアトの羽根と天秤にかけ、心臓のほうが重ければ罪があるとされ、怪物に食べられてしまうと信じられていました。",
+"secs": [["王の務め","古代エジプトの王（ファラオ）のいちばん大切な務めは、マアト（秩序）を守ることだと考えられていました。"],["心臓の計量","この裁きの場面は『死者の書』によく描かれ、アヌビスが天秤を見守り、トトが結果を記録します。"]],
+"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["ゆかりの神",[["アヌビス","天秤を見守る","anubis"],["トト","記録する","thoth"],["オシリス","死者の王","osiris"]]]],
+"src": "古代エジプトの神話と信仰。",
+"prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, Maat, a serene goddess with a single ostrich feather on her head beside golden scales weighing a heart, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

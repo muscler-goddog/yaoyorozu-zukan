@@ -1,0 +1,23 @@
+{
+"no": "B20120",
+"id": "shubodai",
+"name": "須菩提",
+"yomi": "しゅぼだい",
+"kind": "仏",
+"ch": "解",
+"col": "#8a9ab0",
+"short": "「空」の教えをいちばん深く理解した弟子。解空第一。",
+"keys": ["学業","心の安らぎ"],
+"tags": ["羅漢","十大弟子"],
+"facts": [["分類","仏（羅漢・弟子）"],["十大弟子","解空第一"],["登場","金剛般若経の聞き手"]],
+"gtitle": "ご利益",
+"hook": "すべては<strong>「空」</strong>であることを、いちばん深く理解した弟子です。",
+"cards": [["智","智慧","空を理解する","#2f6fd6"],["和","おだやか","争わない心","#3f9b8a"],["学","学び","深い理解","#c99a00"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "十大弟子の一人で、「空」の教えをいちばん深く理解したことから「解空第一」と呼ばれました。人と争うことがなく、おだやかな人柄だったともいわれます。金剛般若経は、お釈迦さまと須菩提の問答で進むお経です。",
+"secs": [["無諍第一","争いのない心で生きたことから「無諍第一」とも呼ばれます。"],["渡海文殊","渡海文殊のお供の最勝老人は、須菩提とされることもあります。"]],
+"rel": [["羅漢",{"$ref":"RRAKAN"}],["十大弟子",[["十大弟子","グループ","juudaideshi"],["舎利弗","智慧第一","sharihotsu"],["目連","神通第一","mokuren"],["摩訶迦葉","頭陀第一","kasho"],["阿難","多聞第一","anan"]]],["ゆかりのお経",[["金剛般若経","聞き手","kongokyo"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Subhuti, a serene contemplative monk seated in meditation, surrounded by soft emptiness and light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "空"
+}

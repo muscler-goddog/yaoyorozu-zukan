@@ -1,0 +1,23 @@
+{
+"no": "G00570",
+"id": "shinatsuhiko",
+"name": "志那都比古神（シナツヒコ）",
+"yomi": "しなつひこのかみ",
+"kind": "神",
+"ch": "風",
+"col": "#5ab0c8",
+"short": "イザナギとイザナミから生まれた風の神。",
+"keys": ["厄除け","健康"],
+"tags": ["風の神","龍田大社"],
+"facts": [["分類","神（神道）"],["生まれ","イザナギとイザナミの神生みで生まれた"],["対の女神","志那都比売神"],["主な神社","龍田大社（奈良）、伊勢神宮の風日祈宮・風宮"]],
+"gtitle": "ご利益",
+"hook": "国じゅうの霧を吹きはらった、<strong>風の神さま</strong>です。",
+"cards": [["風","風の力","よい風を呼ぶ","#5ab0c8"],["実","五穀豊穣","風水害から守る","#3f9b3a"],["健","健康","息吹の神","#2f6fd6"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "イザナギとイザナミの神生みで生まれた風の神です。日本書紀では、イザナギが生まれたばかりの国を覆う霧を吹き払ったときの息から生まれたともいわれます。「しな」は息が長いことを表すとされます。",
+"secs": [["龍田の風神","奈良の龍田大社は風の神をまつる神社として古くから信仰され、農作物を風水害から守る「風鎮祭」が行われてきました。"],["神風","鎌倉時代の元寇のとき、伊勢神宮の風の神の宮で祈ったことから「神風」が吹いたと信じられました。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["イザナギ・イザナミの子",[["伊邪那岐命","父","izanagi"],["伊邪那美命","母","izanami"]]],["風のなかま",[["風神","鬼の姿の風神","fujin"],["風天","十二天の風の神","futen"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Shinatsuhiko, a breezy god of wind exhaling a long breath that clears the morning mist over young green islands, flowing scarves, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "風"
+}

@@ -1,0 +1,22 @@
+{
+"no": "G35050",
+"id": "brigid",
+"name": "ブリギッド",
+"yomi": "Brigid ／ ブリジット",
+"kind": "世界の神話",
+"ch": "炎",
+"col": "#e07a3a",
+"short": "火と詩と鍛冶、そして癒やしの女神。のちに聖ブリギッドとして聖人になった。",
+"keys": ["健康","学業","縁結び"],
+"tags": ["世界の神話","ケルト神話","火の女神","インボルク"],
+"facts": [["分類","ケルト神話の神"],["父","ダグザ"],["司るもの","火、詩、鍛冶、癒やし、春のはじまり"],["祭り","インボルク（2月1日ごろ、春のはじまり）"],["シンボル","聖なる火、ブリギッドの十字（い草で編む）"]],
+"gtitle": "司るもの",
+"hook": "<strong>炎</strong>で詩と鍛冶と癒やしをつかさどる、春を呼ぶ女神さまです。",
+"cards": [["火","聖なる火","消えない炎","#e07a3a"],["詩","詩と学び","ひらめきの炎","#8e3fa8"],["癒","癒やし","泉の守り","#3f9b8a"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "ダグザの娘で、火の女神です。詩人のひらめき、鍛冶屋の炉の火、病を癒やす泉の三つをつかさどる、三つの顔をもつ女神とされます。冬が終わり春がはじまる2月1日ごろのお祭り「インボルク」は、ブリギッドの祭りです。",
+"secs": [["聖ブリギッド","キリスト教が広まったあと、アイルランドでは聖ブリギッドという聖女が深く敬われるようになりました。女神ブリギッドの信仰が聖人の姿に受けつがれたとも考えられています。修道院では、聖なる火が絶えず守られていたと伝えられます。"],["ブリギッドの十字","い草で編む四本腕の十字架で、家を火事や災いから守るお守りとして、今もアイルランドで作られています。"]],
+"rel": [["ケルト神話の神々",{"$ref":"RCELT"}],["ゆかりの神",[["ダグザ","父","dagda"]]],["火と癒やし",[["アテナ","知恵と工芸の女神","athena"]]]],
+"src": "アイルランドの神話（『来寇の書』『マグ・トゥレドの戦い』など）、ウェールズの『マビノギオン』、ガリアの碑文。",
+"prompt": "Celtic mythological painting in the style of Celtic Revival art (late 19th century) with intricate knotwork borders, Brigid, a radiant red-haired goddess holding an eternal flame, a blacksmith's anvil and a healing spring beside her, snowdrops blooming at the edge of winter, woven rush cross, misty green Irish landscape, original design, no text. --ar 3:4"
+}

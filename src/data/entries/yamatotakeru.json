@@ -1,0 +1,22 @@
+{
+"no": "G80070",
+"id": "yamatotakeru",
+"name": "日本武尊（ヤマトタケル）",
+"yomi": "やまとたけるのみこと",
+"kind": "神",
+"ch": "武",
+"col": "#5a7a3a",
+"short": "草薙剣で野火を払った古代の英雄。死後、白鳥になって飛び去った。",
+"keys": ["勝運","厄除け","開運"],
+"tags": ["英雄","草薙剣","白鳥伝説","酉の市"],
+"facts": [["分類","神（神道）・古代の英雄"],["神話","古事記・日本書紀"],["父","景行天皇"],["持ち物","草薙剣（叔母の倭比売命から授かった）"],["主な神社","熱田神宮（愛知）、大鳥大社（大阪）、各地の鷲神社"]],
+"gtitle": "ご利益",
+"hook": "東へ西へと戦いの旅を続けた<strong>悲劇のヒーロー</strong>。最後は白鳥になって空へ飛び立ちました。",
+"cards": [["勝","勝運・開運","英雄の力","#5a7a3a"],["厄","火難除け","草薙剣で野火を払う","#d23a1c"],["商","商売繁盛","酉の市の神","#c99a00"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "景行天皇の皇子で、父の命を受けて九州の熊襲や東国へ遠征した古代の英雄です。東国への旅の途中、敵に野に火を放たれたときには、叔母から授かった剣で草を薙ぎ払って難を逃れました。このことから、剣は「草薙剣」と呼ばれるようになったといわれます。",
+"secs": [["白鳥になった英雄","旅の終わりに伊吹山の神にやぶれて病となり、故郷の大和を思いながら亡くなりました。その魂は白い鳥になって飛び去ったと伝えられています。"],["酉の市","各地の大鳥（鷲）神社にまつられ、11月の酉の日に開かれる「酉の市」では、商売繁盛を願って熊手が売られます。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["スサノオ","草薙剣を八岐大蛇から得た","susanoo"],["3","三種の神器","n3"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Yamato Takeru, a young heroic prince in ancient Kofun-period armor sweeping a sacred sword through a burning field of grass, flames parting around him, a white swan rising into the sky, sacred and dignified, no text, no anime style. --ar 3:4"
+}

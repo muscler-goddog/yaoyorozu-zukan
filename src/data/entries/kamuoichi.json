@@ -1,0 +1,23 @@
+{
+"no": "G01060",
+"id": "kamuoichi",
+"name": "神大市比売（カムオオイチヒメ）",
+"yomi": "かむおおいちひめ",
+"kind": "神",
+"ch": "市",
+"col": "#c88a4a",
+"short": "スサノオの妻。大年神と宇迦之御魂神の母で、市場の神ともされる。",
+"keys": ["商売繁盛","縁結び"],
+"tags": ["市","お稲荷さんの母"],
+"facts": [["分類","神（神道）"],["父","大山津見神"],["夫","須佐之男命"],["子","大年神、宇迦之御魂神"],["信仰","市場の神"]],
+"gtitle": "ご利益",
+"hook": "お稲荷さんとお正月の神さまの<strong>お母さん</strong>です。",
+"cards": [["商","商売繁盛","市場の神","#c99a00"],["母","母","実りの神の母","#d6489a"],["縁","縁結び","スサノオの妻","#d6489a"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "大山津見神の娘で、スサノオの妻の一人です。お稲荷さんとして知られる宇迦之御魂神と、お正月の年神である大年神の母です。名前の「大市」から、たくさんのものが集まる市場の神としても信仰されています。",
+"secs": [["実りの家族","子どもが穀物の神であることから、実りと豊かさの母神と考えられています。"],["市場の神","昔の市場には、商売の守り神として市神がまつられていました。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["家族",[["須佐之男命","夫","susanoo"],["大年神","子","otoshi"],["宇迦之御魂神","子","ukanomitama"],["大山津見神","父","oyamatsumi"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Kamu-Oichi-hime, a generous motherly goddess at a bustling ancient marketplace with rice and goods, two divine children, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "市場"
+}

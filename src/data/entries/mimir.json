@@ -1,0 +1,23 @@
+{
+"no": "G10180",
+"id": "mimir",
+"name": "ミーミル",
+"yomi": "Mímir",
+"kind": "世界の神話",
+"ch": "泉",
+"col": "#4a7a8a",
+"short": "知恵の泉の番人。オーディンは片目と引きかえにその水を飲んだ。",
+"keys": ["学業","未来"],
+"tags": ["世界の神話","北欧神話"],
+"facts": [["分類","北欧神話の神"],["役割","知恵の泉の番人"],["のちの姿","首だけになってオーディンに助言した"]],
+"gtitle": "司るもの",
+"hook": "オーディンが<strong>片目</strong>を差し出してまで求めた、知恵の泉の番人です。",
+"cards": [["智","知恵","世界一の知恵","#2f6fd6"],["導","助言","首になっても助言","#3f9b8a"],["未","先を見る","未来を知る","#8e3fa8"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "世界樹ユグドラシルの根元にある知恵の泉の番人で、とても賢い存在です。オーディンは、この泉の水を飲むために自分の片目を差し出しました。のちにミーミルは首を切られますが、オーディンは薬草でその首を保ち、助言を受け続けたといわれます。",
+"secs": [["角笛","ミーミルは泉の水を角笛ギャラルホルンで飲んでいたといわれます。ギャラルホルンはのちにヘイムダルがラグナロクの始まりを告げる角笛です。"],["片目の神","オーディンが片目なのは、ミーミルの泉で知恵を得るためでした。"]],
+"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの神",[["オーディン","知恵を求めた","odin"]]]],
+"src": "『詩のエッダ』、スノッリ『散文のエッダ』。",
+"prompt": "Epic Nordic illustration inspired by Viking-age carvings, Mimir's well beneath the roots of the world tree, a wise ancient head glowing above the water, a one-eyed wanderer kneeling, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "知恵の泉"
+}

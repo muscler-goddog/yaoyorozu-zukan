@@ -1,0 +1,23 @@
+{
+"no": "G70010",
+"id": "quetzalcoatl",
+"name": "ケツァルコアトル",
+"yomi": "Quetzalcóatl",
+"kind": "世界の神話",
+"ch": "羽",
+"col": "#2a9a6a",
+"short": "羽毛のある蛇の姿の、知恵と風と文化の神。",
+"keys": ["学業","開運"],
+"tags": ["世界の神話","中南米・太平洋","アステカ","羽毛の蛇","文化英雄"],
+"facts": [["分類","アステカ（メソアメリカ）の神"],["名前の意味","羽毛のある蛇"],["司るもの","風、知恵、暦、農業、文化"],["マヤでの名","ククルカン"]],
+"gtitle": "司るもの",
+"hook": "美しい鳥の羽をもつ<strong>翼のある蛇</strong>。人々に暦やトウモロコシを授けた神です。",
+"cards": [["智","知恵・学問","暦と文字の神","#2a9a6a"],["風","風","雨を呼ぶ風","#2f6fd6"],["実","実り","トウモロコシを授けた","#c99a00"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "メキシコを中心とした古代メソアメリカで信仰された神で、ケツァールという鳥の美しい緑の羽をもつ蛇の姿で表されます。人々にトウモロコシや暦、技術を伝えた文化の神として敬われました。",
+"secs": [["ククルカンの降臨","マヤの遺跡チチェン・イッツァのピラミッドでは、春分と秋分の日に、階段に蛇の胴体のような影が現れ、羽毛の蛇ククルカンが降りてくるように見えます。"]],
+"rel": [["中南米・太平洋の神々",{"$ref":"RAME"}],["ゆかりの存在",[["テスカトリポカ","ライバルの神","tezcatlipoca"],["龍","東洋の聖なる蛇","ryu"]]]],
+"src": "アステカの写本、マヤの遺跡と伝承。",
+"prompt": "Mesoamerican codex-inspired illustration with bold colors, Quetzalcoatl, a magnificent feathered serpent with emerald quetzal plumes coiling around a stepped pyramid under a bright sky, respectful and original, no text. --ar 3:4",
+"sym": "羽毛の生えた蛇"
+}

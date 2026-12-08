@@ -1,0 +1,23 @@
+{
+"no": "B15390",
+"id": "suiten",
+"name": "水天",
+"yomi": "すいてん",
+"kind": "仏",
+"ch": "水",
+"col": "#2a6ab0",
+"short": "十二天の一つで西を守る水の神。安産の守り神としても知られる。",
+"keys": ["健康","厄除け"],
+"tags": ["十二天","水の神","安産"],
+"facts": [["分類","仏（天部）"],["もとの神","ヴァルナ（インドの水と天の神）"],["方角","西（十二天）"],["乗りもの","亀（または龍）"],["ゆかり","水難除け、安産"]],
+"gtitle": "ご利益",
+"hook": "水の世界を治める<strong>水の神</strong>。水難除けと安産の守りとして信仰されました。",
+"cards": [["水","水難除け","水の守り","#2a6ab0"],["産","安産","水天宮の信仰","#e88aa8"],["守","西の守り","十二天","#c99a00"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "インドの水と天の神ヴァルナが仏教に入ったもので、十二天の一つとして西の方角を守ります。水を司ることから、水難除けや雨乞い、また安産の守り神として信仰され、各地の水天宮のもとになりました。",
+"secs": [["水天宮","水天宮は、もともと水天をまつる信仰から始まりましたが、明治の神仏分離のあと、多くは天之御中主神や安徳天皇などをまつる神社になりました。"]],
+"rel": [["ゆかりの存在",[["天之御中主神","水天宮の祭神","amenominakanushi"],["日天","十二天","nitten"],["月天","十二天","gatten"]]],["十二天",{"$ref":"R12TEN"}]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Suiten, a serene water deity holding a coiled rope seated on a giant turtle above flowing waves, Buddhist painting, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "羂索、亀"
+}

@@ -5,11 +5,11 @@
   http://127.0.0.1:8000/chatgpt   GitHub chatgpt の最新版
   http://127.0.0.1:8000/local     手元の作業中ファイル（src/ 一式）
 
-ソースの組み立て（assemble.py）と画像の埋め込みは build.py と同じ処理（480x640・WebP品質80、img/ の *_l.webp）。
+公開用ファイルの組み立ては build.py と同じ処理（scripts/site_build.py）。ファイルは書き出さない（dist/ は変更しない）。
+データ分離前の版（src/data/entries/ が無いコミット）は、従来どおり1ファイルに組み立てて表示する（assemble.py）。
 変更を検知すると自動で再ビルドし、開いているページを自動リロードする。
-  local         : src/ の各ファイルと img/embedded/ の保存を2秒ごとに確認
+  local         : src/・img/ の保存を2秒ごとに確認
   main/chatgpt  : 60秒ごとに git fetch して更新を確認
-ファイルは書き出さない（dist/ は変更しない）。
 """
 import argparse
 import base64
@@ -24,7 +24,8 @@ from pathlib import Path
 
 from PIL import Image
 
-from assemble import assemble, sources
+from assemble import assemble
+from site_build import GitReader, LocalReader, build_site, is_split
 
 ROOT = Path(__file__).resolve().parent.parent
 IMG_DIR = ROOT / 'img'
@@ -33,9 +34,12 @@ REFS = {'main': 'origin/main', 'chatgpt': 'origin/chatgpt'}
 RELOAD = ('<script>(()=>{let v=null;setInterval(async()=>{try{const r=await fetch("/__v/%s",{cache:"no-store"});'
           'const t=await r.text();if(v!==null&&t!==v)location.reload();v=t}catch(_){}},2000)})();</script>')
 
-state = {}  # name -> {'html': str, 'ver': str, 'commit': str, 'error': str}
+state = {}  # name -> {'files': {パス: bytes}, 'ver': str, 'commit': str, 'error': str}
+TYPES = {'.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8',
+         '.json': 'application/json', '.webp': 'image/webp', '.png': 'image/png', '.jpg': 'image/jpeg'}
 lock = threading.Lock()
 _img = {'sig': None, 'map': None}
+_cache = {}  # 縮小済み画像（ファイルの版ごと）
 
 
 def git(*a, raw=False):
@@ -54,7 +58,8 @@ def assemble_at(sha):
 
 
 def local_sig():
-    return str(sorted((str(f), f.stat().st_mtime_ns) for f in sources()))
+    files = [p for d in ('src', 'img') for p in (ROOT / d).rglob('*') if p.is_file()]
+    return str(sorted((str(f), f.stat().st_mtime_ns) for f in files))
 
 
 def images():
@@ -73,19 +78,26 @@ def images():
     return _img['map']
 
 
-def build(name, make_src, ver, commit):
+def legacy(make_src):
+    """データ分離前の版：1ファイルに組み立て、画像を埋め込む"""
+    src = make_src()
+    if src.count(MARKER) != 1:
+        raise ValueError(f'埋め込み位置 "{MARKER}" が {src.count(MARKER)} 件')
+    return {'index.html': src.replace(MARKER, 'const IMGS=' + images() + ';\n' + MARKER, 1).encode('utf-8')}
+
+
+def build(name, reader, make_src, ver, commit):
     try:
-        src = make_src()
-        if src.count(MARKER) != 1:
-            raise ValueError(f'埋め込み位置 "{MARKER}" が {src.count(MARKER)} 件')
-        html = src.replace(MARKER, 'const IMGS=' + images() + ';\n' + MARKER, 1)
+        files = build_site(reader, _cache) if is_split(reader) else legacy(make_src)
+        html = files['index.html'].decode('utf-8')
         i = html.rfind('</body>')
         html = html[:i] + RELOAD % name + html[i:] if i >= 0 else html + RELOAD % name
+        files = dict(files, **{'index.html': html.encode('utf-8')})
         err = ''
     except Exception as e:  # 失敗しても他の版は表示を続ける
-        html, err = f'<meta charset="utf-8"><p>ビルド失敗：{e}</p>' + RELOAD % name, str(e)
+        files, err = {'index.html': (f'<meta charset="utf-8"><p>ビルド失敗：{e}</p>' + RELOAD % name).encode('utf-8')}, str(e)
     with lock:
-        state[name] = {'html': html, 'ver': ver, 'commit': commit, 'error': err}
+        state[name] = {'files': files, 'ver': ver, 'commit': commit, 'error': err}
     print(f'[{time.strftime("%H:%M:%S")}] {name} を更新 {commit} {err}')
 
 
@@ -99,10 +111,10 @@ def watch(fetch):
             for name, ref in REFS.items():
                 sha = git('rev-parse', '--short', ref)
                 if sha and state.get(name, {}).get('ver') != sha:
-                    build(name, lambda: assemble_at(sha), sha, sha)
+                    build(name, GitReader(sha), lambda: assemble_at(sha), sha, sha)
             mt = local_sig()
             if state.get('local', {}).get('ver') != mt:
-                build('local', assemble, mt, '作業中（' + git('rev-parse', '--abbrev-ref', 'HEAD') + '）')
+                build('local', LocalReader(), assemble, mt, '作業中（' + git('rev-parse', '--abbrev-ref', 'HEAD') + '）')
         except Exception as e:
             print('監視エラー：', e)
         time.sleep(2)
@@ -110,7 +122,7 @@ def watch(fetch):
 
 class H(BaseHTTPRequestHandler):
     def send(self, body, ctype='text/html; charset=utf-8'):
-        b = body.encode('utf-8')
+        b = body.encode('utf-8') if isinstance(body, str) else body
         self.send_response(200)
         self.send_header('Content-Type', ctype)
         self.send_header('Cache-Control', 'no-store')
@@ -123,10 +135,18 @@ class H(BaseHTTPRequestHandler):
         with lock:
             if p.startswith('__v/'):
                 return self.send(state.get(p[4:], {}).get('ver', ''), 'text/plain')
-            if p in state:
-                return self.send(state[p]['html'])
+            name, _, rest = p.partition('/')
+            if name in state:
+                if not self.path.split('?')[0].startswith(f'/{name}/'):  # 相対パスで読むため末尾に / を付ける
+                    self.send_response(301)
+                    self.send_header('Location', f'/{name}/')
+                    self.end_headers()
+                    return
+                f = state[name]['files'].get(rest or 'index.html')
+                if f is not None:
+                    return self.send(f, TYPES.get(Path(rest or 'index.html').suffix, 'application/octet-stream'))
             if p == '':
-                rows = ''.join(f'<li><a href="/{n}">{n}</a> … {s["commit"]} {s["error"]}</li>' for n, s in state.items())
+                rows = ''.join(f'<li><a href="/{n}/">{n}</a> … {s["commit"]} {s["error"]}</li>' for n, s in state.items())
                 return self.send('<meta charset="utf-8"><title>八百万図鑑 プレビュー</title><h1>八百万図鑑 ローカルプレビュー</h1>'
                                  f'<ul>{rows}</ul><p>変更は自動で反映されます。</p>' + RELOAD % '')
         self.send_response(404)

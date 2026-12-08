@@ -1,0 +1,23 @@
+{
+"no": "G10040",
+"id": "baldr",
+"name": "バルドル",
+"yomi": "Baldr",
+"kind": "世界の神話",
+"ch": "光",
+"col": "#f0c040",
+"short": "すべての者に愛された、美しく光り輝く神。",
+"keys": ["健康","心の安らぎ"],
+"tags": ["世界の神話","北欧神話","アース神族","光"],
+"facts": [["分類","北欧神話の神（アース神族）"],["司るもの","光、美しさ、善"],["両親","オーディンとフリッグ"],["弱点","ヤドリギ"],["予言","ラグナロクのあと、よみがえって新しい世界に戻る"]],
+"gtitle": "司るもの",
+"hook": "あまりに美しく、<strong>光り輝く</strong>神。すべての者から愛されました。",
+"cards": [["光","光と希望","新しい世界の光","#f0c040"],["善","やさしさ","善の神","#3f9b8a"],["再","再生","よみがえりの予言","#8e3fa8"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "オーディンと妻フリッグの息子で、あまりに美しく光り輝いていたため、すべての者に愛された神です。死の夢を見たバルドルのため、母フリッグは世界中のあらゆるものに「バルドルを傷つけない」と誓わせましたが、若すぎたヤドリギだけは誓わせませんでした。",
+"secs": [["ヤドリギの悲劇","いたずら神ロキはヤドリギのことを聞き出し、盲目の神ヘズにヤドリギの枝を投げさせてバルドルの命を奪いました。この事件が、世界の終わりラグナロクへとつながっていきます。"],["よみがえり","ラグナロクで世界が滅びたあと、バルドルは死者の国からよみがえり、新しく生まれた世界で暮らすと予言されています。"]],
+"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの神",[["オーディン","父","odin"],["ロキ","死のきっかけを作った","loki"]]]],
+"src": "『詩のエッダ』、スノッリ『散文のエッダ』（13世紀）。",
+"prompt": "Epic Nordic illustration inspired by Viking-age carvings and Romantic painting, Baldr, the radiant fair god glowing with soft golden light, a sprig of mistletoe drifting nearby, bright meadow and gentle aurora, aurora sky and fjord, original design, not based on any film, comic or game character, no text. --ar 3:4",
+"sym": "光、ヤドリギ"
+}

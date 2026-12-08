@@ -1,0 +1,23 @@
+{
+"no": "B10050",
+"id": "kongoyasha",
+"name": "金剛夜叉明王",
+"yomi": "こんごうやしゃみょうおう",
+"kind": "仏",
+"ch": "夜",
+"col": "#7a2fa8",
+"short": "5つの目で悪を見逃さず、煩悩を食べつくす北の明王。",
+"keys": ["厄除け","心の安らぎ"],
+"tags": ["明王","五大明王","北","5つの目"],
+"facts": [["分類","仏（明王）"],["梵名","ヴァジュラヤクシャ"],["方角","北（五大明王）"],["本体","不空成就如来の化身"],["姿","3つの顔と6本の手、正面の顔に5つの目"]],
+"hook": "正面の顔に<strong>目が5つ</strong>。心の中の汚れや悪い欲を、ぜんぶ食べつくしてくれる明王です。",
+"cards": [["払","煩悩を食べつくす","心の汚れを除く","#7a2fa8"],["厄","厄除け","不浄なものを払う","#d23a1c"],["敬","人に敬われる","人望・信頼","#c99a00"]],
+"gnote": "目に見えない不浄なもの、過去・現在・未来の悪い欲を食べつくすとされます。",
+"lead": "3つの顔と6本の手をもち、正面の顔には5つの目がある明王です。もとは人を食べる鬼神「夜叉」でしたが、仏教に入ってからは、人の煩悩や悪を食べつくす守り神になりました。",
+"shingon": [["金剛夜叉明王の真言","オン・バザラヤキシャ・ウン","「バザラヤキシャ」は金剛夜叉（ヴァジュラヤクシャ）のことです"]],
+"shnote": "",
+"secs": [["五大明王",{"$ref":"GODAI"}]],
+"rel": [["五大明王",{"$ref":"R5M"}]],
+"src": "『金剛頂経』、東寺講堂の情報。",
+"prompt": "Classical Japanese Buddhist painting, mineral pigments and gold, Kongo Yasha Myoo (Vajrayaksha), wrathful wisdom king with three faces and six arms, the central face with five eyes, holding vajra, bell, bow and sword, flaming halo, violet and flame palette, no text, no modern elements, no anime style. --ar 3:4"
+}

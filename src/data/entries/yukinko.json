@@ -1,0 +1,23 @@
+{
+"no": "Y00470",
+"id": "yukinko",
+"name": "雪ん子",
+"yomi": "ゆきんこ",
+"kind": "妖怪",
+"ch": "雪",
+"col": "#a8c8e8",
+"short": "雪の夜に現れる、小さな子どもの姿の雪の精。",
+"keys": ["健康"],
+"tags": ["妖怪","雪","子ども","東北"],
+"facts": [["分類","妖怪"],["伝わる地域","東北や北陸など雪国"],["姿","わらぐつをはいた小さな子ども"],["関係","雪女の子どもとも"]],
+"gtitle": "伝わる力",
+"hook": "雪の夜に<strong>ちょこんと現れる</strong>、小さな子どもの雪の精です。",
+"cards": [["冬","冬の楽しみ","雪遊び","#a8c8e8"],["子","子どもの守り","雪国の子ども","#d6489a"],["戒","戒め","雪の夜の用心","#2f6fd6"]],
+"gnote": {"$ref":"YNOTE"},
+"lead": "雪の降る夜に現れる、小さな子どもの姿の雪の精です。雪女が連れている子どもとも、雪女の子どもともいわれます。いっしょに遊ぼうとついて行くと、雪の中で迷ってしまうという話もあり、雪の夜の外出をいましめる意味もあったと考えられています。",
+"secs": [["雪ん子","雪国では、雪の中で遊ぶ子どもたちのことを、かわいらしく「雪ん子」と呼ぶこともあります。"]],
+"rel": [["妖怪",{"$ref":"RYO"}],["雪のなかま",[["雪女","母とも","yukionna"],["スカジ","北欧の冬の女神","skadi"]]]],
+"src": "各地の民間伝承、妖怪画。",
+"prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, aged washi paper texture, a tiny child in straw boots and a straw cape standing alone in falling snow at night, a snow woman's silhouette behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"energy": [["遊び心"],["孤独"]]
+}

@@ -1,0 +1,22 @@
+{
+"no": "A00070",
+"id": "powers",
+"name": "パワー（能天使）",
+"yomi": "Powers ／ のうてんし",
+"kind": "天使",
+"ch": "能",
+"col": "#a83a3a",
+"short": "悪魔の侵入を防ぐ、天の国境警備隊の天使。",
+"keys": ["厄除け","勝運"],
+"tags": ["天使の九階級","第6位"],
+"facts": [["分類","天使"],["階級","第6位"],["役割","悪魔と戦い、天と人間を守る"],["持ち物","剣、鎖"]],
+"gtitle": "守護・ご加護",
+"hook": "悪魔が入ってこないよう<strong>見張る</strong>、天使の守備隊です。",
+"cards": [["守","守護・魔除け","悪の侵入を防ぐ","#a83a3a"],["勝","勝運","悪と戦う","#2f6fd6"],["秩","秩序","乱れを正す","#c99a00"]],
+"gnote": {"$ref":"ANG"},
+"lead": "天使の九階級の第6位で、悪魔が天や人間の世界に入りこまないよう、境界を守る戦士の天使とされます。剣や、悪魔を縛る鎖を持った姿で描かれることがあります。",
+"secs": [["最初に堕ちた？","中世の伝承の中には、堕天使の多くはこの階級から出たと考えるものもあります。"]],
+"rel": [["大天使",{"$ref":"RANG"}],["天使の九階級",[["セラフィム","第1位","seraphim"],["ケルビム","第2位","cherubim"],["ソロネ","第3位","thrones"],["ドミニオン","第4位","dominions"],["ヴァーチャー","第5位","virtues"],["パワー","第6位","powers"],["プリンシパリティ","第7位","principalities"]]]],
+"src": "偽ディオニシウス・アレオパギタ『天上位階論』（5〜6世紀）、新約聖書。",
+"prompt": "Renaissance oil painting with luminous light, a warrior angel of the Powers in silver armor holding a sword and chains, guarding a bright gate against shadows, stern and protective, noble and serene, no text. --ar 3:4"
+}

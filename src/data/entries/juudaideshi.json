@@ -1,0 +1,23 @@
+{
+"no": "B20020",
+"id": "juudaideshi",
+"name": "十大弟子",
+"yomi": "じゅうだいでし",
+"kind": "仏",
+"ch": "弟",
+"col": "#8a6a3a",
+"short": "お釈迦さまの弟子の中で、とくにすぐれた十人。",
+"keys": ["学業","開運"],
+"tags": ["釈迦の弟子","興福寺"],
+"facts": [["分類","仏（羅漢・弟子）"],["分類補足","お釈迦さまの弟子（実在とされる人々）"],["メンバー","舎利弗、目犍連、摩訶迦葉、須菩提、富楼那、迦旃延、阿那律、優波離、羅睺羅、阿難"],["有名な像","興福寺（奈良）の十大弟子像（国宝・6体が現存）"]],
+"gtitle": "ご利益",
+"hook": "お釈迦さまの弟子の<strong>トップ10</strong>。それぞれが「〇〇第一」の得意分野をもっています。",
+"cards": [["智","学び","智慧第一の舎利弗","#8a6a3a"],["才","得意を伸ばす","それぞれの第一","#c99a00"],["和","仲間","支え合う弟子たち","#3f9b8a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "お釈迦さまの弟子の中で、とくにすぐれていたとされる十人で、それぞれ得意な分野で「第一」と呼ばれました。たとえば舎利弗は「智慧第一」、目犍連は「神通第一」、阿難はいちばん多く教えを聞いた「多聞第一」です。",
+"secs": [["お盆のはじまり","目犍連（目連）が、餓鬼道に落ちた母を救うために供養をしたことが、お盆（盂蘭盆会）のはじまりといわれます。"],["羅睺羅","羅睺羅はお釈迦さまの実の息子で、戒律を人知れず守った「密行第一」とされます。"]],
+"rel": [["ゆかりの仏",[["釈迦如来","師","shaka"]]],["関係するお経",[["般若心経","「空」の教えを262字にまと","hannyashingyo"],["金剛般若経","ダイヤモンドのように、こだわ","kongokyo"],["維摩経","お坊さんではない大富豪の維摩","yuimakyo"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, ten disciples of the Buddha in simple monk robes with distinct individual expressions, standing in a row before a temple, serene, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "僧の衣、合掌"
+}

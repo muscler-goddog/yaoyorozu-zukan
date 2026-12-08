@@ -1,0 +1,22 @@
+{
+"no": "G00900",
+"id": "oyamakui",
+"name": "大山咋神（オオヤマクイ）",
+"yomi": "おおやまくいのかみ",
+"kind": "神",
+"ch": "咋",
+"col": "#5a8a3a",
+"short": "日吉大社と松尾大社にまつられる、山と酒造りの神。",
+"keys": ["商売繁盛","厄除け"],
+"tags": ["山王","日吉大社","松尾大社"],
+"facts": [["分類","神（神道）"],["父","大年神"],["主な神社","日吉大社 東本宮（滋賀）、松尾大社（京都）"],["呼び名","山王（さんのう）さん"],["持ち物","鳴鏑（音の鳴る矢）"]],
+"gtitle": "ご利益",
+"hook": "比叡山を守る<strong>山王さん</strong>。お酒造りの神さまとしても知られます。",
+"cards": [["山","山の守り","比叡山の地主神","#3f9b3a"],["商","商売繁盛","酒造りの神","#c99a00"],["守","厄除け","鬼門を守る","#3a3a3a"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "古事記で大年神の子とされる山の神で、比叡山のふもとの日吉大社と、京都の松尾大社にまつられています。「咋（くい）」は、山に杭を打って領地を示す神という意味だといわれます。比叡山延暦寺の守り神「山王」として、天台宗とともに全国に広まりました。",
+"secs": [["お酒の神","京都の松尾大社は「日本第一酒造神」と呼ばれ、全国の酒造会社から酒だるが奉納されています。"],["神猿","日吉大社では猿が神の使いとされ、「魔が去る（まさる）」として大切にされています。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["家族",[["大年神","父","otoshi"]]],["ゆかりの存在",[["賀茂別雷命","丹塗矢の伝承","wakeikazuchi"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Oyamakui, a strong mountain god holding a whistling arrow on a forested sacred mountain, a sacred monkey beside him, sake barrels, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

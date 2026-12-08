@@ -1,0 +1,23 @@
+{
+"no": "G01070",
+"id": "kisagai",
+"name": "蚶貝比売・蛤貝比売（キサガイヒメ・ウムギヒメ）",
+"yomi": "きさがいひめ・うむぎひめ",
+"kind": "神",
+"ch": "貝",
+"col": "#e0a8a0",
+"short": "赤貝とはまぐりの女神。焼け死んだオオクニヌシを生き返らせた。",
+"keys": ["健康"],
+"tags": ["医療","やけど","因幡"],
+"facts": [["分類","神（神道）"],["正体","赤貝（蚶貝）とはまぐり（蛤貝）の女神"],["活躍","オオクニヌシを生き返らせた"],["命じた神","神産巣日神"]],
+"gtitle": "ご利益",
+"hook": "貝の力でやけどを治した、<strong>日本最古の医療</strong>の女神たちです。",
+"cards": [["癒","病気平癒","やけどの手当て","#3f9b3a"],["再","再生","命をよみがえらせる","#3f9b8a"],["海","海の恵み","貝の力","#e0a8a0"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "オオクニヌシは兄の八十神たちにだまされ、真っ赤に焼けた大岩を受け止めて焼け死んでしまいます。母が天の神産巣日神に助けを求めると、赤貝の女神キサガイヒメとはまぐりの女神ウムギヒメが送られ、赤貝の殻をけずった粉をはまぐりの汁でといて塗ると、オオクニヌシは立派な姿で生き返りました。",
+"secs": [["古代のやけど薬","貝殻の粉と貝の汁を混ぜたものは、古代のやけど薬だったのではないかと考えられています。"],["岐比佐都美","島根の岐比佐都美（きひさつみ）神社など、ゆかりの神社が出雲に残っています。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["大国主命","生き返らせた","okuninushi"],["神産巣日神","命じた神","kamimusubi"],["八上比売","同じ物語","yagamihime"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, two gentle shell goddesses, one of ark shell and one of clam, healing a fallen young god on a beach with glowing shell powder, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "赤貝、はまぐり"
+}

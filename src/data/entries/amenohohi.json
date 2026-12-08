@@ -1,0 +1,23 @@
+{
+"no": "G00530",
+"id": "amenohohi",
+"name": "天穂日命（アメノホヒ）",
+"yomi": "あめのほひのみこと",
+"kind": "神",
+"ch": "穂",
+"col": "#7a9a3a",
+"short": "国譲りの最初の使者。オオクニヌシに心服して、そのまま出雲に住んだ。",
+"keys": ["学業","縁結び"],
+"tags": ["国譲り","出雲国造"],
+"facts": [["分類","神（神道）"],["生まれ","天照とスサノオの誓約で生まれた五柱の男神の一柱"],["役割","国譲りの最初の使者"],["子孫","出雲国造（出雲大社の宮司家）、土師氏"]],
+"gtitle": "ご利益",
+"hook": "国譲りの使者なのに、<strong>相手に心服してしまった</strong>神さまです。",
+"cards": [["和","和の心","相手を認める","#7a9a3a"],["学","学業","子孫に菅原道真","#2f6fd6"],["縁","つながり","出雲大社を守る家の祖","#d6489a"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "天照大御神の子の一柱で、地上の国を譲らせるために最初に送られた使者です。しかしオオクニヌシの人柄にほれこんでしまい、3年たっても天に報告をしませんでした。のちにオオクニヌシをまつる役目をになったとされ、出雲大社の宮司をつとめる出雲国造家の祖先とされています。",
+"secs": [["菅原道真の祖先","アメノホヒの子孫の土師氏から菅原氏が出たとされ、天神さま・菅原道真の祖先ともいわれます。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["大国主命","心服した相手","okuninushi"],["天照大御神","母","amaterasu"],["菅原道真","子孫とされる","tenjin"],["天若日子","二番目の使者","amenowakahiko"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Ame-no-Hohi, a gentle young god in white kneeling respectfully before a great shrine in Izumo, clouds and pine trees, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "稲穂、出雲"
+}

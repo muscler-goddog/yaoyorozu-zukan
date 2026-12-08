@@ -1,0 +1,23 @@
+{
+"no": "B05630",
+"id": "godairiki",
+"name": "五大力菩薩",
+"yomi": "ごだいりきぼさつ",
+"kind": "仏",
+"ch": "力",
+"col": "#d06a3a",
+"short": "国と人々を守る、五人の力強い菩薩。",
+"keys": ["厄除け","勝運"],
+"tags": ["仁王経","国家鎮護","五大力さん"],
+"facts": [["分類","仏（菩薩）"],["メンバー","金剛吼、龍王吼、無畏十力吼、雷電吼、無量力吼"],["もとになるお経","『仁王経』"],["関係","のちに五大明王と同じ仏とされるようになった"],["行事","醍醐寺の「五大力さん」（2月23日）"]],
+"gtitle": "ご利益",
+"hook": "国を守る、<strong>五人の力持ちの菩薩</strong>です。",
+"cards": [["守","厄除け","国と人を守る","#d06a3a"],["力","力","大きな力","#d23a1c"],["勝","勝運","困難に勝つ","#c99a00"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "『仁王経』に説かれる、正しい教えを守る国を守護する五人の菩薩です。それぞれ「吼（ほえる）」という字の入った名前をもち、力強く国と人々を守るとされます。のちに密教では、五大明王と同じ仏と考えられるようになりました。",
+"secs": [["五大力さん","京都の醍醐寺では、毎年2月23日に「五大力尊仁王会」が行われ、大きな鏡餅を持ち上げる時間を競う「餅上げ力奉納」が名物です。"],["五大力のお札","「五大力」と書いたお札は、盗難除けや災難除けのお守りとして親しまれてきました。"]],
+"rel": [["ゆかりの仏",[["不動明王","五大明王","fudo"],["降三世明王","五大明王","gozanze"],["大威徳明王","五大明王","daiitoku"],["軍荼利明王","五大明王","gundari"],["金剛夜叉明王","五大明王","kongoyasha"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, five powerful bodhisattvas roaring with protective energy standing on clouds over a capital city, flames and lightning, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "吼える五菩薩"
+}

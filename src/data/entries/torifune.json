@@ -1,0 +1,23 @@
+{
+"no": "G00890",
+"id": "torifune",
+"name": "天鳥船神（アメノトリフネ）",
+"yomi": "あめのとりふねのかみ",
+"kind": "神",
+"ch": "船",
+"col": "#4a8ab0",
+"short": "鳥のように速く天地を行き来する船の神。",
+"keys": ["開運","商売繁盛"],
+"tags": ["船","国譲り","交通"],
+"facts": [["分類","神（神道）"],["別名","鳥之石楠船神"],["生まれ","イザナギとイザナミの神生み"],["活躍","国譲りで建御雷神に同行した"]],
+"gtitle": "ご利益",
+"hook": "鳥のように天を<strong>すいすい飛ぶ船</strong>の神さまです。",
+"cards": [["旅","交通安全","船と空の守り","#2f6fd6"],["速","スピード","鳥のように速い","#4a8ab0"],["商","商売繁盛","物を運ぶ","#c99a00"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "イザナギとイザナミの神生みで生まれた神で、「鳥のように速く、石や楠のようにがんじょうな船」を表しているといわれます。古事記では、国譲りのとき建御雷神に付き添って地上へ降りました。神々の乗り物そのものが神になった、めずらしい存在です。",
+"secs": [["空の守り","天と地を行き来する船の神であることから、航海や交通、さらには空の安全の守り神としても信仰されています。"],["楠の船","古代の日本では、丈夫で水に強い楠が船の材料として使われていました。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["建御雷神","同行した","takemikazuchi"]]],["イザナギ・イザナミの物語",[["伊邪那岐命","","izanagi"],["伊邪那美命","","izanami"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Ame-no-Torifune, a divine boat shaped like a great bird with camphor-wood hull flying through clouds between heaven and earth, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "鳥の形の船"
+}

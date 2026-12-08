@@ -1,0 +1,23 @@
+{
+"no": "B05610",
+"id": "jofukyo",
+"name": "常不軽菩薩",
+"yomi": "じょうふきょうぼさつ",
+"kind": "仏",
+"ch": "礼",
+"col": "#8aa04a",
+"short": "会う人すべてに「あなたは仏になる人です」と手を合わせた菩薩。",
+"keys": ["心の安らぎ","縁結び"],
+"tags": ["法華経","礼拝","宮沢賢治"],
+"facts": [["分類","仏（菩薩）"],["登場","法華経「常不軽菩薩品」"],["行い","出会う人すべてを礼拝した"],["正体","お釈迦さまの前世"]],
+"gtitle": "ご利益",
+"hook": "どんな人にも<strong>手を合わせ続けた</strong>、尊敬の菩薩です。",
+"cards": [["敬","尊敬","すべての人を敬う","#8aa04a"],["忍","忍耐","ばかにされても","#3a3a3a"],["和","人間関係","相手の良さを信じる","#3f9b8a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "法華経に登場する菩薩で、出会う人ごとに「わたしはあなたを軽んじません。あなたは修行して、仏になる人だからです」と言って手を合わせました。人々は気味悪がって、悪口を言ったり、棒で打ったり石を投げたりしましたが、遠くへ逃げながらも礼拝をやめなかったといわれます。この菩薩は、お釈迦さまの前世の姿だとされます。",
+"secs": [["雨ニモマケズ","宮沢賢治の『雨ニモマケズ』に出てくる「デクノボー」は、常不軽菩薩がモデルだといわれています。賢治は法華経を深く信仰していました。"]],
+"rel": [["ゆかりの仏",[["釈迦如来","前世の姿","shaka"]]],["ゆかりのお経",[["法華経","常不軽菩薩品","hokekyo"]]],["法華経の仏",[["威音王仏","この菩薩の時代の仏","ionno"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Jofukyo Bosatsu, a humble monk bowing with palms together to every passerby on a village road, some throwing stones, he keeps smiling, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "合掌"
+}

@@ -1,0 +1,22 @@
+{
+"no": "B05520",
+"id": "daizuiku",
+"name": "大随求菩薩",
+"yomi": "だいずいぐぼさつ",
+"kind": "仏",
+"ch": "随",
+"col": "#d08a4a",
+"short": "願い求めることに随って、何でもかなえてくれる菩薩。",
+"keys": ["願いごと","健康"],
+"tags": ["胎蔵界","観音院","清水寺"],
+"facts": [["分類","仏（菩薩）"],["位置","胎蔵界曼荼羅の観音院"],["名前の意味","人々の求めに随って願いをかなえる"],["姿","八本の腕"],["お寺","清水寺の随求堂（京都）"],["お守り","随求陀羅尼を書いたお守り"]],
+"gtitle": "ご利益",
+"hook": "求めに<strong>随って</strong>願いをかなえる、願いごとの菩薩です。",
+"cards": [["願","願いごと","求めに応える","#d08a4a"],["産","安産","守りの陀羅尼","#e88aa8"],["癒","病除け","陀羅尼の力","#3f9b8a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "人々が願い求めることに随って、何でもかなえてくれるとされる菩薩で、観音の化身ともいわれます。八本の腕に武器や宝を持つ姿で表されます。この菩薩の「随求陀羅尼」という呪文を身につけると、災いを避け、安産などのご利益があると信じられてきました。",
+"secs": [["胎内めぐり","京都・清水寺の随求堂では、大随求菩薩の胎内に見立てた真っ暗な地下を手さぐりで進む「胎内めぐり」ができ、生まれ変わる体験として人気です。"]],
+"rel": [["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["願いのほとけ",[["如意輪観音","願いを叶える宝珠","nyoirin"],["千手観音","清水寺の本尊","senju"]]]],
+"src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, Daizuiku Bosatsu, a golden eight-armed bodhisattva holding jewels, a sword, a wheel and a lasso, surrounded by glowing dharani script motifs abstractly, warm light, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

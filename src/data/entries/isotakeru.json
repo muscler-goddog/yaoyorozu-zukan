@@ -1,0 +1,23 @@
+{
+"no": "G00830",
+"id": "isotakeru",
+"name": "五十猛神（イソタケル）",
+"yomi": "いそたけるのかみ",
+"kind": "神",
+"ch": "林",
+"col": "#3a7a3a",
+"short": "スサノオの子。日本じゅうに木の種をまき、青い山をつくった木の神。",
+"keys": ["健康","商売繁盛"],
+"tags": ["植林","木の国","紀伊"],
+"facts": [["分類","神（神道）"],["父","須佐之男命"],["活躍","日本じゅうに木の種をまき、国を青山にした"],["主な神社","伊太祁曽神社（和歌山）"],["別名","大屋毘古神と同じ神とされることも"]],
+"gtitle": "ご利益",
+"hook": "日本じゅうに<strong>木を植えた</strong>、緑の国の神さまです。",
+"cards": [["緑","自然","森をつくる","#3a7a3a"],["育","成長","木を育てる","#3f9b3a"],["癒","健康","木の力","#3f9b8a"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "日本書紀によると、スサノオの子で、父とともに天から降りるとき、たくさんの木の種を持ってきました。朝鮮半島には植えずに日本に持ち帰り、九州から始めて日本じゅうにまいたので、国じゅうが青々とした山になったといわれます。紀伊国（和歌山）は「木の国」と呼ばれ、イソタケルがまつられています。",
+"secs": [["木の国","和歌山の伊太祁曽神社では、イソタケルが「木の神」として信仰され、林業や木材の仕事をする人々に親しまれています。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["須佐之男命","父","susanoo"],["久久能智神","木の神","kukunochi"],["大山津見神","山の神","oyamatsumi"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、『延喜式』、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Isotakeru, a youthful god scattering seeds from a bag that sprout into lush forests across green mountains of Japan, sunlit, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "木の種、青い山"
+}

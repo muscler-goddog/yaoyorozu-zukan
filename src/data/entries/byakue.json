@@ -1,0 +1,22 @@
+{
+"no": "B05480",
+"id": "byakue",
+"name": "白衣観音",
+"yomi": "びゃくえかんのん",
+"kind": "仏",
+"ch": "白",
+"col": "#e8e8f0",
+"short": "白い衣をまとった、やさしい観音。",
+"keys": ["健康","心の安らぎ"],
+"tags": ["胎蔵界","観音院","三十三観音"],
+"facts": [["分類","仏（菩薩）"],["位置","胎蔵界曼荼羅の観音院（白処尊）"],["姿","頭から白い衣をかぶった姿"],["よく描かれる場所","禅宗の水墨画"],["三十三観音","その一つ"]],
+"gtitle": "ご利益",
+"hook": "頭から<strong>白い衣</strong>をふわりとかぶった、清らかな観音さまです。",
+"cards": [["浄","清らかさ","白い心","#e8e8f0"],["癒","癒やし","息災延命","#3f9b8a"],["母","母性","観音の母とも","#d6489a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "頭から白い衣をかぶった姿の観音で、胎蔵界曼荼羅の観音院では「白処尊（びゃくしょそん）」として描かれ、観音たちの母とも説明されます。のちの中国や日本では、とくに禅宗で好まれ、岩の上に座る白衣観音の水墨画がたくさん描かれました。",
+"secs": [["白は清浄","白い衣は、清らかな菩提心を表すとされています。"],["大きな観音像","各地の巨大な観音像にも、白衣観音の姿をもとにしたものがあります。"]],
+"rel": [["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["観音のなかま",[["水月観音","三十三観音","suigetsu"],["聖観音","基本の観音","shokannon"],["多羅菩薩","観音院のなかま","tara"]]]],
+"src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, Byakue Kannon, a gentle bodhisattva draped in flowing white robes covering the head, seated on a rock by water, ink-wash style with soft gold, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

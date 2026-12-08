@@ -1,0 +1,23 @@
+{
+"no": "M00160",
+"id": "pegasus",
+"name": "ペガサス",
+"yomi": "Pegasus ／ 天馬",
+"kind": "神獣・霊獣",
+"ch": "翼",
+"col": "#6a9ad0",
+"short": "ギリシャ神話の翼をもつ天馬。のちに星座になった。",
+"keys": ["願いごと","学業"],
+"tags": ["神獣・霊獣","西洋","ギリシャ神話","星座"],
+"facts": [["分類","幻獣（天馬）"],["神話","ギリシャ神話"],["生まれ","英雄ペルセウスが倒した怪物メドゥーサから生まれた"],["父","海の神ポセイドン"],["星座","ペガスス座"]],
+"gtitle": "ご利益",
+"hook": "大空をかける<strong>翼をもつ白馬</strong>。インスピレーションと自由のシンボルです。",
+"cards": [["翔","飛躍","大きく羽ばたく","#6a9ad0"],["閃","ひらめき","詩と芸術の泉","#8e3fa8"],["勝","勝利","怪物退治の相棒","#c99a00"]],
+"gnote": {"$ref":"BNOTE"},
+"lead": "ギリシャ神話に登場する翼をもつ天馬です。英雄ペルセウスが怪物メドゥーサの首を切ったとき、その血から生まれたとされ、父は海の神ポセイドンです。最後は天に昇り、星座になりました。",
+"secs": [["英雄ベレロフォン","英雄ベレロフォンは女神アテナから黄金の手綱を授かってペガサスを乗りこなし、怪物キマイラを退治しました。"],["詩の泉","ペガサスがひづめで地面を打つと、ヘリコン山に泉「ヒッポクレネ（馬の泉）」がわき、詩人にひらめきを与える泉になったといわれます。"]],
+"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの神",[["ポセイドン","父","poseidon"],["アテナ","黄金の手綱を授けた","athena"]]]],
+"src": "ギリシャ神話（ヘシオドス『神統記』ほか）。",
+"prompt": "Neoclassical oil painting style inspired by ancient Greek art, the winged horse Pegasus with great white feathered wings rising from the sea into a starry sky, marble temple and golden light, original design, not based on any film, comic or game character, no text. --ar 3:4",
+"sym": "白い翼の馬"
+}

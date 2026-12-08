@@ -1,0 +1,23 @@
+{
+"no": "G00300",
+"id": "kukurihime",
+"name": "菊理媛神（ククリヒメ）",
+"yomi": "くくりひめのかみ",
+"kind": "神",
+"ch": "括",
+"col": "#c94a6a",
+"short": "イザナギとイザナミの仲をとりもったとされる、縁結びの女神。白山の神。",
+"keys": ["縁結び","厄除け"],
+"tags": ["白山信仰","縁結び","くくる"],
+"facts": [["分類","神（神道）"],["神話","日本書紀（一書）"],["活躍","黄泉の国から逃げるイザナギに何かを告げた"],["主な神社","白山比咩神社（石川）をはじめ全国の白山神社"]],
+"gtitle": "ご利益",
+"hook": "イザナギとイザナミの間に入って<strong>何かを告げた</strong>ふしぎな女神。人と人を「くくる」縁結びの神さまです。",
+"cards": [["縁","縁結び・和合","くくる＝結ぶ","#c94a6a"],["和","仲直り","二柱の仲をとりもつ","#3f9b8a"],["清","お清め","白山の清らかな水","#2f6fd6"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "日本書紀の一書にだけ登場する女神で、黄泉の国から逃げてきたイザナギと、追ってきたイザナミの前に現れ、何かを申し上げたところ、イザナギがほめたと書かれています。何を言ったのかは記されておらず、なぞの多い神さまです。",
+"secs": [["名前の意味","「くくり」は糸をくくる、物事をまとめるという意味だといわれ、縁結びや和合の神として信仰されています。"],["白山信仰","石川・岐阜・福井にまたがる霊峰・白山の神として、全国約3000の白山神社にまつられています。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["イザナギ","仲をとりもった","izanagi"],["イザナミ","仲をとりもった","izanami"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Kukuri-hime, a gentle goddess in white robes standing between two ancient deities on a misty slope, holding glowing red threads that tie them together, snowy sacred mountain behind, sacred and dignified, no text, no anime style. --ar 3:4",
+"sym": "白山、くくり（結び）"
+}

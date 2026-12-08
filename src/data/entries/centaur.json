@@ -1,0 +1,22 @@
+{
+"no": "M00260",
+"id": "centaur",
+"name": "ケンタウロス",
+"yomi": "Centaur",
+"kind": "神獣・霊獣",
+"ch": "馬",
+"col": "#8a6a3a",
+"short": "上半身が人、下半身が馬の種族。賢者ケイロンが有名。",
+"keys": ["学業","健康"],
+"tags": ["神獣・霊獣","西洋"],
+"facts": [["分類","幻獣"],["姿","上半身が人間、下半身が馬"],["有名なケンタウロス","賢者ケイロン"],["ケイロンの弟子","アキレウス、アスクレピオス、イアソンなど"],["星座","射手座、ケンタウルス座"]],
+"gtitle": "ご利益",
+"hook": "人と馬が合わさった種族。<strong>英雄たちの先生</strong>になった賢者もいます。",
+"cards": [["智","知恵・学問","賢者ケイロン","#8a6a3a"],["癒","医術","医術の先生","#3f9b8a"],["勇","力強さ","馬の脚力","#d23a1c"]],
+"gnote": {"$ref":"BNOTE"},
+"lead": "上半身が人間、下半身が馬の姿をした種族で、多くは乱暴な性格とされました。しかしその中で、賢いケイロンは医術や音楽、狩りに通じ、英雄アキレウスや医術の神アスクレピオスなど、多くの英雄を育てた先生として知られています。",
+"secs": [["射手座","ケイロンは、死後に天に上げられて射手座になったともいわれます。"]],
+"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["射手座","ケイロンの星座","sagittarius"],["ヘラクレス","教え子","heracles"],["プロメテウス","不死をゆずった","prometheus"]]]],
+"src": "ギリシャ神話、中世の動物寓意譚、ヨーロッパの伝承。",
+"prompt": "Medieval bestiary illumination style with gold leaf, a wise centaur sage with a beard teaching a young hero archery and healing herbs in a mountain cave, original design not based on any film or game, no text. --ar 3:4"
+}

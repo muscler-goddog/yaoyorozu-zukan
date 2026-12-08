@@ -1,0 +1,23 @@
+{
+"no": "Y00170",
+"id": "nekomata",
+"name": "猫又",
+"yomi": "ねこまた",
+"kind": "妖怪",
+"ch": "猫",
+"col": "#6a5a8a",
+"short": "年をとった猫が化けた妖怪。しっぽが二つに分かれている。",
+"keys": [],
+"tags": ["妖怪","猫の妖怪","二股の尾","徒然草"],
+"facts": [["分類","妖怪"],["姿","尾が二股に分かれた猫"],["生まれ方","長生きした猫が妖怪になる"],["記録","鎌倉時代末期の『徒然草』89段"],["山の猫又","山にすむ大きな獣としての猫又の伝承も"]],
+"gtitle": "伝わる力",
+"hook": "長生きした猫は<strong>しっぽが二つ</strong>に分かれて猫又になる。人の言葉を話したり、踊ったりもするとか。",
+"cards": [["寿","長寿","長生きのしるし","#6a5a8a"],["化","変化","人に化ける","#8e3fa8"],["愛","猫への愛着","昔から人のそばにいた","#e0a020"]],
+"gnote": {"$ref":"YNOTE"},
+"lead": "年をとった飼い猫の尾が二つに分かれて、人に化けたり、人の言葉を話したりするようになったものが猫又です。また、山奥には人を襲う大きな獣の猫又がいるとも語られていました。",
+"secs": [["徒然草の猫又","『徒然草』89段には、「奥山に猫またといふものありて人を食ふ」と人々がうわさするのを聞いた法師が、夜道で飼い犬に飛びつかれ、猫又だと思いこんで川に転げ落ちる、というおかしな話が書かれています。"],["手ぬぐいで踊る猫","猫が夜な夜な手ぬぐいを頭にかぶって踊っていた、という話も各地に伝わっています。"]],
+"rel": [["妖怪",{"$ref":"RYO"}]],
+"src": "『徒然草』、各地の民間伝承。",
+"prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, an elegant old cat yokai with a forked double tail, standing on hind legs and dancing with a tenugui towel on its head under the moon on a tiled roof, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
+"energy": [["遊び心","変化・再生"],["執着"]]
+}

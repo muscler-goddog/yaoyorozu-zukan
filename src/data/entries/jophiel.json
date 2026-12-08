@@ -1,0 +1,23 @@
+{
+"no": "A00200",
+"id": "jophiel",
+"name": "ジョフィエル",
+"yomi": "Jophiel ／ ヨフィエル",
+"kind": "天使",
+"ch": "美",
+"col": "#e0802a",
+"short": "「神の美」。美しさと知恵の光をもたらす天使。",
+"keys": ["学業","心の安らぎ","開運"],
+"tags": ["大天使","神の美","知恵","偽ディオニシウスの七大天使"],
+"facts": [["分類","天使（大天使）"],["名前の意味","神の美"],["登場","ユダヤ教・キリスト教の天使論、偽ディオニシウスに帰される七大天使リスト"],["伝承","エデンの園で燃える剣を持って立った天使とも"],["スピリチュアルでの色","黄色（近代のスピリチュアルな解説による）"]],
+"gtitle": "守護・ご加護",
+"hook": "名前は「神の美」。毎日の中にある<strong>きれいなもの・楽しいこと</strong>に気づかせてくれる天使です。",
+"cards": [["美","美しさ","美しいものに気づく","#e0802a"],["智","知恵","明るい考え方","#2f6fd6"],["明","前向きな心","気分を明るく","#c99a00"]],
+"gnote": "ご加護のテーマや色は、主に近代以降のスピリチュアルな解説によるものです。",
+"lead": "名前は「神の美」という意味の天使です。ユダヤ教の伝承では、知恵とトーラー（律法）を守る天使とされ、エデンの園を追われたアダムとエバの後ろで、燃える剣を持って立った天使だという説もあります。",
+"secs": [["偽ディオニシウスの七大天使","5〜6世紀ごろの神学者・偽ディオニシウスに帰されるリストでは、ジョフィエルは七大天使の一人に数えられています。"],["七大天使",{"$ref":"SEVEN"}]],
+"rel": [["大天使",{"$ref":"RANG"}]],
+"src": "ユダヤ教・キリスト教の天使論。",
+"prompt": "Renaissance oil painting with luminous light, Archangel Jophiel in flowing golden-yellow robes surrounded by blossoming flowers and soft sunbeams, gentle radiant smile, wings with warm golden tips, holding a glowing book of wisdom, yellow, gold and blush palette, no text, no modern elements, no anime style. --ar 3:4",
+"sym": "炎の剣、光の輪"
+}

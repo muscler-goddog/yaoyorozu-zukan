@@ -1,0 +1,23 @@
+{
+"no": "B15040",
+"id": "jikoku",
+"name": "持国天",
+"yomi": "じこくてん",
+"kind": "仏",
+"ch": "持",
+"col": "#2a8a9a",
+"short": "剣を持ち、東を守る四天王の一尊。",
+"keys": ["厄除け","勝運"],
+"tags": ["天部","四天王","東","国を支える"],
+"facts": [["分類","仏（天部）"],["梵名","ドゥリタラーシュトラ（国を支える者）"],["方角","東"],["持ち物","刀や剣"],["役割","国土を支え、人々を安らかにする"]],
+"hook": "<strong>東の守り</strong>担当。名前のとおり「国を持（たも）つ」、国と人々を支えるガードマンです。",
+"cards": [["国","国家安泰","国を支え守る","#2a8a9a"],["厄","厄除け","悪から守る","#d23a1c"],["勝","勝運","戦いに勝つ","#2f6fd6"]],
+"gnote": "お寺の本尊のまわり、四すみに立っているのが四天王です。",
+"lead": "仏教の世界の中心・須弥山の東を守る四天王の一尊です。名前は「国を支え持つ者」という意味で、国土を守り、人々を安らかにするとされます。",
+"shingon": [["持国天の真言","オン・ヂリタラシュタラ・ララ・ハラマダナ・ソワカ","持国天（ドゥリタラーシュトラ）の真言です"]],
+"shnote": "",
+"secs": [["四天王",{"$ref":"SHITEN"}]],
+"rel": [["四天王",{"$ref":"R4"}],["四天王を従える",[["帝釈天","神々の王","taishaku"]]]],
+"src": "仏典、東大寺・興福寺などの情報。",
+"prompt": "Classical Japanese Buddhist painting, mineral pigments and gold, Jikokuten (Dhritarashtra), Guardian King of the East in elaborate Chinese armor, holding a sword, stern face, standing on a small demon, teal and gold palette, flaming halo ring, no text, no modern elements, no anime style. --ar 3:4"
+}

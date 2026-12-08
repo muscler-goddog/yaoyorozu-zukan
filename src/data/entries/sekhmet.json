@@ -1,0 +1,22 @@
+{
+"no": "G15150",
+"id": "sekhmet",
+"name": "セクメト",
+"yomi": "Sekhmet",
+"kind": "世界の神話",
+"ch": "獅",
+"col": "#d04a1a",
+"short": "獅子の頭をもつ、戦いと疫病、そして癒やしの女神。",
+"keys": ["健康","勝運"],
+"tags": ["世界の神話","エジプト神話","獅子","医療"],
+"facts": [["分類","エジプト神話の神"],["名前の意味","力ある者"],["姿","獅子の頭の女性"],["司るもの","戦い、疫病、癒やし"],["仕えた人々","医師や神官たちに信仰された"]],
+"gtitle": "司るもの",
+"hook": "炎の息を吐く<strong>獅子の女神</strong>。病をもたらし、そして癒やす力ももちます。",
+"cards": [["勝","強さ","最強の戦士","#d04a1a"],["癒","癒やし","医師の守り神","#3f9b8a"],["守","守護","王を守る","#c99a00"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "獅子の頭をもつ女神で、名前は「力ある者」という意味です。砂漠の熱風のような炎の息を吐き、戦いと疫病をもたらす恐ろしい女神とされましたが、病を起こせる力は病を治す力でもあると考えられ、医師たちの守り神にもなりました。",
+"secs": [["赤いビール","人間を滅ぼしかけたセクメトを止めるため、神々は大量のビールを赤く染めて血に見せかけ、それを飲んで酔ったセクメトがおとなしくなった、という神話があります。"]],
+"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["ゆかりの存在",[["ハトホル","おだやかな姿","hathor"],["ラー","父とされる","ra"]]]],
+"src": "古代エジプトの神話と信仰。",
+"prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, profile view, Sekhmet, a fierce lioness-headed goddess with a sun disk and red linen dress breathing desert fire, protective and powerful, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

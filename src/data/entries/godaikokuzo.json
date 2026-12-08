@@ -1,0 +1,23 @@
+{
+"no": "B05540",
+"id": "godaikokuzo",
+"name": "五大虚空蔵菩薩",
+"yomi": "ごだいこくうぞうぼさつ",
+"kind": "仏",
+"ch": "五",
+"col": "#4a7ab0",
+"short": "虚空蔵菩薩の五つの智慧を、五人の菩薩で表したもの。",
+"keys": ["学業","商売繁盛"],
+"tags": ["虚空蔵","五智","神護寺"],
+"facts": [["分類","仏（菩薩）"],["メンバー","法界虚空蔵（白）、金剛虚空蔵（黄）、宝光虚空蔵（青）、蓮華虚空蔵（赤）、業用虚空蔵（黒）"],["表すもの","五智如来の智慧"],["有名な像","神護寺 多宝塔（京都・国宝）"]],
+"gtitle": "ご利益",
+"hook": "虚空蔵さまの<strong>五つの智慧</strong>を、五色の菩薩で表しています。",
+"cards": [["智","学業","五つの智慧","#4a7ab0"],["財","福徳","宝を生む","#c99a00"],["和","調和","五色の調和","#3f9b8a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "宇宙のように無限の智慧と福徳をもつ虚空蔵菩薩を、五つの方向・五つの智慧に分けて、五人の菩薩で表したものです。それぞれ白・黄・青・赤・黒の五色で表され、金剛界の五智如来に対応しています。福徳や息災、国家の安泰を祈る修法でまつられました。",
+"secs": [["神護寺の五大虚空蔵","京都・神護寺の多宝塔の五大虚空蔵菩薩像は平安時代のもので、国宝です。"]],
+"rel": [["ゆかりの仏",[["虚空蔵菩薩","もとになる菩薩","kokuzo"],["大日如来","五智の中心","dainichi"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, five seated bodhisattvas in white, yellow, blue, red and black radiating wisdom in a circle within a pagoda, cosmic space, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "五色の菩薩"
+}

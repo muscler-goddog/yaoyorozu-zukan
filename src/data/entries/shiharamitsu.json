@@ -1,0 +1,23 @@
+{
+"no": "B05270",
+"id": "shiharamitsu",
+"name": "四波羅蜜菩薩",
+"yomi": "しはらみつぼさつ",
+"kind": "仏",
+"ch": "蜜",
+"col": "#d0a8c0",
+"short": "金剛界の大日如来のすぐそばに座る、四人の女性の姿の菩薩。",
+"keys": ["縁結び","開運"],
+"tags": ["金剛界","成身会"],
+"facts": [["分類","仏（菩薩）"],["メンバー","金剛波羅蜜、宝波羅蜜、法波羅蜜、羯磨（業）波羅蜜"],["場所","大日如来の四方"],["役割","四仏が大日如来から生まれ出る母のような存在とされる"]],
+"gtitle": "ご利益",
+"hook": "大日如来のすぐそばで、<strong>四人の如来を生み出す</strong>母のような菩薩たちです。",
+"cards": [["母","母性","如来を生む","#d0a8c0"],["智","智慧","波羅蜜＝さとりへの完成","#2f6fd6"],["和","調和","四方をつなぐ","#3f9b8a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "金剛界曼荼羅の成身会で、中央の大日如来の東西南北に座る四人の菩薩です。女性の姿で表され、四方の如来たちを生み出す「母」のような存在とも説明されます。「波羅蜜」は、さとりの岸へわたる修行の完成を意味します。",
+"secs": [["四つの部族","金剛・宝・法（蓮華）・羯磨は、それぞれ阿閦・宝生・無量寿・不空成就の四仏の「部族」を表しています。"]],
+"rel": [["金剛界曼荼羅のほとけ",{"$ref":"RKONGO"}],["ゆかりの仏",[["大日如来","中心","dainichi"],["金剛界十六大菩薩","成身会のなかま","juroku"]]]],
+"src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, four graceful female bodhisattvas seated in the four directions around a central Dainichi Buddha, moon discs and lotuses, Diamond Realm mandala, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "四方の女性菩薩"
+}

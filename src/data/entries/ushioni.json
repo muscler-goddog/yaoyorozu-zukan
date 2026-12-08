@@ -1,0 +1,23 @@
+{
+"no": "Y00220",
+"id": "ushioni",
+"name": "牛鬼",
+"yomi": "うしおに",
+"kind": "妖怪",
+"ch": "牛",
+"col": "#3a5a3a",
+"short": "牛の頭に鬼や蜘蛛の体をもつ、西日本の海辺の妖怪。",
+"keys": ["厄除け"],
+"tags": ["妖怪","西日本","海辺","宇和島の牛鬼まつり"],
+"facts": [["分類","妖怪"],["姿","牛の頭に鬼の体、または蜘蛛のような体"],["すみか","西日本の海岸や淵"],["ふるまい","海辺を歩く人をおそう、毒の息をはく"],["祭り","愛媛県宇和島市の「牛鬼まつり」では魔除けの存在"]],
+"gtitle": "伝わる力",
+"hook": "牛の頭に、蜘蛛のような体。<strong>海辺の怪物</strong>ですが、お祭りでは魔除けのヒーローになります。",
+"cards": [["厄","魔除け","祭りで悪霊をはらう","#3a5a3a"],["強","強さ","おそろしい力","#d23a1c"],["海","海辺の用心","危ない場所に近づかない","#2a3a5a"]],
+"gnote": {"$ref":"YNOTE"},
+"lead": "西日本の海辺に伝わる妖怪で、牛の頭に鬼の体、あるいは蜘蛛のような体をもつ姿で描かれます。海辺を歩く人をおそったり、毒の息をはいたりする恐ろしい怪物とされました。",
+"secs": [["宇和島の牛鬼まつり","愛媛県宇和島市では、竹と布で作った大きな牛鬼を担いで町をねり歩く祭りがあり、ここでの牛鬼は家々の悪霊をはらう魔除けの存在として親しまれています。"],["濡れ女といっしょに","島根県などでは、海辺に現れる「濡れ女」が赤ん坊を抱かせ、その間に牛鬼がおそってくる、という話も伝わっています。"]],
+"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの妖怪",[["鬼","鬼のなかま","oni"],["土蜘蛛","蜘蛛の妖怪","tsuchigumo"]]]],
+"src": "各地の民間伝承、妖怪画。",
+"prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, an ushi-oni yokai with a horned ox head and a spider-like body crouching on a rocky seashore at night, crashing waves, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
+"energy": [[],["怒り"]]
+}

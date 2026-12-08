@@ -1,0 +1,23 @@
+{
+"no": "G15220",
+"id": "shu",
+"name": "シュー",
+"yomi": "Shu",
+"kind": "世界の神話",
+"ch": "気",
+"col": "#8ac0e0",
+"short": "空と大地のあいだを支える、大気の神。",
+"keys": ["健康","心の安らぎ"],
+"tags": ["世界の神話","エジプト神話"],
+"facts": [["分類","エジプト神話の神"],["父","アトゥム"],["妻","テフヌト"],["子","ゲブ（大地）、ヌト（天空）"]],
+"gtitle": "司るもの",
+"hook": "空と大地を<strong>引きはなして</strong>、そのあいだに世界をつくった大気の神です。",
+"cards": [["健","健康","いのちの空気","#3f9b3a"],["支","支える力","空を支える","#8ac0e0"],["和","すきまをつくる","ゆとり","#3f9b8a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "アトゥムから生まれた大気の神です。くっついていた息子のゲブ（大地）と娘のヌト（天空）のあいだに入り、両手でヌトを高く持ち上げて引きはなしました。そのおかげで、空と大地のあいだに、生きものがすむ空間ができたといわれます。",
+"secs": [["羽根のかんむり","シューは頭にダチョウの羽根をつけた姿で描かれ、軽い空気を表しているといわれます。"],["ギリシャのアトラス","天を支える姿は、ギリシャ神話のアトラスにも似ています。"]],
+"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["家族",[["アトゥム","父","atum"],["テフヌト","妻","tefnut"],["ヌト","娘","nut"],["ゲブ","息子","geb"]]],["ゆかりの存在",[["アトラス","天を支える巨人","atlas"]]]],
+"src": "古代エジプトの神話と信仰。",
+"prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, Shu, a god with an ostrich feather crown lifting the arching star-covered sky goddess high above the reclining earth god, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "ダチョウの羽根"
+}

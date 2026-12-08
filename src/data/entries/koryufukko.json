@@ -1,0 +1,23 @@
+{
+"no": "B20180",
+"id": "koryufukko",
+"name": "降龍羅漢・伏虎羅漢",
+"yomi": "こうりゅうらかん・ふっこらかん",
+"kind": "仏",
+"ch": "虎",
+"col": "#6a8a4a",
+"short": "龍を降した羅漢と、虎を手なずけた羅漢。十八羅漢に数えられる。",
+"keys": ["勝運","厄除け"],
+"tags": ["十八羅漢","中国"],
+"facts": [["分類","仏（羅漢）"],["グループ","十八羅漢（十六羅漢に二人を加えたもの）"],["降龍羅漢","龍を降した羅漢"],["伏虎羅漢","虎を手なずけた羅漢"]],
+"gtitle": "ご利益",
+"hook": "龍も虎も<strong>心の力でしずめる</strong>、二人の頼もしい羅漢です。",
+"cards": [["勝","勝運","龍と虎に勝つ","#d23a1c"],["和","心をしずめる","荒れた心を落ちつける","#3f9b8a"],["守","厄除け","災いをおさめる","#3a3a3a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "中国では、十六羅漢に二人を加えた十八羅漢が広く親しまれ、その二人の代表が降龍羅漢と伏虎羅漢です。降龍羅漢は、海の龍王に奪われた経典を取り戻すため、龍をしずめて従えたといわれます。伏虎羅漢は、山から下りてきて人々を苦しめる虎を、えさを与えて手なずけたと伝えられます。",
+"secs": [["心の龍と虎","龍と虎は、人の心の荒々しい部分のたとえでもあり、それを力ではなく心でしずめることを表しているともいわれます。"],["龍虎図","龍と虎を向かい合わせて描く「龍虎図」は、禅寺のふすま絵などでよく見られます。"]],
+"rel": [["羅漢のなかま",[["十六羅漢","もとの十六人","juroku_rakan"],["羅漢とは","羅漢","rakan"]]],["ゆかりの存在",[["龍","龍","ryu"],["白虎","虎の霊獣","byakko"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, two arhat monks, one calmly subduing a coiling dragon in clouds and the other resting beside a tamed tiger, ink painting, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "龍と虎"
+}

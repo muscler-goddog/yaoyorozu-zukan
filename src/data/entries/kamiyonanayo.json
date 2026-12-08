@@ -1,0 +1,23 @@
+{
+"no": "G00840",
+"id": "kamiyonanayo",
+"name": "神世七代",
+"yomi": "かみよななよ",
+"kind": "神",
+"ch": "七",
+"col": "#a88a5a",
+"short": "天地のはじまりに現れた、国之常立神からイザナギ・イザナミまでの七代の神々。",
+"keys": ["開運","縁結び"],
+"tags": ["天地開闢","国生み以前"],
+"facts": [["分類","神（神道）"],["一代目","国之常立神"],["二代目","豊雲野神"],["三代目","宇比地邇神・須比智邇神"],["四代目","角杙神・活杙神"],["五代目","意富斗能地神・大斗乃弁神"],["六代目","淤母陀流神・阿夜訶志古泥神"],["七代目","伊邪那岐神・伊邪那美神"]],
+"gtitle": "ご利益",
+"hook": "泥から大地、そして男女の神へ。<strong>世界ができていく順番</strong>を表す七代の神々です。",
+"cards": [["始","はじまり","世界のはじまり","#a88a5a"],["縁","縁結び","男女の神の誕生","#d6489a"],["育","成長","少しずつ形になる","#3f9b3a"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "古事記で、別天津神のあとに現れた神々で、はじめの二代は一柱ずつの独神、三代目からは男女一組の神です。泥や砂、杭、大地、そして完全な姿の神へと、世界が少しずつ形になっていく様子を表しているといわれます。最後の七代目がイザナギとイザナミで、二柱が国生みをはじめます。",
+"secs": [["名前の意味","宇比地邇（泥）・須比智邇（砂）、角杙・活杙（芽ぐむ杭）、意富斗能地・大斗乃弁（大地や家）、淤母陀流（完全な顔）・阿夜訶志古泥（ああ畏れ多い）など、名前が世界の成り立ちを表すと解釈されています。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["国之常立神","一代目","kuninotokotachi"],["伊邪那岐命","七代目","izanagi"],["伊邪那美命","七代目","izanami"],["7","七代","n7"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、『延喜式』、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, seven generations of primordial deities emerging one after another from mud, sand and earth into radiant divine couples, misty creation, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "七代の神々"
+}

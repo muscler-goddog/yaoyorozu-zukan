@@ -1,0 +1,23 @@
+{
+"no": "G05350",
+"id": "atlas",
+"name": "アトラス",
+"yomi": "Atlas",
+"kind": "世界の神話",
+"ch": "支",
+"col": "#6a5a3a",
+"short": "世界の西の果てで、天空を肩にかつぎ続ける巨人。",
+"keys": ["勝運","健康"],
+"tags": ["世界の神話","ギリシャ神話"],
+"facts": [["分類","ギリシャ神話の神"],["一族","ティタン神族"],["罰","ゼウスとの戦いに敗れ、天を支え続ける"],["ゆかり","アトラス山脈、地図帳（アトラス）"]],
+"gtitle": "司るもの",
+"hook": "世界の果てで<strong>天空を背負い続ける</strong>、力強い巨人です。",
+"cards": [["力","忍耐","重い役目を背負う","#d23a1c"],["支","支える力","世界を支える","#6a5a3a"],["導","道しるべ","地図帳の名前","#2f6fd6"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "ティタン神族の巨人で、ゼウスたちとの戦いに敗れたあと、世界の西の果てで天空を肩に背負い続ける罰を受けました。英雄ヘラクレスが一時的に天空をかわりに支えたという話もあります。",
+"secs": [["アトランティス","大西洋（アトランティック・オーシャン）は「アトラスの海」という意味で、伝説の島アトランティスもアトラスにちなむ名前です。"],["地図帳","地図帳を「アトラス」と呼ぶのは、16世紀の地図帳の表紙に天を支えるアトラスが描かれたことに由来するといわれます。"]],
+"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["ヘラクレス","かわりに支えた","heracles"],["プロメテウス","兄弟","prometheus"]]]],
+"src": "ヘシオドス『神統記』、ホメロス、ギリシャ神話の伝承。",
+"prompt": "Classical Greek red-figure and Neoclassical painting style, Atlas, a mighty titan kneeling at the edge of the world bearing the celestial sphere on his shoulders, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "天球"
+}

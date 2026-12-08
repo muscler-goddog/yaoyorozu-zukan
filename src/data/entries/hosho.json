@@ -1,0 +1,23 @@
+{
+"no": "B00060",
+"id": "hosho",
+"name": "宝生如来",
+"yomi": "ほうしょうにょらい",
+"kind": "仏",
+"ch": "宝",
+"col": "#c99a00",
+"short": "南を守る如来。宝を生み出し、すべてを平等に見る仏さま。",
+"keys": ["商売繁盛","願いごと","開運"],
+"tags": ["如来","金剛界五仏","南の仏","宝珠"],
+"facts": [["分類","仏（如来）"],["別名","宝勝如来"],["梵名","ラトナサンバヴァ（宝から生まれた者）"],["方角","南"],["智慧","平等性智"],["色","黄（金）"],["印","与願印"],["シンボル","宝珠"]],
+"hook": "名前のとおり<strong>宝を生み出す</strong>仏さま。願いをかなえるしぐさ（与願印）で、福と財を授けてくれます。",
+"cards": [["宝","財宝・福徳","豊かさを授ける","#c99a00"],["願","願望成就","願いをかなえる","#e0403a"],["平","平等の心","分けへだてなく見る","#3f9b8a"]],
+"gnote": "単独の像はとても珍しく、金剛界五仏のセットで祀られます。",
+"lead": "金剛界五仏のうち、南を守る如来です。すべてのものを分けへだてなく見る「平等性智」を表し、宝や福徳を生み出す仏とされます。",
+"shingon": [["宝生如来の真言","オン・アラタンノウ・サンバンバ・タラク","「アラタンノウ・サンバンバ」は宝生如来の名前（ラトナサンバヴァ）です"]],
+"shnote": "",
+"secs": [["五智如来と五つの智慧",{"$ref":"GOCHI"}],["与願印","右手を下げて手のひらを前に向けるしぐさで、「願いをかなえましょう」という意味です。宝生如来はこの印を結んでいます。"],["会える場所","京都・東寺の講堂や五重塔、高野山の金剛三昧院など、五智如来をそろえて祀るお寺で出会えます。"]],
+"rel": [["金剛界五仏",{"$ref":"R5"}],["金剛界曼荼羅のほとけ",{"$ref":"RKONGO"}]],
+"src": "『金剛頂経』、東寺の情報。",
+"prompt": "Japanese esoteric Buddhist mandala painting, gold leaf, radiant and generous.\nHosho Nyorai (Ratnasambhava), Buddha of the South, seated in full lotus, right hand lowered in the wish-granting mudra, a flaming wish-fulfilling jewel glowing beside him, golden halo.\nBackground: mandala circle filled with jewels, warm southern light.\nGold, amber and white palette, symmetrical, no text, no modern elements, no anime style.\n--ar 3:4"
+}

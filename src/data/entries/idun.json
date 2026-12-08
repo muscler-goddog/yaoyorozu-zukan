@@ -1,0 +1,22 @@
+{
+"no": "G10150",
+"id": "idun",
+"name": "イズン",
+"yomi": "Iðunn",
+"kind": "世界の神話",
+"ch": "林",
+"col": "#3f9b3a",
+"short": "神々を若返らせる黄金のりんごを守る女神。",
+"keys": ["健康"],
+"tags": ["世界の神話","北欧神話","若返りのりんご"],
+"facts": [["分類","北欧神話の神"],["司るもの","若さ、不老"],["持ち物","若返りのりんご"],["夫","詩の神ブラギ"]],
+"gtitle": "司るもの",
+"hook": "食べると<strong>若返るりんご</strong>を守る女神。神々の若さの秘密です。",
+"cards": [["寿","若さ・健康","若返りのりんご","#3f9b3a"],["実","実り","みずみずしい果実","#d23a1c"],["守","大切なものを守る","りんごの番人","#c99a00"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "神々が若さを保つために食べる、特別なりんごを守っている女神です。神々は年をとりそうになると、イズンのりんごを食べて若返りました。",
+"secs": [["さらわれたイズン","ロキにだまされた巨人スィアチにイズンがさらわれると、神々はみるみる年をとってしまいました。ロキは鷹に化けてイズンを取り返し、スィアチは神々に倒されました。"]],
+"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["ロキ","さらわせて取り戻した","loki"],["西王母","不老の桃","seioubo"]]]],
+"src": "『詩のエッダ』、スノッリ『散文のエッダ』（13世紀）。",
+"prompt": "Epic Nordic illustration inspired by Viking-age carvings and Romantic painting, Idun, a gentle golden-haired goddess holding a basket of glowing golden apples in a spring orchard of Asgard, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

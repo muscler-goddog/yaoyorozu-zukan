@@ -1,0 +1,22 @@
+{
+"no": "G25020",
+"id": "enlil",
+"name": "エンリル",
+"yomi": "Enlil",
+"kind": "世界の神話",
+"ch": "風",
+"col": "#5a6a8a",
+"short": "風と嵐と大気の神。神々の王として、天命の書板をあずかる。",
+"keys": ["勝運","開運"],
+"tags": ["世界の神話","メソポタミア神話","大気の神","天命の書板"],
+"facts": [["分類","メソポタミア神話の神"],["名前の意味","風の主"],["父","アヌ"],["信仰の中心","ニップル"],["持ち物","天命の書板"],["有名な話","人間がうるさいとして大洪水を起こした"]],
+"gtitle": "司るもの",
+"hook": "風と嵐をあやつる<strong>神々の王</strong>。天命の書板で世界の運命を決めます。",
+"cards": [["王","権威・指導力","神々の王","#5a6a8a"],["風","風と大気","嵐の力","#2f6fd6"],["命","運命","天命の書板","#c99a00"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "「風の主」を意味する名をもつ大気の神で、天のアヌと地の間の世界を治める、事実上の神々の王でした。世界の運命を記した「天命の書板」をあずかっていたとされます。都市ニップルのエクル神殿がその信仰の中心でした。",
+"secs": [["大洪水","人間がふえて騒がしくなり眠れなくなったエンリルは、大洪水を起こして人間を滅ぼそうとしました。知恵の神エンキがひそかに人間に知らせ、舟を作らせて救ったという話が伝わっています。旧約聖書のノアの箱舟とよく似た物語として知られます。"]],
+"rel": [["メソポタミア神話の神々",{"$ref":"RMESO"}],["ゆかりの神",[["アヌ","父","anu"],["エンキ","兄弟","enki"]]]],
+"src": "シュメール・アッカドの粘土板文書（『エヌマ・エリシュ』『ギルガメシュ叙事詩』『イナンナの冥界下り』など）。",
+"prompt": "Ancient Mesopotamian art style inspired by Assyrian and Babylonian reliefs and glazed brick, lapis lazuli blue and gold, Enlil, a powerful bearded god of wind and storm in a horned crown holding the Tablet of Destinies, storm clouds swirling above a ziggurat, original composition, no readable text. --ar 3:4"
+}

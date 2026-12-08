@@ -1,0 +1,23 @@
+{
+"no": "G25050",
+"id": "marduk",
+"name": "マルドゥク",
+"yomi": "Marduk",
+"kind": "世界の神話",
+"ch": "竜",
+"col": "#c98a1a",
+"short": "混沌の竜ティアマトを倒し、世界を作り直したバビロンの守護神。",
+"keys": ["勝運","開運"],
+"tags": ["世界の神話","メソポタミア神話","バビロン","天地創造"],
+"facts": [["分類","メソポタミア神話の神"],["父","エンキ（エア）"],["信仰の中心","バビロン（エサギラ神殿）"],["神話","『エヌマ・エリシュ』（天地創造神話）"],["聖獣","ムシュフシュ（竜）"],["天体","木星"]],
+"gtitle": "司るもの",
+"hook": "混沌の竜を倒して<strong>世界を作り直した</strong>英雄神。バビロンの守り神です。",
+"cards": [["勝","勝利","竜退治の英雄","#c98a1a"],["秩","秩序","混沌から世界を作る","#2a3a8a"],["王","リーダーシップ","神々の王に","#d23a1c"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "古代バビロンの守護神です。天地創造の神話『エヌマ・エリシュ』では、神々をおびやかした原初の海の女神ティアマトを、嵐と矢で打ち倒しました。そしてティアマトの体を二つに裂いて天と地を作り、星や月の動きを定めて、神々の王となったといわれます。",
+"secs": [["ムシュフシュ","マルドゥクの聖獣ムシュフシュは、蛇の頭、ライオンの前足、鷲の後ろ足、サソリの尾をもつ竜で、イシュタル門のレンガにも描かれています。"],["50の名前","『エヌマ・エリシュ』の最後では、神々が勝利をたたえて、マルドゥクに50の名前をささげます。"]],
+"rel": [["メソポタミア神話の神々",{"$ref":"RMESO"}],["ゆかりの神",[["ティアマト","倒した混沌の竜","tiamat"],["エンキ","父","enki"],["スサノオ","日本の竜退治の神","susanoo"]]]],
+"src": "シュメール・アッカドの粘土板文書（『エヌマ・エリシュ』『ギルガメシュ叙事詩』『イナンナの冥界下り』など）。",
+"prompt": "Ancient Mesopotamian art style inspired by Assyrian and Babylonian reliefs and glazed brick, lapis lazuli blue and gold, Marduk, a heroic god in a horned crown with a bow and lightning bolts, standing with a mushhushshu dragon before a towering ziggurat of Babylon, original composition, no readable text. --ar 3:4",
+"sym": "竜（ムシュフシュ）、鋤"
+}

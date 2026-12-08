@@ -1,0 +1,22 @@
+{
+"no": "G20050",
+"id": "sarasvati",
+"name": "サラスヴァティー",
+"yomi": "Sarasvati",
+"kind": "神",
+"ch": "琵",
+"col": "#6a7ac8",
+"short": "学問と芸術、音楽の女神。弁財天のもとになった。",
+"keys": ["学業","縁結び"],
+"tags": ["学問","音楽","弁財天"],
+"facts": [["分類","神（ヒンドゥー教）"],["司るもの","学問、芸術、音楽、言葉"],["持ち物","ヴィーナ（弦楽器）、経典、数珠"],["乗りもの","白い白鳥（ハンサ）や孔雀"],["もとの姿","聖なる川の女神"],["日本では","弁財天"]],
+"gtitle": "ご利益",
+"hook": "<strong>弁財天のルーツ</strong>。学問と音楽を守る、白い衣の女神です。",
+"cards": [["学","学業","知恵の女神","#e8e8f8"],["楽","芸術・音楽","ヴィーナの音","#e0a020"],["話","言葉","雄弁の力","#2f6fd6"]],
+"gnote": {"$ref":"HNOTE"},
+"lead": "もとはインドの聖なる川の女神で、のちに学問、芸術、音楽、言葉をつかさどる女神としてあがめられるようになりました。白い衣をまとい、弦楽器ヴィーナを奏でる美しい姿で表されます。仏教に入って弁才天となり、日本では財運の神「弁財天」としても親しまれています。",
+"secs": [["サラスヴァティー・プージャー","春のお祭りの日には、学生たちが本やペンを女神の前に供えて、学業の成就を祈ります。"]],
+"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["日本での姿",[["弁財天","仏教に入った姿","benzaiten"]]],["ゆかりの神",[["ブラフマー","夫","brahma"],["ラクシュミー","ならぶ女神","lakshmi"],["パールヴァティー","ならぶ女神","parvati"]]]],
+"src": "ヴェーダ、『マハーバーラタ』『ラーマーヤナ』、プラーナ文献。",
+"prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Sarasvati, a serene goddess in pure white sari playing a veena seated on a white lotus by a river, a swan beside her, books and peacock, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

@@ -1,0 +1,22 @@
+{
+"no": "G30070",
+"id": "fukki",
+"name": "伏羲",
+"yomi": "ふっき",
+"kind": "世界の神話",
+"ch": "卦",
+"col": "#4a6a9a",
+"short": "八卦を作り、人々に漁や狩りを教えた、中国の文化の祖。",
+"keys": ["学業","開運"],
+"tags": ["世界の神話","中国神話","八卦","蛇身","三皇"],
+"facts": [["分類","中国の神・仙人"],["姿","上半身が人、下半身が蛇"],["業績","八卦を作った、網を発明して漁と狩りを教えた"],["位置づけ","伝説上の三皇の一人"]],
+"gtitle": "司るもの",
+"hook": "占いの<strong>八卦</strong>を作った、知恵と文化のはじまりの神です。",
+"cards": [["智","知恵・学問","八卦の発明","#4a6a9a"],["占","占い","易のはじまり","#8e3fa8"],["技","技術","網を発明","#3f9b8a"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "中国の伝説で最初の帝王の一人とされ、女媧とともに蛇の体をもつ姿で描かれます。天と地の様子をよく観察して、世界の成り立ちを表す八つの記号「八卦」を作ったといわれ、これが占いの『易経』のもとになりました。",
+"secs": [["八卦","☰（天）☷（地）など、三本の線の組み合わせでできた八つの記号で、風水や占いに今も使われています。"]],
+"rel": [["中国の神々",{"$ref":"RCHN"}],["ゆかりの存在",[["女媧","妹・妻","joka"],["8","八卦","n8"]]]],
+"src": "中国の古典（『山海経』『淮南子』『三国志演義』『西遊記』など）、各地の廟の由緒。",
+"prompt": "Traditional Chinese gongbi painting style with fine lines and mineral colors, Fuxi, a wise ancient sage with a serpent tail holding a carpenter's square, the eight trigrams glowing around him in a circle, original design not based on any manga, anime or game, no text. --ar 3:4"
+}

@@ -1,0 +1,23 @@
+{
+"no": "G05060",
+"id": "hera",
+"name": "ヘラ",
+"yomi": "Hera",
+"kind": "世界の神話",
+"ch": "后",
+"col": "#8e3fa8",
+"short": "ゼウスの妻で神々の女王。結婚と家庭の守り神。",
+"keys": ["縁結び"],
+"tags": ["世界の神話","ギリシャ神話","オリンポス十二神","結婚"],
+"facts": [["分類","ギリシャ神話の神（オリンポス十二神）"],["司るもの","結婚、家庭、女性"],["夫","ゼウス"],["シンボル","クジャク、ザクロ、王冠"],["ローマ神話","ユノ（ジュノー）"]],
+"gtitle": "司るもの",
+"hook": "神々の<strong>女王</strong>。結婚と夫婦の絆を守る女神です。",
+"cards": [["結","結婚","夫婦の絆","#8e3fa8"],["家","家庭の守り","出産も守る","#d6489a"],["誇","誇り","女王の気高さ","#c99a00"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "ゼウスの妻で、神々の女王です。結婚と家庭、女性の守り神とされます。浮気の多いゼウスに対して激しく嫉妬する話がたくさん残されていますが、それも結婚を大切にする女神ならではといえます。",
+"secs": [["ジューン・ブライド","ローマ神話ではユノ（英語でジュノー）と呼ばれ、6月（June）の名前の由来になったといわれます。6月の花嫁は幸せになる「ジューン・ブライド」の言い伝えもここから来ています。"],["クジャクの羽","百の目をもつ巨人アルゴスが倒されたとき、ヘラはその目をクジャクの羽に飾ったと伝えられます。"]],
+"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの神",[["ゼウス","夫","zeus"]]]],
+"src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
+"prompt": "Neoclassical oil painting style inspired by ancient Greek art, Hera, the regal queen of the gods wearing a golden diadem, a peacock with fanned tail feathers beside her throne, marble temple and golden light, original design, not based on any film, comic or game character, no text. --ar 3:4",
+"energy": [[],["嫉妬"]]
+}

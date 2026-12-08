@@ -1,0 +1,23 @@
+{
+"no": "B15070",
+"id": "daikoku",
+"name": "大黒天",
+"yomi": "だいこくてん ／ 大黒さま",
+"kind": "仏",
+"ch": "黒",
+"col": "#3b3b52",
+"short": "打ち出の小槌と米俵。食べ物とお金に困らないよう守る福の神。",
+"keys": ["商売繁盛","開運","縁結び","願いごと"],
+"tags": ["七福神","天部","もとはマハーカーラ","大国主命と習合"],
+"facts": [["分類","仏（天部）・七福神"],["もとの神","マハーカーラ（シヴァ神の化身）"],["持ち物","打ち出の小槌、大きな袋"],["乗るもの","米俵"],["七福（天海）","富財"],["縁日","甲子の日"],["同一視される神","大国主命"]],
+"hook": "打ち出の小槌をふれば、<strong>お金もごはんもザクザク</strong>。台所とお財布を守ってくれる、にこにこ顔の福の神です。",
+"cards": [["財","財運福徳","お金に恵まれる","#c99a00"],["穂","五穀豊穣","食べ物に困らない","#3f9b3a"],["家","家産増進・子孫繁栄","家が栄える","#e86a10"],["縁","縁結び","大国主命と重なって","#d6489a"]],
+"gnote": "恵比寿さまと一緒に、商売繁盛の神として祀られることも多い福の神です。",
+"lead": "もとはヒンドゥー教のシヴァ神の化身マハーカーラ（大いなる暗黒）で、戦いや破壊の神でした。日本に伝わってから、打ち出の小槌を持ち米俵に乗る、やさしい福の神の姿になりました。",
+"shingon": [["大黒天の真言","オン・マカキャラヤ・ソワカ","「マカキャラ」はマハーカーラ（大黒天）のことです"]],
+"shnote": "",
+"secs": [["こわい神から福の神へ","マハーカーラは、シヴァ神が世界を灰にするときの姿ともいわれる恐ろしい神でした。仏教では天部の守り神となり、日本では寺の台所を守る神として祀られるうちに、ふくよかな笑顔の福の神へと変わっていきました。"],["大国主命と重なる","「大黒（だいこく）」と「大国（だいこく）」の読みが同じことから、出雲の大国主命と重ねて信仰されるようになりました。大国主命が大きな袋を背負っていることも、姿が重なった理由の一つです。"],["七福神のこと",{"$ref":"SF7"}]],
+"rel": [["七福神",{"$ref":"R7"}],["インドの家族",[["シヴァ","もとの姿の神"],["パールヴァティー","シヴァの妻","parvati"]]],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}]],
+"src": "仏典、七福神信仰の資料、出雲大社などの情報。",
+"prompt": "Japanese ukiyo-e style painting, festive and warm.\nDaikokuten, Japanese god of wealth and harvest, plump smiling man with a soft black hood, carrying a large white treasure sack over his shoulder and holding a golden lucky mallet (uchide no kozuchi), standing on two straw rice bales, gold coins spilling out.\nBackground: auspicious clouds and treasure motifs.\nBlack, gold and warm red palette, no text, no modern elements, no anime style.\n--ar 3:4"
+}

@@ -1,0 +1,22 @@
+{
+"no": "B00190",
+"id": "tanjobutsu",
+"name": "誕生釈迦仏",
+"yomi": "たんじょうしゃかぶつ",
+"kind": "仏",
+"ch": "誕",
+"col": "#e0b030",
+"short": "右手で天を、左手で地を指す、生まれたばかりのお釈迦さま。",
+"keys": ["健康","開運"],
+"tags": ["花まつり","甘茶","天上天下唯我独尊"],
+"facts": [["分類","仏（如来）"],["姿","右手を上げて天を、左手を下げて地を指す子どもの姿"],["行事","花まつり（灌仏会、4月8日）"],["ことば","天上天下唯我独尊"]],
+"gtitle": "ご利益",
+"hook": "生まれてすぐ<strong>七歩歩いて</strong>天と地を指したという、赤ちゃんのお釈迦さまです。",
+"cards": [["健","健やかな成長","子どもの守り","#3f9b3a"],["始","誕生","新しい命","#c99a00"],["尊","自分を大切に","唯我独尊","#e0b030"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "お釈迦さまは、ルンビニーの花園で生まれるとすぐに七歩歩き、右手で天を、左手で地を指して「天上天下唯我独尊」と言ったと伝えられます。その姿をかたどった小さな仏像が誕生釈迦仏です。お釈迦さまの誕生日とされる4月8日の花まつりでは、花で飾った小さなお堂（花御堂）にまつられ、甘茶をかけてお祝いします。",
+"secs": [["唯我独尊","このことばは、自分だけがえらいという意味ではなく、「この世にただ一人の、かけがえのない尊い存在である」という意味だと説明されます。"],["甘茶","お釈迦さまが生まれたとき、九頭の龍が天から甘い雨を降らせて体を洗ったという話から、甘茶をかけるようになりました。"]],
+"rel": [["ゆかりの仏",[["釈迦如来","成長した姿","shaka"],["八大龍王","甘い雨の龍","hachidairyuo"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, a small golden statue of the newborn Buddha pointing one hand to the sky and one to the earth, in a flower-decorated shrine with sweet tea, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

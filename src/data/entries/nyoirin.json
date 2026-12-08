@@ -1,0 +1,23 @@
+{
+"no": "B05040",
+"id": "nyoirin",
+"name": "如意輪観音",
+"yomi": "にょいりんかんのん",
+"kind": "仏",
+"ch": "如",
+"col": "#e07a2e",
+"short": "願いをかなえる宝珠と法輪を持つ、考えごとポーズの観音さま。",
+"keys": ["願いごと","開運","商売繁盛"],
+"tags": ["菩薩","六観音","如意宝珠","観心寺"],
+"facts": [["分類","仏（菩薩）"],["梵名","チンターマニチャクラ"],["名前の意味","如意宝珠（願いをかなえる宝）と法輪"],["姿","6本の手、片ひざを立てて頬に手を当てる"],["六観音","天道の人を救う"],["有名な像","大阪・観心寺（国宝、秘仏）、奈良・室生寺"]],
+"hook": "「如意」＝思いどおりに。<strong>願いをかなえる宝の玉</strong>を持った、願いごと専門の観音さまです。",
+"cards": [["願","意のままに願いがかなう","如意宝珠の力","#e07a2e"],["財","財宝・福徳","豊かさを授ける","#c99a00"],["智","迷いを砕く","法輪で教えを広める","#2f6fd6"]],
+"gnote": "宝珠は「どんな願いもかなえる宝の玉」とされます。",
+"lead": "願いを思いのままにかなえる「如意宝珠」と、教えを広める「法輪」を持つ観音さまです。6本の手をもち、片ひざを立てて頬に手を当てる、考えごとをするような優雅な姿で表されます。",
+"shingon": [["如意輪観音の真言","オン・ハンドメイ・シンダマニ・ジンバラ・ウン","「シンダマニ」は如意宝珠（チンターマニ）のことです"]],
+"shnote": "",
+"secs": [["6本の手","6本の手は、六道すべての人を救うためとされます。手には如意宝珠、法輪、数珠、蓮華などを持ち、1本は頬に、1本は地面について体を支えています。"],["観心寺の如意輪観音","大阪・観心寺の如意輪観音坐像は平安時代初めの国宝で、ふだんは見られない秘仏です。年に一度、4月17日と18日だけ公開されます。"],["六観音",{"$ref":"ROKU"}]],
+"rel": [["六観音",{"$ref":"R6"}],["似たポーズ",[["弥勒菩薩","考えごとをする半跏思惟の姿","miroku"]]],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}]],
+"src": "『如意輪陀羅尼経』、観心寺・室生寺の情報。",
+"prompt": "Classical Japanese esoteric Buddhist painting, rich mineral colors and gold, graceful and contemplative.\nNyoirin Kannon, six-armed bodhisattva seated with one knee raised, one hand gently touching the cheek in thought, other hands holding a glowing wish-fulfilling jewel, a dharma wheel, a rosary and a lotus, ornate crown.\nBackground: warm amber halo with a floating flaming jewel.\nAmber, vermilion and gold palette, no text, no modern elements, no anime style.\n--ar 3:4"
+}

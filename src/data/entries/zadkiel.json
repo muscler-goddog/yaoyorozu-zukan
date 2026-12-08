@@ -1,0 +1,22 @@
+{
+"no": "A00220",
+"id": "zadkiel",
+"name": "ザドキエル",
+"yomi": "Zadkiel ／ ツァドキエル",
+"kind": "天使",
+"ch": "義",
+"col": "#7a4fc9",
+"short": "「神の正義」。ゆるしと慈悲をつかさどる天使。",
+"keys": ["心の安らぎ","厄除け"],
+"tags": ["大天使","慈悲とゆるし","偽ディオニシウスの七大天使","紫の炎"],
+"facts": [["分類","天使（大天使）"],["名前の意味","神の正義"],["登場","ユダヤ教の天使論、偽ディオニシウスに帰される七大天使リスト"],["伝承","アブラハムがイサクをささげようとしたとき止めた天使とも"],["シンボル","短剣"],["スピリチュアルでの色","紫（近代のスピリチュアルな解説による）"]],
+"gtitle": "守護・ご加護",
+"hook": "名前は「神の正義」なのに、得意なのは<strong>ゆるし</strong>。心の重荷を軽くしてくれる、慈悲の天使です。",
+"cards": [["赦","ゆるし","自分と人をゆるす","#7a4fc9"],["慈","慈悲","やさしさ","#d6489a"],["軽","心を軽く","わだかまりを手放す","#3f9b8a"]],
+"gnote": "ご加護のテーマや色は、主に近代以降のスピリチュアルな解説によるものです。",
+"lead": "名前は「神の正義」という意味ですが、慈悲とゆるしの天使とされます。旧約聖書で、アブラハムが息子イサクをささげようとしたとき、それを止めた「主の使い」がザドキエルだったとする説があり、短剣を持つ姿で描かれます。",
+"secs": [["イサクの犠牲","創世記で、神はアブラハムを試すために息子イサクをささげるよう命じますが、アブラハムが刃物を振り上げた瞬間、「主の使い」が止めます。この天使をザドキエルとする伝承があります。"],["七大天使",{"$ref":"SEVEN"}]],
+"rel": [["大天使",{"$ref":"RANG"}]],
+"src": "創世記、ユダヤ教・キリスト教の天使論。",
+"prompt": "Renaissance oil painting with luminous light, Archangel Zadkiel holding a small dagger lowered in mercy, deep violet and silver robes, gentle forgiving expression, wings shimmering with soft violet flame, violet, silver and lavender palette, no text, no modern elements, no anime style. --ar 3:4"
+}

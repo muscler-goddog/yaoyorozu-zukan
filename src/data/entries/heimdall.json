@@ -1,0 +1,22 @@
+{
+"no": "G10070",
+"id": "heimdall",
+"name": "ヘイムダル",
+"yomi": "Heimdall",
+"kind": "世界の神話",
+"ch": "角",
+"col": "#c8c8d8",
+"short": "虹の橋ビフレストを見張る、神々の番人。世界の終わりを角笛で知らせる。",
+"keys": ["厄除け","未来"],
+"tags": ["世界の神話","北欧神話","アース神族","ビフレスト","番人"],
+"facts": [["分類","北欧神話の神（アース神族）"],["役割","神々の国の入り口、虹の橋ビフレストの番人"],["能力","草の伸びる音も聞こえる耳、夜でも遠くが見える目、眠りが少ない"],["持ち物","角笛ギャラルホルン"]],
+"gtitle": "司るもの",
+"hook": "草が伸びる音まで聞こえる<strong>最強の見張り番</strong>。世界の終わりには角笛を吹き鳴らします。",
+"cards": [["守","見守り・防犯","神々の門番","#c8c8d8"],["察","気づく力","すべてを聞き見とおす","#2f6fd6"],["告","知らせ","危険を告げる","#c99a00"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "神々の国アースガルズと人間の世界をつなぐ虹の橋ビフレストのたもとに住み、巨人の侵入を見張る番人の神です。鳥よりも眠りが少なく、夜でも遠くまで見わたし、草や羊の毛が伸びる音まで聞き分けられるといわれます。",
+"secs": [["ギャラルホルン","世界の終わりの戦いラグナロクが始まるとき、ヘイムダルは角笛ギャラルホルンを吹き鳴らして神々に知らせ、宿敵ロキと相討ちになると予言されています。"]],
+"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの神",[["ロキ","宿敵","loki"],["オーディン","父とされる","odin"]]]],
+"src": "『詩のエッダ』、スノッリ『散文のエッダ』（13世紀）。",
+"prompt": "Epic Nordic illustration inspired by Viking-age carvings and Romantic painting, Heimdall, a vigilant shining guardian god in white armor standing at the end of a rainbow bridge, holding a great golden horn, aurora sky, original design not based on any film or comic character, no text. --ar 3:4"
+}

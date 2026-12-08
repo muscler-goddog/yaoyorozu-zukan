@@ -1,0 +1,23 @@
+{
+"no": "B15100",
+"id": "idaten",
+"name": "韋駄天",
+"yomi": "いだてん",
+"kind": "仏",
+"ch": "韋",
+"col": "#e0802a",
+"short": "足がとても速い、お寺と食べ物の守り神。「韋駄天走り」の語源。",
+"keys": ["勝運","健康"],
+"tags": ["天部","足が速い","もとはスカンダ","伽藍の守り"],
+"facts": [["分類","仏（天部）"],["もとの神","スカンダ（カールティケーヤ、シヴァの息子）"],["姿","鎧を着た若い武将、合掌した腕に宝棒をのせる"],["役割","寺院（伽藍）と僧の守り神"],["有名","「韋駄天走り」の語源"]],
+"hook": "<strong>足の速さナンバーワン</strong>の神さま。「韋駄天走り」ということばの語源です。",
+"cards": [["速","足が速くなる","かけっこ・陸上","#e0802a"],["勝","勝運","スポーツの勝利","#2f6fd6"],["足","足腰健康","元気に歩ける","#3f9b3a"],["食","食べ物の守り","台所を守る","#c99a00"]],
+"gnote": "お寺の台所に、食べ物の守り神としてまつられることもあります。",
+"lead": "もとはシヴァとパールヴァティーの息子スカンダで、仏教では寺院と僧を守る神になりました。鎧を着た若い武将の姿で、合掌した腕に宝棒をのせて立っています。",
+"shingon": [["韋駄天の真言","オン・イダテイタ・モコテイタ・ソワカ","韋駄天の真言です"]],
+"shnote": "",
+"secs": [["ごちそうの語源？","お釈迦さまの遺骨（仏舎利）を盗んだ鬼を、韋駄天が猛スピードで追いかけて取り戻したという伝説があります。また、韋駄天が走り回って食べ物を集めてきたことから、もてなしを「ご馳走（ちそう＝走り回る）」と呼ぶようになった、という俗説もあります。"]],
+"rel": [["家族",[["パールヴァティー","母","parvati"],["ガネーシャ","兄弟","ganesha"]]]],
+"src": "仏典、禅宗寺院の資料。",
+"prompt": "Classical Japanese Buddhist painting, mineral pigments and gold, Idaten (Skanda), youthful heroic guardian in Chinese armor, hands pressed together in prayer with a golden staff resting across his forearms, wind-swept scarves showing great speed, orange, bronze and gold palette, no text, no modern elements, no anime style. --ar 3:4"
+}

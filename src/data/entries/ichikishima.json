@@ -1,0 +1,23 @@
+{
+"no": "G00350",
+"id": "ichikishima",
+"name": "市杵島姫命（イチキシマヒメ）",
+"yomi": "いちきしまひめのみこと",
+"kind": "神",
+"ch": "厳",
+"col": "#d6489a",
+"short": "宗像三女神の一柱で、厳島神社にまつられる海の女神。弁財天と同じとも。",
+"keys": ["縁結び","商売繁盛","開運"],
+"tags": ["宗像三女神","厳島神社","弁財天"],
+"facts": [["分類","神（神道）"],["神話","古事記・日本書紀"],["生まれ","天照大御神とスサノオの誓約で生まれた"],["姉妹","田心姫神、湍津姫神"],["主な神社","宗像大社（福岡）、厳島神社（広島）"]],
+"gtitle": "ご利益",
+"hook": "海に浮かぶ<strong>厳島神社</strong>の美しい女神。弁財天と同じ神さまともいわれます。",
+"cards": [["海","海上・交通安全","道の神","#1f5a9a"],["芸","芸能・財運","弁財天と同一視","#d6489a"],["縁","縁結び","美しい女神","#e88aa8"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "天照大御神とスサノオが誓約（うけい）をしたとき、スサノオの剣から生まれた三柱の女神「宗像三女神」の一柱です。海の道を守る神として宗像大社にまつられ、広島の厳島神社の主祭神でもあります。",
+"secs": [["弁財天との関係","神仏習合の時代には、水の女神である弁財天と同じ神と考えられ、各地の弁天さまでまつられるようになりました。"],["世界遺産","宗像大社の沖ノ島、厳島神社は、どちらも世界遺産に登録されています。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["弁財天","同一視される","benzaiten"],["天照大御神","誓約の相手","amaterasu"],["スサノオ","剣から生まれた","susanoo"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Ichikishima-hime, a graceful sea goddess in white and pink ancient robes standing on calm water before a vermilion floating torii gate at sunset, sacred and dignified, no text, no anime style. --ar 3:4",
+"sym": "琵琶、海、厳島"
+}

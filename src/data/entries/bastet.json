@@ -1,0 +1,22 @@
+{
+"no": "G15140",
+"id": "bastet",
+"name": "バステト",
+"yomi": "Bastet",
+"kind": "世界の神話",
+"ch": "猫",
+"col": "#c99a3a",
+"short": "猫の頭をもつ、家庭と女性と楽しみの守り神。",
+"keys": ["健康","縁結び","心の安らぎ"],
+"tags": ["世界の神話","エジプト神話","猫","家庭の守り"],
+"facts": [["分類","エジプト神話の神"],["姿","猫、または猫の頭をもつ女性"],["司るもの","家庭、女性、出産、音楽、喜び"],["信仰の中心","ブバスティス"],["持ち物","シストラム（楽器）"]],
+"gtitle": "司るもの",
+"hook": "<strong>猫の頭</strong>の女神さま。家族と子どもを守り、楽しい毎日をくれます。",
+"cards": [["家","家内安全","家と家族を守る","#c99a3a"],["子","子宝・安産","女性の守り","#e88aa8"],["楽","楽しみ・音楽","喜びの女神","#8e3fa8"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "猫の頭をもつ女神で、家庭や女性、出産を守り、音楽や喜びをつかさどりました。古代エジプトでは猫は穀物を荒らすネズミや毒ヘビを退治してくれる大切な動物で、バステトの聖獣として大事にされ、亡くなった猫はミイラにして手厚く葬られました。",
+"secs": [["ブバスティスの祭り","信仰の中心地ブバスティスでは、毎年大きな祭りが開かれ、多くの人が音楽と踊りで女神をたたえたと、ギリシャの歴史家ヘロドトスが記しています。"]],
+"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["猫のなかま",[["猫又","日本の猫の妖怪","nekomata"],["フレイヤ","猫の車に乗る女神","freyja"]]]],
+"src": "古代エジプトの神話と信仰（ピラミッド・テキスト、死者の書など）。",
+"prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, Bastet, a graceful cat-headed goddess in a white linen dress holding a sistrum, a basket of kittens at her feet, golden earrings, profile view, decorative borders without readable text, no text. --ar 3:4"
+}

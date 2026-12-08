@@ -1,0 +1,23 @@
+{
+"no": "G00880",
+"id": "amenomikage",
+"name": "天之御影神（アメノミカゲ）",
+"yomi": "あめのみかげのかみ",
+"kind": "神",
+"ch": "影",
+"col": "#6a7a4a",
+"short": "近江富士・三上山に降りたとされる、鍛冶の神。",
+"keys": ["商売繁盛","開運"],
+"tags": ["三上山","鍛冶","御上神社"],
+"facts": [["分類","神（神道）"],["降臨の地","三上山（滋賀、近江富士）"],["主な神社","御上神社（滋賀）"],["司るもの","鍛冶、金属"],["同一視","天目一箇神とする説"]],
+"gtitle": "ご利益",
+"hook": "近江富士と呼ばれる<strong>三上山</strong>に降りた、鍛冶と金属の神です。",
+"cards": [["技","ものづくり","鍛冶の神","#c99a00"],["山","山の守り","三上山の神","#3f9b3a"],["開","開運","新しい道","#2f6fd6"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "滋賀県の三上山に降りたと伝えられる神で、ふもとの御上神社にまつられています。鍛冶や金属加工の神とされ、一つ目の鍛冶神・天目一箇神と同じ神だという説もあります。",
+"secs": [["近江富士","三上山は形のよい円すい形の山で、「近江富士」と呼ばれています。百足退治で有名な俵藤太の伝説の舞台でもあります。"],["御上神社の本殿","御上神社の本殿は鎌倉時代の建物で、国宝に指定されています。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["鍛冶のなかま",[["天目一箇神","同じ神とも","amenomahitotsu"],["金山毘古神","金属の神","kanayama"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Ame-no-Mikage, a dignified god descending onto a symmetrical cone-shaped mountain, forge glow at its foot, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "三上山、鍛冶"
+}

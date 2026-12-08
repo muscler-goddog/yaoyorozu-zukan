@@ -1,0 +1,22 @@
+{
+"no": "B10140",
+"id": "kongodoji",
+"name": "金剛童子",
+"yomi": "こんごうどうじ",
+"kind": "仏",
+"ch": "童",
+"col": "#3a6ab0",
+"short": "子どもの姿をした、たくましい明王。修験道でもあつく信仰される。",
+"keys": ["厄除け","勝運"],
+"tags": ["修験道","童子"],
+"facts": [["分類","仏（明王）"],["種類","青い体（阿弥陀如来の化身）と黄色い体（金剛薩埵の化身）"],["姿","子どもの顔、片足を上げて立つ"],["持ち物","金剛杵"]],
+"gtitle": "ご利益",
+"hook": "子どものような顔で<strong>片足を上げて</strong>悪をはらう、元気な明王です。",
+"cards": [["守","厄除け","魔をはらう","#3a3a3a"],["勝","勝運","元気な力","#d23a1c"],["育","子どもの守り","童子の姿","#3f9b3a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "子どもの姿をした明王で、片足を高く上げ、金剛杵をふりかざした勇ましい姿で表されます。阿弥陀如来の化身とされる青い体のものと、金剛薩埵の化身とされる黄色い体のものがあります。悪いものをはらい、災いを除く力があるとされ、山で修行する修験道の行者たちにもあつく信仰されました。",
+"secs": [["蔵王権現と","片足を上げた姿は、修験道の蔵王権現にも似ています。"],["童子の力","明王が子どもの姿をとるのは、清らかで力強いいのちの力を表しているともいわれます。"]],
+"rel": [["ゆかりの存在",[["阿弥陀如来","化身のもと","amida"],["金剛薩埵","化身のもと","kongosatta"],["蔵王権現","似た姿","zaogongen"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Kongo Doji, a muscular blue-skinned child-faced wisdom king raising one leg high and brandishing a vajra in flames on a mountain, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

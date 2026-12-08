@@ -1,0 +1,23 @@
+{
+"no": "B15190",
+"id": "juunishinsho",
+"name": "十二神将",
+"yomi": "じゅうにしんしょう",
+"kind": "仏",
+"ch": "将",
+"col": "#c94a2a",
+"short": "薬師如来を守る十二人の武将。それぞれが十二支の守り神でもある。",
+"keys": ["厄除け","健康","勝運"],
+"tags": ["薬師如来の眷属","十二支","新薬師寺"],
+"facts": [["分類","仏（天部）"],["役割","薬師如来と、その教えを信じる人を守る"],["十二支","それぞれの将が十二支の一つを担当するとされる"],["有名な像","新薬師寺（奈良）の塑像（国宝）"]],
+"gtitle": "ご利益",
+"hook": "薬師如来を囲んで守る、<strong>12人の武将チーム</strong>。自分の干支の神将もいます。",
+"cards": [["守","守護","薬師如来のボディーガード","#c94a2a"],["健","健康","薬師如来の願いを助ける","#3f9b8a"],["干","十二支の守り","干支の守り神","#c99a00"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "病気を治す仏・薬師如来を信じる人々を守ると誓った、12人の武神です。宮毘羅（くびら）大将、伐折羅（ばさら）大将などの名前があり、頭の上に十二支の動物をのせて表されることもあります。",
+"secs": [["新薬師寺の十二神将","奈良の新薬師寺には、奈良時代の十二神将の塑像が薬師如来を囲んで円形に並び、国宝に指定されています。"]],
+"rel": [["ゆかりの仏",[["薬師如来","守る仏","yakushi"]]],["関係するお経",[["薬師経","薬師如来が立てた十二の誓いと","yakushikyo"]]]],
+"src": "『薬師瑠璃光如来本願功徳経』、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting, gold leaf and mineral pigments, the Twelve Heavenly Generals, fierce armored guardian deities in dynamic poses arranged in a circle around a serene medicine Buddha, zodiac animals on their helmets, solemn and respectful, no text, no anime style. --ar 3:4",
+"sym": "十二支の冠、武器"
+}

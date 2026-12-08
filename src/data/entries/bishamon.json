@@ -1,0 +1,23 @@
+{
+"no": "B15030",
+"id": "bishamon",
+"name": "毘沙門天",
+"yomi": "びしゃもんてん ／ 多聞天",
+"kind": "仏",
+"ch": "毘",
+"col": "#1b6b6b",
+"short": "宝塔と矛を持つ武神。四天王では北を守る「多聞天」。",
+"keys": ["勝運","厄除け","商売繁盛","開運"],
+"tags": ["七福神","四天王","北の守護神","武神"],
+"facts": [["分類","仏（天部）・七福神"],["もとの神","クベーラ（インドの財宝神）"],["別名","多聞天（四天王の一尊）"],["方角","北"],["持ち物","宝塔、矛"],["七福（天海）","威光"],["縁日","寅の日"],["有名な寺","鞍馬寺、信貴山朝護孫子寺"]],
+"hook": "よろいかぶと姿の<strong>最強のガードマン</strong>。勝負運も金運もまとめて守ってくれます。",
+"cards": [["勝","勝運","勝負・試合","#2f6fd6"],["厄","厄除け","悪いものを払う","#d23a1c"],["財","金運","財福の神","#c99a00"],["商","商売繁盛","お店や仕事","#e86a10"]],
+"gnote": "財福の神としての歴史もあり、お金に関するご利益が多い神さまです。",
+"lead": "仏教を守る四天王の一尊で、北を守る「多聞天」が単独で祀られるときの名前です。もとはインドの財宝の神クベーラで、日本では強い武神として、そして七福神の福の神として信仰されています。",
+"shingon": [["毘沙門天の真言","オン・ベイシラマンダヤ・ソワカ","「ベイシラマンダ」は毘沙門天（ヴァイシュラヴァナ）の名前です"]],
+"shnote": "",
+"secs": [["四天王",{"$myth":[["持国天","東"],["増長天","南"],["広目天","西"],["多聞天（毘沙門天）","北。四天王のリーダー格"]]}],["武将たちの守り神","戦国武将・上杉謙信は毘沙門天を深く信仰し、軍旗に「毘」の一字を掲げたと伝わります。"],["寅の日","奈良の信貴山朝護孫子寺には、聖徳太子が寅の年・寅の日・寅の刻に毘沙門天を感得したという伝説があり、寅の日が縁日とされています。"],["七福神のこと",{"$ref":"SF7"}]],
+"rel": [["七福神",{"$ref":"R7"}],["家族",[["吉祥天","妻とされる","kichijoten"]]],["四天王",{"$ref":"R4"}],["十二天",{"$ref":"R12TEN"}]],
+"src": "仏典、鞍馬寺・朝護孫子寺の情報、七福神信仰の資料。",
+"prompt": "Classical Japanese Buddhist painting, bold lines, gold and mineral pigments, heroic and protective.\nBishamonten (Vaishravana), guardian king of the North, in ornate Chinese-style armor with a flaming halo, holding a small golden pagoda high in the left hand and a long halberd in the right, standing on demons.\nBackground: dark teal sky with swirling clouds.\nTeal, gold and crimson palette, no text, no modern elements, no anime style.\n--ar 3:4"
+}

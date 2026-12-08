@@ -1,0 +1,23 @@
+{
+"no": "B20090",
+"id": "mokuren",
+"name": "目連",
+"yomi": "もくれん",
+"kind": "仏",
+"ch": "通",
+"col": "#5a5a8a",
+"short": "神通力にすぐれた弟子。お盆の由来となった。",
+"keys": ["心の安らぎ","学業"],
+"tags": ["羅漢"],
+"facts": [["分類","仏（羅漢）"],["正式な名","目犍連（もっけんれん）"],["十大弟子","神通第一"],["友","舎利弗"]],
+"gtitle": "ご利益",
+"hook": "亡き母を救った話が<strong>お盆</strong>のはじまりになった、神通第一の弟子です。",
+"cards": [["孝","親孝行","母を救う","#d6489a"],["力","神通力","ふしぎな力","#8e3fa8"],["安","供養","先祖をしのぶ","#3f9b8a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "十大弟子の一人で、ふしぎな力（神通力）で第一とされました。神通力で亡き母の行方を見ると、母は餓鬼の世界で苦しんでいました。お釈迦さまの教えに従って、夏の修行明けの日にお坊さんたちに食べ物を供養すると、母は救われたといわれ、これがお盆（盂蘭盆会）のはじまりとされています。",
+"secs": [["最期","目連は、教団に反対する人々に襲われて亡くなったと伝えられています。神通力があっても運命は受け入れた、と語られます。"],["お盆","お盆に先祖の霊を供養する習わしは、この目連の話から広まったと伝えられます。"]],
+"rel": [["羅漢",{"$ref":"RRAKAN"}],["ゆかりの仏",[["釈迦如来","師","shaka"],["十大弟子","弟子たち","juudaideshi"]]],["羅漢のなかま",[["舎利弗","親友","sharihotsu"]]],["ゆかりの仏",[["地蔵菩薩","苦しむ者を救う","jizo"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf, solemn and respectful, Maudgalyayana, a monk with spiritual powers gazing into a dark realm to find his suffering mother, lanterns of obon, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "お盆の灯籠"
+}

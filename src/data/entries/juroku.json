@@ -1,0 +1,23 @@
+{
+"no": "B05180",
+"id": "juroku",
+"name": "金剛界十六大菩薩",
+"yomi": "こんごうかいじゅうろくだいぼさつ",
+"kind": "仏",
+"ch": "十",
+"col": "#c8a040",
+"short": "金剛界の四仏を、それぞれ四人ずつで囲む十六の菩薩。",
+"keys": ["学業","開運"],
+"tags": ["金剛界","成身会"],
+"facts": [["分類","仏（菩薩）"],["阿閦如来のまわり","金剛薩埵、金剛王、金剛愛、金剛喜"],["宝生如来のまわり","金剛宝、金剛光、金剛幢、金剛笑"],["無量寿如来のまわり","金剛法、金剛利、金剛因、金剛語"],["不空成就如来のまわり","金剛業、金剛護、金剛牙、金剛拳"]],
+"gtitle": "ご利益",
+"hook": "四人の如来を<strong>四人ずつ</strong>で囲む、金剛界のチーム十六人です。",
+"cards": [["和","チームワーク","四人一組","#c8a040"],["智","智慧","如来のはたらきを分担","#2f6fd6"],["喜","喜び","金剛喜・金剛笑","#e0a020"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "金剛界曼荼羅の中心・成身会で、四方の如来（阿閦・宝生・無量寿・不空成就）を、それぞれ四人ずつで取り囲む菩薩たちです。如来のもつはたらきを四つに分けて表していて、たとえば阿閦如来のまわりの四菩薩は、さとりを求める心、人を引きつける力、愛、喜びを表します。",
+"secs": [["四親近","一人の如来に親しく近づいて仕える四人の菩薩という意味で「四親近菩薩」とも呼ばれます。"],["名前はすべて金剛","十六人すべての名前に「金剛」がつき、それぞれのはたらきが壊れない智慧であることを表しています。"]],
+"rel": [["金剛界曼荼羅のほとけ",{"$ref":"RKONGO"}],["ゆかりの仏",[["金剛薩埵","十六大菩薩の筆頭","kongosatta"],["阿閦如来","東","ashuku"],["宝生如来","南","hosho"],["阿弥陀如来","西（無量寿）","amida"],["不空成就如来","北","fukujoju"]]]],
+"src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, sixteen crowned bodhisattvas arranged in groups of four around four seated Buddhas within circles, geometric Diamond Realm mandala composition, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "金剛杵、四親近"
+}

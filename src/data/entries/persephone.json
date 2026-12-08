@@ -1,0 +1,22 @@
+{
+"no": "G05190",
+"id": "persephone",
+"name": "ペルセポネ",
+"yomi": "Persephone",
+"kind": "世界の神話",
+"ch": "柘",
+"col": "#a83a6a",
+"short": "デメテルの娘で冥界の女王。地上に戻るたびに春を連れてくる。",
+"keys": ["縁結び","未来"],
+"tags": ["世界の神話","ギリシャ神話","冥界の女王","春","ザクロ"],
+"facts": [["分類","ギリシャ神話の神"],["司るもの","春の芽吹き、冥界"],["母","デメテル"],["夫","ハデス"],["シンボル","ザクロ、花"],["ローマ神話","プロセルピナ"]],
+"gtitle": "司るもの",
+"hook": "冥界と地上を行き来する<strong>春の女神</strong>。彼女が戻ると花が咲きます。",
+"cards": [["春","春・はじまり","芽吹きの女神","#a83a6a"],["再","再生","冥界から戻る","#8e3fa8"],["縁","縁結び","冥界の王の妃","#d6489a"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "豊穣の女神デメテルの娘で、花を摘んでいたところを冥界の王ハデスに連れ去られ、冥界の女王となりました。冥界でザクロを食べたため、一年のうち数か月は冥界で過ごし、その間は地上が冬になり、地上へ戻ると春になるといわれます。",
+"secs": [["二つの顔","春の乙女コレーとしての明るい顔と、冥界の女王としての厳かな顔の両方をもつ女神です。"]],
+"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["家族",[["デメテル","母","demeter"],["ハデス","夫","hades"]]]],
+"src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
+"prompt": "Neoclassical oil painting style inspired by ancient Greek art, Persephone, a young goddess holding a pomegranate standing between a spring meadow of flowers and the dark gate of the underworld, original design not based on any film or game character, no text. --ar 3:4"
+}

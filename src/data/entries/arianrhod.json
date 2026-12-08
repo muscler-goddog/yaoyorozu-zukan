@@ -1,0 +1,23 @@
+{
+"no": "G35090",
+"id": "arianrhod",
+"name": "アリアンロッド",
+"yomi": "Arianrhod",
+"kind": "世界の神話",
+"ch": "輪",
+"col": "#7a8ac8",
+"short": "「銀の輪」の名をもつ、月と星の女神。",
+"keys": ["未来","縁結び"],
+"tags": ["世界の神話","ケルト神話","ウェールズ","かんむり座"],
+"facts": [["分類","ケルト神話の神"],["伝わる地域","ウェールズ（『マビノギオン』）"],["名前の意味","銀の輪"],["ゆかり","かんむり座（ウェールズ語でカエル・アリアンロッド＝アリアンロッドの城）"]],
+"gtitle": "司るもの",
+"hook": "名前は<strong>「銀の輪」</strong>。夜空の星の城に住む、月と星の女神です。",
+"cards": [["月","月と星","夜空の女神","#7a8ac8"],["巡","運命の輪","めぐる時","#8e3fa8"],["縁","縁","糸を紡ぐ女神とも","#d6489a"]],
+"gnote": {"$ref":"MNOTE"},
+"lead": "ウェールズの神話『マビノギオン』に登場する女神で、名前は「銀の輪」という意味です。月や星、運命の糸車と結びつけて語られることが多く、夜空のかんむり座はウェールズ語で「アリアンロッドの城」と呼ばれます。",
+"secs": [["英雄の母","息子のスェウ（光の英雄）に、名前や武器を与えないという呪いをかけた話が知られています。"]],
+"rel": [["ケルト神話の神々",{"$ref":"RCELT"}],["星と月",[["月","月","moon"],["嫦娥","中国の月の女神","joga"]]]],
+"src": "アイルランドの『来寇の書』、ウェールズの『マビノギオン』。",
+"prompt": "Celtic Revival painting with intricate knotwork borders, misty landscape, Arianrhod, a silver-haired goddess spinning a silver wheel of stars in a castle among the constellations above the sea, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "銀の輪、星"
+}

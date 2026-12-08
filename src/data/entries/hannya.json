@@ -1,0 +1,22 @@
+{
+"no": "B05470",
+"id": "hannya",
+"name": "般若菩薩",
+"yomi": "はんにゃぼさつ",
+"kind": "仏",
+"ch": "般",
+"col": "#c8a060",
+"short": "『般若経』の智慧そのものを菩薩の姿にした、智慧の母。",
+"keys": ["学業","開運"],
+"tags": ["胎蔵界","持明院","般若心経"],
+"facts": [["分類","仏（菩薩）"],["位置","胎蔵界曼荼羅の持明院の中央"],["持ち物","般若経の経典（梵篋）"],["姿","六本の腕をもつことが多い"],["別名","般若仏母"]],
+"gtitle": "ご利益",
+"hook": "『般若心経』の<strong>智慧</strong>そのものを姿にした菩薩です。",
+"cards": [["智","智慧","般若＝最高の知恵","#c8a060"],["学","学業","経典を持つ","#2f6fd6"],["守","守り","五大明王の中心に","#c99a00"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "「般若」とは、物事の本当のすがたを見抜く最高の智慧のことです。般若菩薩は、『般若心経』などに説かれるその智慧を菩薩の姿で表したもので、手に経典を持っています。胎蔵界曼荼羅では、不動明王や降三世明王など力強い明王たちがならぶ持明院の中央に、おだやかな姿で座ります。",
+"secs": [["般若の面との違い","能の「般若」の面は鬼女の顔ですが、名前の由来には諸説あり、般若菩薩とは直接の関係はありません。"]],
+"rel": [["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["持明院のなかま",[["不動明王","持明院","fudo"],["降三世明王","持明院","gozanze"],["大威徳明王","持明院","daiitoku"]]],["ゆかりの仏",[["文殊菩薩","智慧の菩薩","monju"]]],["関係するお経",[["般若心経","「空」の教えを262字にまと","hannyashingyo"],["金剛般若経","ダイヤモンドのように、こだわ","kongokyo"]]]],
+"src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, Hannya Bosatsu, a calm six-armed bodhisattva holding a palm-leaf sutra book, flanked by fierce wisdom kings in flames, gold and indigo, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

@@ -1,0 +1,23 @@
+{
+"no": "G00820",
+"id": "yagamihime",
+"name": "八上比売（ヤガミヒメ）",
+"yomi": "やがみひめ",
+"kind": "神",
+"ch": "兎",
+"col": "#e0a0b8",
+"short": "因幡の白うさぎの話で、オオクニヌシを夫に選んだ姫。",
+"keys": ["縁結び"],
+"tags": ["因幡の白兎","縁結び","鳥取"],
+"facts": [["分類","神（神道）"],["住まい","因幡国（鳥取）"],["夫","大国主命"],["登場","因幡の白うさぎの話"],["主な神社","売沼神社（鳥取）など"]],
+"gtitle": "ご利益",
+"hook": "大勢の兄神ではなく、<strong>やさしいオオクニヌシ</strong>を選んだ姫です。",
+"cards": [["縁","縁結び","やさしい人を選ぶ","#e0a0b8"],["見","見る目","本当の心を見ぬく","#2f6fd6"],["美","美しさ","求婚される姫","#d6489a"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "因幡の国の美しい姫で、オオクニヌシの兄の八十神（たくさんの神々）がそろって求婚にやってきました。その途中、皮をはがれて泣いていた白うさぎに、兄たちはうそを教えて苦しめましたが、荷物を背負わされていたオオクニヌシは正しい治し方を教えて助けました。うさぎの予言どおり、ヤガミヒメは兄たちではなくオオクニヌシを夫に選びました。",
+"secs": [["白兎神社","鳥取の白兎神社は、因幡の白うさぎをまつる神社で、縁結びのご利益で知られています。"],["その後","ヤガミヒメは出雲へ行きましたが、正妻のスセリビメをおそれて、生まれた子を木の股にはさんで因幡へ帰ったと語られています。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["家族",[["大国主命","夫","okuninushi"],["須勢理毘売","正妻","suseri"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、『延喜式』、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Yagami-hime, a lovely princess on a seaside dune in Inaba greeting a kind young god, a white hare beside them, gentle breeze, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "白うさぎ"
+}

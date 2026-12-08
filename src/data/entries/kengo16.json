@@ -1,0 +1,23 @@
+{
+"no": "B05450",
+"id": "kengo16",
+"name": "賢劫十六尊",
+"yomi": "けんごうじゅうろくそん",
+"kind": "仏",
+"ch": "賢",
+"col": "#a8b878",
+"short": "今の時代（賢劫）に現れる千の仏を代表する、十六人の菩薩。",
+"keys": ["未来","学業"],
+"tags": ["金剛界","賢劫"],
+"facts": [["分類","仏（菩薩）"],["メンバー","弥勒、不空見、除蓋障、除憂闇、香象、大精進、虚空蔵、智幢、無量光、賢護、光網、月光、無尽意、弁積、金剛蔵、普賢"],["場所","成身会の外側の四辺に四人ずつ"],["賢劫とは","今わたしたちが生きている時代のこと"]],
+"gtitle": "ご利益",
+"hook": "今の時代に現れる<strong>千の仏の代表</strong>。弥勒菩薩もこのメンバーです。",
+"cards": [["未","未来","次の仏たち","#a8b878"],["智","智慧","さまざまな菩薩","#2f6fd6"],["守","守り","四方を囲む","#3f9b8a"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "仏教では、今わたしたちが生きている時代を「賢劫」と呼び、その間に千人の仏が現れるとされます。賢劫十六尊は、その千仏を代表する十六人の菩薩で、金剛界曼荼羅の成身会の外側に四人ずつならびます。次に仏になるとされる弥勒菩薩もその一人です。",
+"secs": [["千仏","賢劫の千仏のうち、お釈迦さまは四番目、弥勒菩薩は五番目の仏になるとされています。"]],
+"rel": [["金剛界曼荼羅のほとけ",{"$ref":"RKONGO"}],["ゆかりの仏",[["弥勒菩薩","メンバー","miroku"],["虚空蔵菩薩","メンバー","kokuzo"],["普賢菩薩","メンバー","fugen"],["除蓋障菩薩","メンバー","jogaisho"]]],["単独で紹介している菩薩",[["無尽意菩薩","観音経に登場","mujini"],["跋陀婆羅菩薩","賢護","batsudabara"],["金剛蔵菩薩","華厳経に登場","kongozo"]]]],
+"src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, sixteen bodhisattvas seated in rows along the four sides of a mandala square, each with a distinct attribute, calm and orderly, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "十六の菩薩"
+}

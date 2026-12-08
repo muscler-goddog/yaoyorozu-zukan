@@ -1,0 +1,23 @@
+{
+"no": "B00180",
+"id": "shakasanzon",
+"name": "釈迦三尊",
+"yomi": "しゃかさんぞん",
+"kind": "仏",
+"ch": "尊",
+"col": "#c89a3a",
+"short": "お釈迦さまを中心に、左右に二人の菩薩をならべた三体一組の仏像。",
+"keys": ["学業","開運"],
+"tags": ["三尊像","法隆寺"],
+"facts": [["分類","仏（如来）"],["よくある組み合わせ","釈迦如来＋文殊菩薩（獅子）＋普賢菩薩（白象）"],["別の組み合わせ","薬王菩薩・薬上菩薩、迦葉・阿難など"],["有名な像","法隆寺 金堂 釈迦三尊像（623年、止利仏師作、国宝）"]],
+"gtitle": "ご利益",
+"hook": "お釈迦さまの左右に<strong>智慧と実践</strong>の菩薩がならぶ、三体セットの仏像です。",
+"cards": [["智","智慧","文殊の知恵","#2f6fd6"],["行","実践","普賢の行い","#3f9b3a"],["和","調和","三尊のバランス","#c99a00"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "中央に釈迦如来、その左右に脇侍と呼ばれる二体の菩薩などを配置した三体一組の仏像です。日本では、獅子に乗った智慧の文殊菩薩と、白い象に乗った実践の普賢菩薩を左右にならべる形がよく知られています。",
+"secs": [["法隆寺の釈迦三尊","法隆寺金堂の釈迦三尊像は、聖徳太子の冥福を祈って623年につくられたと伝わる、日本でもっとも古い仏像の一つです。アルカイックスマイルと呼ばれるほほえみが特徴です。"],["三尊の形","阿弥陀三尊（観音・勢至）、薬師三尊（日光・月光）など、ほかの如来にも三尊の形があります。"]],
+"rel": [["ゆかりの仏",[["釈迦如来","中心","shaka"],["文殊菩薩","脇侍","monju"],["普賢菩薩","脇侍","fugen"],["薬王菩薩","脇侍","yakuo"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, a Buddhist triad with Shakyamuni at center flanked by Manjushri on a lion and Samantabhadra on a white elephant, flame-shaped halo, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "獅子と白象"
+}

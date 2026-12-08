@@ -1,0 +1,23 @@
+{
+"no": "A00260",
+"id": "samael",
+"name": "サマエル",
+"yomi": "Samael",
+"kind": "天使",
+"ch": "毒",
+"col": "#5a3a5a",
+"short": "死の天使、あるいは悪魔とも語られる、正体の揺れる存在。",
+"keys": ["未来"],
+"tags": ["ユダヤ教の伝承","死の天使"],
+"facts": [["分類","天使（伝承によっては悪魔）"],["名前の意味","神の毒、など諸説"],["登場","タルムード、ミドラシュなどユダヤ教の伝承"],["役割","死の天使、告発者"]],
+"gtitle": "守護・ご加護",
+"hook": "神の命令で死を運ぶ天使とも、悪の親玉とも。<strong>二つの顔</strong>をもつ存在です。",
+"cards": [["命","命の大切さ","死を司る","#5a3a5a"],["戒","戒め","善と悪の境目","#3a3a3a"],["知","知る","伝承のふしぎ","#8e3fa8"]],
+"gnote": {"$ref":"ANG"},
+"lead": "ユダヤ教の伝承に登場する存在で、神の命令で人の命を取る「死の天使」とされることもあれば、人を誘惑する悪の存在、サタンと同じものとされることもあります。名前は「神の毒」を意味するともいわれますが、はっきりしていません。",
+"secs": [["リリスとの関係","中世の伝承では、リリスの伴侶とされることもあります。"]],
+"rel": [["大天使",{"$ref":"RANG"}],["ゆかりの存在",[["アズラエル","死の天使","azrael"],["サタン","同一視されることも","satan"],["リリス","伴侶とされる","lilith"]]]],
+"src": "タルムード、ミドラシュ、カバラの伝承。",
+"prompt": "Renaissance oil painting with luminous light, Samael, an ambiguous angel with dark grey wings holding a sword, half in light and half in shadow, solemn, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "黒灰色の翼、剣"
+}

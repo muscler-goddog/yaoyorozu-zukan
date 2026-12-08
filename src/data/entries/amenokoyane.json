@@ -1,0 +1,23 @@
+{
+"no": "G00360",
+"id": "amenokoyane",
+"name": "天児屋命（アメノコヤネ）",
+"yomi": "あめのこやねのみこと",
+"kind": "神",
+"ch": "祝",
+"col": "#7a5aa8",
+"short": "祝詞を最初に唱えたとされる、言葉と祈りの神。春日大社の神の一柱。",
+"keys": ["学業","開運"],
+"tags": ["祝詞","春日大社","藤原氏の祖神"],
+"facts": [["分類","神（神道）"],["神話","古事記・日本書紀"],["活躍","天岩戸の前で祝詞を唱えた"],["主な神社","春日大社（奈良）、枚岡神社（大阪）"],["子孫","中臣氏・藤原氏の祖神とされる"]],
+"gtitle": "ご利益",
+"hook": "天岩戸の前で<strong>はじめて祝詞を唱えた</strong>、言葉の力の神さまです。",
+"cards": [["言","言葉の力","祝詞の祖","#7a5aa8"],["出","出世開運","藤原氏の守り神","#c99a00"],["学","学業","知恵と言葉","#2f6fd6"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "天照大御神が天岩戸にこもったとき、岩戸の前で祝詞（のりと）を唱えた神です。天孫降臨にもお供しました。神事をつかさどった中臣氏、のちの藤原氏の祖先の神とされ、奈良の春日大社にまつられています。",
+"secs": [["春日大社の四柱","春日大社には、天児屋命のほか、タケミカヅチ・経津主神・比売神の四柱がまつられています。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["タケミカヅチ","春日大社でともにまつられる","takemikazuchi"],["天照大御神","天岩戸","amaterasu"]]]],
+"src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Ame-no-Koyane, a calm priestly deity in white Shinto robes reciting a sacred prayer scroll before a rock cave, sakaki branches and mirrors, soft dawn light, sacred and dignified, no text, no anime style. --ar 3:4",
+"sym": "祝詞、鹿"
+}

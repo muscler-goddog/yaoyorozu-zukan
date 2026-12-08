@@ -1,0 +1,23 @@
+{
+"no": "G00680",
+"id": "konpira",
+"name": "金毘羅（こんぴらさん）",
+"yomi": "こんぴら",
+"kind": "神",
+"ch": "金",
+"col": "#c89a2a",
+"short": "もとはガンジス川のワニの神。海の守り神として「こんぴらさん」に。",
+"keys": ["商売繁盛","厄除け"],
+"tags": ["航海安全","金刀比羅宮","神仏習合"],
+"facts": [["分類","神（神道・神仏習合）"],["もとの神","クンビーラ（ガンジス川のワニの神）"],["仏教では","薬師如来を守る十二神将の宮毘羅大将"],["主な神社","金刀比羅宮（香川）"],["明治以降","大物主神をまつる神社に"]],
+"gtitle": "ご利益",
+"hook": "インドのワニが日本で<strong>海の守り神</strong>になった、こんぴらさんです。",
+"cards": [["海","航海安全","船乗りの守り","#c89a2a"],["商","商売繁盛","にぎわいの神","#c99a00"],["守","厄除け","十二神将の力","#d23a1c"]],
+"gnote": {"$ref":"JNOTE"},
+"lead": "もとはインドのガンジス川にすむワニを神格化したクンビーラという神で、仏教では薬師如来を守る十二神将の一人・宮毘羅大将になりました。香川県の象頭山にまつられ、江戸時代には海の守り神として全国の船乗りや商人の信仰を集めました。明治の神仏分離で、金刀比羅宮は大物主神をまつる神社になりました。",
+"secs": [["こんぴら参り","江戸時代には「こんぴら参り」が大流行し、自分で行けない人が犬に代わりにお参りさせる「こんぴら狗」の話も残っています。本宮までは785段の石段があります。"],["流し樽","船乗りが海に流したお神酒やお賽銭の樽を、拾った人が代わりに納める「流し樽」の風習があります。"]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["十二神将","宮毘羅大将","juunishinsho"],["大物主神","明治以降の祭神","omononushi"],["薬師如来","守る仏","yakushi"]]]],
+"src": "各地の寺社の縁起、民間信仰。",
+"prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Konpira, a guardian deity with a crocodile motif standing on the prow of an Edo-period ship, a mountain shrine with long stone steps behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "ワニ、船"
+}

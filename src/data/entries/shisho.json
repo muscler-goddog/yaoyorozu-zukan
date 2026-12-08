@@ -1,0 +1,23 @@
+{
+"no": "B05400",
+"id": "shisho",
+"name": "四摂菩薩",
+"yomi": "ししょうぼさつ",
+"kind": "仏",
+"ch": "鉤",
+"col": "#8ab0d0",
+"short": "鉤・索・鎖・鈴で人々を仏の世界へ導き入れる、金剛界の門番の菩薩。",
+"keys": ["縁結び","厄除け"],
+"tags": ["金剛界","門番"],
+"facts": [["分類","仏（菩薩）"],["メンバー","金剛鉤（かぎ）、金剛索（なわ）、金剛鎖（くさり）、金剛鈴（すず）"],["場所","成身会の東西南北の門"],["はたらき","人々を引き寄せ、導き入れ、とどめ、喜ばせる"]],
+"gtitle": "ご利益",
+"hook": "かぎで引っかけ、なわで導き、くさりでとどめ、すずで喜ばせる。<strong>曼荼羅の四つの門</strong>を守る菩薩です。",
+"cards": [["縁","縁を結ぶ","引き寄せる力","#8ab0d0"],["導","導き","迷わせない","#2f6fd6"],["喜","喜び","鈴の音","#e0a020"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "金剛界曼荼羅の成身会で、東西南北の四つの門にいる菩薩です。金剛鉤がかぎで人々を引き寄せ、金剛索がなわで中へ導き、金剛鎖がくさりでそこにとどめ、金剛鈴が鈴を鳴らして喜ばせる、というように、四人で協力して人々をさとりの世界へ迎え入れます。",
+"secs": [["四摂法","布施・愛語・利行・同事という、人を仏の道へ導く四つの方法（四摂法）を表しているとされます。"]],
+"rel": [["金剛界曼荼羅のほとけ",{"$ref":"RKONGO"}],["ゆかりの存在",[["八供養菩薩","成身会のなかま","hachikuyo"],["不空羂索観音","羂索で救う","fukukenjaku"]]]],
+"src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, four guardian bodhisattvas at the four gates of a mandala holding a hook, a lasso, a chain and a bell, welcoming beings inward, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "鉤・索・鎖・鈴"
+}

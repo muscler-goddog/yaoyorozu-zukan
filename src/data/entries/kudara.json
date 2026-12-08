@@ -1,0 +1,23 @@
+{
+"no": "B06100",
+"id": "kudara",
+"name": "百済観音",
+"yomi": "くだらかんのん",
+"kind": "仏",
+"ch": "百",
+"col": "#7a9ab0",
+"short": "すらりと背の高い、法隆寺の飛鳥時代の観音さま。",
+"keys": ["心の安らぎ","縁結び"],
+"tags": ["法隆寺","飛鳥","国宝"],
+"facts": [["分類","仏（菩薩）"],["場所","法隆寺 大宝蔵院 百済観音堂（奈良）"],["時代","飛鳥時代"],["高さ","約2.1メートル"],["指定","国宝"]],
+"gtitle": "ご利益",
+"hook": "すらりと<strong>八頭身</strong>。日本でいちばんスタイルのよい仏像ともいわれます。",
+"cards": [["美","美しさ","すらりとした姿","#d6489a"],["安","心の安らぎ","やさしいほほえみ","#3f9b8a"],["縁","出会い","ふしぎな由来","#8e3fa8"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "奈良・法隆寺に伝わる飛鳥時代の観音菩薩立像で、国宝です。高さ約2.1メートル、とても細長いすらりとした体つきで、右手を軽く上げ、左手に水瓶を持っています。「百済観音」という名前は、朝鮮半島の百済から伝わったという言い伝えからきていますが、木の材質などから日本でつくられたと考えられています。",
+"secs": [["由来は謎","いつ、どこから法隆寺に来たのか記録がはっきりせず、明治時代まではあまり知られていない像でした。"],["文学にも","作家の和辻哲郎や亀井勝一郎などが、その美しさを本の中でたたえています。"]],
+"rel": [["法隆寺の観音",[["救世観音","法隆寺","guze"],["夢違観音","法隆寺","yumechigai"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Kudara Kannon, an extremely tall slender wooden bodhisattva holding a small water vase, flame-shaped openwork halo on a pole, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"sym": "水瓶、すらりとした姿"
+}

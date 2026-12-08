@@ -1,0 +1,22 @@
+{
+"no": "B15620",
+"id": "jurasetsunyo",
+"name": "十羅刹女",
+"yomi": "じゅうらせつにょ",
+"kind": "仏",
+"ch": "刹",
+"col": "#c85a7a",
+"short": "鬼子母神とともに、法華経を信じる人を守ると誓った十人の女神。",
+"keys": ["厄除け","健康"],
+"tags": ["法華経","日蓮宗","鬼子母神"],
+"facts": [["分類","仏（天部）"],["もとの姿","羅刹女（人を食う女の鬼）"],["誓い","法華経を信じる人を守る（陀羅尼品）"],["信仰","日蓮宗で鬼子母神とともにまつられる"],["姿","日本では十二単の美しい女性の姿で描かれることも"]],
+"gtitle": "ご利益",
+"hook": "もとは鬼女。今は<strong>法華経を守る十人の女神</strong>です。",
+"cards": [["守","守護","信仰を守る","#c85a7a"],["癒","病除け","病魔を払う","#3f9b8a"],["変","生まれ変わり","鬼から守り神へ","#8e3fa8"]],
+"gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+"lead": "もとは人を食べる女の鬼「羅刹女」でしたが、法華経の陀羅尼品で、鬼子母神とともにお釈迦さまの前に現れ、「法華経を信じ、守る人を、わたしたちが守ります」と誓ったといわれます。日蓮宗では鬼子母神とともに大切にまつられ、日本では美しい十二単の女性の姿で描かれることもあります。",
+"secs": [["十人の名前","藍婆、毘藍婆、曲歯、華歯、黒歯、多髪、無厭足、持瓔珞、皐諦、奪一切衆生精気の十人です。"]],
+"rel": [["ゆかりの存在",[["鬼子母神","ともに誓った","kishimojin"],["羅刹天","羅刹の王","rasetsuten"],["ラークシャサ","インドの羅刹","rakshasa"]]],["ゆかりのお経",[["法華経","陀羅尼品","hokekyo"]]]],
+"src": "仏典、各寺院の縁起。",
+"prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, ten graceful female guardian deities in Heian-period layered robes standing beside a mother goddess, protecting a sutra scroll, soft gold, original design not based on any manga, anime, film or game, no text. --ar 3:4"
+}

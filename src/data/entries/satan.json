@@ -1,0 +1,23 @@
+{
+"no": "D00010",
+"id": "satan",
+"name": "サタン",
+"yomi": "Satan ／ 悪魔の王",
+"kind": "悪魔",
+"ch": "敵",
+"col": "#a8261a",
+"short": "「敵対する者」。人を試し、神に逆らう悪の頂点とされる存在。",
+"keys": [],
+"tags": ["悪魔の王","憤怒","ヨブ記","七つの大罪","キリスト教"],
+"facts": [["分類","悪魔"],["名前の意味","敵対する者、告発する者（ヘブライ語）"],["登場","ヨブ記、マタイによる福音書、ヨハネの黙示録など"],["七つの大罪","憤怒"],["姿","黙示録では「巨大な赤い竜」「年を経た蛇」"]],
+"gtitle": "象徴するもの",
+"hook": "名前の意味は<strong>「敵対する者」</strong>。人間を試したり誘惑したりする、悪魔の代名詞です。",
+"cards": [["怒","憤怒","七つの大罪","#a8261a"],["試","試練","信仰を試す者","#5a4a9a"],["欺","誘惑と欺き","人を惑わす","#3a3a3a"]],
+"gnote": {"$ref":"DNOTE"},
+"lead": "ヘブライ語で「敵対する者」「告発する者」を意味する言葉で、旧約聖書ではもともと神の法廷で人を訴える役目の存在でした。新約聖書では神と人に敵対する悪の頭とされ、ルシファーと同じ存在と考えられることも多くあります。",
+"secs": [["ヨブ記のサタン","旧約聖書ヨブ記では、サタンは神の前で「ヨブが信仰深いのは恵まれているからだ」と訴え、神の許しを得てヨブに試練を与えます。ここでのサタンは、まだ神に仕える「告発者」の役割でした。"],["荒野の誘惑","新約聖書では、40日間断食したイエスの前にサタンが現れ、「石をパンに変えてみよ」などと3度誘惑しますが、イエスはすべて退けます。"],["七つの大罪と悪魔",{"$ref":"SINS"}]],
+"rel": [["七つの大罪の悪魔",{"$ref":"R7S"}],["天の戦いの相手",[["ミカエル","竜を地に投げ落とした","michael"]]]],
+"src": "ヨブ記、マタイによる福音書、ヨハネの黙示録。",
+"prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, Satan as a great red dragon coiled in a storm of fire and shadow, glowing eyes, wings spread, distant heavenly light piercing the clouds, crimson, black and ember palette, not gory, no text, no modern elements, no anime style. --ar 3:4",
+"energy": [["勇気"],["怒り","おごり"]]
+}

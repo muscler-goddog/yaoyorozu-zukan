@@ -1,0 +1,22 @@
+{
+"no": "M00230",
+"id": "minotaur",
+"name": "ミノタウロス",
+"yomi": "Minotaur",
+"kind": "神獣・霊獣",
+"ch": "牛",
+"col": "#7a3a1a",
+"short": "牛の頭と人の体をもち、迷宮ラビュリントスに閉じこめられた怪物。",
+"keys": ["厄除け"],
+"tags": ["神獣・霊獣","西洋"],
+"facts": [["分類","幻獣"],["姿","牛の頭、人間の体"],["すみか","クレタ島の迷宮ラビュリントス"],["退治した英雄","テセウス"],["攻略の鍵","アリアドネの糸"]],
+"gtitle": "ご利益",
+"hook": "<strong>迷宮の奥</strong>にひそむ、牛の頭をもつ怪物です。",
+"cards": [["知","知恵","糸で迷宮を抜ける","#7a3a1a"],["勇","勇気","怪物に立ち向かう","#d23a1c"],["導","導き","アリアドネの糸","#c99a00"]],
+"gnote": {"$ref":"BNOTE"},
+"lead": "クレタ島の王ミノスの妃から生まれた、牛の頭と人間の体をもつ怪物です。名工ダイダロスが作った、二度と出られない迷宮ラビュリントスに閉じこめられていました。アテネの王子テセウスが、王女アリアドネからもらった糸玉を入り口から伸ばしながら進み、ミノタウロスを倒して無事に脱出しました。",
+"secs": [["アリアドネの糸","難しい問題を解決する手がかりのことを、今でも「アリアドネの糸」と呼ぶことがあります。"]],
+"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["合体のなかま",[["グリフォン","鷲とライオン","griffin"],["ケンタウロス","人と馬","centaur"]]]],
+"src": "ギリシャ神話、中世の動物寓意譚、ヨーロッパの伝承。",
+"prompt": "Medieval bestiary illumination style with gold leaf, the Minotaur, a powerful bull-headed giant standing in the shadowy corridors of a stone labyrinth, a red thread trailing on the floor, original design not based on any film or game, no text. --ar 3:4"
+}

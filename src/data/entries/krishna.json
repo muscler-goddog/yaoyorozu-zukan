@@ -1,0 +1,23 @@
+{
+"no": "G20150",
+"id": "krishna",
+"name": "クリシュナ",
+"yomi": "Krishna",
+"kind": "神",
+"ch": "笛",
+"col": "#2a5aa8",
+"short": "青い肌で笛を吹く、ヴィシュヌの化身として最も愛される神。",
+"keys": ["縁結び","心の安らぎ"],
+"tags": ["ヴィシュヌの化身","バガヴァッド・ギーター","笛"],
+"facts": [["分類","神（ヒンドゥー教）"],["分類補足","ヴィシュヌの化身（アヴァターラ）の一つ"],["姿","青い肌、孔雀の羽の冠、横笛"],["教え","『バガヴァッド・ギーター』"],["恋人","ラーダー"]],
+"gtitle": "ご利益",
+"hook": "笛の音でみんなを魅了する、<strong>青い肌の神さま</strong>です。",
+"cards": [["愛","愛","ラーダーとの恋","#2a5aa8"],["楽","音楽","魔法の笛","#e0a020"],["導","導き","バガヴァッド・ギーター","#2f6fd6"]],
+"gnote": {"$ref":"HNOTE"},
+"lead": "ヴィシュヌ神の化身の一つで、インドで最も人気のある神の一人です。牛飼いの村で育ち、子ども時代はバターを盗み食いするいたずらっ子、青年時代は笛の音で牛飼いの娘たちを魅了したと語られます。叙事詩『マハーバーラタ』では、戦いに迷う王子アルジュナに教えを説き、その言葉は『バガヴァッド・ギーター』として伝えられています。",
+"secs": [["ジャンマーシュタミー","クリシュナの誕生日を祝うお祭りでは、高くつるしたバターのつぼを人間ピラミッドで割る行事が行われます。"]],
+"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["ゆかりの神",[["ヴィシュヌ","化身のもと","vishnu"],["ラーマ","同じくヴィシュヌの化身","rama"],["ラクシュミー","ヴィシュヌの妻","lakshmi"]]]],
+"src": "ヴェーダ、『マハーバーラタ』『ラーマーヤナ』、プラーナ文献。",
+"prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Krishna, a joyful blue-skinned young god with a peacock feather crown playing a bamboo flute under a kadamba tree, cows and lotus pond, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+"energy": [["遊び心"],[]]
+}
