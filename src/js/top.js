@@ -29,7 +29,7 @@ const TABS=[
 const ENI={"開運":["開","#e0a020"],"願いごと":["願","#c98a1a"],"守り本尊":["尊","#a8762a"],"厄除け":["守","#5a5a6a"],"勝運":["勝","#d23a1c"],"商売繁盛":["商","#c99a00"],"学業":["学","#2f6fd6"],"縁結び":["縁","#d6489a"],"健康":["健","#3f9b3a"],"心の安らぎ":["安","#3f9b8a"],"未来":["未","#8e3fa8"]};
 const GOOD=["開運","願いごと","守り本尊","厄除け","勝運","商売繁盛","学業","縁結び","健康","心の安らぎ","未来"];
 let tab="すべて",sub="",good="",q="",gs=[];
-let ga=[];const gmatch=e=>(!gs.length||gs.some(g=>e.en.includes(g)||e.sh.includes(g)))&&(!ga.length||ga.some(a=>e.at.includes(a)));const setA=a=>{ga=a;good=[...ga,...gs].join("・")};const setG=a=>{gs=a;good=[...ga,...gs].join("・")};
+let ga=[];const gmatch=e=>(!gs.length||gs.every(g=>e.en.includes(g)||e.sh.includes(g)))&&(!ga.length||ga.some(a=>e.at.includes(a)));const setA=a=>{ga=a;good=[...ga,...gs].join("・")};const setG=a=>{gs=a;good=[...ga,...gs].join("・")};
 let grp="すべて";
 try{const v=JSON.parse(localStorage.getItem("kz-tab")||"null");if(v&&TABS.some(t=>t[0]===v.t)){tab=v.t;sub=v.s||"";grp=v.g&&GROUPS.some(g=>g[0]===v.g)?v.g:"すべて"}}catch(_){}
 const save=()=>{try{localStorage.setItem("kz-tab",JSON.stringify({t:tab,s:sub,g:grp}))}catch(_){}};
@@ -111,16 +111,33 @@ const THEME_ICON={
  "決断力":'<path d="M12 2.5 14 5v11h-4V5Z"/><path d="M7 16h10M12 16v5M10.5 21h3"/>',
  "生命力":'<circle cx="12" cy="12" r="4"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/>',
  "直感":'<path d="M15 3.5a8.5 8.5 0 1 0 5.5 14A7 7 0 0 1 15 3.5Z"/><path d="M18 6.5l.6 1.4 1.4.6-1.4.6-.6 1.4-.6-1.4-1.4-.6 1.4-.6Z" fill="currentColor"/>',
+ "恐れ":'<circle cx="12" cy="12" r="8.5"/><path d="M9 10h.01M15 10h.01" stroke-width="2.6"/><path d="M8.5 16c1-1 2-1 2.5 0s1.5 1 2.5 0 2-1 2.5 0"/>',
+ "不安":'<path d="M7 14a4 4 0 1 1 .8-7.9A5.5 5.5 0 0 1 18.5 7 3.5 3.5 0 0 1 18 14Z"/><path d="M8 17l-1 3M12 17l-1 3M16 17l-1 3"/>',
+ "執着":'<rect x="2.5" y="9" width="10" height="6" rx="3"/><rect x="11.5" y="9" width="10" height="6" rx="3"/>',
+ "孤独":'<circle cx="12" cy="7" r="3"/><path d="M6.5 21c0-4 2.5-7 5.5-7s5.5 3 5.5 7"/><path d="M2 21h20"/>',
+ "自己否定":'<circle cx="12" cy="8" r="3"/><path d="M6.5 20c0-3.5 2.5-6 5.5-6s5.5 2.5 5.5 6"/><path d="M4 4l16 16"/>',
+ "自己受容":'<path d="M12 20C5 15 3 11.5 4.5 8.5 6 5.5 10 5.5 12 9c2-3.5 6-3.5 7.5-.5C21 11.5 19 15 12 20Z"/><circle cx="12" cy="12" r="10"/>',
+ "怒り":'<path d="M9 3v4c0 1-1 2-2 2H3M15 3v4c0 1 1 2 2 2h4M9 21v-4c0-1-1-2-2-2H3M15 21v-4c0-1 1-2 2-2h4"/>',
+ "嫉妬":'<path d="M2.5 13S6 8 12 8s9.5 5 9.5 5-3.5 5-9.5 5-9.5-5-9.5-5Z"/><circle cx="12" cy="13" r="2.6"/><path d="M5 7l3 2M19 7l-3 2"/>',
+ "欲望":'<path d="M9 4h6l-1.5 3c4 1.5 6 5 6 8.5 0 3-2 4.5-7.5 4.5S4.5 18.5 4.5 15.5c0-3.5 2-7 6-8.5Z"/><path d="M10 13.5c0-1 1-1.5 2-1.5s2 .5 2 1.5-4 1-4 2.5 1 1.5 2 1.5 2-.5 2-1.5M12 10.5v1.5M12 17v1"/>',
+ "依存":'<path d="M8 3v5M12 3v5M6 8h8v3a4 4 0 0 1-8 0Z"/><path d="M10 15v3c0 2 1.5 3 3.5 3H20"/>',
+ "傲慢":'<path d="M3 9l4 3 5-7 5 7 4-3-2 10H5Z"/><path d="M5 19h14"/>',
+ "怠惰":'<path d="M4 6h6l-6 7h6M13 11h4l-4 5h4M18 4h3l-3 3.5h3"/>',
+ "人間関係":'<circle cx="8" cy="8" r="2.8"/><circle cx="16" cy="8" r="2.8"/><path d="M3 20c0-4 2.2-7 5-7 1.6 0 3 1 4 2.5 1-1.5 2.4-2.5 4-2.5 2.8 0 5 3 5 7"/>',
+ "過去":'<path d="M6 3h12M6 21h12M7 3c0 5 5 6 5 9s-5 4-5 9M17 3c0 5-5 6-5 9s5 4 5 9"/><path d="M9 19h6"/>',
+ "試練":'<path d="M3 20h4v-4h4v-4h4V8h4V4"/><path d="M19 4v-.5M19 4l2-1"/>',
+ "迷い":'<path d="M12 22V3"/><path d="M12 5h7l2 2-2 2h-7M12 11H5l-2 2 2 2h7"/>',
+ "悲しみ":'<path d="M4 9c2 2 6 2 8 0M12 9c2 2 6 2 8 0"/><path d="M8 13c-1.5 2.5-2.5 4-2.5 5.2a2.5 2.5 0 0 0 5 0c0-1.2-1-2.7-2.5-5.2Z"/>',
  "幸運":'<path d="M12 12C9 12 6 10 7 7s5-2 5 5Zm0 0c0-3 2-6 5-5s2 5-5 5Zm0 0c3 0 6 2 5 5s-5 2-5-5Zm0 0c0 3-2 6-5 5s-2-5 5-5Z"/><path d="M12 12c1 3 2 6 5 9"/>'
 };
-const THEME_COL=Object.fromEntries(NE.map(([n,,c])=>[n,c]));
+const THEME_COL=Object.fromEntries([...NE,...NT].map(([n,,c])=>[n,c]));
 const themeSvg=(n,cls="")=>`<svg${cls?` class="${cls}"`:""} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="--tc:${THEME_COL[n]}" aria-hidden="true">${THEME_ICON[n]}</svg>`;
 const themeIcons=e=>{const t=(e.en||[]).filter(n=>THEME_ICON[n]).slice(0,4);return t.length?`<span class="thm" aria-label="テーマ：${t.join("・")}">${t.map(n=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="--tc:${THEME_COL[n]}"><title>${n}</title>${THEME_ICON[n]}</svg>`).join("")}</span>`:`<span class="thm" aria-hidden="true"></span>`};
 const card=e=>{
  const seal=Object.hasOwn(sevenBuddhaSeals,e.id)?sevenBuddhaSeals[e.id]:null;
  const stamp=seal?`<svg viewBox="22 16 176 176" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g stroke-width="1.65">${seal.art}</g></svg>`:e.id==="satan"?`<span class="stamp-satan-glyph">${e.ch}</span>`:e.ch;
  const yomi=String(e.yomi||"").split("／")[0].trim();
- return `<a class="card vc em${seal?" seven-buddha-card":""}" data-kind="${esc(kd(e))}" href="#${e.id}" title="${esc(e.name)}${yomi?`（${esc(yomi)}）`:""}${(e.en||[]).length?`\nテーマ：${esc(e.en.join("・"))}`:""}" style="--c:${seal?seal.wash.slice(0,7):e.col};--k:${(TICON[kd(e)]||["","#c9a24a"])[1]};--frame-color:${cardDesign.theme(kd(e))[0]}${seal?`;--seal-ink:${seal.ink};--seal-wash:${seal.wash}`:""}">${cardDesign.frame(kd(e))}<span class="thumb emb" aria-hidden="true">${cardRing(e)}<span class="stamp" style="--c:${seal?seal.wash.slice(0,7):e.col}">${stamp}</span>${yomi?`<span class="emb-yomi${[...yomi].length>11?" long":""}">${esc(yomi)}</span>`:""}</span><small class="no">${e.no}</small><b>${fitName(e.name)}</b>${themeIcons(e)}</a>`;
+ return `<a class="card vc em${seal?" seven-buddha-card":""}" data-kind="${esc(kd(e))}" href="#${e.id}" title="${esc(e.name)}${yomi?`（${esc(yomi)}）`:""}${(e.en||[]).length?`\nテーマ：${esc(e.en.join("・"))}`:""}" style="--c:${seal?seal.wash.slice(0,7):e.col};--k:${(TICON[kd(e)]||["","#c9a24a"])[1]};--frame-color:${cardDesign.theme(kd(e))[0]}${seal?`;--seal-ink:${seal.ink};--seal-wash:${seal.wash}`:""}">${cardDesign.frame(kd(e))}<span class="thumb emb" aria-hidden="true">${cardRing(e)}<span class="stamp" style="--c:${seal?seal.wash.slice(0,7):e.col}">${stamp}</span>${yomi?`<span class="emb-yomi${[...yomi].length>11?" long":""}">${esc(yomi)}</span>`:""}</span><small class="no">${e.no}</small>${entSym(e)}<b>${fitName(e.name)}</b></a>`;
 };
 /* スマートフォン版の一覧行：シンボル・読み・名前・分類／中分類・矢印（画像は読み込まない） */
 const rowCls=new Map();
