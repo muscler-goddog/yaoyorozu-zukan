@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "12世紀の年代記に記された西スラヴの神で、名前は「黒い神」を意味し、不幸や災いをもたらすと考えられていたと書かれています。「白い神（ベロボーグ）」と対になるとする説もありますが、資料は多くありません。",
 "secs": [["スラヴの神々","スラヴの神々は、記録が少なく、年代記やのちの民間伝承から知られています。"]],
-"rel": [["ゆかりの存在",[["ペルーン","スラヴの神","perun"]]]],
+"rel": [["ゆかりの存在",[["ペルーン","スラヴの神","perun"],["ベロボーグ","スラヴ神話の神","belobog"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, チェルノボグ, Slavic deity, 黒, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生"],["恐れ"]],

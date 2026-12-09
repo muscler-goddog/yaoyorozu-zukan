@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ヴァン神族の神で、海と風、航海、漁、そして富をつかさどります。フレイとフレイヤの父で、アース神族との戦いのあと、和平のしるしとしてアースガルズに移り住みました。",
 "secs": [["足で選ばれた結婚","巨人の娘スカジが夫を選ぶとき、足だけを見て選ぶことになり、一番美しい足の持ち主を選んだらニョルズでした。しかし海の好きなニョルズと山の好きなスカジは、うまくいかなかったといわれます。"]],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["家族",[["フレイ","息子","freyr"],["フレイヤ","娘","freyja"],["スカジ","妻","skadi"]]]],
+"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["家族",[["フレイ","息子","freyr"],["フレイヤ","娘","freyja"],["スカジ","妻","skadi"],["ネルトゥス","ゲルマンの神","nerthus"]]]],
 "src": "『詩のエッダ』、スノッリ『散文のエッダ』（13世紀）。",
 "prompt": "Epic Nordic illustration inspired by Viking-age carvings and Romantic painting, Njord, a calm bearded sea god standing on a wooden pier at a Nordic harbor, gulls and gentle waves, ships with sails, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "港、船"

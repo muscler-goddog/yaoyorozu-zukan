@@ -1,0 +1,52 @@
+"""照合結果の「すぐ足せる候補」（2026-12-09 ユーザー承認）の登録。
+使い方: python3 -I scripts/add_candidates4/write.py <リポジトリのルート>（再実行すると重複チェックで止まる）"""
+import json,re,sys,os,glob
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+from lib import L,SC,NO,R,dumps
+import c_all
+from lib import MISS
+assert not MISS,MISS
+def rd(p): return open(f'{R}/{p}',encoding='utf-8').read()
+def wr(p,s): open(f'{R}/{p}','w',encoding='utf-8',newline='\n').write(s)
+EE=[json.load(open(f,encoding='utf-8')) for f in glob.glob(f'{R}/src/data/entries/*.json')]
+ids={e['id'] for e in EE};names={re.sub(r'（.*?）','',e['name']) for e in EE}|{e['name'] for e in EE};nos={e['no'] for e in EE}
+seen=set()
+for o in L:
+    assert o['id'] not in ids and o['id'] not in seen,o['id']; seen.add(o['id'])
+    assert o['name'] not in names and re.sub(r'（.*?）','',o['name']) not in names,o['name']; assert o['no'] not in nos,o['no']
+assert len(set(NO.values()))==len(NO)
+allids=ids|seen; bad=[]
+for o in L:
+    for g in o['rel']:
+        if isinstance(g[1],list):
+            for it in g[1]:
+                if it[2] not in allids: bad.append((o['id'],it))
+assert not bad,bad
+for o in L: wr(f"src/data/entries/{o['id']}.json",dumps(o))
+s=rd('src/js/scenes.js'); i=s.index('\nconst SC={'); j=s.index('\n};',i)
+for id in SC: assert re.search(r'[{,\n]'+id+r':\(\)=>',s) is None,id
+s=s[:j]+',\n'+',\n'.join(f'{id}:()=>{v}' for id,v in SC.items())+s[j:]; wr('src/js/scenes.js',s)
+# 逆向きのリンク：新しい項目が指している既存の項目の関連欄に、新しい項目を足す
+REV={"父":"子","母":"子","親":"子","子":"親","娘":"親","子とされる":"親とされる","妻":"夫","夫":"妻","兄弟":"兄弟","姉妹":"姉妹","きょうだい":"きょうだい","相棒の狼":"相棒の狼","相棒の山羊":"相棒の山羊"}
+def kindnote(o):
+    f=dict(o['facts']).get('分類','')
+    return re.sub(r'（.*?）','',f) or o['kind']
+ch={}
+def load(id):
+    if id not in ch: ch[id]=json.loads(rd(f'src/data/entries/{id}.json'))
+    return ch[id]
+newids={o['id'] for o in L}; added=0
+for o in L:
+    for g in o['rel']:
+        if not isinstance(g[1],list): continue
+        for nm,note,to in g[1]:
+            if to in newids: continue
+            t=load(to); gs=[x for x in t['rel'] if isinstance(x[1],list)]
+            if any(len(it)>2 and it[2]==o['id'] for x in gs for it in x[1]): continue
+            rn=REV.get(note) or ("本地仏とされる王" if note=="本地仏" else kindnote(o))
+            item=[re.sub(r'（.*?）','',o['name']) if o['kind']!='数字' else o['name'],rn,o['id']]
+            if gs: gs[-1][1].append(item)
+            else: t['rel'].append(["ゆかりの存在",[item]])
+            added+=1
+for id,o in ch.items(): wr(f'src/data/entries/{id}.json',dumps(o))
+print('added',len(L),'backlinks',added,'touched',len(ch))

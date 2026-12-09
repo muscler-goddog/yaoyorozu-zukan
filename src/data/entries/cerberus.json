@@ -16,7 +16,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "ギリシャ神話で冥界の入り口を守る、三つの頭をもつ巨大な犬です。死者の魂は入れても、出ていこうとする者は決して通しませんでした。英雄ヘラクレスは、十二の功業の最後としてケルベロスを地上へ連れ出しました。",
 "secs": [["音楽に弱い","竪琴の名手オルフェウスが妻を取り戻しに冥界へ行ったとき、その美しい音楽でケルベロスを眠らせて門を通ったといわれます。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["ハデス","主人","hades"],["ヘラクレス","地上へ連れ出した","heracles"],["狛犬","日本の門番","komainu"],["3","三つの頭","n3"],["テュポン","親","typhon"],["エキドナ","親","echidna"]]]],
+"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["ハデス","主人","hades"],["ヘラクレス","地上へ連れ出した","heracles"],["狛犬","日本の門番","komainu"],["3","三つの頭","n3"],["テュポン","親","typhon"],["エキドナ","親","echidna"],["オルトロス","兄弟","orthrus"],["エウリノーム","悪魔","eurynomus"]]]],
 "src": "中世の動物寓意譚、ギリシャ神話、北欧の伝承。",
 "prompt": "Medieval bestiary illumination style with gold leaf, Cerberus, a massive three-headed black hound with glowing eyes guarding the gate of the underworld by a misty dark river, original design not based on any film or game, no text. --ar 3:4"
 }

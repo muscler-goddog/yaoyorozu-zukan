@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "北欧神話の宇宙の中心に立つ巨大な木で、神々の世界、人間の世界、巨人の世界など九つの世界をつなぎ支えています。運命の女神ノルンたちが毎日泉の水と泥をかけて世話をしています。名前は「オーディンの馬」を意味し、オーディンがこの木に九日九夜つり下がってルーン文字を得た話にちなむとされます。",
 "secs": [],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["オーディン","木につり下がった神","odin"],["ノルン","世話をする運命の女神","norns"],["ニーズヘッグ","根をかじる竜","nidhogg"],["ラタトスク","幹を走るリス","ratatoskr"],["ミーミル","根元の泉の主","mimir"]]]],
+"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["オーディン","木につり下がった神","odin"],["ノルン","世話をする運命の女神","norns"],["ニーズヘッグ","根をかじる竜","nidhogg"],["ラタトスク","幹を走るリス","ratatoskr"],["ミーミル","根元の泉の主","mimir"],["フレースヴェルグ","北欧神話の存在","hraesvelgr"]]]],
 "src": "スノッリ『散文のエッダ』「ギュルヴィたぶらかし」、『詩のエッダ』「巫女の予言」「グリームニルの歌」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Epic Nordic mythological scene, Yggdrasil, a colossal cosmic ash tree whose branches hold glowing worlds and roots reach wells beneath, an eagle at the top, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","変化・再生"],[]],

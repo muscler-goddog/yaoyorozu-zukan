@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "人が幸運におごり、神をも恐れぬふるまいをすると、その報いとして罰を与える女神です。美しい青年ナルキッソスが水に映る自分に恋をして動けなくなったのも、ネメシスの罰だったといわれます。",
 "secs": [["ナルキッソス","ネメシスの罰で水に映る自分に恋をしたナルキッソスは、その場で花になったといわれ、スイセンの英語名ナルシサスや「ナルシスト」の語源になりました。"],["宿敵","英語の「ネメシス」は、宿敵や、逃れられない天罰という意味で使われます。"]],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["家族",[["ニュクス","母","nyx"]]]],
+"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["家族",[["ニュクス","母","nyx"],["アラストール","悪魔","alastor"]]]],
 "src": "ヘシオドス『神統記』、ホメロス、ギリシャ神話の伝承。",
 "prompt": "Classical Greek red-figure and Neoclassical painting style, Nemesis, a stern winged goddess holding scales and a sword, a youth gazing at his reflection in a pool, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [[],["おごり"]]

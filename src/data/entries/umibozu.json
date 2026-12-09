@@ -16,7 +16,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "夜の海や、荒れた海に突然現れる、黒くて巨大な坊主頭の妖怪です。船をつかんでひっくり返したり、しずめたりするといわれ、船乗りや漁師たちにおそれられてきました。決められた日に漁に出たときに現れるという話も多く、海の決まりを守る戒めにもなっていました。",
 "secs": [["問答をする海坊主","「おれがこわいか」と聞いてきたとき、「こわくない」と答えると消える、という話もあります。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["海のなかま",[["牛鬼","海辺の妖怪","ushioni"],["ダゴン","海の怪物とされた神","dagon"]]]],
+"rel": [["妖怪",{"$ref":"RYO"}],["海のなかま",[["牛鬼","海辺の妖怪","ushioni"],["ダゴン","海の怪物とされた神","dagon"],["栄螺鬼","妖怪","sazaeoni"],["猩々","妖怪","shojo"]]]],
 "src": "各地の民間伝承、妖怪画。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a colossal black bald sea monk yokai rising from dark stormy waves at night beside a small fishing boat with lanterns, only glowing eyes visible, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
 "energy": [["守護"],["恐れ"]]

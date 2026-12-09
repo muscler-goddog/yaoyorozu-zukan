@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ヘシオドスによれば、大地ガイアが交わりなしに生んだ「実りのない海」で、天空ウラノスや山々と並ぶ自然そのものの神です。のちにガイアとのあいだに海の老人ネーレウスなど、さまざまな海の神々をもうけました。",
 "secs": [],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["ガイア","母","gaia"],["ネーレウス","子","nereus"],["オケアノス","世界をとりまく大河の神","oceanus"]]]],
+"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["ガイア","母","gaia"],["ネーレウス","子","nereus"],["オケアノス","世界をとりまく大河の神","oceanus"],["タウマス","子","thaumas"],["ポルキュス","子","phorcys"],["ケト","子","ceto"]]]],
 "src": "ヘシオドス『神統記』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Pontos, a primordial sea god whose body merges with rolling waves, ancient and vast, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","変化・再生"],[]],

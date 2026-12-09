@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "『リグ・ヴェーダ』で多くの讃歌がささげられた暁の女神で、毎朝赤く輝く車に乗って現れ、闇をはらって人々や動物を目覚めさせるとされます。いつまでも若く美しい姿で、日々くり返される新しい始まりの象徴です。",
 "secs": [["夜明けの女神たち","ギリシャ神話のエオス、ローマ神話のアウロラも同じ言葉の流れをくむ暁の女神です。"]],
-"rel": [["ゆかりの神",[["スーリヤ","太陽神","surya"],["アグニ","火の神","agni"]]]],
+"rel": [["ゆかりの神",[["スーリヤ","太陽神","surya"],["アグニ","火の神","agni"],["アシュヴィン双神","神","ashvins"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological oil painting with gold accents, dignified and luminous, Ushas, a radiant Vedic dawn goddess in rose and gold riding a chariot across the morning sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","幸運"],["悲しみ"]],

@@ -16,7 +16,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "クレタ島の王ミノスの妃から生まれた、牛の頭と人間の体をもつ怪物です。名工ダイダロスが作った、二度と出られない迷宮ラビュリントスに閉じこめられていました。アテネの王子テセウスが、王女アリアドネからもらった糸玉を入り口から伸ばしながら進み、ミノタウロスを倒して無事に脱出しました。",
 "secs": [["アリアドネの糸","難しい問題を解決する手がかりのことを、今でも「アリアドネの糸」と呼ぶことがあります。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["合体のなかま",[["グリフォン","鷲とライオン","griffin"],["ケンタウロス","人と馬","centaur"]]]],
+"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["合体のなかま",[["グリフォン","鷲とライオン","griffin"],["ケンタウロス","人と馬","centaur"],["タロス","ギリシャ神話の青銅の巨人","talos"]]]],
 "src": "ギリシャ神話、中世の動物寓意譚、ヨーロッパの伝承。",
 "prompt": "Medieval bestiary illumination style with gold leaf, the Minotaur, a powerful bull-headed giant standing in the shadowy corridors of a stone labyrinth, a red thread trailing on the floor, original design not based on any film or game, no text. --ar 3:4"
 }

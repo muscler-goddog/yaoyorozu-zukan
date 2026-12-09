@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "スラヴ神話の家畜と富、冥界をつかさどる神で、蛇や竜の姿で雷神ペルーンと争う神話が伝わります。商人の誓いの神ともされました。",
 "secs": [["スラヴの神々","スラヴの神々は、記録が少なく、年代記やのちの民間伝承から知られています。"]],
-"rel": [["ゆかりの存在",[["ペルーン","宿敵","perun"],["モコシュ","スラヴの女神","mokosh"]]]],
+"rel": [["ゆかりの存在",[["ペルーン","宿敵","perun"],["モコシュ","スラヴの女神","mokosh"],["ベロボーグ","スラヴ神話の神","belobog"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ヴェレス, Slavic deity, 家畜, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","直感"],["欲"]],
