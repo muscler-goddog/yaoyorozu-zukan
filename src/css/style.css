@@ -1468,3 +1468,17 @@ nav .navr{display:flex;align-items:center;gap:14px}
  .smodal.inline .sbox header{display:none}
  #count{scroll-margin-top:84px}
 }
+
+/* ===== 2026-12-09 PC：検索窓はトップの1つだけ（詳細検索の中の入力欄は出さない）、カードをさらに細く ===== */
+.spgo{display:none}
+@media(min-width:768px){
+ .spgo{display:inline-flex;align-items:center;flex:none;height:56px;padding:0 26px;border:0;border-radius:28px;background:linear-gradient(180deg,#e8c878,#b8903a);color:#1a1208;font:700 15px "Noto Sans JP",sans-serif;letter-spacing:.12em;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+ .spgo:hover{filter:brightness(1.08)}
+ .smodal.inline .sqh,.smodal.inline #sq,.smodal.inline #sgo{display:none}
+ .smodal.inline .sqrow{justify-content:flex-end}
+ .card.vc.em.seven-buddha-card .thumb .stamp{display:none}
+ .cards{grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px}
+ .card.vc.em{height:128px;padding:12px 6px 22px;gap:0}
+ .card.vc.em .emb-yomi{line-height:1.2;margin-bottom:1px}
+ .card.vc.em b{margin:0!important;line-height:1.3}
+}
