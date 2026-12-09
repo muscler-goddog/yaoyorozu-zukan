@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "長州藩（山口県）の思想家・教育者で、萩の松下村塾で多くの若者を教えました。安政の大獄で処刑されましたが、その教えを受けた若者たちが明治維新に大きな役割を果たしました。萩と東京・世田谷の松陰神社にまつられ、学問の神とされています。",
 "secs": [["志","「志を立てて以て万事の源と為す」など、志の大切さを説いた言葉が多く残されています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["孔子","学問の祖","koshi"],["菅原道真","学問の神","tenjin"]]]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["孔子","学問の祖","koshi"],["菅原道真","学問の神","tenjin"],["坂本龍馬","人神","sakamotoryoma"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Yoshida Shoin as an earnest young teacher in simple kimono teaching students in a small wooden schoolhouse, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","勇気"],["迷い"]],

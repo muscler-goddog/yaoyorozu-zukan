@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "六道の人々を救う六観音は、真言宗では准胝観音、天台宗では不空羂索観音を加えて数えます。その両方をあわせて七つとしたのが七観音で、七観音をまつる寺や七観音めぐりも各地にあります。",
 "secs": [["菩薩","菩薩は悟りを求め、人々を救うことを誓った仏さまです。"]],
-"rel": [["ゆかりの存在",[["不空羂索観音","メンバー","fukukenjaku"],["准胝観音","メンバー","juntei"],["聖観音","メンバー","shokannon"]]]],
+"rel": [["ゆかりの存在",[["不空羂索観音","メンバー","fukukenjaku"],["准胝観音","メンバー","juntei"],["聖観音","メンバー","shokannon"],["六観音","菩薩","rokukannon"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, 七観音, Buddhist bodhisattva, 七つの観音, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","安らぎ"],[]],

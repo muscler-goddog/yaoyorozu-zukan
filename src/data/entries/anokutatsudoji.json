@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "不動明王に仕える八大童子の一人です。経典では、梵天のような姿で、真金色の体に金翅鳥（こんじちょう）をいただき、左手に蓮華、右手に独股杵（とっこしょ）を持って龍王に乗る姿で説かれます。智慧の門にあたるとされます。",
 "secs": [["八大童子","八大童子は、不動明王に仕える八人の童子です。経典では、八人が仏の四つの智慧（四智）と四つの波羅蜜（四波羅蜜）に当てはめられています。"],["名前の意味","「阿耨達」はサンスクリット語のアナヴァタプタで、経典でも「無熱（熱のない）」と訳されています。ヒマラヤの聖なる湖・阿耨達池に住む阿那婆達多龍王と同じ語源の名前ですが、八大童子の阿耨達童子とは別の存在です。"]],
-"rel": [["不動明王の八大童子",[["不動明王","仕える主","fudo"],["矜羯羅童子","八大童子","kongara"],["制吒迦童子","八大童子","seitaka"],["慧光童子","八大童子","ekodoji"],["慧喜童子","八大童子","ekidoji"],["指徳童子","八大童子","shitokudoji"],["烏倶婆誐童子","八大童子","ugubagadoji"],["清浄比丘","八大童子","shojobiku"]]],["名前のゆかり",[["阿那婆達多龍王","同じ語源の龍王","anabadatta"]]]],
+"rel": [["不動明王の八大童子",[["不動明王","仕える主","fudo"],["矜羯羅童子","八大童子","kongara"],["制吒迦童子","八大童子","seitaka"],["慧光童子","八大童子","ekodoji"],["慧喜童子","八大童子","ekidoji"],["指徳童子","八大童子","shitokudoji"],["烏倶婆誐童子","八大童子","ugubagadoji"],["清浄比丘","八大童子","shojobiku"]]],["名前のゆかり",[["阿那婆達多龍王","同じ語源の龍王","anabadatta"]]],["ゆかりの存在",[["八大童子","天部","hachidaidoji"]]]],
 "src": "『聖無動尊一字出生八大童子秘要法品』（大正蔵 T1204）、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Anokutatsu Doji, a boy attendant of Fudo Myoo in the form of a Brahma-like youth, pure gold skin, a golden garuda on his head, holding a lotus in the left hand and a single-pronged vajra in the right, riding a dragon king, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵"],[]],

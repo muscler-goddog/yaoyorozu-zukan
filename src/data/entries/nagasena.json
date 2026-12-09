@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "十六羅漢は、お釈迦さまから、未来の仏が現れるまでこの世にとどまって教えを守るよう託された十六人の聖者です。那伽犀那尊者はその第12尊者で、中国の十八羅漢では「挖耳羅漢」と呼ばれ、耳をかく姿で表される。『ミリンダ王の問い』のナーガセーナと重ねられることもある。一人ひとりの生涯についての伝承は多くありません。",
 "secs": [["十六羅漢図","寺院では十六羅漢をそれぞれ個性的な姿で描いた絵や像がまつられ、人間味あふれる表情が親しまれています。"]],
-"rel": [["ゆかりの仏",[["十六羅漢","グループ","juroku_rakan"],["羅漢とは","羅漢について","rakan"],["釈迦如来","師","shaka"]]]],
+"rel": [["ゆかりの仏",[["十六羅漢","グループ","juroku_rakan"],["羅漢（阿羅漢）","羅漢について","rakan"],["釈迦如来","師","shaka"]]]],
 "src": "『法住記』、十六羅漢図、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, an elderly Buddhist arhat sage, 挖耳羅漢 style iconography, serene and humorous expression, temple setting, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","安らぎ"],["迷い"]],

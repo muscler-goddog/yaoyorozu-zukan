@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "伊邪那岐命と伊邪那美命の神生みで、大事忍男神に続いて生まれた神々で、家づくりにかかわる神の始まりとされます。石土毘古神は石と土、石巣比売神は石や砂をつかさどり、家の土台の神と考えられています。",
 "secs": [["家宅六神","石土毘古神・石巣比売神・大戸日別神・天之吹男神・大屋毘古神・風木津別之忍男神の六柱は、家の土台から屋根、風よけまでを表す「家宅六神」と呼ばれます。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["大戸日別神","家宅の神","ootohiwake"],["天之吹男神","家宅の神","amenofukio"],["大屋毘古神","家宅の神","ooyabiko"]]]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["大戸日別神","家宅の神","ootohiwake"],["天之吹男神","家宅の神","amenofukio"],["大屋毘古神","家宅の神","ooyabiko"],["石鎚蔵王権現","神仏習合の神","ishizuchi"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, two earthy deities laying great foundation stones and sand for an ancient wooden house, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","豊かさ"],["恐れ"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "雷神インドラの妃で、シャチーとも呼ばれます。のちには七母神（サプタ・マートリカー）の一柱として、象に乗った姿でまつられました。仏教では帝釈天の妃・舎脂（しゃし）として知られます。",
 "secs": [["ヒンドゥー教","ヒンドゥー教の神々の物語は、聖典や地域によってさまざまに語られます。"]],
-"rel": [["ゆかりの存在",[["インドラ","夫","indra"],["帝釈天","仏教での夫","taishaku"]]]],
+"rel": [["ゆかりの存在",[["インドラ","夫","indra"],["帝釈天","仏教での夫","taishaku"],["七母天","天部","shichimoten"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, インドラーニー, Hindu deity in classical Indian painting style, 象, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","勇気"],["嫉妬"]],

@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "不動明王に仕える八大童子の一人です。経典では、慈しみの顔に笑みを浮かべ、紅蓮のような色の体で、左手に摩尼宝珠、右手に三股鉤（さんここう）を持つ姿で説かれます。福徳の門にあたり、福と智慧の二つのかざりを喜ぶ童子とされます。",
 "secs": [["八大童子","八大童子は、不動明王に仕える八人の童子です。経典では、八人が仏の四つの智慧（四智）と四つの波羅蜜（四波羅蜜）に当てはめられています。"]],
-"rel": [["不動明王の八大童子",[["不動明王","仕える主","fudo"],["矜羯羅童子","八大童子","kongara"],["制吒迦童子","八大童子","seitaka"],["慧光童子","八大童子","ekodoji"],["阿耨達童子","八大童子","anokutatsudoji"],["指徳童子","八大童子","shitokudoji"],["烏倶婆誐童子","八大童子","ugubagadoji"],["清浄比丘","八大童子","shojobiku"]]]],
+"rel": [["不動明王の八大童子",[["不動明王","仕える主","fudo"],["矜羯羅童子","八大童子","kongara"],["制吒迦童子","八大童子","seitaka"],["慧光童子","八大童子","ekodoji"],["阿耨達童子","八大童子","anokutatsudoji"],["指徳童子","八大童子","shitokudoji"],["烏倶婆誐童子","八大童子","ugubagadoji"],["清浄比丘","八大童子","shojobiku"]]],["ゆかりの存在",[["八大童子","天部","hachidaidoji"]]]],
 "src": "『聖無動尊一字出生八大童子秘要法品』（大正蔵 T1204）、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Eki Doji, a boy attendant of Fudo Myoo with a gentle smiling compassionate face, red lotus colored skin, holding a wish-fulfilling jewel in the left hand and a three-pronged hook in the right, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","幸運"],[]],

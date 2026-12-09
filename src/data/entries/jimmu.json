@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "古事記や日本書紀で初代の天皇とされる人物です。日向（今の宮崎）から東へ向かい、熊野の山中で道に迷ったときは、天から遣わされた三本足の八咫烏に導かれて大和へ入り、橿原の地で即位したと伝えられます。実在したかどうかは歴史学では確かめられていません。",
 "secs": [["建国記念の日","2月11日の建国記念の日は、日本書紀にある神武天皇即位の日を、明治時代に新暦に換算した日にちなんでいます。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["八咫烏","道案内","yatagarasu"],["山幸彦","祖父","hoori"],["金鵄","霊鳥","kinshi"],["宇摩志麻遅命","神","umashimaji"],["椎根津彦","神","shiinetsuhiko"]]]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["八咫烏","道案内","yatagarasu"],["山幸彦","祖父","hoori"],["金鵄","霊鳥","kinshi"],["宇摩志麻遅命","神","umashimaji"],["椎根津彦","神","shiinetsuhiko"],["天種子命","日本の神","amenotaneko"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Emperor Jimmu as a legendary ancient warrior king in Kofun-period armor with a bow, a three-legged golden crow guiding him through misty Kumano mountains, sacred and dignified, no text, no anime style. --ar 3:4",
 "sym": "弓、金の鵄（とび）"

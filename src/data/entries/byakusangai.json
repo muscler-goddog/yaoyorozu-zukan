@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "仏の頭のてっぺん（仏頂）にそなわる、ほかにすぐれた功徳を仏の姿であらわした「仏頂尊」の一つです。白い傘のように、すべてをおおって災いから守るはたらきがあるとされ、密教の修法の本尊としてまつられます。",
 "secs": [["傘蓋の意味","傘蓋は、インドで高貴な人にさしかけた日傘で、仏の功徳がすべてのものをおおい守ることを表します。"]],
-"rel": [["ゆかりの仏",[["一字金輪仏頂","仏頂尊の最高位","ichijikinrin"],["釈迦如来","仏頂のもと","shaka"],["大日如来","密教の中心の仏","dainichi"]]]],
+"rel": [["ゆかりの仏",[["一字金輪仏頂","仏頂尊の最高位","ichijikinrin"],["釈迦如来","仏頂のもと","shaka"],["大日如来","密教の中心の仏","dainichi"],["勝仏頂","如来","shobutcho"],["最勝仏頂","如来","saishobutcho"],["光聚仏頂","如来","kojubutcho"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Byakusangai Butcho, a serene Buddha deity holding a white parasol canopy that radiates protective light over the world, lotus throne, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","癒やし"],[]],

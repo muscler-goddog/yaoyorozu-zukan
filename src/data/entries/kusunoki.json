@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "鎌倉幕府の倒幕に活躍し、後醍醐天皇に仕えた武将で、湊川の戦いで亡くなりました。明治時代に神戸に湊川神社が建てられ、まつられています。少ない兵で大軍を防いだ千早城の戦いなど、知略にすぐれた武将として語られます。",
 "secs": [["楠公さん","湊川神社は地元で「楠公さん」と呼ばれ親しまれています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["楠木正行","子","kusunokimasatsura"],["新田義貞","人神","nittayoshisada"],["北畠親房・顕家","人神","kitabatake"],["菊池武時","人神","kikuchitaketoki"],["名和長年","人神","nawanagatoshi"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Kusunoki Masashige deified as a loyal samurai general in armor under a great camphor tree, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],["試練"]],

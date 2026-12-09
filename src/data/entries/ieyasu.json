@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "戦国時代を生きぬき、江戸幕府を開いた武将です。亡くなったあと、遺言により久能山に葬られ、翌年、朝廷から「東照大権現」の神号を贈られて日光東照宮にまつられました。全国に東照宮が建てられ、天下泰平と出世の神として信仰されています。",
 "secs": [["忍耐の人","「人の一生は重荷を負うて遠き道を行くがごとし」という遺訓が伝わり、忍耐の象徴としても語られます。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["豊臣秀吉","天下を争った","hideyoshi"],["織田信長","同盟した","nobunaga"]]]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["豊臣秀吉","天下を争った","hideyoshi"],["織田信長","同盟した","nobunaga"],["山王権現","神仏習合の神","sanno"],["細川藤孝・忠興","人神","hosokawa"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Tokugawa Ieyasu deified as a dignified shogun in court robes, golden shrine of Nikko behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],["試練"]],

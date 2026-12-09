@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "イザナギとイザナミの子で、山をつかさどる神です。娘のコノハナサクヤヒメが天孫ニニギと結婚したときに、娘が初めて子を生んだ喜びで酒を造ったという言い伝えから、酒造りの神としても信仰されています。",
 "secs": [["大三島の大山祇神社","愛媛県の大三島にある大山祇神社は、全国の山祇神社・三島神社の総本社で、武将たちが奉納した国宝の鎧や刀が数多く残されています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["家族",[["コノハナサクヤヒメ","娘","konohana"],["イザナギ","父","izanagi"]]]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["家族",[["コノハナサクヤヒメ","娘","konohana"],["イザナギ","父","izanagi"]]],["ゆかりの存在",[["湯殿山神","日本の神","yudonosan"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Oyamatsumi, a dignified elder mountain god with a long white beard in ancient robes, standing before layered green mountains and a waterfall, holding a sake cup, sacred and dignified, no text, no anime style. --ar 3:4",
 "sym": "山、酒"

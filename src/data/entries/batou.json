@@ -18,7 +18,7 @@
 "shingon": [["馬頭観音の真言","オン・アミリト・ドハンバ・ウン・ハッタ・ソワカ","悪いものを打ち払い、願いの成就を祈る真言です"]],
 "shnote": "",
 "secs": [["道ばたの馬頭観音","江戸時代には、馬が亡くなった場所や峠道に、馬の供養と旅の安全を願って馬頭観音の石碑がたくさん建てられました。今でも各地の道ばたで見かけます。現在では動物全般の守り神として、ペットの供養でも信仰されています。"],["六観音",{"$ref":"ROKU"}]],
-"rel": [["六観音",{"$ref":"R6"}],["怒りの顔の仲間",[["不動明王","明王の代表","fudo"]]],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}]],
+"rel": [["六観音",{"$ref":"R6"}],["怒りの顔の仲間",[["不動明王","明王の代表","fudo"]]],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["ゆかりの存在",[["六観音","菩薩","rokukannon"]]]],
 "src": "密教経典、各地の石造物の資料。",
 "prompt": "Classical Japanese esoteric Buddhist painting, bold lines and mineral pigments, fierce yet protective.\nBato Kannon (Hayagriva), wrathful bodhisattva with three faces and eight arms, a small green horse head rising from the top of the head, fiery red skin, flaming hair, holding an axe, a rope and a lotus, standing on a lotus amid flames.\nBackground: dark red flames and smoke.\nCrimson, black and gold palette, no text, no modern elements, no anime style.\n--ar 3:4"
 }
