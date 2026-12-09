@@ -1581,3 +1581,12 @@ nav .navr{display:flex;align-items:center;gap:14px}
  .card.vc.em .fit{text-align:left}
  [data-theme="light"] .card.vc.em{background:#fffdf8!important;border-color:rgba(0,0,0,.08)!important}
 }
+
+/* ===== 2026-12-09 PC：右上のシンボルは丸枠・文字なしの線画（テーマのシンボルと同じ描き方） ===== */
+.card.vc .esym{display:none}
+@media(min-width:768px){
+ .card.vc .esym{display:block;position:absolute;top:9px;right:9px;width:40px;height:40px;color:color-mix(in srgb,var(--ec) 55%,#fff)}
+ .card.vc .esym svg{width:100%;height:100%;display:block}
+ .card.vc .esym.seal{top:4px;right:4px;width:50px;height:50px}
+ [data-theme="light"] .card.vc .esym{color:color-mix(in srgb,var(--ec) 85%,#000)}
+}
