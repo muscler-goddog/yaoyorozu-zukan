@@ -1521,3 +1521,15 @@ nav .navr{display:flex;align-items:center;gap:14px}
  .card.vc.em{height:58px;padding:6px 6px 3px;justify-content:center}
  .card.vc.em .emb-yomi{display:none}
 }
+
+/* ===== 2026-12-09 PC：カードは色なしの無地にし、名前の下にテーマのシンボルを並べる ===== */
+.card.vc .thm{display:none}
+@media(min-width:768px){
+ .card.vc.em{height:78px;padding:8px 6px 9px;justify-content:center;gap:6px;border-top:1px solid rgba(255,255,255,.07)!important}
+ .card.vc.em:hover{border-top-color:rgba(255,255,255,.2)!important}
+ .card.vc .thm{display:flex;justify-content:center;flex-wrap:wrap;gap:4px;min-height:17px}
+ .card.vc .thm svg{width:17px;height:17px;color:color-mix(in srgb,var(--tc) 72%,#fff)}
+ [data-theme="light"] .card.vc.em{border-top-color:rgba(0,0,0,.09)!important}
+ [data-theme="light"] .card.vc.em:hover{border-top-color:rgba(0,0,0,.2)!important}
+ [data-theme="light"] .card.vc .thm svg{color:var(--tc)}
+}
