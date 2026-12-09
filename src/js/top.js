@@ -94,11 +94,32 @@ const cardRing=e=>{
  let o="";for(let i=0;i<n;i++){const a=a0+i*360/n;
   o+=`<g transform="rotate(${a}) translate(0 -81) rotate(-135) scale(.44) translate(-12 -12)"><path d="${g}"/></g><circle r="1.6" transform="rotate(${a+180/n}) translate(0 -88)" fill="currentColor" stroke="none"/>`}
  return `<svg class="emb-ring" viewBox="-100 -100 200 200" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle r="95" stroke-width=".9" opacity=".6"/><circle r="91" stroke-width=".5" opacity=".35"/><g stroke-width="1.6" opacity=".8">${o}</g><circle r="71" style="stroke:var(--c)" stroke-width="1.2" opacity=".75"/><circle r="75" style="stroke:var(--c)" stroke-width=".5" opacity=".5"/></svg>`};
+/* テーマのシンボル（24×24・線画）。色は vocab.js の NE の色を使う */
+const THEME_ICON={
+ "愛":'<path d="M12 20C5 15 3 11.5 4.5 8.5 6 5.5 10 5.5 12 9c2-3.5 6-3.5 7.5-.5C21 11.5 19 15 12 20Z"/>',
+ "慈悲":'<path d="M12 19C8 16 7 12 12 5c5 7 4 11 0 14Z"/><path d="M12 19C6 19 3 15 3 11c4 0 7 3 9 8Zm0 0c6 0 9-4 9-8-4 0-7 3-9 8Z"/>',
+ "癒やし":'<path d="M5 19C5 10 10 5 19 5c0 9-5 14-14 14Z"/><path d="M5 19 14 10"/>',
+ "勇気":'<path d="M12 21c-4 0-6-3-6-6 0-4 4-6 4-11 3 2 5 5 5 8 1-1 1.5-2 1.5-3 1.5 1.5 1.5 3.5 1.5 6 0 3-2 6-6 6Z"/>',
+ "守護":'<path d="M12 3 19 6v5c0 5-3 8-7 10-4-2-7-5-7-10V6Z"/><path d="M12 8v8M9 11h6"/>',
+ "浄化":'<path d="M12 3C9 8 6 11 6 14.5a6 6 0 0 0 12 0C18 11 15 8 12 3Z"/><path d="M9.5 15a2.5 2.5 0 0 0 2.5 2.5"/>',
+ "豊かさ":'<path d="M12 21V8"/><path d="M12 8c-2-1-3-3-2-5 2 1 3 3 2 5Zm0 0c2-1 3-3 2-5-2 1-3 3-2 5Z"/><path d="M12 13c-3 0-4.5-2-4.5-4 2.5 0 4 1.5 4.5 4Zm0 0c3 0 4.5-2 4.5-4-2.5 0-4 1.5-4.5 4Zm0 4c-3 0-4.5-2-4.5-4 2.5 0 4 1.5 4.5 4Zm0 0c3 0 4.5-2 4.5-4-2.5 0-4 1.5-4.5 4Z"/>',
+ "調和":'<circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a4.25 4.25 0 0 1 0 8.5 4.25 4.25 0 0 0 0 8.5"/><circle cx="12" cy="7.75" r="1" fill="currentColor"/><circle cx="12" cy="16.25" r="1"/>',
+ "智慧":'<path d="M2.5 12S6 6 12 6s9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="3"/>',
+ "自由":'<path d="M2.5 8.5c3.5-.5 7 1.5 9.5 5.5 2.5-4 6-6 9.5-5.5-4 1.5-7 4.5-9.5 9.5C9.5 13 6.5 10 2.5 8.5Z"/><path d="M12 14v-3.5"/><circle cx="12" cy="9" r="1.2"/>',
+ "変容":'<path d="M12 7v12"/><path d="M12 11C9 5 4 5 4 8s3 4 8 3Zm0 0c3-6 8-6 8-3s-3 4-8 3Zm0 1c-4 0-7 2-6 5s4 1 6-5Zm0 0c4 0 7 2 6 5s-4 1-6-5Z"/>',
+ "成長":'<path d="M12 21v-9"/><path d="M12 12C12 8 9 6 5 6c0 4 3 6 7 6Zm0-2c0-4 3-6 7-6 0 4-3 6-7 6Z"/><path d="M8 21h8"/>',
+ "決断力":'<path d="M12 2.5 14 5v11h-4V5Z"/><path d="M7 16h10M12 16v5M10.5 21h3"/>',
+ "生命力":'<circle cx="12" cy="12" r="4"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/>',
+ "直感":'<path d="M15 3.5a8.5 8.5 0 1 0 5.5 14A7 7 0 0 1 15 3.5Z"/><path d="M18 6.5l.6 1.4 1.4.6-1.4.6-.6 1.4-.6-1.4-1.4-.6 1.4-.6Z" fill="currentColor"/>',
+ "幸運":'<path d="M12 12C9 12 6 10 7 7s5-2 5 5Zm0 0c0-3 2-6 5-5s2 5-5 5Zm0 0c3 0 6 2 5 5s-5 2-5-5Zm0 0c0 3-2 6-5 5s-2-5 5-5Z"/><path d="M12 12c1 3 2 6 5 9"/>'
+};
+const THEME_COL=Object.fromEntries(NE.map(([n,,c])=>[n,c]));
+const themeIcons=e=>{const t=(e.en||[]).filter(n=>THEME_ICON[n]);return t.length?`<span class="thm" aria-label="テーマ：${t.join("・")}">${t.map(n=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="--tc:${THEME_COL[n]}"><title>${n}</title>${THEME_ICON[n]}</svg>`).join("")}</span>`:`<span class="thm" aria-hidden="true"></span>`};
 const card=e=>{
  const seal=Object.hasOwn(sevenBuddhaSeals,e.id)?sevenBuddhaSeals[e.id]:null;
  const stamp=seal?`<svg viewBox="22 16 176 176" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g stroke-width="1.65">${seal.art}</g></svg>`:e.id==="satan"?`<span class="stamp-satan-glyph">${e.ch}</span>`:e.ch;
  const yomi=String(e.yomi||"").split("／")[0].trim();
- return `<a class="card vc em${seal?" seven-buddha-card":""}" data-kind="${esc(kd(e))}" href="#${e.id}" style="--c:${seal?seal.wash.slice(0,7):e.col};--k:${(TICON[kd(e)]||["","#c9a24a"])[1]};--frame-color:${cardDesign.theme(kd(e))[0]}${seal?`;--seal-ink:${seal.ink};--seal-wash:${seal.wash}`:""}">${cardDesign.frame(kd(e))}<span class="thumb emb" aria-hidden="true">${cardRing(e)}<span class="stamp" style="--c:${seal?seal.wash.slice(0,7):e.col}">${stamp}</span>${yomi?`<span class="emb-yomi${[...yomi].length>11?" long":""}">${esc(yomi)}</span>`:""}</span><small class="no">${e.no}</small><b>${fitName(e.name)}</b></a>`;
+ return `<a class="card vc em${seal?" seven-buddha-card":""}" data-kind="${esc(kd(e))}" href="#${e.id}" style="--c:${seal?seal.wash.slice(0,7):e.col};--k:${(TICON[kd(e)]||["","#c9a24a"])[1]};--frame-color:${cardDesign.theme(kd(e))[0]}${seal?`;--seal-ink:${seal.ink};--seal-wash:${seal.wash}`:""}">${cardDesign.frame(kd(e))}<span class="thumb emb" aria-hidden="true">${cardRing(e)}<span class="stamp" style="--c:${seal?seal.wash.slice(0,7):e.col}">${stamp}</span>${yomi?`<span class="emb-yomi${[...yomi].length>11?" long":""}">${esc(yomi)}</span>`:""}</span><small class="no">${e.no}</small><b>${fitName(e.name)}</b>${themeIcons(e)}</a>`;
 };
 /* スマートフォン版の一覧行：シンボル・読み・名前・分類／中分類・矢印（画像は読み込まない） */
 const rowCls=new Map();
