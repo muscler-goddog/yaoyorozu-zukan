@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "ギリシャ神話の木の精霊で、ニンフの一種です。とくにオークの木に宿るとされ、木と命がつながっていて、その木が切られたり枯れたりすると、ドリュアスも死んでしまうといわれます。そのため、木を切る前にはお祈りをささげたと伝えられます。",
 "secs": [["ハマドリュアス","とくに一本の木と生死をともにする精霊は「ハマドリュアス」と呼ばれます。"],["木の精","日本の木霊（こだま）と同じように、木に宿るたましいの考え方です。"]],
-"rel": [["精霊",{"$ref":"RSEIREI"}],["木のなかま",[["木霊","日本の木の精","kodama"],["久久能智神","木の神","kukunochi"],["ニンフ","なかま","nymph"]]]],
+"rel": [["精霊",{"$ref":"RSEIREI"}],["木のなかま",[["木霊","日本の木の精","kodama"],["久久能智神","木の神","kukunochi"],["ニンフ","なかま","nymph"]]],["ゆかりの存在",[["レーシー","精霊","leshy"],["フルドラ","精霊","huldra"]]]],
 "src": "パラケルスス『妖精の書』（16世紀）、ギリシャ神話、ヨーロッパの民間伝承。",
 "prompt": "Victorian storybook illustration style, luminous, Dryad, a gentle wood nymph emerging from the trunk of an ancient oak, leaves woven into her hair, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["安らぎ"],[]],

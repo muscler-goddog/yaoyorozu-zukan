@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "ラテン語で金星（明けの明星）を指す「ルーキフェル」が、のちに堕ちた天使の名前になりました。キリスト教の伝統では、もとは天使の長でしたが、神と対立して天を追われ、神の敵対者になったとされます。",
 "secs": [["明けの明星が名前になるまで","旧約聖書イザヤ書14章の「明けの明星、曙の子よ、どうして天から落ちたのか」という句は、もともとバビロンの王をあざける詩でした。教父たちはこれを堕天使の物語と重ね、ラテン語で金星を意味する「ルーキフェル」を、輝きを失った天使の名前として使うようになりました。"],["堕天の理由","堕ちた理由には諸説あります。旧約偽典『アダムとエバの生涯』では、神の似姿として造られたアダムを拝むよう命じられた悪魔がそれを拒み、天から追放されたと語られます。コーランにも、イブリースがアダムへの拝礼を拒んで堕ちたという似た話があります。"],["七つの大罪と悪魔",{"$ref":"SINS"}]],
-"rel": [["七つの大罪の悪魔",{"$ref":"R7S"}],["天の戦いの相手",[["ミカエル","天から追い落とした","michael"]]],["明けの明星つながり",[["虚空蔵菩薩","明けの明星はその化身","kokuzo"]]]],
+"rel": [["七つの大罪の悪魔",{"$ref":"R7S"}],["天の戦いの相手",[["ミカエル","天から追い落とした","michael"]]],["明けの明星つながり",[["虚空蔵菩薩","明けの明星はその化身","kokuzo"]]],["ゆかりの存在",[["アブディエル","天使","abdiel"],["イブリース","悪魔","iblis"]]]],
 "src": "イザヤ書、ヨハネの黙示録、『アダムとエバの生涯』、コーラン。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, Lucifer as a beautiful fallen angel plunging from a glowing heaven, great wings beginning to darken at the edges, the morning star blazing above him, melancholy proud expression, deep violet, gold and midnight palette, not gory, no text, no modern elements, no anime style. --ar 3:4",
 "energy": [["知恵","変化・再生"],["おごり","孤独"]],

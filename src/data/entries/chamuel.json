@@ -17,7 +17,7 @@
 "gnote": "ご加護のテーマや色は、主に近代以降のスピリチュアルな解説によるものです。",
 "lead": "名前は「神を探す者」という意味とされる天使で、カマエルとも呼ばれます。偽ディオニシウスに帰される七大天使のリストに名前があり、近代のスピリチュアルの世界では、愛と人間関係を見守る天使として人気があります。",
 "secs": [["名前の謎","チャミュエルとカマエルを同じ天使とするか、別の天使とするかは、資料によって違います。カマエルは中世の魔術書では火星の天使とされることもあります。"],["七大天使",{"$ref":"SEVEN"}]],
-"rel": [["大天使",{"$ref":"RANG"}]],
+"rel": [["大天使",{"$ref":"RANG"}],["ゆかりの存在",[["ケムエル","天使","kemuel"]]]],
 "src": "ユダヤ教・キリスト教の天使論。",
 "prompt": "Renaissance oil painting with luminous light, Archangel Chamuel embracing a soft glowing heart of pink light, rose-pink and white robes, tender compassionate expression, wings with rosy feathers, petals drifting, pink, rose and pearl palette, no text, no modern elements, no anime style. --ar 3:4",
 "sym": "ハート、ピンクの光"

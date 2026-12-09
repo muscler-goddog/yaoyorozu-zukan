@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "アイヌの伝承に登場する小さな人々で、フキの葉の下に住むとされます。姿を見せずに夜のうちに物を交換していましたが、ある若者が姿を見ようと手をつかんだことから、怒って去ってしまったといわれます。",
 "secs": [["カムイ","アイヌの人々は、自然の力や動植物、道具など、人間の役に立つ力や人間にはできない力をもつものを「カムイ」として敬ってきました。伝承は口承文芸（ユカラ、カムイユカラなど）で受け継がれています。"]],
-"rel": [["ゆかりの存在",[["座敷童子","小さな人の伝承","zashiki"]]]],
+"rel": [["ゆかりの存在",[["座敷童子","小さな人の伝承","zashiki"],["アルーシェ","マヤの伝承","alux"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, コロポックル, Ainu kamuy spirit, respectful depiction with Ainu patterns, フキの葉, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心","安らぎ"],["孤独"]],

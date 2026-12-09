@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "日本各地の川や沼にすむとされる妖怪で、頭の上に水の入った皿があり、背中に甲羅をもつ姿で知られます。人を川に引き込むこわい面と、相撲が好きで、助けてもらった恩を返す義理がたい面の両方が語り継がれています。",
 "secs": [["お皿と相撲","河童は頭の皿の水がこぼれると力が出なくなるといわれます。そこで、河童に相撲を挑まれたらおじぎをすると、河童もおじぎを返して皿の水がこぼれ、負かすことができる、という言い伝えがあります。"],["河童の詫び証文","いたずらをして捕まった河童が、二度と悪さをしないという証文（詫び状）を書いて許されたという伝説が各地にあり、その証文を寺の宝として伝えているところもあります。"],["鳥山石燕の妖怪図鑑","江戸時代中期の絵師・鳥山石燕は、1776年刊の『画図百鬼夜行』に始まる妖怪画集のシリーズを描きました。河童もここに描かれ、今の妖怪のイメージのもとになっています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["猩々","妖怪","shojo"]]]],
+"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["猩々","妖怪","shojo"],["ヴォジャノーイ","精霊","vodyanoy"]]]],
 "src": "『画図百鬼夜行』、各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a kappa water imp with a water-filled dish on its head, turtle shell and webbed hands, sitting on a riverbank rock holding a cucumber, reeds and moonlit river, aged washi paper texture, no text, no anime style. --ar 3:4",
 "energy": [["遊び心"],["おごり"]],
