@@ -16,7 +16,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "旧約聖書イザヤ書34章14節に一度だけ名前の出てくる夜の魔物で、メソポタミアの夜の魔物リリトゥがもとになったと考えられています。中世の『ベン・シラのアルファベット』では、アダムの最初の妻として語られます。",
 "secs": [["アダムの最初の妻","『ベン・シラのアルファベット』によると、リリスはアダムと同じく土から造られたため、アダムに従うことを拒み、神の名を唱えてエデンを飛び去りました。その後、神は新たにエバを造ったといわれます。"],["近代のリリス","19世紀以降、リリスは絵画や文学で「男性に従わない女性」の象徴として描かれ、20世紀にはフェミニズムのシンボルとしても取り上げられました。"]],
-"rel": [["対になる存在",[["サタン","中世の伝承では関係づけられることも","satan"]]]],
+"rel": [["対になる存在",[["サタン","中世の伝承では関係づけられることも","satan"],["ラミア","悪魔","lamia"]]]],
 "src": "イザヤ書、タルムード、『ベン・シラのアルファベット』。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, Lilith as a mysterious woman of the night with long flowing dark hair, standing in a moonlit wilderness, an owl perched nearby, a serpent coiling at her feet, Pre-Raphaelite style, indigo, violet and silver palette, not gory, no text, no modern elements, no anime style. --ar 3:4",
 "energy": [["変化・再生","勇気"],["孤独","怒り"]]

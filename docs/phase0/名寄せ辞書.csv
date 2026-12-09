@@ -1892,3 +1892,339 @@ ursaminor_con,C01340,こぐま座,こぐまざ,,,星座,星座（88星座）,こ
 vela_con,C01370,ほ座,ほざ,,,星座,星座（88星座）,ほ座 ほざ,data.json,2026-12-08
 volans_con,C01510,とびうお座,とびうおざ,,,星座,星座（88星座）,とびうお座 とびうおざ,data.json,2026-12-08
 vulpecula_con,C01580,こぎつね座,こぎつねざ,,,星座,星座（88星座）,こぎつね座 こぎつねざ,data.json,2026-12-08
+sengen,G00285,浅間大神,あさまのおおかみ ／ せんげんのおおかみ,,,神,神（神道・神仏習合）,浅間大神 あさまのおおかみ せんげんのおおかみ,src/data/entries,2026-12-08
+sol_norse,G10460,ソール（北欧神話）,Sól,北欧神話,,世界の神話,北欧神話の女神,ソール（北欧神話） ソール 北欧神話 Sól,src/data/entries,2026-12-08
+mani_norse,G10470,マーニ（北欧神話）,Máni,北欧神話,,世界の神話,北欧神話の神,マーニ（北欧神話） マーニ 北欧神話 Máni,src/data/entries,2026-12-08
+nanna_norse,G10295,ナンナ（北欧神話）,Nanna,北欧神話,,世界の神話,北欧神話の女神,ナンナ（北欧神話） ナンナ 北欧神話 Nanna,src/data/entries,2026-12-08
+leto,G05700,レト,Lētō,,,世界の神話,ギリシャ神話の女神,レト Lētō,src/data/entries,2026-12-08
+asteria,G05710,アステリア,Asteria,,,世界の神話,ギリシャ神話の女神,アステリア Asteria,src/data/entries,2026-12-08
+tethys,G05445,テテュス,Tēthys,,,世界の神話,ギリシャ神話の女神（ティターン神族）,テテュス Tēthys,src/data/entries,2026-12-08
+nereus,G05605,ネーレウス,Nēreus,,,世界の神話,ギリシャ神話の海の神,ネーレウス Nēreus,src/data/entries,2026-12-08
+doris,G05606,ドリス,Dōris,,,世界の神話,ギリシャ神話の女神（オケアニス）,ドリス Dōris,src/data/entries,2026-12-08
+eurynome,G05495,エウリュノメ,Eurynomē,,,世界の神話,ギリシャ神話の女神（オケアニス）,エウリュノメ Eurynomē,src/data/entries,2026-12-08
+erebus,G05006,エレボス,Erebos,,,世界の神話,ギリシャ神話の原初の神,エレボス Erebos,src/data/entries,2026-12-08
+menoetius,G05545,メノイティオス,Menoitios,,,世界の神話,ギリシャ神話の巨神（ティターン神族の子）,メノイティオス Menoitios,src/data/entries,2026-12-08
+chiron,G05705,ケイロン,Cheirōn,,,世界の神話,ギリシャ神話のケンタウロス,ケイロン Cheirōn,src/data/entries,2026-12-08
+mut,G15400,ムト,Mut,,,世界の神話,エジプト神話の女神,ムト Mut,src/data/entries,2026-12-08
+sita,G20165,シーター,しーたー ／ Sītā,,,神,神（ヒンドゥー教）,シーター しーたー Sītā,src/data/entries,2026-12-08
+lakshmana,G20166,ラクシュマナ,らくしゅまな ／ Lakṣmaṇa,,,神,神（ヒンドゥー教）,ラクシュマナ らくしゅまな Lakṣmaṇa,src/data/entries,2026-12-08
+daitya,G20335,ダイティヤ,Daitya,,,世界の神話,ヒンドゥー神話の種族（アスラ）,ダイティヤ Daitya,src/data/entries,2026-12-08
+vellamo,G45185,ヴェッラモ,Vellamo,,,世界の神話,フィンランド神話の女神,ヴェッラモ Vellamo,src/data/entries,2026-12-08
+mictecacihuatl,G70265,ミクテカシワトル,Mictecacihuatl,,,世界の神話,アステカ神話の女神,ミクテカシワトル Mictecacihuatl,src/data/entries,2026-12-08
+habaek,G50045,河伯,かはく ／ ハベク,,,世界の神話,朝鮮神話の神,河伯 かはく ハベク,src/data/entries,2026-12-08
+jumong,G50055,朱蒙（東明聖王）,しゅもう ／ チュモン,東明聖王,,世界の神話,朝鮮神話の英雄・始祖神,朱蒙（東明聖王） 朱蒙 東明聖王 しゅもう チュモン,src/data/entries,2026-12-08
+jiangyuan,G30515,姜嫄,きょうげん ／ Jiāng Yuán,,,世界の神話,中国神話の女神,姜嫄 きょうげん Jiāng Yuán,src/data/entries,2026-12-08
+mahapanthaka,B20105,摩訶槃特,まかはんどく,,,仏,仏（羅漢）,摩訶槃特 まかはんどく,src/data/entries,2026-12-08
+yuima,B25005,維摩詰（維摩居士）,ゆいまきつ ／ ゆいまこじ,維摩居士,,仏,仏（在家の菩薩・居士）,維摩詰（維摩居士） 維摩詰 維摩居士 ゆいまきつ ゆいまこじ,src/data/entries,2026-12-08
+n60,N00107,60,ろくじゅう,,,数字,数字,60 ろくじゅう,src/data/entries,2026-12-08
+aether,G05720,アイテール,Aithēr,,,世界の神話,ギリシャ神話の原初の神,アイテール Aithēr,src/data/entries,2026-12-08
+agapanthus,F00880,アガパンサス,Agapanthus,,,花,花（世界の花）,アガパンサス Agapanthus,src/data/entries,2026-12-08
+alexandrite,S00640,アレキサンドライト,Alexandrite,,,パワーストーン,パワーストーン（鉱物）,アレキサンドライト Alexandrite,src/data/entries,2026-12-08
+alstroemeria,F00890,アルストロメリア,Alstroemeria,,,花,花（世界の花）,アルストロメリア Alstroemeria,src/data/entries,2026-12-08
+amaryllis,F00820,アマリリス,Amaryllis,,,花,花（世界の花）,アマリリス Amaryllis,src/data/entries,2026-12-08
+amenohiboko,G01690,天之日矛,あめのひぼこ,,,神,神（神道）,天之日矛 あめのひぼこ,src/data/entries,2026-12-08
+ametrine,S00650,アメトリン,Ametrine,,,パワーストーン,パワーストーン（鉱物）,アメトリン Ametrine,src/data/entries,2026-12-08
+anzu,M00770,アンズー,Anzû,,,神獣・霊獣,メソポタミア神話の霊鳥,アンズー Anzû,src/data/entries,2026-12-08
+apis,K00330,アピス,Apis,,,神使,神使（エジプトの聖牛）,アピス Apis,src/data/entries,2026-12-08
+apsaras,G20530,アプサラス,あぷさらす ／ Apsaras,,,神,神（ヒンドゥー教の天女）,アプサラス あぷさらす Apsaras,src/data/entries,2026-12-08
+asebi,F00670,馬酔木,あせび,,,花,花（日本の花）,馬酔木 あせび,src/data/entries,2026-12-08
+astraeus,G05565,アストライオス,Astraios,,,世界の神話,ギリシャ神話の神（ティターン神族とその子）,アストライオス Astraios,src/data/entries,2026-12-08
+audumbla,M00740,アウズンブラ,Auðumbla,,,神獣・霊獣,北欧神話の原初の牝牛,アウズンブラ Auðumbla,src/data/entries,2026-12-08
+ayyappan,G20710,アイヤッパン,あいやっぱん ／ Ayyappan,,,神,神（ヒンドゥー教・南インド）,アイヤッパン あいやっぱん Ayyappan,src/data/entries,2026-12-08
+balarama,G20670,バララーマ,Balarāma,,,神,神（ヒンドゥー教）,バララーマ Balarāma,src/data/entries,2026-12-08
+bennu,M00750,ベンヌ,Bennu,,,神獣・霊獣,エジプト神話の聖鳥,ベンヌ Bennu,src/data/entries,2026-12-08
+bestla,G10215,ベストラ,Bestla,,,世界の神話,北欧神話の神（神々の祖先）,ベストラ Bestla,src/data/entries,2026-12-08
+bhairava,G20700,バイラヴァ,ばいらゔぁ ／ Bhairava,,,神,神（ヒンドゥー教）,バイラヴァ ばいらゔぁ Bhairava,src/data/entries,2026-12-08
+bia,G05251,ビア,Bia,,,世界の神話,ギリシャ神話の神,ビア Bia,src/data/entries,2026-12-08
+boreas,G05482,ボレアス,Boreas,,,世界の神話,ギリシャ神話の神（アネモイ）,ボレアス Boreas,src/data/entries,2026-12-08
+borr,G10205,ボル,Borr,,,世界の神話,北欧神話の神（神々の祖先）,ボル Borr,src/data/entries,2026-12-08
+bougainvillea,F00840,ブーゲンビリア,Bougainvillea,,,花,花（世界の花）,ブーゲンビリア Bougainvillea,src/data/entries,2026-12-08
+brihaspati,G20600,ブリハスパティ,Bṛhaspati,,,神,神（ヒンドゥー教・インド占星術の九曜）,ブリハスパティ Bṛhaspati,src/data/entries,2026-12-08
+budha,G20620,ブダ,Budha,,,神,神（ヒンドゥー教・インド占星術の九曜）,ブダ Budha,src/data/entries,2026-12-08
+buri,G10195,ブーリ,Búri,,,世界の神話,北欧神話の神（神々の祖先）,ブーリ Búri,src/data/entries,2026-12-08
+byodoo,B15203,平等王,びょうどうおう,,,仏,仏（十王）,平等王 びょうどうおう,src/data/entries,2026-12-08
+calliope,G05331,カリオペ,Kalliopē,,,世界の神話,ギリシャ神話の女神（ムーサ）,カリオペ Kalliopē,src/data/entries,2026-12-08
+carbuncle,M00800,カーバンクル,Carbuncle,,,神獣・霊獣,伝説の生き物,カーバンクル Carbuncle,src/data/entries,2026-12-08
+charybdis,M00732,カリュブディス,Charybdis,,,神獣・霊獣,ギリシャ神話の怪物,カリュブディス Charybdis,src/data/entries,2026-12-08
+christmasrose,F00900,クリスマスローズ,Christmas rose,,,花,花（世界の花）,クリスマスローズ Christmas rose,src/data/entries,2026-12-08
+clematis,F00830,クレマチス,Clematis,,,花,花（世界の花）,クレマチス Clematis,src/data/entries,2026-12-08
+clio,G05341,クレイオ,Kleiō,,,世界の神話,ギリシャ神話の女神（ムーサ）,クレイオ Kleiō,src/data/entries,2026-12-08
+clymene,G05535,クリュメネ,Klymenē,,,世界の神話,ギリシャ神話の神（ティターン神族とその子）,クリュメネ Klymenē,src/data/entries,2026-12-08
+crius,G05525,クリオス,Krios,,,世界の神話,ギリシャ神話の神（ティターン神族とその子）,クリオス Krios,src/data/entries,2026-12-08
+delphinium,F00760,デルフィニウム,Delphinium,,,花,花（世界の花）,デルフィニウム Delphinium,src/data/entries,2026-12-08
+ebine,F00620,海老根,えびね,,,花,花（日本の花）,海老根 えびね,src/data/entries,2026-12-08
+echidna,M00730,エキドナ,Echidna,,,神獣・霊獣,ギリシャ神話の怪物,エキドナ Echidna,src/data/entries,2026-12-08
+edelweiss,F00810,エーデルワイス,Edelweiss,,,花,花（世界の花）,エーデルワイス Edelweiss,src/data/entries,2026-12-08
+erato,G05391,エラト,Eratō,,,世界の神話,ギリシャ神話の女神（ムーサ）,エラト Eratō,src/data/entries,2026-12-08
+eurus,G05512,エウロス,Euros,,,世界の神話,ギリシャ神話の神（アネモイ）,エウロス Euros,src/data/entries,2026-12-08
+euterpe,G05351,エウテルペ,Euterpē,,,世界の神話,ギリシャ神話の女神（ムーサ）,エウテルペ Euterpē,src/data/entries,2026-12-08
+freesia,F00730,フリージア,Freesia,,,花,花（世界の花）,フリージア Freesia,src/data/entries,2026-12-08
+freki,K00300,フレキ（オーディンの狼）,Freki,オーディンの狼,,神使,神使（北欧神話の神の使い）,フレキ（オーディンの狼） フレキ オーディンの狼 Freki,src/data/entries,2026-12-08
+fuyo,F00520,芙蓉,ふよう,,,花,花（日本の花）,芙蓉 ふよう,src/data/entries,2026-12-08
+gandharva,G20520,ガンダルヴァ,がんだるゔぁ ／ Gandharva,,,神,神（ヒンドゥー教の半神）,ガンダルヴァ がんだるゔぁ Gandharva,src/data/entries,2026-12-08
+gerbera,F00750,ガーベラ,Gerbera,,,花,花（世界の花）,ガーベラ Gerbera,src/data/entries,2026-12-08
+geri,K00290,ゲリ（オーディンの狼）,Geri,オーディンの狼,,神使,神使（北欧神話の神の使い）,ゲリ（オーディンの狼） ゲリ オーディンの狼 Geri,src/data/entries,2026-12-08
+gigeiten,B15721,伎芸天,ぎげいてん,,,仏,仏（天部）,伎芸天 ぎげいてん,src/data/entries,2026-12-08
+godotenrino,B15223,五道転輪王,ごどうてんりんおう,,,仏,仏（十王）,五道転輪王 ごどうてんりんおう,src/data/entries,2026-12-08
+gokano,B15173,五官王,ごかんおう,,,仏,仏（十王）,五官王 ごかんおう,src/data/entries,2026-12-08
+graeae,G05615,グライアイ,Graiai,,,世界の神話,ギリシャ神話の女神たち,グライアイ Graiai,src/data/entries,2026-12-08
+hanamizuki,F00630,花水木,はなみずき,,,花,花（世界の花）,花水木 はなみずき,src/data/entries,2026-12-08
+harmonia,G05730,ハルモニア,Harmonia,,,世界の神話,ギリシャ神話の女神,ハルモニア Harmonia,src/data/entries,2026-12-08
+heh,G15500,ヘフ,Heh,,,世界の神話,エジプト神話の神,ヘフ Heh,src/data/entries,2026-12-08
+hemera,G05007,ヘメラ,Hēmera,,,世界の神話,ギリシャ神話の女神,ヘメラ Hēmera,src/data/entries,2026-12-08
+henjoo,B15183,変成王,へんじょうおう,,,仏,仏（十王）,変成王 へんじょうおう,src/data/entries,2026-12-08
+heqet,G15420,ヘケト,Heqet,,,世界の神話,エジプト神話の女神,ヘケト Heqet,src/data/entries,2026-12-08
+hermod,G10275,ヘルモーズ,Hermóðr,,,世界の神話,北欧神話の神（アース神族）,ヘルモーズ Hermóðr,src/data/entries,2026-12-08
+hibiscus,F00860,ハイビスカス,Hibiscus,,,花,花（世界の花）,ハイビスカス Hibiscus,src/data/entries,2026-12-08
+hlin,G10510,フリーン,Hlín,,,世界の神話,北欧神話の女神（アース神族）,フリーン Hlín,src/data/entries,2026-12-08
+hodr,G10045,ヘズ,Höðr,,,世界の神話,北欧神話の神（アース神族）,ヘズ Höðr,src/data/entries,2026-12-08
+horae,G05385,ホーライ,Hōrai,,,世界の神話,ギリシャ神話の女神たち,ホーライ Hōrai,src/data/entries,2026-12-08
+humbaba,G25240,フンババ,Ḫumbaba,,,世界の神話,メソポタミア神話の怪物・森の番人,フンババ Ḫumbaba,src/data/entries,2026-12-08
+hyakunichiso,F00450,百日草,ひゃくにちそう,,,花,花（世界の花）,百日草 ひゃくにちそう,src/data/entries,2026-12-08
+hymir,G10480,ヒュミル,Hymir,,,世界の神話,北欧神話の巨人,ヒュミル Hymir,src/data/entries,2026-12-08
+iaso,G05595,イアソー,Iasō,,,世界の神話,ギリシャ神話の女神,イアソー Iasō,src/data/entries,2026-12-08
+imhotep,G15510,イムホテプ,Imhotep,,,世界の神話,エジプト神話の神（人神）,イムホテプ Imhotep,src/data/entries,2026-12-08
+izunome,G00985,伊豆能売,いづのめ,,,神,神（神道）,伊豆能売 いづのめ,src/data/entries,2026-12-08
+jagannath,G20720,ジャガンナート,じゃがんなーと ／ Jagannātha,,,神,神（ヒンドゥー教）,ジャガンナート じゃがんなーと Jagannātha,src/data/entries,2026-12-08
+jerseydevil,Y20090,ジャージー・デビル,Jersey Devil,,,妖怪,妖怪（アメリカの民間伝承）,ジャージー・デビル Jersey Devil,src/data/entries,2026-12-08
+juo,B15142,十王,じゅうおう,,,仏,仏（冥界の王たち）,十王 じゅうおう,src/data/entries,2026-12-08
+kashyapa,G20690,カシュヤパ,かしゅやぱ ／ Kaśyapa,,,神,神（ヒンドゥー教の聖仙）,カシュヤパ かしゅやぱ Kaśyapa,src/data/entries,2026-12-08
+katakuri,F00580,片栗,かたくり,,,花,花（日本の花）,片栗 かたくり,src/data/entries,2026-12-08
+ken_eo,B15144,懸衣翁,けんえおう,,,仏,仏（冥界の存在）,懸衣翁 けんえおう,src/data/entries,2026-12-08
+ketu,G20550,ケートゥ,けーとぅ ／ Ketu,,,神,神（ヒンドゥー教・インド占星術の九曜）,ケートゥ けーとぅ Ketu,src/data/entries,2026-12-08
+kingyoso,F00430,金魚草,きんぎょそう,,,花,花（世界の花）,金魚草 きんぎょそう,src/data/entries,2026-12-08
+kinsenka,F00440,金盞花,きんせんか,,,花,花（日本の花）,金盞花 きんせんか,src/data/entries,2026-12-08
+kinshi,M00175,金鵄,きんし,,,神獣・霊獣,霊鳥（日本神話）,金鵄 きんし,src/data/entries,2026-12-08
+kratos,G05241,クラトス,Kratos,,,世界の神話,ギリシャ神話の神,クラトス Kratos,src/data/entries,2026-12-08
+kujakuso,F00480,孔雀草,くじゃくそう,,,花,花（世界の花）,孔雀草 くじゃくそう,src/data/entries,2026-12-08
+kunzite,S00660,クンツァイト,Kunzite,,,パワーストーン,パワーストーン（鉱物）,クンツァイト Kunzite,src/data/entries,2026-12-08
+kurikara,B10015,倶利伽羅龍王,くりからりゅうおう,,,仏,仏（龍王・不動明王の化身）,倶利伽羅龍王 くりからりゅうおう,src/data/entries,2026-12-08
+kurma,G20650,クールマ,Kūrma,,,神,神（ヒンドゥー教）,クールマ Kūrma,src/data/entries,2026-12-08
+ladon,M00733,ラドン,Ladōn,,,神獣・霊獣,ギリシャ神話の竜,ラドン Ladōn,src/data/entries,2026-12-08
+lamassu,M00760,ラマッス,Lamassu,,,神獣・霊獣,メソポタミアの守護霊獣,ラマッス Lamassu,src/data/entries,2026-12-08
+lamia,D20100,ラミア,Lamia,,,悪魔,悪魔（ギリシャの伝承の怪物）,ラミア Lamia,src/data/entries,2026-12-08
+linaria,F00790,リナリア,Linaria,,,花,花（世界の花）,リナリア Linaria,src/data/entries,2026-12-08
+lofn,G10520,ロヴン,Lofn,,,世界の神話,北欧神話の女神（アース神族）,ロヴン Lofn,src/data/entries,2026-12-08
+lupinus,F00780,ルピナス,Lupinus,,,花,花（世界の花）,ルピナス Lupinus,src/data/entries,2026-12-08
+mangala,G20630,マンガラ,Maṅgala,,,神,神（ヒンドゥー教・インド占星術の九曜）,マンガラ Maṅgala,src/data/entries,2026-12-08
+manticore,M00790,マンティコア,Mantichora,,,神獣・霊獣,伝説の怪物（ペルシャ・ギリシャの記録）,マンティコア Mantichora,src/data/entries,2026-12-08
+matsya,G20640,マツヤ,Matsya,,,神,神（ヒンドゥー教）,マツヤ Matsya,src/data/entries,2026-12-08
+meenakshi,G20730,ミーナークシ,みーなーくし ／ Mīnākṣī,,,神,神（ヒンドゥー教・南インド）,ミーナークシ みーなーくし Mīnākṣī,src/data/entries,2026-12-08
+melpomene,G05371,メルポメネ,Melpomenē,,,世界の神話,ギリシャ神話の女神（ムーサ）,メルポメネ Melpomenē,src/data/entries,2026-12-08
+meskhenet,G15450,メスケネト,Meskhenet,,,世界の神話,エジプト神話の神,メスケネト Meskhenet,src/data/entries,2026-12-08
+min,G15440,ミン,Min,,,世界の神話,エジプト神話の神,ミン Min,src/data/entries,2026-12-08
+mitra,G20570,ミトラ,みとら ／ Mitra,,,神,神（ヴェーダの神）,ミトラ みとら Mitra,src/data/entries,2026-12-08
+mitsumata,F00660,三椏,みつまた,,,花,花（日本の花）,三椏 みつまた,src/data/entries,2026-12-08
+mjolnir,H00160,ミョルニル,Mjölnir,,,神具・法具,神具・法具（北欧神話）,ミョルニル Mjölnir,src/data/entries,2026-12-08
+morganite,S00670,モルガナイト,Morganite,,,パワーストーン,パワーストーン（鉱物）,モルガナイト Morganite,src/data/entries,2026-12-08
+mukuge,F00510,木槿,むくげ,,,花,花（日本の花）,木槿 むくげ,src/data/entries,2026-12-08
+mushussu,M00780,ムシュフシュ,Mušḫuššu,,,神獣・霊獣,メソポタミア神話の聖獣,ムシュフシュ Mušḫuššu,src/data/entries,2026-12-08
+n10,N00140,10,じゅう,,,数字,数字,10 じゅう,src/data/entries,2026-12-08
+n14,N00150,14,じゅうよん,,,数字,数字,14 じゅうよん,src/data/entries,2026-12-08
+n15,N00160,15,じゅうご,,,数字,数字,15 じゅうご,src/data/entries,2026-12-08
+n16,N00170,16,じゅうろく,,,数字,数字,16 じゅうろく,src/data/entries,2026-12-08
+n17,N00180,17,じゅうなな,,,数字,数字,17 じゅうなな,src/data/entries,2026-12-08
+n18,N00190,18,じゅうはち,,,数字,数字,18 じゅうはち,src/data/entries,2026-12-08
+n19,N00200,19,じゅうきゅう,,,数字,数字,19 じゅうきゅう,src/data/entries,2026-12-08
+n20,N00210,20,にじゅう,,,数字,数字,20 にじゅう,src/data/entries,2026-12-08
+naga,G20510,ナーガ,なーが ／ Nāga,,,神,神（ヒンドゥー教・仏教の蛇神族）,ナーガ なーが Nāga,src/data/entries,2026-12-08
+nakatsutsunoo,G00431,中筒男命,なかつつのおのみこと,,,神,神（神道）,中筒男命 なかつつのおのみこと,src/data/entries,2026-12-08
+nakime,M00176,鳴女,なきめ,,,神獣・霊獣,神の使いの鳥（日本神話）,鳴女 なきめ,src/data/entries,2026-12-08
+nataraja,G20680,ナタラージャ,なたらーじゃ ／ Naṭarāja,,,神,神（ヒンドゥー教）,ナタラージャ なたらーじゃ Naṭarāja,src/data/entries,2026-12-08
+nefertum,G15490,ネフェルトゥム,Nefertum,,,世界の神話,エジプト神話の神,ネフェルトゥム Nefertum,src/data/entries,2026-12-08
+nemophila,F00800,ネモフィラ,Nemophila,,,花,花（世界の花）,ネモフィラ Nemophila,src/data/entries,2026-12-08
+nemunoki,F00540,合歓木,ねむのき,,,花,花（日本の花）,合歓木 ねむのき,src/data/entries,2026-12-08
+notus,G05502,ノトス,Notos,,,世界の神話,ギリシャ神話の神（アネモイ）,ノトス Notos,src/data/entries,2026-12-08
+nozenkazura,F00560,凌霄花,のうぜんかずら,,,花,花（日本の花）,凌霄花 のうぜんかずら,src/data/entries,2026-12-08
+panacea,G05585,パナケイア,Panakeia,,,世界の神話,ギリシャ神話の女神,パナケイア Panakeia,src/data/entries,2026-12-08
+pandora,G05555,パンドラ,Pandōra,,,世界の神話,ギリシャ神話の登場人物（神々がつくった女性）,パンドラ Pandōra,src/data/entries,2026-12-08
+perses,G05515,ペルセス,Persēs,,,世界の神話,ギリシャ神話の神（ティターン神族とその子）,ペルセス Persēs,src/data/entries,2026-12-08
+peryton,M00810,ペリュトン,Peryton,,,神獣・霊獣,幻獣（近代の書物に登場）,ペリュトン Peryton,src/data/entries,2026-12-08
+plumeria,F00850,プルメリア,Plumeria,,,花,花（世界の花）,プルメリア Plumeria,src/data/entries,2026-12-08
+polyhymnia,G05401,ポリュヒュムニア,Polyhymnia,,,世界の神話,ギリシャ神話の女神（ムーサ）,ポリュヒュムニア Polyhymnia,src/data/entries,2026-12-08
+pontus,G05008,ポントス,Pontos,,,世界の神話,ギリシャ神話の原初の神,ポントス Pontos,src/data/entries,2026-12-08
+prithvi,G20580,プリトヴィー,ぷりとゔぃー ／ Pṛthvī,,,神,神（ヴェーダの神）,プリトヴィー ぷりとゔぃー Pṛthvī,src/data/entries,2026-12-08
+protea,F00870,プロテア,Protea,,,花,花（世界の花）,プロテア Protea,src/data/entries,2026-12-08
+rahu,G20540,ラーフ,らーふ ／ Rāhu,,,神,神（ヒンドゥー教・インド占星術の九曜）,ラーフ らーふ Rāhu,src/data/entries,2026-12-08
+ratatoskr,M00741,ラタトスク,Ratatoskr,,,神獣・霊獣,北欧神話の生き物,ラタトスク Ratatoskr,src/data/entries,2026-12-08
+renenutet,G15460,レネヌテト,Renenutet,,,世界の神話,エジプト神話の神,レネヌテト Renenutet,src/data/entries,2026-12-08
+rengeso,F00700,蓮華草,れんげそう,,,花,花（日本の花）,蓮華草 れんげそう,src/data/entries,2026-12-08
+rengyo,F00500,連翹,れんぎょう,,,花,花（日本の花）,連翹 れんぎょう,src/data/entries,2026-12-08
+roubai,F00650,蝋梅,ろうばい,,,花,花（日本の花）,蝋梅 ろうばい,src/data/entries,2026-12-08
+rudra,G20560,ルドラ,るどら ／ Rudra,,,神,神（ヴェーダの神）,ルドラ るどら Rudra,src/data/entries,2026-12-08
+rurikarakusa,F00710,瑠璃唐草,るりからくさ,,,花,花（世界の花）,瑠璃唐草 るりからくさ,src/data/entries,2026-12-08
+rurimatsuri,F00720,瑠璃茉莉,るりまつり,,,花,花（世界の花）,瑠璃茉莉 るりまつり,src/data/entries,2026-12-08
+saga,G10500,サーガ,Sága,,,世界の神話,北欧神話の女神（アース神族）,サーガ Sága,src/data/entries,2026-12-08
+sankayo,F00570,山荷葉,さんかよう,,,花,花（日本の花）,山荷葉 さんかよう,src/data/entries,2026-12-08
+sarusuberi,F00550,百日紅,さるすべり,,,花,花（日本の花）,百日紅 さるすべり,src/data/entries,2026-12-08
+satet,G15480,サテト,Satet,,,世界の神話,エジプト神話の神,サテト Satet,src/data/entries,2026-12-08
+scylla,M00731,スキュラ,Skylla,,,神獣・霊獣,ギリシャ神話の怪物,スキュラ Skylla,src/data/entries,2026-12-08
+sennichiko,F00460,千日紅,せんにちこう,,,花,花（世界の花）,千日紅 せんにちこう,src/data/entries,2026-12-08
+seshat,G15410,セシャト,Seshat,,,世界の神話,エジプト神話の女神,セシャト Seshat,src/data/entries,2026-12-08
+setsubunso,F00600,節分草,せつぶんそう,,,花,花（日本の花）,節分草 せつぶんそう,src/data/entries,2026-12-08
+shakunage,F00680,石楠花,しゃくなげ,,,花,花（日本の花）,石楠花 しゃくなげ,src/data/entries,2026-12-08
+shani,G20590,シャニ,Śani,,,神,神（ヒンドゥー教・インド占星術の九曜）,シャニ Śani,src/data/entries,2026-12-08
+shiinetsuhiko,G00456,椎根津彦,しいねつひこ,,,神,神（神道）,椎根津彦 しいねつひこ,src/data/entries,2026-12-08
+shinkoo,B15143,秦広王,しんこうおう,,,仏,仏（十王）,秦広王 しんこうおう,src/data/entries,2026-12-08
+shokoo,B15153,初江王,しょこうおう,,,仏,仏（十王）,初江王 しょこうおう,src/data/entries,2026-12-08
+shukra,G20610,シュクラ,Śukra,,,神,神（ヒンドゥー教・インド占星術の九曜）,シュクラ Śukra,src/data/entries,2026-12-08
+shunran,F00610,春蘭,しゅんらん,,,花,花（日本の花）,春蘭 しゅんらん,src/data/entries,2026-12-08
+snotra,G10490,スノトラ,Snotra,,,世界の神話,北欧神話の女神（アース神族）,スノトラ Snotra,src/data/entries,2026-12-08
+sokotsutsunoo,G00421,底筒男命,そこつつのおのみこと,,,神,神（神道）,底筒男命 そこつつのおのみこと,src/data/entries,2026-12-08
+sonsofhorus,G15430,ホルスの四人の息子,Four Sons of Horus,,,世界の神話,エジプト神話の神々,ホルスの四人の息子 Four Sons of Horus,src/data/entries,2026-12-08
+soteio,B15163,宋帝王,そうていおう,,,仏,仏（十王）,宋帝王 そうていおう,src/data/entries,2026-12-08
+stock,F00770,ストック,Stock,,,花,花（世界の花）,ストック Stock,src/data/entries,2026-12-08
+suifuyo,F00530,酔芙蓉,すいふよう,,,花,花（日本の花）,酔芙蓉 すいふよう,src/data/entries,2026-12-08
+sunstone,S00680,サンストーン,Sunstone,,,パワーストーン,パワーストーン（鉱物）,サンストーン Sunstone,src/data/entries,2026-12-08
+sweetpea,F00740,スイートピー,Sweet pea,,,花,花（世界の花）,スイートピー Sweet pea,src/data/entries,2026-12-08
+syn,G10550,シュン,Syn,,,世界の神話,北欧神話の女神（アース神族）,シュン Syn,src/data/entries,2026-12-08
+taizano,B15193,泰山王,たいざんおう,,,仏,仏（十王）,泰山王 たいざんおう,src/data/entries,2026-12-08
+tanngnjostr,K00320,タングニョースト（トールの山羊）,Tanngnjóstr,トールの山羊,,神使,神使（北欧神話の神の使い）,タングニョースト（トールの山羊） タングニョースト トールの山羊 Tanngnjóstr,src/data/entries,2026-12-08
+tanngrisnir,K00310,タングリスニ（トールの山羊）,Tanngrísnir,トールの山羊,,神使,神使（北欧神話の神の使い）,タングリスニ（トールの山羊） タングリスニ トールの山羊 Tanngrísnir,src/data/entries,2026-12-08
+tartarus,G05009,タルタロス,Tartaros,,,世界の神話,ギリシャ神話の原初の神・場所,タルタロス Tartaros,src/data/entries,2026-12-08
+terpsichore,G05381,テルプシコラ,Terpsichorē,,,世界の神話,ギリシャ神話の女神（ムーサ）,テルプシコラ Terpsichorē,src/data/entries,2026-12-08
+thalia_muse,G05361,タレイア（ムーサ）,Thaleia,ムーサ,,世界の神話,ギリシャ神話の女神（ムーサ）,タレイア（ムーサ） タレイア ムーサ Thaleia,src/data/entries,2026-12-08
+thiazi,G10450,シアチ,Þjazi,,,世界の神話,北欧神話の巨人,シアチ Þjazi,src/data/entries,2026-12-08
+thrym,G10440,スリュム,Þrymr,,,世界の神話,北欧神話の巨人,スリュム Þrymr,src/data/entries,2026-12-08
+toshio,B15213,都市王,としおう,,,仏,仏（十王）,都市王 としおう,src/data/entries,2026-12-08
+tsutsuji,F00690,躑躅,つつじ,,,花,花（日本の花）,躑躅 つつじ,src/data/entries,2026-12-08
+typhon,G05011,テュポン,Typhōn,,,世界の神話,ギリシャ神話の怪物・巨神,テュポン Typhōn,src/data/entries,2026-12-08
+umashimaji,G00455,宇摩志麻遅命,うましまぢのみこと,,,神,神（神道）,宇摩志麻遅命 うましまぢのみこと,src/data/entries,2026-12-08
+urania,G05411,ウラニア,Ourania,,,世界の神話,ギリシャ神話の女神（ムーサ）,ウラニア Ourania,src/data/entries,2026-12-08
+uwatsutsunoo,G00441,表筒男命,うわつつのおのみこと,,,神,神（神道）,表筒男命 うわつつのおのみこと,src/data/entries,2026-12-08
+var,G10530,ヴァール,Vár,,,世界の神話,北欧神話の女神（アース神族）,ヴァール Vár,src/data/entries,2026-12-08
+varaha,G20660,ヴァラーハ,Varāha,,,神,神（ヒンドゥー教）,ヴァラーハ Varāha,src/data/entries,2026-12-08
+ve,G10235,ヴェー,Vé,,,世界の神話,北欧神話の神（神々の祖先）,ヴェー Vé,src/data/entries,2026-12-08
+vili,G10225,ヴィリ,Vili,,,世界の神話,北欧神話の神（神々の祖先）,ヴィリ Vili,src/data/entries,2026-12-08
+vor,G10540,ヴォル,Vör,,,世界の神話,北欧神話の女神（アース神族）,ヴォル Vör,src/data/entries,2026-12-08
+wepwawet,G15470,ウプウアウト,Wepwawet,,,世界の神話,エジプト神話の神,ウプウアウト Wepwawet,src/data/entries,2026-12-08
+yagurumagiku,F00470,矢車菊,やぐるまぎく,,,花,花（世界の花）,矢車菊 やぐるまぎく,src/data/entries,2026-12-08
+yamaboushi,F00640,山法師,やまぼうし,,,花,花（日本の花）,山法師 やまぼうし,src/data/entries,2026-12-08
+yggdrasil,G10005,ユグドラシル,Yggdrasill,,,世界の神話,北欧神話の世界樹,ユグドラシル Yggdrasill,src/data/entries,2026-12-08
+yukiwariso,F00590,雪割草,ゆきわりそう,,,花,花（日本の花）,雪割草 ゆきわりそう,src/data/entries,2026-12-08
+yukiyanagi,F00490,雪柳,ゆきやなぎ,,,花,花（日本の花）,雪柳 ゆきやなぎ,src/data/entries,2026-12-08
+zelos,G05261,ゼロス,Zēlos,,,世界の神話,ギリシャ神話の神,ゼロス Zēlos,src/data/entries,2026-12-08
+zephyrus,G05492,ゼピュロス,Zephyros,,,世界の神話,ギリシャ神話の神（アネモイ）,ゼピュロス Zephyros,src/data/entries,2026-12-08
+benshaku,B06750,弁積菩薩,べんしゃくぼさつ,,,仏,仏（菩薩）,弁積菩薩 べんしゃくぼさつ,src/data/entries,2026-12-09
+chido,B06730,智幢菩薩,ちどうぼさつ,,,仏,仏（菩薩）,智幢菩薩 ちどうぼさつ,src/data/entries,2026-12-09
+chiharamitsu,B06580,智波羅蜜菩薩,ちはらみつぼさつ,,,仏,仏（菩薩）,智波羅蜜菩薩 ちはらみつぼさつ,src/data/entries,2026-12-09
+chobukuten,B15880,調伏天,ちょうぶくてん,,,仏,仏（天部）,調伏天 ちょうぶくてん,src/data/entries,2026-12-09
+daianraku,B06610,大安楽不空真実菩薩,だいあんらくふくうしんじつぼさつ,,,仏,仏（菩薩）,大安楽不空真実菩薩 だいあんらくふくうしんじつぼさつ,src/data/entries,2026-12-09
+daishojin,B06720,大精進菩薩,だいしょうじんぼさつ,,,仏,仏（菩薩）,大精進菩薩 だいしょうじんぼさつ,src/data/entries,2026-12-09
+daiyumyo,B06600,大勇猛菩薩,だいゆうみょうぼさつ,,,仏,仏（菩薩）,大勇猛菩薩 だいゆうみょうぼさつ,src/data/entries,2026-12-09
+danharamitsu,B06490,檀波羅蜜菩薩,だんはらみつぼさつ,,,仏,仏（菩薩）,檀波羅蜜菩薩 だんはらみつぼさつ,src/data/entries,2026-12-09
+fukuken,B06400,不空見菩薩,ふくうけんぼさつ,,,仏,仏（菩薩）,不空見菩薩 ふくうけんぼさつ,src/data/entries,2026-12-09
+fushigie,B06450,不思議慧菩薩,ふしぎえぼさつ,,,仏,仏（菩薩）,不思議慧菩薩 ふしぎえぼさつ,src/data/entries,2026-12-09
+ganharamitsu,B06560,願波羅蜜菩薩,がんはらみつぼさつ,,,仏,仏（菩薩）,願波羅蜜菩薩 がんはらみつぼさつ,src/data/entries,2026-12-09
+gayakasho,B20330,伽耶迦葉,がやかしょう,,,仏,仏,伽耶迦葉 がやかしょう,src/data/entries,2026-12-09
+haakushu,B06430,破悪趣菩薩,はあくしゅぼさつ,,,仏,仏（菩薩）,破悪趣菩薩 はあくしゅぼさつ,src/data/entries,2026-12-09
+hannyaharamitsu,B06540,般若波羅蜜菩薩（虚空蔵院）,はんにゃはらみつぼさつ,虚空蔵院,,仏,仏（菩薩）,般若波羅蜜菩薩（虚空蔵院） 般若波羅蜜菩薩 虚空蔵院 はんにゃはらみつぼさつ,src/data/entries,2026-12-09
+himine,B06460,悲愍慧菩薩,ひみんえぼさつ,,,仏,仏（菩薩）,悲愍慧菩薩 ひみんえぼさつ,src/data/entries,2026-12-09
+hobenharamitsu,B06550,方便波羅蜜菩薩,ほうべんはらみつぼさつ,,,仏,仏（菩薩）,方便波羅蜜菩薩 ほうべんはらみつぼさつ,src/data/entries,2026-12-09
+hoinshu,B06390,宝印手菩薩,ほういんしゅぼさつ,,,仏,仏（菩薩）,宝印手菩薩 ほういんしゅぼさつ,src/data/entries,2026-12-09
+hokan,B06630,宝冠菩薩,ほうかんぼさつ,,,仏,仏（菩薩）,宝冠菩薩 ほうかんぼさつ,src/data/entries,2026-12-09
+hoko_bosatsu,B06380,宝光菩薩,ほうこうぼさつ,,,仏,仏（菩薩）,宝光菩薩 ほうこうぼさつ,src/data/entries,2026-12-09
+hoshu,B06300,宝手菩薩,ほうしゅぼさつ,,,仏,仏（菩薩）,宝手菩薩 ほうしゅぼさつ,src/data/entries,2026-12-09
+hyakuhachihi,B06590,一百八臂金剛蔵王菩薩,いっぴゃくはっぴこんごうぞうおうぼさつ,,,仏,仏（菩薩）,一百八臂金剛蔵王菩薩 いっぴゃくはっぴこんごうぞうおうぼさつ,src/data/entries,2026-12-09
+jie,B06680,地慧童子,じえどうじ,,,仏,仏,地慧童子 じえどうじ,src/data/entries,2026-12-09
+jihassho,B06470,慈発生菩薩,じはっしょうぼさつ,,,仏,仏（菩薩）,慈発生菩薩 じはっしょうぼさつ,src/data/entries,2026-12-09
+jiji,B06360,持地菩薩,じじぼさつ,,,仏,仏（菩薩）,持地菩薩 じじぼさつ,src/data/entries,2026-12-09
+joissaiyumyo,B06410,除一切憂冥菩薩,じょいっさいゆうみょうぼさつ,,,仏,仏（菩薩）,除一切憂冥菩薩 じょいっさいゆうみょうぼさつ,src/data/entries,2026-12-09
+kaiharamitsu,B06500,戒波羅蜜菩薩,かいはらみつぼさつ,,,仏,仏（菩薩）,戒波羅蜜菩薩 かいはらみつぼさつ,src/data/entries,2026-12-09
+keikokuten,B15850,熒惑天,けいこくてん,,,仏,仏（天部）,熒惑天 けいこくてん,src/data/entries,2026-12-09
+keishani,B06650,計設尼童子,けいしゃにどうじ,,,仏,仏,計設尼童子 けいしゃにどうじ,src/data/entries,2026-12-09
+kengojinshin,B06370,堅固深心菩薩,けんごじんしんぼさつ,,,仏,仏（菩薩）,堅固深心菩薩 けんごじんしんぼさつ,src/data/entries,2026-12-09
+kokumuku,B06700,虚空無垢持金剛菩薩,こくうむくじこんごうぼさつ,,,仏,仏（菩薩）,虚空無垢持金剛菩薩 こくうむくじこんごうぼさつ,src/data/entries,2026-12-09
+komo,B06620,光網菩薩,こうもうぼさつ,,,仏,仏（菩薩）,光網菩薩 こうもうぼさつ,src/data/entries,2026-12-09
+kongoeten,B15860,金剛衣天,こんごうえてん,,,仏,仏（天部）,金剛衣天 こんごうえてん,src/data/entries,2026-12-09
+kongojikiten,B15830,金剛食天,こんごうじきてん,,,仏,仏（天部）,金剛食天 こんごうじきてん,src/data/entries,2026-12-09
+kongomenten,B15870,金剛面天,こんごうめんてん,,,仏,仏（天部）,金剛面天 こんごうめんてん,src/data/entries,2026-12-09
+kongosaiten,B15820,金剛摧天,こんごうさいてん,,,仏,仏（天部）,金剛摧天 こんごうさいてん,src/data/entries,2026-12-09
+kozo,B06710,香象菩薩,こうぞうぼさつ,,,仏,仏（菩薩）,香象菩薩 こうぞうぼさつ,src/data/entries,2026-12-09
+kugoe,B06440,救護慧菩薩,くごえぼさつ,,,仏,仏（菩薩）,救護慧菩薩 くごえぼさつ,src/data/entries,2026-12-09
+kumaraten,B15810,倶摩羅天,くまらてん,,,仏,仏（天部）,倶摩羅天 くまらてん,src/data/entries,2026-12-09
+mukuko,B06640,無垢光菩薩,むくこうぼさつ,,,仏,仏（菩薩）,無垢光菩薩 むくこうぼさつ,src/data/entries,2026-12-09
+muryoko_bosatsu,B06740,無量光菩薩,むりょうこうぼさつ,,,仏,仏（菩薩）,無量光菩薩 むりょうこうぼさつ,src/data/entries,2026-12-09
+ninharamitsu,B06510,忍辱波羅蜜菩薩,にんにくはらみつぼさつ,,,仏,仏（菩薩）,忍辱波羅蜜菩薩 にんにくはらみつぼさつ,src/data/entries,2026-12-09
+rikiharamitsu,B06570,力波羅蜜菩薩,りきはらみつぼさつ,,,仏,仏（菩薩）,力波羅蜜菩薩 りきはらみつぼさつ,src/data/entries,2026-12-09
+semui,B06420,施無畏菩薩,せむいぼさつ,,,仏,仏（菩薩）,施無畏菩薩 せむいぼさつ,src/data/entries,2026-12-09
+shakushonetsuno,B06480,折諸熱悩菩薩,しゃくしょねつのうぼさつ,,,仏,仏（菩薩）,折諸熱悩菩薩 しゃくしょねつのうぼさつ,src/data/entries,2026-12-09
+shittara,B06670,質多羅童子,しったらどうじ,,,仏,仏,質多羅童子 しったらどうじ,src/data/entries,2026-12-09
+shojinharamitsu,B06520,精進波羅蜜菩薩,しょうじんはらみつぼさつ,,,仏,仏（菩薩）,精進波羅蜜菩薩 しょうじんはらみつぼさつ,src/data/entries,2026-12-09
+shosho,B06690,召請童子,しょうしょうどうじ,,,仏,仏,召請童子 しょうしょうどうじ,src/data/entries,2026-12-09
+suiseiten,B15840,彗星天,すいせいてん,,,仏,仏（天部）,彗星天 すいせいてん,src/data/entries,2026-12-09
+upakeishani,B06660,優波計設尼童子,うばけいしゃにどうじ,,,仏,仏,優波計設尼童子 うばけいしゃにどうじ,src/data/entries,2026-12-09
+urubinrakasho,B20320,優楼頻螺迦葉,うるびんらかしょう,,,仏,仏,優楼頻螺迦葉 うるびんらかしょう,src/data/entries,2026-12-09
+zenharamitsu,B06530,禅波羅蜜菩薩,ぜんはらみつぼさつ,,,仏,仏（菩薩）,禅波羅蜜菩薩 ぜんはらみつぼさつ,src/data/entries,2026-12-09
+achaiah,A00760,アカイヤー,Achaiah,,,天使,天使,アカイヤー Achaiah,src/data/entries,2026-12-09
+aladiah,A00790,アラディア,Aladiah,,,天使,天使,アラディア Aladiah,src/data/entries,2026-12-09
+alastor,D30010,アラストール,Alastor,,,悪魔,悪魔,アラストール Alastor,src/data/entries,2026-12-09
+amamikiyo,G09500,アマミキヨ,あまみきよ,,,神,神（琉球神道）,アマミキヨ あまみきよ,src/data/entries,2026-12-09
+angelite,S00720,エンジェライト,Angelite,,,パワーストーン,パワーストーン（鉱物）,エンジェライト Angelite,src/data/entries,2026-12-09
+aragonite,S00700,アラゴナイト,Aragonite,,,パワーストーン,パワーストーン（鉱物）,アラゴナイト Aragonite,src/data/entries,2026-12-09
+arjuna,G20900,アルジュナ,Arjuna,,,神,インドの叙事詩の英雄,アルジュナ Arjuna,src/data/entries,2026-12-09
+ashvins,G20830,アシュヴィン双神,Ashvins,,,神,神（ヴェーダの神）,アシュヴィン双神 Ashvins,src/data/entries,2026-12-09
+asura,D20220,アスラ,Asura,,,悪魔,悪魔（インド神話の神族）,アスラ Asura,src/data/entries,2026-12-09
+balberith,D30000,バルベリト,Balberith,,,悪魔,悪魔,バルベリト Balberith,src/data/entries,2026-12-09
+belobog,G45390,ベロボーグ,Belobog,,,世界の神話,スラヴ神話の神,ベロボーグ Belobog,src/data/entries,2026-12-09
+biwabokuboku,Y01880,琵琶牧々,びわぼくぼく,,,妖怪,妖怪,琵琶牧々 びわぼくぼく,src/data/entries,2026-12-09
+cahetel,A00770,カヘテル,Cahetel,,,天使,天使,カヘテル Cahetel,src/data/entries,2026-12-09
+cassiel,A00600,カシエル,Cassiel,,,天使,天使,カシエル Cassiel,src/data/entries,2026-12-09
+celestite,S00730,セレスタイト,Celestite,,,パワーストーン,パワーストーン（鉱物）,セレスタイト Celestite,src/data/entries,2026-12-09
+ceto,G05770,ケト,Keto,,,世界の神話,ギリシャ神話の神（海の女神）,ケト Keto,src/data/entries,2026-12-09
+chronos,G05790,時の神クロノス,Chronos,,,世界の神話,ギリシャ神話の神（原初の神）,時の神クロノス Chronos,src/data/entries,2026-12-09
+cuchulainn,G35300,クー・フーリン,Cú Chulainn,,,世界の神話,ケルト神話の英雄,クー・フーリン Cú Chulainn,src/data/entries,2026-12-09
+dyaus,G20800,ディヤウス,Dyaus,,,神,神（ヴェーダの神）,ディヤウス Dyaus,src/data/entries,2026-12-09
+elemiah,A00730,エレミヤー,Elemiah,,,天使,天使,エレミヤー Elemiah,src/data/entries,2026-12-09
+eurynomus,D30020,エウリノーム,Eurynomus,,,悪魔,悪魔,エウリノーム Eurynomus,src/data/entries,2026-12-09
+fafnir,M00840,ファフニール,Fáfnir,,,神獣・霊獣,幻獣（北欧の竜）,ファフニール Fáfnir,src/data/entries,2026-12-09
+gerd,G10570,ゲルズ,Gerðr,,,世界の神話,北欧神話の存在（巨人）,ゲルズ Gerðr,src/data/entries,2026-12-09
+gibeon,S00770,ギベオン,Gibeon,,,パワーストーン,パワーストーン（鉱物）,ギベオン Gibeon,src/data/entries,2026-12-09
+gigantes,G05800,ギガンテス,Gigantes,,,世界の神話,ギリシャ神話の巨人族,ギガンテス Gigantes,src/data/entries,2026-12-09
+gymir,G10580,ギュミル,Gymir,,,世界の神話,北欧神話の存在（巨人）,ギュミル Gymir,src/data/entries,2026-12-09
+haziel,A00780,ハジエル,Haziel,,,天使,天使,ハジエル Haziel,src/data/entries,2026-12-09
+heka,G15620,ヘカ,Heka,,,世界の神話,エジプト神話の神,ヘカ Heka,src/data/entries,2026-12-09
+howlite,S00740,ハウライト,Howlite,,,パワーストーン,パワーストーン（鉱物）,ハウライト Howlite,src/data/entries,2026-12-09
+hraesvelgr,G10610,フレースヴェルグ,Hræsvelgr,,,世界の神話,北欧神話の存在（巨人）,フレースヴェルグ Hræsvelgr,src/data/entries,2026-12-09
+hrungnir,G10590,フルングニル,Hrungnir,,,世界の神話,北欧神話の存在（巨人）,フルングニル Hrungnir,src/data/entries,2026-12-09
+jeliel,A00710,イェリエル,Jeliel,,,天使,天使,イェリエル Jeliel,src/data/entries,2026-12-09
+jorogumo,Y01890,絡新婦,じょろうぐも,,,妖怪,妖怪,絡新婦 じょろうぐも,src/data/entries,2026-12-09
+kanehawaii,G65180,カーネ,Kāne,,,世界の神話,ハワイの神,カーネ Kāne,src/data/entries,2026-12-09
+karna,G20910,カルナ,Karna,,,神,インドの叙事詩の英雄,カルナ Karna,src/data/entries,2026-12-09
+ku,G65190,クー,Kū,,,世界の神話,ハワイの神,クー Kū,src/data/entries,2026-12-09
+lelahel,A00750,レラエル,Lelahel,,,天使,天使,レラエル Lelahel,src/data/entries,2026-12-09
+libyanglass,S00780,リビアングラス,Libyan Desert Glass,,,パワーストーン,パワーストーン（鉱物）,リビアングラス Libyan Desert Glass,src/data/entries,2026-12-09
+mahasiah,A00740,マハシア,Mahasiah,,,天使,天使,マハシア Mahasiah,src/data/entries,2026-12-09
+mahisha,D20210,マヒシャ,Mahishasura,,,悪魔,悪魔（インド神話のアスラ）,マヒシャ Mahishasura,src/data/entries,2026-12-09
+maruts,G20840,マルト神群,Maruts,,,神,神（ヴェーダの神）,マルト神群 Maruts,src/data/entries,2026-12-09
+meretseger,G15610,メレトセゲル,Meretseger,,,世界の神話,エジプト神話の神,メレトセゲル Meretseger,src/data/entries,2026-12-09
+morion,S00760,モリオン,Morion,,,パワーストーン,パワーストーン（鉱物）,モリオン Morion,src/data/entries,2026-12-09
+motherofpearl,S00750,マザーオブパール,Mother of Pearl,,,パワーストーン,パワーストーン（鉱物）,マザーオブパール Mother of Pearl,src/data/entries,2026-12-09
+nemeanlion,M00830,ネメアの獅子,Nemean Lion,,,神獣・霊獣,幻獣（ギリシャ神話）,ネメアの獅子 Nemean Lion,src/data/entries,2026-12-09
+nerthus,G10560,ネルトゥス,Nerthus,,,世界の神話,ゲルマンの神（大地の女神）,ネルトゥス Nerthus,src/data/entries,2026-12-09
+niraikanai,G09520,ニライカナイ,にらいかない,,,神,神（琉球神道の他界）,ニライカナイ にらいかない,src/data/entries,2026-12-09
+ogama,Y01900,大蝦蟇,おおがま,,,妖怪,妖怪,大蝦蟇 おおがま,src/data/entries,2026-12-09
+onamazu,Y01950,大鯰,おおなまず,,,妖怪,妖怪,大鯰 おおなまず,src/data/entries,2026-12-09
+orthrus,M00820,オルトロス,Orthros,,,神獣・霊獣,幻獣（ギリシャ神話）,オルトロス Orthros,src/data/entries,2026-12-09
+phorcys,G05760,ポルキュス,Phorkys,,,世界の神話,ギリシャ神話の神（海の神）,ポルキュス Phorkys,src/data/entries,2026-12-09
+proteus,G05740,プロテウス,Proteus,,,世界の神話,ギリシャ神話の神（海の神）,プロテウス Proteus,src/data/entries,2026-12-09
+pushan,G20810,プーシャン,Pushan,,,神,神（ヴェーダの神）,プーシャン Pushan,src/data/entries,2026-12-09
+pytho,D30030,ピュートーン,Pytho,,,悪魔,悪魔,ピュートーン Pytho,src/data/entries,2026-12-09
+sachiel,A00610,サキエル,Sachiel,,,天使,天使,サキエル Sachiel,src/data/entries,2026-12-09
+satyr,G05780,サテュロス,Satyros,,,世界の神話,ギリシャ神話の精霊,サテュロス Satyros,src/data/entries,2026-12-09
+sazaeoni,Y01910,栄螺鬼,さざえおに,,,妖怪,妖怪,栄螺鬼 さざえおに,src/data/entries,2026-12-09
+serpentine,S00710,サーペンティン,Serpentine,,,パワーストーン,パワーストーン（鉱物）,サーペンティン Serpentine,src/data/entries,2026-12-09
+shinerikiyo,G09510,シネリキヨ,しねりきよ,,,神,神（琉球神道）,シネリキヨ しねりきよ,src/data/entries,2026-12-09
+shojo,Y01930,猩々,しょうじょう,,,妖怪,妖怪,猩々 しょうじょう,src/data/entries,2026-12-09
+sitael,A00720,シタエル,Sitael,,,天使,天使,シタエル Sitael,src/data/entries,2026-12-09
+sokar,G15600,ソカル,Sokar,,,世界の神話,エジプト神話の神,ソカル Sokar,src/data/entries,2026-12-09
+superseven,S00790,スーパーセブン,Super Seven,,,パワーストーン,パワーストーン（鉱物）,スーパーセブン Super Seven,src/data/entries,2026-12-09
+talos,G05810,タロス,Talos,,,世界の神話,ギリシャ神話の青銅の巨人,タロス Talos,src/data/entries,2026-12-09
+tengutsubute,Y01920,天狗礫,てんぐつぶて,,,妖怪,妖怪,天狗礫 てんぐつぶて,src/data/entries,2026-12-09
+thaumas,G05750,タウマス,Thaumas,,,世界の神話,ギリシャ神話の神（海の神）,タウマス Thaumas,src/data/entries,2026-12-09
+tvashtr,G20820,トヴァシュトリ,Tvashtr,,,神,神（ヴェーダの神）,トヴァシュトリ Tvashtr,src/data/entries,2026-12-09
+ushionna,Y01940,牛女,うしおんな,,,妖怪,妖怪,牛女 うしおんな,src/data/entries,2026-12-09
+utgardaloki,G10600,ウートガルザ・ロキ,Útgarða-Loki,,,世界の神話,北欧神話の存在（巨人の王）,ウートガルザ・ロキ Útgarða-Loki,src/data/entries,2026-12-09
+vehuiah,A00700,ヴェフヤー,Vehuiah,,,天使,天使,ヴェフヤー Vehuiah,src/data/entries,2026-12-09
+vritra,D20200,ヴリトラ,Vritra,,,悪魔,悪魔（インド神話のアスラ）,ヴリトラ Vritra,src/data/entries,2026-12-09
+zephon,A00620,ゼフォン,Zephon,,,天使,天使,ゼフォン Zephon,src/data/entries,2026-12-09

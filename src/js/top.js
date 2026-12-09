@@ -29,7 +29,7 @@ const TABS=[
 const ENI={"開運":["開","#e0a020"],"願いごと":["願","#c98a1a"],"守り本尊":["尊","#a8762a"],"厄除け":["守","#5a5a6a"],"勝運":["勝","#d23a1c"],"商売繁盛":["商","#c99a00"],"学業":["学","#2f6fd6"],"縁結び":["縁","#d6489a"],"健康":["健","#3f9b3a"],"心の安らぎ":["安","#3f9b8a"],"未来":["未","#8e3fa8"]};
 const GOOD=["開運","願いごと","守り本尊","厄除け","勝運","商売繁盛","学業","縁結び","健康","心の安らぎ","未来"];
 let tab="すべて",sub="",good="",q="",gs=[];
-let ga=[];const gmatch=e=>(!gs.length||gs.some(g=>e.en.includes(g)||e.sh.includes(g)))&&(!ga.length||ga.some(a=>e.at.includes(a)));const setA=a=>{ga=a;good=[...ga,...gs].join("・")};const setG=a=>{gs=a;good=[...ga,...gs].join("・")};
+let ga=[];const gmatch=e=>(!gs.length||gs.every(g=>e.en.includes(g)||e.sh.includes(g)))&&(!ga.length||ga.some(a=>e.at.includes(a)));const setA=a=>{ga=a;good=[...ga,...gs].join("・")};const setG=a=>{gs=a;good=[...ga,...gs].join("・")};
 let grp="すべて";
 try{const v=JSON.parse(localStorage.getItem("kz-tab")||"null");if(v&&TABS.some(t=>t[0]===v.t)){tab=v.t;sub=v.s||"";grp=v.g&&GROUPS.some(g=>g[0]===v.g)?v.g:"すべて"}}catch(_){}
 const save=()=>{try{localStorage.setItem("kz-tab",JSON.stringify({t:tab,s:sub,g:grp}))}catch(_){}};
@@ -39,12 +39,12 @@ const vlen=t=>[...t].reduce((a,c)=>a+(/[ -~｡-ﾟ]/.test(c)?.55:1),0);
 const fitName=(t,max=9)=>{t=t.replace(/（.+?）/,"");const n=vlen(t);if(n<=max)return `<span class="fit" style="--n:${Math.max(n,4).toFixed(2)}">${esc(t)}</span>`;
  const ch=[...t];let best=-1,bd=1e9;const kind=c=>/[ァ-ヿ]/.test(c)?"k":/[ぁ-ゟ]/.test(c)?"h":/[一-龯々]/.test(c)?"j":"o";
  for(let i=1;i<ch.length;i++){const a=ch[i-1],b=ch[i];let ok=/[・／ 　＝=]/.test(a)||b==="（";let w=ok?0:(kind(a)!==kind(b)&&kind(a)!=="o"&&kind(b)!=="o"?3:99);if(w>=99)continue;const d=Math.abs(vlen(ch.slice(0,i).join(""))-n/2)+w;if(d<bd){bd=d;best=i}}
- if(best<0)return `<span class="fit" style="--n:${n.toFixed(2)}">${esc(t)}</span>`;
+ if(best<0)best=Math.ceil(ch.length/2);
  const l1=ch.slice(0,best).join("").replace(/[ 　]$/,""),l2=ch.slice(best).join("").replace(/^[ 　]/,"");
  return `<span class="fit two" style="--n:${Math.max(vlen(l1),vlen(l2),4).toFixed(2)}">${esc(l1)}<br>${esc(l2)}</span>`};
 const cardDesign=(()=>{
-const T={"すべて":["#d4b77e","#211910","diamond"],"神":["#dabc7d","#211910","sun"],"仏":["#d7b36a","#41212c","lotus"],"神獣・霊獣":["#89c1a7","#10251f","cloud"],"神使":["#e0d3b3","#222222","gate"],"天使":["#c4d9ef","#192332","wing"],"悪魔":["#bd667a","#260c17","gothic"],"妖怪":["#aaa7c7","#171a28","moon"],"宇宙的存在":["#b1a0e7","#1b1731","galaxy"],"惑星":["#8baedb","#111d30","orbit"],"花":["#d5a9b7","#271922","flower"],"パワーストーン":["#b4a1d5","#22192c","gem"],"星座":["#a3b7eb","#151d32","star"],"数字":["#d4b687","#251e18","geometry"],"音・周波数":["#9fd2d4","#0f2224","orbit"],"チャクラ":["#d6a2c4","#2a1626","lotus"],"気・オーラ":["#a8d8c0","#0f2420","cloud"],"図形":["#c8b0ec","#1c1530","geometry"],"神具・法具":["#e0cc98","#221a10","gate"],"縁起物":["#eab0a0","#2a1414","flower"],"神秘":["#c8b0ec","#1c1530","geometry"],"元素":["#a8c4ec","#101a2c","geometry"],"神・仏":["#e6ca8b","#211910","lotus"],"神獣・神使":["#89c5ac","#10251f","cloud"],"霊":["#bea2d8","#21172a","moon"],"宇宙":["#91b7e8","#111d30","orbit"],"自然":["#a8c88e","#1c2817","flower"],"エネルギー":["#9fd2d4","#0f2224","orbit"],"科学":["#a8c4ec","#101a2c","geometry"],"占い":["#d8acd9","#2b192d","geometry"]};const theme=k=>T[k]||T['すべて'];const style=k=>`--c:${theme(k)[0]};--b:${theme(k)[1]}`;
-const cpaths={sun:'M0 24V0H24 M4 19V4H19 M0 11Q14 15 11 0 M7 7L17 17',lotus:'M0 25V0H25 M1 1Q23 1 9 16Q13 3 1 1 M1 1Q1 23 16 9Q3 13 1 1 M3 3Q15 4 15 15Q4 15 3 3',cloud:'M0 24V0H24 M0 13Q10 20 12 9Q12 2 5 5Q1 9 7 10 M13 0Q20 10 9 12',gate:'M0 24V0H24 M4 4H21 M7 4V19 M4 9H17 M12 9V21',wing:'M0 26V0H26 M2 2Q8 15 25 6 M2 2Q15 8 6 25 M5 5Q14 12 20 10 M5 5Q12 14 10 20',gothic:'M0 25L3 3L25 0 M0 0L17 17L4 0 M0 4L17 17L0 0 M5 24L7 7L24 5',moon:'M0 24V0H24 M13 2A11 11 0 1 0 2 13A9 9 0 0 1 13 2Z M16 5L20 9M18 3V11',galaxy:'M0 22A22 22 0 0 0 22 0 M0 16A16 16 0 0 0 16 0 M0 0L17 17 M10 5L12 10L17 12L12 14L10 19L8 14L3 12L8 10Z',orbit:'M0 24V0H24 M2 17Q0 2 17 2 M6 21Q2 5 21 6 M8 8L19 19',flower:'M0 25V0H25 M3 3Q20 1 12 12Q1 20 3 3 M3 3Q15 9 20 20 M9 9Q18 6 17 15',gem:'M0 25V0H25 M0 0L13 4L17 17L4 13Z M13 4L4 13 M0 0L17 17 M0 19L19 0',star:'M0 25V0H25 M4 4L16 10L9 18 M4 4H8M6 2V6 M14 10H18M16 8V12',geometry:'M0 25V0H25 M4 4H20V20H4Z M4 4L20 20M20 4L4 20',diamond:'M0 24V0H24 M0 0L16 16L4 16Z'};
+const T={"すべて":["#d4b77e","#211910","diamond"],"神":["#dabc7d","#211910","sun"],"仏":["#d7b36a","#41212c","lotus"],"神獣・霊獣":["#89c1a7","#10251f","cloud"],"神使":["#e0d3b3","#222222","gate"],"天使":["#c4d9ef","#192332","wing"],"悪魔":["#bd667a","#260c17","gothic"],"妖怪":["#aaa7c7","#171a28","moon"],"宇宙的存在":["#b1a0e7","#1b1731","galaxy"],"惑星":["#8baedb","#111d30","orbit"],"花":["#d5a9b7","#271922","flower"],"パワーストーン":["#b4a1d5","#22192c","gem"],"星座":["#a3b7eb","#151d32","star"],"数字":["#d4b687","#251e18","kazu"],"音・周波数":["#9fd2d4","#0f2224","orbit"],"チャクラ":["#d6a2c4","#2a1626","lotus"],"気・オーラ":["#a8d8c0","#0f2420","cloud"],"図形":["#c8b0ec","#1c1530","geometry"],"神具・法具":["#e0cc98","#221a10","gate"],"縁起物":["#eab0a0","#2a1414","flower"],"神秘":["#c8b0ec","#1c1530","geometry"],"元素":["#a8c4ec","#101a2c","geometry"],"神・仏":["#e6ca8b","#211910","lotus"],"神獣・神使":["#89c5ac","#10251f","cloud"],"霊":["#bea2d8","#21172a","moon"],"宇宙":["#91b7e8","#111d30","orbit"],"自然":["#a8c88e","#1c2817","flower"],"エネルギー":["#9fd2d4","#0f2224","orbit"],"科学":["#a8c4ec","#101a2c","geometry"],"占い":["#d8acd9","#2b192d","geometry"]};const theme=k=>T[k]||T['すべて'];const style=k=>`--c:${theme(k)[0]};--b:${theme(k)[1]}`;
+const cpaths={"sun": "M0 24V0H24 M3 10A7 7 0 0 0 10 3 M11.9 4.3L21.8 5.6 M11.3 6.4L16.0 8.2 M10.3 8.3L18.4 14.2 M8.8 9.9L12.0 13.7 M6.9 11.1L11.3 20.1 M4.9 11.8L5.9 16.7", "lotus": "M0 25V0H25 M3 3Q17 4 16 16Q4 17 3 3Z M3 3L12 12 M8 3Q20 2 22 10 M3 8Q2 20 10 22", "cloud": "M0 24V0H24 M4 11Q4 4 11 4Q16 4 16 9Q16 13 12 13Q9 13 9 10.5Q9 8.5 11 8.5 M16 9Q21 9 22 4 M4 11Q4 17 9 21", "gate": "M0 24V0H24 M4 4H21 M7 4V19 M4 9H17 M12 9V21", "wing": "M0 26V0H26 M3 3Q9 15 23 8 M3 3Q15 9 8 23 M6 6Q13 11 18 10 M6 6Q11 13 10 18", "gothic": "M0 25V0H25 M4 22V12Q4 4 12 4H22 M9 22V14Q9 9 14 9H22 M14.5 14.5L18.5 18.5 M18.5 14.5L14.5 18.5", "moon": "M0 24V0H24 M10.78 5.11A7 7 0 1 0 18.89 13.22A5.6 5.6 0 0 1 10.78 5.11Z M20 17.6L20.6 19.4L22.4 20L20.6 20.6L20 22.4L19.4 20.6L17.6 20L19.4 19.4Z", "galaxy": "M0 22V0H22 M3 13A10 10 0 0 0 13 3 M3 19A16 16 0 0 0 19 3 M9 5.6L9.85 8.15L12.4 9L9.85 9.85L9 12.4L8.15 9.85L5.6 9L8.15 8.15Z", "orbit": "M0 24V0H24 M3 13A10 10 0 0 0 13 3 M3 20A17 17 0 0 0 20 3 M13 11a2 2 0 1 0 0.01 0 M7.5 17.5a1.5 1.5 0 1 0 0.01 0", "flower": "M0 25V0H25 M11 11Q12.63 6.27 15.57 4.93L15.53 6.47L17.07 6.43Q15.73 9.37 11 11M11 11Q16.0 11.09 18.19 13.47L16.7 13.91L17.23 15.36Q14.01 14.99 11 11M11 11Q12.46 15.78 10.87 18.6L10.0 17.32L8.78 18.27Q8.13 15.1 11 11M11 11Q6.9 13.87 3.73 13.22L4.68 12.0L3.4 11.13Q6.22 9.54 11 11M11 11Q7.01 7.99 6.64 4.77L8.09 5.3L8.53 3.81Q10.91 6.0 11 11", "gem": "M0 25V0H25 M3 3L13 7L17 17L7 13Z M3 3L17 17 M13 7L7 13", "star": "M0 25V0H25 M11 5L12.5 9.5L17 11L12.5 12.5L11 17L9.5 12.5L5 11L9.5 9.5Z M20 2L20.5 3.5L22 4L20.5 4.5L20 6L19.5 4.5L18 4L19.5 3.5Z M4 18L4.5 19.5L6 20L4.5 20.5L4 22L3.5 20.5L2 20L3.5 19.5Z", "geometry": "M0 25V0H25 M3 18A15 15 0 0 0 18 3 M3 11A8 8 0 0 0 11 3 M13 15a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", "diamond": "M0 24V0H24 M3 3L15 7L15 15L7 15Z M3 3L15 15", "kazu": "M0 24V0H24 M4 4H20 M4 8.5H15 M4 13H10 M4 4V20 M8.5 4V15 M13 4V10"};
 function frame(k,plate=false){const motif=theme(k)[2], w=plate?400:120,h=plate?185:190,scale=plate?1.5:1;return `<svg class="frame" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" fill="none" stroke="currentColor" aria-hidden="true"><path d="M12 4H${w-12}L${w-4} 12V${h-12}L${w-12} ${h-4}H12L4 ${h-12}V12Z" stroke-width="${plate?1.5:.8}" vector-effect="non-scaling-stroke"/><path d="M15 8H${w-15}L${w-8} 15V${h-15}L${w-15} ${h-8}H15L8 ${h-15}V15Z" stroke-width=".5" opacity=".65" vector-effect="non-scaling-stroke"/>${[[9,9,0],[w-9,9,90],[w-9,h-9,180],[9,h-9,270]].map(([x,y,r])=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(${scale})" stroke-width=".8" opacity=".8"><path d="${cpaths[motif]||cpaths.diamond}"/></g>`).join('')}<path d="M${w/2-5} ${h-7}L${w/2} ${h-12}L${w/2+5} ${h-7}L${w/2} ${h-2}Z" fill="currentColor" opacity=".85"/></svg>`}
 /* 一覧カードの紋章用：カテゴリ紋様（角飾りから外側のL字を除いたもの） */
 const glyph=k=>(cpaths[theme(k)[2]]||cpaths.diamond).replace(/^M0 \d+V0H\d+ ?/,"");
@@ -94,11 +94,65 @@ const cardRing=e=>{
  let o="";for(let i=0;i<n;i++){const a=a0+i*360/n;
   o+=`<g transform="rotate(${a}) translate(0 -81) rotate(-135) scale(.44) translate(-12 -12)"><path d="${g}"/></g><circle r="1.6" transform="rotate(${a+180/n}) translate(0 -88)" fill="currentColor" stroke="none"/>`}
  return `<svg class="emb-ring" viewBox="-100 -100 200 200" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle r="95" stroke-width=".9" opacity=".6"/><circle r="91" stroke-width=".5" opacity=".35"/><g stroke-width="1.6" opacity=".8">${o}</g><circle r="71" style="stroke:var(--c)" stroke-width="1.2" opacity=".75"/><circle r="75" style="stroke:var(--c)" stroke-width=".5" opacity=".5"/></svg>`};
+/* テーマのシンボル（24×24・線画）。色は vocab.js の NE の色を使う */
+const THEME_ICON={
+ "愛":'<path d="M12 20C5 15 3 11.5 4.5 8.5 6 5.5 10 5.5 12 9c2-3.5 6-3.5 7.5-.5C21 11.5 19 15 12 20Z"/>',
+ "慈悲":'<path d="M12 19C8 16 7 12 12 5c5 7 4 11 0 14Z"/><path d="M12 19C6 19 3 15 3 11c4 0 7 3 9 8Zm0 0c6 0 9-4 9-8-4 0-7 3-9 8Z"/>',
+ "癒やし":'<path d="M5 19C5 10 10 5 19 5c0 9-5 14-14 14Z"/><path d="M5 19 14 10"/>',
+ "勇気":'<path d="M12 21c-4 0-6-3-6-6 0-4 4-6 4-11 3 2 5 5 5 8 1-1 1.5-2 1.5-3 1.5 1.5 1.5 3.5 1.5 6 0 3-2 6-6 6Z"/>',
+ "守護":'<path d="M12 3 19 6v5c0 5-3 8-7 10-4-2-7-5-7-10V6Z"/><path d="M12 8v8M9 11h6"/>',
+ "浄化":'<path d="M12 3C9 8 6 11 6 14.5a6 6 0 0 0 12 0C18 11 15 8 12 3Z"/><path d="M9.5 15a2.5 2.5 0 0 0 2.5 2.5"/>',
+ "豊かさ":'<path d="M12 21V8"/><path d="M12 8c-2-1-3-3-2-5 2 1 3 3 2 5Zm0 0c2-1 3-3 2-5-2 1-3 3-2 5Z"/><path d="M12 13c-3 0-4.5-2-4.5-4 2.5 0 4 1.5 4.5 4Zm0 0c3 0 4.5-2 4.5-4-2.5 0-4 1.5-4.5 4Zm0 4c-3 0-4.5-2-4.5-4 2.5 0 4 1.5 4.5 4Zm0 0c3 0 4.5-2 4.5-4-2.5 0-4 1.5-4.5 4Z"/>',
+ "調和":'<circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a4.25 4.25 0 0 1 0 8.5 4.25 4.25 0 0 0 0 8.5"/><circle cx="12" cy="7.75" r="1" fill="currentColor"/><circle cx="12" cy="16.25" r="1"/>',
+ "智慧":'<path d="M2.5 12S6 6 12 6s9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="3"/>',
+ "自由":'<path d="M2.5 8.5c3.5-.5 7 1.5 9.5 5.5 2.5-4 6-6 9.5-5.5-4 1.5-7 4.5-9.5 9.5C9.5 13 6.5 10 2.5 8.5Z"/><path d="M12 14v-3.5"/><circle cx="12" cy="9" r="1.2"/>',
+ "変容":'<path d="M12 7v12"/><path d="M12 11C9 5 4 5 4 8s3 4 8 3Zm0 0c3-6 8-6 8-3s-3 4-8 3Zm0 1c-4 0-7 2-6 5s4 1 6-5Zm0 0c4 0 7 2 6 5s-4 1-6-5Z"/>',
+ "成長":'<path d="M12 21v-9"/><path d="M12 12C12 8 9 6 5 6c0 4 3 6 7 6Zm0-2c0-4 3-6 7-6 0 4-3 6-7 6Z"/><path d="M8 21h8"/>',
+ "決断力":'<path d="M12 2.5 14 5v11h-4V5Z"/><path d="M7 16h10M12 16v5M10.5 21h3"/>',
+ "生命力":'<circle cx="12" cy="12" r="4"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/>',
+ "直感":'<path d="M15 3.5a8.5 8.5 0 1 0 5.5 14A7 7 0 0 1 15 3.5Z"/><path d="M18 6.5l.6 1.4 1.4.6-1.4.6-.6 1.4-.6-1.4-1.4-.6 1.4-.6Z" fill="currentColor"/>',
+ "恐れ":'<circle cx="12" cy="12" r="8.5"/><path d="M9 10h.01M15 10h.01" stroke-width="2.6"/><path d="M8.5 16c1-1 2-1 2.5 0s1.5 1 2.5 0 2-1 2.5 0"/>',
+ "不安":'<path d="M7 14a4 4 0 1 1 .8-7.9A5.5 5.5 0 0 1 18.5 7 3.5 3.5 0 0 1 18 14Z"/><path d="M8 17l-1 3M12 17l-1 3M16 17l-1 3"/>',
+ "執着":'<rect x="2.5" y="9" width="10" height="6" rx="3"/><rect x="11.5" y="9" width="10" height="6" rx="3"/>',
+ "孤独":'<circle cx="12" cy="7" r="3"/><path d="M6.5 21c0-4 2.5-7 5.5-7s5.5 3 5.5 7"/><path d="M2 21h20"/>',
+ "自己否定":'<circle cx="12" cy="8" r="3"/><path d="M6.5 20c0-3.5 2.5-6 5.5-6s5.5 2.5 5.5 6"/><path d="M4 4l16 16"/>',
+ "自己受容":'<path d="M12 20C5 15 3 11.5 4.5 8.5 6 5.5 10 5.5 12 9c2-3.5 6-3.5 7.5-.5C21 11.5 19 15 12 20Z"/><circle cx="12" cy="12" r="10"/>',
+ "怒り":'<path d="M9 3v4c0 1-1 2-2 2H3M15 3v4c0 1 1 2 2 2h4M9 21v-4c0-1-1-2-2-2H3M15 21v-4c0-1 1-2 2-2h4"/>',
+ "嫉妬":'<path d="M2.5 13S6 8 12 8s9.5 5 9.5 5-3.5 5-9.5 5-9.5-5-9.5-5Z"/><circle cx="12" cy="13" r="2.6"/><path d="M5 7l3 2M19 7l-3 2"/>',
+ "欲望":'<path d="M9 4h6l-1.5 3c4 1.5 6 5 6 8.5 0 3-2 4.5-7.5 4.5S4.5 18.5 4.5 15.5c0-3.5 2-7 6-8.5Z"/><path d="M10 13.5c0-1 1-1.5 2-1.5s2 .5 2 1.5-4 1-4 2.5 1 1.5 2 1.5 2-.5 2-1.5M12 10.5v1.5M12 17v1"/>',
+ "依存":'<path d="M8 3v5M12 3v5M6 8h8v3a4 4 0 0 1-8 0Z"/><path d="M10 15v3c0 2 1.5 3 3.5 3H20"/>',
+ "傲慢":'<path d="M3 9l4 3 5-7 5 7 4-3-2 10H5Z"/><path d="M5 19h14"/>',
+ "怠惰":'<path d="M4 6h6l-6 7h6M13 11h4l-4 5h4M18 4h3l-3 3.5h3"/>',
+ "人間関係":'<circle cx="8" cy="8" r="2.8"/><circle cx="16" cy="8" r="2.8"/><path d="M3 20c0-4 2.2-7 5-7 1.6 0 3 1 4 2.5 1-1.5 2.4-2.5 4-2.5 2.8 0 5 3 5 7"/>',
+ "過去":'<path d="M6 3h12M6 21h12M7 3c0 5 5 6 5 9s-5 4-5 9M17 3c0 5-5 6-5 9s5 4 5 9"/><path d="M9 19h6"/>',
+ "試練":'<path d="M3 20h4v-4h4v-4h4V8h4V4"/><path d="M19 4v-.5M19 4l2-1"/>',
+ "迷い":'<path d="M12 22V3"/><path d="M12 5h7l2 2-2 2h-7M12 11H5l-2 2 2 2h7"/>',
+ "悲しみ":'<path d="M4 9c2 2 6 2 8 0M12 9c2 2 6 2 8 0"/><path d="M8 13c-1.5 2.5-2.5 4-2.5 5.2a2.5 2.5 0 0 0 5 0c0-1.2-1-2.7-2.5-5.2Z"/>',
+ "幸運":'<path d="M12 12C9 12 6 10 7 7s5-2 5 5Zm0 0c0-3 2-6 5-5s2 5-5 5Zm0 0c3 0 6 2 5 5s-5 2-5-5Zm0 0c0 3-2 6-5 5s-2-5 5-5Z"/><path d="M12 12c1 3 2 6 5 9"/>'
+};
+const THEME_COL=Object.fromEntries([...NE,...NT].map(([n,,c])=>[n,c]));
+const themeSvg=(n,cls="")=>`<svg${cls?` class="${cls}"`:""} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="--tc:${THEME_COL[n]}" aria-hidden="true">${THEME_ICON[n]}</svg>`;
+const themeIcons=e=>{const t=(e.en||[]).filter(n=>THEME_ICON[n]).slice(0,4);return t.length?`<span class="thm" aria-label="テーマ：${t.join("・")}">${t.map(n=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="--tc:${THEME_COL[n]}"><title>${n}</title>${THEME_ICON[n]}</svg>`).join("")}</span>`:`<span class="thm" aria-hidden="true"></span>`};
 const card=e=>{
  const seal=Object.hasOwn(sevenBuddhaSeals,e.id)?sevenBuddhaSeals[e.id]:null;
  const stamp=seal?`<svg viewBox="22 16 176 176" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g stroke-width="1.65">${seal.art}</g></svg>`:e.id==="satan"?`<span class="stamp-satan-glyph">${e.ch}</span>`:e.ch;
  const yomi=String(e.yomi||"").split("／")[0].trim();
- return `<a class="card vc em${seal?" seven-buddha-card":""}" data-kind="${esc(kd(e))}" href="#${e.id}" style="--c:${seal?seal.wash.slice(0,7):e.col};--k:${(TICON[kd(e)]||["","#c9a24a"])[1]};--frame-color:${cardDesign.theme(kd(e))[0]}${seal?`;--seal-ink:${seal.ink};--seal-wash:${seal.wash}`:""}">${cardDesign.frame(kd(e))}<span class="thumb emb" aria-hidden="true">${cardRing(e)}<span class="stamp" style="--c:${seal?seal.wash.slice(0,7):e.col}">${stamp}</span>${yomi?`<span class="emb-yomi${[...yomi].length>11?" long":""}">${esc(yomi)}</span>`:""}</span><small class="no">${e.no}</small><b>${fitName(e.name)}</b></a>`;
+ return `<a class="card vc em${seal?" seven-buddha-card":""}" data-kind="${esc(kd(e))}" href="#${e.id}" title="${esc(e.name)}${yomi?`（${esc(yomi)}）`:""}${(e.en||[]).length?`\nテーマ：${esc(e.en.join("・"))}`:""}" style="--c:${seal?seal.wash.slice(0,7):e.col};--k:${(TICON[kd(e)]||["","#c9a24a"])[1]};--frame-color:${cardDesign.theme(kd(e))[0]}${seal?`;--seal-ink:${seal.ink};--seal-wash:${seal.wash}`:""}">${cardDesign.frame(kd(e))}<span class="thumb emb" aria-hidden="true">${cardRing(e)}<span class="stamp" style="--c:${seal?seal.wash.slice(0,7):e.col}">${stamp}</span>${yomi?`<span class="emb-yomi${[...yomi].length>11?" long":""}">${esc(yomi)}</span>`:""}</span><small class="no">${e.no}</small>${entSym(e)}<b>${fitName(e.name)}</b></a>`;
+};
+/* スマートフォン版の一覧行：シンボル・読み・名前・分類／中分類・矢印（画像は読み込まない） */
+const rowCls=new Map();
+const rowClass=e=>{if(rowCls.has(e.id))return rowCls.get(e.id);let v;
+ if(e.fortune)v=e.kind+(e.fsub?"／"+e.fsub:"");
+ else{const T=TABS.find(t=>t[0]!=="すべて"&&t[1](e)),S=T&&T[2].find(x=>x[1](e));v=T?T[0]+(S?"／"+S[0]:""):kd(e)}
+ rowCls.set(e.id,v);return v};
+const ROW_ARROW='<svg class="ri-arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>';
+const row=e=>{
+ if(e.fortune){const x=e.fortune.item,c=x.color||"#d8acd9";
+  return `<a class="ri" href="#${esc(e.id)}" data-kind="${esc(e.kind)}" style="--rc:${c};--sc:${c}"><span class="ri-sym" aria-hidden="true">${esc(x.symbol||"札")}</span><span class="ri-txt"><b class="ri-name">${esc(e.name)}</b><small class="ri-cat">${esc(rowClass(e))}</small></span>${ROW_ARROW}</a>`}
+ const k=kd(e),seal=Object.hasOwn(sevenBuddhaSeals,e.id)?sevenBuddhaSeals[e.id]:null;
+ const sym=seal?`<svg viewBox="22 16 176 176" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="2.4">${seal.art}</g></svg>`:esc(e.ch||"");
+ const yomi=String(e.yomi||"").split("／")[0].trim();
+ return `<a class="ri" href="#${esc(e.id)}" data-kind="${esc(k)}" style="--rc:${cardDesign.theme(k)[0]};--sc:${seal?seal.wash.slice(0,7):e.col}${seal?`;--si:${seal.ink}`:""}"><span class="ri-sym${seal?" seal":""}" aria-hidden="true">${sym}</span><span class="ri-txt">${yomi?`<small class="ri-yomi">${esc(yomi)}</small>`:""}<b class="ri-name">${esc(e.name)}</b><small class="ri-cat">${esc(rowClass(e))}</small></span>${ROW_ARROW}</a>`;
 };
 const curTab=()=>TABS.find(t=>t[0]===tab)||TABS[0];
 const TICON={"すべて":["全","#c9361b"],"神":["神","#c98a1a"],"仏":["仏","#b8862a"],"天使":["翼","#6a8ad0"],"悪魔":["魔","#a8203a"],"宇宙的存在":["星","#6a5ad0","宇宙"],"妖怪":["妖","#d0602a"],"神獣・霊獣":["獣","#2f9a6a","神獣"],"パワーストーン":["石","#9a5ad0","石"],"惑星":["惑","#3a6ad8"],"星座":["座","#4a5ab0"],"数字":["数","#d07a1a"],"タロットカード":["札","#b99ad9"],"神使":["使","#c87a3a"],"花":["花","#d06a9a"],"音・周波数":["音","#2a9aa0"],"チャクラ":["輪","#b0508a"],"気・オーラ":["気","#3fa88a"],"図形":["図","#8a6ad0"],"神具・法具":["具","#b8902a"],"縁起物":["福","#d0503a"],"元素":["元","#4a8ad8"]};
@@ -115,10 +169,25 @@ const renderTabs=()=>{document.body&&document.body.dataset&&(document.body.datas
  const gF=e=>grp==="すべて"||GROUPS.find(g=>g[0]===grp)[1].includes(kindOf(e));
  $("tabs").innerHTML=[["すべて",null,"全","#c9361b"],...GROUPS].map(([n,cats,ic,col])=>{const c=allEntries().filter(e=>inGroup(e,n)).length;return `<button role="tab" data-g="${n}" aria-selected="${!isKinshipRoute()&&n===grp}" style="--c:${col}"><i aria-hidden="true">${ic}</i><span class="ln">${n}</span><span class="sn" aria-hidden="true">${n}</span><small>${c}</small></button>`}).join("")+(KINSHIP_ENABLED?`<button type="button" role="tab" data-kinship aria-selected="${isKinshipRoute()}" style="--c:#c5a675"><i aria-hidden="true">系</i><span class="ln">家系図</span><span class="sn" aria-hidden="true">家系図</span></button>`:"");
  const T=curTab();const cats=grp==="すべて"?TABS.slice(1).map(t=>t[0]):GROUPS.find(g=>g[0]===grp)[1];
- const row1=[["すべて",e=>gF(e)],...cats.map(c=>[c,TABS.find(t=>t[0]===c)[1]])].map(([n,f])=>{const c=allEntries().filter(e=>gF(e)&&f(e)).length;const ic=TICON[n]||["","#c9a24a"];return `<button data-c="${n}" aria-pressed="${n===tab}" style="--c:${ic[1]}">${n}<small>${c}</small></button>`}).join("");
- const row2=T[2].length&&tab!=="すべて"?[["すべて",T[1]],...T[2]].map(([n,f])=>{const c=allEntries().filter(e=>T[1](e)&&f(e)).length;const v=n==="すべて"?"":n;return `<button data-s="${v}" aria-pressed="${v===sub}">${n}<small>${c}</small></button>`}).join(""):"";
- $("subtabs").innerHTML=`<div class="crow">${row1}</div>${row2?`<div class="srow">${row2}</div>`:""}`;layerShiori();
- $("subtabs").hidden=false;typeof paintTop==="function"&&paintTop();keepSel();};
+ const opt1=[["すべて",e=>gF(e)],...cats.map(c=>[c,TABS.find(t=>t[0]===c)[1]])].map(([n,f])=>[n,allEntries().filter(e=>gF(e)&&f(e)).length]);
+ const opt2=T[2].length&&tab!=="すべて"?[["すべて",T[1]],...T[2]].map(([n,f])=>[n,allEntries().filter(e=>T[1](e)&&f(e)).length]):[];
+ const row1=opt1.map(([n,c])=>{const ic=TICON[n]||["","#c9a24a"];return `<button data-c="${n}" aria-pressed="${n===tab}" style="--c:${ic[1]}">${n}<small>${c}</small></button>`}).join("");
+ const row2=opt2.map(([n,c])=>{const v=n==="すべて"?"":n;return `<button data-s="${v}" aria-pressed="${v===sub}">${n}<small>${c}</small></button>`}).join("");
+ /* スマートフォン版：カテゴリ・中分類はプルダウン（PCでは CSS で隠す） */
+ const spsel=`<div class="spsel"><label class="${tab!=="すべて"?"on":""}"><span>カテゴリ</span><select data-sp="c" aria-label="カテゴリ">${opt1.map(([n,c])=>`<option value="${esc(n)}"${n===tab?" selected":""}>${esc(n)}（${c}）</option>`).join("")}</select></label><label class="${sub?"on":""}"><span>中分類</span><select data-sp="s" aria-label="中分類"${opt2.length?"":" disabled"}>${opt2.length?opt2.map(([n,c])=>{const v=n==="すべて"?"":n;return `<option value="${esc(v)}"${v===sub?" selected":""}>${esc(n)}（${c}）</option>`}).join(""):`<option>${tab==="すべて"?"カテゴリを選択":"なし"}</option>`}</select></label></div>`;
+ $("subtabs").innerHTML=`${spsel}<div class="crow">${row1}</div>${row2?`<div class="srow">${row2}</div>`:""}`;layerShiori();
+ $("subtabs").hidden=false;renderSide();typeof paintTop==="function"&&paintTop();keepSel();};
+/* PC：左サイドバーのカテゴリ（大分類 › 中分類 › 小分類 のツリー。▸で開閉、選択中の枝は自動で開く） */
+const sideOpen=new Set();let sideLast="";
+const renderSide=()=>{const el=$("side");if(!el)return;const n=f=>allEntries().filter(f).length;
+ /* 選んだ分類が変わったときだけ、その枝を自動で開く（閉じた状態は再描画で戻さない） */
+ const pk=grp+"|"+tab;if(pk!==sideLast){sideLast=pk;if(grp!=="すべて")sideOpen.add("g:"+grp);if(tab!=="すべて")sideOpen.add("c:"+tab)}
+ const CHEV='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5L10.5 8 6 12.5"/></svg>';
+ const tog=(key,label,has)=>has?`<button type="button" class="stg" data-tg="${esc(key)}" aria-expanded="${sideOpen.has(key)}" aria-label="${esc(label)}の内訳を開閉">${CHEV}</button>`:`<span class="stg-sp" aria-hidden="true"></span>`;
+ const item=(attr,on,ic,col,label,c,cls)=>`<button type="button" class="${cls}" ${attr} aria-current="${on}" style="--c:${col}">${ic?`<i aria-hidden="true">${ic}</i>`:""}<span>${label}</span><small>${c}</small></button>`;
+ el.innerHTML=`<p class="side-h">カテゴリ</p>`+`<div class="srw">${tog("","",false)}${item('data-sg="すべて"',grp==="すべて"&&tab==="すべて","全","#c9361b","すべて",allEntries().length,"sg")}</div>`+GROUPS.map(([g,cats,ic,col])=>{const gk="g:"+g;
+  return `<div class="sgp${sideOpen.has(gk)?" open":""}"><div class="srw">${tog(gk,g,true)}${item(`data-sg="${g}"`,grp===g&&tab==="すべて",ic,col,g,n(e=>inGroup(e,g)),"sg")}</div><div class="scs">${cats.map(c=>{const T=TABS.find(t=>t[0]===c);if(!T)return"";const ck="c:"+c,subs=T[2]||[];
+   return `<div class="scp${sideOpen.has(ck)?" open":""}"><div class="srw">${tog(ck,c,subs.length>0)}${item(`data-sc="${c}"`,tab===c&&!sub,"",(TICON[c]||["","#c9a24a"])[1],c,n(e=>T[1](e)),"sc")}</div>${subs.length?`<div class="sss">${subs.map(([s,f])=>item(`data-sc="${c}" data-ss="${esc(s)}"`,tab===c&&sub===s,"","",s,n(e=>T[1](e)&&f(e)),"ss")).join("")}</div>`:""}</div>`}).join("")}</div></div>`}).join("")};
 /* 中分類のしおり：折り返した2段目を1段目の下に重ねる（PC） */
 const layerShiori=()=>{const r=document.querySelector("#subtabs .crow");if(!r)return;const bs=[...r.querySelectorAll("button")];if(!bs.length)return;
  bs.forEach(b=>b.classList.remove("lower"));const t0=bs[0].offsetTop;bs.forEach((b,i)=>{b.style.zIndex=String(bs.length-i);if(b.offsetTop>t0+4)b.classList.add("lower")})};
@@ -128,20 +197,26 @@ const VD_FAV_KEY="yaoyorozu-favorites-v1",VD_BOOKMARK='<svg viewBox="0 0 24 28" 
 let vdFavorites=new Set(),vdFavMode=false,vdStorageOK=true;
 try{const a=JSON.parse(localStorage.getItem(VD_FAV_KEY)||"[]");if(Array.isArray(a))vdFavorites=new Set(a.filter(x=>typeof x==="string"))}catch(_){vdStorageOK=false}
 const vdFavButton=e=>`<button type="button" class="vd-bookmark vd-detail-fav" data-vd-fav="${esc(e.id)}" aria-pressed="${vdFavorites.has(e.id)}" aria-label="${vdFavorites.has(e.id)?"お気に入り解除":"お気に入り登録"}" title="${vdFavorites.has(e.id)?"お気に入り解除":"お気に入り登録"}">${VD_BOOKMARK}</button><span class="vd-storage" role="status" ${vdStorageOK?"hidden":""}>端末に保存できません</span>`;
-const vdSyncFav=()=>{$("fav-open").setAttribute("aria-pressed",String(vdFavMode));document.querySelectorAll("[data-vd-fav]").forEach(b=>{const yes=vdFavorites.has(b.dataset.vdFav),label=yes?"お気に入り解除":"お気に入り登録";b.setAttribute("aria-pressed",String(yes));b.setAttribute("aria-label",label);b.title=label});document.querySelectorAll(".vd-storage").forEach(b=>b.hidden=vdStorageOK)};
+/* スマートフォン版の画面下メニュー：いま見ている場所を示す */
+const spNavSync=()=>{const n=$("spnav");if(!n)return;const fav=vdFavMode&&!location.hash.slice(1);document.body.classList.toggle("vd-fav",fav);
+ n.querySelector("[data-spnav=zukan]").toggleAttribute("aria-current",!fav);if(!fav)n.querySelector("[data-spnav=zukan]").setAttribute("aria-current","page");
+ n.querySelector("[data-spnav=fav]").setAttribute("aria-pressed",String(fav))};
+const vdSyncFav=()=>{$("fav-open").setAttribute("aria-pressed",String(vdFavMode));spNavSync();document.querySelectorAll("[data-vd-fav]").forEach(b=>{const yes=vdFavorites.has(b.dataset.vdFav),label=yes?"お気に入り解除":"お気に入り登録";b.setAttribute("aria-pressed",String(yes));b.setAttribute("aria-label",label);b.title=label});document.querySelectorAll(".vd-storage").forEach(b=>b.hidden=vdStorageOK)};
 const vdLeaveFav=()=>{vdFavMode=false;vdSyncFav()};
 const vdScrollFav=()=>$("count")?.scrollIntoView({block:"start"});
 const CARD_BATCH_SIZE=36;
 let cardObserver=null;
 const stopCardObserver=()=>{cardObserver?.disconnect();cardObserver=null};
-const renderCardBatches=entries=>{
+let cardsShown=0; /* 表示済みの件数（一覧に戻ったときの位置の復元に使う） */
+const renderCardBatches=(entries,min=0)=>{
  stopCardObserver();
- const cards=$("cards"),more=$("cards-more");
+ const cards=$("cards"),more=$("cards-more"),sp=isSP(),size=sp?60:CARD_BATCH_SIZE;
+ cards.classList.toggle("rows",sp);
  let shown=0;
  const append=()=>{
-  const next=entries.slice(shown,shown+CARD_BATCH_SIZE);
-  cards.insertAdjacentHTML("beforeend",next.map(entry=>entry.fortune?entry.fortune.src.card(entry.fortune.item):card(entry)).join(""));
-  shown+=next.length;
+  const next=entries.slice(shown,Math.max(shown+size,min));min=0;
+  cards.insertAdjacentHTML("beforeend",next.map(entry=>sp?row(entry):entry.fortune?entry.fortune.src.card(entry.fortune.item):card(entry)).join(""));
+  shown+=next.length;cardsShown=shown;
   more.hidden=shown>=entries.length;
   if(more.hidden){
    if(document.activeElement===more)cards.lastElementChild?.focus({preventScroll:true});
@@ -154,12 +229,16 @@ const renderCardBatches=entries=>{
  if(!more.hidden&&typeof IntersectionObserver==="function"){
   const observer=new IntersectionObserver(([entry])=>{
    if(cardObserver===observer&&entry.isIntersecting)append();
-  },{rootMargin:"0px 240px 480px"});
+  },{rootMargin:sp?"0px 0px 1200px":"0px 240px 480px"});
   cardObserver=observer;
   observer.observe(more);
  }
 };
-const list=()=>{
+/* 詳細画面から一覧に戻ったとき、同じ条件なら表示件数とスクロール位置を戻す（router.js） */
+let listPos=null,listMinNext=0;
+const listSig=()=>JSON.stringify([grp,tab,sub,sub2,q,gs,ga,vdFavMode]);
+const list=()=>{const min=listMinNext;listMinNext=0;
+ {const sq=$("spq");if(sq&&document.activeElement!==sq&&sq.value!==q)sq.value=q;const sc=$("spcond");if(sc){const n=gs.length+ga.length;sc.querySelector("small").textContent=n?String(n):"";sc.classList.toggle("on",!!n)}}
  const r=vdFavMode?E.filter(e=>vdFavorites.has(e.id)):selected();
  $("active").innerHTML=!vdFavMode&&(q.trim()||gs.length||ga.length)?`<div class="actb">${q.trim()?`<button data-rm="q">「${esc(q.trim())}」<b>×</b></button>`:""}${ga.map(g=>`<button data-rma="${esc(g)}">属性：${esc(g)}<b>×</b></button>`).join("")}${gs.map(g=>`<button data-rm="${esc(g)}">${esc(g)}<b>×</b></button>`).join("")}<button class="actm" data-open-s>条件を変える</button></div>`:"";
  $("count").textContent=vdFavMode?`お気に入り（${r.length}）`:`${good?good+"／":""}${selLabel()}（${r.length}）`;
@@ -172,10 +251,11 @@ const list=()=>{
  const s2=!vdFavMode?fortuneSub2(tab,sub):[];
  $("tarot-list-filters").innerHTML=s2.length?`<div class="tarot-filters" role="group" aria-label="${esc(sub)}の内訳">${[["すべて",()=>true],...s2].map(([n,f])=>{const v=n==="すべて"?"":n;const c=allEntries().filter(e=>curTab()[1](e)&&curTab()[2].find(x=>x[0]===sub)[1](e)&&f(e)).length;return `<button type="button" data-sub2="${esc(v)}" aria-pressed="${v===sub2}">${n}<small>${c}</small></button>`}).join("")}</div>`:"";
  const ptab=!vdFavMode&&tab==="元素";$("cards").classList.toggle("ptab-on",ptab);
- if(ptab){stopCardObserver();$("cards-more").hidden=true;$("cards").innerHTML=periodicTable(new Set(r.filter(e=>e.fortune).map(e=>e.fortune.item.z)));fitPtab()}else renderCardBatches(r);
- if(!r.length&&!ptab)$("cards").innerHTML=`<p class="empty">見つかりませんでした。ほかの言葉やタブで探してみてください。</p>`;
+ if(ptab){stopCardObserver();$("cards").classList.remove("rows");$("cards-more").hidden=true;$("cards").innerHTML=periodicTable(new Set(r.filter(e=>e.fortune).map(e=>e.fortune.item.z)));fitPtab()}else renderCardBatches(r,min);
+ if(!r.length&&!ptab)$("cards").innerHTML=`<div class="empty"><p>見つかりませんでした。ほかの言葉やカテゴリで探してみてください。</p>${q.trim()||gs.length||ga.length||tab!=="すべて"?`<button type="button" class="empty-reset" data-empty-reset>条件をすべてクリア</button>`:""}</div>`;
  if(vdFavMode&&!r.length)$("cards").innerHTML='<p class="empty">お気に入りはまだありません。</p>';
- for(const b of $("goods").children)b.setAttribute("aria-pressed",b.dataset.g===good);};
+ for(const b of $("goods").children)b.setAttribute("aria-pressed",b.dataset.g===good);
+ {const ts=$("thstrip");if(ts){ts.hidden=vdFavMode;for(const b of ts.querySelectorAll("button[data-th]"))b.setAttribute("aria-pressed",gs.includes(b.dataset.th))}}};
 const heroBg=()=>{let st="";const R=(a,b)=>a+Math.random()*(b-a);for(let i=0;i<90;i++)st+=`<circle cx="${R(0,1200).toFixed(0)}" cy="${R(0,600).toFixed(0)}" r="${R(.6,2.2).toFixed(1)}" fill="#fff" opacity="${R(.35,1).toFixed(2)}"${i%6?"":` class="tw" style="animation-delay:${R(0,4).toFixed(1)}s"`}/>`;
  let rays="";for(let i=0;i<28;i++){const a=i*Math.PI*2/28,w=.05;rays+=`<path d="M0 0L${(Math.cos(a-w)*1400).toFixed(0)} ${(Math.sin(a-w)*1400).toFixed(0)}L${(Math.cos(a+w)*1400).toFixed(0)} ${(Math.sin(a+w)*1400).toFixed(0)}Z"/>`}
  const cl=(x,y,k,o)=>`<g opacity="${o}" transform="translate(${x} ${y}) scale(${k})"><ellipse cx="0" cy="0" rx="120" ry="34"/><ellipse cx="-60" cy="-18" rx="60" ry="34"/><ellipse cx="40" cy="-26" rx="70" ry="42"/><ellipse cx="100" cy="-6" rx="50" ry="26"/></g>`;
@@ -285,18 +365,35 @@ const top=(showKinship=false)=>{
 </div>
 <div class="show" id="show" aria-live="polite"></div>
 </div></header>
+<form class="spsearch" id="spsearch" role="search" action="#"><div class="wrap"><label class="spq"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input id="spq" type="search" enterkeyhint="search" autocomplete="off" placeholder="名前・キーワード" aria-label="名前・キーワードで探す" value="${esc(q)}"></label><button type="submit" class="spgo" id="spgo">検索</button><button type="button" class="spcond" id="spcond" data-open-s aria-label="カテゴリ・属性・テーマで絞り込む"><span class="spc-sp">絞り込み</span><span class="spc-pc">詳細検索</span><small></small></button></div></form>
 <div class="tabbar"><div class="wrap"><div class="tabs" id="tabs" role="tablist" aria-label="種類"></div></div></div>
-<div class="band listtop" style="padding-top:0" ${showKinship?"hidden":""}><div class="wrap fl">
+<div class="band listtop" style="padding-top:0" ${showKinship?"hidden":""}><div class="wrap fl lgrid">
+<aside class="side" id="side" aria-label="カテゴリ"></aside><div class="lmain">
 <div class="chips subtabs" id="subtabs"></div>
 <details class="gfilter" open hidden><summary>ご利益でしぼりこむ</summary><div class="chips" id="goods" style="margin-top:10px">${GOOD.map(g=>`<button data-g="${g}">${g}</button>`).join("")}</div></details>
-<div id="mzban"></div><div id="active"></div><section id="tarot-draw" aria-labelledby="tarot-draw-heading" hidden></section><h2 id="count" style="margin-top:8px"></h2>
+<div id="mzban"></div><div class="thstrip" id="thstrip" role="group" aria-label="テーマで探す"><span class="thl">テーマで探す</span>${NE.filter(([n])=>THEME_ICON[n]).map(([n])=>`<button type="button" data-th="${n}" aria-pressed="false">${themeSvg(n)}<span>${n}</span></button>`).join("")}</div><div id="active"></div><section id="tarot-draw" aria-labelledby="tarot-draw-heading" hidden></section><h2 id="count" style="margin-top:8px"></h2>
 <div id="tarot-list-filters"></div>
 <div class="cards" id="cards"></div>
 <button type="button" id="cards-more" aria-controls="cards" hidden>さらに表示</button>
-</div></div>${showKinship?kinshipMarkup():""}`;
+</div></div></div>${showKinship?kinshipMarkup():""}`;
  renderTabs();
  document.querySelector(".tchips").addEventListener("click",e=>{const b=e.target.closest("button[data-jt]");if(!b)return;tab=b.dataset.jt;sub="";sub2="";save();renderTabs();list();document.querySelector(".tabbar").scrollIntoView({behavior:"smooth"})});
+ $("side").addEventListener("click",e=>{let b=e.target.closest("button");if(!b)return;
+  /* 選択中の分類をもう一度押したら、その枝を開閉する */
+  let tg=b.dataset.tg!==undefined?b:null;
+  if(!tg&&b.getAttribute("aria-current")==="true"&&b.dataset.ss===undefined)tg=b.parentNode.querySelector(".stg");
+  if(tg){b=tg;const k=b.dataset.tg,o=!sideOpen.has(k);o?sideOpen.add(k):sideOpen.delete(k);const p=b.closest(".sgp,.scp");p&&p.classList.toggle("open",o);b.setAttribute("aria-expanded",o);return}
+  vdLeaveFav();if(b.dataset.sc!==undefined){tab=b.dataset.sc;grp=grpOf(tab);sub=b.dataset.ss||""}else{grp=b.dataset.sg;tab="すべて";sub=""}sub2="";save();if(showKinship){location.hash="";return}renderTabs();list();const c=$("count");c&&c.getBoundingClientRect().top<0&&c.scrollIntoView({block:"start"})});
  $("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.disabled)return;if(KINSHIP_ENABLED&&b.hasAttribute("data-kinship")){location.hash=KINSHIP_HASH;return}vdLeaveFav();grp=b.dataset.g;tab="すべて";sub="";sub2="";save();if(showKinship){location.hash="";return}renderTabs();list()});
+ {let t=0;const sq=$("spq");const run=()=>{clearTimeout(t);if(q===sq.value)return;vdLeaveFav();q=sq.value;list()};
+  sq.addEventListener("input",()=>{clearTimeout(t);t=setTimeout(run,250)});
+  $("spsearch").addEventListener("submit",ev=>{ev.preventDefault();
+   /* PC：詳細検索が開いていればその条件で、閉じていれば全カテゴリから探す */
+   if(window.matchMedia&&matchMedia("(min-width:768px)").matches){const m=$("smodal");
+    if(m&&!m.hidden&&m.classList.contains("inline")){const iq=$("sq");iq.value=sq.value;iq.dispatchEvent(new Event("input"));$("sgo").click();sq.blur();return}
+    vdLeaveFav();q=sq.value;grp="すべて";tab="すべて";sub="";sub2="";setA([]);setG([]);save();renderTabs();list();sq.blur();const c=$("count");c&&c.scrollIntoView({behavior:"smooth",block:"start"});return}
+   run();sq.blur()})}
+ $("subtabs").addEventListener("change",e=>{const s=e.target.closest("select[data-sp]");if(!s)return;vdLeaveFav();if(s.dataset.sp==="c"){tab=s.value;sub=""}else sub=s.value;sub2="";save();renderTabs();list()});
  $("subtabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;vdLeaveFav();if(b.dataset.c!==undefined){tab=b.dataset.c;sub=""}else sub=b.dataset.s;sub2="";save();renderTabs();list()});
  $("tarot-draw").addEventListener("click",event=>{
   const reset=event.target.closest("[data-tarot-reset]");
@@ -314,6 +411,8 @@ const top=(showKinship=false)=>{
   paintTop();list();
   $("tarot-list-filters").querySelector('[aria-pressed="true"]')?.focus({preventScroll:true});
  });
+ $("thstrip").addEventListener("click",e=>{const b=e.target.closest("button[data-th]");if(!b)return;const n=b.dataset.th;setG(gs.includes(n)?gs.filter(x=>x!==n):[...gs,n]);list()});
+ $("cards").addEventListener("click",e=>{if(!e.target.closest("[data-empty-reset]"))return;q="";sub="";setG([]);setA([]);grp=tab="すべて";renderTabs();list()});
  $("goods").addEventListener("click",e=>{const b=e.target.closest("button");if(b){good=good===b.dataset.g?"":b.dataset.g;list()}});
  if(good)$("goods").parentElement.open=true;
  if(showKinship)bindKinshipZoom();else list();};

@@ -1,7 +1,7 @@
 /* ---------- search modal ---------- */
 if(document.addEventListener&&$("smodal")&&$("smodal").addEventListener){let tq="",tt="すべて",tg=[],tat=[];
  const atile=([g,c,col])=>`<button class="st sa${tat.includes(g)?" on":""}" data-a="${g}" style="--ec:${col}" aria-pressed="${tat.includes(g)}"><i>${c}</i><span>${g}</span></button>`;
- const tile=([g,c,col])=>`<button class="st${tg.includes(g)?" on":""}" data-g="${g}" style="--ec:${col}" aria-pressed="${tg.includes(g)}"><i>${c}</i><span>${g}</span></button>`;
+ const tile=([g,c,col])=>`<button class="st${tg.includes(g)?" on":""}" data-g="${g}" style="--ec:${col}" aria-pressed="${tg.includes(g)}"><i${THEME_ICON[g]?' class="tsv"':""}>${THEME_ICON[g]?`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${THEME_ICON[g]}</svg>`:c}</i><span>${g}</span></button>`;
  const SIC={cat:'<path d="M6 9h28M9 13h22M12 13v22M28 13v22M10 22h20"/><path d="M4 7q16-4 32 0"/>',attr:'<circle cx="20" cy="20" r="15"/><path d="M20 7l11.3 19.5H8.7zM20 33L8.7 13.5h22.6z"/><circle cx="20" cy="20" r="4"/>',theme:'<path d="M20 34C8 25 4 18 7 12c3-5 10-5 13 1 3-6 10-6 13-1 3 6-1 13-13 22z"/><path d="M20 13l3 8-3 6-3-6z"/>'};
  const shd=(k,t,s)=>`<div class="shd"><svg viewBox="0 0 40 40" aria-hidden="true">${SIC[k]}</svg><h3><span class="dia"></span>${t}</h3><p>${s}</p></div>`;
  const ssel=()=>{const o=[...(tt!=="すべて"?[tt]:[]),...tat,...tg];const el=$("ssel");if(el)el.textContent="選択中："+(o.length?o.join("・"):"なし")};
@@ -9,12 +9,16 @@ if(document.addEventListener&&$("smodal")&&$("smodal").addEventListener){let tq=
  const draw=()=>{const ft=document.querySelector(".sbox footer");if(ft)ft.append($("sgo"),$("sreset"));$("sbody").innerHTML=`<h3 class="sqh"><span class="dia"></span>フリーワード</h3><input id="sq" type="search" placeholder="名前やキーワードでさがす" value="${esc(tq)}">
 <div class="scols"><section class="scol">${shd("cat","カテゴリ","どの世界から探すか")}<div class="scat">${TABS.map(([n])=>`<button data-c="${n}" aria-pressed="${n===tt}">${n}</button>`).join("")}</div></section>
 <section class="scol">${shd("attr","属性","惹かれるエネルギー")}<div class="sgrid attr">${ATTR.map(atile).join("")}</div></section>
-<section class="scol">${shd("theme","テーマ","今の自分と向き合う")}<div class="sgrid">${[...NE,...NT].map(tile).join("")}</div></section></div><p class="shint">属性・テーマは複数えらべます。同じ項目の中ではどれかに当てはまるもの、カテゴリ・属性・テーマはすべてに当てはまるものを表示します。</p>`;
+<section class="scol">${shd("theme","テーマ","今の自分と向き合う")}<div class="sgrid">${[...NE,...NT].map(tile).join("")}</div></section></div><p class="shint">属性・テーマは複数えらべます。属性はどれかに当てはまるもの、テーマはえらんだものすべてに当てはまるものを表示します。</p>`;
   ssel();
   if(SWIDE()){const q0=$("sq"),row=document.createElement("div");row.className="sqrow";q0.before(row);row.append(q0,$("sgo"),$("sreset"))}
   $("sq").addEventListener("input",e=>{tq=e.target.value})};
- const open=()=>{tat=[...ga];tq=q;tt=tab;tg=[...gs];draw();$("smodal").hidden=false;document.documentElement.style.overflow="hidden";setTimeout(()=>$("smodal").classList.add("show"),10)};
- const close=()=>{$("smodal").classList.remove("show");document.documentElement.style.overflow="";setTimeout(()=>$("smodal").hidden=true,220)};
+ /* PCのトップページでは、検索窓のすぐ下にその場で開く（重ねて表示しない） */
+ const inlineOK=()=>window.matchMedia&&matchMedia("(min-width:768px)").matches&&$("spsearch")&&!location.hash.slice(1);
+ const open=()=>{const m=$("smodal");if(!m.hidden&&m.classList.contains("inline")){close();return}tat=[...ga];tq=q;tt=tab;tg=[...gs];
+  if(inlineOK()){$("spsearch").after(m);m.classList.add("inline");$("spcond").setAttribute("aria-expanded","true")}else{document.body.append(m);m.classList.remove("inline");document.documentElement.style.overflow="hidden"}
+  draw();m.hidden=false;setTimeout(()=>m.classList.add("show"),10);if(m.classList.contains("inline")){const r=m.getBoundingClientRect();if(r.top<70||r.top>innerHeight*.6)window.scrollTo({top:scrollY+$("spsearch").getBoundingClientRect().top-80,behavior:"smooth"})}};
+ const close=()=>{const m=$("smodal");m.classList.remove("show");document.documentElement.style.overflow="";$("spcond")&&$("spcond").setAttribute("aria-expanded","false");if(m.classList.contains("inline")){m.hidden=true;return}setTimeout(()=>m.hidden=true,220)};
  document.addEventListener("click",e=>{if(e.target.closest("[data-open-s]")){e.preventDefault();open();return}
   const rma=e.target.closest("[data-rma]");if(rma){setA(ga.filter(x=>x!==rma.dataset.rma));list();return}
   const rm=e.target.closest("[data-rm]");if(rm){const v=rm.dataset.rm;if(v==="q")q="";else setG(gs.filter(x=>x!==v));list();return}});
@@ -24,7 +28,7 @@ if(document.addEventListener&&$("smodal")&&$("smodal").addEventListener){let tq=
   const c=e.target.closest(".scat button");if(c){tt=c.dataset.c;$("sbody").querySelectorAll(".scat button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.c===tt));ssel()}});
  $("sreset").addEventListener("click",()=>{tat=[];tq="";tt="すべて";tg=[];draw()});
  $("sgo").addEventListener("click",()=>{vdLeaveFav();setA(tat);q=tq;setG(tg);if(tab!==tt){tab=tt;sub="";sub2="";grp=tt==="すべて"?"すべて":grpOf(tt)}save();close();
-  const go=()=>{renderTabs();list();const t=document.querySelector(".tabbar");t&&t.scrollIntoView({behavior:"smooth"})};
+  const go=()=>{renderTabs();list();const t=window.matchMedia&&matchMedia("(min-width:768px)").matches?$("count"):document.querySelector(".tabbar");t&&t.scrollIntoView({behavior:"smooth",block:"start"})};
   if(location.hash.slice(1)){location.hash="";setTimeout(go,60)}else go()});
  document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("smodal").hidden)close()});}
 document.addEventListener("click",ev=>{
@@ -37,7 +41,14 @@ document.addEventListener("click",ev=>{
   vdSyncFav();
   return;
  }
- if(ev.target.closest("#fav-open")){
+ const spn=ev.target.closest("[data-spnav=zukan]");
+ if(spn){
+  const wasFav=vdFavMode;vdLeaveFav();
+  if(location.hash.slice(1))location.hash="";
+  else{if(wasFav)list();window.scrollTo(0,0)}
+  return;
+ }
+ if(ev.target.closest("#fav-open,[data-fav-open]")){
   vdFavMode=!vdFavMode;
   vdSyncFav();
   if(location.hash.slice(1))location.hash="";
@@ -83,3 +94,5 @@ if(backToTop){
  });
  updateBackToTop();
 }
+/* 画面幅がスマートフォン版とPC版の境目をまたいだら、一覧・詳細を描き直す */
+if(SP_MQ&&SP_MQ.addEventListener)SP_MQ.addEventListener("change",()=>{if($("cards")){renderTabs();list();paintTop()}else if(location.hash.slice(1))route()});

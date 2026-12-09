@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ティターンの一柱で、天の軸や問いかける知性と結びつけられる神です。妻ポイベーとのあいだにレトとアステリアをもうけ、レトはのちにアポロンとアルテミスの母となりました。",
 "secs": [["ギリシャ神話","ギリシャ神話は、ヘシオドス『神統記』やホメロスの叙事詩などで語られています。"]],
-"rel": [["ゆかりの存在",[["ポイベー","妻","phoebe"],["アポロン","孫","apollo"],["アルテミス","孫","artemis"]]]],
+"rel": [["ゆかりの存在",[["ポイベー","妻","phoebe"],["アポロン","孫","apollo"],["アルテミス","孫","artemis"],["レト","娘","leto"],["アステリア","娘","asteria"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, コイオス, ancient Greek mythological figure, 天の軸, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","直感"],[]],

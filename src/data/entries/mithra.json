@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "古代ペルシャの契約と誓い、光をつかさどる神で、うそをつく者を罰するとされました。インドのヴェーダの神ミトラと同じ起源をもち、ローマ帝国ではミトラス教として兵士たちに広まりました。仏教の弥勒菩薩の名前とのつながりを指摘する説もあります。",
 "secs": [["ゾロアスター教","古代ペルシャの神々は、ゾロアスター教の聖典『アヴェスター』などで語られています。"]],
-"rel": [["ゆかりの存在",[["アナーヒター","ペルシャの女神","anahita"],["アーリマン","悪の霊","ahriman"],["弥勒菩薩","名前の関連を指摘する説","miroku"]]]],
+"rel": [["ゆかりの存在",[["アナーヒター","ペルシャの女神","anahita"],["アーリマン","悪の霊","ahriman"],["弥勒菩薩","名前の関連を指摘する説","miroku"],["ミトラ","神","mitra"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ミスラ, ancient Persian deity, 昇る太陽, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","知恵"],["うそ"]],

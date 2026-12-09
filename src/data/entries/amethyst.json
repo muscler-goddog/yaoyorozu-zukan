@@ -16,7 +16,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "紫色をした水晶で、2月の誕生石です。名前は古代ギリシャ語で「酔わない」という意味で、この石を身につけると酒に酔わないと信じられていました。パワーストーンの世界では、心を落ち着かせ、冷静さを保つ石とされます。",
 "secs": [["高貴な紫","紫は昔、手に入りにくい高貴な色とされ、アメジストは聖職者や王族にも好まれました。"],["名前の伝説","ギリシャ神話では、酒の神ディオニュソスの怒りから逃れるため、乙女アメテュストスが白い石に変えられ、そこに神がぶどう酒を注いで紫色になった、という話が伝わっています。"]],
-"rel": [["パワーストーン",{"$ref":"RST"}]],
+"rel": [["パワーストーン",{"$ref":"RST"}],["ゆかりの存在",[["アメトリン","パワーストーン","ametrine"],["スーパーセブン","パワーストーン","superseven"]]]],
 "src": "鉱物学の資料、ギリシャの伝承。",
 "prompt": "Elegant gemstone still life photography style, a sparkling amethyst geode cluster with deep violet crystals, soft studio light, dark velvet background, no text. --ar 3:4",
 "sym": "紫の結晶、ぶどう色"

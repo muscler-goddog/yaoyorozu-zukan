@@ -16,7 +16,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "ギリシャ神話の怪物で、ライオンの頭、山羊の胴、蛇の尾をもち、口から火を吐いてリュキアの地を荒らしました。英雄ベレロポンは天馬ペガサスに乗って空から攻め、キマイラを退治したと語られます。",
 "secs": [["キメラということば","異なる生き物の特徴がまじり合ったものを表す「キメラ」という言葉は、この怪物の名前から生まれ、今では生物学の用語にもなっています。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["ペガサス","退治に使われた天馬","pegasus"],["ヒュドラ","ギリシャの怪物","hydra"]]]],
+"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["ペガサス","退治に使われた天馬","pegasus"],["ヒュドラ","ギリシャの怪物","hydra"],["エキドナ","親","echidna"],["マンティコア","伝説の怪物","manticore"]]]],
 "src": "ギリシャ神話、古代の伝承。",
 "prompt": "Medieval bestiary illumination style with gold leaf, a fire-breathing Chimera with a lion head, goat body and serpent tail on a rocky Lycian hill, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["怒り"]],

@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ゼウスとポセイドンの兄で、死者の国・冥界を治める神です。こわい神と思われがちですが、神話の中では約束を守る公正な王として描かれることが多い神です。地下に眠る鉱物や、土から育つ作物の富をもたらす神ともされました。",
 "secs": [["ペルセポネとザクロ","ハデスは豊穣の女神デメテルの娘ペルセポネを冥界へ連れ去りました。ペルセポネは冥界でザクロの実を食べたため、一年のうち数か月は冥界で過ごすことになり、その間は母が悲しんで地上が冬になる、と季節の始まりが説明されています。"],["冥王星の名前","ローマ神話のプルートは、冥王星（プルート）の名前の由来です。"]],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["冥王星","プルート","pluto"]]]],
+"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["冥王星","プルート","pluto"],["タルタロス","ギリシャ神話の原初の神・場所","tartarus"],["エウリノーム","悪魔","eurynomus"]]]],
 "src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
 "prompt": "Neoclassical oil painting style inspired by ancient Greek art, Hades, the solemn lord of the underworld on an obsidian throne holding a pomegranate, a three-headed guardian dog at his feet, dim blue torchlight, marble temple and golden light, original design, not based on any film, comic or game character, no text. --ar 3:4",
 "energy": [[],["孤独"]],

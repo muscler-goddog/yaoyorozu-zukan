@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ゼウスの息子で、アルテミスの双子の兄弟です。光、音楽、詩、予言、医術など多くのことを司り、のちには太陽神ヘリオスと重ねられて太陽の神ともされました。デルフォイの神殿で人々に神託（神のお告げ）を授けました。",
 "secs": [["月桂冠","アポロンに追いかけられた妖精ダフネは月桂樹に姿を変えました。アポロンはその枝で冠を作り、それが勝利者にささげる「月桂冠」の始まりとされます。"],["アポロ計画","人類を初めて月に送ったアメリカの「アポロ計画」は、この神の名前からとられています。"]],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["アルテミス","双子のきょうだい","artemis"],["太陽","太陽神とされる","sun"],["天照大御神","日本の太陽神","amaterasu"],["リラ","竪琴の星座","lyra"]]]],
+"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["アルテミス","双子のきょうだい","artemis"],["太陽","太陽神とされる","sun"],["天照大御神","日本の太陽神","amaterasu"],["リラ","竪琴の星座","lyra"],["レト","母","leto"],["カリオペ","ギリシャ神話の女神","calliope"],["クレイオ","ギリシャ神話の女神","clio"],["エウテルペ","ギリシャ神話の女神","euterpe"],["タレイア","ギリシャ神話の女神","thalia_muse"],["メルポメネ","ギリシャ神話の女神","melpomene"],["テルプシコラ","ギリシャ神話の女神","terpsichore"],["エラト","ギリシャ神話の女神","erato"],["ポリュヒュムニア","ギリシャ神話の女神","polyhymnia"],["ウラニア","ギリシャ神話の女神","urania"],["ピュートーン","悪魔","pytho"]]]],
 "src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
 "prompt": "Neoclassical oil painting style inspired by ancient Greek art, Apollo, the radiant god of light and music playing a golden lyre, a laurel wreath on his head, sun rays behind him, marble temple and golden light, original design, not based on any film, comic or game character, no text. --ar 3:4"
 }

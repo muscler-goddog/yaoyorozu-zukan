@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ヴァン神族の女神で、豊穣の神フレイの妹です。愛と美と豊かさの女神で、魔術にもすぐれていました。2匹の猫が引く車に乗り、ドワーフが作った黄金の首飾り「ブリーシンガメン」を身につけています。",
 "secs": [["金曜日の由来は？","英語の金曜日（Friday）は、オーディンの妻フリッグの日という意味とされますが、フリッグとフレイヤはしばしば重ねられてきました。どちらも金星（ヴィーナス）の日にあたる曜日です。"],["戦士の館","戦場で倒れた勇者の半分はオーディンのヴァルハラへ、残り半分はフレイヤの館フォールクヴァングへ迎えられるといわれます。"]],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["フレイ","兄","freyr"],["アフロディテ","ギリシャの愛の女神","aphrodite"],["金星","金曜日（Friday）","venus"]]]],
+"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["フレイ","兄","freyr"],["アフロディテ","ギリシャの愛の女神","aphrodite"],["金星","金曜日（Friday）","venus"],["スリュム","北欧神話の巨人","thrym"],["ネルトゥス","ゲルマンの神","nerthus"],["ゲルズ","北欧神話の存在","gerd"]]]],
 "src": "『詩のエッダ』、スノッリ『散文のエッダ』（13世紀）。",
 "prompt": "Epic Nordic illustration inspired by Viking-age carvings and Romantic painting, Freyja, the goddess of love with golden hair and a shining amber necklace, riding a chariot pulled by two large cats through a flower meadow, aurora sky and fjord, original design, not based on any film, comic or game character, no text. --ar 3:4"
 }

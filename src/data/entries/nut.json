@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "体じゅうに星をちりばめ、つま先と指先で大地にふれて弓なりにアーチをつくる、空の女神です。毎晩、沈む太陽を飲みこみ、朝になるとふたたび生み出すといわれます。大地の神ゲブの妻で、オシリスやイシスたちの母です。",
 "secs": [["引き離された夫婦","ヌトと大地の神ゲブはぴったり寄りそっていたので、父である大気の神シューが二人の間に入って引き離し、空と大地のあいだに空間ができたといわれます。"],["天井の女神","エジプトの墓や神殿の天井には、星空としてのヌトの姿がよく描かれています。"]],
-"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["家族",[["ゲブ","夫",""],["オシリス","子","osiris"],["イシス","子","isis"]]]],
+"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["家族",[["ゲブ","夫","geb"],["オシリス","子","osiris"],["イシス","子","isis"],["ヘフ","エジプト神話の神","heh"]]]],
 "src": "古代エジプトの神話と信仰。",
 "prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, Nut, a star-covered sky goddess arching her body over the earth god, swallowing the setting sun, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "星をちりばめた体"

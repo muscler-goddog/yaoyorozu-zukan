@@ -16,7 +16,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "お釈迦さまの十大弟子の一人で、衣・食・住へのこだわりを捨てるきびしい修行（頭陀行）で第一とされました。お釈迦さまが亡くなったあと教団を率い、五百人の羅漢を集めて教えをまとめました。",
 "secs": [["鶏足山","迦葉は、弥勒仏が現れるまで、インドの鶏足山の中で入定（深い瞑想）を続けていると伝えられています。"],["拈華微笑","お釈迦さまが説法の場で黙って一輪の花をひねって見せたとき、迦葉だけがその意味を理解してほほえんだといわれます。ことばによらず心から心へ伝える「以心伝心」のはじまりとされます。"]],
-"rel": [["羅漢",{"$ref":"RRAKAN"}],["ゆかりの仏",[["釈迦如来","師","shaka"],["十大弟子","弟子たち","juudaideshi"]]],["羅漢のなかま",[["阿難","後継者","anan"],["五百羅漢","結集","gohyaku"]]],["未来の仏",[["光明如来","法華経で予言された未来の姿","komyonyorai"]]]],
+"rel": [["羅漢",{"$ref":"RRAKAN"}],["ゆかりの仏",[["釈迦如来","師","shaka"],["十大弟子","弟子たち","juudaideshi"]]],["羅漢のなかま",[["阿難","後継者","anan"],["五百羅漢","結集","gohyaku"]]],["未来の仏",[["光明如来","法華経で予言された未来の姿","komyonyorai"],["優楼頻螺迦葉","仏","urubinrakasho"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf, solemn and respectful, Mahakashyapa, an elderly ascetic monk smiling gently at a single flower held up by the Buddha, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [[],["執着"]],

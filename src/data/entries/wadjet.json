@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "下エジプトを守るコブラの女神で、王の額に飾られる聖蛇ウラエウスの姿で王を守りました。上エジプトのはげわしの女神ネクベトとともに「二女神」と呼ばれ、統一エジプトの王権を象徴しました。",
 "secs": [["エジプト神話","古代エジプトの神々は、地域や時代によって役割や姿が変わりました。"]],
-"rel": [["ゆかりの存在",[["ネクベト","対の女神","nekhbet"],["ホルス","王の守護神","horus"]]]],
+"rel": [["ゆかりの存在",[["ネクベト","対の女神","nekhbet"],["ホルス","王の守護神","horus"],["メレトセゲル","エジプト神話の神","meretseger"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ウアジェト, ancient Egyptian deity, コブラの冠, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["恐れ"]],

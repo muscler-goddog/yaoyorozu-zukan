@@ -16,7 +16,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "長石のなかまの鉱物で、石の中に青白い光がふわりと浮かぶ「シラー効果」が特徴です。6月の誕生石で、月の光を閉じこめたような輝きから、恋人たちの石、直感を高める石とされます。",
 "secs": [["月の石の言い伝え","インドでは、満月の夜にムーンストーンを口にふくむと、恋人の未来が見えるという言い伝えがあります。"]],
-"rel": [["パワーストーン",{"$ref":"RST"}],["月のつながり",[["月","月の神話","moon"],["月光菩薩","月の光の菩薩","gakko"]]]],
+"rel": [["パワーストーン",{"$ref":"RST"}],["月のつながり",[["月","月の神話","moon"],["月光菩薩","月の光の菩薩","gakko"],["サンストーン","パワーストーン","sunstone"],["ハウライト","パワーストーン","howlite"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, a translucent moonstone cabochon glowing with ethereal blue adularescence under a crescent moon, soft studio light, dark velvet background, no text. --ar 3:4",
 "sym": "青白い光のゆらめき"

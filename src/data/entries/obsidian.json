@@ -16,7 +16,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "火山のマグマが急に冷えて固まった天然のガラスで、割るとカミソリのように鋭い刃になります。旧石器時代や縄文時代には、ナイフや矢じりの材料として遠くまで運ばれました。パワーストーンの世界では、魔除けの石とされます。",
 "secs": [["縄文の交易","長野県の和田峠などで採れた黒曜石は、各地の遺跡から見つかっていて、縄文時代の人々が遠くまで交易していた証拠とされています。"],["鏡にもなった石","古代メキシコのアステカでは、磨いた黒曜石が鏡として使われ、神官が占いに使ったともいわれます。"]],
-"rel": [["パワーストーン",{"$ref":"RST"}]],
+"rel": [["パワーストーン",{"$ref":"RST"}],["ゆかりの存在",[["モリオン","パワーストーン","morion"]]]],
 "src": "考古学・鉱物学の資料。",
 "prompt": "Elegant gemstone still life photography style, a sharp glossy black obsidian shard reflecting light, beside an ancient obsidian arrowhead, soft studio light, dark velvet background, no text. --ar 3:4",
 "sym": "黒いガラス、鏡"

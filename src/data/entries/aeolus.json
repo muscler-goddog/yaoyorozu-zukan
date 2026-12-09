@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "風を自由に操る風の王で、ホメロスの『オデュッセイア』では、帰国を目指すオデュッセウスに逆風を閉じこめた袋を渡しました。しかし部下たちが財宝と勘違いして袋を開けたため、船は吹き戻されてしまいました。",
 "secs": [["ギリシャ神話","ギリシャ神話は、ヘシオドス『神統記』やホメロスの叙事詩などで語られています。"]],
-"rel": [["ゆかりの存在",[["ゼウス","風の管理を任せた神","zeus"]]]],
+"rel": [["ゆかりの存在",[["ゼウス","風の管理を任せた神","zeus"],["ボレアス","ギリシャ神話の神","boreas"],["ゼピュロス","ギリシャ神話の神","zephyrus"],["ノトス","ギリシャ神話の神","notus"],["エウロス","ギリシャ神話の神","eurus"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, アイオロス, ancient Greek mythological figure, 風の袋, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心","変化・再生"],["迷い"]],

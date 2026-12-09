@@ -16,7 +16,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "インドの破壊と再生の神シヴァの別名イーシャーナが仏教に入ったもので、十二天の一つとして北東を守ります。北東は日本では鬼が出入りする「鬼門」とされるため、鬼門除けの神としても大切にされました。三叉戟（さんさげき）と血の入った杯を持ち、牛に乗る姿で表されます。",
 "secs": [["大自在天","シヴァは仏教では大自在天（摩醯首羅天）とも呼ばれ、降三世明王に踏まれる姿でも登場します。"]],
-"rel": [["十二天",{"$ref":"R12TEN"}],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["ゆかりの存在",[["シヴァ","もとの神","shiva"],["降三世明王","大自在天を降した","gozanze"]]]],
+"rel": [["十二天",{"$ref":"R12TEN"}],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["ゆかりの存在",[["シヴァ","もとの神","shiva"],["降三世明王","大自在天を降した","gozanze"],["ルドラ","神","rudra"]]]],
 "src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, Ishanaten, a powerful blue-skinned deity with a third eye holding a trident riding a bull at the northeast gate, stars and dark clouds, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "三叉戟、牛"

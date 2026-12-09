@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ヴィシュヌ神の乗り物となった神鳥で、母を救うために神々から不死の霊薬アムリタを奪った物語で知られます。蛇の一族ナーガの天敵とされ、仏教では迦楼羅として取り入れられました。インドネシアの国章にも描かれています。",
 "secs": [["ヒンドゥー教","ヒンドゥー教の神々の物語は、聖典や地域によってさまざまに語られます。"]],
-"rel": [["ゆかりの存在",[["ヴィシュヌ","乗せる神","vishnu"],["迦楼羅","仏教での姿","karura"]]]],
+"rel": [["ゆかりの存在",[["ヴィシュヌ","乗せる神","vishnu"],["迦楼羅","仏教での姿","karura"],["ナーガ","神","naga"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ガルーダ, Hindu deity in classical Indian painting style, 鷲の翼, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],[]],

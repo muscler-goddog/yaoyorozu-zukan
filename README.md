@@ -45,9 +45,9 @@ yaoyorozu-zukan/
 
 ルールの詳細（id・図鑑番号を変更しない、データ追加の手順、画像の仕様など）は `rules.md` を参照してください。
 
-## 登録件数（2026-12-08時点・菩薩21件・如来19件・六方段の諸仏35件・調査台帳の未登録候補120件＋133件追加後）
+## 登録件数（2026-12-09時点・菩薩21件・如来19件・六方段の諸仏35件・調査台帳の未登録候補120件＋133件・関連する存在の未登録25件・追加調査の188件・両界曼荼羅の51件・照合結果の72件追加後）
 
-WEB上の登録件数は **2,022件**（図鑑データ1,944件＋占い専用データ〈タロットカード78件：大アルカナ22・小アルカナ56〉）。
+WEB上の登録件数は **2,358件**（図鑑データ2,280件＋占い専用データ〈タロットカード78件：大アルカナ22・小アルカナ56〉）。
 件数は固定値ではなく、登録データから自動集計しています（TOP・分類ボタン・一覧・検索結果・登録データ一覧で共通）。
 詳細は `docs/八百万図鑑_引き継ぎ資料.md` の「2026-12-08 タロット統合・件数の共通集計」を参照してください。
 
@@ -67,12 +67,15 @@ HTML・CSS・JavaScript・データ（JSON）・画像を別々のファイル�
 | `src/js/elements.js` | 科学：元素の一覧データ（118件）、周期表の表示とカーソルで出る説明 | Claude Code |
 | `src/js/scenes.js` | 詳細ページの背景（SVG） | ChatGPT・Claude Code |
 | `src/js/top.js` | トップ・分類タブ・カード・一覧・お気に入り・家系図 | ChatGPT・Claude Code |
+| `src/js/symbols.js` | 図形のシンボル（一覧カードの印・詳細ページの紋章で漢字のかわりに描く） | Claude Code |
+| `src/js/heroart.js` | 詳細ページ上部の絵（専用の画像がない項目）：カテゴリごとの背景と中央の紋章 | Claude Code |
+| `src/js/entsym.js` | PC一覧カード右上の線画シンボル：名前・タグ・説明の言葉から絵柄を選ぶ（如来などは専用の印） | Claude Code |
 | `src/js/mandala.js` | 曼荼羅の地図 | ChatGPT・Claude Code |
 | `src/js/entry.js` | 詳細ページ・プロフィール・登録データ一覧 | ChatGPT・Claude Code |
 | `src/js/tarot.js` | タロット（データ・表示・3枚引き） | ChatGPT・Claude Code |
 | `src/js/router.js` | 画面の切り替え（詳細データの読み込み待ちを含む） | ChatGPT・Claude Code |
 | `src/js/search.js` | 検索画面・テーマ切替・起動処理 | ChatGPT・Claude Code |
-| `src/data/entries/<id>.json` | 図鑑データ（1件1ファイル、1,944件）。`no` は図鑑番号（変更しない） | Claude Code のみ |
+| `src/data/entries/<id>.json` | 図鑑データ（1件1ファイル、2,280件）。`no` は図鑑番号（変更しない） | Claude Code のみ |
 | `src/data/shared.json` | 複数の項目で共有する一覧（`RJP` など）・注記（`MNOTE` など）・エネルギーの辞書 | Claude Code のみ |
 | `src/data/details.js` | 詳細情報（アコーディオン）の項目定義と振り分け辞書・個別追記用 `DETAILS` | Claude Code のみ |
 | `img/<id>_real_l.webp` など | 図鑑の画像（ビルドで 480×640 に縮小して公開） | Claude Code |

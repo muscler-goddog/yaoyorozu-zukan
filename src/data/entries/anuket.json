@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ナイル川の第一急流（アスワン付近）をつかさどる女神で、毎年の増水によって大地をうるおす恵みを表します。クヌム、サテトとともにエレファンティネ島でまつられました。",
 "secs": [["エジプト神話","古代エジプトの神々は、地域や時代によって役割や姿が変わりました。"]],
-"rel": [["ゆかりの存在",[["クヌム","ともにまつられた神","khnum"]]]],
+"rel": [["ゆかりの存在",[["クヌム","ともにまつられた神","khnum"],["サテト","エジプト神話の神","satet"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, アヌケト, ancient Egyptian deity, 羽根飾りの冠, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","癒やし"],[]],

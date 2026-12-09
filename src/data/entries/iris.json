@@ -16,7 +16,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "虹そのものを表す女神で、黄金の翼をもち、虹の橋をかけて天と地、海の底や冥界まで行き来して、神々のことばを伝える使者です。とくに女神ヘラに仕えたといわれます。",
 "secs": [["ことばのもと","目の「虹彩（アイリス）」や花の「アヤメ（アイリス）」は、イリスに由来する名前です。"],["ヘルメスとの役割分担","ゼウスの使者はヘルメス、ヘラの使者はイリスとされることが多いです。"]],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの神",[["ヘラ","仕える女神","hera"],["ヘルメス","同じ使者","hermes"]]]],
+"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの神",[["ヘラ","仕える女神","hera"],["ヘルメス","同じ使者","hermes"],["タウマス","親","thaumas"]]]],
 "src": "ヘシオドス『神統記』、ホメロス、ギリシャ神話の伝承。",
 "prompt": "Classical Greek red-figure and Neoclassical painting style, Iris, a radiant winged maiden descending on a shimmering rainbow carrying a pitcher, clouds parting, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

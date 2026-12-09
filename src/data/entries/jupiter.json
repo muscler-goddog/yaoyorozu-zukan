@@ -16,7 +16,7 @@
 "gnote": {"$ref":"PNOTE"},
 "lead": "太陽系でいちばん大きな惑星で、直径は地球の約11倍あります。その大きさから、ローマ神話の神々の王ユピテル（ギリシャ神話のゼウス）の名前がつけられました。表面には地球よりも大きな嵐「大赤斑」が渦巻いています。",
 "secs": [["ガリレオ衛星","1610年、ガリレオ・ガリレイは自作の望遠鏡で木星の4つの衛星を発見しました。天体が地球以外のものを中心に回っていることを示す発見で、地動説を支える証拠の一つになりました。"],["七曜",{"$ref":"SHICHIYO"}]],
-"rel": [["太陽系",{"$ref":"RPL"}],["名前の由来の神",[["ゼウス","ユピテル","zeus"]]]],
+"rel": [["太陽系",{"$ref":"RPL"}],["名前の由来の神",[["ゼウス","ユピテル","zeus"],["サキエル","天使","sachiel"]]]],
 "src": "天文学の資料、ギリシャ・ローマ神話、占星術の資料。",
 "prompt": "Beautiful astronomical illustration, the giant banded planet Jupiter with its Great Red Spot and four Galilean moons, deep space background, no text. --ar 3:4",
 "sym": "大赤斑、雷"

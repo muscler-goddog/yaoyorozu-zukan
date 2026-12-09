@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "周の王家の祖先とされる人物で、農業の神としてまつられました。母の姜嫄が巨人の足あとを踏んで身ごもったと伝わり、生まれた子は何度も捨てられましたが、そのたびに動物や人に守られたことから「棄（き）」と名づけられました。",
 "secs": [["五穀の神","のちに国の守りである「社稷（しゃしょく）」の「稷」、つまり穀物の神としてまつられました。"]],
-"rel": [["中国の神々",{"$ref":"RCHN"}],["ゆかりの存在",[["神農","農業の神","shinnou"],["黄帝","古代の帝","koutei"]]]],
+"rel": [["中国の神々",{"$ref":"RCHN"}],["ゆかりの存在",[["神農","農業の神","shinnou"],["黄帝","古代の帝","koutei"],["姜嫄","母","jiangyuan"]]]],
 "src": "『詩経』大雅「生民」、司馬遷『史記』周本紀。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Houji, an ancient Chinese god of agriculture standing in golden millet fields, teaching farmers, ink and mineral pigment painting, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ"],["怠け"]],

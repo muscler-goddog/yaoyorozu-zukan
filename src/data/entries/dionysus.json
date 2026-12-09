@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ゼウスの息子で、ぶどう酒づくりを人々に教えた神です。ぶどう酒や祭り、熱狂をつかさどり、古代アテネでは彼をたたえる祭りの中で悲劇や喜劇が上演され、演劇の神ともされました。",
 "secs": [["アメジストの伝説","紫水晶アメジストの名前の由来となった伝説にも、ディオニュソスが登場します。"],["バッカス","ローマ神話ではバッカスと呼ばれ、酒宴を意味する言葉の語源にもなりました。"]],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["アメジスト","名前の伝説","amethyst"],["ゼウス","父","zeus"]]]],
+"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["アメジスト","名前の伝説","amethyst"],["ゼウス","父","zeus"],["サテュロス","ギリシャ神話の精霊","satyr"]]]],
 "src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
 "prompt": "Neoclassical oil painting style inspired by ancient Greek art, Dionysus, a cheerful young god crowned with grape leaves holding a wine cup and a pine-cone staff, a leopard at his side, vines and theater masks, original design not based on any film or game character, no text. --ar 3:4",
 "energy": [["遊び心"],[]]

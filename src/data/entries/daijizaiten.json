@@ -16,7 +16,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "インドのシヴァ神が仏教に入った姿で、サンスクリット語の名前マヘーシュヴァラ（偉大な主）を写して摩醯首羅天とも呼ばれます。三つの目と多くの腕をもち、白い牛に乗った姿で表されます。密教の物語では、仏に従わなかったため、降三世明王に妻の烏摩妃とともに踏みしめられ、のちに仏教の守り神になったと語られます。",
 "secs": [["降三世明王","降三世明王の像の足もとに踏まれている男女の神が、大自在天と烏摩妃（パールヴァティー）です。"],["色界の頂","仏教の世界観では、大自在天は色界のいちばん上に住むとされます。"]],
-"rel": [["ゆかりの存在",[["シヴァ","もとの神","shiva"],["降三世明王","踏みしめた明王","gozanze"],["伊舎那天","シヴァの別の姿","ishanaten"]]]],
+"rel": [["ゆかりの存在",[["シヴァ","もとの神","shiva"],["降三世明王","踏みしめた明王","gozanze"],["伊舎那天","シヴァの別の姿","ishanaten"],["伎芸天","仏","gigeiten"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Daijizaiten, a three-eyed many-armed deity riding a white bull with a trident, cosmic majesty, ethereal clouds, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

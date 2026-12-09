@@ -16,7 +16,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "イザナギが黄泉の国から逃げ帰り、川で身を清める禊をしたとき、黄泉の国でついたけがれから生まれた神です。世の中のさまざまな災いや悪いことを起こす神とされます。しかし、災いをしずめるために大切にまつる神社もあり、お祓いの祝詞にもその名が登場します。",
 "secs": [["直毘神","禍津日神が起こした災いを直すために、すぐあとに直毘神が生まれたとされ、二柱は対になっています。"],["本居宣長の考え","本居宣長は、世の中の悪いことは禍津日神のしわざであると考えました。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["対になる神",[["直毘神","災いを直す神","naobi"]]],["イザナギ・イザナミの物語",[["伊邪那岐命","","izanagi"],["伊邪那美命","","izanami"]]]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["対になる神",[["直毘神","災いを直す神","naobi"]]],["イザナギ・イザナミの物語",[["伊邪那岐命","","izanagi"],["伊邪那美命","","izanami"],["伊豆能売","神","izunome"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Magatsuhi, a shadowy deity of misfortune rising from dark mist over a purifying river where a god bathes, ominous but not frightening, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [[],["恐れ"]],

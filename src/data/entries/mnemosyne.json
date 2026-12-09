@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "天空神ウラノスと大地の女神ガイアの娘で、ティターン（巨神族）の一柱です。ゼウスと九夜をともにして、詩や音楽などをつかさどる九人のムーサを生みました。記憶があってこそ詩や歴史が語り継がれる、という古代ギリシャの考えを表す女神です。",
 "secs": [["記憶の泉","冥界には、飲むと記憶がよみがえる「ムネモシュネの泉」があると、古代の墓に納められた金の板に記されています。"]],
-"rel": [["ゆかりの神",[["ムーサ（ミューズ）","娘たち","muses"],["ゼウス","子の父","zeus"],["ガイア","母","gaia"]]]],
+"rel": [["ゆかりの神",[["ムーサ（ミューズ）","娘たち","muses"],["ゼウス","子の父","zeus"],["ガイア","母","gaia"],["カリオペ","子","calliope"],["クレイオ","子","clio"],["エウテルペ","子","euterpe"],["タレイア","子","thalia_muse"],["メルポメネ","子","melpomene"],["テルプシコラ","子","terpsichore"],["エラト","子","erato"],["ポリュヒュムニア","子","polyhymnia"],["ウラニア","子","urania"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological oil painting with gold accents, dignified and luminous, Mnemosyne, a serene Greek titaness of memory with a scroll beside a glowing spring, starlit, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵"],["悲しみ"]],

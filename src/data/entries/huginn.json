@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "主神オーディンの肩にとまる二羽のカラスの一羽で、名前は「思考」を意味します。毎日ムニンとともに世界じゅうを飛びまわり、見聞きしたことをオーディンの耳にささやきます。",
 "secs": [["北欧神話","北欧神話は、13世紀アイスランドの『エッダ』などで伝えられています。"]],
-"rel": [["ゆかりの存在",[["オーディン","主","odin"],["ムニン","相棒","muninn"]]]],
+"rel": [["ゆかりの存在",[["オーディン","主","odin"],["ムニン","相棒","muninn"],["ゲリ","神使","geri"],["フレキ","神使","freki"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, フギン, Norse mythological figure, カラス, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","直感"],["迷い"]],

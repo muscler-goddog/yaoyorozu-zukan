@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ゼウスの息子で、生まれつきすさまじい怪力をもつ英雄です。女神ヘラのたくらみで罪を犯してしまい、その償いとして12の難しい仕事（十二の功業）を命じられ、ネメアのライオンや九つの頭のヒュドラ、冥界の番犬ケルベロスを連れてくることなどを、すべてなしとげました。",
 "secs": [["神になった英雄","死後、ヘラクレスはオリンポスに迎えられて神となり、ヘラとも和解したと伝えられています。"]],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["ゼウス","父","zeus"],["ケルベロス","連れ帰った番犬","cerberus"],["獅子座","ネメアのライオン","leo"],["プロメテウス","救い出した","prometheus"]]]],
+"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["ゼウス","父","zeus"],["ケルベロス","連れ帰った番犬","cerberus"],["獅子座","ネメアのライオン","leo"],["プロメテウス","救い出した","prometheus"],["ラドン","ギリシャ神話の竜","ladon"],["ギガンテス","ギリシャ神話の巨人族","gigantes"],["オルトロス","幻獣","orthrus"],["ネメアの獅子","幻獣","nemeanlion"]]]],
 "src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
 "prompt": "Neoclassical oil painting style inspired by ancient Greek art, Heracles, a mighty hero wearing a lion skin and holding a great club, standing triumphant over the many-headed Hydra, heroic sky, original design not based on any film or game character, no text. --ar 3:4"
 }

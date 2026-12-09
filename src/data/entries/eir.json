@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "『スノッリのエッダ』で、医術にもっともすぐれた女神として名前があげられています。戦乙女ワルキューレの一人ともされ、癒やしの女神として親しまれています。",
 "secs": [["北欧神話","北欧神話は、13世紀アイスランドの『エッダ』などで伝えられています。"]],
-"rel": [["ゆかりの存在",[["フリッグ","仕える女神とされる","frigg"]]]],
+"rel": [["ゆかりの存在",[["フリッグ","仕える女神とされる","frigg"],["スノトラ","北欧神話の女神","snotra"],["サーガ","北欧神話の女神","saga"],["フリーン","北欧神話の女神","hlin"],["ロヴン","北欧神話の女神","lofn"],["ヴァール","北欧神話の女神","var"],["ヴォル","北欧神話の女神","vor"],["シュン","北欧神話の女神","syn"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, エイル, Norse mythological figure, 薬草, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["癒やし"],["悲しみ"]],

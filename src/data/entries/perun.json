@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "スラヴ神話で最も重要な神の一柱とされる雷の神で、オークの木や斧と結びつけられます。キエフ・ルーシの年代記では、キリスト教化の前に像が建てられていたと記されています。",
 "secs": [["スラヴの神々","スラヴの神々は、記録が少なく、年代記やのちの民間伝承から知られています。"]],
-"rel": [["ゆかりの存在",[["ヴェレス","宿敵","veles"],["トール","雷の神","thor"]]]],
+"rel": [["ゆかりの存在",[["ヴェレス","宿敵","veles"],["トール","雷の神","thor"],["ベロボーグ","スラヴ神話の神","belobog"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ペルーン, Slavic deity, オークの木と斧, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],[]],

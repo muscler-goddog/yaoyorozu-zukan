@@ -16,7 +16,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "古代ギリシャの人々は、世界のまわりをぐるりと大きな川が流れていると考え、その川そのものをオケアノスという神としてうやまいました。ティタン神族の一人で、妻テテュスとのあいだに、世界中の川の神たちと、たくさんの海のニンフたちが生まれたといわれます。",
 "secs": [["オーシャン","英語の「オーシャン（大洋）」は、オケアノスに由来することばです。"],["中立の神","ティタン神族とゼウスたちの戦いでは、オケアノスはどちらにもつかなかったといわれます。"]],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["水のなかま",[["ポセイドン","海の神","poseidon"],["ニンフ","娘たち","nymph"]]]],
+"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["水のなかま",[["ポセイドン","海の神","poseidon"],["ニンフ","娘たち","nymph"],["テテュス","妻","tethys"],["ポントス","ギリシャ神話の原初の神","pontus"]]]],
 "src": "ヘシオドス『神統記』、ホメロス、ギリシャ神話の伝承。",
 "prompt": "Classical Greek red-figure and Neoclassical painting style, Oceanus, a majestic bearded titan with crab-claw horns reclining in a great river encircling the world, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "大河、カニのはさみの角"

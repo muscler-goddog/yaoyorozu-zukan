@@ -16,7 +16,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "ギリシャ神話に登場する怪物で、女性の顔と鳥の体をもち、名前は「かすめ取るもの」を意味します。もとは突風の精とされ、アルゴ号の英雄たちの物語では、盲目の預言者ピネウス王の食事をいつも奪い、汚していたところを、北風の神の息子たちに追い払われました。",
 "secs": [["英語のハーピー","英語では「ハーピー（harpy）」と呼ばれ、ゲームやファンタジー作品にもよく登場します。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["セイレーン","鳥の体の怪物","siren"]]]],
+"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["セイレーン","鳥の体の怪物","siren"],["タウマス","親","thaumas"]]]],
 "src": "ギリシャ神話、古代の伝承。",
 "prompt": "Medieval bestiary illumination style with gold leaf, a winged harpy with a woman's face and bird body swooping down in a stormy sky over the sea, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["欲"]],

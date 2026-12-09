@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "アイルランド神話の戦いと運命の女神です。戦場の上をカラスの姿で飛びまわり、どちらが勝つかを予言したり、戦士たちを奮い立たせたりしたといわれます。英雄クー・フーリンとの関わりの物語でも知られ、彼の死の前にはカラスとなって肩にとまったと語られます。",
 "secs": [["三人一組の女神","モリガンは、バズヴ、マハ、ネヴァンの三人の女神と一体だと考えられることがあり、ケルトの「三相の女神」の代表的な例とされます。"]],
-"rel": [["ケルト神話の神々",{"$ref":"RCELT"}],["ゆかりの神",[["ダグザ","恋人とも伝わる","dagda"]]],["運命と戦い",[["オーディン","カラスをつかう神","odin"]]]],
+"rel": [["ケルト神話の神々",{"$ref":"RCELT"}],["ゆかりの神",[["ダグザ","恋人とも伝わる","dagda"]]],["運命と戦い",[["オーディン","カラスをつかう神","odin"],["クー・フーリン","ケルト神話の英雄","cuchulainn"]]]],
 "src": "アイルランドの神話（『来寇の書』『マグ・トゥレドの戦い』など）、ウェールズの『マビノギオン』、ガリアの碑文。",
 "prompt": "Celtic mythological painting in the style of Celtic Revival art (late 19th century) with intricate knotwork borders, The Morrigan, a mysterious dark-haired goddess in a black feathered cloak standing on a misty battlefield at dawn, ravens circling, glowing eyes, solemn and eerie, misty green Irish landscape, original design, no text. --ar 3:4"
 }

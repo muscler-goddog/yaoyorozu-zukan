@@ -17,7 +17,7 @@
 "shingon": [["地蔵菩薩の真言","オン・カカカ・ビサンマエイ・ソワカ","「カカカ」は笑い声のような響きで、子どもにも覚えやすい真言です"]],
 "shnote": "",
 "secs": [["救いのリレー","お釈迦さまが亡くなってから、56億7千万年後に弥勒菩薩が現れるまでの長い間、人々を救う役目をまかされたのがお地蔵さまです。"],["六地蔵","村の入り口などにお地蔵さまが6体並んでいるのは、六道のどの世界に生まれ変わっても、それぞれのお地蔵さまが救いの手を差し伸べてくれる、という考えにもとづいています。そこから村を悪霊や疫病から守る信仰にもつながりました。"],["地蔵盆","京都を中心とする近畿地方では、地蔵の縁日に合わせて8月23・24日ごろに「地蔵盆」が行われます。子どもたちが主役の行事で、お地蔵さまを洗い清め、よだれかけを新しくして、お菓子などをいただきます。"],["虚空蔵菩薩と一対","地蔵（大地）と虚空蔵（空）は、天と地で一対の菩薩とされ、京都・広隆寺の講堂には両方がまつられています。"]],
-"rel": [["救いのリレー",[["釈迦如来","前のブッダ","shaka"],["弥勒菩薩","次のブッダ","miroku"]]],["天地一対",[["虚空蔵菩薩","空の菩薩","kokuzo"]]],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["関係するお経",[["地蔵菩薩本願経","地蔵菩薩が、地獄の人々まで救","jizokyo"]]]],
+"rel": [["救いのリレー",[["釈迦如来","前のブッダ","shaka"],["弥勒菩薩","次のブッダ","miroku"]]],["天地一対",[["虚空蔵菩薩","空の菩薩","kokuzo"]]],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["関係するお経",[["地蔵菩薩本願経","地蔵菩薩が、地獄の人々まで救","jizokyo"],["十王","仏","juo"],["宝手菩薩","仏","hoshu"],["持地菩薩","仏","jiji"],["堅固深心菩薩","仏","kengojinshin"],["宝光菩薩","仏","hoko_bosatsu"],["宝印手菩薩","仏","hoinshu"],["不空見菩薩","仏","fukuken"],["除一切憂冥菩薩","仏","joissaiyumyo"]]]],
 "src": "『地蔵菩薩本願経』、高岩寺の情報、地蔵盆の資料。",
 "prompt": "Warm Japanese folk-Buddhist painting, soft watercolor and gold, gentle and comforting.\nJizo Bosatsu, kind shaven-headed monk bodhisattva with a peaceful smile, holding a ringed pilgrim staff (shakujo) and a glowing jewel, wearing a red bib, standing at a country crossroads with small children gathered around him.\nBackground: rice fields, stone lanterns, evening sky.\nRed, earth brown and soft gold palette, no text, no modern elements, no anime style.\n--ar 3:4",
 "energy": [["守護"],["悲しみ"]]

@@ -16,7 +16,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "ヴィシュヌ神の化身の一つで、インドで最も人気のある神の一人です。牛飼いの村で育ち、子ども時代はバターを盗み食いするいたずらっ子、青年時代は笛の音で牛飼いの娘たちを魅了したと語られます。叙事詩『マハーバーラタ』では、戦いに迷う王子アルジュナに教えを説き、その言葉は『バガヴァッド・ギーター』として伝えられています。",
 "secs": [["ジャンマーシュタミー","クリシュナの誕生日を祝うお祭りでは、高くつるしたバターのつぼを人間ピラミッドで割る行事が行われます。"]],
-"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["ゆかりの神",[["ヴィシュヌ","化身のもと","vishnu"],["ラーマ","同じくヴィシュヌの化身","rama"],["ラクシュミー","ヴィシュヌの妻","lakshmi"]]]],
+"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["ゆかりの神",[["ヴィシュヌ","化身のもと","vishnu"],["ラーマ","同じくヴィシュヌの化身","rama"],["ラクシュミー","ヴィシュヌの妻","lakshmi"],["バララーマ","神","balarama"],["ジャガンナート","神","jagannath"],["アルジュナ","インドの叙事詩の英雄","arjuna"],["カルナ","インドの叙事詩の英雄","karna"]]]],
 "src": "ヴェーダ、『マハーバーラタ』『ラーマーヤナ』、プラーナ文献。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Krishna, a joyful blue-skinned young god with a peacock feather crown playing a bamboo flute under a kadamba tree, cows and lotus pond, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],[]]

@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "オーディンと妻フリッグの息子で、あまりに美しく光り輝いていたため、すべての者に愛された神です。死の夢を見たバルドルのため、母フリッグは世界中のあらゆるものに「バルドルを傷つけない」と誓わせましたが、若すぎたヤドリギだけは誓わせませんでした。",
 "secs": [["ヤドリギの悲劇","いたずら神ロキはヤドリギのことを聞き出し、盲目の神ヘズにヤドリギの枝を投げさせてバルドルの命を奪いました。この事件が、世界の終わりラグナロクへとつながっていきます。"],["よみがえり","ラグナロクで世界が滅びたあと、バルドルは死者の国からよみがえり、新しく生まれた世界で暮らすと予言されています。"]],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの神",[["オーディン","父","odin"],["ロキ","死のきっかけを作った","loki"]]]],
+"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの神",[["オーディン","父","odin"],["ロキ","死のきっかけを作った","loki"],["ナンナ","妻","nanna_norse"],["ヘズ","兄弟","hodr"],["ヘルモーズ","北欧神話の神","hermod"]]]],
 "src": "『詩のエッダ』、スノッリ『散文のエッダ』（13世紀）。",
 "prompt": "Epic Nordic illustration inspired by Viking-age carvings and Romantic painting, Baldr, the radiant fair god glowing with soft golden light, a sprig of mistletoe drifting nearby, bright meadow and gentle aurora, aurora sky and fjord, original design, not based on any film, comic or game character, no text. --ar 3:4",
 "sym": "光、ヤドリギ"

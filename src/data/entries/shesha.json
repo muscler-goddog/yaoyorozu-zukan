@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "千の頭をもつ蛇の王で、宇宙の海の上でとぐろを巻き、眠るヴィシュヌ神の寝台となります。宇宙の終わりにも残るものとして「シェーシャ（残りのもの）」「アナンタ（無限）」と呼ばれます。",
 "secs": [["ヒンドゥー教","ヒンドゥー教の神々の物語は、聖典や地域によってさまざまに語られます。"]],
-"rel": [["ゆかりの存在",[["ヴィシュヌ","寝台となる神","vishnu"],["ヴァースキ","蛇の王","vasuki"]]]],
+"rel": [["ゆかりの存在",[["ヴィシュヌ","寝台となる神","vishnu"],["ヴァースキ","蛇の王","vasuki"],["ナーガ","神","naga"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, シェーシャ, Hindu deity in classical Indian painting style, 千の頭, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","安らぎ"],[]],

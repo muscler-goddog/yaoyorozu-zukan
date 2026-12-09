@@ -15,7 +15,7 @@
 "gnote": "関西では1月10日前後の「十日戎」に、福笹を求める人で大にぎわいになります。",
 "lead": "七福神のうち、ただ一人日本で生まれた神さまです。もとは海からやって来る漁業の神で、のちに市場の神、商売繁盛の神として広く信仰されるようになりました。正体はイザナギ・イザナミの子の蛭子とも、大国主命の子の事代主神ともいわれます。",
 "secs": [["二つの正体",{"$myth":[["蛭子（ひるこ）","イザナギとイザナミの最初の子で、葦の舟で海に流されました。のちに西宮の浜に流れ着き、えびす様として祀られたと伝わります。"],["事代主神（ことしろぬし）","大国主命の子。釣りをしていたという神話から、釣り竿を持つ姿と結びつきました。"]]}],["恵比寿と大黒","事代主神が大国主命の子であることから、大国主命と重なる大黒天とは「親子」ともいわれ、二人そろって商売繁盛の神として祀られることがよくあります。"],["十日戎","兵庫の西宮神社や大阪の今宮戎神社では、1月9日〜11日ごろに十日戎が行われ、商売繁盛を願う人が福笹を受けに訪れます。"],["七福神のこと",{"$ref":"SF7"}]],
-"rel": [["七福神",{"$ref":"R7"}],["つながる神",[["イザナギ・イザナミ","蛭子の親"],["大国主命","事代主神の父"]]]],
+"rel": [["七福神",{"$ref":"R7"}],["つながる神",[["イザナギ・イザナミ","蛭子の親"],["大国主命","事代主神の父","okuninushi"]]]],
 "src": "『古事記』『日本書紀』、西宮神社・今宮戎神社の情報、七福神信仰の資料。",
 "prompt": "Japanese ukiyo-e style painting, cheerful and auspicious.\nEbisu, Japanese god of fishermen and commerce, jolly round-faced man in a tall folded eboshi hat and hunting robe, laughing, holding a fishing rod and hugging a big red sea bream under his arm, sitting on a rock by the sea.\nBackground: blue waves, rising sun, pine branch.\nRed, blue and gold palette, no text, no modern elements, no anime style.\n--ar 3:4",
 "energy": [["遊び心"],[]]

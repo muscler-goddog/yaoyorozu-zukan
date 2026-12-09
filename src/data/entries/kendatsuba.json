@@ -16,7 +16,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "インドの天の楽人ガンダルヴァが仏教に入ったもので、八部衆の一人です。酒や肉を口にせず、香りだけを食べて生き、その身からも良い香りを放つといわれます。帝釈天に仕えて音楽を奏でる神です。興福寺の像では、獅子のかぶとをかぶった姿で表されています。",
 "secs": [["乾闥婆城","空中に現れる蜃気楼のことを、昔は「乾闥婆城（けんだつばじょう）」と呼びました。乾闥婆が空に城をつくって見せたものだと考えられたからです。"]],
-"rel": [["八部衆",[["八部衆","グループ","hachibushu"],["阿修羅","戦いの神","ashura"],["迦楼羅","金色の鳥","karura"],["緊那羅","歌の神","kinnara"],["乾闥婆","香りの音楽神","kendatsuba"],["夜叉","鬼神","yasha"],["八大龍王","龍","hachidairyuo"]]],["ゆかりの存在",[["帝釈天","仕える相手","taishaku"]]]],
+"rel": [["八部衆",[["八部衆","グループ","hachibushu"],["阿修羅","戦いの神","ashura"],["迦楼羅","金色の鳥","karura"],["緊那羅","歌の神","kinnara"],["乾闥婆","香りの音楽神","kendatsuba"],["夜叉","鬼神","yasha"],["八大龍王","龍","hachidairyuo"]]],["ゆかりの存在",[["帝釈天","仕える相手","taishaku"],["ガンダルヴァ","神","gandharva"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Kendatsuba, a youthful celestial musician wearing a lion-head helmet surrounded by drifting incense smoke and a floating mirage castle, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

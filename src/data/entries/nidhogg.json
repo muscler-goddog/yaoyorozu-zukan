@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "北欧神話で、世界樹ユグドラシルの根の下にすみ、その根をかじりつづける竜です。『巫女の予言』では死者たちを苦しめる姿でも語られます。",
 "secs": [["リスの伝令","ユグドラシルを上り下りするリスのラタトスクが、上にいる鷲とニーズヘッグとの間で悪口を運んでいるといわれます。"]],
-"rel": [["北欧の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["フェンリル","ラグナロクの怪物","fenrir"],["オーディン","世界樹の神","odin"]]]],
+"rel": [["北欧の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["フェンリル","ラグナロクの怪物","fenrir"],["オーディン","世界樹の神","odin"],["ユグドラシル","北欧神話の世界樹","yggdrasil"],["ラタトスク","北欧神話の生き物","ratatoskr"],["ファフニール","幻獣","fafnir"]]]],
 "src": "『古エッダ』（巫女の予言、グリームニルの言葉）、スノッリ『ギュルヴィたぶらかし』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Nidhoggr, a great dark dragon gnawing at the roots of the world tree Yggdrasil in the misty underworld, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生"],["嫉妬","怒り"]],

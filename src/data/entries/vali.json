@@ -16,7 +16,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "光の神バルドルが、目の見えない兄弟ヘズの放ったヤドリギの矢で命を落としたとき、そのかたきを討つために、オーディンと女巨人のあいだに生まれた神です。生まれてたった一晩で大人になり、髪もとかさず手も洗わないうちに、ヘズを討ったといわれます。",
 "secs": [["ヴァーリとヴィーザル","ヴァーリも、ヴィーザルとともにラグナロクを生きのびる神とされます。"],["ヤドリギ","バルドルの死の原因となったヤドリギは、のちにクリスマスの飾りとして親しまれるようになりました。"]],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["家族",[["オーディン","父","odin"],["バルドル","兄","baldr"]]],["ゆかりの神",[["ヴィーザル","兄弟","vidar"]]]],
+"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["家族",[["オーディン","父","odin"],["バルドル","兄","baldr"]]],["ゆかりの神",[["ヴィーザル","兄弟","vidar"],["ヘズ","北欧神話の神","hodr"]]]],
 "src": "『詩のエッダ』、スノッリ『散文のエッダ』。",
 "prompt": "Epic Nordic illustration inspired by Viking-age carvings, Vali, a young warrior god who grew to full strength in a single night, bow in hand, unkempt hair, dawn over Asgard, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "弓"
