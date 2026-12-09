@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "『アヴェスター』のウィーデーウダート10章で、タルウィとともに名前があげられる悪魔です。中世の書物では、不死を表すアムルタートと対立する大悪魔とされ、毒をつくり出すと語られることもあります。伝わる話はあまり多くありません。",
 "secs": [],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["タルウィ","組で語られる悪魔","taurvi"],["アーリマン","悪の主","ahriman"]]]],
+"rel": [["ゆかりの存在",[["タルウィ","組で語られる悪魔","taurvi"],["アーリマン","悪の主","ahriman"]]]],
 "src": "ゾロアスター教の聖典『アヴェスター』（ウィーデーウダート10章）、『ブンダヒシュン』。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Persian miniature style, Zairi, a demon pouring green poison into a spring, wilting flowers around, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化"],["欲"]],

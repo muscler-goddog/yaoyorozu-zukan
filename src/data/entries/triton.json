@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "海の神ポセイドンの息子で、上半身が人間、下半身が魚という人魚のような姿をしています。ほら貝を吹くと、その音で海の波を荒らしたり、しずめたりできるといわれます。",
 "secs": [["海王星の衛星","海王星のいちばん大きな衛星は、トリトンと名づけられています。"],["トレヴィの泉","ローマのトレヴィの泉の彫刻には、ほら貝を吹くトリトンたちの姿があります。"]],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["家族",[["ポセイドン","父","poseidon"]]],["海のなかま",[["人魚","日本の人魚","ningyo"],["海王星","衛星トリトン","neptune"],["プロテウス","ギリシャ神話の神","proteus"]]]],
+"rel": [["家族",[["ポセイドン","父","poseidon"]]],["海のなかま",[["人魚","日本の人魚","ningyo"],["海王星","衛星トリトン","neptune"],["プロテウス","ギリシャ神話の神","proteus"]]]],
 "src": "ヘシオドス『神統記』、ホメロス、ギリシャ神話の伝承。",
 "prompt": "Classical Greek red-figure and Neoclassical painting style, Triton, a merman sea god blowing a great conch shell, waves rising around him, dolphins leaping, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

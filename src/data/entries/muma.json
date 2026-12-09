@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "中世ヨーロッパで、夜に眠っている人のもとに現れて、悪夢を見せたり、胸の上にのしかかって苦しめたりすると信じられた悪魔です。男性の姿のものをインキュバス、女性の姿のものをサキュバスと呼びました。",
 "secs": [["金縛りの正体？","眠っているときに体が動かず、胸を押さえつけられるように感じる「金縛り（睡眠麻痺）」の体験が、こうした夜の悪魔の言い伝えのもとになったと考えられています。19世紀の画家フュースリの絵『夢魔』は、眠る女性の胸に小鬼がうずくまる姿で有名です。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["夢のつながり",[["獏","悪夢を食べる霊獣","baku"],["リリス","夜の魔物","lilith"]]],["ゆかりの存在",[["ニバス","悪魔","nybbas"],["アルプ","妖怪","alp"]]]],
+"rel": [["夢のつながり",[["獏","悪夢を食べる霊獣","baku"],["リリス","夜の魔物","lilith"]]],["ゆかりの存在",[["ニバス","悪魔","nybbas"],["アルプ","妖怪","alp"]]]],
 "src": "中世ヨーロッパの悪魔学、ヘンリー・フュースリ『夢魔』（1781年）。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, a small shadowy imp crouching on a moonlit windowsill above a sleeping figure in a 18th-century bedroom, dreamlike mist, eerie but not explicit, mysterious rather than gory, no seals or sigils, no text. --ar 3:4",
 "energy": [["安らぎ"],["欲","恐れ"]],

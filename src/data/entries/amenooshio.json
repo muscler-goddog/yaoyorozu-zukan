@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "伊邪那岐命と伊邪那美命が国生みで生んだ島の一つ、知訶島（ちかのしま）の別名として古事記に記されています。知訶島は長崎県の五島列島にあたるとされ、島そのものが神として名づけられています。",
 "secs": [["日本の神々","日本神話や各地の神社の由緒によって、神の役割や系譜の伝え方が異なることがあります。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["伊邪那岐命","父","izanagi"],["伊邪那美命","母","izanami"]]]],
+"rel": [["ゆかりの存在",[["伊邪那岐命","父","izanagi"],["伊邪那美命","母","izanami"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, 天之忍男, Japanese mythological deity, 海に浮かぶ島々, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],[]],

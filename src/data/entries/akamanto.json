@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "学校のトイレに入っていると、「赤いマントはいらんかね、青いマントはいらんかね」と声が聞こえてくるという怪人です。どちらを答えても恐ろしい目にあうと語られます。昭和初期にはすでにうわさがあったといわれる、古い学校の怪談です。",
 "secs": [["紙芝居から","昭和初期には紙芝居の怪人の話がうわさになったともいわれ、長い歴史をもつ怪談です。"],["赤い紙・青い紙","「赤い紙と青い紙、どっちがいい？」という似た話もあります。"]],
-"rel": [["都市伝説",{"$ref":"RURBAN"}],["学校の怪談",[["トイレの花子さん","学校の怪談","hanakosan"],["テケテケ","学校の怪談","teketeke"]]]],
+"rel": [["学校の怪談",[["トイレの花子さん","学校の怪談","hanakosan"],["テケテケ","学校の怪談","teketeke"]]]],
 "src": "昭和・平成のうわさ話、ネット上の怪談。",
 "prompt": "Modern Japanese urban legend illustration, eerie night street, not gory, a mysterious figure in a red cape glimpsed through the door gap of an old school restroom, eerie, not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [[],["恐れ"]],

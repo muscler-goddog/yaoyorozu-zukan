@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ゼウスの息子で、翼のついたサンダルと帽子を身につけ、神々の言葉を伝えてまわる使者の神です。旅人や商人、羊飼い、そして泥棒の守り神でもあります。足の速さから、水星（マーキュリー）の名前の由来になりました。",
 "secs": [["生まれた日に大いたずら","ヘルメスは生まれたその日にゆりかごを抜け出し、アポロンの牛を盗みました。しかし、亀の甲羅で作った竪琴をアポロンに贈って仲直りしたと伝えられます。"],["ブランド名にも","ヘルメスの名前は、フランス語読みの「エルメス」として有名なブランドの名前にもなっています（創業者の名前に由来）。"]],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["水星","マーキュリー","mercury"],["ガブリエル","神のメッセンジャー","gabriel"]]]],
+"rel": [["ゆかりの存在",[["水星","マーキュリー","mercury"],["ガブリエル","神のメッセンジャー","gabriel"]]]],
 "src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
 "prompt": "Neoclassical oil painting style inspired by ancient Greek art, Hermes, the swift messenger god with winged sandals and winged cap, holding a caduceus staff entwined with two serpents, flying over clouds, marble temple and golden light, original design, not based on any film, comic or game character, no text. --ar 3:4"
 }

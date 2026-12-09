@@ -17,7 +17,7 @@
 "gnote": {"$ref":"COSNOTE"},
 "lead": "オリオン座は冬の代表的な星座で、赤いベテルギウス、青白いリゲル、ベルトの三つ星が目印です。日本では形を鼓に見立てて「鼓星」と呼ばれました。スピリチュアルの世界では、光と闇の勢力が争った「オリオン大戦」の舞台として語られます。",
 "secs": [["狩人オリオン","ギリシャ神話のオリオンは力自慢の狩人で、さそりに刺されて死んだといわれます。そのため、さそり座が東から昇るとオリオン座は西に沈み、二つは同時に空に出ないと語られます。また、すばる（プレアデスの七姉妹）を追いかけた狩人でもあります。"],["スピリチュアルでのオリオン","1990年代のチャネリング本『プリズム・オブ・リラ』などでは、リラから広がった存在たちが、オリオンで光と闇の対立を経験したと語られます。"],["この図鑑の立場",{"$ref":"STANCE"}]],
-"rel": [["宇宙的存在",{"$ref":"RCOS"}],["追いかけた七姉妹",[["プレアデス","すばる","pleiades"]]]],
+"rel": [["追いかけた七姉妹",[["プレアデス","すばる","pleiades"]]]],
 "src": "天文資料、ギリシャ神話、チャネリング文献。",
 "prompt": "Ethereal cosmic digital painting, deep space, soft glow, the constellation Orion blazing over a winter mountain ridge, the glowing pink Orion Nebula in his sword, faint silhouettes of light and shadow beings facing each other among the stars, cobalt, rose and silver palette, no text, no anime style. --ar 3:4",
 "sym": "三つ星、狩人"

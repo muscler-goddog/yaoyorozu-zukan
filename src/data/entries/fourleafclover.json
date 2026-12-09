@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ENGNOTE"},
 "lead": "四つ葉のクローバーは、ふつうは3枚の葉をもつシロツメクサ（クローバー）が、まれに4枚の葉をつけたものです。めったに見つからないことから、ヨーロッパでは昔から、見つけた人に幸運をもたらすしるしとされてきました。",
 "secs": [["4枚の葉の意味","4枚の葉には、それぞれ「希望」「誠実」「愛情」「幸運」の意味があるといわれます。"],["三つ葉の伝説","アイルランドでは、聖パトリックが三つ葉のシャムロックを使って、キリスト教の三位一体を説いたという伝説があり、三つ葉もまた大切にされています。"]],
-"rel": [["縁起物",{"$ref":"RENGI"}]],
+"rel": [],
 "src": "ヨーロッパの民俗資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, a single delicate four-leaf clover glowing with dew drops among a meadow of white clover flowers, soft morning light, gentle green and gold, gold leaf accents, soft light, transparent background, no text. --ar 3:4",
 "energy": [["幸運","愛・ご縁"],[]],

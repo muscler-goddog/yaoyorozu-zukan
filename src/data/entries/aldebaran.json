@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "おうし座の牛の目にあたる位置で、オレンジ色に輝く一等星です。名前はアラビア語で「後に続くもの」を意味し、すばる（プレアデス星団）を追いかけるように昇ってくることに由来します。",
 "secs": [],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["牡牛座","おうし座","taurus"],["プレアデス","追いかける星団","pleiades"]]]],
+"rel": [["ゆかりの存在",[["牡牛座","おうし座","taurus"],["プレアデス","追いかける星団","pleiades"]]]],
 "src": "天文学の資料、各地の神話と伝承。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines, the orange star Aldebaran as the glowing eye of a bull constellation following the Pleiades, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","豊かさ"],[]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "大山津見神と鹿屋野比売神から生まれた八柱の神のうち、谷をつかさどる一対の神です。「くら」は谷や崖を表す古い言葉とされ、山と野のあいだの深い谷間の神と考えられています。",
 "secs": [["山野の八柱","狭土（土）・狭霧（霧）・闇戸（谷）・大戸惑子（迷う場所）の四組で、山の地形そのものが神として表されています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["天之狭土神・国之狭土神","兄弟","sazuchi"],["天之狭霧神・国之狭霧神","兄弟","sagiri"],["大戸惑子神・大戸惑女神","兄弟","otomatoiko"]]]],
+"rel": [["ゆかりの神",[["天之狭土神・国之狭土神","兄弟","sazuchi"],["天之狭霧神・国之狭霧神","兄弟","sagiri"],["大戸惑子神・大戸惑女神","兄弟","otomatoiko"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, two shadowy mountain deities standing in a deep mossy ravine with a hidden stream, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["恐れ","孤独"]],

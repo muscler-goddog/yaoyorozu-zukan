@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "細かい雲母などの粒をふくんだ石英で、光に当てるとちらちらと光る「アベンチュレッセンス」が特徴です。名前はイタリア語の「偶然」に由来し、ガラス職人が偶然に作ったきらきらのガラスの名前から来ているといわれます。",
 "secs": [["緑以外も","緑のほか、青やオレンジのアベンチュリンもあります。"]],
-"rel": [["パワーストーン",{"$ref":"RST"}],["石英のなかま",[["水晶","石英","crystal"]]]],
+"rel": [["石英のなかま",[["水晶","石英","crystal"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft green aventurine stones shimmering with tiny glittering inclusions, soft studio light, dark velvet background, no text. --ar 3:4",
 "sym": "きらめく緑"

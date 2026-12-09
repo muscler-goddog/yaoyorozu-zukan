@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "日本書紀で、建御雷神と経津主神が地上を平定したとき、最後まで従わなかった星の神です。武神たちでも倒せず、倭文神（しとりのかみ）の建葉槌命によってようやく従えられたと書かれています。日本神話には星の神がほとんど登場しないため、とてもめずらしい存在です。",
 "secs": [["大甕神社","茨城の大甕神社には、アマツミカボシが化けたとされる巨大な岩「宿魂石」があり、その上に本殿が建っています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["建御雷神","従えようとした","takemikazuchi"],["経津主神","従えようとした","futsunushi"]]],["星のなかま",[["金星","明けの明星","venus"],["九曜","星の神","kuyo"]]]],
+"rel": [["ゆかりの神",[["建御雷神","従えようとした","takemikazuchi"],["経津主神","従えようとした","futsunushi"]]],["星のなかま",[["金星","明けの明星","venus"],["九曜","星の神","kuyo"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、『延喜式』、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Amatsu-Mikaboshi, a proud luminous star god standing on a great rock under a brilliant morning star, cosmic blue and silver, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "明るい星"

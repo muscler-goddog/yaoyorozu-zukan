@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "静岡県の小夜の中山に伝わる話です。身ごもった女が峠で山賊に殺されたとき、その霊がそばの石に宿り、夜な夜な泣くようになりました。生まれた子どもは近くの寺の和尚に飴で育てられ、成長したのちに母のかたきを討ったと伝わります。",
 "secs": [["子育て飴","この伝説にちなみ、小夜の中山では今も「子育て飴」が名物になっています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["産女","子を思う霊","ubume"]]]],
+"rel": [["ゆかりの存在",[["産女","子を思う霊","ubume"]]]],
 "src": "各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a large rounded mossy stone on a misty mountain pass at night with a faint glow and sorrowful atmosphere, a small temple nearby, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","癒やし"],["悲しみ"]],

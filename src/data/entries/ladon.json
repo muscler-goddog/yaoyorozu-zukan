@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "世界の西の果て、ヘスペリデス（夕べの娘たち）の園で、ヘラがゼウスとの結婚のときに贈られた黄金のリンゴの木に巻きついて守っていた竜です。英雄ヘラクレスの十二の功業の一つでリンゴを取りに来たヘラクレスに倒され、ヘラによって星座（りゅう座）にされたと伝わります。",
 "secs": [],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["ヘラクレス","倒した英雄","heracles"],["ヘラ","リンゴの持ち主","hera"],["りゅう座","星座になった姿","draco_con"]]]],
+"rel": [["ゆかりの存在",[["ヘラクレス","倒した英雄","heracles"],["ヘラ","リンゴの持ち主","hera"],["りゅう座","星座になった姿","draco_con"]]]],
 "src": "ヘシオドス『神統記』、アポロドーロス『ビブリオテーケー』。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, ancient Greek mythological figure, Ladon, a great many-headed serpent dragon coiled around a tree bearing golden apples in a twilight garden, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","豊かさ"],["執着"]],

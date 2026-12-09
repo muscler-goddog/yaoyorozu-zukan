@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "古事記では、雄略天皇が葛城山で狩りをしていると、天皇とそっくりの姿の一行が現れ、「悪いことも一言、良いことも一言で言い放つ神、葛城の一言主大神である」と名乗ったと語られます。奈良の葛城一言主神社では「いちごんさん」と呼ばれ、一つだけの願いを聞いてくれる神として信仰されています。",
 "secs": [["役行者との伝説","のちの『日本霊異記』では、役行者に岩橋づくりを命じられた一言主神が、行者を朝廷に訴えたという話も語られます。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["役行者","使役したとされる","ennogyoja"]]]],
+"rel": [["ゆかりの神",[["役行者","使役したとされる","ennogyoja"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Hitokotonushi, a mysterious mountain god appearing on misty Katsuragi mountain, mirror image of an emperor's hunting party, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感","幸運"],["迷い"]],

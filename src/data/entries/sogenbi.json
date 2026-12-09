@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "京都の壬生寺に伝わる怪火で、地蔵堂の灯明の油や賽銭を盗んだ僧が、その罰で死後に火の玉になったといわれます。火の中には苦しむ僧の顔が見えたとされ、鳥山石燕も描いています。",
 "secs": [["油を盗む話","姥ヶ火や油赤子と同じく、仏にそなえるものを盗んではならないという戒めの話です。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["姥ヶ火","油を盗んだ老婆の火","ubagabi"],["油赤子","油をなめる妖怪","aburaakago"]]]],
+"rel": [["ゆかりの存在",[["姥ヶ火","油を盗んだ老婆の火","ubagabi"],["油赤子","油をなめる妖怪","aburaakago"]]]],
 "src": "鳥山石燕の妖怪画集、各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a burning fireball with the anguished face of a monk floating near a Kyoto temple at night, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化"],["欲"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "夜明けの女神ウシャスより先に金色の馬車で空を駆ける双子の神です。神々の医者として、病人や体の不自由な人を癒やし、海で遭難した人を救い出しました。紀元前14世紀のミタンニ王国の条約文書にも名が見えるほど古い神々です。",
 "secs": [],
-"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["ゆかりの存在",[["ウシャス","夜明けの女神","ushas"],["スーリヤ","太陽神","surya"],["ルドラ","癒やしの力ももつヴェーダの神","rudra"]]]],
+"rel": [["ゆかりの存在",[["ウシャス","夜明けの女神","ushas"],["スーリヤ","太陽神","surya"],["ルドラ","癒やしの力ももつヴェーダの神","rudra"]]]],
 "src": "『リグ・ヴェーダ』、『マハーバーラタ』。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, the Ashvins, radiant twin horsemen gods of healing riding a golden chariot across the dawn sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["癒やし","変化・再生"],[]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "鈴鹿山にすみ、嵐や雷を起こして旅人や都を苦しめたといわれる鬼神です。御伽草子『田村の草子』などでは、天女の鈴鹿御前の助けを得た坂上田村麻呂に討たれたと語られます。",
 "secs": [["三大妖怪","大嶽丸は、酒呑童子・九尾の狐（玉藻前）と並んで「日本三大妖怪」と呼ばれることがあります。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["坂上田村麻呂","退治した将軍","tamuramaro"],["酒呑童子","三大妖怪","shutendoji"],["九尾の狐","三大妖怪","kyubi"]]]],
+"rel": [["ゆかりの存在",[["坂上田村麻呂","退治した将軍","tamuramaro"],["酒呑童子","三大妖怪","shutendoji"],["九尾の狐","三大妖怪","kyubi"]]]],
 "src": "御伽草子『田村の草子』、各地の伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, Otakemaru, a towering demon god in dark armor summoning storm clouds and lightning over the forested Suzuka mountains, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["怒り","おごり"]],

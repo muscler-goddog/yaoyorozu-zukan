@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "争いの神アレスと愛の女神アフロディテ、正反対の二柱から生まれた「調和」の女神です。英雄カドモスと結婚し、その結婚式には神々がそろって出席したといわれます。英語の「ハーモニー」の語源です。",
 "secs": [],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["アレス","父","ares"],["アフロディテ","母","aphrodite"],["ヘパイストス","首飾りをつくった神","hephaestus"]]]],
+"rel": [["ゆかりの存在",[["アレス","父","ares"],["アフロディテ","母","aphrodite"],["ヘパイストス","首飾りをつくった神","hephaestus"]]]],
 "src": "ヘシオドス『神統記』、アポロドーロス『ビブリオテーケー』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Harmonia, a serene goddess of harmony and concord holding a golden necklace, soft balanced colors of rose and steel blue, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","安らぎ"],[]],

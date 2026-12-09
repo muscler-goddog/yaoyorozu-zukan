@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "ヨーロッパの中世の伝承に登場する怪物で、にわとりの頭と脚に、蛇の尾と竜のような翼をもちます。雄鶏が産んだ卵を蛇やヒキガエルが温めると生まれるとされ、その視線や息は生き物の命を奪うと恐れられました。",
 "secs": [["バジリスクとの関係","同じくにらむだけで命を奪うバジリスクと、しばしば同じものとして扱われました。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["バジリスク","にらむ怪物","basilisk"]]]],
+"rel": [["ゆかりの存在",[["バジリスク","にらむ怪物","basilisk"]]]],
 "src": "中世ヨーロッパの動物寓意譚。",
 "prompt": "Medieval bestiary illumination style with gold leaf, a menacing cockatrice with a rooster head, dragon wings and serpent tail perched on castle ruins, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["恐れ","怒り"]],

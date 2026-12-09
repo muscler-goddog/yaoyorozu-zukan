@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "尾張氏などの系譜で天火明命の子孫とされる神で、神々の食事のための清らかな水を天から地上にもたらしたという伝承があり、水の神としてもまつられています。",
 "secs": [["日本の神々","日本神話や各地の神社の由緒によって、神の役割や系譜の伝え方が異なることがあります。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["天火明命","祖","amenohoakari"]]]],
+"rel": [["ゆかりの存在",[["天火明命","祖","amenohoakari"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, 天村雲命, Japanese mythological deity, 天の水, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化"],[]],

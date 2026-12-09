@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "『山海経』に登場する鳥で、鶴に似た姿で足が一本しかなく、青い体に赤い模様と白いくちばしをもちます。この鳥が現れた村では、原因のわからない火事が起こるといわれました。",
 "secs": [["火の精","のちには火の精ともされ、黄帝の車のそばに仕えたという話も伝わります。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["黄帝","仕えたとされる帝王","koutei"]]]],
+"rel": [["ゆかりの存在",[["黄帝","仕えたとされる帝王","koutei"]]]],
 "src": "『山海経』ほか中国の古典。",
 "prompt": "Medieval bestiary illumination style with gold leaf, a one-legged crane-like bird with blue feathers, red markings and white beak standing amid sparks of fire, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["怒り"]],

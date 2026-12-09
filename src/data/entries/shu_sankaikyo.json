@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "『山海経』南山経に登場する鳥で、柜山にすみます。フクロウの仲間のような姿で人の手をもち、自分の名を呼ぶように鳴きます。これが現れると、その県では追放される役人が多くなると書かれています。",
 "secs": [["丹朱の伝説","のちの注釈では、尭帝の子・丹朱が姿を変えた鳥だとする話も伝わります。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["梟","鳥の神使","fukuro_shinshi"]]]],
+"rel": [["ゆかりの存在",[["梟","鳥の神使","fukuro_shinshi"]]]],
 "src": "『山海経』南山経。",
 "prompt": "traditional East Asian ink and mineral pigment painting style, an owl-like bird with human hands perched on a dead branch, calling its own name in the dusk, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["おごり"]],

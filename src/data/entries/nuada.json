@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "アイルランド神話の神々トゥアハ・デ・ダナーンの王です。戦いで片腕を失ったため、「体に欠けのある者は王になれない」というおきてにより王位を退きました。医術の神が作った銀の義手をつけ、のちにさらに本物の腕を取り戻して、王に返り咲いたといわれます。",
 "secs": [["四つの宝","トゥアハ・デ・ダナーンが持ってきた四つの宝の一つ、敵を必ず倒す光の剣は、ヌアザの剣とされます。"]],
-"rel": [["ケルト神話の神々",{"$ref":"RCELT"}],["ゆかりの存在",[["ルー","王位をゆずった","lugh"],["ダグザ","一族の長老","dagda"],["テュール","同じく片腕を失った神","tyr"]]]],
+"rel": [["ゆかりの存在",[["ルー","王位をゆずった","lugh"],["ダグザ","一族の長老","dagda"],["テュール","同じく片腕を失った神","tyr"]]]],
 "src": "アイルランドの『来寇の書』、ウェールズの『マビノギオン』。",
 "prompt": "Celtic Revival painting with intricate knotwork borders, misty landscape, Nuada, a noble Celtic king with a gleaming silver arm holding a sword of light before a stone circle, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

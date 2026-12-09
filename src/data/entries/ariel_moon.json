@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "天王星の五大衛星の一つで、表面が新しく、光をよく反射します。たくさんの谷や断層が走っています。名前はシェイクスピアの『テンペスト』の空気の精エアリエル（アレキサンダー・ポープの詩にも登場）にちなみます。",
 "secs": [],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["天王星","まわりを回る天体","uranus"],["ウンブリエル","同時に見つかった衛星","umbriel_moon"],["ミランダ","天王星の衛星","miranda_moon"]]]],
+"rel": [["ゆかりの存在",[["天王星","まわりを回る天体","uranus"],["ウンブリエル","同時に見つかった衛星","umbriel_moon"],["ミランダ","天王星の衛星","miranda_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the bright moon Ariel with canyons and smooth valleys, an airy sprite-like glow, Uranus behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": ["遊び心","怠け"],

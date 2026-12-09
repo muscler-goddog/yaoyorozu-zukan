@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "『山海経』南山経に登場する生き物で、禱過の山から流れる川にすみます。魚の体に蛇の尾をもち、声はおしどりのようで、食べると腫れ物ができず、痔を治すことができると書かれています。",
 "secs": [],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["龍","水の霊獣","ryu"],["鯥","南山経の魚","riku"]]]],
+"rel": [["ゆかりの存在",[["龍","水の霊獣","ryu"],["鯥","南山経の魚","riku"]]]],
 "src": "『山海経』南山経。",
 "prompt": "traditional East Asian ink and mineral pigment painting style, a fish-bodied creature with a striped serpent tail swimming in a clear mountain river, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["癒やし"],["欲"]],

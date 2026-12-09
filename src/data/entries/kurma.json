@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "神々とアスラが不死の霊薬アムリタを得るために乳の海をかき混ぜたとき、軸にしたマンダラ山が沈みかけました。ヴィシュヌは大亀となって海の底で山を背負い、攪拌を成功させたといわれます。",
 "secs": [],
-"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["ゆかりの存在",[["ヴィシュヌ","化身のもと","vishnu"],["ヴィシュヌの十化身","十化身","dashavatara"]]]],
+"rel": [["ゆかりの存在",[["ヴィシュヌ","化身のもと","vishnu"],["ヴィシュヌの十化身","十化身","dashavatara"]]]],
 "src": "プラーナ文献（『バーガヴァタ・プラーナ』『ヴィシュヌ・プラーナ』ほか）",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Kurma, the tortoise avatar of Vishnu, a giant tortoise supporting a mountain on its back in a churning ocean of milk, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","変化・再生"],[]],

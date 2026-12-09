@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "沖縄に伝わる木の精霊で、ガジュマルなどの古木にすみ、全身が赤い、または赤い髪の子どもの姿をしています。仲よくなると漁を手伝ってくれて家が栄えますが、すみかの木を切ったり嫌がることをしたりすると、仕返しをされるといわれます。",
 "secs": [["伝承について","妖怪の話は、地域や時代によって内容が大きく異なります。"]],
-"rel": [["日本の妖怪",{"$ref":"RYO"}],["ゆかりの妖怪",[["座敷童子","家を栄えさせる精霊","zashiki"],["ケンムン","奄美の木の精","kenmun"],["アマミキヨ","神","amamikiyo"],["ニライカナイ","神","niraikanai"]]]],
+"rel": [["ゆかりの妖怪",[["座敷童子","家を栄えさせる精霊","zashiki"],["ケンムン","奄美の木の精","kenmun"],["アマミキヨ","神","amamikiyo"],["ニライカナイ","神","niraikanai"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, キジムナー, a Japanese yokai, ガジュマルの木, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","遊び心"],[]],

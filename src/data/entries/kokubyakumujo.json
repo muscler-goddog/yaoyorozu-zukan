@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "中国の民間信仰で、人が死ぬときに魂を迎えに来るとされる冥府の使いの二人組です。白い服で背が高く長い舌を出した白無常（謝必安）と、黒い服の黒無常（范無救）で、城隍廟などにまつられ、祭りの行列にも登場します。白無常の帽子には「一見生財（会えば財を得る）」と書かれ、福をもたらす面もあるとされます。",
 "secs": [],
-"rel": [["中国妖怪",{"$ref":"RCYO"}],["ゆかりの存在",[["牛頭馬頭","同じく冥府の使い","gozumezu"],["閻魔大王","冥府の王","enma"]]]],
+"rel": [["ゆかりの存在",[["牛頭馬頭","同じく冥府の使い","gozumezu"],["閻魔大王","冥府の王","enma"]]]],
 "src": "中国・台湾の民間信仰（城隍信仰）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Heibai Wuchang, two underworld envoys in tall hats, one in white with a long tongue and one in black, holding chains and fans under paper lanterns, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","幸運"],["恐れ"]],

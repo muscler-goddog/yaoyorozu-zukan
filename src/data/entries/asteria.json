@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ティターン神族のコイオスとポイベーの娘で、名前は「星のような者」を意味します。ペルセスとのあいだに魔術と夜の女神ヘカテを生みました。ゼウスに追われてウズラの姿で海に飛び込み、浮島（のちのデロス島）になったという話もあります。",
 "secs": [],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["ヘカテ","子","hecate"],["レト","姉妹","leto"],["コイオス","父","coeus"],["ポイベー","母","phoebe"],["ペルセス","夫","perses"]]]],
+"rel": [["ゆかりの存在",[["ヘカテ","子","hecate"],["レト","姉妹","leto"],["コイオス","父","coeus"],["ポイベー","母","phoebe"],["ペルセス","夫","perses"]]]],
 "src": "ヘシオドス『神統記』、アポロドーロス『ビブリオテーケー』ほか。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Asteria, a Titaness with a crown of stars, flowing night-blue robes, a quail flying beside her over a starlit sea, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["孤独"]],

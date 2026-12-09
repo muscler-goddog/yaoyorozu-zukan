@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "夜、大きな木の下を通ると、上から突然大きな生首や火の玉が落ちてきて、また上がっていくという妖怪です。井戸の水をくむ釣瓶のように上がり下がりすることから、この名で呼ばれます。",
 "secs": [["伝承について","妖怪や妖精の話は、地域や時代によって内容が大きく異なります。"]],
-"rel": [["日本の妖怪",{"$ref":"RYO"}],["ゆかりの妖怪",[["見越し入道","夜道の妖怪","mikoshinyudo"],["狐火","夜の火","kitsunebi"]]]],
+"rel": [["ゆかりの妖怪",[["見越し入道","夜道の妖怪","mikoshinyudo"],["狐火","夜の火","kitsunebi"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, 釣瓶落とし, a Japanese yokai, 大木, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],["恐れ"]],

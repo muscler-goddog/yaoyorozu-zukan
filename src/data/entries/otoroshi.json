@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "鳥山石燕が、神社の鳥居の上に乗った、長い毛におおわれた大きな顔の姿で描いた妖怪です。説明文がないため詳しいことはわかっていませんが、名前は「恐ろしい」に通じ、神社でいたずらや悪いことをする人を戒める存在と考えられています。",
 "secs": [["正体のわからない妖怪","石燕の絵のもとになった古い妖怪絵巻にも同じような妖怪が描かれていますが、やはり説明はありません。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["わいら","同じく説明のない妖怪","waira"]]]],
+"rel": [["ゆかりの存在",[["わいら","同じく説明のない妖怪","waira"]]]],
 "src": "鳥山石燕の妖怪画集、各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a shaggy long-haired yokai with a large face perched on top of a red torii gate, glaring down at the shrine path, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["恐れ"]],

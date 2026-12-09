@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "上半身が人、下半身が馬のケンタウロス族の一人ですが、乱暴な仲間たちとちがい、医術・音楽・狩り・予言にすぐれた賢者でした。医神アスクレピオスや英雄アキレウス、イアソンなどを育てました。ヘラクレスの毒矢で傷つき、不死の身で苦しみ続けたため、不死をプロメテウスにゆずって死を選び、ゼウスによって星座にされたと語られます。",
 "secs": [],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["アスクレピオス","弟子","asclepius"],["クロノス","父","cronus"],["プロメテウス","不死をゆずった相手","prometheus"],["ケンタウルス座","星座","centaurus_con"],["ケンタウロス","種族","centaur"]]]],
+"rel": [["ゆかりの存在",[["アスクレピオス","弟子","asclepius"],["クロノス","父","cronus"],["プロメテウス","不死をゆずった相手","prometheus"],["ケンタウルス座","星座","centaurus_con"],["ケンタウロス","種族","centaur"]]]],
 "src": "ヘシオドス『神統記』、アポロドーロス『ビブリオテーケー』ほか。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Chiron, a wise noble centaur with a kind bearded face, holding a lyre and medicinal herbs, a bow on his back, mountain cave of Pelion, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","癒やし"],["悲しみ"]],

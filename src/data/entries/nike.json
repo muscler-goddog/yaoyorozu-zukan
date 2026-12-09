@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "勝利をつかさどる翼のある女神で、戦いや競技の勝者に月桂冠を授けるといわれます。アテナやゼウスにつき従う姿で表されることも多く、アテナの手の上に小さなニケが立つ像もありました。",
 "secs": [["サモトラケのニケ","ルーヴル美術館にある「サモトラケのニケ」は、船の舳先に降り立つ翼の女神の像で、頭と腕が失われていても、もっとも有名な古代彫刻の一つです。"],["スポーツブランド","アメリカのスポーツブランド「ナイキ」の名前は、この女神ニケに由来しています。"]],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの神",[["アテナ","つき従う","athena"],["ゼウス","つき従う","zeus"],["クラトス","きょうだい","kratos"],["ビア","きょうだい","bia"],["ゼロス","きょうだい","zelos"]]]],
+"rel": [["ゆかりの神",[["アテナ","つき従う","athena"],["ゼウス","つき従う","zeus"],["クラトス","きょうだい","kratos"],["ビア","きょうだい","bia"],["ゼロス","きょうだい","zelos"]]]],
 "src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
 "prompt": "Neoclassical oil painting style inspired by ancient Greek art, Nike, a winged goddess of victory landing on the prow of a ship with wind-blown drapery, holding a laurel wreath, original design not based on any film or game character, no text. --ar 3:4"
 }

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "赤褐色の層と白い層がしま模様になったカルセドニー（玉髄）のなかまで、8月の誕生石です。古代ローマでは、このしま模様を生かして、浮き彫りの印章（カメオ）が作られました。",
 "secs": [["夫婦の石","しま模様が重なり合うことから、夫婦の絆や家庭円満の石とされています。"]],
-"rel": [["パワーストーン",{"$ref":"RST"}],["しま模様のなかま",[["オニキス","黒のしま","onyx"]]]],
+"rel": [["しま模様のなかま",[["オニキス","黒のしま","onyx"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, a polished banded sardonyx cameo with red-brown and white layers, soft studio light, dark velvet background, no text. --ar 3:4",
 "sym": "赤と白のしま"

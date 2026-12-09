@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "白いうろこをもつ龍の神で、全国の白龍神社や、弁財天をまつる社などでまつられています。白は清らかさや神聖さを表す色で、白龍は水を清め、願いを天へ運ぶ使いとされてきました。とくに弁財天や宇賀神とのつながりが深く、金運や芸事の神としても信仰されています。",
 "secs": [["白い生き物","白蛇や白狐、白鹿など、白い生き物は昔から神のお使いや神そのものとされ、白龍もその代表です。"],["雲の龍","空に白く長い雲が現れると「龍雲」と呼び、龍神がそばにいるしるしとする人もいます。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["弁財天","仕える女神","benzaiten"],["宇賀神","水と財の神","ugajin"],["黒龍神","対の龍","kokuryu"],["龍神","龍の神","ryujin"]]]],
+"rel": [["ゆかりの神",[["弁財天","仕える女神","benzaiten"],["宇賀神","水と財の神","ugajin"],["黒龍神","対の龍","kokuryu"],["龍神","龍の神","ryujin"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, a radiant pure white dragon with pearl-like scales rising from a clear spring into luminous clouds, gentle light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化","幸運"],["迷い"]],

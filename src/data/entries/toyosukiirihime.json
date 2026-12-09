@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "崇神天皇の皇女で、それまで宮中でまつられていた天照大御神を、大和の笠縫邑（かさぬいのむら）に移しておまつりしたと日本書紀に記されています。この役目はのちに倭姫命へと引き継がれました。",
 "secs": [["伝説上の人物","記紀に登場する皇女で、実在や事績には伝説的な要素が含まれます。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["倭姫命","後任","yamatohime"],["天照大御神","まつった神","amaterasu"]]]],
+"rel": [["ゆかりの存在",[["倭姫命","後任","yamatohime"],["天照大御神","まつった神","amaterasu"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, 豊鍬入姫命, ancient Japanese priestess princess, 笠縫邑, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],[]],

@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "ガリレオ衛星のうちいちばん外側を回る衛星で、表面はびっしりとクレーターでおおわれています。数十億年ほとんど変わらない、古い表面をもつと考えられています。名前はゼウスに愛され、熊に変えられたニンフのカリストにちなみます。",
 "secs": [],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["木星","まわりを回る天体","jupiter"],["おおぐま座","熊にされたカリストの星座","ursamajor_con"],["ゼウス","名前のもとの神話の神","zeus"],["ガニメデ","ガリレオ衛星","ganymede_moon"]]]],
+"rel": [["ゆかりの存在",[["木星","まわりを回る天体","jupiter"],["おおぐま座","熊にされたカリストの星座","ursamajor_con"],["ゼウス","名前のもとの神話の神","zeus"],["ガニメデ","ガリレオ衛星","ganymede_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the dark heavily cratered moon Callisto, ancient and silent, Jupiter beyond, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": ["安らぎ","悲しみ"],

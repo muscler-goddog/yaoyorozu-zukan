@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "スウェーデンの王から「一日一晩で耕せるだけの土地をあげよう」と約束された女神ゲフィオンは、巨人とのあいだに生まれた四人の息子を牛に変えて鋤を引かせ、大地を深く耕して海へ引っぱっていきました。こうしてできたのがデンマークのシェラン島で、くりぬかれた跡がスウェーデンのメーラレン湖になったといわれます。",
 "secs": [["ゲフィオンの泉","デンマークの首都コペンハーゲンには、四頭の牛を操るゲフィオンの大きな噴水があります。"],["国引き神話","出雲の八束水臣津野命が、遠くの土地を綱で引き寄せた「国引き神話」とも似ています。"]],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの神",[["フレイヤ","同一視されることも","freyja"]]]],
+"rel": [["ゆかりの神",[["フレイヤ","同一視されることも","freyja"]]]],
 "src": "『詩のエッダ』、スノッリ『散文のエッダ』。",
 "prompt": "Epic Nordic illustration inspired by Viking-age carvings, Gefjon, a strong goddess driving four great oxen pulling a plow that drags a piece of land into the sea, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "鋤、四頭の牛"

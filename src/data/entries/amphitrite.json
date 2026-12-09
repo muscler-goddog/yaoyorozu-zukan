@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "海の老人ネーレウスの50人の娘たち（ネレイデス）の一人で、海の神ポセイドンの妻となりました。ヘシオドスの『神統記』にも名前があり、海の女王としてイルカや海の生き物とともに描かれます。",
 "secs": [["イルカの仲人","ポセイドンの求婚から逃げたアンピトリテを、イルカが見つけて説得し、二人を結びつけたという話が伝わります。"]],
-"rel": [["ギリシャの神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["ポセイドン","夫","poseidon"],["トリトン","子","triton"],["テティス","姉妹のネレイス","thetis"],["ネーレウス","父","nereus"],["ドリス","母","doris"]]]],
+"rel": [["ゆかりの存在",[["ポセイドン","夫","poseidon"],["トリトン","子","triton"],["テティス","姉妹のネレイス","thetis"],["ネーレウス","父","nereus"],["ドリス","母","doris"]]]],
 "src": "ヘシオドス『神統記』、アポロドーロス『ビブリオテーケー』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Amphitrite, queen of the sea, riding a shell chariot drawn by dolphins, crowned with seashells, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","安らぎ"],["迷い"]],

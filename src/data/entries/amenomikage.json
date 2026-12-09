@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "滋賀県の三上山に降りたと伝えられる神で、ふもとの御上神社にまつられています。鍛冶や金属加工の神とされ、一つ目の鍛冶神・天目一箇神と同じ神だという説もあります。",
 "secs": [["近江富士","三上山は形のよい円すい形の山で、「近江富士」と呼ばれています。百足退治で有名な俵藤太の伝説の舞台でもあります。"],["御上神社の本殿","御上神社の本殿は鎌倉時代の建物で、国宝に指定されています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["鍛冶のなかま",[["天目一箇神","同じ神とも","amenomahitotsu"],["金山毘古神","金属の神","kanayama"]]]],
+"rel": [["鍛冶のなかま",[["天目一箇神","同じ神とも","amenomahitotsu"],["金山毘古神","金属の神","kanayama"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Ame-no-Mikage, a dignified god descending onto a symmetrical cone-shaped mountain, forge glow at its foot, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "三上山、鍛冶"

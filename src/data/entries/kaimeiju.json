@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "『山海経』に登場する獣で、虎のような大きな体に九つの人の顔をもち、神々のすむ崑崙山の門を、東に向かって守っているとされます。",
 "secs": [["崑崙山","崑崙山は中国の伝説で天帝の地上の都があるとされた神聖な山で、西王母がすむ場所としても語られます。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["陸吾","崑崙山の神","rikugo"],["西王母","崑崙の女神","seioubo"]]]],
+"rel": [["ゆかりの存在",[["陸吾","崑崙山の神","rikugo"],["西王母","崑崙の女神","seioubo"]]]],
 "src": "『山海経』ほか中国の古典。",
 "prompt": "Medieval bestiary illumination style with gold leaf, a huge tiger-bodied guardian with nine human faces standing at the gate of the sacred Kunlun mountain, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","知恵"],[]],

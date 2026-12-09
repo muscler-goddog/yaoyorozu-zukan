@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "巨人ボルソルンの娘で、ボルの妻となってオーディンたち三兄弟を生みました。オーディンは母方から巨人の血を受けついでいることになります。賢者ミーミルはベストラの兄弟ともいわれます。",
 "secs": [],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["ボル","夫","borr"],["オーディン","子","odin"],["ミーミル","兄弟とされる","mimir"]]]],
+"rel": [["ゆかりの存在",[["ボル","夫","borr"],["オーディン","子","odin"],["ミーミル","兄弟とされる","mimir"]]]],
 "src": "スノッリ『散文のエッダ』「ギュルヴィたぶらかし」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Epic Nordic mythological scene, Bestla, a dignified giantess mother of Odin in frost-blue robes, wise eyes, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","知恵"],[]],

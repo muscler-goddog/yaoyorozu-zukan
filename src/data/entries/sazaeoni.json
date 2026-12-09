@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "鳥山石燕の妖怪画集に描かれた、サザエの化けた妖怪です。年を経たサザエは竜になるとも、海に身を投げた女がサザエになり、のちに鬼になるともいわれます。紀州の海で、女に化けた栄螺鬼に海賊がだまされた話も伝わっています。",
 "secs": [],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["海坊主","海の妖怪","umibozu"],["蟹坊主","海辺の化けもの","kanibozu"]]]],
+"rel": [["ゆかりの存在",[["海坊主","海の妖怪","umibozu"],["蟹坊主","海辺の化けもの","kanibozu"]]]],
 "src": "鳥山石燕の妖怪画集（『画図百鬼夜行』シリーズ、18世紀）。江戸時代の伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Sazae-oni, a strange creature emerging from a giant turban shell on a moonlit rocky shore, eerie but whimsical, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生"],["うそ"]],

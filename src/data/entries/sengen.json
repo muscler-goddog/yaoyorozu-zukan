@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "富士山を神としてあがめる信仰から生まれた神で、全国に約1,300ある浅間神社の総本宮・富士山本宮浅間大社でまつられています。社伝では、富士山の噴火をしずめるために山のふもとでまつったのが始まりとされます。のちに木花之佐久夜毘売命と同じ神と考えられるようになり、今は両者を一体の神としてまつっています。",
 "secs": [["浅間大菩薩と大日如来","中世の神仏習合では「浅間大菩薩」と呼ばれ、その本来の姿（本地仏）は大日如来とされました。富士山頂は仏の世界と考えられ、明治の神仏分離までは山頂に多くの仏像がまつられていました。"],["富士講","江戸時代には、富士山に登って祈る「富士講」が江戸の町で大流行しました。登れない人のために、各地に富士山をかたどった「富士塚」がつくられています。"],["木花之佐久夜毘売命との関係","浅間大神を木花之佐久夜毘売命とする考えは、近世以降に広まったといわれます。図鑑では、富士山の神としての浅間大神をこの項目で、『古事記』の姫神としての姿を木花之佐久夜毘売の項目で紹介しています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["木花之佐久夜毘売","同じ神とされる","konohana"],["大日如来","本地仏","dainichi"],["大山津見神","木花之佐久夜毘売の父","oyamatsumi"]]]],
+"rel": [["ゆかりの存在",[["木花之佐久夜毘売","同じ神とされる","konohana"],["大日如来","本地仏","dainichi"],["大山津見神","木花之佐久夜毘売の父","oyamatsumi"]]]],
 "src": "富士山本宮浅間大社の由緒、『延喜式』神名帳、富士山世界文化遺産の資料。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Asama no Okami, the deity of Mount Fuji, a majestic serene goddess-like figure in white and vermilion ancient robes standing before a snow-capped volcanic Mount Fuji, faint plume of smoke, sacred straw rope, dawn light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","浄化"],["怒り"]],

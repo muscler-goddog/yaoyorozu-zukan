@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "鳥山石燕が描いた妖怪で、家に帰らない夫を待ちわびた女が、恨みながら機（はた）を織りつづけたところ、織りかけの布が長い蛇の姿になって、夫を探して出ていったといわれます。「尋」は長さの単位で、長い布を表しています。",
 "secs": [["思いの強さ","布や帯が蛇になる話は、人の強い思いが形になるという考えを表しています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["蛇帯","帯が蛇になる妖怪","jatai"]]]],
+"rel": [["ゆかりの存在",[["蛇帯","帯が蛇になる妖怪","jatai"]]]],
 "src": "鳥山石燕の妖怪画集、各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a long woven cloth on an old wooden loom transforming into a serpent slithering out into the night, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["癒やし"],["執着","嫉妬"]],

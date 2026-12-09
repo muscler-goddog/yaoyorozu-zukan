@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "鳥山石燕が描いた話で、唐へ渡った遣唐使の軽大臣は、言葉を話せないよう薬を飲まされ、体に絵を描かれ、頭に灯台（明かり台）をのせられて「灯台鬼」にされてしまいました。のちに父を探しに唐へ渡った息子と出会うと、指をかんで血で詩を書き、自分が父であることを伝えたといいます。",
 "secs": [["親子の情","恐ろしい姿の妖怪ですが、物語の中心にあるのは、遠く離れた親子の深い情です。"]],
-"rel": [["妖怪",{"$ref":"RYO"}]],
+"rel": [],
 "src": "鳥山石燕の妖怪画集、各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a tragic figure with a lamp stand on his head and painted body in an ancient Chinese palace hall, a young Japanese envoy recognizing him with tears, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁"],["悲しみ","孤独"]],

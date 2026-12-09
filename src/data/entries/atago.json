@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "京都の北西にそびえる愛宕山（924m）の山頂にまつられる神で、神仏習合の時代には、勝軍地蔵を本地仏とする「愛宕大権現」として信仰されました。愛宕山は修験道の霊場で、天狗の太郎坊が住むとも伝えられます。火伏せの神として全国に広まり、よろいを着て馬に乗る勝軍地蔵の姿から、戦国武将にも勝運の神としてあつく信仰されました。",
 "secs": [["火迺要慎","愛宕神社の「火迺要慎（ひのようじん）」のお札は、京都の家の台所によく貼られています。7月31日の夜から翌朝にかけてお参りすると千日分のご利益があるとされる「千日詣り」も知られています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["勝軍地蔵","本地仏","shogunjizo"],["火之迦具土神","まつられる火の神","kagutsuchi"],["伊邪那美命","まつられる神","izanami"],["天狗","愛宕山の天狗（太郎坊）","tengu"],["秋葉権現","同じ火伏せの神","akiba"]]]],
+"rel": [["ゆかりの存在",[["勝軍地蔵","本地仏","shogunjizo"],["火之迦具土神","まつられる火の神","kagutsuchi"],["伊邪那美命","まつられる神","izanami"],["天狗","愛宕山の天狗（太郎坊）","tengu"],["秋葉権現","同じ火伏せの神","akiba"]]]],
 "src": "愛宕神社（京都）の由緒、修験道の資料。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Atago Gongen, the fire-preventing deity of Mount Atago in Kyoto, an armored figure on horseback in the form of Shogun Jizo, with a wild boar messenger, mountain mist and cedar trees, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","勇気"],["恐れ"]],

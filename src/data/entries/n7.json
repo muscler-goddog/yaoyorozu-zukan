@@ -17,7 +17,7 @@
 "gnote": {"$ref":"NNOTE"},
 "lead": "7は世界中で特別な数字とされています。旧約聖書の天地創造では神が7日目に休み、一週間は7日になりました。日本でも七福神、七夕、七五三など、7にまつわる行事や言葉がたくさんあります。",
 "secs": [["なぜ7は特別？","古代の人が肉眼で見ることのできた天体（太陽・月・水星・金星・火星・木星・土星）が7つだったことが、7が特別視されるようになった理由の一つと考えられています。"],["良い7も悪い7も","七福神のような幸運の7がある一方、七つの大罪のような戒めの7もあります。"]],
-"rel": [["数字",{"$ref":"RNUM"}],["七のつながり",[["弁財天","七福神の一人","benzaiten"],["ルシファー","七つの大罪","lucifer"],["太陽","七曜のはじまり","sun"],["14","数字","n14"],["17","数字","n17"]]]],
+"rel": [["七のつながり",[["弁財天","七福神の一人","benzaiten"],["ルシファー","七つの大罪","lucifer"],["太陽","七曜のはじまり","sun"],["14","数字","n14"],["17","数字","n17"]]]],
 "src": "聖書、日本の年中行事の資料。",
 "prompt": "Symbolic decorative illustration, the numeral 7 in gold among seven treasure motifs, seven lucky gods' treasure ship sailing on waves, rainbow of seven colors, no text except the numeral, no anime style. --ar 3:4",
 "sym": "北斗七星、虹の七色"

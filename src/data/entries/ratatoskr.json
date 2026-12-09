@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "世界樹ユグドラシルの幹を走り回るリスで、てっぺんにいる鷲のことばを根元の竜ニーズヘッグに、竜のことばを鷲に伝えます。運ぶのはおたがいの悪口で、両者の仲をいっそう悪くしていると語られます。",
 "secs": [],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["ユグドラシル","すむ木","yggdrasil"],["ニーズヘッグ","根元の竜","nidhogg"],["フレースヴェルグ","北欧神話の存在","hraesvelgr"]]]],
+"rel": [["ゆかりの存在",[["ユグドラシル","すむ木","yggdrasil"],["ニーズヘッグ","根元の竜","nidhogg"],["フレースヴェルグ","北欧神話の存在","hraesvelgr"]]]],
 "src": "スノッリ『散文のエッダ』「ギュルヴィたぶらかし」、『詩のエッダ』「グリームニルの歌」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Epic Nordic mythological scene, Ratatoskr, a lively red squirrel racing up the trunk of the vast world tree with an eagle above and a dragon below, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],["うそ"]],

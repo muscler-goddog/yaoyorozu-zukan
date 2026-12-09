@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "鳥山石燕が、田に水を引く水門の上にかかった黒雲から、毛むくじゃらの手と赤い舌の大きな口がのぞく姿で描いた妖怪です。説明文がないため正体ははっきりしませんが、田の水をめぐる争いと結びつけて考えられることがあります。",
 "secs": [["水争いと妖怪","日照りのとき、田に引く水をめぐって村どうしが争うことがありました。そうした争いの怖さを形にしたものとも考えられています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}]],
+"rel": [],
 "src": "鳥山石燕の妖怪画集、各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a dark storm cloud over an old rice paddy sluice gate with a hairy claw and a huge mouth with a red tongue emerging, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化"],["欲","怒り"]],

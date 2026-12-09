@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "土星の中くらいの大きさの衛星で、表面には明るい筋のような氷の断崖が走っています。名前は、ホメロスの詩で女神アフロディテの母とされたディオネにちなみます。",
 "secs": [],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["土星","まわりを回る天体","saturn"],["アフロディテ","娘とされる女神","aphrodite"],["ヘレネ","同じ軌道の衛星","helene_moon"]]]],
+"rel": [["ゆかりの存在",[["土星","まわりを回る天体","saturn"],["アフロディテ","娘とされる女神","aphrodite"],["ヘレネ","同じ軌道の衛星","helene_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the icy moon Dione with bright wispy ice cliffs across its surface, Saturn behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": ["愛・ご縁","悲しみ"],

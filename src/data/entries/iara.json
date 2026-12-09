@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "ブラジルのアマゾン地域で語られる水の女で、「水の母」とも呼ばれます。長い髪の美しい女、または人魚の姿で川に現れ、美しい歌声で男を誘って川の底へ連れていくと言われます。ヨーロッパのセイレーンや人魚の話とも重なりながら、ブラジルの民話として広く語られています。",
 "secs": [],
-"rel": [["世界の妖怪",{"$ref":"RSEKAI"}],["ゆかりの存在",[["セイレーン","歌で誘う海の怪物","siren"],["人魚","水の女","ningyo"],["ローレライ","歌で誘う川の精","lorelei"]]]],
+"rel": [["ゆかりの存在",[["セイレーン","歌で誘う海の怪物","siren"],["人魚","水の女","ningyo"],["ローレライ","歌で誘う川の精","lorelei"]]]],
 "src": "ブラジルの民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Iara, a beautiful river spirit with long dark hair singing on a rock in the Amazon river at twilight, water lilies, enchanting, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁"],["執着"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "ソロモン72柱の57番目で、総裁の位をもつとされる悪魔です。ヒョウの姿で現れ、人の姿になるといわれます。学問や神秘の知識を教え、人を別の姿に変えて、本人までそう思いこませることができると書かれています。",
 "secs": [["思いこみの力","「自分が別のものになったと思いこませる」というはたらきは、人の心のふしぎを表しているともいえます。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["変身のなかま",[["マルバス","人を変身させる","marbas"]]]],
+"rel": [["変身のなかま",[["マルバス","人を変身させる","marbas"]]]],
 "src": "17世紀の魔術書『ゴエティア（レメゲトン）』、ヨーハン・ヴァイヤー『悪魔の偽王国』（1577年）。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, mysterious rather than gory, no seals or sigils, a sleek spotted leopard with intelligent eyes sitting on a pile of ancient books in a dim library, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","変化・再生"],["迷い"]]

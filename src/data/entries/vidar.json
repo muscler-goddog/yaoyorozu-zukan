@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "オーディンの息子で、めったに口をきかない「沈黙の神」とされます。世界の終わりの戦いラグナロクで、父オーディンが巨大な狼フェンリルに飲みこまれると、厚い靴でフェンリルのあごを踏みつけ、引き裂いてかたきを討つといわれます。",
 "secs": [["厚い靴","その靴は、人々が靴を作るときに切り落とした革のきれはしを集めて作られたといわれます。"],["新しい世界","ヴィーザルはラグナロクを生きのびて、新しい世界で暮らすと語られます。"]],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["家族",[["オーディン","父","odin"]]],["ゆかりの存在",[["フェンリル","討った狼","fenrir"]]]],
+"rel": [["家族",[["オーディン","父","odin"]]],["ゆかりの存在",[["フェンリル","討った狼","fenrir"]]]],
 "src": "『詩のエッダ』、スノッリ『散文のエッダ』。",
 "prompt": "Epic Nordic illustration inspired by Viking-age carvings, Vidar, a silent stern god with a massive thick boot stepping onto the jaw of a giant wolf at the end of the world, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

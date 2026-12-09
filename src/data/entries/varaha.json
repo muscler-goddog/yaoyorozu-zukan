@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "魔神ヒラニヤークシャが大地（女神プリトヴィー）を宇宙の海の底に沈めたとき、ヴィシュヌは巨大な猪となって海にもぐり、魔神を倒して大地を牙の上に乗せて救い出したと語られます。",
 "secs": [],
-"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["ゆかりの存在",[["ヴィシュヌ","化身のもと","vishnu"],["ヴィシュヌの十化身","十化身","dashavatara"],["プリトヴィー","救った大地の女神","prithvi"],["金剛面天","仏","kongomenten"]]]],
+"rel": [["ゆかりの存在",[["ヴィシュヌ","化身のもと","vishnu"],["ヴィシュヌの十化身","十化身","dashavatara"],["プリトヴィー","救った大地の女神","prithvi"],["金剛面天","仏","kongomenten"]]]],
 "src": "プラーナ文献（『バーガヴァタ・プラーナ』『ヴィシュヌ・プラーナ』ほか）",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Varaha, the boar avatar of Vishnu, a mighty boar-headed hero lifting the earth goddess on his tusks out of the cosmic ocean, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","変化・再生"],[]],

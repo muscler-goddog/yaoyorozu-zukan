@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "ヒンドゥー教の三神一体の一柱で、宇宙と生き物をつくった創造の神です。四つの顔で東西南北を見わたし、四本の腕に聖典ヴェーダや数珠、水差しを持ちます。妻は学問と芸術の女神サラスヴァティーで、日本の弁財天のもとになった女神です。",
 "secs": [["インドでは寺が少ない","重要な神でありながら、ブラフマーをまつる寺院はインドでもとても少なく、プシュカルのブラフマー寺院がよく知られています。"],["日本での姿","仏教に取り入れられて梵天となり、帝釈天とともに仏法を守る神として、日本の寺院にもまつられています。"]],
-"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["日本での姿",[["梵天","仏教での姿","bonten"],["弁財天","妻サラスヴァティーがもと","benzaiten"],["バイラヴァ","神","bhairava"]]]],
+"rel": [["日本での姿",[["梵天","仏教での姿","bonten"],["弁財天","妻サラスヴァティーがもと","benzaiten"],["バイラヴァ","神","bhairava"]]]],
 "src": "ヴェーダ、プラーナ文献、『マハーバーラタ』『ラーマーヤナ』ほか。",
 "prompt": "Traditional Indian devotional painting style with rich colors and gold, Brahma, a wise four-faced golden god seated on a lotus holding the Vedas and prayer beads, a white swan beside him, cosmic dawn light, divine and serene, original composition, no text. --ar 3:4",
 "sym": "四つの顔、蓮、ヴェーダ"

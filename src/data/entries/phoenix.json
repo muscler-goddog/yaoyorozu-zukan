@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "数百年に一度、自ら炎に包まれて燃えつき、その灰の中から新しく生まれ変わるという伝説の鳥です。古代エジプトの太陽信仰に関わる聖なる鳥ベヌウがもとになったともいわれ、ギリシャやローマの書物に記録されました。",
 "secs": [["ヘロドトスの記録","古代ギリシャの歴史家ヘロドトスは、エジプトのヘリオポリスに500年に一度現れる鳥として、フェニックスのことを書き残しています。"],["鳳凰との違い","日本ではフェニックスも「不死鳥」や「火の鳥」と訳され、鳳凰と重ねられることがありますが、もとは別々の伝説です。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ほかの聖なる鳥",[["鳳凰","東洋の瑞鳥","houou"]]],["再生の星",[["冥王星","死と再生","pluto"],["ベンヌ","エジプト神話の聖鳥","bennu"]]]],
+"rel": [["ほかの聖なる鳥",[["鳳凰","東洋の瑞鳥","houou"]]],["再生の星",[["冥王星","死と再生","pluto"],["ベンヌ","エジプト神話の聖鳥","bennu"]]]],
 "src": "ヘロドトス『歴史』ほか。",
 "prompt": "Neoclassical oil painting style inspired by ancient Greek art, a blazing phoenix rising from flames and ashes with wings of fire against a golden dawn, marble temple and golden light, original design, not based on any film, comic or game character, no text. --ar 3:4",
 "energy": [["変化・再生"],[]],

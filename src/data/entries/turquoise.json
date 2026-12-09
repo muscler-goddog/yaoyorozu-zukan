@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "空のような青緑色をした石で、12月の誕生石です。トルコを通ってヨーロッパに伝わったことから「トルコ石」と呼ばれます。世界でもっとも古くから使われてきた宝石の一つで、旅のお守りとされてきました。",
 "secs": [["ネイティブ・アメリカンの石","アメリカ南西部の先住民の人々は、ターコイズを空と大地をつなぐ神聖な石として大切にし、銀細工と組み合わせたアクセサリーが今も作られています。"]],
-"rel": [["パワーストーン",{"$ref":"RST"}],["ゆかりの存在",[["ハウライト","パワーストーン","howlite"]]]],
+"rel": [["ゆかりの存在",[["ハウライト","パワーストーン","howlite"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, sky-blue turquoise stones with fine matrix veins set in silver jewelry on a desert-toned cloth, soft studio light, dark velvet background, no text. --ar 3:4",
 "sym": "空色に黒い網目"

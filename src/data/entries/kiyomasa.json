@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "豊臣秀吉に仕えた武将で、のちに肥後（熊本）を治め、熊本城を築きました。川の治水や新田の開発にも力を注いだことから、地元では「せいしょこさん」と親しまれ、加藤神社にまつられています。虎退治の伝説でも知られます。",
 "secs": [["築城の名手","熊本城の、上にいくほど反りかえる石垣は「武者返し」と呼ばれています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["豊臣秀吉","主君","hideyoshi"]]]],
+"rel": [["ゆかりの存在",[["豊臣秀吉","主君","hideyoshi"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Kato Kiyomasa deified as a tall warrior in a distinctive tall helmet holding a spear, castle stone walls, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","豊かさ"],[]],

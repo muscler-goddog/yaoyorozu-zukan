@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "冥界の川の女神ステュクスの子で、ティターン神族との戦いのとき母とともにいち早くゼウスに味方しました。そのためゼウスは四きょうだいをいつもそばに置いたとヘシオドスは語ります。",
 "secs": [],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["ニケ","きょうだい","nike"],["ゼウス","仕える神","zeus"],["プロメテウス","岩に縛った相手","prometheus"]]]],
+"rel": [["ゆかりの存在",[["ニケ","きょうだい","nike"],["ゼウス","仕える神","zeus"],["プロメテウス","岩に縛った相手","prometheus"]]]],
 "src": "ヘシオドス『神統記』、アイスキュロス『縛られたプロメテウス』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, a powerful stern goddess of force and raw power with clenched fists, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["おごり"]],

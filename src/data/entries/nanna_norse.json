@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "光の神バルドルの妻で、正義の神フォルセティの母です。バルドルが殺されて船の上で火葬されたとき、ナンナは悲しみのあまり胸がはりさけて亡くなり、夫とともに火葬されたと『散文のエッダ』は語ります。のちに冥界から、女神フリッグに亜麻布を、フッラに金の指輪を贈ったとされます。",
 "secs": [],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["家族",[["バルドル","夫","baldr"],["フォルセティ","子","forseti"],["フリッグ","夫の母","frigg"]]]],
+"rel": [["家族",[["バルドル","夫","baldr"],["フォルセティ","子","forseti"],["フリッグ","夫の母","frigg"]]]],
 "src": "『詩のエッダ』、スノッリ『散文のエッダ』（13世紀）。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Nanna, a gentle Norse goddess with long fair braids in a simple linen gown, holding a small golden ring, sorrowful yet loving expression, soft northern light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁"],["悲しみ"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "陰陽道の方位の神で、天から地上に降りて八方を順にめぐり、また天に戻るとされます。この神のいる方角へ向かうことは不吉とされたため、平安時代の貴族は、いったん別の方角の家に泊まってから目的地へ向かう「方違え（かたたがえ）」を行いました。",
 "secs": [["天一天上","天一神が天上にいる16日間は「天一天上」と呼ばれ、どの方角へ出かけてもさしつかえない日とされました。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["方位の神",[["金神","方位の神","konjin"],["大将軍","方位の神","daishogun"],["歳徳神","恵方の神","toshitoku"]]]],
+"rel": [["方位の神",[["金神","方位の神","konjin"],["大将軍","方位の神","daishogun"],["歳徳神","恵方の神","toshitoku"]]]],
 "src": "陰陽道の暦注、平安時代の日記・物語。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, a dignified celestial deity descending from the stars along a path through eight directions marked on an ancient compass, Heian-period court atmosphere, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感","守護"],["迷い"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "名前は「恐ろしい蛇」の意味です。紀元前6世紀にネブカドネザル2世が建てたバビロンのイシュタル門には、青い彩釉れんがに牡牛と並んでムシュフシュの姿がくり返し描かれ、都の守り神とされました。",
 "secs": [],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["マルドゥク","仕える神","marduk"],["ティアマト","マルドゥクが倒した海の女神","tiamat"]]]],
+"rel": [["ゆかりの存在",[["マルドゥク","仕える神","marduk"],["ティアマト","マルドゥクが倒した海の女神","tiamat"]]]],
 "src": "ペルガモン博物館（イシュタル門）の資料、新バビロニアの碑文。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, ancient Mesopotamian glazed brick relief style, Mushhushshu, a slender dragon with serpent head, lion forelegs, eagle hind legs and scorpion tail on deep blue tiles, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","勇気"],[]],

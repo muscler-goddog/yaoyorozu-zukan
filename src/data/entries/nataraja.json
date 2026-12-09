@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "炎の輪の中で、無知を表す小人を踏みつけ、太鼓と炎を手に踊るシヴァの姿です。その踊り（ターンダヴァ）は、宇宙の創造・維持・破壊・隠蔽・救済の五つのはたらきを表すとされます。南インドのチョーラ朝のブロンズ像が名高く、スイスの CERN にも像が置かれています。",
 "secs": [],
-"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["ゆかりの存在",[["シヴァ","もとの神","shiva"],["パールヴァティー","シヴァの妃","parvati"]]]],
+"rel": [["ゆかりの存在",[["シヴァ","もとの神","shiva"],["パールヴァティー","シヴァの妃","parvati"]]]],
 "src": "チダンバラム寺院の伝承、チョーラ朝のブロンズ像、プラーナ文献（『バーガヴァタ・プラーナ』『ヴィシュヌ・プラーナ』ほか）",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Nataraja, Shiva as the Lord of Dance in a ring of fire, four arms holding a drum and flame, one leg raised, bronze sculpture style softened into painting, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","勇気"],[]],

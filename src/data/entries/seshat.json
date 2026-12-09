@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "書記と記録の女神で、王の治世の年数や戦利品の数を記録したといわれます。新しい神殿を建てるときには、王とともに杭を打って縄を張り、建物の位置を決める儀式「縄張り」を行う姿で描かれました。",
 "secs": [],
-"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["ゆかりの存在",[["トート","夫または父とされる知恵の神","thoth"]]]],
+"rel": [["ゆかりの存在",[["トート","夫または父とされる知恵の神","thoth"]]]],
 "src": "古代エジプトの神殿碑文・『死者の書』、大英博物館・メトロポリタン美術館の収蔵品解説。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Egyptian art style painting with gold and lapis, Seshat, an Egyptian goddess of writing wearing a leopard skin and a seven-pointed star emblem on her head, holding a palm rib for recording years, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵"],[]],

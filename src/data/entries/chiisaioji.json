@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "部屋のすみや植木鉢のかげなどで見かけるという、手のひらにのるくらいの大きさのおじさんです。こわいことはせず、ただふつうに暮らしているだけ、という話が多いのが特徴です。妖精のような存在ともいわれます。",
 "secs": [["目撃談","「見たら良いことがある」と言う人もいて、こわいというより、ちょっとほほえましい存在として語られています。"],["日本の小人","少名毘古那神など、日本には昔から小さな神や小人の話があります。"]],
-"rel": [["都市伝説",{"$ref":"RURBAN"}],["小さななかま",[["少名毘古那神","小さな神","sukunabikona"],["フェアリー","妖精","fairy"],["ノーム","地の精","gnome"]]]],
+"rel": [["小さななかま",[["少名毘古那神","小さな神","sukunabikona"],["フェアリー","妖精","fairy"],["ノーム","地の精","gnome"]]]],
 "src": "昭和・平成のうわさ話、ネット上の怪談。",
 "prompt": "Modern Japanese urban legend illustration, eerie night street, not gory, a tiny ordinary middle-aged man in a cardigan sitting on a flowerpot reading a newspaper, gentle and whimsical, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["幸運","遊び心"],[]],

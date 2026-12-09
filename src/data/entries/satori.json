@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "深い山にすむ、猿のような姿の妖怪で、人の考えていることをすべて言い当てるといわれます。山小屋でたき火をしている木こりの前に現れ、「おまえは今、こわいと思ったな」などと心を読んでからかいました。",
 "secs": [["偶然には勝てない","木こりがさとりを相手にせず、無心で薪を割っていると、はねた木の破片がさとりに当たり、「人間は思ってもいないことをする」と驚いて逃げていったという話が伝わっています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["山の妖怪",[["天狗","山の妖怪","tengu"],["山姥","山の老婆","yamauba"]]]],
+"rel": [["山の妖怪",[["天狗","山の妖怪","tengu"],["山姥","山の老婆","yamauba"]]]],
 "src": "各地の民間伝承、妖怪画。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a hairy ape-like mountain yokai with knowing eyes crouching beside a woodcutter's campfire in a deep forest at night, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
 "energy": [["直感"],["恐れ"]]

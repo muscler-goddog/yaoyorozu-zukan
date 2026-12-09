@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "スサノオと神大市比売の子で、宇迦之御魂神のきょうだいにあたります。「年（とし）」は稲の実りを意味し、穀物の神とされます。お正月に家々を訪れて一年の幸せをもたらす「年神さま（歳徳神）」として、古くから迎えられてきました。",
 "secs": [["お正月の飾り","門松は年神さまが迷わずやってくるための目印、鏡餅は年神さまが宿る場所とされています。お年玉も、もとは年神さまからいただく魂（たま）を分けるものだったといわれます。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["家族",[["須佐之男命","父","susanoo"],["宇迦之御魂神","きょうだい","ukanomitama"]]],["食べ物の神",[["大宜都比売","五穀の母","ogetsuhime"]]]],
+"rel": [["家族",[["須佐之男命","父","susanoo"],["宇迦之御魂神","きょうだい","ukanomitama"]]],["食べ物の神",[["大宜都比売","五穀の母","ogetsuhime"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Otoshi-no-kami, a smiling harvest god arriving at a house decorated with kadomatsu pine and bamboo and kagami mochi, New Year morning sun, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "門松、鏡餅"

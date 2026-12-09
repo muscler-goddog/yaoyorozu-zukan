@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HGNOTE"},
 "lead": "八尺瓊勾玉は、三種の神器の一つで、天岩戸の神話で玉祖命が作ったとされる勾玉です。八咫鏡とともに榊の枝にかけられ、天照大御神を招き出す祭りに使われました。",
 "secs": [["勾玉","勾玉はCの字に曲がった形の玉で、縄文時代から作られてきました。形の由来は、動物の牙、母親のおなかの中の赤ちゃん、月など、さまざまな説があります。古代の人々にとって、玉は魂（たま）を宿すものと考えられていました。"],["皇居の勾玉","三種の神器のうち、八尺瓊勾玉は皇居に安置されているとされ、草薙剣（の形代）とともに「剣璽（けんじ）」と呼ばれます。"]],
-"rel": [["神具・法具",{"$ref":"RHOGU"}],["勾玉のつながり",[["玉祖命","勾玉を作った神","tamanoya"],["天照大御神","天岩戸の女神","amaterasu"]]]],
+"rel": [["勾玉のつながり",[["玉祖命","勾玉を作った神","tamanoya"],["天照大御神","天岩戸の女神","amaterasu"]]]],
 "src": "『古事記』、『日本書紀』、考古学の資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, a luminous deep green jade magatama comma-shaped bead strung on a cord, hanging from a sacred sakaki branch beside a bronze mirror, soft spiritual glow, gold leaf accents, soft light, transparent background, no text. --ar 3:4",
 "energy": [["守護","愛・ご縁"],[]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "ペルシャの伝説に登場する巨大な霊鳥です。叙事詩『シャー・ナーメ（王書）』では、山に捨てられた赤ん坊の英雄ザールを拾って育て、困ったときには自分の羽を燃やせば助けに行くと約束しました。",
 "secs": [["三十羽の鳥","神秘主義の詩人アッタールの『鳥の言葉』では、鳥たちが王シームルグを探して旅をし、最後にたどり着いた三十羽（ペルシャ語でシー・モルグ）の鳥こそがシームルグだったと悟ります。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["フェニックス","霊鳥","phoenix"],["鳳凰","霊鳥","houou"]]]],
+"rel": [["ゆかりの存在",[["フェニックス","霊鳥","phoenix"],["鳳凰","霊鳥","houou"]]]],
 "src": "『シャー・ナーメ』、アッタール『鳥の言葉』。",
 "prompt": "Medieval bestiary illumination style with gold leaf, the majestic Simurgh, a giant peacock-like bird with iridescent feathers perched on a mountain, Persian miniature painting style, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","守護"],[]],

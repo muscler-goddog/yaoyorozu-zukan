@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "アラビア語で「反抗的な者」を意味し、クルアーンには「反抗的な悪魔」という表現で出てきます。のちの伝承や『千夜一夜物語』などでは、ジンの中でも特に強く傲慢な種類の魔神とされ、海や水と結びつけられることもあります。",
 "secs": [],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["ジン","マリードが属する精霊","jinn"],["イフリート","ジンの一種","ifrit"]]]],
+"rel": [["ゆかりの存在",[["ジン","マリードが属する精霊","jinn"],["イフリート","ジンの一種","ifrit"]]]],
 "src": "クルアーン、『千夜一夜物語』、アラビアの精霊伝承。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Marid, a towering ocean-blue djinn rising from the sea with a proud defiant expression, Arabian night, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["おごり"]],

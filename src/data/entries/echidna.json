@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "ヘシオドスによれば、上半身は美しい目の乙女、下半身はまだらの大蛇の姿で、洞窟にすむ不死の怪物です。テュポンとのあいだに、冥界の番犬ケルベロス、九つの頭のヒュドラ、キマイラなど多くの怪物を生み、「怪物たちの母」と呼ばれます。",
 "secs": [],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["テュポン","夫","typhon"],["ケルベロス","子","cerberus"],["ヒュドラ","子","hydra"],["キマイラ","子","chimera"],["スフィンクス","子とされる","sphinx"],["ケト","ギリシャ神話の神","ceto"],["オルトロス","子","orthrus"]]]],
+"rel": [["ゆかりの存在",[["テュポン","夫","typhon"],["ケルベロス","子","cerberus"],["ヒュドラ","子","hydra"],["キマイラ","子","chimera"],["スフィンクス","子とされる","sphinx"],["ケト","ギリシャ神話の神","ceto"],["オルトロス","子","orthrus"]]]],
 "src": "ヘシオドス『神統記』、アポロドーロス『ビブリオテーケー』。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, ancient Greek mythological figure, Echidna, a half-woman half-serpent mother of monsters with beautiful face and great speckled serpent coils in a dark cave, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["恐れ"]],

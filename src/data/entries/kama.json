@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "サトウキビの弓に、花の矢をつがえて射ると、射られた人は恋に落ちるといわれる愛の神です。瞑想するシヴァに矢を射て、怒ったシヴァの第三の目の炎で体を焼かれてしまい、それからは体をもたない神になったと語られます。",
 "secs": [["春の友","カーマは春の神ヴァサンタを友とし、春になると恋の矢を放つといわれます。"],["カーマ・スートラ","「カーマ」は愛や欲望を意味することばでもあります。"]],
-"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["愛の神",[["エロス","ギリシャの愛の神","eros"],["愛染明王","愛欲を悟りに","aizen"]]],["ゆかりの神",[["シヴァ","焼かれた","shiva"]]]],
+"rel": [["愛の神",[["エロス","ギリシャの愛の神","eros"],["愛染明王","愛欲を悟りに","aizen"]]],["ゆかりの神",[["シヴァ","焼かれた","shiva"]]]],
 "src": "ヴェーダ、叙事詩、プラーナ文献。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, Kama, a handsome youthful god of love aiming a sugarcane bow with flower arrows, riding a parrot in a spring garden, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],["欲"]]

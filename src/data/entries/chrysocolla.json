@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "銅をふくむ鉱物で、青と緑がまじり合った模様が地球のように見えることから「地球の石」と呼ばれることもあります。やわらかい石なので、ほかの石と混ぜて加工されることも多いです。",
 "secs": [["名前の由来","ギリシャ語で「金ののり」という意味で、昔は金をはり合わせるのに使われた物質の名前でした。"]],
-"rel": [["パワーストーン",{"$ref":"RST"}],["青緑の石",[["ターコイズ","空色の石","turquoise"],["マラカイト","銅の石","malachite"]]]],
+"rel": [["青緑の石",[["ターコイズ","空色の石","turquoise"],["マラカイト","銅の石","malachite"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography, soft studio light, dark velvet background, swirling blue-green chrysocolla cabochon like a view of earth from space, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "青と緑の地球模様"

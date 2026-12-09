@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "オーディンと馬の速さを競ってアースガルズに入りこみ、酒に酔って神々をおどしたため、トールと決闘することになりました。巨人たちは粘土で巨大な人形モックルカールヴィをつくって助けにしましたが、トールの槌がフルングニルの頭を砕きました。投げた砥石のかけらはトールの頭に刺さったまま残ったと語られます。",
 "secs": [],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["トール","戦った神","thor"],["ミョルニル","砕いた槌","mjolnir"],["オーディン","馬比べの相手","odin"]]]],
+"rel": [["ゆかりの存在",[["トール","戦った神","thor"],["ミョルニル","砕いた槌","mjolnir"],["オーディン","馬比べの相手","odin"]]]],
 "src": "スノッリ『散文のエッダ』「詩語法」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Epic Nordic mythological scene, Hrungnir, a colossal giant with a head of stone and a three-horned stone heart, wielding a huge whetstone on a frozen battlefield, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["おごり","怒り"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "鳥山石燕が描いた妖怪で、人通りのない道を歩いていると、塀の上から巨大な女が顔を出し、けらけらと大きな声で笑いかけるといわれます。その笑い声は、本人にしか聞こえないともいいます。",
 "secs": [["笑いの怖さ","笑い声は本来楽しいものですが、だれもいない場所での笑い声は、かえって人を怖がらせます。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["大入道","巨大な妖怪","onyudo"]]]],
+"rel": [["ゆかりの存在",[["大入道","巨大な妖怪","onyudo"]]]],
 "src": "鳥山石燕の妖怪画集、各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a giant woman in a kimono peeking over a tall wooden fence and laughing loudly at a small traveler on an empty street at dusk, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],["恐れ"]],

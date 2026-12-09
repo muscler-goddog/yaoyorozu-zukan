@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ティターン神族のコイオスとポイベーの娘です。ゼウスの子を身ごもったため、嫉妬したヘラによってどの土地でも出産を許されず、さまよった末に浮島デロスでアポロンとアルテミスを生んだと語られます。子どもたちはいつも母を守り、母を侮辱した者を罰しました。",
 "secs": [["ニオベの物語","14人の子をもつニオベが「二人しか子のいないレトより私が上だ」と自慢したため、アポロンとアルテミスが母の名誉を守ってニオベの子どもたちを射たという話が伝わります。"]],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["アポロン","子","apollo"],["アルテミス","子","artemis"],["ゼウス","子の父","zeus"],["コイオス","父","coeus"],["ポイベー","母","phoebe"],["アステリア","姉妹","asteria"]]]],
+"rel": [["ゆかりの存在",[["アポロン","子","apollo"],["アルテミス","子","artemis"],["ゼウス","子の父","zeus"],["コイオス","父","coeus"],["ポイベー","母","phoebe"],["アステリア","姉妹","asteria"]]]],
 "src": "ヘシオドス『神統記』、アポロドーロス『ビブリオテーケー』ほか。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Leto, a gentle dignified Titaness in a dark blue veil, holding twin infants, palm tree and the floating island of Delos, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","愛・ご縁"],["試練"]],

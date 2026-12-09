@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "川辺や橋の下などで、小豆を洗うような「ショキショキ」という音をたてる妖怪です。姿を見た人はほとんどおらず、音に気をとられて近づくと川に落ちてしまう、ともいわれます。",
 "secs": [["こわい歌","「小豆とごうか、人とって食おうか、ショキショキ」と歌う、という言い伝えもあります。"],["正体は？","イタチやタヌキ、カワウソなどの動物の仕業と考える地方もあります。"]],
-"rel": [["妖怪",{"$ref":"RYO"}]],
+"rel": [],
 "src": "各地の民間伝承、妖怪画。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a small hunched yokai washing red azuki beans in a bamboo basket by a misty river under a wooden bridge at dusk, only sound ripples visible, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
 "energy": [["浄化"],["恐れ"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "江戸時代の随筆に記された鬼で、人に取りついて、首をつりたい気持ちにさせるといわれます。ある男が急に首をつりに行こうとしたところ、周りの人に引き止められて酒をくみかわしているうちに、縊鬼が離れて命が助かったという話が伝わります。",
 "secs": [["引き止める力","この話では、周りの人とのつながりが命を守りました。つらいときは、ひとりで抱え込まず、だれかに話すことが大切です。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["鬼","日本の鬼","oni"]]]],
+"rel": [["ゆかりの存在",[["鬼","日本の鬼","oni"]]]],
 "src": "江戸時代の随筆、各地の伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a shadowy oni spirit drifting away from a man being kindly held back by friends sharing sake in a lantern-lit Edo room, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","愛・ご縁"],["悲しみ","孤独"]],

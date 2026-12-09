@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ムンディルファリの息子で、月の運行と満ち欠けをつかさどります。地上で水を運んでいたビルとヒューキという二人の子どもを空へ連れていき、いっしょに月の道を進んでいると『散文のエッダ』は語ります。狼ハティに追われ、ラグナロクで飲み込まれるとされます。",
 "secs": [],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["家族",[["ソール","兄弟（太陽）","sol_norse"]]],["月のなかま",[["月読命","日本の月の神","tsukuyomi"],["セレーネ","ギリシャの月の女神","selene"]]]],
+"rel": [["家族",[["ソール","兄弟（太陽）","sol_norse"]]],["月のなかま",[["月読命","日本の月の神","tsukuyomi"],["セレーネ","ギリシャの月の女神","selene"]]]],
 "src": "『詩のエッダ』、スノッリ『散文のエッダ』（13世紀）。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Mani, a calm Norse moon god guiding the silver moon across a starry night sky, two small children with a water pail beside him, a wolf's shadow behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感","安らぎ"],["孤独"]],

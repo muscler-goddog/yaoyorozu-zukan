@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "鳥山石燕が描いた妖怪で、文車という書物を運ぶ車に積まれた古い恋文から、送り主の思いが女の姿になって現れたといわれます。千通の手紙を書いても届かない思いは、やがて妖怪になる、と石燕は記しています。",
 "secs": [["手紙の重み","手紙には書いた人の心がこもるという考えを表した妖怪です。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["付喪神","道具の妖怪","tsukumogami"]]]],
+"rel": [["ゆかりの存在",[["付喪神","道具の妖怪","tsukumogami"]]]],
 "src": "鳥山石燕の妖怪画集、各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a melancholic woman spirit rising from a stack of old love letters on a lacquered book cart in a dim Heian-style room, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁"],["執着","悲しみ"]],

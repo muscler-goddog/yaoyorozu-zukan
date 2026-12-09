@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ANG"},
 "lead": "ユダヤ教やキリスト教の聖典には登場せず、中世の魔術書で七つの曜日と惑星にそれぞれの天使があてられたとき、土曜日と土星の天使とされました。物事の移り変わりを静かに見守る、孤独や忍耐と結びつく天使として描かれます。",
 "secs": [],
-"rel": [["天使",{"$ref":"RANG"}],["ゆかりの存在",[["サキエル","木曜日の天使","sachiel"],["土星","受け持つ星","saturn"],["ミカエル","日曜日の天使とされる","michael"]]]],
+"rel": [["ゆかりの存在",[["サキエル","木曜日の天使","sachiel"],["土星","受け持つ星","saturn"],["ミカエル","日曜日の天使とされる","michael"]]]],
 "src": "中世の魔術書『ヘプタメロン』（ピエトロ・ダーバノに帰される、16世紀刊）など。",
 "prompt": "Renaissance oil painting with luminous light, reverent and serene, Cassiel, a quiet contemplative angel in deep indigo robes seated in solitude with the ringed planet Saturn behind him, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["安らぎ","知恵"],["孤独"]],

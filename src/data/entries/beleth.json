@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "ソロモン72柱の13番目の悪魔で、王の位をもつとされます。青白い馬に乗り、ラッパなどの楽隊を先に立てて、とても恐ろしい様子で現れると書かれています。人と人の間に愛情を生じさせるともいわれます。",
 "secs": [["ハムの伝説","伝承では、ノアの息子ハムが初めてこの悪魔を呼び出したとも語られています。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}]],
+"rel": [],
 "src": "17世紀の魔術書『ゴエティア（レメゲトン）』、ヨーハン・ヴァイヤー『悪魔の偽王国』（1577年）。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, a terrifying crowned king riding a pale horse preceded by spectral trumpeters through dark mist, mysterious rather than gory, no seals or sigils, no text. --ar 3:4",
 "energy": [["愛・ご縁"],["おごり"]],

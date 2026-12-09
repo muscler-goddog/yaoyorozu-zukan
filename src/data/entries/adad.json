@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "メソポタミアの天候の神で、雷や嵐、雨をつかさどります。牡牛の上に立ち、手に雷の束を持った姿で表されます。雨は作物を育てる恵みですが、嵐や洪水は災いにもなるため、恵みと災いの両方をもたらす神としてうやまわれました。",
 "secs": [["嵐の神たち","シリアやカナンでは、同じような嵐の神がバアル・ハダドと呼ばれて信仰されました。"],["ハンムラビ法典","ハンムラビ法典の最後には、法を破る者にアダドが雨を止めるように、という呪いのことばが書かれています。"]],
-"rel": [["メソポタミア神話の神々",{"$ref":"RMESO"}],["雷のなかま",[["インドラ","インドの雷神","indra"],["トール","北欧の雷神","thor"],["ゼウス","ギリシャの雷神","zeus"]]]],
+"rel": [["雷のなかま",[["インドラ","インドの雷神","indra"],["トール","北欧の雷神","thor"],["ゼウス","ギリシャの雷神","zeus"]]]],
 "src": "シュメール・アッカド・アッシリアの碑文と神話。",
 "prompt": "Ancient Mesopotamian relief carving style with lapis and gold, Adad, a bearded storm god standing on a bull holding forked lightning bolts under dark rain clouds, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

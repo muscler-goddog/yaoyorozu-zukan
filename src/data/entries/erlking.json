@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "ゲーテの詩『魔王』に登場する森の王で、嵐の夜に馬で駆ける父の腕の中の子どもに甘い言葉で呼びかけ、連れ去ってしまいます。シューベルトの歌曲で広く知られています。もとはデンマークの民謡の「妖精の王」で、ヘルダーがドイツ語に訳すときに「ハンノキの王」となったと言われます。",
 "secs": [],
-"rel": [["西洋の妖精",{"$ref":"RFAI"}],["ゆかりの存在",[["エルフ","妖精の王の民","elf"],["デュラハン","夜に駆ける死の使い","dullahan"]]]],
+"rel": [["ゆかりの存在",[["エルフ","妖精の王の民","elf"],["デュラハン","夜に駆ける死の使い","dullahan"]]]],
 "src": "ヘルダー『民謡集』（1778年）、ゲーテ『魔王』（1782年）、シューベルト『魔王』（1815年）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Erlking, a pale crowned forest king with a trailing mist-like cloak reaching toward a father on horseback carrying his child through a stormy night forest, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["恐れ","悲しみ"]],

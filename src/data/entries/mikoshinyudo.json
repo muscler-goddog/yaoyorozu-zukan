@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "夜道や坂道に、小さな坊主の姿で現れ、見上げるとどんどん背が伸びて、見上げた人が後ろに倒れてしまうといわれる妖怪です。「見越した！」と声をかけたり、頭から足元へと見下ろしたりすると、消えてしまうと伝えられています。",
 "secs": [["妖怪の親分","地域によっては、妖怪たちの頭領として語られることもあります。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["大きな妖怪",[["だいだらぼっち","巨人","daidarabotchi"],["がしゃどくろ","巨大骸骨","gashadokuro"]]]],
+"rel": [["大きな妖怪",[["だいだらぼっち","巨人","daidarabotchi"],["がしゃどくろ","巨大骸骨","gashadokuro"]]]],
 "src": "各地の民間伝承、妖怪画、現代の都市伝説。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a monk-like yokai growing impossibly tall over a frightened traveler on a dark sloping road at night, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
 "energy": [["勇気"],["おごり","恐れ"]],

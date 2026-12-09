@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "9本の尾をもつ狐の妖怪です。古代中国では本来、めでたいことの前ぶれ（瑞獣）とされていましたが、のちに美女に化けて王をまどわせる悪い妖狐として語られるようになりました。日本では、鳥羽上皇に近づいた美女「玉藻前」の正体として有名です。",
 "secs": [["玉藻前と殺生石","平安時代の末、鳥羽上皇に仕えた美女・玉藻前は、陰陽師に正体を見破られて那須野へ逃げ、討たれたあと毒を出す石「殺生石」になったと伝えられます。栃木県那須町の殺生石は、2022年に二つに割れたことが大きな話題になりました。"],["年を重ねた狐","狐は長く生きるほど尾が増え、千年を生きると9本の尾をもつ金色の狐になる、という言い伝えもあります。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["数字のつながり",[["9","九尾の「九」","n9"]]],["ゆかりの存在",[["狐狸精","中国","korisei"],["九尾狐","朝鮮半島の伝承","gumiho"]]]],
+"rel": [["数字のつながり",[["9","九尾の「九」","n9"]]],["ゆかりの存在",[["狐狸精","中国","korisei"],["九尾狐","朝鮮半島の伝承","gumiho"]]]],
 "src": "『玉藻の草紙』、中国の古典、那須町の伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a magnificent golden nine-tailed fox with tails fanning like flames, a beautiful court lady's shadow behind a screen, autumn moon and pampas grass, aged washi paper texture, no text, no anime style. --ar 3:4",
 "energy": [["愛・ご縁","変化・再生"],["うそ","執着"]]

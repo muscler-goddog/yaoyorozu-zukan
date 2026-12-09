@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "身長が八尺（約2.4メートル）もある、白いワンピースに帽子をかぶった大きな女で、「ぽぽぽ」という低い声を出すといわれます。気に入った子どもにとりつくとされ、村の人々がお札や地蔵で封じていた、と語られます。インターネットの掲示板から広まった怪談です。",
 "secs": [["ネットの怪談","八尺様は、インターネットの掲示板に書きこまれた体験談から広まった、新しい時代の怪談です。"],["お地蔵さまの結界","村のはずれのお地蔵さまが封じていた、という話は、昔ながらの道祖神や地蔵の信仰ともつながっています。"]],
-"rel": [["都市伝説",{"$ref":"RURBAN"}],["ゆかりの存在",[["道祖神","村の境の守り","dosojin"],["地蔵菩薩","守り","jizo"]]]],
+"rel": [["ゆかりの存在",[["道祖神","村の境の守り","dosojin"],["地蔵菩薩","守り","jizo"]]]],
 "src": "昭和・平成のうわさ話、ネット上の怪談。",
 "prompt": "Modern Japanese urban legend illustration, eerie night street, not gory, an extremely tall woman in a white sundress and wide hat glimpsed over a hedge in a rural village, eerie, not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [[],["執着","恐れ"]],

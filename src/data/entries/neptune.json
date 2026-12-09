@@ -17,7 +17,7 @@
 "gnote": {"$ref":"PNOTE"},
 "lead": "太陽系でいちばん遠い惑星で、深い青色をしています。天王星の動きのずれから、未知の惑星があるはずだと数学的に計算され、1846年に予測どおりの場所で発見されました。ローマ神話の海の神ネプトゥヌスの名前がつけられました。",
 "secs": [["ペンの先で見つけた惑星","海王星は、望遠鏡で探す前に計算で位置が予言された惑星で、「ペンの先で発見された惑星」と呼ばれます。"]],
-"rel": [["太陽系",{"$ref":"RPL"}],["名前の由来の神",[["ポセイドン","ネプトゥヌス","poseidon"]]]],
+"rel": [["名前の由来の神",[["ポセイドン","ネプトゥヌス","poseidon"]]]],
 "src": "天文学の資料、ギリシャ・ローマ神話、占星術の資料。",
 "prompt": "Beautiful astronomical illustration, the deep blue planet Neptune with white wind streaks and a dark storm, deep space background, no text. --ar 3:4",
 "sym": "三叉の矛、深い青"

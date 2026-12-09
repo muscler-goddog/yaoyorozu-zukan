@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "豊臣秀吉の軍師として天下統一を支えた武将で、出家後は「如水」と名乗りました。息子の長政とともに福岡藩の基礎を築き、福岡の光雲神社に父子でまつられています。キリスト教の洗礼を受けたことでも知られます。",
 "secs": [["如水","「水の如く」という号は、形にとらわれずしなやかに生きる心を表すともいわれます。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["豊臣秀吉","仕えた主君","hideyoshi"]]]],
+"rel": [["ゆかりの存在",[["豊臣秀吉","仕えた主君","hideyoshi"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Kuroda Kanbei deified as a calm strategist with a folding fan and a distinctive flat helmet, maps before him, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","変化・再生"],["迷い"]],

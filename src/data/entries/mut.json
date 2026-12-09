@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "古代エジプトの都テーベ（今のルクソール）でまつられた母神で、名前は「母」を意味します。最高神アメン、月の神コンスとともに「テーベの三柱神」をつくります。王の母や王妃と結びつけられ、王権を守る女神とされました。",
 "secs": [["ムト神殿","カルナック神殿の南にはムトの神域があり、ライオンの頭をもつ女神セクメトの像が数多く並べられていました。"]],
-"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["家族",[["アメン","夫","amun"],["コンス","子","khonsu"]]],["ゆかりの存在",[["セクメト","結びつけられた女神","sekhmet"],["ハトホル","母神のなかま","hathor"]]]],
+"rel": [["家族",[["アメン","夫","amun"],["コンス","子","khonsu"]]],["ゆかりの存在",[["セクメト","結びつけられた女神","sekhmet"],["ハトホル","母神のなかま","hathor"]]]],
 "src": "古代エジプトの神殿碑文・図像、カルナック神殿の資料。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Mut, an ancient Egyptian mother goddess in a vulture headdress and the double crown, elegant linen dress with colorful collar, holding an ankh, Karnak temple columns, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","愛・ご縁"],[]],

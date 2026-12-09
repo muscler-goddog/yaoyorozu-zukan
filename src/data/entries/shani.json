@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "太陽神スーリヤと影の女神チャーヤーの子とされ、カラスや水牛に乗り、黒い衣をまとった姿で表されます。行いに応じて報いを与える公正な神とされ、インドでは土曜日に油を供えてその厳しさを和らげるよう祈ります。",
 "secs": [],
-"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["ゆかりの存在",[["九曜","九つの星の神","kuyo"],["スーリヤ","九曜の中心の太陽","surya"]]]],
+"rel": [["ゆかりの存在",[["九曜","九つの星の神","kuyo"],["スーリヤ","九曜の中心の太陽","surya"]]]],
 "src": "プラーナ文献（『バーガヴァタ・プラーナ』『ヴィシュヌ・プラーナ』ほか）、インド占星術書。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, シャニ (Śani), the Navagraha deity of the planet Saturn, seated on a celestial vehicle among stars, symbolic colors of the planet, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["試練"]],

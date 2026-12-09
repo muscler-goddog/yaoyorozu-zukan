@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "イスラム教で、人を神の道からそらし悪へさそう存在を表す言葉で、ヘブライ語の「サタン」と同じ語源です。イブリース自身をさすことも、イブリースに従う悪いジンや人間をまとめてさすこともあり、人の心に悪いことをささやくとされます。",
 "secs": [],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["イブリース","悪魔の長","iblis"],["ジン","悪いジンもシャイターンと呼ばれる","jinn"],["サタン","同じ語源","satan"]]]],
+"rel": [["ゆかりの存在",[["イブリース","悪魔の長","iblis"],["ジン","悪いジンもシャイターンと呼ばれる","jinn"],["サタン","同じ語源","satan"]]]],
 "src": "クルアーン、イスラム教の伝承。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Shaitan, shadowy whispering figures of smoke leaning toward a traveler at night in a desert town, Persian miniature style, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["欲","うそ"]],

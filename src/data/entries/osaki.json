@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "関東地方の山あいに伝わる憑き物で、イタチやネズミほどの小さな獣の姿をしているといわれます。オサキが憑いた家は、よその家から物を運んできて栄える一方で、人に憑いて病気にさせることもあると恐れられました。名前は、九尾の狐が殺生石となって砕けたとき、その尾の先から生まれたことに由来するという言い伝えがあります。",
 "secs": [["憑き物の信仰","オサキのような憑き物の言い伝えは、特定の家への差別につながった歴史もあり、今では伝承として語られています。"]],
-"rel": [["日本の妖怪",{"$ref":"RYO"}],["ゆかりの妖怪",[["管狐","狐の霊","kudagitsune"],["九尾の狐","尾の先から生まれた","kyubi"],["犬神","憑き物","inugami"]]]],
+"rel": [["ゆかりの妖怪",[["管狐","狐の霊","kudagitsune"],["九尾の狐","尾の先から生まれた","kyubi"],["犬神","憑き物","inugami"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, a tiny weasel-like fox spirit with a split tail peeking from the rafters of an old mountain farmhouse at dusk, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ"],["欲","執着"]],

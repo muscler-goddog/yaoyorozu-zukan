@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "父の藤孝（幽斎）は、足利将軍家、織田信長、豊臣秀吉、徳川家康に仕えながら家を守りぬいた武将で、和歌の奥義「古今伝授」を受けついだ当代一の文化人でもありました。関ヶ原の戦いの前に丹後の田辺城にこもったときは、古今伝授が絶えるのを惜しんだ天皇の命で戦いがやめられたと伝わります。子の忠興は武勇にすぐれ、茶人としても知られ、妻は細川ガラシャです。細川家はのちに肥後熊本の藩主となり、明治時代に出水神社で歴代の藩主とともにまつられました。",
 "secs": [],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["織田信長","仕えた武将","nobunaga"],["豊臣秀吉","仕えた武将","hideyoshi"],["徳川家康","仕えた武将","ieyasu"]]]],
+"rel": [["ゆかりの存在",[["織田信長","仕えた武将","nobunaga"],["豊臣秀吉","仕えた武将","hideyoshi"],["徳川家康","仕えた武将","ieyasu"]]]],
 "src": "出水神社の由緒、細川家の資料。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, portrait of the historical Japanese figure Hosokawa Fujitaka (Yusai) and his son Tadaoki, an elderly samurai poet holding a poetry scroll and a younger samurai with a tea bowl, Japanese garden with a pond, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","勇気"],[]],

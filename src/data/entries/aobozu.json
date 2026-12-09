@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "各地に伝わる、青い顔をした大きな坊主の妖怪です。夕暮れどきに人の前に現れて驚かせるといわれ、鳥山石燕は一つ目の坊主の姿で描いています。地域によっては、春先に女の子をさらう、首をつらないかと誘うなど、さまざまな話が残ります。",
 "secs": [["夕暮れの戒め","暗くなってから一人で出歩かないようにという、子どもへの戒めとして語られることもありました。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["一つ目小僧","一つ目の妖怪","hitotsume"],["見越し入道","大きな坊主の妖怪","mikoshinyudo"]]]],
+"rel": [["ゆかりの存在",[["一つ目小僧","一つ目の妖怪","hitotsume"],["見越し入道","大きな坊主の妖怪","mikoshinyudo"]]]],
 "src": "鳥山石燕の妖怪画集、各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a tall blue-faced one-eyed monk yokai standing by a thatched hut at dusk, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["恐れ"]],

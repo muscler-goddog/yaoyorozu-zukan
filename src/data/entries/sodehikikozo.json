@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "埼玉県に伝わる妖怪で、夕暮れどきに道を歩いていると、だれかが後ろから袖をくいっと引きます。振り向いてもだれもおらず、また歩き出すとまた袖を引かれる、ということをくり返すといいます。",
 "secs": [["かまってほしい妖怪","悪さをするわけではなく、袖を引くだけの、どこかさびしげな妖怪です。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["すねこすり","足元にまとわりつく妖怪","sunekosuri"]]]],
+"rel": [["ゆかりの存在",[["すねこすり","足元にまとわりつく妖怪","sunekosuri"]]]],
 "src": "各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a lonely country road at dusk, a traveler's kimono sleeve being tugged by an invisible small hand, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],["孤独"]],

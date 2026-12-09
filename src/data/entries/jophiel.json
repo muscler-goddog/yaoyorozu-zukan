@@ -17,7 +17,7 @@
 "gnote": "ご加護のテーマや色は、主に近代以降のスピリチュアルな解説によるものです。",
 "lead": "名前は「神の美」という意味の天使です。ユダヤ教の伝承では、知恵とトーラー（律法）を守る天使とされ、エデンの園を追われたアダムとエバの後ろで、燃える剣を持って立った天使だという説もあります。",
 "secs": [["偽ディオニシウスの七大天使","5〜6世紀ごろの神学者・偽ディオニシウスに帰されるリストでは、ジョフィエルは七大天使の一人に数えられています。"],["七大天使",{"$ref":"SEVEN"}]],
-"rel": [["大天使",{"$ref":"RANG"}]],
+"rel": [],
 "src": "ユダヤ教・キリスト教の天使論。",
 "prompt": "Renaissance oil painting with luminous light, Archangel Jophiel in flowing golden-yellow robes surrounded by blossoming flowers and soft sunbeams, gentle radiant smile, wings with warm golden tips, holding a glowing book of wisdom, yellow, gold and blush palette, no text, no modern elements, no anime style. --ar 3:4",
 "sym": "炎の剣、光の輪"

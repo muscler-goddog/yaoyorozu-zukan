@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "ソロモン72柱の36番目で、君主（プリンス）の位をもつとされる悪魔です。『ゴエティア』では王冠をかぶったカラス（またはフクロウ）の姿で現れ、天文学や、薬草・宝石の効能について教えると書かれています。19世紀の本の挿絵で、長い足をもつ王冠のフクロウとして描かれ、その姿が有名になりました。",
 "secs": [["知恵の象徴","フクロウは西洋で知恵の象徴とされる鳥で、知識を授ける悪魔のイメージと重なっています。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["知恵の鳥",[["アテナ","フクロウの女神","athena"]]],["石のつながり",[["水晶","パワーストーン","crystal"]]]],
+"rel": [["知恵の鳥",[["アテナ","フクロウの女神","athena"]]],["石のつながり",[["水晶","パワーストーン","crystal"]]]],
 "src": "17世紀の魔術書『ゴエティア（レメゲトン）』、ヨーハン・ヴァイヤー『悪魔の偽王国』（1577年）。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, a regal owl wearing a small golden crown perched on an old astronomical globe among herbs and gemstones, candlelit study, mysterious, mysterious rather than gory, no seals or sigils, no text. --ar 3:4",
 "energy": [["知恵"],["迷い"]],

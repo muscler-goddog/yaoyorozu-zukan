@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "海そのものの神ポントスとガイアの子で、ポセイドンより古い海の神です。正直でやさしく、予言の力をもつ「海の老人」と呼ばれました。英雄ヘラクレスに道を尋ねられたとき、さまざまな姿に変身して逃れようとしましたが、つかまって答えたと語られます。",
 "secs": [],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["ドリス","妻","doris"],["アンピトリテ","娘","amphitrite"],["テティス","娘","thetis"],["ガラテイア","娘","galatea"],["ポセイドン","海の神","poseidon"],["ポントス","親","pontus"],["プロテウス","ギリシャ神話の神","proteus"]]]],
+"rel": [["ゆかりの存在",[["ドリス","妻","doris"],["アンピトリテ","娘","amphitrite"],["テティス","娘","thetis"],["ガラテイア","娘","galatea"],["ポセイドン","海の神","poseidon"],["ポントス","親","pontus"],["プロテウス","ギリシャ神話の神","proteus"]]]],
 "src": "ヘシオドス『神統記』、アポロドーロス『ビブリオテーケー』ほか。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Nereus, a kindly old sea god with a long white beard entwined with seaweed, holding a trident-like staff, surrounded by waves and fish, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","直感"],["うそ"]],

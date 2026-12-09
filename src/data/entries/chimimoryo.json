@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "「魑魅」は山や森の気から生まれる化けもの、「魍魎」は川や沢にすむ化けもので、合わせて、あらゆる妖怪や化けものを表すことばです。古代中国の書物にすでに登場します。今では、悪だくみをする人々がうごめく様子のたとえにも使われます。",
 "secs": [["鼎の模様","古代中国の夏の王は、鼎（かなえ）に化けものの姿を刻んで人々に教え、山や川で出会っても害を受けないようにしたという話があります。"],["魍魎","魍魎は、墓をあばいて死者をおそう妖怪とされ、日本でも鳥山石燕が描いています。"]],
-"rel": [["中国妖怪",{"$ref":"RCYO"}],["ゆかりの存在",[["ぬらりひょん","妖怪の総大将","nurarihyon"]]]],
+"rel": [["ゆかりの存在",[["ぬらりひょん","妖怪の総大将","nurarihyon"]]]],
 "src": "中国の志怪小説、民間伝承。",
 "prompt": "Traditional Chinese ink and gongbi painting, eerie but not gory, a swirling crowd of strange mountain and river spirits emerging from mist and marsh, ink wash, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [[],["迷い","恐れ"]],

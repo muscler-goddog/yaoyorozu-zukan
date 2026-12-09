@@ -17,7 +17,7 @@
 "gnote": "ヨーロッパの伝承の姿や性格は、地域や時代、物語によって大きく異なります。",
 "lead": "人間が狼に変身する伝説はヨーロッパ各地に古くからあり、古代ギリシャの神話にも、ゼウスの怒りで狼に変えられた王リュカオンの話があります。満月の夜に変身する、銀の弾丸で倒せる、といった今のイメージの多くは、20世紀の映画によって広まったものです。",
 "secs": [["リュカオン","ギリシャ神話のアルカディアの王リュカオンは、ゼウスを試そうとして怒りを買い、狼に変えられたといわれます。"]],
-"rel": [["西洋の妖精・怪物",{"$ref":"RFAI"}],["狼のなかま",[["フェンリル","北欧の巨狼","fenrir"],["送り狼","日本の狼の妖怪","okuriookami"],["ヴァンパイア","夜の怪物","vampire"]]],["ゆかりの存在",[["スキンウォーカー","アメリカの伝承","skinwalker"],["ナワル","メキシコの伝承","nahual"],["ブラック・ドッグ","妖怪","blackdog"],["ストリゴイ","妖怪","strigoi"]]]],
+"rel": [["狼のなかま",[["フェンリル","北欧の巨狼","fenrir"],["送り狼","日本の狼の妖怪","okuriookami"],["ヴァンパイア","夜の怪物","vampire"]]],["ゆかりの存在",[["スキンウォーカー","アメリカの伝承","skinwalker"],["ナワル","メキシコの伝承","nahual"],["ブラック・ドッグ","妖怪","blackdog"],["ストリゴイ","妖怪","strigoi"]]]],
 "src": "ヨーロッパの民間伝承、19世紀の小説。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, a werewolf mid-transformation howling on a rocky hill under a giant full moon, dark forest below, mysterious rather than gory, no seals or sigils, no text. --ar 3:4",
 "energy": [["勇気"],["怒り","孤独"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "鉱物の正式名ではなく、1990年代に広まった流通名です。7種類の鉱物が一つの水晶に入っているとされ、「メロディストーン」とも呼ばれます。実際には一部の鉱物しか含まれていないものも多く、同じ鉱山から採れた石につけられる名前とされています。",
 "secs": [],
-"rel": [["パワーストーン",{"$ref":"RST"}],["ゆかりの存在",[["アメジスト","主となる石","amethyst"],["水晶","同じ石英","crystal"],["ルチルクォーツ","針を含む水晶","rutile"]]]],
+"rel": [["ゆかりの存在",[["アメジスト","主となる石","amethyst"],["水晶","同じ石英","crystal"],["ルチルクォーツ","針を含む水晶","rutile"]]]],
 "src": "鉱物図鑑・鉱物学の資料。石の意味はパワーストーンとしての言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a large purple amethyst quartz point with inclusions of red and golden needles and smoky phantoms, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["幸運","直感"],[]],

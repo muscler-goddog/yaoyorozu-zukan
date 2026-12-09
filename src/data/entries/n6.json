@@ -17,7 +17,7 @@
 "gnote": {"$ref":"NNOTE"},
 "lead": "6は、仏教で生き物が生まれ変わりをくり返す6つの世界「六道」の数です。お寺や道ばたに6体並ぶ「六地蔵」は、それぞれの世界で迷う人々を救うといわれます。カレンダーに書かれた大安や仏滅などの「六曜」も6つです。",
 "secs": [["自然の六角形","雪の結晶や蜂の巣は、きれいな六角形をしています。六角形はすき間なく並べられ、丈夫で効率がよい形です。"],["6は完全数","6は、自分以外の約数（1・2・3）を足すとちょうど6になる「完全数」で、古代ギリシャでは特別な数とされました。"]],
-"rel": [["数字",{"$ref":"RNUM"}],["六のつながり",[["地蔵菩薩","六地蔵","jizo"],["阿修羅","六道の修羅","ashura"],["666","獣の数字","n666"]]]],
+"rel": [["六のつながり",[["地蔵菩薩","六地蔵","jizo"],["阿修羅","六道の修羅","ashura"],["666","獣の数字","n666"]]]],
 "src": "日本の言語文化・宗教・民俗の資料。",
 "prompt": "Symbolic decorative illustration, the numeral 6 in violet and silver surrounded by a delicate hexagonal snowflake and honeycomb pattern, no text except the numeral, no anime style. --ar 3:4",
 "sym": "六角形、ハニカム"

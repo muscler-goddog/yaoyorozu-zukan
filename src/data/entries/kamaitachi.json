@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "つむじ風に乗って現れ、人の肌を鋭く切っていくといわれる妖怪です。切られても痛みや出血がほとんどないのが特徴で、雪国や山間部に多く伝わっています。",
 "secs": [["三匹組","岐阜県などでは、1匹目が人を転ばせ、2匹目が鎌で切り、3匹目が薬をぬっていくので、痛みがないのだと伝えられています。"],["正体は？","寒さで乾燥した肌が、急に裂けてしまう現象を説明したものではないかと考えられています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["風のなかま",[["風神","風の神","fujin"]]]],
+"rel": [["風のなかま",[["風神","風の神","fujin"]]]],
 "src": "各地の民間伝承、妖怪画。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, Kamaitachi, three swift weasels with sickle-like forelimbs riding a whirlwind across a snowy mountain path, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
 "energy": [["勇気"],["怒り"]]

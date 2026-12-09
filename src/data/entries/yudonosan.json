@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "羽黒山・月山とともに出羽三山とよばれる湯殿山の神で、三山の奥の院とされます。社殿はなく、熱い湯がわき出る赤茶色の大きな岩そのものがご神体で、参拝者ははだしになってお参りします。古くからその様子を人に語ってはならない秘所とされてきました。神仏習合の時代には大日如来を本地仏とし、この山で修行して即身仏となった行者もいました。",
 "secs": [],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["大山津見神","まつられる神","oyamatsumi"],["大国主命","大己貴命としてまつられる","okuninushi"],["少名毘古那神","まつられる神","sukunabikona"],["大日如来","本地仏","dainichi"],["出羽神","出羽三山の神","idewa"],["月読命","月山の神","tsukuyomi"]]]],
+"rel": [["ゆかりの存在",[["大山津見神","まつられる神","oyamatsumi"],["大国主命","大己貴命としてまつられる","okuninushi"],["少名毘古那神","まつられる神","sukunabikona"],["大日如来","本地仏","dainichi"],["出羽神","出羽三山の神","idewa"],["月読命","月山の神","tsukuyomi"]]]],
 "src": "湯殿山神社の由緒、修験道の資料。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, a sacred rust-red boulder in a mountain valley with hot spring water flowing over it, steam and deep snow-covered beech forest, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","癒やし"],[]],

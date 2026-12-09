@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "ベリルという鉱物のなかまで、少量のクロムなどをふくむため鮮やかな緑色をしています。5月の誕生石で、古代エジプトの女王クレオパトラが愛したことでも知られます。内部にキズや内包物が多いのが特徴で、それは「ジャルダン（庭）」と呼ばれます。",
 "secs": [["緑の目","昔は、エメラルドを見ると目が休まると信じられていました。"]],
-"rel": [["パワーストーン",{"$ref":"RST"}],["ベリルのなかま",[["アクアマリン","同じベリル","aquamarine"]]],["緑の石",[["ヒスイ","5月の誕生石","jade"],["アレキサンドライト","パワーストーン","alexandrite"],["モルガナイト","パワーストーン","morganite"]]]],
+"rel": [["ベリルのなかま",[["アクアマリン","同じベリル","aquamarine"]]],["緑の石",[["ヒスイ","5月の誕生石","jade"],["アレキサンドライト","パワーストーン","alexandrite"],["モルガナイト","パワーストーン","morganite"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, a vivid green emerald-cut emerald with a lush garden-like inner glow, soft studio light, dark velvet background, no text. --ar 3:4",
 "sym": "深い緑"

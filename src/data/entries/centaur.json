@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "上半身が人間、下半身が馬の姿をした種族で、多くは乱暴な性格とされました。しかしその中で、賢いケイロンは医術や音楽、狩りに通じ、英雄アキレウスや医術の神アスクレピオスなど、多くの英雄を育てた先生として知られています。",
 "secs": [["射手座","ケイロンは、死後に天に上げられて射手座になったともいわれます。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["射手座","ケイロンの星座","sagittarius"],["ヘラクレス","教え子","heracles"],["プロメテウス","不死をゆずった","prometheus"]]]],
+"rel": [["ゆかりの存在",[["射手座","ケイロンの星座","sagittarius"],["ヘラクレス","教え子","heracles"],["プロメテウス","不死をゆずった","prometheus"]]]],
 "src": "ギリシャ神話、中世の動物寓意譚、ヨーロッパの伝承。",
 "prompt": "Medieval bestiary illumination style with gold leaf, a wise centaur sage with a beard teaching a young hero archery and healing herbs in a mountain cave, original design not based on any film or game, no text. --ar 3:4"
 }

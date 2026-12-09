@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "天照大御神とスサノオが誓約（うけい）をしたとき、スサノオの剣から生まれた三柱の女神「宗像三女神」の一柱です。海の道を守る神として宗像大社にまつられ、広島の厳島神社の主祭神でもあります。",
 "secs": [["弁財天との関係","神仏習合の時代には、水の女神である弁財天と同じ神と考えられ、各地の弁天さまでまつられるようになりました。"],["世界遺産","宗像大社の沖ノ島、厳島神社は、どちらも世界遺産に登録されています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["弁財天","同一視される","benzaiten"],["天照大御神","誓約の相手","amaterasu"],["スサノオ","剣から生まれた","susanoo"],["宗像三女神","日本の神","munakata"]]]],
+"rel": [["ゆかりの存在",[["弁財天","同一視される","benzaiten"],["天照大御神","誓約の相手","amaterasu"],["スサノオ","剣から生まれた","susanoo"],["宗像三女神","日本の神","munakata"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Ichikishima-hime, a graceful sea goddess in white and pink ancient robes standing on calm water before a vermilion floating torii gate at sunset, sacred and dignified, no text, no anime style. --ar 3:4",
 "sym": "琵琶、海、厳島"

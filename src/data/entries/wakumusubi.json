@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "イザナミが火の神を生んで苦しんでいるときに生まれた神です。名前の「ワク」は若々しい、「ムスビ」はものを生み出す力を表します。古事記では、伊勢神宮の外宮にまつられる豊受大御神の親とされ、日本書紀では、その頭から蚕と桑が、へそから五穀が生まれたと書かれています。",
 "secs": [["ムスビの神","高御産巣日神、神産巣日神と同じ「ムスビ」の名をもち、ものを生み、育てる力を表す神です。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["豊受大御神","子","toyouke"],["高御産巣日神","同じムスビの神","takamimusubi"],["大宜都比売","同じく五穀の起源","ogetsuhime"]]]],
+"rel": [["ゆかりの神",[["豊受大御神","子","toyouke"],["高御産巣日神","同じムスビの神","takamimusubi"],["大宜都比売","同じく五穀の起源","ogetsuhime"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、『延喜式』、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Wakumusubi, a youthful fertile deity with silkworms and mulberry leaves sprouting from the head and grains of rice and millet blooming around, spring green, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "蚕と桑、五穀"

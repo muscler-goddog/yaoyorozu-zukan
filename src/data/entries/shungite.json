@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "ロシアのカレリア地方、シュンガ村の周辺でとれる黒い岩石で、炭素を多く含んでいます。天然のフラーレンという特別な形の炭素分子が見つかったことで、科学者にも注目されました。パワーストーンの世界では、浄化や魔除けの石とされます。",
 "secs": [],
-"rel": [["パワーストーン",{"$ref":"RST"}],["ゆかりの存在",[["黒曜石","黒い石","obsidian"]]]],
+"rel": [["ゆかりの存在",[["黒曜石","黒い石","obsidian"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, matte black shungite stones and polished pyramid on dark slate, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化","守護"],[]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "北欧神話の軍神で、もっとも勇敢な神とされます。神々が狼フェンリルを魔法のひもで縛ろうとしたとき、フェンリルは「だまさない証拠に誰かが口に手を入れろ」と言いました。ただ一人テュールが右手を入れ、ひもが解けないとわかったフェンリルにかみちぎられてしまいました。",
 "secs": [["火曜日","英語の火曜日（Tuesday）は「テュールの日」という意味です。"]],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["フェンリル","腕を失った相手","fenrir"],["アレス","ギリシャの軍神","ares"],["ヒュミル","北欧神話の巨人","hymir"]]]],
+"rel": [["ゆかりの存在",[["フェンリル","腕を失った相手","fenrir"],["アレス","ギリシャの軍神","ares"],["ヒュミル","北欧神話の巨人","hymir"]]]],
 "src": "『詩のエッダ』、スノッリ『散文のエッダ』（13世紀）。",
 "prompt": "Epic Nordic illustration inspired by Viking-age carvings and Romantic painting, Tyr, a stoic one-handed war god in Norse armor holding a sword, a giant wolf bound by a glowing ribbon behind him, original design not based on any film or comic character, no text. --ar 3:4",
 "sym": "片腕、剣"

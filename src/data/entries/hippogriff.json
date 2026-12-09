@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "鷲の頭と翼、馬の下半身をもつ幻獣です。グリフォンは馬を敵とするため、グリフォンと馬の子は「ありえないこと」のたとえでしたが、16世紀のイタリアの詩人アリオストが『狂えるオルランド』で騎士の乗る幻獣として描き、広く知られるようになりました。",
 "secs": [],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["グリフォン","親とされる幻獣","griffin"],["ペガサス","空を飛ぶ馬","pegasus"]]]],
+"rel": [["ゆかりの存在",[["グリフォン","親とされる幻獣","griffin"],["ペガサス","空を飛ぶ馬","pegasus"]]]],
 "src": "アリオスト『狂えるオルランド』、ヨーロッパの伝承。",
 "prompt": "Medieval bestiary illumination style with gold leaf, a noble hippogriff with eagle head and wings and a horse body taking flight over a medieval landscape, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","遊び心"],[]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "鳥山石燕が、厠の窓から口からほととぎすを吐く入道の姿で描いた妖怪です。大晦日の夜に厠で「がんばり入道ほととぎす」と唱えると、一年のあいだ妖怪を見ないという言い伝えが紹介されています。",
 "secs": [["厠の神","厠には神がいると考えられ、きれいに保つと福がある、よい子が生まれるなどと言われてきました。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["垢嘗","風呂場の妖怪","akaname"]]]],
+"rel": [["ゆかりの存在",[["垢嘗","風呂場の妖怪","akaname"]]]],
 "src": "鳥山石燕の妖怪画集、各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a bald monk yokai peering through a small latticed window of an old outhouse at night, a cuckoo flying from his mouth, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化","守護"],[]],

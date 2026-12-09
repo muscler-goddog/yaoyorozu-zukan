@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "ユダヤ教の古い書物『エノク書』に登場する天使で、天から地上の人間を見守る「見張りの天使（グリゴリ）」の長でした。人間の娘たちの美しさにひかれ、200人の天使たちとともにヘルモン山に降り、誓いを立てて地上で人間の娘を妻にしたため、天を追われた堕天使とされます。",
 "secs": [["巨人ネフィリム","エノク書では、天使と人間の娘とのあいだに巨人ネフィリムが生まれたと語られ、それがノアの洪水のきっかけの一つとされています。"],["アザゼルとともに","アザゼルたちとともに、人間に武器づくりや魔術などの知識を教えたと書かれています。"]],
-"rel": [["堕天使",{"$ref":"RDEM"}],["ゆかりの存在",[["アザゼル","ともに降りた","azazel"],["ルシファー","堕天使の長","lucifer"],["グリゴリ","堕天使","grigori"],["バラクエル","堕天使","barakuel"],["タミエル","堕天使","tamiel"]]]],
+"rel": [["ゆかりの存在",[["アザゼル","ともに降りた","azazel"],["ルシファー","堕天使の長","lucifer"],["グリゴリ","堕天使","grigori"],["バラクエル","堕天使","barakuel"],["タミエル","堕天使","tamiel"]]]],
 "src": "『エノク書』。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Shemhazai, a fallen angel leader with fading wings descending onto a mountain with two hundred watchers, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵"],["欲","おごり"]],

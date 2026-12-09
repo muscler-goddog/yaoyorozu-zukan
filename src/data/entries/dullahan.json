@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "アイルランドの伝承に出てくる首のない騎士で、自分の首を小脇に抱え、黒い馬に乗って夜道を駆けます。馬が止まったところで死ぬ人の名を呼ぶと言われ、死の前ぶれとして恐れられました。金をきらい、金の物を投げると退くとも伝わります。",
 "secs": [],
-"rel": [["西洋の妖精",{"$ref":"RFAI"}],["ゆかりの存在",[["バンシー","死を知らせるアイルランドの妖精","banshee"],["ブラック・ドッグ","死の前ぶれ","blackdog"]]]],
+"rel": [["ゆかりの存在",[["バンシー","死を知らせるアイルランドの妖精","banshee"],["ブラック・ドッグ","死の前ぶれ","blackdog"]]]],
 "src": "アイルランドの民間伝承（T・C・クローカー『南アイルランドの妖精伝説』など）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Dullahan, a headless dark rider on a black horse holding his own glowing head aloft on a misty Irish road at night, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["恐れ"]],

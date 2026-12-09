@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "夜のあいだ冥界を進む太陽神ラーの船を、毎晩待ちぶせしておそう巨大な蛇です。混沌と闇そのものを表し、ラーやセトたちとの戦いに敗れては、また次の夜によみがえると考えられました。日食や嵐は、アペプが一時的に勝ったしるしとされました。",
 "secs": [["アペプを退ける儀式","神官たちはアペプの姿をろうや紙で作って、踏みつけたり燃やしたりする儀式で、太陽の旅の安全を祈りました。"],["小惑星アポフィス","地球に接近することで知られる小惑星「アポフィス」は、アペプのギリシャ語名からつけられました。"]],
-"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["ゆかりの神",[["ラー","戦う相手","ra"],["セト","船を守る","set"],["ヨルムンガンド","北欧の大蛇","jormungandr"]]]],
+"rel": [["ゆかりの神",[["ラー","戦う相手","ra"],["セト","船を守る","set"],["ヨルムンガンド","北欧の大蛇","jormungandr"]]]],
 "src": "古代エジプトの神話と信仰。",
 "prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, Apep, a colossal shadowy serpent rising from dark underworld waters to attack a glowing solar boat, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [[],["恐れ"]]

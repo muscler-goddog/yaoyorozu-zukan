@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ANG"},
 "lead": "天使の九階級の第4位で、中位の三つの階級（主天使・力天使・能天使）の最初に置かれます。下の階級の天使たちに務めを割り当て、神の意志が正しく伝わるよう見守る、管理職のような天使とされます。新約聖書のコロサイ人への手紙などに登場する「主権」がもとになっています。",
 "secs": [["王笏と宝珠","絵画では、王の権威を表す王笏や宝珠を持った姿で描かれることが多いです。"]],
-"rel": [["大天使",{"$ref":"RANG"}],["天使の九階級",[["セラフィム","第1位","seraphim"],["ケルビム","第2位","cherubim"],["ソロネ","第3位","thrones"],["ドミニオン","第4位","dominions"],["ヴァーチャー","第5位","virtues"],["パワー","第6位","powers"],["プリンシパリティ","第7位","principalities"]]]],
+"rel": [["天使の九階級",[["セラフィム","第1位","seraphim"],["ケルビム","第2位","cherubim"],["ソロネ","第3位","thrones"],["ドミニオン","第4位","dominions"],["ヴァーチャー","第5位","virtues"],["パワー","第6位","powers"],["プリンシパリティ","第7位","principalities"]]]],
 "src": "偽ディオニシウス・アレオパギタ『天上位階論』（5〜6世紀）、新約聖書。",
 "prompt": "Renaissance oil painting with luminous light, a dignified angel of dominion in regal robes holding a golden scepter and orb, ranks of smaller angels below, heavenly light, noble and serene, no text. --ar 3:4"
 }

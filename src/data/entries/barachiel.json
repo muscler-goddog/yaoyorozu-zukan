@@ -17,7 +17,7 @@
 "gnote": "天使の役割や性格は、聖書・外典・のちの伝承によって説明が異なります。",
 "lead": "名前は「神の祝福」を意味し、東方正教会では七大天使の一人とされ、バラの花を衣に包んだ姿で描かれることがあります。いっぽう『エノク書』では、同じような名前の見張りの天使が、人間に星占いを教えた堕天使として登場します。",
 "secs": [["天使の名前","天使の名前の多くは「〜エル（神）」で終わり、その天使の役割や性格を表しています。"]],
-"rel": [["天使たち",{"$ref":"RANG"}],["ゆかりの天使",[["ミカエル","七大天使","michael"],["イェフディエル","七大天使","jehudiel"]]],["ゆかりの存在",[["バラクエル","堕天使","barakuel"]]]],
+"rel": [["ゆかりの天使",[["ミカエル","七大天使","michael"],["イェフディエル","七大天使","jehudiel"]]],["ゆかりの存在",[["バラクエル","堕天使","barakuel"]]]],
 "src": "聖書、外典・偽典、ユダヤ教・キリスト教・イスラム教の伝承。",
 "prompt": "Renaissance sacred painting style with luminous gold light, バラキエル, a radiant angel with luminous wings, バラの花, serene and majestic, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["幸運","愛・ご縁"],[]],

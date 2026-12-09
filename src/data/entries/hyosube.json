@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "九州に伝わる河童のなかまの妖怪で、「ひょう、ひょう」と鳴くことから名づけられました。なすが大好物で、畑を荒らすといわれます。ひょうすべが笑うのを見ると、つられて笑いが止まらなくなるという、ちょっとこわい言い伝えもあります。",
 "secs": [["渡り","春と秋に、山と川の間を群れで渡っていくといわれ、そのときの鳴き声が「ひょうひょう」と聞こえるとされます。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["河童のなかま",[["河童","水の妖怪","kappa"]]]],
+"rel": [["河童のなかま",[["河童","水の妖怪","kappa"]]]],
 "src": "各地の民間伝承、妖怪画。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, aged washi paper texture, a small hairy kappa-like yokai grinning among eggplant plants by a river at dusk, comical, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],["怠け"]]

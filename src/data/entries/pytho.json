@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "ギリシャ神話でデルポイの聖地を守っていた大蛇ピュトンは、アポロンに倒され、のちに神託を告げる巫女はピュティアと呼ばれました。そこから「ピュートーン」は占いや予言をする霊を指す言葉になり、16世紀のアグリッパは悪霊の階級の中で、うそや偽りの予言をする霊たちの君主にあてました。",
 "secs": [],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["アポロン","大蛇を倒した神","apollo"],["ベリアル","同じ階級表の悪魔","belial"],["サタン","悪魔の長","satan"]]]],
+"rel": [["ゆかりの存在",[["アポロン","大蛇を倒した神","apollo"],["ベリアル","同じ階級表の悪魔","belial"],["サタン","悪魔の長","satan"]]]],
 "src": "コルネリウス・アグリッパ『隠秘哲学』第3巻（1533年）、『新約聖書』使徒言行録16章。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Pytho, a serpentine spirit of false prophecy coiling through smoke from a Delphic tripod, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["うそ","迷い"]],

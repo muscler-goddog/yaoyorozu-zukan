@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "夜道を歩いていると、知らないうちに髪が根元から切り落とされているという怪異で、江戸時代には各地でうわさになりました。狐のしわざや、髪切り虫のしわざともいわれ、はさみのような手をもつ姿で描かれます。",
 "secs": [["伝承について","妖怪の話は、地域や時代によって内容が大きく異なります。鳥山石燕の妖怪画には、石燕の創作とされるものも含まれます。"]],
-"rel": [["日本の妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["鎌鼬","気づかないうちに切る妖怪","kamaitachi"]]]],
+"rel": [["ゆかりの存在",[["鎌鼬","気づかないうちに切る妖怪","kamaitachi"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, 髪切り, Japanese yokai, eerie but not gory, はさみのような手, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生"],["恐れ"]],

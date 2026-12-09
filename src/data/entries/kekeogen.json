@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "鳥山石燕が描いた、全身が長い毛におおわれた妖怪です。名前は「希有希現（めったに見られない）」にかけたものと説明され、湿気の多い場所を好み、この妖怪がすみつくと家の者が病気になるともいわれます。",
 "secs": [["湿気の戒め","家の湿気が病気のもとになることへの戒めとして考えられたともいわれます。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["毛倡妓","毛の妖怪","kejoro"]]]],
+"rel": [["ゆかりの存在",[["毛倡妓","毛の妖怪","kejoro"]]]],
 "src": "鳥山石燕の妖怪画集、各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a small round yokai covered entirely in long shaggy hair hiding under the damp wooden floor of an old house, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],["怠け"]],

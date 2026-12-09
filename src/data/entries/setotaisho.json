@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "徳利や皿、茶碗などの瀬戸物が寄り集まって武将の姿になった付喪神で、鳥山石燕が描きました。唐津焼と瀬戸焼が争う様子を、『三国志』の武将になぞらえたしゃれとも説明されています。",
 "secs": [["伝承について","妖怪の話は、地域や時代によって内容が大きく異なります。鳥山石燕の妖怪画には、石燕の創作とされるものも含まれます。"]],
-"rel": [["日本の妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["付喪神","道具の妖怪","tsukumogami"]]]],
+"rel": [["ゆかりの存在",[["付喪神","道具の妖怪","tsukumogami"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, 瀬戸大将, Japanese yokai, eerie but not gory, 瀬戸物, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],[]],

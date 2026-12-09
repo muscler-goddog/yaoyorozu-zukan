@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "幸運やめぐりあわせ、偶然の出来事をつかさどる女神です。食べものがあふれ出る「豊穣の角」や、運命のかじを取る舵を持った姿で表されます。古代ギリシャの多くの都市では、町の繁栄を守る女神としてまつられました。",
 "secs": [["フォルトゥナ","ローマではフォルトゥナと呼ばれ、英語の「フォーチュン（幸運）」の語源になりました。"],["運命の車輪","回る車輪は、幸運も不運もめぐりめぐる、ということを表しています。"]],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["幸運のなかま",[["吉祥天","幸福の女神","kichijoten"],["ラクシュミー","幸運の女神","lakshmi"]]]],
+"rel": [["幸運のなかま",[["吉祥天","幸福の女神","kichijoten"],["ラクシュミー","幸運の女神","lakshmi"]]]],
 "src": "ヘシオドス『神統記』、ホメロス、ギリシャ神話の伝承。",
 "prompt": "Classical Greek red-figure and Neoclassical painting style, Tyche, a crowned goddess holding an overflowing cornucopia and a ship's rudder beside a turning wheel, golden light, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

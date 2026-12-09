@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "大山津見神の子で、出雲の肥の河の上流に住んでいた国つ神です。足名椎命との間に八人の娘がいましたが、毎年八岐大蛇に一人ずつ食べられ、最後に残ったのが櫛名田比売でした。泣いているところに須佐之男命が現れ、娘を妻にもらうことを条件に大蛇を退治しました。",
 "secs": [["宮の長に","大蛇退治のあと、須佐之男命は須賀に宮を建て、足名椎命をその宮の長に任じて「稲田宮主須賀之八耳神」の名を与えたと『古事記』に記されています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["櫛名田比売（クシナダヒメ）","娘","kushinada"],["須佐之男命（スサノオ）","娘の夫","susanoo"],["八岐大蛇（ヤマタノオロチ）","退治された大蛇","yamatanoorochi"],["大山津見神（オオヤマツミ）","父","oyamatsumi"]]]],
+"rel": [["ゆかりの存在",[["櫛名田比売（クシナダヒメ）","娘","kushinada"],["須佐之男命（スサノオ）","娘の夫","susanoo"],["八岐大蛇（ヤマタノオロチ）","退治された大蛇","yamatanoorochi"],["大山津見神（オオヤマツミ）","父","oyamatsumi"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, an elderly Izumo couple deity in ancient robes embracing their daughter beside a mountain river, a hero's silhouette approaching, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","守護"],["悲しみ","恐れ"]],

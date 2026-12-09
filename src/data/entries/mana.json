@@ -17,7 +17,7 @@
 "gnote": {"$ref":"QNOTE"},
 "lead": "マナは、太平洋のメラネシアやポリネシアの人々のあいだで、人や物、場所に宿るとされた目に見えない力です。戦いに強い人、豊作をもたらす儀式、よく効く道具などには、マナがあると考えられました。",
 "secs": [["首長とマナ","ポリネシアの社会では、首長は強いマナをもつとされ、そのマナを守るための決まり（タブー）がありました。「タブー」ということばも、ポリネシアの言葉から広まったものです。"],["西洋への紹介","1891年、イギリスの宣教師ロバート・ヘンリー・コドリントンが著書『メラネシア人』でマナを紹介し、その後、宗教学で「超自然的な力」を表す用語として使われるようになりました。"],["ゲームのマナ","現代のファンタジー作品やゲームで魔法の力を「マナ」と呼ぶのは、この言葉に由来します。聖書に出てくる天からの食べ物「マナ」は、別の言葉です。"]],
-"rel": [["気・オーラ",{"$ref":"RQI"}]],
+"rel": [],
 "src": "R.H.コドリントン『メラネシア人』（1891年）、宗教学の概説書。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, a Polynesian chief standing on a volcanic shore at dawn, a faint glowing aura of violet and gold around him, carved wooden staff, ocean waves, gold leaf accents, soft light, transparent background, no text. --ar 3:4",
 "energy": [["勇気","守護"],["おごり"]],

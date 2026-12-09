@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "穀物と農業をつかさどる大地の女神です。娘のペルセポネが冥界の王ハデスに連れ去られたとき、悲しみのあまり世界を探しまわり、その間、作物はまったく育たなくなりました。",
 "secs": [["冬のはじまり","ペルセポネは冥界でザクロの実を食べたため、一年のうち数か月は冥界で過ごすことになりました。娘がいない間、デメテルが悲しむので地上は冬になり、娘が戻ると春が来るといわれます。"],["シリアル","ローマ神話のケレスは、英語の「シリアル（穀物）」の語源になっています。"]],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの神",[["ハデス","娘を連れ去った","hades"],["ゼウス","きょうだい","zeus"]]]],
+"rel": [["ゆかりの神",[["ハデス","娘を連れ去った","hades"],["ゼウス","きょうだい","zeus"]]]],
 "src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
 "prompt": "Neoclassical oil painting style inspired by ancient Greek art, Demeter, a gentle harvest goddess crowned with wheat holding a torch and golden sheaves in a sunlit field, poppies and grapes, original design not based on any film or game character, no text. --ar 3:4"
 }

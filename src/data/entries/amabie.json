@@ -17,7 +17,7 @@
 "gnote": "アマビエは「絵を見せて疫病を防ぐ」という言い伝えの妖怪です。実際の病気の予防や治療は、医療の専門家の指示にしたがってください。",
 "lead": "江戸時代末の弘化3年（1846年）、肥後国（今の熊本県）の海に現れたとされる妖怪です。長い髪にくちばし、うろこのある体に3本の足をもつ不思議な姿で、豊作と疫病の流行を予言し、「自分の姿を描いて人々に見せよ」と告げて海に帰ったと瓦版に記されています。",
 "secs": [["瓦版の記録","京都大学附属図書館に残る瓦版には、肥後の海に毎夜光るものが現れ、役人が見に行くとアマビエが現れて、6年間の豊作と病の流行を予言したことが、絵とともに書かれています。"],["予言獣","アマビエのように、豊作や疫病を予言し、自分の姿を描けば災いを防げると告げる妖怪は「予言獣」と呼ばれます。アマビエは「アマビコ」の書き誤りだという説もあります。"],["2020年の大流行","新型コロナウイルスの流行が広がった2020年、アマビエはSNSで大人気になり、多くのお店や企業がその姿を商品に描いて、疫病退散の願いを込めました。"]],
-"rel": [["妖怪",{"$ref":"RYO"}]],
+"rel": [],
 "src": "京都大学附属図書館所蔵の瓦版、湯本豪一『日本幻獣図説』。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, Amabie, a mermaid-like yokai with long flowing hair, a small bird beak, diamond-shaped eyes, scaled body and three tail-legs, rising from glowing waves at night, cheerful and protective, sea green and indigo palette, aged washi paper texture, no text, no anime style. --ar 3:4"
 }

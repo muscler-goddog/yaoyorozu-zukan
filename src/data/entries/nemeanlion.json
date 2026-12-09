@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "ペロポネソス半島のネメアの谷で人々を襲った獅子で、矢も剣も通しませんでした。ヘラクレスは洞窟に追いこんで素手で締め倒し、その爪で皮をはいで鎧として身につけました。ライオンの毛皮をかぶったヘラクレスの姿はここから来ています。",
 "secs": [],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["ヘラクレス","倒した英雄","heracles"],["獅子座","空に上げられた星座","leo"],["オルトロス","父とする伝承","orthrus"]]]],
+"rel": [["ゆかりの存在",[["ヘラクレス","倒した英雄","heracles"],["獅子座","空に上げられた星座","leo"],["オルトロス","父とする伝承","orthrus"]]]],
 "src": "ヘシオドス『神統記』、アポロドーロス『ビブリオテーケー』。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, ancient Greek mythological figure, the Nemean Lion, a colossal golden lion with an impenetrable shining hide standing at a cave mouth in a rocky Greek valley, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["おごり"]],

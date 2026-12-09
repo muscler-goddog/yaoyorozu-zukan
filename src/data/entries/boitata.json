@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "ブラジルの伝承に出てくる火の大蛇で、名前はトゥピ語で「火の蛇」を意味します。大洪水のあと、死んだ動物たちの目を食べて体が光るようになったという話が伝わり、夜の野原に見える不思議な光と結びつけられました。森に火を放つ者をこらしめ、森を守る存在とされます。",
 "secs": [],
-"rel": [["世界の妖怪",{"$ref":"RSEKAI"}],["ゆかりの存在",[["ウィル・オ・ウィスプ","夜の不思議な光","wisp"],["クルピラ","ブラジルの森の守り手","curupira"]]]],
+"rel": [["ゆかりの存在",[["ウィル・オ・ウィスプ","夜の不思議な光","wisp"],["クルピラ","ブラジルの森の守り手","curupira"]]]],
 "src": "ブラジルの民間伝承（16世紀のアンシエタ神父の書簡に記録）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Boitatá, a giant serpent of living fire with glowing eyes winding through a dark Brazilian grassland at night, protective and awe-inspiring, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","浄化"],["怒り"]],

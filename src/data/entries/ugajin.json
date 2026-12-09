@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "頭は人（おじいさんや女性）、体はとぐろを巻いた蛇という、ふしぎな姿の神です。穀物や財の神とされ、中世以降、弁財天と結びついて「宇賀弁財天」として、その頭の上にのった姿で表されるようになりました。名前は稲荷神の宇迦之御魂神と関係があるともいわれます。",
 "secs": [["銭洗弁財天","鎌倉の銭洗弁財天宇賀福神社では、湧き水でお金を洗うと何倍にもなって返ってくるといわれ、多くの人が訪れます。"],["白蛇","白い蛇は弁財天や宇賀神の使いとされ、見ると縁起がよいといわれます。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["弁財天","頭上にのる","benzaiten"],["宇迦之御魂神","名前のつながり","ukanomitama"],["龍神","蛇と龍","ryujin"],["弁才天十五童子","天部","benzaitenjugodoji"]]]],
+"rel": [["ゆかりの存在",[["弁財天","頭上にのる","benzaiten"],["宇迦之御魂神","名前のつながり","ukanomitama"],["龍神","蛇と龍","ryujin"],["弁才天十五童子","天部","benzaitenjugodoji"]]]],
 "src": "各地の寺社の縁起、民間信仰。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Ugajin, a serene old man's face atop a coiled white serpent body resting on a lotus with coins and rice, gentle glow, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

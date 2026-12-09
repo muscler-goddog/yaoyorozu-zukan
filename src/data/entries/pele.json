@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ハワイ島のキラウエア火山の火口にすむと信じられている火山の女神です。気性が激しく、怒ると溶岩を流すといわれますが、溶岩は新しい大地を生み出す力でもあります。今も多くのハワイの人々に敬われています。",
 "secs": [["溶岩を持ち帰らない","ハワイの溶岩や石を持ち帰ると、ペレのたたりで不運が起きるという言い伝えがあり、旅行者から石が送り返されてくることもあるそうです。"],["ペレの髪","火山から噴き出してできる、金色の細い糸のような火山ガラスは「ペレの髪」と呼ばれます。"]],
-"rel": [["中南米・太平洋の神々",{"$ref":"RAME"}],["火の神々",[["カグツチ","日本の火の神","kagutsuchi"],["ヘパイストス","ギリシャの火山の神","hephaestus"],["カーネ","ハワイの神","kanehawaii"],["クー","ハワイの神","ku"]]]],
+"rel": [["火の神々",[["カグツチ","日本の火の神","kagutsuchi"],["ヘパイストス","ギリシャの火山の神","hephaestus"],["カーネ","ハワイの神","kanehawaii"],["クー","ハワイの神","ku"]]]],
 "src": "ハワイの神話と伝承。",
 "prompt": "Polynesian-inspired painterly illustration with tapa cloth patterns, Pele, a powerful Hawaiian volcano goddess with flowing hair made of lava and fire rising from a glowing crater, molten rivers and night sky, respectful and original, not based on any animated film, no text. --ar 3:4",
 "sym": "溶岩、火山の炎"

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "ひょろりと背が高く、長い舌で天井をなめる妖怪で、鳥山石燕が描きました。古い家の天井のしみは、この妖怪のしわざだといわれます。しみのついた暗い天井が、なんとなく気味悪く見えることから生まれた妖怪と考えられています。",
 "secs": [["伝承について","妖怪や妖精の話は、地域や時代によって内容が大きく異なります。"]],
-"rel": [["日本の妖怪",{"$ref":"RYO"}],["ゆかりの妖怪",[["垢嘗","なめる妖怪","akaname"]]]],
+"rel": [["ゆかりの妖怪",[["垢嘗","なめる妖怪","akaname"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, 天井嘗, a Japanese yokai, 長い舌, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],["怠け"]],

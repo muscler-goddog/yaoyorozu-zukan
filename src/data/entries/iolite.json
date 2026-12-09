@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "見る方向によって、青紫色、うすい青、黄色っぽい灰色などに色が変わる「多色性」が強い石で、和名を「菫青石」といいます。ヴァイキングがこの石を通して太陽の位置を知り、航海に使ったという説があり、「羅針盤の石」とも呼ばれます。",
 "secs": [["ウォーターサファイア","青い色からウォーターサファイアと呼ばれることもありますが、サファイアとは別の鉱物です。"]],
-"rel": [["パワーストーン",{"$ref":"RST"}],["航海の守り",[["アクアマリン","航海のお守り","aquamarine"]]]],
+"rel": [["航海の守り",[["アクアマリン","航海のお守り","aquamarine"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, a violet-blue faceted iolite gem with a compass on an old nautical map, soft studio light, dark velvet background, no text. --ar 3:4",
 "sym": "すみれ色、羅針盤"

@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "アイルランドの海の神で、海の神マナナン・マク・リルの父とされます。伝説『リルの子どもたち』では、リルの四人の子どもたちが、嫉妬した継母の魔法で白鳥に変えられ、900年ものあいだ湖や海をさまよったと語られます。子どもたちは白鳥のまま美しい歌声を保っていたといわれます。",
 "secs": [["アイルランドの三大悲話","『リルの子どもたち』は、アイルランドの三大悲話の一つに数えられています。"],["白鳥を守る","この伝説から、アイルランドでは白鳥を大切にする気持ちが育まれたともいわれます。"]],
-"rel": [["ケルト神話の神々",{"$ref":"RCELT"}],["家族",[["マナナン・マク・リル","息子","manannan"]]],["ゆかりの神",[["オィングス","白鳥になった神","aengus"]]]],
+"rel": [["家族",[["マナナン・マク・リル","息子","manannan"]]],["ゆかりの神",[["オィングス","白鳥になった神","aengus"]]]],
 "src": "アイルランドの『来寇の書』などケルトの伝承。",
 "prompt": "Celtic Revival painting with knotwork borders, Lir, a sorrowful sea god watching four white swans gliding on a misty lake, singing under a pale moon, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "白鳥"

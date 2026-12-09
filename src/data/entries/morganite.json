@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "ベリルという鉱物のうち、マンガンをふくんでピンクや桃色になったものです。1910年にマダガスカルで良質なものが見つかり、宝石学者クンツが鉱物収集家J・P・モルガンにちなんで名づけました。",
 "secs": [],
-"rel": [["パワーストーン",{"$ref":"RST"}],["ゆかりの存在",[["エメラルド","同じベリルのなかま","emerald"],["アクアマリン","同じベリルのなかま","aquamarine"],["クンツァイト","名づけた学者が同じ","kunzite"]]]],
+"rel": [["ゆかりの存在",[["エメラルド","同じベリルのなかま","emerald"],["アクアマリン","同じベリルのなかま","aquamarine"],["クンツァイト","名づけた学者が同じ","kunzite"]]]],
 "src": "鉱物学・宝石学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a delicate peach-pink morganite gemstone faceted in a cushion shape on velvet, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","安らぎ"],[]],

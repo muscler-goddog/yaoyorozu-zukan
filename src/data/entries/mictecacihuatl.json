@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "アステカ神話で、死者が向かう地下の国ミクトランを夫ミクトランテクートリとともに治める女神です。死者の骨を見守る役目をもち、死者をしのぶお祭りを見守ったとされます。メキシコの「死者の日」の起源と結びつけて語られることもあります。",
 "secs": [],
-"rel": [["中南米・太平洋の神々",{"$ref":"RAME"}],["ゆかりの存在",[["ミクトランテクートリ","夫","mictlantecuhtli"],["ケツァルコアトル","骨を取りにきた神","quetzalcoatl"]]]],
+"rel": [["ゆかりの存在",[["ミクトランテクートリ","夫","mictlantecuhtli"],["ケツァルコアトル","骨を取りにきた神","quetzalcoatl"]]]],
 "src": "『フィレンツェ絵文書』（サアグン『ヌエバ・エスパーニャ諸事物概史』）ほか。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Mictecacihuatl, an Aztec queen of the underworld with a dignified skeletal face, feathered headdress and marigold flowers, jade jewelry, calm solemn presence, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","守護"],["恐れ","悲しみ"]],

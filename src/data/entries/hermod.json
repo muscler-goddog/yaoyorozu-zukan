@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "バルドルが死んだとき、母フリッグの願いを受けて、オーディンの八本足の馬スレイプニルを借りて冥界へ向かいました。冥界の女王ヘルは「世界中のものがバルドルのために泣くなら返そう」と答えましたが、一人の女巨人（ロキの化身とされる）だけが泣かなかったため、バルドルは戻れなかったと語られます。",
 "secs": [],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["バルドル","取り戻しに行った兄弟","baldr"],["ヘル","冥界の女王","hel"],["スレイプニル","乗った馬","sleipnir"],["フリッグ","母","frigg"]]]],
+"rel": [["ゆかりの存在",[["バルドル","取り戻しに行った兄弟","baldr"],["ヘル","冥界の女王","hel"],["スレイプニル","乗った馬","sleipnir"],["フリッグ","母","frigg"]]]],
 "src": "スノッリ『散文のエッダ』「ギュルヴィたぶらかし」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Epic Nordic mythological scene, Hermod, a brave Norse messenger god riding the eight-legged horse Sleipnir across a dark bridge toward the underworld, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","愛・ご縁"],["悲しみ"]],

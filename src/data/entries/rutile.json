@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "水晶の中に、ルチル（金紅石）という鉱物の細い針のような結晶が入りこんだ石です。金色の針が光るものが多く、パワーストーンの世界では金運を高める石として人気があります。",
 "secs": [["ヴィーナスの髪","ヨーロッパでは、ルチル入りの水晶を「ヴィーナスの髪の毛」と呼ぶこともあります。"]],
-"rel": [["パワーストーン",{"$ref":"RST"}],["石英のなかま",[["水晶","石英","crystal"]]],["金運",[["タイガーアイ","金運の石","tigereye"],["スーパーセブン","パワーストーン","superseven"]]]],
+"rel": [["石英のなかま",[["水晶","石英","crystal"]]],["金運",[["タイガーアイ","金運の石","tigereye"],["スーパーセブン","パワーストーン","superseven"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, a clear quartz with golden needle-like rutile threads sparkling inside, soft studio light, dark velvet background, no text. --ar 3:4",
 "sym": "金の針が入った水晶"

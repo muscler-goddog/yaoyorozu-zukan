@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "七聖仙（サプタリシ）の一人に数えられる聖仙で、創造神ダクシャの娘たちを妻としました。アディティからは神々が、ディティからはダイティヤが、カドゥルーからはナーガが生まれたとされ、多くの生き物の祖先とされます。",
 "secs": [],
-"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["ゆかりの存在",[["アディティ","妻","aditi"],["ディティ","妻","diti"],["ダイティヤ","子孫","daitya"],["ナーガ","子孫","naga"],["ヴァーマナ","アディティとのあいだの子","vamana"]]]],
+"rel": [["ゆかりの存在",[["アディティ","妻","aditi"],["ディティ","妻","diti"],["ダイティヤ","子孫","daitya"],["ナーガ","子孫","naga"],["ヴァーマナ","アディティとのあいだの子","vamana"]]]],
 "src": "プラーナ文献（『バーガヴァタ・プラーナ』『ヴィシュヌ・プラーナ』ほか）",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Kashyapa, an ancient wise Indian sage with a long white beard and matted hair, seated in meditation in a forest hermitage, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","豊かさ"],[]],

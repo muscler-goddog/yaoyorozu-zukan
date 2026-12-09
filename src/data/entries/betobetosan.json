@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "夜の道を歩いていると、うしろから誰かがついてくるような足音がするのに、振り返っても誰もいない、という妖怪です。害はなく、道の脇に寄って「べとべとさん、さきへおこし（お先にどうぞ）」と言うと、足音は消えるといわれます。",
 "secs": [["足音の正体","自分の足音が反響して聞こえたものではないか、ともいわれています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["音の妖怪",[["小豆洗い","音だけの妖怪","azukiarai"],["山彦","声の妖怪","yamabiko"]]]],
+"rel": [["音の妖怪",[["小豆洗い","音だけの妖怪","azukiarai"],["山彦","声の妖怪","yamabiko"]]]],
 "src": "各地の民間伝承、妖怪画。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, an invisible presence following a lone traveler on a moonlit country road, only faint footprints appearing behind, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
 "energy": [["守護"],["恐れ"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "イスラム教で、人間や天使とは別に、神が煙のない火から作ったとされる存在です。人間と同じように自分の意思をもち、善いジンも悪いジンもいるとされます。悪魔だけを指す言葉ではありません。",
 "secs": [["ランプの魔神","『千夜一夜物語』の「アラジンと魔法のランプ」などに登場するランプや指輪の精は、ジンの一種です。英語の「ジーニー」はここから来ています。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["願いのつながり",[["龍","宝珠で願いを叶える","ryu"]]],["ゆかりの存在",[["イブリース","悪魔","iblis"],["シャイターン","悪魔","shaitan"],["グール","アラビアの魔物","ghoul"],["イフリート","ジンの一種","ifrit"],["マリード","ジンの一種","marid"]]]],
+"rel": [["願いのつながり",[["龍","宝珠で願いを叶える","ryu"]]],["ゆかりの存在",[["イブリース","悪魔","iblis"],["シャイターン","悪魔","shaitan"],["グール","アラビアの魔物","ghoul"],["イフリート","ジンの一種","ifrit"],["マリード","ジンの一種","marid"]]]],
 "src": "クルアーン、『千夜一夜物語』。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, a towering spirit of smokeless blue fire rising from an ornate brass oil lamp in a starlit desert palace, original design, mysterious rather than gory, no seals or sigils, no text. --ar 3:4",
 "energy": [["幸運","変化・再生"],["欲"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ウラノスとガイアの娘で、ティターン神族の一柱です。世界をとりまく大河オケアノスの妻となり、3,000の河の神々と3,000のオケアニス（水のニンフ）を生んだとヘシオドスは語ります。ホメロスの『イリアス』では、幼いヘラを預かって育てたとされます。",
 "secs": [],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["オケアノス","夫","oceanus"],["ガイア","母","gaia"],["ヘラ","育てた女神","hera"],["メティス","娘","metis"],["エウリュノメ","娘","eurynome"],["ドリス","娘","doris"],["クリュメネ","子","clymene"]]]],
+"rel": [["ゆかりの存在",[["オケアノス","夫","oceanus"],["ガイア","母","gaia"],["ヘラ","育てた女神","hera"],["メティス","娘","metis"],["エウリュノメ","娘","eurynome"],["ドリス","娘","doris"],["クリュメネ","子","clymene"]]]],
 "src": "ヘシオドス『神統記』、アポロドーロス『ビブリオテーケー』ほか。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Tethys, a motherly Titaness of fresh water with flowing blue-green robes, streams and springs pouring from a vessel she holds, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","癒やし"],[]],

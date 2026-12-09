@@ -17,7 +17,7 @@
 "gnote": {"$ref":"NNOTE"},
 "lead": "2は、ふたつがそろってひと組になる「ペア」の数字です。陰と陽、阿と吽、夫婦のように、ちがうものがそろうことで調和が生まれることを表します。神社でのお参りの基本も「二礼二拍手一礼」です。",
 "secs": [["陰と陽","中国の陰陽思想では、世界は陰と陽の2つの力のバランスでできていると考えます。奇数は陽、偶数は陰の数とされました。"],["割り切れる数","結婚のお祝いでは、2で割り切れる偶数は「別れ」を連想させるとして避けられることがあります。ただし2は「ペア」を表すとして、よいとされることもあります。"]],
-"rel": [["数字",{"$ref":"RNUM"}],["ペアのつながり",[["狛犬","阿吽の一対","komainu"],["風神","風神雷神","fujin"],["日光菩薩","日光・月光の一対","nikko"]]]],
+"rel": [["ペアのつながり",[["狛犬","阿吽の一対","komainu"],["風神","風神雷神","fujin"],["日光菩薩","日光・月光の一対","nikko"]]]],
 "src": "日本の言語文化・宗教・民俗の資料。",
 "prompt": "Symbolic decorative illustration, the numeral 2 in blue and white with a yin-yang circle and a pair of guardian lion-dogs facing each other, no text except the numeral, no anime style. --ar 3:4",
 "sym": "対（ペア）、陰と陽"

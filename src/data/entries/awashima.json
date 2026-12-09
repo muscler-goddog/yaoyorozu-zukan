@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "和歌山市加太の淡嶋神社を総本社とする神で、全国の淡島神社でまつられています。少彦名命を中心に、病気の平癒や安産、子授けなど、とくに女性の願いをかなえる神として信仰されてきました。江戸時代には「淡島願人」と呼ばれる人々が各地をめぐって信仰を広めました。",
 "secs": [["雛流し","毎年3月3日、たくさんのひな人形を小舟にのせて海へ流す「雛流し」が行われます。"],["人形供養","境内には大切にされてきた人形が数えきれないほど奉納されていて、感謝をこめて供養されています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["少名毘古那神","祭神","sukunabikona"],["大国主命","祭神","okuninushi"],["住吉の神","夫とする伝承","sumiyoshi"]]]],
+"rel": [["ゆかりの神",[["少名毘古那神","祭神","sukunabikona"],["大国主命","祭神","okuninushi"],["住吉の神","夫とする伝承","sumiyoshi"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, a gentle goddess on a small wooden boat carrying hina dolls across a calm spring sea, peach blossoms, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["癒やし","愛・ご縁"],["悲しみ","執着"]],

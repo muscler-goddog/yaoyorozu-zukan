@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "オーディン、ヴェーとともに原初の巨人ユミルを倒し、その体から天地をつくりました。浜辺で見つけた二本の木から最初の人間アスクとエンブラをつくり、ヴィリは知恵と感情（心のはたらき）を与えたとされます。",
 "secs": [],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["オーディン","兄弟","odin"],["ヴェー","兄弟","ve"],["ユミル","倒した巨人","ymir"]]]],
+"rel": [["ゆかりの存在",[["オーディン","兄弟","odin"],["ヴェー","兄弟","ve"],["ユミル","倒した巨人","ymir"]]]],
 "src": "スノッリ『散文のエッダ』「ギュルヴィたぶらかし」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Epic Nordic mythological scene, Vili, a Norse creator god brother of Odin shaping the first humans from driftwood on a misty shore, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","知恵"],[]],

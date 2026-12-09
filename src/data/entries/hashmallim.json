@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ANG"},
 "lead": "エゼキエル書1章で、神の玉座のまわりに見えた「ハシュマル（琥珀金のように輝くもの）」という言葉から生まれた天使の位です。中世のユダヤ教の学者マイモニデスは『ミシュネー・トーラー』で天使を十の位に分け、ハシュマリムをその4番目に置きました。",
 "secs": [],
-"rel": [["天使たち",{"$ref":"RANG"}],["ゆかりの存在",[["エリム","同じ十の位の天使","erelim"],["イシム","同じ十の位の天使","ishim"],["ソロネ","エゼキエル書の車輪の天使","thrones"]]]],
+"rel": [["ゆかりの存在",[["エリム","同じ十の位の天使","erelim"],["イシム","同じ十の位の天使","ishim"],["ソロネ","エゼキエル書の車輪の天使","thrones"]]]],
 "src": "エゼキエル書1章、マイモニデス『ミシュネー・トーラー』（律法の基礎2章）。",
 "prompt": "Renaissance oil painting with luminous light, reverent and serene, Hashmallim, radiant angelic beings glowing like electrum amid fire and clouds around a heavenly throne, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感","守護"],[]],

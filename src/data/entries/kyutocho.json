@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "九つの頭をもつとされる中国の怪鳥で、「鬼車」「鬼鳥」とも呼ばれます。もとは十の頭があったが、一つを犬にかみ切られ、その傷からいつも血がしたたっていると伝わります。夜に鳴きながら飛び、その血が落ちた家には災いがあるとされたため、人々は犬をほえさせたり灯りを消したりして追い払いました。",
 "secs": [],
-"rel": [["中国妖怪",{"$ref":"RCYO"}],["ゆかりの存在",[["鵺","夜に鳴く日本の怪鳥","nue"]]]],
+"rel": [["ゆかりの存在",[["鵺","夜に鳴く日本の怪鳥","nue"]]]],
 "src": "唐の劉恂『嶺表録異』、宋の周密『斉東野語』など。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Jiutouniao, a dark nine-headed bird flying across a moonlit Chinese sky, one neck dripping blood, villagers' lanterns below, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["恐れ"]],

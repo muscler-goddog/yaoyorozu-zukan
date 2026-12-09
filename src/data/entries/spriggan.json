@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "イングランド南西部のコーンウォールに伝わる妖精です。古い石の遺跡や塚にすみ、そこに埋められた宝を守っていると言われます。ふだんは小柄で醜い姿ですが、怒ると巨人のように大きくなるとされ、昔の巨人の霊だという説もあります。",
 "secs": [],
-"rel": [["西洋の妖精",{"$ref":"RFAI"}],["ゆかりの存在",[["ノッカー","コーンウォールの妖精","knocker"],["トロール","岩や山の怪物","troll"]]]],
+"rel": [["ゆかりの存在",[["ノッカー","コーンウォールの妖精","knocker"],["トロール","岩や山の怪物","troll"]]]],
 "src": "コーンウォールの民間伝承（ロバート・ハント『イングランド西部の民話』1865年）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Spriggan, a gnarled small fairy growing to giant size beside an ancient Cornish stone circle guarding treasure at dusk, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["怒り"]],

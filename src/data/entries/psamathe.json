@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "海の老人ネーレウスの娘たち（ネレイデス）の一人で、名前はギリシャ語で「砂」を意味します。『神統記』では、英雄アイアコスとの間にポーコスを産んだとされます。",
 "secs": [["アザラシへの変身","アイアコスから逃れようとして、アザラシに姿を変えたという話も伝わります。"]],
-"rel": [["ギリシャの神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["アンピトリテ","姉妹のネレイス","amphitrite"],["テティス","姉妹のネレイス","thetis"]]]],
+"rel": [["ゆかりの存在",[["アンピトリテ","姉妹のネレイス","amphitrite"],["テティス","姉妹のネレイス","thetis"]]]],
 "src": "ヘシオドス『神統記』、アポロドーロス『ビブリオテーケー』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Psamathe, a sea nymph of the sandy shore, half-transforming into a seal at the edge of the waves, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生"],["執着"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "旧約聖書の外典『エノク書』で、天から地上に降りた「見張りの天使」たちの一人として登場します。人間に剣や盾などの武器の作り方や、装身具・化粧の技術を教えたため、地上に争いや堕落が広がったとされ、罰として荒野の穴に縛られたと書かれています。",
 "secs": [["スケープゴート","旧約聖書レビ記には、人々の罪を一頭の山羊に負わせて「アザゼルのために」荒野へ放つ儀式が書かれています。これが「スケープゴート（身代わり）」という言葉の由来です。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["ルシファー","堕天使の長","lucifer"],["サリエル","エノク書の天使","sariel"],["アザエル","天使","azael"],["グリゴリ","堕天使","grigori"]]]],
+"rel": [["ゆかりの存在",[["ルシファー","堕天使の長","lucifer"],["サリエル","エノク書の天使","sariel"],["アザエル","天使","azael"],["グリゴリ","堕天使","grigori"]]]],
 "src": "『エノク書』、旧約聖書レビ記。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, a brooding fallen angel with dark ragged wings in a desert wilderness, forging a blade, a goat in the distance, mysterious rather than gory, no seals or sigils, no text. --ar 3:4",
 "energy": [["知恵","勇気"],["おごり","欲"]],

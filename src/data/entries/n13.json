@@ -17,7 +17,7 @@
 "gnote": {"$ref":"NNOTE"},
 "lead": "13は西洋で不吉とされる数字で、ホテルやビルで13階や13号室をなくしたり、「13日の金曜日」を恐れたりする習慣があります。理由ははっきりしませんが、キリストの最後の晩餐に集まった13人目が裏切り者のユダだったという説がよく知られています。",
 "secs": [["完全な12のあと","1年は12か月、1日は昼と夜が12時間ずつ、十二使徒など、12は「完全」を表す数とされました。それを1つはみ出す13は、調和を乱す数と考えられたという説もあります。"]],
-"rel": [["数字",{"$ref":"RNUM"}],["悪の数字",[["666","獣の数字","n666"]]]],
+"rel": [["悪の数字",[["666","獣の数字","n666"]]]],
 "src": "西洋の民俗・宗教の資料。",
 "prompt": "Symbolic decorative illustration, the numeral 13 in dark silver on a gothic night background with a black cat and a calendar page for Friday the 13th, mysterious not scary, no text except the numeral, no anime style. --ar 3:4",
 "energy": [["変化・再生"],["恐れ"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "春の訪れを告げるおだやかな西風の神です。花の女神クロリス（ローマのフローラ）を妻にしたとされ、ボッティチェリの『ヴィーナスの誕生』では、海から生まれたヴィーナスを岸へ吹き寄せる姿で描かれています。",
 "secs": [],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["エオス","母","eos"],["アイオロス","風を治める者","aeolus"]]]],
+"rel": [["ゆかりの存在",[["エオス","母","eos"],["アイオロス","風を治める者","aeolus"]]]],
 "src": "ヘシオドス『神統記』、ホメロス『イリアス』『オデュッセイア』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, a gentle youthful winged god of the west wind scattering spring flowers, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生"],[]],

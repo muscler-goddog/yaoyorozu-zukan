@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "近江の三上山を七巻き半もするほど巨大なムカデで、琵琶湖の龍神を苦しめていました。龍神の頼みを受けた俵藤太（藤原秀郷）が、つばをつけた矢で眉間を射抜いて退治したと伝わります。お礼に龍宮から、尽きることのない米俵などを贈られたといわれます。",
 "secs": [["伝承について","妖怪の話は、地域や時代によって内容が大きく異なります。鳥山石燕の妖怪画には、石燕の創作とされるものも含まれます。"]],
-"rel": [["日本の妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["龍神","退治を頼んだ神","ryujin"],["平将門","秀郷が討った武将","masakado"]]]],
+"rel": [["ゆかりの存在",[["龍神","退治を頼んだ神","ryujin"],["平将門","秀郷が討った武将","masakado"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, 大百足, Japanese yokai, eerie but not gory, 巨大なムカデ, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["恐れ"]],

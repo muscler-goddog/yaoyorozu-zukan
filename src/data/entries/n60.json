@@ -17,7 +17,7 @@
 "gnote": {"$ref":"NNOTE"},
 "lead": "十干（甲・乙…）と十二支（子・丑…）を組み合わせた干支は60通りあり、年や日を数えるのに使われてきました。そのため60年たつと生まれた年の干支に戻り、これを「還暦」と呼んで長寿を祝います。時間の60分・60秒や円の360度は、古代メソポタミアの六十進法にさかのぼるといわれます。",
 "secs": [["庚申待ち","60日に一度の庚申の夜、体の中の三尸の虫が天に昇って悪事を告げるのを防ぐため、眠らずに過ごす「庚申待ち」が行われました。その本尊として青面金剛がまつられています。"]],
-"rel": [["数字",{"$ref":"RNUM"}],["ゆかりの存在",[["青面金剛","庚申信仰の本尊","shomenkongo"],["12","十二支","n12"]]]],
+"rel": [["ゆかりの存在",[["青面金剛","庚申信仰の本尊","shomenkongo"],["12","十二支","n12"]]]],
 "src": "暦・数学史の資料、各地の民俗。",
 "prompt": "Symbolic decorative illustration, the number 60 at the center of a golden circular calendar wheel showing the sixty combinations of the zodiac signs and heavenly stems, a red chanchanko vest for kanreki, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","幸運"],[]],

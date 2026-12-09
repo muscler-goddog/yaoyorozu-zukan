@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "尾張の農民の子として生まれ、織田信長に仕えて頭角をあらわし、天下統一をなしとげた武将です。亡くなったあと「豊国大明神」としてまつられましたが、豊臣家が滅びると神社は荒れ、明治になって豊国神社が再建されました。出世開運の神として信仰されています。",
 "secs": [["ひょうたん","秀吉の馬印とされる千成ひょうたんは、豊国神社の絵馬などにも使われています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["織田信長","主君","nobunaga"],["徳川家康","天下を受けついだ","ieyasu"],["加藤清正","家臣","kiyomasa"],["細川藤孝・忠興","人神","hosokawa"]]]],
+"rel": [["ゆかりの存在",[["織田信長","主君","nobunaga"],["徳川家康","天下を受けついだ","ieyasu"],["加藤清正","家臣","kiyomasa"],["細川藤孝・忠興","人神","hosokawa"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Toyotomi Hideyoshi deified as a radiant lord with a golden gourd standard, festive and auspicious, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["幸運","勇気"],["欲"]],

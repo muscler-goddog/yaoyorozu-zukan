@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "『エノク書』で、地上に降りた見張りの天使の一人です。人間に雲の知識（雲で天気や前兆を読むこと）を教えたとされます。",
 "secs": [["見張りの天使","エノク書では、見張りの天使たちがそれぞれ星、月、太陽、大地のしるしなど、空と大地にまつわる知識を人間に教えたとされます。"]],
-"rel": [["堕天使",{"$ref":"RDEM"}],["ゆかりの存在",[["シェムハザ","見張りの天使の長","shemhazai"],["アザゼル","堕天使","azazel"],["コカビエル","星を教えた堕天使","kokabiel"]]]],
+"rel": [["ゆかりの存在",[["シェムハザ","見張りの天使の長","shemhazai"],["アザゼル","堕天使","azazel"],["コカビエル","星を教えた堕天使","kokabiel"]]]],
 "src": "『エノク書（第一エノク書）』。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Ezeqeel, a fallen angel reading the shapes of storm clouds above a hill, gray wings, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["迷い"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "アイルランドのマンスター地方で信仰された女神で、夏と太陽、豊かさや愛と結びつけられています。リムリック県のノック・エイン（エインの丘）では、夏至の夜に松明をかかげる祭りが行われていたと伝わります。",
 "secs": [],
-"rel": [["ケルトの神々",{"$ref":"RCELT"}],["ゆかりの存在",[["ダヌ","ケルトの母神","danu"],["ブリギッド","ケルトの女神","brigid"]]]],
+"rel": [["ゆかりの存在",[["ダヌ","ケルトの母神","danu"],["ブリギッド","ケルトの女神","brigid"]]]],
 "src": "アイルランドの伝承、地名伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Aine, an Irish summer goddess crowned with meadowsweet on a green hill at sunset on midsummer eve, torches below, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","愛・ご縁"],["悲しみ"]],

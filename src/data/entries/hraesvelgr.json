@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "『詩のエッダ』「ヴァフスルーズニルの歌」で、風はどこから来るのかという問いへの答えとして語られる巨人です。天の果てに鷲の姿で座り、その翼の羽ばたきから、人々の上を吹きわたるすべての風が生まれるとされます。",
 "secs": [],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["ユグドラシル","世界樹","yggdrasil"],["オーディン","問答をした神","odin"],["ラタトスク","ユグドラシルのリス","ratatoskr"]]]],
+"rel": [["ゆかりの存在",[["ユグドラシル","世界樹","yggdrasil"],["オーディン","問答をした神","odin"],["ラタトスク","ユグドラシルのリス","ratatoskr"]]]],
 "src": "『詩のエッダ』「ヴァフスルーズニルの歌」、スノッリ『散文のエッダ』「ギュルヴィたぶらかし」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Epic Nordic mythological scene, Hraesvelgr, a giant in the form of an immense eagle at the northern edge of the sky, wingbeats sending winds over the world, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生"],[]],

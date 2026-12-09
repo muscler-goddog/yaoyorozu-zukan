@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "夜の女神ニュクスの息子で、眠りの神ヒュプノスの双子の兄弟です。人におだやかな死をもたらす神とされ、翼をもつ青年の姿で描かれます。こわい存在というより、命の終わりを静かに迎えさせる神と考えられていました。",
 "secs": [["シシュポス","ずる賢い王シシュポスはタナトスを鎖でしばってしまい、そのあいだ世界でだれも死ななくなった、という話があります。"],["ヘラクレス","ヘラクレスは、王妃アルケスティスを連れて行こうとするタナトスと格闘して、彼女を取り戻したといわれます。"]],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["家族",[["ヒュプノス","双子","hypnos"],["ニュクス","母","nyx"]]]],
+"rel": [["家族",[["ヒュプノス","双子","hypnos"],["ニュクス","母","nyx"]]]],
 "src": "ヘシオドス『神統記』、ホメロス、ギリシャ神話の伝承。",
 "prompt": "Classical Greek red-figure and Neoclassical painting style, Thanatos, a gentle winged youth holding an inverted torch beside his twin brother of sleep, twilight, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

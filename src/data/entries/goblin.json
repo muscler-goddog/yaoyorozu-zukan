@@ -17,7 +17,7 @@
 "gnote": "ヨーロッパの妖精の姿や性格は、地域や時代、物語によって大きく異なります。",
 "lead": "ヨーロッパの民間伝承に登場する小さな鬼のような存在で、いたずらをしたり、人をだましたりするとされます。地域によっては、家にすみついて手伝いをしてくれる「ホブゴブリン」のような、親しみやすい仲間もいます。",
 "secs": [["ゲームの定番","現代のファンタジー作品やゲームでは、緑色の肌の小柄な敵として定番の存在になっています。"]],
-"rel": [["西洋の妖精",{"$ref":"RFAI"}],["小鬼のなかま",[["鬼","日本の鬼","oni"],["ドワーフ","地下の小人","dwarf"]]],["ゆかりの存在",[["レッドキャップ","妖怪","redcap"],["グレムリン","妖怪","gremlin"]]]],
+"rel": [["小鬼のなかま",[["鬼","日本の鬼","oni"],["ドワーフ","地下の小人","dwarf"]]],["ゆかりの存在",[["レッドキャップ","妖怪","redcap"],["グレムリン","妖怪","gremlin"]]]],
 "src": "ヨーロッパ各地の民間伝承、北欧神話。",
 "prompt": "Victorian fairy painting style in the manner of 19th-century storybook illustration, a mischievous small green-skinned goblin peeking from a mossy cave with a lantern and stolen trinkets, storybook style, original design, original design not based on any film or game, no text. --ar 3:4",
 "energy": [["遊び心"],["欲","うそ"]],

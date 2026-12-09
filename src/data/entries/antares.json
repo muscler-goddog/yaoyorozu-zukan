@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "さそり座の心臓の位置で赤く輝く一等星です。その赤さが火星と競うほどであることから、ギリシャ語で「火星（アレス）に対抗するもの」という意味の名前がつけられました。中国では「大火」と呼ばれ、季節の目安とされました。",
 "secs": [["オリオンとさそり","ギリシャ神話では、乱暴なオリオンはさそりに刺されて命を落としたため、オリオン座はさそり座が東から昇ると西へ沈んで逃げるといわれます。"]],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["オリオン","さそりに刺された狩人","orion"],["蠍座","さそり座","scorpio"]]]],
+"rel": [["ゆかりの存在",[["オリオン","さそりに刺された狩人","orion"],["蠍座","さそり座","scorpio"]]]],
 "src": "天文学の資料、各地の神話と伝承。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines, the red star Antares burning at the heart of the scorpion constellation over a summer horizon, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["怒り"]],

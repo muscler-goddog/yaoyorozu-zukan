@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "ユカタン半島などマヤの人々に伝わる、ひざほどの背たけの小さな精霊です。畑や森を見回って守ると言われ、農家は畑に小さな家を建て、食べ物や飲み物を供えてまつりました。敬わずにいるといたずらをしたり、作物に悪さをしたりすると伝わります。",
 "secs": [],
-"rel": [["世界の妖怪",{"$ref":"RSEKAI"}],["ゆかりの存在",[["コロポックル","小さな人の伝承","korpokkur"],["ブラウニー","家を手伝う小さな妖精","brownie"]]]],
+"rel": [["ゆかりの存在",[["コロポックル","小さな人の伝承","korpokkur"],["ブラウニー","家を手伝う小さな妖精","brownie"]]]],
 "src": "マヤの民間伝承（メキシコ・ユカタン半島）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Aluxes, tiny Maya spirits in traditional dress guarding a cornfield with a small offering house, jungle and Maya stone carvings, warm dusk, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","豊かさ"],["怠け"]],

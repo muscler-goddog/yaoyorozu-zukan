@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "山の中で、斧で木を切る音や大木がめりめりと倒れる大きな音が聞こえるのに、翌日行ってみると、倒れた木はどこにもないという怪異です。天狗のしわざだと考えられ、各地の山で語られてきました。",
 "secs": [["山の怪音","天狗倒しのほか、どこからか石が飛んでくる天狗礫、大きな笑い声が響く天狗笑いなど、山の怪異は天狗と結びつけられました。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["天狗","山の妖怪","tengu"]]]],
+"rel": [["ゆかりの存在",[["天狗","山の妖怪","tengu"]]]],
 "src": "各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a deep mountain forest at night echoing with the sound of a falling giant cedar, a startled woodcutter, tengu shadows among the trees, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["恐れ","迷い"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HGNOTE"},
 "lead": "数珠は、念仏や真言を唱えた回数を数えるための、珠をつないだ輪です。念珠とも呼ばれます。正式な数珠の珠は108個で、人の煩悩の数を表すとされます。",
 "secs": [["宗派によるちがい","浄土宗、真言宗、日蓮宗など、宗派によって珠の数や房の形、持ち方がちがいます。宗派を問わず使える略式の数珠も広く使われています。"],["祈りの珠は世界に","ヒンドゥー教のジャパ・マーラー、イスラム教の祈りの珠、キリスト教のロザリオなど、祈りを数える珠の輪は世界中にあります。"]],
-"rel": [["神具・法具",{"$ref":"RHOGU"}],["数珠のつながり",[["108","煩悩の数","n108"]]]],
+"rel": [["数珠のつながり",[["108","煩悩の数","n108"]]]],
 "src": "仏具に関する資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, a long Buddhist prayer bead rosary of dark sandalwood beads with a silk tassel draped over joined hands in prayer, soft candlelight, gold leaf accents, soft light, transparent background, no text. --ar 3:4",
 "energy": [["安らぎ","守護"],["執着"]],

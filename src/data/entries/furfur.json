@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "ソロモン72柱の34番目で、伯爵の位をもつとされる悪魔です。燃える尾をもつ鹿の姿で現れ、雷や稲妻、嵐を起こすことができるといわれます。夫婦の間に愛を生むとも書かれていますが、魔法の三角形の中に入れない限りうそをつくともいわれます。",
 "secs": [["翼のある鹿","19世紀の本の挿絵で、翼をもつ鹿の姿で描かれたことから、その姿でも知られています。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["雷のなかま",[["雷獣","日本の雷の獣","raiju"],["トール","北欧の雷神","thor"]]]],
+"rel": [["雷のなかま",[["雷獣","日本の雷の獣","raiju"],["トール","北欧の雷神","thor"]]]],
 "src": "17世紀の魔術書『ゴエティア（レメゲトン）』、ヨーハン・ヴァイヤー『悪魔の偽王国』（1577年）。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, a winged stag with a flaming tail standing on a cliff as lightning strikes behind it, stormy sky, mysterious rather than gory, no seals or sigils, no text. --ar 3:4",
 "energy": [["愛・ご縁"],["うそ"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "二本の後ろ足と大きな翼、とがった尾をもつ竜で、四本の脚をもつドラゴンとは区別されます。中世以降のヨーロッパで、家の紋章や町のシンボルとしてよく使われました。",
 "secs": [["尾の毒","尾の先に毒針をもつと描かれることもあります。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["竜のなかま",[["ドラゴン","四本足の竜","dragon"],["龍","東洋の龍","ryu"]]]],
+"rel": [["竜のなかま",[["ドラゴン","四本足の竜","dragon"],["龍","東洋の龍","ryu"]]]],
 "src": "中世ヨーロッパの紋章学。",
 "prompt": "Medieval bestiary illumination style with gold leaf, a green two-legged winged wyvern perched on a castle tower as a living heraldic emblem, banner flags and medieval sky, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

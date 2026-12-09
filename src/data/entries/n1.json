@@ -17,7 +17,7 @@
 "gnote": {"$ref":"NNOTE"},
 "lead": "1はすべての数のもとになる、始まりの数字です。「一番」「一流」「一期一会」など、特別なもの、ただ一つのものを表すことばにたくさん使われています。",
 "secs": [["一富士二鷹三茄子","初夢に見ると縁起が良いものを「一富士二鷹三茄子」といいます。富士山は日本一の山、鷹は高く飛ぶ強い鳥、茄子は「成す（物事を成しとげる）」に通じるとされます。"],["一陽来復","冬至を境に日が長くなっていくことを「一陽来復」といい、悪いことが続いたあとに良いことがめぐってくる、という意味でも使われます。"]],
-"rel": [["数字",{"$ref":"RNUM"}],["初夢のつながり",[["3","三茄子","n3"]]]],
+"rel": [["初夢のつながり",[["3","三茄子","n3"]]]],
 "src": "日本の言語文化・宗教・民俗の資料。",
 "prompt": "Symbolic decorative illustration, a single bold numeral 1 in vermilion and gold rising like a sunrise over Mount Fuji, no text except the numeral, no anime style. --ar 3:4",
 "sym": "一本線、はじまりの点"

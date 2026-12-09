@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "『大奥義書』に登場する悪魔で、地獄の軍勢を率いる総司令官とされます。ルキフゲ・ロフォカレ、アガリアレプトなどとともに、ルシファーたちに仕える六人の上級悪魔の一人として書かれています。",
 "secs": [["大奥義書の悪魔たち","大奥義書に出てくる悪魔の多くは、それ以前の『ゴエティア』には登場しない、独自の名前をもっています。"],["六人の上級悪魔","大奥義書では、ルキフゲ・ロフォカレ、サタナキア、アガリアレプト、フルーレティ、サルガタナス、ネビロスの六人が、地獄の上級の悪魔とされています。"]],
-"rel": [["グリモワールの悪魔",{"$ref":"RGRIM"}],["ゆかりの存在",[["ルシファー","地獄の皇帝","lucifer"],["ベルゼブブ","地獄の君主","beelzebub"],["アスタロト","地獄の大公","astaroth"]]]],
+"rel": [["ゆかりの存在",[["ルシファー","地獄の皇帝","lucifer"],["ベルゼブブ","地獄の君主","beelzebub"],["アスタロト","地獄の大公","astaroth"]]]],
 "src": "『大奥義書（グラン・グリモワール）』（18〜19世紀）、『真正奥義書（グリモリウム・ウェルム）』など。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Satanachia, a commanding armored demon general before shadowy legions under a crimson sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [[],["おごり"]],

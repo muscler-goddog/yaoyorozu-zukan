@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "火の神カグツチを産んで苦しむイザナミから生まれた水の女神です。井戸や川、水源の神として、また雨乞いや農業の神として信仰されてきました。火の神のあとに生まれたことから、火をしずめる力をもつとも考えられています。",
 "secs": [["水神さま","各地の井戸や湧き水のそばにまつられる「水神さま」は、ミズハノメであることが多いです。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["イザナギ・イザナミの子",[["伊邪那岐命","父","izanagi"],["伊邪那美命","母","izanami"]]],["自然の神",[["火之迦具土神","同じときに生まれた火の神","kagutsuchi"],["龍神","水の神","ryujin"],["埴安神","同じときに生まれた土の神","haniyasu"]]]],
+"rel": [["イザナギ・イザナミの子",[["伊邪那岐命","父","izanagi"],["伊邪那美命","母","izanami"]]],["自然の神",[["火之迦具土神","同じときに生まれた火の神","kagutsuchi"],["龍神","水の神","ryujin"],["埴安神","同じときに生まれた土の神","haniyasu"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Mizuhanome, a graceful water goddess rising from a clear spring by an old stone well, flowing water robes, cool blue light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "井戸、湧き水"

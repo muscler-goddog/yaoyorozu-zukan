@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "古代エジプトでは、王の力を表す人の頭とライオンの体をもつ守護の像として作られ、ギザの大スフィンクスがよく知られています。ギリシャ神話では、女性の顔と翼をもつ怪物として登場し、テーバイの近くで旅人に謎をかけ、答えられない者を食べたと語られます。",
 "secs": [["オイディプスの答え","「朝は四本足、昼は二本足、夕方は三本足で歩くものは何か」という謎に、オイディプスが「人間」と答えると、スフィンクスは身を投げて滅んだといわれます。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["アヌビス","エジプトの神","anubis"],["ラー","エジプトの太陽神","ra"],["エキドナ","親とされる","echidna"],["ラマッス","メソポタミアの守護霊獣","lamassu"],["マンティコア","伝説の怪物","manticore"]]]],
+"rel": [["ゆかりの存在",[["アヌビス","エジプトの神","anubis"],["ラー","エジプトの太陽神","ra"],["エキドナ","親とされる","echidna"],["ラマッス","メソポタミアの守護霊獣","lamassu"],["マンティコア","伝説の怪物","manticore"]]]],
 "src": "古代エジプトの遺跡、ギリシャ神話。",
 "prompt": "Medieval bestiary illumination style with gold leaf, the Great Sphinx of Giza under a starry desert night with a riddle-like aura, golden light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","守護"],["迷い"]],

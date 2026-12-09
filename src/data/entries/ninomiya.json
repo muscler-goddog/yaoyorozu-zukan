@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "江戸時代後期、荒れた農村を数多く立て直した農政家で、子どものころの名前「二宮金次郎」としても知られます。薪を背負いながら本を読む像は全国の学校に置かれました。亡くなったあと、小田原の報徳二宮神社などにまつられています。",
 "secs": [["積小為大","小さなことを積み重ねて大きなことをなす「積小為大」は、尊徳の代表的な教えです。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}]],
+"rel": [],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Ninomiya Sontoku as a diligent youth carrying firewood on his back while reading a book, rural morning, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","豊かさ"],["怠け"]],

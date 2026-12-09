@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "中国の伝説の一角獣で、人どうしが争うとき、正しくない者を見分けて角で突くといわれます。このことから裁判や法の正しさの象徴とされ、昔の中国では裁判を行う役人の冠にこの獣が表されました。",
 "secs": [["「法」の字","「法」という字の古い形「灋」には、この獬豸を表す「廌」が含まれており、正しく裁くという意味が込められているといわれます。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["麒麟","一角の霊獣","kirin"],["白澤","知恵の霊獣","hakutaku"]]]],
+"rel": [["ゆかりの存在",[["麒麟","一角の霊獣","kirin"],["白澤","知恵の霊獣","hakutaku"]]]],
 "src": "中国の古典、法の歴史。",
 "prompt": "Medieval bestiary illumination style with gold leaf, a solemn single-horned goat-like Chinese beast of justice standing before a court hall, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","守護"],["うそ"]],

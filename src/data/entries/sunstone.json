@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "石の中の小さな結晶が光を反射して、オレンジ色や赤にきらきらかがやく石です。月の光のような青白い光をもつムーンストーンと対になる「太陽の石」とされます。ヴァイキングが航海に使った「太陽の石」は、別の鉱物（方解石など）だったと考えられています。",
 "secs": [],
-"rel": [["パワーストーン",{"$ref":"RST"}],["ゆかりの存在",[["ムーンストーン","対になる月の石","moonstone"],["ラブラドライト","光る長石のなかま","labradorite"]]]],
+"rel": [["ゆかりの存在",[["ムーンストーン","対になる月の石","moonstone"],["ラブラドライト","光る長石のなかま","labradorite"]]]],
 "src": "鉱物学・宝石学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a glowing orange sunstone with glittering inner sparkles like sunlight, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","幸運"],[]],

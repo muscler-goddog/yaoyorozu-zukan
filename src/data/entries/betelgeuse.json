@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "オリオン座の肩に赤く輝く星で、プロキオン、シリウスとともに冬の大三角をつくります。太陽の何百倍もの大きさをもつ赤色超巨星で、年老いた星と考えられ、いつか超新星爆発を起こすと予想されています。2019年から2020年にかけて大きく暗くなり、注目を集めました。",
 "secs": [["平家星と源氏星","日本では、赤いベテルギウスを平家の赤旗にたとえて「平家星」、白いリゲルを源氏の白旗にたとえて「源氏星」と呼ぶ地域がありました。"]],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["リゲル","オリオン座の星","rigel"],["オリオン","オリオン座","orion"],["プロキオン","冬の大三角","procyon"]]]],
+"rel": [["ゆかりの存在",[["リゲル","オリオン座の星","rigel"],["オリオン","オリオン座","orion"],["プロキオン","冬の大三角","procyon"]]]],
 "src": "天文学の資料、各地の神話と伝承。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines, the giant red star Betelgeuse glowing on the shoulder of the Orion constellation, winter night, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","変化・再生"],[]],

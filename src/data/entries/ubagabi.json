@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "河内国に伝わる怪火です。枚岡神社の灯明の油を盗んでいた老婆が、亡くなったあと火の玉になって現れるようになったといわれます。火の中には老婆の顔が見え、雨の夜に飛び回るとされました。",
 "secs": [["油を盗む話","姥ヶ火や叢原火、油赤子など、油を盗んだ人が怪火になる話は各地にあり、神仏へのそなえ物を大切にする教えとして語られました。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["叢原火","油を盗んだ僧の火","sogenbi"],["鬼火","夜の怪火","onibi"]]]],
+"rel": [["ゆかりの存在",[["叢原火","油を盗んだ僧の火","sogenbi"],["鬼火","夜の怪火","onibi"]]]],
 "src": "『諸国里人談』、鳥山石燕の妖怪画。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a flying fireball with the face of an old woman over a rainy rural road near a Shinto shrine at night, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化"],["欲"]],

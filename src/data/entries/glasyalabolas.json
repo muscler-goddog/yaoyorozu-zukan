@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "ソロモン72柱の25番目で、総裁と伯爵の位をもつとされる悪魔です。グリフォンの翼をもつ犬の姿で現れ、あらゆる学問や技芸を一瞬で教え、過去と未来を語り、人を見えなくする術をもつといわれます。一方で、争いを引き起こすおそろしい面も書かれています。",
 "secs": [["翼のある犬","ケルベロスやグリフォンなど、合体した姿の幻獣と比べてみるのもおもしろい存在です。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["合体のなかま",[["グリフォン","翼のもと","griffin"],["ケルベロス","冥界の犬","cerberus"]]]],
+"rel": [["合体のなかま",[["グリフォン","翼のもと","griffin"],["ケルベロス","冥界の犬","cerberus"]]]],
 "src": "17世紀の魔術書『ゴエティア（レメゲトン）』、ヨーハン・ヴァイヤー『悪魔の偽王国』（1577年）。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, a large dark hound with griffin wings standing on a ruined altar in a stormy night, mysterious rather than gory, no seals or sigils, no text. --ar 3:4",
 "energy": [["勇気","知恵"],["怒り"]],

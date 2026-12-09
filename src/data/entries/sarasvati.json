@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "もとはインドの聖なる川の女神で、のちに学問、芸術、音楽、言葉をつかさどる女神としてあがめられるようになりました。白い衣をまとい、弦楽器ヴィーナを奏でる美しい姿で表されます。仏教に入って弁才天となり、日本では財運の神「弁財天」としても親しまれています。",
 "secs": [["サラスヴァティー・プージャー","春のお祭りの日には、学生たちが本やペンを女神の前に供えて、学業の成就を祈ります。"]],
-"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["日本での姿",[["弁財天","仏教に入った姿","benzaiten"]]],["ゆかりの神",[["ブラフマー","夫","brahma"],["ラクシュミー","ならぶ女神","lakshmi"],["パールヴァティー","ならぶ女神","parvati"]]]],
+"rel": [["日本での姿",[["弁財天","仏教に入った姿","benzaiten"]]],["ゆかりの神",[["ブラフマー","夫","brahma"],["ラクシュミー","ならぶ女神","lakshmi"],["パールヴァティー","ならぶ女神","parvati"]]]],
 "src": "ヴェーダ、『マハーバーラタ』『ラーマーヤナ』、プラーナ文献。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Sarasvati, a serene goddess in pure white sari playing a veena seated on a white lotus by a river, a swan beside her, books and peacock, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

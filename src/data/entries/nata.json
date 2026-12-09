@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "中国の神話や小説に登場する少年の神です。『封神演義』では、竜王の息子を倒したことで騒ぎを起こし、責任をとって自ら命を絶ちますが、師匠の太乙真人によって蓮の花と葉で体を作り直してよみがえり、戦いで大活躍しました。足に火を吹く車輪「風火輪」をつけて空を飛びます。",
 "secs": [["台湾の人気者","台湾などでは「三太子」と呼ばれ、お祭りでは大きな人形が踊るなど、子どもの守り神として親しまれています。"]],
-"rel": [["中国の神々",{"$ref":"RCHN"}],["ゆかりの存在",[["四海竜王","竜王の息子と戦った","shikairyuo"],["孫悟空","天界で戦った","songoku"]]]],
+"rel": [["ゆかりの存在",[["四海竜王","竜王の息子と戦った","shikairyuo"],["孫悟空","天界で戦った","songoku"]]]],
 "src": "『封神演義』『西遊記』など中国の古典、民間信仰。",
 "prompt": "Traditional Chinese gongbi painting with fine lines and mineral colors, Nezha, a fierce young boy god riding flaming wind-fire wheels with a red silk sash and golden ring, lotus petals swirling, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

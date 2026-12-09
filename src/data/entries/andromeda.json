@@ -17,7 +17,7 @@
 "gnote": {"$ref":"COSNOTE"},
 "lead": "アンドロメダ銀河は、天の川銀河のお隣にある大きな渦巻銀河で、地球から約250万光年離れています。秋の夜空では、肉眼でもぼんやりとした光のしみとして見えます。スピリチュアルの世界では、自由と平和を重んじる存在の故郷として語られます。",
 "secs": [["王女アンドロメダ","ギリシャ神話のアンドロメダは、海の怪物のいけにえにされそうになったところを、英雄ペルセウスに救われた王女です。秋の星座のアンドロメダ座、ペルセウス座、カシオペヤ座は、この物語の登場人物たちです。"],["銀河の衝突","アンドロメダ銀河は天の川銀河に近づいていて、数十億年後には衝突して一つの大きな銀河になると予測されています。"],["この図鑑の立場",{"$ref":"STANCE"}]],
-"rel": [["宇宙的存在",{"$ref":"RCOS"}]],
+"rel": [],
 "src": "天文資料、ギリシャ神話。",
 "prompt": "Ethereal cosmic digital painting, deep space, soft glow, the vast spiral Andromeda Galaxy glowing across a deep violet sky, a graceful translucent figure of light standing on a cliff gazing up at it, violet, rose and silver palette, no text, no anime style. --ar 3:4",
 "sym": "渦巻銀河、鎖の王女"

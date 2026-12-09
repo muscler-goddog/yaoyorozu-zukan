@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "運命の女神ノルンの一人で、名前は「なるべきもの」を意味し、未来をあらわすと考えられています。『巫女の予言』やスノッリの書では、戦場で戦士を選ぶワルキューレの一人としても名前があげられます。",
 "secs": [],
-"rel": [["北欧の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["ノルン","運命の女神たち","norns"],["ウルズ","姉妹","urd"],["ヴェルザンディ","姉妹","verdandi"]]]],
+"rel": [["ゆかりの存在",[["ノルン","運命の女神たち","norns"],["ウルズ","姉妹","urd"],["ヴェルザンディ","姉妹","verdandi"]]]],
 "src": "『古エッダ』（巫女の予言）、スノッリ『ギュルヴィたぶらかし』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Skuld, a veiled young valkyrie of fate looking toward the horizon, holding an unopened scroll, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感","勇気"],["恐れ"]],

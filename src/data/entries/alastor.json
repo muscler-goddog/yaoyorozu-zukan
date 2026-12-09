@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "古代ギリシャ悲劇では、親の罪がもとで一族に不幸が続くとき、その罪を忘れずに追いかける復讐の霊を「アラストール」と呼びました。19世紀の『地獄の辞典』では、地獄で刑を執行する残酷な悪魔とされ、ゾロアスター教の悪霊と結びつける説も紹介されています。",
 "secs": [],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["ネメシス","ギリシャの天罰の女神","nemesis"],["サタン","悪魔の長","satan"],["アスモデウス","悪魔","asmodeus"]]]],
+"rel": [["ゆかりの存在",[["ネメシス","ギリシャの天罰の女神","nemesis"],["サタン","悪魔の長","satan"],["アスモデウス","悪魔","asmodeus"]]]],
 "src": "アイスキュロス『アガメムノン』、コラン・ド・プランシー『地獄の辞典』（1818年、1863年版の挿絵）。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Alastor, a relentless avenging spirit in a dark cloak with burning eyes following a doomed house, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["怒り","執着"]],

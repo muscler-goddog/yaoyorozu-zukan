@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "オーディンの息子で、目が見えない力の強い神です。すべてのものがバルドルを傷つけないと誓ったので、神々はおもしろがってバルドルに物を投げていました。ただ一つ誓いをしていなかったヤドリギをロキに手渡され、知らずに投げてバルドルを死なせてしまいます。世界の終わりのあと、新しい世界でバルドルとともによみがえると語られます。",
 "secs": [],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["バルドル","兄弟","baldr"],["ロキ","だました神","loki"],["オーディン","父","odin"],["ヴァーリ","討った神","vali"]]]],
+"rel": [["ゆかりの存在",[["バルドル","兄弟","baldr"],["ロキ","だました神","loki"],["オーディン","父","odin"],["ヴァーリ","討った神","vali"]]]],
 "src": "スノッリ『散文のエッダ』、『詩のエッダ』「巫女の予言」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Epic Nordic mythological scene, Hodr, a blind Norse god holding a sprig of mistletoe, sorrowful expression, dim twilight hall, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生"],["悲しみ","迷い"]],

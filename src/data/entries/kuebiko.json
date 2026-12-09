@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "オオクニヌシのもとに、ガガイモの船に乗った小さな神がやってきたとき、だれもその名前を知りませんでした。そのときヒキガエルが「クエビコなら知っているでしょう」と言い、クエビコが「その神は神産巣日神の子の少名毘古那神です」と答えました。古事記では、足で歩くことはできないけれど、天下のことをすべて知っている神とされ、田んぼのかかしのことだといわれます。",
 "secs": [["知恵の神","奈良の大神神社の摂社・久延彦神社は、知恵の神として受験生のお参りが多い神社です。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["少名毘古那神","名前を教えた","sukunabikona"],["大国主命","教えた相手","okuninushi"],["思兼神","知恵の神","omoikane"]]]],
+"rel": [["ゆかりの神",[["少名毘古那神","名前を教えた","sukunabikona"],["大国主命","教えた相手","okuninushi"],["思兼神","知恵の神","omoikane"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、『延喜式』、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Kuebiko, a wise old scarecrow deity standing in golden rice fields with knowing eyes, birds and a toad nearby, autumn light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "かかし"

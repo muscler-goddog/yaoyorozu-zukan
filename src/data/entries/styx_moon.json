@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "2012年に見つかった、冥王星の衛星の中でいちばん小さな衛星の一つです。名前は冥界を流れる川ステュクスと、その川の女神にちなみます。神々はこの川にかけて誓いを立てたといわれます。",
 "secs": [],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["冥王星","まわりを回る天体","pluto"],["カロン","冥界の渡し守の衛星","charon_moon"],["ハデス","冥界の王","hades"]]]],
+"rel": [["ゆかりの存在",[["冥王星","まわりを回る天体","pluto"],["カロン","冥界の渡し守の衛星","charon_moon"],["ハデス","冥界の王","hades"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, a tiny dim moon Styx drifting like a dark river of light near Pluto, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": ["守護","うそ"],

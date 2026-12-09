@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "人の言葉を話す霊獣で、中国の伝説では、黄帝が東の海辺で出会ったとき、世の中の1万1520種類の妖怪や悪霊のことを教えたといわれます。黄帝はそれを図にまとめさせ、これが「白澤図」になったと伝えられます。",
 "secs": [["旅のお守り","江戸時代の日本では、白澤の絵を枕元に置いたり、旅に持って行ったりすると、悪い夢や災いをよけられると信じられていました。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["霊獣のなかま",[["麒麟","仁の霊獣","kirin"],["獏","悪夢を食べる","baku"]]],["ゆかりの存在",[["彭侯","中国","hoko"]]]],
+"rel": [["霊獣のなかま",[["麒麟","仁の霊獣","kirin"],["獏","悪夢を食べる","baku"]]],["ゆかりの存在",[["彭侯","中国","hoko"]]]],
 "src": "中国の古典、江戸時代の民間信仰。",
 "prompt": "Medieval bestiary illumination style with gold leaf, Bai Ze, a wise white beast with a gentle human face and many eyes along its body, speaking to an ancient emperor beside the sea, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

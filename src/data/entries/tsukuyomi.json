@@ -16,7 +16,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "イザナギが禊をしたとき、右目から生まれた神で、天照大御神・スサノオとともに三貴子と呼ばれます。天照大御神が昼の世界を治めるのに対し、ツクヨミは夜の世界を治めるよう命じられました。名前の「月読」は、月の満ち欠けを数えて暦を読むことにつながるとされます。",
 "secs": [["登場の少ない神","三貴子の一柱でありながら、古事記にはツクヨミの活躍がほとんど書かれていません。それがかえって神秘的な魅力となり、近年人気が高まっています。"],["昼と夜が分かれたわけ","日本書紀の一つの伝えでは、ツクヨミが食べ物の女神・保食神を斬ってしまったため、怒った天照大御神が「もう会いたくない」と言い、それから太陽と月は昼と夜に分かれて出るようになったと語られています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["天照大御神","姉","amaterasu"],["月","月の天体","moon"],["月光菩薩","月の光の菩薩","gakko"],["アルテミス","ギリシャの月の女神","artemis"],["湯殿山神","日本の神","yudonosan"],["出羽神","日本の神","idewa"]]]],
+"rel": [["ゆかりの存在",[["天照大御神","姉","amaterasu"],["月","月の天体","moon"],["月光菩薩","月の光の菩薩","gakko"],["アルテミス","ギリシャの月の女神","artemis"],["湯殿山神","日本の神","yudonosan"],["出羽神","日本の神","idewa"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Tsukuyomi, a serene and mysterious moon god in silver-white Kofun-period robes with long dark hair, standing on calm night waters under a huge crescent moon, reflections and soft mist, indigo and silver palette, sacred and dignified, no text, no anime style. --ar 3:4",
 "energy": [["直感"],["孤独"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "ソロモン72柱の最後、72番目の悪魔で、伯爵の位をもつとされます。大きな蛇を手に持つ男の姿で現れ、盗まれた物を取り戻し、泥棒をあばき、悪事や隠れた企みを明らかにすると書かれています。",
 "secs": [["正義の悪魔？","悪魔なのに、泥棒を捕まえる「正義の味方」のようなはたらきをもつのがおもしろいところです。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["閻魔大王","悪事を見抜く","enma"]]]],
+"rel": [["ゆかりの存在",[["閻魔大王","悪事を見抜く","enma"]]]],
 "src": "17世紀の魔術書『ゴエティア（レメゲトン）』、ヨーハン・ヴァイヤー『悪魔の偽王国』（1577年）。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, a stern man holding a great serpent in a candlelit treasury, stolen goods glowing as they are revealed, mysterious rather than gory, no seals or sigils, no text. --ar 3:4",
 "energy": [["守護","直感"],["うそ"]],

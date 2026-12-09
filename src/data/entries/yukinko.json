@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "雪の降る夜に現れる、小さな子どもの姿の雪の精です。雪女が連れている子どもとも、雪女の子どもともいわれます。いっしょに遊ぼうとついて行くと、雪の中で迷ってしまうという話もあり、雪の夜の外出をいましめる意味もあったと考えられています。",
 "secs": [["雪ん子","雪国では、雪の中で遊ぶ子どもたちのことを、かわいらしく「雪ん子」と呼ぶこともあります。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["雪のなかま",[["雪女","母とも","yukionna"],["スカジ","北欧の冬の女神","skadi"]]]],
+"rel": [["雪のなかま",[["雪女","母とも","yukionna"],["スカジ","北欧の冬の女神","skadi"]]]],
 "src": "各地の民間伝承、妖怪画。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, aged washi paper texture, a tiny child in straw boots and a straw cape standing alone in falling snow at night, a snow woman's silhouette behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],["孤独"]]

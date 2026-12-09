@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "中国の伝説で水をつかさどる神です。『淮南子』によると、帝の位を争って敗れた共工は、怒って不周山に頭をぶつけました。その山は天を支える柱だったため折れてしまい、天は北西に、大地は南東に傾きました。",
 "secs": [["傾いた世界","このため太陽や月、星は北西へ動き、川の水は南東へ流れるようになったと説明されます。この大きな崩れを、女媧が五色の石で直したともいわれます。"]],
-"rel": [["中国の神々",{"$ref":"RCHN"}],["ゆかりの存在",[["祝融","争った火の神","shukuyu"],["女媧","天を直した女神","joka"]]]],
+"rel": [["ゆかりの存在",[["祝融","争った火の神","shukuyu"],["女媧","天を直した女神","joka"]]]],
 "src": "中国の古典（『山海経』『淮南子』『史記』など）、各地の廟の由緒。",
 "prompt": "Traditional Chinese gongbi painting style with fine lines and mineral colors, Gonggong, a powerful Chinese water god with serpent body and red hair crashing into a towering mountain pillar under a tilting sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生"],["怒り","おごり"]],

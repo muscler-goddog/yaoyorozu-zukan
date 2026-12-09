@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "準惑星ハウメアを回る二つの衛星のうち、大きく外側を回る衛星です。名前はハウメアの娘で、フラの踊りの守り神とされるヒイアカにちなみます。",
 "secs": [],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["ハウメア","まわりを回る天体","haumea"],["ヒイアカ","名前のもとの女神","hiiaka"],["ナマカ","姉妹の衛星","namaka_moon"]]]],
+"rel": [["ゆかりの存在",[["ハウメア","まわりを回る天体","haumea"],["ヒイアカ","名前のもとの女神","hiiaka"],["ナマカ","姉妹の衛星","namaka_moon"]]]],
 "src": "国際天文学連合（IAU）の命名、NASAの資料、ハワイ・ラパヌイ・ギリシャの神話。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, a small icy moon Hiiaka circling the egg-shaped dwarf planet Haumea, hula-like swirling light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": ["遊び心","孤独"],

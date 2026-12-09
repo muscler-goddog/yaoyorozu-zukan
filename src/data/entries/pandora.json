@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "プロメテウスが人間に火を与えたことに怒ったゼウスが、ヘパイストスに土と水からつくらせた最初の女性です。神々からさまざまな贈りものを授けられ、エピメテウスの妻になりました。開けてはならない壺（のちに「箱」と伝わる）を開けたため、世界に災いが広がり、中には「希望」だけが残ったと語られます。",
 "secs": [],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["プロメテウス","夫の兄","prometheus"],["ヘパイストス","つくった神","hephaestus"],["ゼウス","命じた神","zeus"]]]],
+"rel": [["ゆかりの存在",[["プロメテウス","夫の兄","prometheus"],["ヘパイストス","つくった神","hephaestus"],["ゼウス","命じた神","zeus"]]]],
 "src": "ヘシオドス『仕事と日』『神統記』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Pandora, a beautiful first woman crafted by the gods opening a large ancient jar, troubles flying out as a small light of hope remains inside, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生"],["迷い"]],

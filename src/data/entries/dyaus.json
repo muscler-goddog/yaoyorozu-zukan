@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "『リグ・ヴェーダ』で、大地の母プリトヴィーと対になって呼ばれる天空の父です。インドラやアグニなど多くの神の親とされますが、時代が下るとあまりまつられなくなりました。「天なる父」を意味する呼び名は、ギリシャのゼウス・パテルやローマのユピテルと同じ言葉から生まれたと考えられています。",
 "secs": [],
-"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["ゆかりの存在",[["プリトヴィー","妻","prithvi"],["インドラ","子とされる神","indra"],["ゼウス","同じ語源の天空神","zeus"]]]],
+"rel": [["ゆかりの存在",[["プリトヴィー","妻","prithvi"],["インドラ","子とされる神","indra"],["ゼウス","同じ語源の天空神","zeus"]]]],
 "src": "『リグ・ヴェーダ』。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Dyaus Pita, the ancient sky father, a vast luminous figure formed of bright daytime sky above the earth goddess, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","知恵"],[]],

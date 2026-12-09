@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "世界のはじめ、原初の水から咲いた青い睡蓮の花から現れた若い神とされ、朝日とともに花開く睡蓮の香りを神格化しています。メンフィスではプタハ、セクメトとともに三柱でまつられました。",
 "secs": [],
-"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["ゆかりの存在",[["プタハ","父","ptah"],["セクメト","母","sekhmet"],["青い睡蓮","象徴の花","bluelotus"]]]],
+"rel": [["ゆかりの存在",[["プタハ","父","ptah"],["セクメト","母","sekhmet"],["青い睡蓮","象徴の花","bluelotus"]]]],
 "src": "古代エジプトの神殿碑文・『死者の書』、大英博物館・メトロポリタン美術館の収蔵品解説。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Egyptian art style painting with gold and lapis, Nefertum, a beautiful youthful Egyptian god crowned with a large blue lotus flower, fragrance shimmering at dawn, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","豊かさ"],[]],

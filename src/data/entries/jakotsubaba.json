@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "右手に青い蛇、左手に赤い蛇を持った老婆の妖怪で、鳥山石燕が描きました。中国の地理書『山海経』に出てくる、蛇を操る巫咸（ふかん）国の人々がもとになっているとされ、蛇塚を守る妖怪とも説明されています。",
 "secs": [["伝承について","妖怪の話は、地域や時代によって内容が大きく異なります。"]],
-"rel": [["日本の妖怪",{"$ref":"RYO"}],["ゆかりの妖怪",[["山姥","山の老婆","yamauba"]]]],
+"rel": [["ゆかりの妖怪",[["山姥","山の老婆","yamauba"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, 蛇骨婆, a Japanese yokai, 青と赤の蛇, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","直感"],[]],

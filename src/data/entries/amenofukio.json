@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "家宅六神の一柱で、「吹（ふき）」は屋根を葺く（茅や板などでおおう）ことを表すとされます。家に住む人を雨や風から守る、屋根の神と考えられています。",
 "secs": [["屋根と神","神社の屋根にある千木や鰹木のように、屋根は神聖な場所の印ともされてきました。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["大屋毘古神","家宅の神","ooyabiko"],["風木津別之忍男神","家宅の神","kazamotsuwake"]]]],
+"rel": [["ゆかりの神",[["大屋毘古神","家宅の神","ooyabiko"],["風木津別之忍男神","家宅の神","kazamotsuwake"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, a calm deity thatching the roof of an ancient house with reeds under a rainy sky turning clear, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","安らぎ"],[]],

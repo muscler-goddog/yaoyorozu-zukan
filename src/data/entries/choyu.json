@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "『山海経』南山経に登場する獣で、自分と同じ名の長右の山にすみます。猿のような姿で耳が四つあり、うめくような声で鳴き、これが現れると郡や県で大水が起こると書かれています。",
 "secs": [],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["肥遺","日照りの前ぶれ","hii"]]]],
+"rel": [["ゆかりの存在",[["肥遺","日照りの前ぶれ","hii"]]]],
 "src": "『山海経』南山経。",
 "prompt": "traditional East Asian ink and mineral pigment painting style, a four-eared ape-like creature moaning on a mountain as storm clouds and floodwaters gather, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["恐れ"]],

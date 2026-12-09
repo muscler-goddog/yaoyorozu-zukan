@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "鳥山石燕が描いた妖怪で、生まれつき腕の長い女が人の銭を盗みつづけたところ、腕にたくさんの目が生えたといわれます。昔、穴のあいた銭は鳥の目に似ていることから「鳥目」と呼ばれ、盗んだ銭の精が目になったと説明されています。",
 "secs": [["ことば遊び","銭を表す「鳥目」と、体に生える「目」をかけた、石燕らしいことば遊びの妖怪です。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["百目","目の多い妖怪","hyakume"],["目目連","目の妖怪","mokumokuren"]]]],
+"rel": [["ゆかりの存在",[["百目","目の多い妖怪","hyakume"],["目目連","目の妖怪","mokumokuren"]]]],
 "src": "鳥山石燕の妖怪画集、各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a woman yokai with long arms covered in many staring eyes, coins falling from her sleeves in a dim Edo alley, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["欲","うそ"]],

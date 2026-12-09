@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "伊予国の山奥の竹やぶにすむ鶏のような怪鳥で、夜になると「ばさばさ」と羽音を立てて人里に現れ、口から火を吐くといわれます。その火は冷たく、物を燃やすことはありません。羽音から「婆娑婆娑（ばさばさ）」とも呼ばれます。",
 "secs": [["音から生まれた名前","羽音をそのまま名前にした妖怪で、夜の物音の怖さを伝えています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["以津真天","怪鳥","itsumade"],["鳳凰","聖なる鳥","houou"]]]],
+"rel": [["ゆかりの存在",[["以津真天","怪鳥","itsumade"],["鳳凰","聖なる鳥","houou"]]]],
 "src": "竹原春泉『絵本百物語』、各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a large rooster-like yokai bird breathing cold flames in a dark bamboo grove at night, wings flapping, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["恐れ"]],

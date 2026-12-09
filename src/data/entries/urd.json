@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "運命の女神ノルンの一人です。名前は「起きたこと」を意味し、過去をあらわすと考えられています。世界樹ユグドラシルの根もとにあるウルズの泉のほとりにすみ、泉の水で世界樹をうるおすといわれます。",
 "secs": [],
-"rel": [["北欧の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["ノルン","運命の女神たち","norns"],["ヴェルザンディ","姉妹","verdandi"],["スクルド","姉妹","skuld"]]]],
+"rel": [["ゆかりの存在",[["ノルン","運命の女神たち","norns"],["ヴェルザンディ","姉妹","verdandi"],["スクルド","姉妹","skuld"]]]],
 "src": "『古エッダ』（巫女の予言）、スノッリ『ギュルヴィたぶらかし』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Urd, an old wise woman of fate pouring water from a sacred well onto the roots of the world tree, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵"],["執着"]],

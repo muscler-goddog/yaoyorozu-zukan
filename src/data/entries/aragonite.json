@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "方解石と同じ炭酸カルシウムでできていますが、結晶のつくりが異なる鉱物です。貝殻の内側や真珠の輝きもアラゴナイトの層でできています。六角柱がいくつも組み合わさった結晶が星のように見えることもあります。パワーストーンとしては、心を落ち着かせ、大地とつながる石といわれます。",
 "secs": [],
-"rel": [["パワーストーン",{"$ref":"RST"}],["ゆかりの存在",[["真珠","アラゴナイトでできた宝石","pearl"],["マザーオブパール","アラゴナイトの層","motherofpearl"],["水晶","代表的な鉱物","crystal"]]]],
+"rel": [["ゆかりの存在",[["真珠","アラゴナイトでできた宝石","pearl"],["マザーオブパール","アラゴナイトの層","motherofpearl"],["水晶","代表的な鉱物","crystal"]]]],
 "src": "鉱物図鑑・鉱物学の資料。石の意味はパワーストーンとしての言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, aragonite star-shaped cluster crystals in warm caramel orange, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["安らぎ"],[]],

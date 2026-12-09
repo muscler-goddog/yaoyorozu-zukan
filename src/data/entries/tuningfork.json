@@ -17,7 +17,7 @@
 "gnote": {"$ref":"VNOTE"},
 "lead": "音叉は、二股に分かれたU字形の金属の棒です。たたくと二本の腕が決まった速さで振動し、倍音の少ない、ほぼ一つの高さの音が鳴ります。この性質から、楽器の調律の基準として使われてきました。",
 "secs": [["しくみと使われ方","音叉の音の高さは、腕の長さや太さ、金属の性質で決まります。オーケストラの基準音として広く使われる「ラ＝440Hz」の音叉がよく知られています。医療では、256Hzや512Hzなどの音叉を使った聴力の検査（リンネ試験、ウェーバー試験）にも使われます。"],["歴史","1711年に、イギリスのトランペット奏者ジョン・ショアが考案したと伝えられています。"],["サウンドヒーリングでの音叉","スピリチュアルの世界では、音叉の振動を体の近くで響かせて心身のバランスを整える「サウンドヒーリング」が行われています。こうした効果は科学的には確かめられていません。"]],
-"rel": [["音・周波数",{"$ref":"RVIB"}]],
+"rel": [],
 "src": "音響学の資料、聴覚検査の資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, a single polished steel tuning fork standing upright, delicate concentric sound ripples of soft light radiating from its prongs, gold leaf accents, transparent background, no text. --ar 3:4",
 "energy": [["安らぎ","浄化"],[]],

@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "木星から遠い軌道を逆向きに回る衛星です。名前はギリシャ神話のニンフのシノペにちなみ、ゼウスに「望みを何でもかなえる」と約束させ、永遠に乙女のままでいることを望んで求愛をかわしたと語られます。",
 "secs": [],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["木星","まわりを回る天体","jupiter"],["ゼウス","求愛した神","zeus"],["パシファエ","逆行する衛星","pasiphae_moon"]]]],
+"rel": [["ゆかりの存在",[["木星","まわりを回る天体","jupiter"],["ゼウス","求愛した神","zeus"],["パシファエ","逆行する衛星","pasiphae_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, a tiny dark moon Sinope tracing a distant backward orbit around Jupiter, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": ["知恵","執着"],

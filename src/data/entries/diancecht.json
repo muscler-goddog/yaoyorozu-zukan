@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "アイルランドの神々トゥアハ・デ・ダナーンの医術の神です。戦いで腕を失った王ヌアザのために、銀の義手を作りました。また、戦いで傷ついたり命を落としたりした神々を、薬草を入れた癒やしの泉に入れて、よみがえらせたといわれます。",
 "secs": [["息子との争い","息子のミアッハは父をこえる医術で、ヌアザに本物の腕を取り戻させましたが、嫉妬したディアン・ケヒトに殺されてしまったという悲しい話もあります。"],["365の薬草","ミアッハの墓からは、人の体の数と同じ365種類の薬草が生えてきたといわれます。"]],
-"rel": [["ケルト神話の神々",{"$ref":"RCELT"}],["ゆかりの神",[["ヌアザ","銀の腕を作った","nuada"],["アスクレピオス","ギリシャの医神","asclepius"]]]],
+"rel": [["ゆかりの神",[["ヌアザ","銀の腕を作った","nuada"],["アスクレピオス","ギリシャの医神","asclepius"]]]],
 "src": "アイルランドの『来寇の書』などケルトの伝承。",
 "prompt": "Celtic Revival painting with knotwork borders, Dian Cecht, a wise healer god beside a glowing well of healing herbs, crafting a silver arm, misty Irish twilight, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

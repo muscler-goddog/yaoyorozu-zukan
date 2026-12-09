@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "イザナギが黄泉の国から戻って海で禊をしたとき、海の底で底筒男命、中ほどで中筒男命、水面で表筒男命が生まれました。この三柱を住吉三神といい、航海の守り神として、大阪の住吉大社をはじめ全国の住吉神社にまつられています。",
 "secs": [["和歌の神","住吉の神は、平安時代から和歌の神としても信仰され、多くの歌人が住吉大社にお参りしました。"],["反り橋","住吉大社の大きく反った太鼓橋（反橋）は、渡るだけでお祓いになるといわれます。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["イザナギ","禊で生まれた","izanagi"],["ワタツミ","同じく禊で生まれた海の神","watatsumi"],["3","三柱","n3"],["底筒男命","神","sokotsutsunoo"],["中筒男命","神","nakatsutsunoo"],["表筒男命","神","uwatsutsunoo"]]]],
+"rel": [["ゆかりの神",[["イザナギ","禊で生まれた","izanagi"],["ワタツミ","同じく禊で生まれた海の神","watatsumi"],["3","三柱","n3"],["底筒男命","神","sokotsutsunoo"],["中筒男命","神","nakatsutsunoo"],["表筒男命","神","uwatsutsunoo"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, three noble sea deities rising from layered ocean depths, the arched vermilion bridge of Sumiyoshi shrine in the background, pine trees and calm sea, sacred and dignified, no text, no anime style. --ar 3:4",
 "sym": "海、船"

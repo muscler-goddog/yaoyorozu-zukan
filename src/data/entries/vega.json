@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "こと座の一等星で、夏の夜空の天頂近くで白く明るく輝きます。わし座のアルタイル、はくちょう座のデネブとともに「夏の大三角」をつくります。日本や中国では、機織りが上手な織姫の星とされ、天の川をはさんだ彦星と、年に一度七夕の夜に会えると伝えられています。",
 "secs": [["未来の北極星","地球の自転軸がゆっくり首ふり運動をしているため、約1万2000年後には、ベガが北極星になるといわれています。"]],
-"rel": [["太陽系",{"$ref":"RPL"}],["七夕",[["アルタイル（彦星）","天の川の向こう","altair"],["リラ","こと座の宇宙的存在","lyra"],["タギツヒメ","七夕伝説の宮","tagitsuhime"]]]],
+"rel": [["七夕",[["アルタイル（彦星）","天の川の向こう","altair"],["リラ","こと座の宇宙的存在","lyra"],["タギツヒメ","七夕伝説の宮","tagitsuhime"]]]],
 "src": "天文学の資料、各地の神話と伝承。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the bright star Vega shining white-blue in Lyra above the Milky Way, a celestial weaver princess motif, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "白く輝く星、機織り"

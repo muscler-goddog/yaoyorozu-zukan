@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "海の老人と呼ばれる神で、未来のことをすべて知っています。ただし予言を聞くには、ライオンや蛇、水や火へと次々に変わる彼を押さえ続けなければなりません。『オデュッセイア』では、帰れなくなったメネラオスがこうしてプロテウスから帰り道を聞き出しました。英語の「プロテアン（変幻自在な）」の語源です。",
 "secs": [],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["ポセイドン","仕える海の王","poseidon"],["ネーレウス","同じく海の老人","nereus"],["トリトン","海の神","triton"]]]],
+"rel": [["ゆかりの存在",[["ポセイドン","仕える海の王","poseidon"],["ネーレウス","同じく海の老人","nereus"],["トリトン","海の神","triton"]]]],
 "src": "ホメロス『オデュッセイア』第4歌。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Proteus, an old sea god mid-transformation between a lion, a serpent and flowing water among seals on a rocky shore, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感","変化・再生"],["迷い"]],

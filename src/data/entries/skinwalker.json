@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "アメリカ先住民ナバホの伝承で、禁じられた悪しき呪術を使い、コヨーテやオオカミなどの動物に姿を変える者です。ナバホ語では「四つ足で行く者」と呼ばれます。ナバホの人々にとっては今も身近な禁忌で、外の人に軽々しく語るべきではない話とされている点に注意が必要です。",
 "secs": [],
-"rel": [["世界の妖怪",{"$ref":"RSEKAI"}],["ゆかりの存在",[["狼男","動物に変わる者","werewolf"]]]],
+"rel": [["ゆかりの存在",[["狼男","動物に変わる者","werewolf"]]]],
 "src": "ナバホの伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, A shadowy figure partially wrapped in a coyote hide silhouetted against a red desert mesa under stars, mysterious and respectful, no religious symbols, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["恐れ","うそ"]],

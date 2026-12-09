@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "眠りの神ヒュプノスの息子で、夢の神です。人の声や姿、しぐさをそっくりまねることができ、夢の中に人間の姿で現れるといわれます。ローマの詩人オウィディウスの『変身物語』に登場します。",
 "secs": [["モルヒネ","痛み止めの薬「モルヒネ」は、人を眠らせることから、モルペウスにちなんで名づけられました。"],["夢の兄弟","兄弟には動物の夢を見せるポベトル、物の夢を見せるパンタソスがいるとされます。"]],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["家族",[["ヒュプノス","父","hypnos"]]],["夢のなかま",[["獏","悪夢を食べる","baku"]]]],
+"rel": [["家族",[["ヒュプノス","父","hypnos"]]],["夢のなかま",[["獏","悪夢を食べる","baku"]]]],
 "src": "ヘシオドス『神統記』、ホメロス、ギリシャ神話の伝承。",
 "prompt": "Classical Greek red-figure and Neoclassical painting style, Morpheus, a gentle winged dream god appearing in shifting human forms above a sleeping figure, poppies and moonlight, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "夢、ケシの花"

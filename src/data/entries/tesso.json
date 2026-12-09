@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "平安時代、三井寺の僧・頼豪は、白河天皇の皇子誕生を祈って成功させましたが、約束の褒美（戒壇の建立）を延暦寺の反対で得られず、怒りのあまり断食して亡くなりました。その怨念が鉄の牙をもつ大ネズミの群れとなって延暦寺の経典を食い荒らしたと伝わります。",
 "secs": [["伝承について","妖怪の話は、地域や時代によって内容が大きく異なります。"]],
-"rel": [["日本の妖怪",{"$ref":"RYO"}],["ゆかりの妖怪",[["新羅明神","三井寺の守護神","shiragimyojin"]]]],
+"rel": [["ゆかりの妖怪",[["新羅明神","三井寺の守護神","shiragimyojin"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, 鉄鼠, a Japanese yokai, 鉄の牙, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["怒り","執着"]],

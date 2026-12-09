@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "『山海経』によると、天帝と神の座を争って敗れ、首を切られて常羊山に葬られました。それでも刑天は、両方の乳を目、へそを口として、盾と斧を手に舞い続けたといわれます。",
 "secs": [["不屈のたとえ","東晋の詩人・陶淵明は「刑天、干戚（盾と斧）を舞わす」と詠み、志を失わない姿をたたえました。"]],
-"rel": [["中国の神々",{"$ref":"RCHN"}],["ゆかりの存在",[["黄帝","争った天帝とされる","koutei"]]]],
+"rel": [["ゆかりの存在",[["黄帝","争った天帝とされる","koutei"]]]],
 "src": "中国の古典（『山海経』『淮南子』『史記』など）、各地の廟の由緒。",
 "prompt": "Traditional Chinese gongbi painting style with fine lines and mineral colors, Xingtian, a headless giant warrior with eyes on his chest and mouth at his navel, dancing with a shield and axe on a misty mountain, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["怒り","執着"]],

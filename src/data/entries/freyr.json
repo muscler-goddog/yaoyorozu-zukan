@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "フレイヤの兄で、太陽の光と雨を司り、豊作と平和、繁栄をもたらす神です。黄金の毛をもつイノシシ「グリンブルスティ」に乗り、たたむとポケットに入るほど小さくなる魔法の船をもっています。",
 "secs": [["ひと目ぼれの代償","フレイは巨人の娘ゲルズにひと目ぼれし、結婚のために、ひとりでに戦う魔法の剣を手放しました。そのため、ラグナロクでは剣を持たずに戦うことになると予言されています。"]],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["フレイヤ","妹","freyja"],["太陽","太陽の光の神","sun"],["ネルトゥス","ゲルマンの神","nerthus"],["ゲルズ","妻","gerd"],["ギュミル","北欧神話の存在","gymir"]]]],
+"rel": [["ゆかりの存在",[["フレイヤ","妹","freyja"],["太陽","太陽の光の神","sun"],["ネルトゥス","ゲルマンの神","nerthus"],["ゲルズ","妻","gerd"],["ギュミル","北欧神話の存在","gymir"]]]],
 "src": "『詩のエッダ』、スノッリ『散文のエッダ』（13世紀）。",
 "prompt": "Epic Nordic illustration inspired by Viking-age carvings and Romantic painting, Freyr, the god of harvest with a golden wreath of wheat, riding a shining golden-bristled boar across sunny fields, aurora sky and fjord, original design, not based on any film, comic or game character, no text. --ar 3:4"
 }

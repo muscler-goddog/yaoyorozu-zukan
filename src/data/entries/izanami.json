@@ -16,7 +16,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "イザナギとともに神世七代の最後に現れた女神です。夫とともに日本の島々と、山・海・風・木などの多くの神々を生みましたが、最後に火の神を生んだときのやけどがもとで亡くなり、死者の国・黄泉の国へ行きました。",
 "secs": [["黄泉の国で","迎えに来たイザナギに「黄泉の国の神と相談するあいだ、決して私の姿を見ないで」と頼みましたが、イザナギは約束を破って見てしまいます。怒ったイザナミは逃げるイザナギを追いかけ、黄泉の国の出口・黄泉比良坂を大岩でふさがれて、二柱は別れることになりました。"],["生と死のはじまり","別れぎわ、イザナミが「あなたの国の人を一日に千人殺しましょう」と言うと、イザナギは「それなら私は一日に千五百の産屋を建てよう」と答えました。これが、人が死に、またそれ以上に生まれてくることの由来とされます。"],["花窟神社","三重県熊野市の花窟神社は、イザナミの御陵（お墓）と伝えられ、大きな岩そのものをご神体としてまつっています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["愛宕権現","神仏習合の神","atago"],["伊佐須美大神","日本の神","isasumi"]]]],
+"rel": [["ゆかりの存在",[["愛宕権現","神仏習合の神","atago"],["伊佐須美大神","日本の神","isasumi"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Izanami, the mother goddess in ancient white and pink Kofun-period robes, gentle and solemn, holding a newborn island of light, flowers and small kami spirits around her, twilight sky, sacred and dignified, no text, no anime style. --ar 3:4",
 "energy": [["変化・再生"],["悲しみ","怒り"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "福岡県の海辺の地方に伝わる妖怪で、夜道を歩いていると、急に目の前が壁のようになって前に進めなくなるといわれます。もともとは姿の描写がなく「目に見えない壁」として語られていました。",
 "secs": [["消す方法","上のほうを叩いても消えないが、棒で足元を払うと消える、と柳田国男の『妖怪名彙』に記されています。"],["絵になったぬりかべ","アメリカで見つかった江戸時代の妖怪絵巻に「ぬりかべ」と書かれた、三つ目の獣のような姿の絵があり、話題になりました。"]],
-"rel": [["妖怪",{"$ref":"RYO"}]],
+"rel": [],
 "src": "柳田国男『妖怪名彙』、福岡県の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, an invisible wall yokai blocking a dark rural road at night, rendered as a faint plaster-like wall shimmering in moonlight, a traveler with a lantern and a stick, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
 "energy": [["守護","安らぎ"],["迷い"]],

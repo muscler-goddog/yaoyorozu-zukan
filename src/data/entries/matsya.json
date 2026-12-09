@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "大洪水が起こったとき、小さな魚の姿で現れたヴィシュヌは、人類の祖マヌに船を用意させ、聖典ヴェーダと七人の聖仙、生き物の種を乗せた船を角につないで救ったと語られます。",
 "secs": [],
-"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["ゆかりの存在",[["ヴィシュヌ","化身のもと","vishnu"],["ヴィシュヌの十化身","十化身","dashavatara"]]]],
+"rel": [["ゆかりの存在",[["ヴィシュヌ","化身のもと","vishnu"],["ヴィシュヌの十化身","十化身","dashavatara"]]]],
 "src": "プラーナ文献（『バーガヴァタ・プラーナ』『ヴィシュヌ・プラーナ』ほか）",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Matsya, the fish avatar of Vishnu, a great golden horned fish towing a boat through a cosmic flood, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","変化・再生"],[]],

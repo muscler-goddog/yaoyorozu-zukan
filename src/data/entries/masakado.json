@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "平安時代中期、関東で朝廷に反乱を起こし「新皇」を名乗りましたが、討たれて亡くなりました。首が京から関東へ飛んで帰ったという伝説が伝わり、東京・大手町の将門塚は今も大切に守られています。神田明神にまつられ、江戸の総鎮守として、東国の人々の守り神となりました。",
 "secs": [["勝負の神","神田明神では、将門公は勝負運や除災の神としても信仰されています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["菅原道真","三大怨霊","tenjin"],["崇徳院","三大怨霊","sutoku"]]]],
+"rel": [["ゆかりの存在",[["菅原道真","三大怨霊","tenjin"],["崇徳院","三大怨霊","sutoku"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Taira no Masakado deified as a fierce yet noble eastern warrior lord, Kanda shrine lanterns, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],["怒り"]],

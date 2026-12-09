@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "緑の地に黒や白のまだら模様が入り、その見た目が蛇の皮に似ていることから名付けられました。やわらかく彫りやすいため、古くから彫刻や建物の装飾に使われてきました。パワーストーンとしては、蛇の脱皮になぞらえて再生や守りの石といわれます。",
 "secs": [],
-"rel": [["パワーストーン",{"$ref":"RST"}],["ゆかりの存在",[["翡翠","緑の石","kawasemi_shinshi"],["マラカイト","緑の石","malachite"],["ウロボロス","蛇の象徴","ouroboros"]]]],
+"rel": [["ゆかりの存在",[["翡翠","緑の石","kawasemi_shinshi"],["マラカイト","緑の石","malachite"],["ウロボロス","蛇の象徴","ouroboros"]]]],
 "src": "鉱物図鑑・鉱物学の資料。石の意味はパワーストーンとしての言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, polished serpentine stone with deep green and black snakeskin-like mottled patterns, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","変化・再生"],[]],

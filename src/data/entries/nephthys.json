@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "イシスの妹で、セトの妻です。セトが兄オシリスを殺したとき、ネフティスは夫ではなく姉イシスの側につき、いっしょにオシリスの体を探して、なげき悲しみました。そのため、死者を守る女神として、ひつぎにイシスと並んで描かれます。",
 "secs": [["アヌビスの母","ネフティスは、ミイラ作りと墓の神アヌビスの母とされることがあります。"],["翼をひろげる姉妹","イシスとネフティスが翼を広げて死者を守る姿は、エジプトの墓でよく見られます。"]],
-"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["家族",[["イシス","姉","isis"],["オシリス","兄","osiris"],["セト","夫","set"]]]],
+"rel": [["家族",[["イシス","姉","isis"],["オシリス","兄","osiris"],["セト","夫","set"]]]],
 "src": "古代エジプトの神話と信仰。",
 "prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, Nephthys, a winged goddess with a house-shaped crown spreading protective wings over a sarcophagus, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "家の形の冠、翼"

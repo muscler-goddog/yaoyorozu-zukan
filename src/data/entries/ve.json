@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "オーディン、ヴィリとともに天地と人間をつくった神で、名前は「聖なる場所」を意味します。最初の人間アスクとエンブラに、顔かたち、ことば、聞く力、見る力を与えたとされます。",
 "secs": [],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["オーディン","兄弟","odin"],["ヴィリ","兄弟","vili"]]]],
+"rel": [["ゆかりの存在",[["オーディン","兄弟","odin"],["ヴィリ","兄弟","vili"]]]],
 "src": "スノッリ『散文のエッダ』「ギュルヴィたぶらかし」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Epic Nordic mythological scene, Ve, a Norse creator god brother of Odin breathing speech and senses into the first humans, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","知恵"],[]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "オオクニヌシは兄の八十神たちにだまされ、真っ赤に焼けた大岩を受け止めて焼け死んでしまいます。母が天の神産巣日神に助けを求めると、赤貝の女神キサガイヒメとはまぐりの女神ウムギヒメが送られ、赤貝の殻をけずった粉をはまぐりの汁でといて塗ると、オオクニヌシは立派な姿で生き返りました。",
 "secs": [["古代のやけど薬","貝殻の粉と貝の汁を混ぜたものは、古代のやけど薬だったのではないかと考えられています。"],["岐比佐都美","島根の岐比佐都美（きひさつみ）神社など、ゆかりの神社が出雲に残っています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["大国主命","生き返らせた","okuninushi"],["神産巣日神","命じた神","kamimusubi"],["八上比売","同じ物語","yagamihime"]]]],
+"rel": [["ゆかりの神",[["大国主命","生き返らせた","okuninushi"],["神産巣日神","命じた神","kamimusubi"],["八上比売","同じ物語","yagamihime"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, two gentle shell goddesses, one of ark shell and one of clam, healing a fallen young god on a beach with glowing shell powder, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "赤貝、はまぐり"

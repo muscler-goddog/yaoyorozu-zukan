@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "牝牛アウズンブラが塩からい霜の石を三日なめ続けると、石の中から姿を現した、美しく大きく力強い神です。息子ボルの子が、オーディンたち三兄弟です。",
 "secs": [],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["アウズンブラ","なめ出した牝牛","audumbla"],["ボル","子","borr"],["オーディン","孫","odin"]]]],
+"rel": [["ゆかりの存在",[["アウズンブラ","なめ出した牝牛","audumbla"],["ボル","子","borr"],["オーディン","孫","odin"]]]],
 "src": "スノッリ『散文のエッダ』「ギュルヴィたぶらかし」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Epic Nordic mythological scene, Buri, the first ancestor of the Norse gods emerging from a block of ice, tall and radiant, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","知恵"],[]],

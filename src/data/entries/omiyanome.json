@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "宮殿の中で、天皇のそばに仕えて人々の和をととのえる女神とされます。伏見稲荷大社では、宇迦之御魂神などとともに稲荷五柱の神の一柱としてまつられています。人と人との関係をなごやかにすることから、商売繁盛や接客業の守り神としても信仰されています。",
 "secs": [["アメノウズメとの関係","大宮能売神は、天岩戸で踊った天宇受売命と同じ神だという説もあります。"],["稲荷五柱","伏見稲荷大社では、宇迦之御魂大神、佐田彦大神、大宮能売大神、田中大神、四大神の五柱をまつっています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["宇迦之御魂神","稲荷のなかま","ukanomitama"],["猿田毘古神","佐田彦大神とされる","sarutahiko"],["天宇受売命","同じ神とする説","amenouzume"]]]],
+"rel": [["ゆかりの神",[["宇迦之御魂神","稲荷のなかま","ukanomitama"],["猿田毘古神","佐田彦大神とされる","sarutahiko"],["天宇受売命","同じ神とする説","amenouzume"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Omiyanome, a gracious smiling goddess welcoming guests at a palace entrance with vermilion torii gates behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "宮殿、おもてなし"

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "中国の民間伝承に出てくる、死後も体がかたいまま動き出す死体の妖怪です。体が曲がらないため、両手を前にのばしてぴょんぴょん跳ねて移動するといわれます。額に道士のお札をはられると動けなくなります。1980年代の香港映画で大流行し、日本でもブームになりました。",
 "secs": [["息を止める","キョンシーは生きている人の息に反応するといわれ、出会ったら息を止めればやり過ごせる、と語られます。"],["湘西の死体運び","遠い土地で亡くなった人を故郷へ運ぶため、道士が死体を歩かせたという「湘西趕屍」の伝説が、キョンシーのもとになったといわれます。"]],
-"rel": [["中国妖怪",{"$ref":"RCYO"}],["ゆかりの存在",[["ヴァンパイア","西洋の不死者","vampire"]]]],
+"rel": [["ゆかりの存在",[["ヴァンパイア","西洋の不死者","vampire"]]]],
 "src": "中国の志怪小説、民間伝承。",
 "prompt": "Traditional Chinese ink and gongbi painting, eerie but not gory, a stiff Qing-dynasty official ghost hopping with arms outstretched, a yellow paper talisman on its forehead, misty moonlit village, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["執着","恐れ"]],

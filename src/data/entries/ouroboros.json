@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ZNOTE"},
 "lead": "ウロボロスは、自分の尾をくわえて輪になった蛇または竜の姿です。名前はギリシャ語で「尾を食べるもの」を意味します。始まりと終わりがつながっていることから、永遠、無限、死と再生のくり返しを表すしるしとされてきました。",
 "secs": [["古代エジプト","知られている古い例の一つは、ツタンカーメン王の墓から見つかった厨子に描かれた、尾をくわえた蛇の図です。"],["錬金術のウロボロス","古代ギリシャ語で書かれた錬金術の写本には、「一は全（ヘン・ト・パン）」という言葉とともにウロボロスが描かれ、すべてのものが一つにつながる考えを表しました。"],["世界の蛇","北欧神話の大蛇ヨルムンガンドは、人間の世界を海の底でぐるりと取り巻き、自分の尾をくわえているとされます。"]],
-"rel": [["図形",{"$ref":"RZU"}],["ウロボロスのつながり",[["ヨルムンガンド","世界を取り巻く蛇","jormungandr"],["サーペンティン","パワーストーン","serpentine"]]]],
+"rel": [["ウロボロスのつながり",[["ヨルムンガンド","世界を取り巻く蛇","jormungandr"],["サーペンティン","パワーストーン","serpentine"]]]],
 "src": "古代エジプト美術の資料、錬金術史の資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, an emerald and gold serpent forming a perfect circle as it bites its own tail, alchemical symbols faintly around it, ancient parchment glow, gold leaf accents, soft light, transparent background, no text. --ar 3:4",
 "energy": [["変化・再生"],["執着"]],

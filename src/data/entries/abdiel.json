@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ANG"},
 "lead": "ジョン・ミルトンの叙事詩『失楽園』で、サタンが天使たちに神への反乱を呼びかけたとき、ただ一人反対して神のもとへ戻った熾天使です。天の戦いでは、最初にサタンに一撃を加えました。名前はヘブライ語で「神のしもべ」を意味し、聖書にも人の名として出てきますが、天使としての物語はミルトンによるものです。",
 "secs": [],
-"rel": [["天使たち",{"$ref":"RANG"}],["ゆかりの存在",[["ルシファー","反乱を呼びかけた天使","lucifer"],["ミカエル","ともに戦った大天使","michael"]]]],
+"rel": [["ゆかりの存在",[["ルシファー","反乱を呼びかけた天使","lucifer"],["ミカエル","ともに戦った大天使","michael"]]]],
 "src": "ジョン・ミルトン『失楽園』第5〜6巻（1667年）。",
 "prompt": "Renaissance oil painting with luminous light, reverent and serene, Abdiel, a lone faithful seraph with six bright wings standing firm and striking a blow against a rebel army in heaven, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],["孤独"]],

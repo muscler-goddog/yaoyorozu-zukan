@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "『山海経』に登場する神で、馬の体に人の顔、虎のような模様と鳥の翼をもちます。天帝の庭とされる槐江山を守り、四方の海を飛びめぐって、その声は水をくむ音のようだと書かれています。",
 "secs": [],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["陸吾","崑崙山の神","rikugo"]]]],
+"rel": [["ゆかりの存在",[["陸吾","崑崙山の神","rikugo"]]]],
 "src": "『山海経』ほか中国の古典。",
 "prompt": "Medieval bestiary illumination style with gold leaf, a winged horse-bodied deity with a human face and tiger stripes flying over a celestial garden, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","勇気"],[]],

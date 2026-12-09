@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "黄泉の国から逃げ帰ったイザナギは、追ってきたイザナミとの間を、千人で引くほどの大岩（千引の岩）でふさぎました。この岩は、悪いものを追い返したことから道反之大神と呼ばれ、神としてまつられました。この世とあの世の境を守る神とされます。",
 "secs": [["黄泉比良坂","島根県松江市（旧東出雲町）には「黄泉比良坂」とされる場所があり、大きな岩が置かれています。"],["境の神","村の境で悪いものを防ぐ道祖神とも、考え方が通じています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["イザナギ・イザナミの物語",[["伊邪那岐命","","izanagi"],["伊邪那美命","","izanami"]]],["ゆかりの神",[["道祖神","境の神","dosojin"],["意富加牟豆美命","桃の神","okamuzumi"]]]],
+"rel": [["イザナギ・イザナミの物語",[["伊邪那岐命","","izanagi"],["伊邪那美命","","izanami"]]],["ゆかりの神",[["道祖神","境の神","dosojin"],["意富加牟豆美命","桃の神","okamuzumi"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Chigaeshi-no-Okami, an immense boulder sealing a dark slope to the underworld, faint divine light on its surface, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "千引の岩"

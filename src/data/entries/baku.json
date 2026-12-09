@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "古代中国の想像上の霊獣で、象のような鼻、サイの目、牛の尾、虎の足をもつとされます。中国では獏の皮を敷いて寝ると病気や悪いものを避けられると考えられ、日本では「悪い夢を食べてくれる」存在として広まりました。",
 "secs": [["枕に獏","江戸時代には、初夢の夜に宝船の絵を枕の下に敷く習慣があり、その帆に「獏」の字を書いて、悪い夢を見ないように願いました。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}]],
+"rel": [],
 "src": "中国の古典、江戸の民俗。",
 "prompt": "traditional East Asian ink and mineral pigment painting style, a gentle baku dream-eater with elephant trunk and tiger paws, eating dark wisps of a nightmare above a sleeping child's pillow, starry night, original design, not based on any film, comic or game character, no text. --ar 3:4"
 }

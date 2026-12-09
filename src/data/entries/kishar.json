@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "バビロニアの創世神話『エヌマ・エリシュ』で、地の全体をあらわす女神です。夫アンシャルとの間に天空神アヌをもうけました。",
 "secs": [],
-"rel": [["メソポタミアの神々",{"$ref":"RMESO"}],["ゆかりの存在",[["アンシャル","夫","anshar"],["アヌ","子","anu"]]]],
+"rel": [["ゆかりの存在",[["アンシャル","夫","anshar"],["アヌ","子","anu"]]]],
 "src": "『エヌマ・エリシュ』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Kishar, an ancient Mesopotamian earth goddess crowned with horns, the wide horizon of the earth behind her, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","安らぎ"],["孤独"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "鳥山石燕が描いた妖怪で、嫉妬深い女の帯が、夜になると蛇の姿になって動き出すといわれます。帯は体に巻くものであることから、強い執着心のたとえとされました。",
 "secs": [["執着の形","帯や布が蛇になる話は、機尋など、ほかの妖怪にも見られます。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["機尋","布が蛇になる妖怪","hatahiro"],["蛇骨婆","蛇の妖怪","jakotsubaba"]]]],
+"rel": [["ゆかりの存在",[["機尋","布が蛇になる妖怪","hatahiro"],["蛇骨婆","蛇の妖怪","jakotsubaba"]]]],
 "src": "鳥山石燕の妖怪画集、各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a silk obi sash transforming into a serpent and slithering across tatami mats in a dim room at night, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["癒やし"],["嫉妬","執着"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "体じゅうに目がたくさんある妖怪で、昼はまぶしいので隠れ、夜になると出てくるといわれます。江戸時代の絵などにも百の目をもつ姿の妖怪が描かれており、近代の妖怪図鑑で広く知られるようになりました。",
 "secs": [["伝承について","妖怪や妖精の話は、地域や時代によって内容が大きく異なります。"]],
-"rel": [["日本の妖怪",{"$ref":"RYO"}],["ゆかりの妖怪",[["目目連","目の妖怪","mokumokuren"],["手の目","目の妖怪","tenome"]]]],
+"rel": [["ゆかりの妖怪",[["目目連","目の妖怪","mokumokuren"],["手の目","目の妖怪","tenome"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, 百目, a Japanese yokai, 全身の目, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["恐れ"]],

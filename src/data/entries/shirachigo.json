@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "白い布をかぶった子どもの姿で鳥山石燕に描かれた妖怪です。どのような妖怪なのか、くわしいことは伝わっていません。",
 "secs": [["伝承について","妖怪の話は、地域や時代によって内容が大きく異なります。鳥山石燕の妖怪画には、石燕の創作とされるものも含まれます。"]],
-"rel": [["日本の妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["座敷童子","子どもの姿の精霊","zashiki"]]]],
+"rel": [["ゆかりの存在",[["座敷童子","子どもの姿の精霊","zashiki"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, 白児, Japanese yokai, eerie but not gory, 白い布, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],[]],

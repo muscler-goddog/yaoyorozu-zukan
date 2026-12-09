@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "赤やオレンジ色のカルセドニー（玉髄）で、古代エジプトやメソポタミアでお守りや印章に使われてきた、とても歴史の古い石です。パワーストーンの世界では、勇気と行動力の石とされます。",
 "secs": [["ナポレオンの印章","ナポレオンがカーネリアンの印章を身につけていたという言い伝えもあります。"]],
-"rel": [["パワーストーン",{"$ref":"RST"}],["カルセドニーのなかま",[["サードオニキス","しま模様","sardonyx"]]]],
+"rel": [["カルセドニーのなかま",[["サードオニキス","しま模様","sardonyx"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, translucent orange carnelian cabochons glowing like a sunset, soft studio light, dark velvet background, no text. --ar 3:4",
 "sym": "オレンジ色の玉髄"

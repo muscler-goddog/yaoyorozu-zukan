@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ANG"},
 "lead": "天使の九階級の第5位で、奇跡を起こしたり、自然の力をあやつったりする天使とされます。人々に勇気や恵みを与える存在と考えられました。名前の「ヴァーチャー」は、ラテン語で「力・徳」を意味します。",
 "secs": [["昇天の天使","伝統的な解釈では、キリストが天に昇るときに付き添った二人の天使がこの階級に属するとも考えられました。"]],
-"rel": [["大天使",{"$ref":"RANG"}],["天使の九階級",[["セラフィム","第1位","seraphim"],["ケルビム","第2位","cherubim"],["ソロネ","第3位","thrones"],["ドミニオン","第4位","dominions"],["ヴァーチャー","第5位","virtues"],["パワー","第6位","powers"],["プリンシパリティ","第7位","principalities"]]]],
+"rel": [["天使の九階級",[["セラフィム","第1位","seraphim"],["ケルビム","第2位","cherubim"],["ソロネ","第3位","thrones"],["ドミニオン","第4位","dominions"],["ヴァーチャー","第5位","virtues"],["パワー","第6位","powers"],["プリンシパリティ","第7位","principalities"]]]],
 "src": "偽ディオニシウス・アレオパギタ『天上位階論』（5〜6世紀）、新約聖書。",
 "prompt": "Renaissance oil painting with luminous light, a radiant angel of virtue surrounded by golden light performing a miracle, flowers blooming and light pouring onto the earth, noble and serene, no text. --ar 3:4",
 "sym": "奇跡の光"

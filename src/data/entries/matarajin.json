@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "天台宗の念仏道場・常行堂の守護神で、慈覚大師円仁が唐から帰る船の中で、そのお告げを受けたと伝わります。本尊・阿弥陀如来の背後（後戸）にひそかにまつられ、鼓を打つ姿で描かれることもあります。正体ははっきりせず、「日本でもっともなぞめいた神」の一つといわれます。",
 "secs": [["牛祭","京都・広隆寺の牛祭は、摩多羅神にふんした人が牛に乗り、ふしぎな祭文を読み上げる奇祭として知られていました。"],["芸能の神","後戸の神として芸能とも結びつき、能楽の世界でも重んじられた「宿神」と同じ神とする説もあります。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの仏・神",[["阿弥陀如来","前にまつられる","amida"],["新羅明神","同じく船中で感得","shiragimyojin"],["赤山明神","円仁ゆかりの神","sekizanmyojin"]]]],
+"rel": [["ゆかりの仏・神",[["阿弥陀如来","前にまつられる","amida"],["新羅明神","同じく船中で感得","shiragimyojin"],["赤山明神","円仁ゆかりの神","sekizanmyojin"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Matarajin, a mysterious smiling deity in Chinese court robes beating a hand drum, with two dancing attendants, behind a temple hall in moonlight, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心","守護"],["うそ"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ヘシオドスは、天から落とした青銅の金床が9日9夜かかって大地に届き、そこからさらに9日9夜落ちてようやく届く深い奈落と語ります。ゼウスはティターン神族を倒してここに閉じ込めました。原初の神としてガイアとのあいだに怪物テュポンをもうけたとされます。",
 "secs": [],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["カオス","同じ原初の神","chaos"],["ガイア","テュポンの母","gaia"],["テュポン","子","typhon"],["ハデス","冥界の王","hades"]]]],
+"rel": [["ゆかりの存在",[["カオス","同じ原初の神","chaos"],["ガイア","テュポンの母","gaia"],["テュポン","子","typhon"],["ハデス","冥界の王","hades"]]]],
 "src": "ヘシオドス『神統記』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Tartarus, a deep abyss beneath the underworld personified as a shadowy primordial presence, bronze gates, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["恐れ","孤独"]],

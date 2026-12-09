@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "小さな体に大きな顔、舌を出したおどけた表情の神です。こわい顔で悪霊や蛇を追いはらうと信じられ、家庭や子ども、お産の守り神として人々に親しまれました。音楽や踊りも大好きです。",
 "secs": [["音楽と踊り","ベスはタンバリンなどの楽器を手に踊る姿でも描かれ、楽しいお祭りの神としても親しまれました。"],["家のお守り","ベスの姿は、ベッドや鏡、化粧道具など、身の回りの品によく彫られました。"]],
-"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["守り神",[["タウエレト","いっしょにお産を守る","taweret"],["鬼子母神","子どもの守り","kishimojin"]]]],
+"rel": [["守り神",[["タウエレト","いっしょにお産を守る","taweret"],["鬼子母神","子どもの守り","kishimojin"]]]],
 "src": "古代エジプトの神話と信仰。",
 "prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, Bes, a cheerful bearded dwarf god sticking out his tongue and dancing with a tambourine, protecting a family home, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

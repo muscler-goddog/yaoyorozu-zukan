@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "マレーシアやインドネシアの伝承に出てくる、子どものような姿の小鬼です。呪術によってつくられ、主人の命令でほかの家からお金を盗んでくると言われます。トヨルは子どものように遊び好きなので、床に緑豆をまいたり、おもちゃを置いたりすると、気をとられて盗みを忘れると伝わります。",
 "secs": [],
-"rel": [["世界の妖怪",{"$ref":"RSEKAI"}],["ゆかりの存在",[["ポンティアナック","マレーの幽霊","pontianak"],["座敷童子","家にいる子どもの妖怪","zashiki"]]]],
+"rel": [["ゆかりの存在",[["ポンティアナック","マレーの幽霊","pontianak"],["座敷童子","家にいる子どもの妖怪","zashiki"]]]],
 "src": "マレーシア・インドネシアの民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Toyol, a small mischievous child-like spirit with a bald head tiptoeing past scattered green beans and toys in a Malay wooden house at night, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],["欲"]],

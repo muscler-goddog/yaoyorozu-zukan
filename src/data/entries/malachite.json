@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "銅をふくむ鉱物で、濃い緑とうすい緑のしま模様が、孔雀の羽のように見えることから和名を「孔雀石」といいます。古代エジプトでは、すりつぶしてアイシャドウの顔料にも使われました。",
 "secs": [["日本画の緑","岩絵具の「岩緑青」は、マラカイトをくだいて作られます。"]],
-"rel": [["パワーストーン",{"$ref":"RST"}],["緑の石",[["エメラルド","緑の宝石","emerald"],["サーペンティン","パワーストーン","serpentine"]]]],
+"rel": [["緑の石",[["エメラルド","緑の宝石","emerald"],["サーペンティン","パワーストーン","serpentine"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, polished malachite with swirling bands of deep green like peacock feathers, soft studio light, dark velvet background, no text. --ar 3:4",
 "sym": "緑の同心円模様"

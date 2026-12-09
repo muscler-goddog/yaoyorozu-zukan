@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "ブラジルの先住民トゥピの伝承から広まった森の守り手です。燃えるような赤い髪の少年の姿で、足が後ろ向きについているため、足あとをたどった人は逆の方向へ迷いこんでしまいます。必要以上に動物を狩ったり、木を切ったりする者を迷わせて、森を守ると言われます。",
 "secs": [],
-"rel": [["世界の妖怪",{"$ref":"RSEKAI"}],["ゆかりの存在",[["サシ・ペレレ","ブラジルの民話の存在","saci"],["ボイタタ","ブラジルの森を守る火の蛇","boitata"]]]],
+"rel": [["ゆかりの存在",[["サシ・ペレレ","ブラジルの民話の存在","saci"],["ボイタタ","ブラジルの森を守る火の蛇","boitata"]]]],
 "src": "ブラジルの民間伝承（16世紀のアンシエタ神父の書簡にも名が見える）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Curupira, a wild red-haired boy with backward-facing feet guarding animals in a lush Amazon rainforest, footprints pointing the wrong way, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","癒やし"],["試練"]],

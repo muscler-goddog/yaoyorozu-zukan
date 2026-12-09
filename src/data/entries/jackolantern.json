@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "アイルランドの昔話で、悪魔をだました男ジャックが、死後に天国にも地獄にも入れず、くり抜いたカブに燃えさしを入れた灯りを手に、今もさまよっていると語られます。夜の湿地に見える鬼火の呼び名でもあります。移民とともにアメリカへ渡り、ハロウィンのカボチャの灯りになりました。",
 "secs": [],
-"rel": [["精霊",{"$ref":"RSEIREI"}],["ゆかりの存在",[["ウィル・オ・ウィスプ","夜の湿地の光","wisp"],["ボイタタ","夜の野の光と結びつく火の蛇","boitata"]]]],
+"rel": [["ゆかりの存在",[["ウィル・オ・ウィスプ","夜の湿地の光","wisp"],["ボイタタ","夜の野の光と結びつく火の蛇","boitata"]]]],
 "src": "アイルランドの民話、イギリスの民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Jack-o'-lantern, a wandering ghostly man holding a glowing carved turnip lantern across a misty Irish bog at night, orange glow, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心","直感"],["迷い"]],

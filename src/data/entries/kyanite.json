@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "細長い板のような青い結晶をつくる鉱物です。同じ結晶でも、長い方向にはナイフで傷がつくのに、横の方向には傷がつかないほど硬いという、方向によって硬さが大きく違う性質をもっています。",
 "secs": [],
-"rel": [["パワーストーン",{"$ref":"RST"}],["ゆかりの存在",[["ラピスラズリ","青い石","lapis"]]]],
+"rel": [["ゆかりの存在",[["ラピスラズリ","青い石","lapis"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, long blade-like deep blue kyanite crystals with silky streaks, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","直感"],[]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "『大祓詞』に登場する祓戸四神の一柱です。速開都比売が飲みこんだ罪けがれを、息吹の出入り口（気吹戸）にいる神が、根の国・底の国という地下の世界まで、ふうっと吹き放ってしまうといわれます。",
 "secs": [["人形に息を吹く","大祓で人形（ひとがた）に息を吹きかけるのは、自分の中のけがれを息とともに移すためといわれます。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["祓戸四神",[["瀬織津姫","川の流れで海へ","seoritsu"],["速開都比売","海の底で飲みこむ","hayaakitsu"],["気吹戸主","息吹で根の国へ","ibukidonushi"],["速佐須良比売","さすらって消す","hayasasura"]]],["風のなかま",[["志那都比古神","風の神","shinatsuhiko"]]]],
+"rel": [["祓戸四神",[["瀬織津姫","川の流れで海へ","seoritsu"],["速開都比売","海の底で飲みこむ","hayaakitsu"],["気吹戸主","息吹で根の国へ","ibukidonushi"],["速佐須良比売","さすらって消す","hayasasura"]]],["風のなかま",[["志那都比古神","風の神","shinatsuhiko"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、『延喜式』、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Ibukidonushi, a mighty spirit at a cave gateway exhaling a great wind that blows dark mist downward into the depths, swirling air currents, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化"],[]],

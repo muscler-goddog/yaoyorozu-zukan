@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "イングランド南西部に伝わる小さな妖精で、とがった耳と帽子の姿で描かれます。いたずら好きで、旅人を道に迷わせることがあり、これを「ピクシー・レッド（ピクシーに導かれる）」といいます。上着を裏返しに着ると迷いから抜け出せるといわれます。",
 "secs": [["伝承について","妖怪や妖精の話は、地域や時代によって内容が大きく異なります。"]],
-"rel": [["妖精たち",{"$ref":"RFAI"}],["ゆかりの妖怪",[["フェアリー（妖精）","妖精","fairy"],["ウィル・オ・ウィスプ","道に迷わせる光","wisp"]]],["ゆかりの存在",[["サシ・ペレレ","ブラジルの伝承","saci"],["プーカ","妖怪","puca"],["グレムリン","妖怪","gremlin"]]]],
+"rel": [["ゆかりの妖怪",[["フェアリー（妖精）","妖精","fairy"],["ウィル・オ・ウィスプ","道に迷わせる光","wisp"]]],["ゆかりの存在",[["サシ・ペレレ","ブラジルの伝承","saci"],["プーカ","妖怪","puca"],["グレムリン","妖怪","gremlin"]]]],
 "src": "ヨーロッパの民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, ピクシー, a European folklore fairy creature, とがった帽子, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],["迷い"]],

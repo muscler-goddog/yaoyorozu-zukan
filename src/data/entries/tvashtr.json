@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "『リグ・ヴェーダ』に登場する、あらゆる形をつくりだす工匠の神です。インドラが竜ヴリトラを倒した雷の武器ヴァジュラも彼の作とされます。一方で、息子をインドラに殺されたため、仇をうつためにヴリトラを生み出したという神話もあります。",
 "secs": [],
-"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["ゆかりの存在",[["インドラ","武器を授けた神","indra"],["ヴリトラ","生み出したとされる竜","vritra"],["ヴィシュヴァカルマン","重ねられた工匠神","vishvakarma"]]]],
+"rel": [["ゆかりの存在",[["インドラ","武器を授けた神","indra"],["ヴリトラ","生み出したとされる竜","vritra"],["ヴィシュヴァカルマン","重ねられた工匠神","vishvakarma"]]]],
 "src": "『リグ・ヴェーダ』、ブラーフマナ文献。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Tvashtr, the divine craftsman forging a glowing thunderbolt weapon in a celestial workshop, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵"],["嫉妬"]],

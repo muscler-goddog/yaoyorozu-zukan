@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "太陽系でいちばん白く光を反射する天体の一つで、南極付近の割れ目から水蒸気や氷のつぶを宇宙へふき上げています。氷の下には海があると考えられ、生命の可能性が注目されています。名前はギリシャ神話の巨人ギガースの一人エンケラドスにちなみます。",
 "secs": [],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["土星","まわりを回る天体","saturn"],["ミマス","となりの衛星","mimas_moon"],["タイタン","土星最大の衛星","titan_moon"]]]],
+"rel": [["ゆかりの存在",[["土星","まわりを回る天体","saturn"],["ミマス","となりの衛星","mimas_moon"],["タイタン","土星最大の衛星","titan_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the brilliant white icy moon Enceladus spraying geysers of ice from its south pole into space, Saturn behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": ["浄化","迷い"],

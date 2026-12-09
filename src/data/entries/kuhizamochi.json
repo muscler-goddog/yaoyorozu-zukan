@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "河口の神から生まれた水の神の最後の一対で、「くひざ」は水を汲むためのひさご（ひょうたん）を表すとされます。水分神とならんで、田畑に水を配ることにかかわる神と考えられ、農業の神としても信仰されています。",
 "secs": [["ひょうたんの器","ひょうたんを割ってつくる柄杓は、昔から水を汲む道具として使われ、神事でも大切にされてきました。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["水分神","兄弟・水配りの神","mikumari"],["沫那芸神・沫那美神","兄弟","awanagi"]]]],
+"rel": [["ゆかりの神",[["水分神","兄弟・水配りの神","mikumari"],["沫那芸神・沫那美神","兄弟","awanagi"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, two gentle deities scooping clear water with gourd ladles into rice paddies, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","癒やし"],[]],

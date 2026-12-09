@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ヘリオスの妹で、夜になると銀の戦車に乗って空をわたる月の女神です。美しい羊飼いエンデュミオンに恋をし、ゼウスに頼んで彼を永遠の眠りにつかせ、毎晩会いに行ったといわれます。のちにアルテミスと同一視されました。",
 "secs": [["月の冠","セレネは頭に三日月の冠をのせた姿で描かれることが多く、月を表すシンボルになりました。"],["永遠の眠り","エンデュミオンの永遠の眠りの物語は、多くの絵画や詩の題材になりました。"]],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["月のなかま",[["アルテミス","同一視された","artemis"],["月","月","moon"],["嫦娥","中国の月の女神","joga"]]]],
+"rel": [["月のなかま",[["アルテミス","同一視された","artemis"],["月","月","moon"],["嫦娥","中国の月の女神","joga"]]]],
 "src": "ヘシオドス『神統記』、ホメロス、ギリシャ神話の伝承。",
 "prompt": "Classical Greek red-figure and Neoclassical painting style, Selene, a serene moon goddess with a crescent crown driving a silver chariot through the night sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "三日月の冠、銀の戦車"

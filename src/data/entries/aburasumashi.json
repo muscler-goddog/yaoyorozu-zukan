@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "熊本県天草の峠に伝わる妖怪で、老婆が孫に「昔ここには油瓶をさげた人が出たそうな」と話すと、「今も出るぞ」と言って現れたといわれます。油を盗んだ人の霊ともいわれ、昭和の妖怪漫画で知られるようになりました。",
 "secs": [["伝承について","妖怪や妖精の話は、地域や時代によって内容が大きく異なります。"]],
-"rel": [["日本の妖怪",{"$ref":"RYO"}],["ゆかりの妖怪",[["子泣き爺","同じく有名になった妖怪","konakijiji"]]]],
+"rel": [["ゆかりの妖怪",[["子泣き爺","同じく有名になった妖怪","konakijiji"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, 油すまし, a Japanese yokai, 油瓶, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],["欲"]],

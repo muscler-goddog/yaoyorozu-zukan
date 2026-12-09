@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "ソロモン72柱の5番目で、総裁の位をもつとされる悪魔です。大きなライオンの姿で現れ、人の姿にもなるといわれます。隠されたことを答え、病気を起こしたり治したりする秘密を知り、機械の技術を教え、人を別の姿に変えることもできると書かれています。",
 "secs": [["知識の悪魔","72柱の中には、技術や学問を教えるとされる悪魔が多く、マルバスもその一つです。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}]],
+"rel": [],
 "src": "17世紀の魔術書『ゴエティア（レメゲトン）』、ヨーハン・ヴァイヤー『悪魔の偽王国』（1577年）。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, a great maned lion beside ancient mechanical gears and alchemical vials in a dim workshop, mysterious rather than gory, no seals or sigils, no text. --ar 3:4",
 "energy": [["癒やし","知恵"],["迷い"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "空き家や古い屋敷の破れた障子の格子一つひとつに、たくさんの目が浮かんでこちらを見ている妖怪です。鳥山石燕が描いたことで知られ、碁打ちの念が碁盤の目から移ったものとも説明されています。",
 "secs": [["目の妖怪","一つ目小僧や百々目鬼など、日本には目にまつわる妖怪がたくさんいます。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["目の妖怪",[["一つ目小僧","大きな一つ目","hitotsume"]]]],
+"rel": [["目の妖怪",[["一つ目小僧","大きな一つ目","hitotsume"]]]],
 "src": "各地の民間伝承、妖怪画。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, an abandoned old room whose torn shoji paper screen is covered with many staring eyes in every lattice square, dim moonlight, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
 "energy": [["直感"],["恐れ"]]

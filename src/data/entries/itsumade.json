@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "『太平記』に、疫病がはやった年に宮中に現れ、「いつまで、いつまで」と鳴いた怪鳥の話があり、弓の名手・広有が射落としたと書かれています。鳥山石燕はこれを「以津真天」と名づけて描きました。放っておかれた亡きがらを「いつまで放っておくのか」と嘆く声とも解釈されます。",
 "secs": [["伝承について","妖怪の話は、地域や時代によって内容が大きく異なります。"]],
-"rel": [["日本の妖怪",{"$ref":"RYO"}],["ゆかりの妖怪",[["鵺","宮中に現れた怪物","nue"]]]],
+"rel": [["ゆかりの妖怪",[["鵺","宮中に現れた怪物","nue"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, 以津真天, a Japanese yokai, いつまでと鳴く声, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["悲しみ","執着"]],

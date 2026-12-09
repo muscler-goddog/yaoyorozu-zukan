@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "火の神カグツチを産んで苦しむイザナミから生まれた神で、鉱山や金属の神とされます。鍛冶や鋳物など、金属を扱う職人たちに古くから信仰され、現在も工場や製鉄所などでまつられています。",
 "secs": [["ふいご祭り","11月8日には、鍛冶屋や鋳物師などがふいごを清めて金山の神をまつる「ふいご祭り」が行われてきました。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["イザナギ・イザナミの子",[["伊邪那岐命","父","izanagi"],["伊邪那美命","母","izanami"]]],["自然の神",[["埴安神","土の神","haniyasu"],["一本だたら","鍛冶とつながる妖怪","ipponndatara"],["ヘマタイト","鉄の石","hematite"]]]],
+"rel": [["イザナギ・イザナミの子",[["伊邪那岐命","父","izanagi"],["伊邪那美命","母","izanami"]]],["自然の神",[["埴安神","土の神","haniyasu"],["一本だたら","鍛冶とつながる妖怪","ipponndatara"],["ヘマタイト","鉄の石","hematite"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Kanayama-hiko, a strong blacksmith god at a glowing forge hammering a sword, sparks flying, ore veins glittering in a mountain cave, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "金属、ふいご"

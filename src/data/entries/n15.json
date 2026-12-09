@@ -17,7 +17,7 @@
 "gnote": {"$ref":"NNOTE"},
 "lead": "旧暦の15日はほぼ満月にあたり、八月十五日の「十五夜」にはお月見をします。1月15日の小正月には小豆がゆを食べる風習があります。武家の男子の成人の儀式・元服は、15歳前後で行われることが多くありました。",
 "secs": [],
-"rel": [["数字",{"$ref":"RNUM"}],["ゆかりの存在",[["月","十五夜の満月","moon"],["5","15は5の3倍","n5"]]]],
+"rel": [["ゆかりの存在",[["月","十五夜の満月","moon"],["5","15は5の3倍","n5"]]]],
 "src": "数学・文化史の資料、各地の民俗。",
 "prompt": "Symbolic decorative illustration, the numeral 15 under a full autumn moon with susuki grass and moon-viewing dumplings, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["安らぎ","幸運"],[]],

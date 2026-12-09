@@ -17,7 +17,7 @@
 "gnote": "天使の役割や性格は、聖書・外典・のちの伝承によって説明が異なります。",
 "lead": "天使の九階級のいちばん下の位で、人間にもっとも近いところで、神のことばを伝えたり人々を助けたりする天使たちとされます。「エンジェル」はギリシャ語の「アンゲロス（使者）」に由来します。",
 "secs": [["天使の名前","天使の名前の多くは「〜エル（神）」で終わり、その天使の役割や性格を表しています。"]],
-"rel": [["天使たち",{"$ref":"RANG"}],["ゆかりの天使",[["アークエンジェル","第8位","archangel"],["守護天使","人を守る天使","guardian"]]]],
+"rel": [["ゆかりの天使",[["アークエンジェル","第8位","archangel"],["守護天使","人を守る天使","guardian"]]]],
 "src": "聖書、外典・偽典、ユダヤ教・キリスト教・イスラム教の伝承。",
 "prompt": "Renaissance sacred painting style with luminous gold light, エンジェル, a radiant angel with luminous wings, 白い翼, serene and majestic, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","安らぎ"],["孤独"]],

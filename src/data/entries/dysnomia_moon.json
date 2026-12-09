@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "準惑星エリスのまわりを回るただ一つの衛星です。名前は争いの女神エリスの娘で、「無法」をあらわす女神デュスノミアにちなみます。この衛星の動きから、エリスの重さがはかられました。",
 "secs": [],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["エリス","まわりを回る天体","eris"],["エリス","母星の準惑星","eris"]]]],
+"rel": [["ゆかりの存在",[["エリス","まわりを回る天体","eris"],["エリス","母星の準惑星","eris"]]]],
 "src": "国際天文学連合（IAU）の命名、NASAの資料、ハワイ・ラパヌイ・ギリシャの神話。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the dark moon Dysnomia circling the bright distant dwarf planet Eris, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": ["守護","怒り"],

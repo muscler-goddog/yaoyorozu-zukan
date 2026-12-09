@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "『古事記』では、ヤマトタケルが草薙剣を置いたまま素手で伊吹山の神を討ちに行くと、牛ほどもある白い猪が現れました。ヤマトタケルはこれを神の使いだと思い「帰りに殺そう」と言挙げしたため、神の降らせた激しい雹に打たれて正気を失い、これがもとで亡くなったと語られます。『日本書紀』では神は大蛇の姿で現れます。中世の物語では、八岐大蛇が伊吹大明神となり、その子が酒呑童子だとも語られました。",
 "secs": [],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["日本武尊","戦って敗れた英雄","yamatotakeru"],["草薙剣","置いていった剣","kusanagi"],["八岐大蛇","中世の物語で同じ神とされる","yamatanoorochi"],["酒呑童子","中世の物語で子とされる","shutendoji"]]]],
+"rel": [["ゆかりの存在",[["日本武尊","戦って敗れた英雄","yamatotakeru"],["草薙剣","置いていった剣","kusanagi"],["八岐大蛇","中世の物語で同じ神とされる","yamatanoorochi"],["酒呑童子","中世の物語で子とされる","shutendoji"]]]],
 "src": "『古事記』中巻、『日本書紀』景行天皇紀、御伽草子『伊吹童子』、伊吹山周辺の神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Ibuki Daimyojin, the wrathful god of Mount Ibuki as a gigantic white boar emerging from a violent hailstorm on the mountain slope, dark clouds, awe-inspiring, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["おごり","試練"]],

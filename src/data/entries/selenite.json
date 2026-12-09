@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "石膏（ジプサム）のうち、透明できれいな結晶をセレナイトと呼びます。名前はギリシャ神話の月の女神セレネに由来します。絹のようなつやのある白い棒状のものが人気ですが、やわらかく水にも弱いので、水洗いはできません。",
 "secs": [["巨大結晶の洞窟","メキシコのナイカ鉱山には、長さ10メートルをこえる巨大な石膏の結晶が並ぶ「結晶の洞窟」があります。"]],
-"rel": [["パワーストーン",{"$ref":"RST"}],["月の石",[["ムーンストーン","月の石","moonstone"],["月","月","moon"]]]],
+"rel": [["月の石",[["ムーンストーン","月の石","moonstone"],["月","月","moon"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, a glowing white selenite wand with silky luster under moonlight, soft studio light, dark velvet background, no text. --ar 3:4",
 "sym": "白い光の柱"

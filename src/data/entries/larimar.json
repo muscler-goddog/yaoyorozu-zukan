@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "ペクトライトという鉱物のうち、空色から水色のものをラリマーと呼びます。世界でもドミニカ共和国の山地でしか採れない、とても珍しい石です。白い模様が波のように見えます。",
 "secs": [["名前の由来","1970年代に再発見した人が、娘の名前「ラリサ」とスペイン語の海「マール」を合わせて名づけたといわれます。"]],
-"rel": [["パワーストーン",{"$ref":"RST"}],["海の石",[["アクアマリン","海の水の石","aquamarine"],["エンジェライト","パワーストーン","angelite"]]]],
+"rel": [["海の石",[["アクアマリン","海の水の石","aquamarine"],["エンジェライト","パワーストーン","angelite"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography, soft studio light, dark velvet background, a soft sky-blue larimar with white wave-like patterns resembling Caribbean water, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "水色に白い波模様"

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ティターン神族クリオスの子で、暁の女神エオスとのあいだに、北・西・南の風の神々と、明けの明星をはじめとする夜空の星々をもうけたとヘシオドスは語ります。夕暮れや星の空と結びつけられる神です。",
 "secs": [],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["エオス","妻","eos"],["ボレアス","子","boreas"],["ゼピュロス","子","zephyrus"],["ノトス","子","notus"],["クリオス","父","crius"]]]],
+"rel": [["ゆかりの存在",[["エオス","妻","eos"],["ボレアス","子","boreas"],["ゼピュロス","子","zephyrus"],["ノトス","子","notus"],["クリオス","父","crius"]]]],
 "src": "ヘシオドス『神統記』、アポロドーロス『ビブリオテーケー』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, a dusk god of stars with a mantle of twilight sky full of stars and gentle winds, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵"],[]],

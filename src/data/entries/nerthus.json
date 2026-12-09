@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "タキトゥスが伝える、北の海の島の森にまつられた大地の女神です。女神をのせた布で覆われた車が牝牛に引かれて村々をめぐるあいだ、人々は戦をやめ武器をしまって平和を祝いました。祭りのあとに車と女神を湖で洗った奴隷は、湖にのまれたと記されています。名前が北欧神話のニョルズと同じ語源と考えられています。",
 "secs": [],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["ニョルズ","名前のつながる神","njord"],["フレイ","豊穣の神","freyr"],["フレイヤ","豊穣の女神","freyja"]]]],
+"rel": [["ゆかりの存在",[["ニョルズ","名前のつながる神","njord"],["フレイ","豊穣の神","freyr"],["フレイヤ","豊穣の女神","freyja"]]]],
 "src": "タキトゥス『ゲルマニア』40章。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Epic Nordic mythological scene, Nerthus, an earth mother goddess hidden in a veiled sacred wagon drawn by white cows through a peaceful Germanic forest, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","安らぎ"],[]],

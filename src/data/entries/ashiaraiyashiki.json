@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "江戸の本所に伝わる七不思議の一つです。ある旗本の屋敷では、夜になると天井を破って毛むくじゃらの大きな足が下りてきて、「足を洗え」と大声で命じました。家の者が洗ってやると足は天井へ戻っていき、洗わずにいると暴れたといわれます。",
 "secs": [["本所七不思議","本所には、足洗邸のほか、置いてけ堀や狸囃子、送り提灯など、ふしぎな話が七つ伝わっています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["送り提灯","本所七不思議","okurichochin"]]]],
+"rel": [["ゆかりの存在",[["送り提灯","本所七不思議","okurichochin"]]]],
 "src": "各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a giant hairy foot crashing down through the wooden ceiling of an Edo samurai residence at night, startled servants with a water basin, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心","浄化"],["恐れ"]],

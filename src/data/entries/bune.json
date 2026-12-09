@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "ソロモン72柱の26番目で、公爵の位をもつとされる悪魔です。犬、グリフォン、人間の三つの頭をもつ竜の姿で現れ、高い声で話すといわれます。人に富と知恵、雄弁さを与え、死者のいる場所を変えるとも書かれています。",
 "secs": [["竜の姿","72柱の中でも珍しい竜の姿の悪魔です。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["竜のなかま",[["ティアマト","原初の竜","tiamat"],["グリフォン","頭の一つ","griffin"]]]],
+"rel": [["竜のなかま",[["ティアマト","原初の竜","tiamat"],["グリフォン","頭の一つ","griffin"]]]],
 "src": "17世紀の魔術書『ゴエティア（レメゲトン）』、ヨーハン・ヴァイヤー『悪魔の偽王国』（1577年）。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, a three-headed dragon with the heads of a dog, a griffin and a man coiled atop a hoard of gold in a dark cavern, mysterious rather than gory, no seals or sigils, no text. --ar 3:4",
 "energy": [["豊かさ","知恵"],["欲"]],

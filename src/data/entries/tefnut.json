@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "アトゥムから生まれた湿気と雨の女神で、獅子の頭をもつ姿で描かれます。神話では、テフヌトが怒ってエジプトを去り、南の遠い国へ行ってしまうと、エジプトから湿気が失われて乾いてしまいました。神々が説得してようやく連れ戻すと、ふたたび潤いがもどったといわれます。",
 "secs": [["遠方の女神","遠くへ去ってしまう女神を連れ戻すこの話は「遠方の女神」の神話と呼ばれ、ハトホルやセクメトの話とも重なっています。"],["双子","テフヌトとシューは、ふたごの夫婦神とされます。"]],
-"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["家族",[["シュー","夫","shu"],["アトゥム","父","atum"]]],["ゆかりの神",[["セクメト","獅子の女神","sekhmet"]]]],
+"rel": [["家族",[["シュー","夫","shu"],["アトゥム","父","atum"]]],["ゆかりの神",[["セクメト","獅子の女神","sekhmet"]]]],
 "src": "古代エジプトの神話と信仰。",
 "prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, Tefnut, a lioness-headed goddess with a sun disk crown pouring life-giving moisture, dew on papyrus, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

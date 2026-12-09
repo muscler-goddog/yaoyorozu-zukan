@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "ソロモン72柱の3番目で、君主（プリンス）の位をもつとされる悪魔です。善良な性質とされ、過去と未来のことを語り、なくした物や隠れた物のありかを見つけるといわれます。",
 "secs": [["水晶占い","後世の魔術書では、水晶玉に呼び出して占いに使う霊として書かれることもあります。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["見つける力",[["アンドロマリウス","盗まれた物を取り戻す","andromalius"],["水晶","水晶玉","crystal"]]]],
+"rel": [["見つける力",[["アンドロマリウス","盗まれた物を取り戻す","andromalius"],["水晶","水晶玉","crystal"]]]],
 "src": "17世紀の魔術書『ゴエティア（レメゲトン）』、ヨーハン・ヴァイヤー『悪魔の偽王国』（1577年）。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, mysterious rather than gory, no seals or sigils, a gentle mysterious figure revealed within a glowing crystal ball, lost objects floating around, candlelit study, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感","幸運"],["迷い"]],

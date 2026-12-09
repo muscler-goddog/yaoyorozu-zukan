@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "河口をつかさどる速秋津日子神と速秋津比売神から生まれた八柱の神のうち、最初の一対です。「沫（あわ）」は水の泡を表し、男神と女神の対で、流れる水の泡立ちをつかさどるとされます。",
 "secs": [["水の八柱","同じ父母から、水面（頬那芸・頬那美）、水の分かれ目（水分神）、水を汲むひさご（久比奢母智神）の神も生まれました。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["速秋津日子神・速秋津比売神","父母","hayaakitsu"],["頬那芸神・頬那美神","兄弟","tsuranagi"],["水分神","兄弟","mikumari"]]]],
+"rel": [["ゆかりの神",[["速秋津日子神・速秋津比売神","父母","hayaakitsu"],["頬那芸神・頬那美神","兄弟","tsuranagi"],["水分神","兄弟","mikumari"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, twin serene water deities rising from shimmering foam where a river meets the sea, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化","変化・再生"],["執着"]],

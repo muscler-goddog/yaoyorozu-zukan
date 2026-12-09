@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "鳥山石燕が描いた妖怪で、衣桁にかけておいた古い小袖の袖口から、白い手がすっと出てくるといいます。亡くなった人の着物には、その人の思いが残ると考えられていました。",
 "secs": [["形見の着物","亡くなった人の着物をお寺に納めたり、供養したりする習わしとも関わりがあると考えられています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["付喪神","道具の妖怪","tsukumogami"]]]],
+"rel": [["ゆかりの存在",[["付喪神","道具の妖怪","tsukumogami"]]]],
 "src": "鳥山石燕の妖怪画集、各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a pale ghostly hand reaching out from the sleeve of an elegant old kimono hanging on a lacquered rack in a dim room, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["癒やし"],["執着","悲しみ"]],

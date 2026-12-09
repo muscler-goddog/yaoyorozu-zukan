@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "北欧神話で、冥界の入り口にある洞窟グニパヘリルの前で吠えるとされる犬です。『グリームニルの言葉』では、犬の中で最もすぐれたものとされています。世界の終わりラグナロクでは鎖を断ち切り、戦の神テュールと相討ちになるとされます。",
 "secs": [],
-"rel": [["北欧の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["ヘル","冥界の女王","hel"],["テュール","戦う相手","tyr"],["フェンリル","ラグナロクの狼","fenrir"]]]],
+"rel": [["ゆかりの存在",[["ヘル","冥界の女王","hel"],["テュール","戦う相手","tyr"],["フェンリル","ラグナロクの狼","fenrir"]]]],
 "src": "『古エッダ』（巫女の予言、グリームニルの言葉）、スノッリ『ギュルヴィたぶらかし』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Garmr, a huge blood-chested hound chained at the mouth of a dark cave leading to the underworld, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","勇気"],["怒り"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "中国で富と財運をもたらす神々を「財神」と呼びます。なかでも有名なのが、黒い虎に乗り鞭を持つ武財神・趙公明で、小説『封神演義』にも登場します。商売人の守り神として、店や家にまつられています。",
 "secs": [["財神を迎える日","中国では旧正月の5日を財神の日とし、爆竹を鳴らして財神を迎え、一年の商売繁盛を祈る習わしがあります。"]],
-"rel": [["中国の神々",{"$ref":"RCHN"}],["ゆかりの存在",[["関羽（関帝）","武財神としても","kanu"],["大黒天","日本の福の神","daikoku"]]]],
+"rel": [["ゆかりの存在",[["関羽（関帝）","武財神としても","kanu"],["大黒天","日本の福の神","daikoku"]]]],
 "src": "中国の古典（『山海経』『淮南子』『史記』など）、各地の廟の由緒。",
 "prompt": "Traditional Chinese gongbi painting style with fine lines and mineral colors, Zhao Gongming, the Chinese god of wealth in black armor riding a black tiger and holding a whip, surrounded by gold ingots and coins, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","幸運"],["欲"]],

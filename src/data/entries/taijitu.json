@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ZNOTE"},
 "lead": "太極図は、円の中に白と黒の勾玉のような形が組み合わさった図です。中国の陰陽思想で、世界のすべては陰と陽という2つの力の組み合わせでできていて、そのバランスがたえず移り変わっていることを表しています。",
 "secs": [["陰と陽","陰は月・夜・静けさ・女性、陽は太陽・昼・動き・男性などを表します。白の中に黒い点、黒の中に白い点があるのは、陽がきわまると陰が生まれ、陰がきわまると陽が生まれることを示しているとされます。"],["日本の陰陽道","陰陽思想は日本に伝わり、五行説とあわせて陰陽道となりました。安倍晴明はその代表的な陰陽師です。"],["今の形","太極の考え方は古代の『易経』にさかのぼりますが、現在よく知られる白黒の図が広く使われるようになったのは、ずっと後の時代とされます。"]],
-"rel": [["図形",{"$ref":"RZU"}],["陰陽のつながり",[["安倍晴明","陰陽師","seimei"],["月","陰","moon"],["太陽","陽","sun"]]]],
+"rel": [["陰陽のつながり",[["安倍晴明","陰陽師","seimei"],["月","陰","moon"],["太陽","陽","sun"]]]],
 "src": "『易経』、中国思想の概説書。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, a taijitu yin-yang symbol formed by swirling white and ink-black clouds within a circle, with a sun and a crescent moon faintly at either side, ink wash style, gold leaf accents, soft light, transparent background, no text. --ar 3:4",
 "energy": [["安らぎ","変化・再生"],["迷い"]],

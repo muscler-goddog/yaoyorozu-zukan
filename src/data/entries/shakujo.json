@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HGNOTE"},
 "lead": "錫杖は、頭に大きな金属の輪がつき、そこに小さな輪（遊環）がいくつも通された杖です。歩くたびに輪が触れ合って鳴り、その音で山野の毒蛇や害虫を遠ざけ、托鉢では家の前に来たことを知らせたとされます。",
 "secs": [["地蔵菩薩の錫杖","地蔵菩薩は、右手に錫杖、左手に宝珠を持つ姿で表されます。錫杖を鳴らしながら六道をめぐり、苦しむ人々を救いに行くとされます。"],["山伏の錫杖","修験道の山伏も錫杖を持ち、山中の修行や祈祷で鳴らします。"]],
-"rel": [["神具・法具",{"$ref":"RHOGU"}],["錫杖のつながり",[["地蔵菩薩","錫杖を持つ菩薩","jizo"]]]],
+"rel": [["錫杖のつながり",[["地蔵菩薩","錫杖を持つ菩薩","jizo"]]]],
 "src": "仏具に関する資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, a Buddhist monk's shakujo staff with a large metal ring head and jingling smaller rings, standing on a mountain path in mist, soft golden glint, gold leaf accents, soft light, transparent background, no text. --ar 3:4",
 "energy": [["守護"],[]],

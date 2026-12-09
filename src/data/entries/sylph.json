@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "パラケルススの四大精霊のうち、風（空気）の精霊です。目に見えないほど軽やかで、空気の中を自由に飛び回るといわれます。のちの文学やバレエでは、すきとおった羽をもつ、はかなく美しい少女の姿で描かれるようになりました。",
 "secs": [["ことばの由来","「シルフ」の名前は、パラケルススがラテン語の「森の精」とギリシャ語の「蝶」などを組み合わせて作ったともいわれます。"],["ラ・シルフィード","19世紀のバレエ『ラ・シルフィード』は、風の精と青年の恋の物語です。"]],
-"rel": [["精霊",{"$ref":"RSEIREI"}],["四大精霊",[["ノーム","地","gnome"],["サラマンダー","火","salamander"],["ウンディーネ","水","undine"],["シルフ","風","sylph"]]],["風のなかま",[["志那都比古神","風の神","shinatsuhiko"],["風天","風の神","futen"]]]],
+"rel": [["四大精霊",[["ノーム","地","gnome"],["サラマンダー","火","salamander"],["ウンディーネ","水","undine"],["シルフ","風","sylph"]]],["風のなかま",[["志那都比古神","風の神","shinatsuhiko"],["風天","風の神","futen"]]]],
 "src": "パラケルスス『妖精の書』（16世紀）、ギリシャ神話、ヨーロッパの民間伝承。",
 "prompt": "Victorian storybook illustration style, luminous, Sylph, an airy translucent spirit with gossamer wings dancing on the breeze among clouds, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],[]]

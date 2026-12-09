@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "中国では「蛟（こう）」と呼ばれ、水中にすむ龍の一種で、洪水を起こすとされました。日本では「みずち」と読み、水の霊として語られます。『日本書紀』には、吉備の国の川にすんで人を苦しめた大虬（みずち）を、県守（あがたもり）という人物が退治した話が記されています。",
 "secs": [["蛟竜雲雨を得","水にひそむ蛟竜も、雲と雨を得れば天にのぼるということから、力のある人が機会を得て大きく活躍することのたとえになりました。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["龍のなかま",[["龍","東洋のドラゴン","ryu"],["応龍","翼のある龍","oryu"]]]],
+"rel": [["龍のなかま",[["龍","東洋のドラゴン","ryu"],["応龍","翼のある龍","oryu"]]]],
 "src": "中国の古典、『日本書紀』。",
 "prompt": "traditional East Asian ink and mineral pigment painting style, a sleek scaled water dragon without horns coiling beneath a dark river pool, mist and rain clouds gathering above, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","変化・再生"],[]],

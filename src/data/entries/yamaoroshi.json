@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "鳥山石燕が『百器徒然袋』に描いた妖怪で、頭の毛がおろし金のようにとげとげしたヤマアラシに似た姿です。名前は山から吹きおろす風「山颪」と、大根などを「おろす」道具をかけたものといわれます。",
 "secs": [["付喪神","長く使われた道具には魂が宿るとされ、石燕は『百器徒然袋』でさまざまな道具の妖怪を描きました。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["付喪神","道具の妖怪","tsukumogami"]]]],
+"rel": [["ゆかりの存在",[["付喪神","道具の妖怪","tsukumogami"]]]],
 "src": "鳥山石燕『百器徒然袋』。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a porcupine-like creature whose spiky head resembles a metal grater, standing in an Edo kitchen, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],["怒り"]],

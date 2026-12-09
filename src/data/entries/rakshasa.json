@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "インド神話に登場する鬼神で、姿を変えて人をまどわせ、ときに人を食べるおそろしい存在とされます。叙事詩『ラーマーヤナ』の魔王ラーヴァナは、ラークシャサの王で、英雄ラーマと戦いました。仏教に取り入れられると「羅刹」と呼ばれ、羅刹天は十二天の一つとして南西を守る守護神になりました。",
 "secs": [["羅刹女","『法華経』には、仏法を守ることを誓った十人の羅刹女（十羅刹女）も登場します。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["インドのつながり",[["ハヌマーン","ラーヴァナと戦った","hanuman"],["ヴィシュヌ","ラーマはその化身","vishnu"]]],["ゆかりの存在",[["羅刹鳥","中国","rasetsucho"],["ヴェーターラ","インドの伝承","vetala"]]]],
+"rel": [["インドのつながり",[["ハヌマーン","ラーヴァナと戦った","hanuman"],["ヴィシュヌ","ラーマはその化身","vishnu"]]],["ゆかりの存在",[["羅刹鳥","中国","rasetsucho"],["ヴェーターラ","インドの伝承","vetala"]]]],
 "src": "『ラーマーヤナ』、仏典。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, a fierce ten-headed demon king in golden armor on a palace in Lanka, Indian epic painting style, mysterious rather than gory, no seals or sigils, no text. --ar 3:4",
 "energy": [["変化・再生"],["怒り","うそ"]],

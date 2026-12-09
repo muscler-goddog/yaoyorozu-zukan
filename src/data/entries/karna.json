@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "クンティーが結婚前に生んで川に流した子で、御者の家で育ちました。身分を理由にさげすまれたところをドゥルヨーダナに救われ、恩義から最後まで彼の側で戦います。ほどこしを断らない誓いを守り、インドラに頼まれて命を守る鎧と耳飾りを差し出したことで知られます。",
 "secs": [],
-"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["ゆかりの存在",[["スーリヤ","父","surya"],["アルジュナ","宿命の好敵手","arjuna"],["クリシュナ","出生の秘密を明かした神","krishna"]]]],
+"rel": [["ゆかりの存在",[["スーリヤ","父","surya"],["アルジュナ","宿命の好敵手","arjuna"],["クリシュナ","出生の秘密を明かした神","krishna"]]]],
 "src": "『マハーバーラタ』。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Karna, a tragic warrior hero born with golden armor and earrings shining like the sun, standing proud at sunset, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","愛・ご縁"],["悲しみ","孤独"]],

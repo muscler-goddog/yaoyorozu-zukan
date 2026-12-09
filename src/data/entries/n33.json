@@ -17,7 +17,7 @@
 "gnote": {"$ref":"NNOTE"},
 "lead": "『法華経』の観世音菩薩普門品には、観音菩薩が救う相手に合わせて33の姿に変わると説かれています。このことから日本では、33か所の観音霊場をめぐる西国三十三所などの巡礼が生まれました。京都の三十三間堂も、この数にちなむといわれます。",
 "secs": [["数秘術の33","数秘術では、33は11・22と並ぶマスターナンバーとされ、無償の愛を表す数といわれます。数秘術は占いの一つで、科学的な根拠があるものではありません。"]],
-"rel": [["数字",{"$ref":"RNUM"}],["ゆかりの存在",[["聖観音","観音菩薩","shokannon"],["観音経","三十三の姿が説かれる経","kannongyo"],["11","マスターナンバー","n11"]]]],
+"rel": [["ゆかりの存在",[["聖観音","観音菩薩","shokannon"],["観音経","三十三の姿が説かれる経","kannongyo"],["11","マスターナンバー","n11"]]]],
 "src": "数学・文化史の資料、各地の民俗。",
 "prompt": "Symbolic decorative illustration, thirty-three small golden Kannon figures arranged around the number 33 in a serene temple hall, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","癒やし"],[]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "神々（デーヴァ）の師で、祈りのことばの主とされる聖仙・神です。『リグ・ヴェーダ』にもたたえられ、インド占星術では知恵と幸運をもたらす最も良い星とされます。アスラの師シュクラと対になります。",
 "secs": [],
-"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["ゆかりの存在",[["九曜","九つの星の神","kuyo"],["スーリヤ","九曜の中心の太陽","surya"]]]],
+"rel": [["ゆかりの存在",[["九曜","九つの星の神","kuyo"],["スーリヤ","九曜の中心の太陽","surya"]]]],
 "src": "プラーナ文献（『バーガヴァタ・プラーナ』『ヴィシュヌ・プラーナ』ほか）、インド占星術書。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, ブリハスパティ (Bṛhaspati), the Navagraha deity of the planet Jupiter, seated on a celestial vehicle among stars, symbolic colors of the planet, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","幸運"],[]],

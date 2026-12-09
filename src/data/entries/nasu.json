@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "ゾロアスター教で、人が亡くなるとすぐにハエの姿で北の方から飛んできて死体にとりつき、けがれを広めるとされる女の悪魔です。死体に触れることを強くいましめる教えのもとになり、犬に死体を見せる儀式でこの悪魔を追い払うとされました。",
 "secs": [],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["ドゥルジ","虚偽の悪魔","druj"],["アーリマン","悪の主","ahriman"]]]],
+"rel": [["ゆかりの存在",[["ドゥルジ","虚偽の悪魔","druj"],["アーリマン","悪の主","ahriman"]]]],
 "src": "ゾロアスター教の聖典『アヴェスター』（ウィーデーウダート）。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Persian miniature style, Nasu, a ghostly corpse demon in the form of a swarm of black flies from the north, a white dog standing guard, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化"],["恐れ"]],
