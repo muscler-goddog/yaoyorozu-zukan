@@ -13,8 +13,12 @@ if(document.addEventListener&&$("smodal")&&$("smodal").addEventListener){let tq=
   ssel();
   if(SWIDE()){const q0=$("sq"),row=document.createElement("div");row.className="sqrow";q0.before(row);row.append(q0,$("sgo"),$("sreset"))}
   $("sq").addEventListener("input",e=>{tq=e.target.value})};
- const open=()=>{tat=[...ga];tq=q;tt=tab;tg=[...gs];draw();$("smodal").hidden=false;document.documentElement.style.overflow="hidden";setTimeout(()=>$("smodal").classList.add("show"),10)};
- const close=()=>{$("smodal").classList.remove("show");document.documentElement.style.overflow="";setTimeout(()=>$("smodal").hidden=true,220)};
+ /* PCのトップページでは、検索窓のすぐ下にその場で開く（重ねて表示しない） */
+ const inlineOK=()=>window.matchMedia&&matchMedia("(min-width:768px)").matches&&$("spsearch")&&!location.hash.slice(1);
+ const open=()=>{const m=$("smodal");if(!m.hidden&&m.classList.contains("inline")){close();return}tat=[...ga];tq=q;tt=tab;tg=[...gs];
+  if(inlineOK()){$("spsearch").after(m);m.classList.add("inline");$("spcond").setAttribute("aria-expanded","true")}else{document.body.append(m);m.classList.remove("inline");document.documentElement.style.overflow="hidden"}
+  draw();m.hidden=false;setTimeout(()=>m.classList.add("show"),10);if(m.classList.contains("inline")){const r=m.getBoundingClientRect();if(r.top<70||r.top>innerHeight*.6)window.scrollTo({top:scrollY+$("spsearch").getBoundingClientRect().top-80,behavior:"smooth"})}};
+ const close=()=>{const m=$("smodal");m.classList.remove("show");document.documentElement.style.overflow="";$("spcond")&&$("spcond").setAttribute("aria-expanded","false");if(m.classList.contains("inline")){m.hidden=true;return}setTimeout(()=>m.hidden=true,220)};
  document.addEventListener("click",e=>{if(e.target.closest("[data-open-s]")){e.preventDefault();open();return}
   const rma=e.target.closest("[data-rma]");if(rma){setA(ga.filter(x=>x!==rma.dataset.rma));list();return}
   const rm=e.target.closest("[data-rm]");if(rm){const v=rm.dataset.rm;if(v==="q")q="";else setG(gs.filter(x=>x!==v));list();return}});
@@ -24,7 +28,7 @@ if(document.addEventListener&&$("smodal")&&$("smodal").addEventListener){let tq=
   const c=e.target.closest(".scat button");if(c){tt=c.dataset.c;$("sbody").querySelectorAll(".scat button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.c===tt));ssel()}});
  $("sreset").addEventListener("click",()=>{tat=[];tq="";tt="すべて";tg=[];draw()});
  $("sgo").addEventListener("click",()=>{vdLeaveFav();setA(tat);q=tq;setG(tg);if(tab!==tt){tab=tt;sub="";sub2="";grp=tt==="すべて"?"すべて":grpOf(tt)}save();close();
-  const go=()=>{renderTabs();list();const t=document.querySelector(".tabbar");t&&t.scrollIntoView({behavior:"smooth"})};
+  const go=()=>{renderTabs();list();const t=window.matchMedia&&matchMedia("(min-width:768px)").matches?$("count"):document.querySelector(".tabbar");t&&t.scrollIntoView({behavior:"smooth",block:"start"})};
   if(location.hash.slice(1)){location.hash="";setTimeout(go,60)}else go()});
  document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("smodal").hidden)close()});}
 document.addEventListener("click",ev=>{

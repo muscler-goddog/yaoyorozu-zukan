@@ -1,4 +1,4 @@
-const route=()=>{if($("cards")&&location.hash.slice(1)&&!isKinshipRoute())listPos={y:window.scrollY,n:cardsShown,sig:listSig()};stopCardObserver();spNavSync();if(isKinshipRoute()){$("back").hidden=true;top(true);document.title="家系図｜八百万図鑑";window.scrollTo(0,0);return}const id=location.hash.slice(1),e=byId[id];
+const route=()=>{{const m=$("smodal");if(m&&m.parentNode!==document.body){m.hidden=true;m.classList.remove("show","inline");document.body.append(m)}}if($("cards")&&location.hash.slice(1)&&!isKinshipRoute())listPos={y:window.scrollY,n:cardsShown,sig:listSig()};stopCardObserver();spNavSync();if(isKinshipRoute()){$("back").hidden=true;top(true);document.title="家系図｜八百万図鑑";window.scrollTo(0,0);return}const id=location.hash.slice(1),e=byId[id];
  if(e&&!detailReady(e)){loadDetail(e).then(()=>{if(location.hash.slice(1)===id)route()},()=>dataError(route));return}
  const tarotItem=id.startsWith("tarot/")?tarotById.get(id.slice(6)):null;
  if(tarotItem){$("back").hidden=true;$("app").innerHTML=tarotDetailMarkup(tarotItem);document.title=tarotItem.name+"｜八百万図鑑";window.scrollTo(0,0);return}
