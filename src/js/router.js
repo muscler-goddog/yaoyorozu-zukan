@@ -4,7 +4,7 @@ const route=()=>{{const m=$("smodal");if(m&&m.parentNode!==document.body){m.hidd
  if(tarotItem){$("back").hidden=true;$("app").innerHTML=tarotDetailMarkup(tarotItem);document.title=tarotItem.name+"｜八百万図鑑";window.scrollTo(0,0);return}
  if(id==="tarot"){$("back").hidden=true;$("app").innerHTML=tarotMarkup();bindTarotGroups();document.title="タロットカード｜八百万図鑑";window.scrollTo(0,0);return}
  if(id==="uranai"||id==="uranai-tarot"){vdLeaveFav();grp="占い";tab=id==="uranai-tarot"?"タロットカード":"すべて";sub="";sub2="";save()}
- if(id==="data"){$("back").hidden=false;dataPage();document.title="八百万図鑑 データ一覧";window.scrollTo(0,0);return}
+ if(id==="data"){$("back").hidden=false;const y=dataPage();document.title="データベース｜八百万図鑑";window.scrollTo(0,y||0);return}
  $("back").hidden=!e;
  let lp=null;
  if(e){page(e);placeTitle();document.fonts&&document.fonts.ready.then(placeTitle);document.title="八百万図鑑 "+e.name}else{lp=listPos&&listPos.sig===listSig()?listPos:null;listPos=null;listMinNext=lp?lp.n:0;top();paintTop();document.title="八百万図鑑"}

@@ -203,7 +203,82 @@ const rot=()=>{clearInterval(window._rot);const L=window._il||[];if(L.length<=3)
  window._rot=setInterval(()=>{const a=[...document.querySelectorAll(".show a.ch")];if(!a.length){clearInterval(window._rot);return}i=(i+1)%L.length;
   a.forEach(x=>x.classList.add("fade"));setTimeout(()=>{a.forEach((x,j)=>{const e=L[(i+j)%L.length];x.href="#"+e.id;x.setAttribute("aria-label",e.name);const im=x.querySelector("img");im.src=U(e.img.replace(".webp","_l.webp"));im.alt=e.name+"のイラスト"});requestAnimationFrame(()=>a.forEach(x=>x.classList.remove("fade")))},650)},5000)};
 /* ---------- router ---------- */
-const dataPage=()=>{const all=allEntries(),fe=fortuneEntries(),tsv=all.map(e=>e.name).join("\n");
- const fb=FORTUNE_SOURCES.map(src=>`${src.cat}${fe.filter(e=>e.fortune.src===src).length}件`).join("・");
- $("app").innerHTML=`<main class="wrap dpage"><h1>登録データ一覧（テスト）</h1><p>全${all.length}件（図鑑${E.length}件${fb?"＋"+fb:""}）。名前を1行に1件ずつ並べています。「コピー」で全件コピーできます。</p><div class="dbtn"><button id="dcopy" class="sgo">コピー</button><span id="dmsg"></span></div><textarea id="dtsv" readonly spellcheck="false">${esc(tsv)}</textarea></main>`;
- $("dcopy").addEventListener("click",async()=>{const t=$("dtsv");try{await navigator.clipboard.writeText(t.value);$("dmsg").textContent="コピーしました"}catch(_){t.select();document.execCommand&&document.execCommand("copy");$("dmsg").textContent="選択しました（コピーできない場合は長押しでコピー）"}})};
+/* ---------- データベース（#data）：全登録データの一覧・検索・絞り込み・並べ替え・CSV出力 ----------
+ 一覧の項目は起動時のデータ（E・占い専用データ）から作り、出典と登録日は data/db.json を開いたときに読む。
+ No. は一覧の既定の並び（トップの「すべて」と同じ順）で振る1からの連番。id・図鑑番号は表示しない。
+ 分からない項目は「未確認」と表示する（推測で埋めない）。 */
+const DB_NA="未確認";
+const DB_COLS=[["no","No."],["name","名前"],["grp","カテゴリ"],["kind","中分類"],["sub","小分類"],["region","国・地域"],["src","出典・根拠"],["date","登録日"]];
+/* 国・地域：基本情報の「地域」「伝わる地域」「原産」「主な産地」→ 地域名そのものの小分類（日本神話・中国妖怪など）の順に使う */
+const DB_REGION_FACTS=["地域","伝わる地域","原産","主な産地"];
+const DB_REGION_SUB={"神":{"日本神話":"日本","ギリシャ神話":"ギリシャ","北欧神話":"北欧","エジプト神話":"エジプト","ケルト神話":"ケルト","インド神話":"インド","メソポタミア神話":"メソポタミア","中国神話":"中国","朝鮮・チベット":"朝鮮・チベット","アイヌ":"日本（アイヌ）","東南アジア":"東南アジア","オセアニア":"オセアニア","南北アメリカ":"南北アメリカ","アフリカ":"アフリカ","中東・西アジア":"中東・西アジア","ヨーロッパ各地":"ヨーロッパ"},
+ "妖怪":{"日本妖怪":"日本","中国妖怪":"中国","欧州妖精":"ヨーロッパ"},"神獣・霊獣":{"東洋":"東洋","西洋":"西洋"},"花":{"日本の花":"日本"},"神具・法具":{"神道の神具":"日本"},"縁起物":{"日本の縁起物":"日本"}};
+let DB_META=null,DB_ROWS=null;
+const dbState={q:"",grp:"",kind:"",sub:"",region:"",date:"",k:"no",dir:1,y:0};
+const dbLoad=()=>DB_META?Promise.resolve(DB_META):dataFetch("data/db.json").then(d=>DB_META=d);
+const dbRowsBuild=()=>{const M=DB_META||{s:{},r:{},f:{}};
+ return allEntries().map((e,i)=>{let grp,kind,sub,region="",src="",date="";
+  if(e.fortune){grp=e.fortune.src.group;kind=e.fortune.src.cat;sub=e.fsub||"";date=(M.f||{})[e.fsub]||""}
+  else{kind=kd(e);grp=grpOf(kind);const T=TABS.find(t=>t[0]===kind),S=T&&T[2].find(x=>x[1](e));sub=S?S[0]:"";
+   const F=new Map(e.facts);region=DB_REGION_FACTS.map(k=>F.get(k)).find(Boolean)||((DB_REGION_SUB[kind]||{})[sub])||"";
+   src=M.s[e.id]||"";date=M.r[e.id]||""}
+  const alias=e.fortune?"":((e.facts.find(f=>f[0]==="別名")||[])[1]||"");
+  const r={e,no:i+1,name:e.name,yomi:e.yomi||"",grp:grp||DB_NA,kind:kind||DB_NA,sub:sub||DB_NA,region:region||DB_NA,src:src.replace(/<[^>]*>/g,"").trim()||DB_NA,date:date||DB_NA};
+  r.text=[r.name,r.yomi,alias,r.grp,r.kind,r.sub,r.region,r.src,r.date].join(" ").toLowerCase();return r})};
+/* 並べ替え：「未確認」は昇順・降順とも末尾。同じ値どうしは No. 順 */
+const dbCmp=(k,a,b,d)=>{if(k==="no")return (a.no-b.no)*d;const x=a[k],y=b[k];if(x===y)return a.no-b.no;if(x===DB_NA)return 1;if(y===DB_NA)return -1;
+ const c=k==="name"?(a.yomi||a.name).localeCompare(b.yomi||b.name,"ja"):k==="date"?(x<y?-1:1):x.localeCompare(y,"ja");return (c||a.no-b.no)*d};
+const dbView=()=>{const S=dbState,W=S.q.trim().toLowerCase().split(/[\s　]+/).filter(Boolean);
+ return DB_ROWS.filter(r=>(!S.grp||r.grp===S.grp)&&(!S.kind||r.kind===S.kind)&&(!S.sub||r.sub===S.sub)&&(!S.region||r.region===S.region)&&(!S.date||r.date===S.date)&&W.every(w=>r.text.includes(w)))
+  .sort((a,b)=>dbCmp(S.k,a,b,S.dir))};
+const dbOpts=(vals,cur,all)=>`<option value="">${all}</option>`+vals.map(v=>`<option value="${esc(v)}"${v===cur?" selected":""}>${esc(v)}</option>`).join("");
+const dbUniq=(L,k)=>[...new Set(L.map(r=>r[k]))];
+const naLast=f=>(a,b)=>(a===DB_NA)-(b===DB_NA)||f(a,b);
+const dbFilters=()=>{const S=dbState,R=DB_ROWS,inG=R.filter(r=>!S.grp||r.grp===S.grp),inK=inG.filter(r=>!S.kind||r.kind===S.kind);
+ $("dbg").innerHTML=dbOpts(dbUniq(R,"grp"),S.grp,"カテゴリ：すべて");
+ $("dbk").innerHTML=dbOpts(dbUniq(inG,"kind"),S.kind,"中分類：すべて");
+ $("dbs").innerHTML=dbOpts(dbUniq(inK,"sub").sort(naLast(()=>0)),S.sub,"小分類：すべて");
+ const cnt=new Map();for(const r of inK)cnt.set(r.region,(cnt.get(r.region)||0)+1);
+ $("dbr").innerHTML=dbOpts([...cnt.keys()].sort(naLast((a,b)=>cnt.get(b)-cnt.get(a)||a.localeCompare(b,"ja"))),S.region,"国・地域：すべて");
+ $("dbd").innerHTML=dbOpts(dbUniq(R,"date").sort(naLast((a,b)=>a<b?1:-1)),S.date,"登録日：すべて");
+ $("dbo").value=S.k+":"+S.dir};
+const dbRender=()=>{const L=dbView(),S=dbState,na=v=>v===DB_NA?" na":"";window._dbList=L;
+ $("dbcount").textContent=`${L.length.toLocaleString()}件${L.length<DB_ROWS.length?`（全${DB_ROWS.length.toLocaleString()}件中）`:""}`;
+ document.querySelectorAll(".db-table th").forEach(th=>th.setAttribute("aria-sort",th.dataset.k===S.k?(S.dir>0?"ascending":"descending"):"none"));
+ $("dbbody").innerHTML=L.length?L.map(r=>`<tr><td class="db-no">${r.no}</td><td class="db-name"><a href="#${esc(r.e.id)}">${esc(r.name)}</a></td><td class="db-c db-grp">${esc(r.grp)}</td><td class="db-c db-kind">${esc(r.kind)}</td><td class="db-c db-sub${na(r.sub)}">${esc(r.sub)}</td><td class="db-region${na(r.region)}">${esc(r.region)}</td><td class="db-src${na(r.src)}">${esc(r.src)}</td><td class="db-date${na(r.date)}">${esc(r.date)}</td></tr>`).join(""):`<tr class="db-empty"><td colspan="8">条件に合うデータがありません。</td></tr>`};
+const dbTable=sep=>{const q=v=>sep===","?`"${String(v).replace(/"/g,'""')}"`:String(v).replace(/[\t\r\n]+/g," ");
+ return [DB_COLS.map(c=>q(c[1])),...(window._dbList||[]).map(r=>DB_COLS.map(c=>q(r[c[0]])))].map(l=>l.join(sep)).join("\r\n")};
+const dataPage=()=>{const S=dbState;
+ $("app").innerHTML=`<main class="wrap dpage db"><h1>データベース</h1><p class="db-lead" id="dblead">読み込み中…</p>
+ <div class="db-tools"><input id="dbq" type="search" placeholder="名前・読み・別名・分類・地域・出典で検索" aria-label="データベースを検索" value="${esc(S.q)}" autocomplete="off">
+ <div class="db-sel"><select id="dbg" aria-label="カテゴリ"></select><select id="dbk" aria-label="中分類"></select><select id="dbs" aria-label="小分類"></select><select id="dbr" aria-label="国・地域"></select><select id="dbd" aria-label="登録日"></select>
+ <select id="dbo" aria-label="並べ替え">${DB_COLS.map(([k,n])=>`<option value="${k}:1">並べ替え：${n}${k==="no"?"順":k==="date"?"（古い順）":"（昇順）"}</option><option value="${k}:-1">並べ替え：${n}${k==="no"?"（逆順）":k==="date"?"（新しい順）":"（降順）"}</option>`).join("")}</select></div>
+ <div class="db-act"><span id="dbcount" aria-live="polite"></span><button type="button" id="dbclear">条件をクリア</button><button type="button" id="dbcopy">コピー</button><button type="button" id="dbcsv">CSV出力</button><span id="dmsg" aria-live="polite"></span></div></div>
+ <table class="db-table"><thead><tr>${DB_COLS.map(([k,n])=>`<th data-k="${k}" class="db-h-${k}" scope="col"><button type="button">${n}</button></th>`).join("")}</tr></thead><tbody id="dbbody"></tbody></table></main>`;
+ {const nv=document.querySelector("nav");nv&&document.querySelector(".db").style.setProperty("--db-top",(getComputedStyle(nv).position==="sticky"?nv.offsetHeight:0)+"px")}
+ const fe=fortuneEntries(),fb=FORTUNE_SOURCES.map(src=>`${src.cat}${fe.filter(e=>e.fortune.src===src).length}件`).join("・");
+ const start=failed=>{if(!$("dbbody"))return;DB_ROWS=DB_ROWS||dbRowsBuild();
+  $("dblead").textContent=`登録データ全${DB_ROWS.length.toLocaleString()}件（図鑑${E.length.toLocaleString()}件${fb?"＋"+fb:""}）の一覧です。名前を押すと詳細プロフィールを開きます。`+(failed?"出典・登録日を読み込めなかったため「未確認」と表示しています。":"");
+  dbFilters();dbRender()};
+ let tm=0;
+ $("dbq").addEventListener("input",ev=>{S.q=ev.target.value;clearTimeout(tm);tm=setTimeout(dbRender,150)});
+ const sel={dbg:"grp",dbk:"kind",dbs:"sub",dbr:"region",dbd:"date"};
+ document.querySelector(".db-sel").addEventListener("change",ev=>{const id=ev.target.id;
+  if(id==="dbo"){const [k,d]=ev.target.value.split(":");S.k=k;S.dir=+d}
+  else if(sel[id]){S[sel[id]]=ev.target.value;if(id==="dbg"){S.kind="";S.sub="";S.region=""}if(id==="dbk"){S.sub="";S.region=""}if(id==="dbs")S.region=""}
+  dbFilters();dbRender()});
+ document.querySelector(".db-table thead").addEventListener("click",ev=>{const th=ev.target.closest("th");if(!th)return;const k=th.dataset.k;
+  if(S.k===k)S.dir=-S.dir;else{S.k=k;S.dir=k==="date"?-1:1}$("dbo").value=S.k+":"+S.dir;dbRender()});
+ $("dbbody").addEventListener("click",ev=>{if(ev.target.closest("a"))S.y=window.scrollY});
+ $("dbclear").addEventListener("click",()=>{Object.assign(S,{q:"",grp:"",kind:"",sub:"",region:"",date:"",k:"no",dir:1});$("dbq").value="";dbFilters();dbRender()});
+ const msg=t=>{$("dmsg").textContent=t;clearTimeout(window._dbm);window._dbm=setTimeout(()=>{const m=$("dmsg");m&&(m.textContent="")},5000)};
+ $("dbcsv").addEventListener("click",()=>{const n=(window._dbList||[]).length,d=new Date(),p=x=>String(x).padStart(2,"0");
+  const url=URL.createObjectURL(new Blob(["﻿"+dbTable(",")+"\r\n"],{type:"text/csv;charset=utf-8"}));
+  const a=document.createElement("a");a.href=url;a.download=`八百万図鑑_データベース_${d.getFullYear()}${p(d.getMonth()+1)}${p(d.getDate())}.csv`;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),10000);
+  msg(`表示中の${n.toLocaleString()}件をCSVに書き出しました（保存されない場合は「コピー」で表計算ソフトに貼り付けられます）`)});
+ $("dbcopy").addEventListener("click",async()=>{const t=dbTable("\t"),n=(window._dbList||[]).length;
+  try{await navigator.clipboard.writeText(t);msg(`表示中の${n.toLocaleString()}件をコピーしました（表計算ソフトに貼り付けられます）`)}
+  catch(_){const ta=document.createElement("textarea");ta.value=t;ta.setAttribute("readonly","");ta.style.cssText="position:fixed;left:-9999px;top:0";document.body.append(ta);ta.select();let ok=false;try{ok=document.execCommand("copy")}catch(_){}ta.remove();msg(ok?`表示中の${n.toLocaleString()}件をコピーしました`:"コピーできませんでした。CSV出力をお使いください")}});
+ if(DB_META){start();return S.y}
+ dbLoad().then(()=>{DB_ROWS=null;start();if(S.y)window.scrollTo(0,S.y)},err=>{console.warn("data/db.json",err);start(true)});
+ return 0};
