@@ -208,7 +208,12 @@ const rot=()=>{clearInterval(window._rot);const L=window._il||[];if(L.length<=3)
  No. は一覧の既定の並び（トップの「すべて」と同じ順）で振る1からの連番。id・図鑑番号は表示しない。
  分からない項目は「未確認」と表示する（推測で埋めない）。 */
 const DB_NA="未確認";
-const DB_COLS=[["no","No."],["name","名前"],["grp","カテゴリ"],["kind","中分類"],["sub","小分類"],["region","国・地域"],["src","出典・根拠"],["date","登録日"]];
+const DB_COLS=[["no","No."],["name","名前"],["grp","カテゴリ"],["kind","中分類"],["sub","小分類"],["region","国・地域"],["src","出典・根拠"],["sho","象徴"],["sym","シンボル"],["date","登録日"]];
+/* 象徴は shocho、シンボルは詳細ページの「シンボル・持ち物」と同じ選び方（基本情報のシンボル・姿・持ち物など → sym、使い・乗り物を添える）。
+ タロットは絵柄（motif）をシンボル、大アルカナのテーマ（theme）を象徴とする */
+const dbSym=(e,s)=>{const re=kd(e)==="仏"?/^(シンボル|姿|姿・持ち物|武器|印)$/:/^(シンボル|姿|姿・持ち物|持ち物|武器|印)$/;
+ const pick=r=>{const o=[];for(const [a,v] of e.facts||[])if(r.test(a)&&v&&v!=="@keys"&&!o.includes(v))o.push(v);return o.slice(0,2).join("／")};
+ let y=pick(re)||s;const ride=pick(/(乗りもの|乗り物|使い|神使|聖獣|お供)/);if(ride)y=(y?y+"／":"")+"使い・乗り物："+ride;return y};
 /* 国・地域：基本情報の「地域」「伝わる地域」「原産」「主な産地」→ 地域名そのものの小分類（日本神話・中国妖怪など）の順に使う */
 const DB_REGION_FACTS=["地域","伝わる地域","原産","主な産地"];
 const DB_REGION_SUB={"神":{"日本神話":"日本","ギリシャ神話":"ギリシャ","北欧神話":"北欧","エジプト神話":"エジプト","ケルト神話":"ケルト","インド神話":"インド","メソポタミア神話":"メソポタミア","中国神話":"中国","朝鮮・チベット":"朝鮮・チベット","アイヌ":"日本（アイヌ）","東南アジア":"東南アジア","オセアニア":"オセアニア","南北アメリカ":"南北アメリカ","アフリカ":"アフリカ","中東・西アジア":"中東・西アジア","ヨーロッパ各地":"ヨーロッパ"},
@@ -217,14 +222,14 @@ let DB_META=null,DB_ROWS=null;
 const dbState={q:"",grp:"",kind:"",sub:"",region:"",date:"",k:"no",dir:1,y:0};
 const dbLoad=()=>DB_META?Promise.resolve(DB_META):dataFetch("data/db.json").then(d=>DB_META=d);
 const dbRowsBuild=()=>{const M=DB_META||{s:{},r:{},f:{}};
- return allEntries().map((e,i)=>{let grp,kind,sub,region="",src="",date="";
-  if(e.fortune){grp=e.fortune.src.group;kind=e.fortune.src.cat;sub=e.fsub||"";date=(M.f||{})[e.fsub]||""}
+ return allEntries().map((e,i)=>{let grp,kind,sub,region="",src="",date="",sho="",sym="";
+  if(e.fortune){grp=e.fortune.src.group;kind=e.fortune.src.cat;sub=e.fsub||"";date=(M.f||{})[e.fsub]||"";sho=e.fortune.item.theme||"";sym=e.fortune.item.motif||""}
   else{kind=kd(e);grp=grpOf(kind);const T=TABS.find(t=>t[0]===kind),S=T&&T[2].find(x=>x[1](e));sub=S?S[0]:"";
    const F=new Map(e.facts);region=DB_REGION_FACTS.map(k=>F.get(k)).find(Boolean)||((DB_REGION_SUB[kind]||{})[sub])||"";
-   src=M.s[e.id]||"";date=M.r[e.id]||""}
+   src=M.s[e.id]||"";date=M.r[e.id]||"";sho=(M.y||{})[e.id]||"";sym=dbSym(e,(M.m||{})[e.id]||"")}
   const alias=e.fortune?"":((e.facts.find(f=>f[0]==="別名")||[])[1]||"");
-  const r={e,no:i+1,name:e.name,yomi:e.yomi||"",grp:grp||DB_NA,kind:kind||DB_NA,sub:sub||DB_NA,region:region||DB_NA,src:src.replace(/<[^>]*>/g,"").trim()||DB_NA,date:date||DB_NA};
-  r.text=[r.name,r.yomi,alias,r.grp,r.kind,r.sub,r.region,r.src,r.date].join(" ").toLowerCase();return r})};
+  const r={e,no:i+1,name:e.name,yomi:e.yomi||"",grp:grp||DB_NA,kind:kind||DB_NA,sub:sub||DB_NA,region:region||DB_NA,src:src.replace(/<[^>]*>/g,"").trim()||DB_NA,sho:sho||DB_NA,sym:sym||DB_NA,date:date||DB_NA};
+  r.text=[r.name,r.yomi,alias,r.grp,r.kind,r.sub,r.region,r.src,r.sho,r.sym,r.date].join(" ").toLowerCase();return r})};
 /* 並べ替え：「未確認」は昇順・降順とも末尾。同じ値どうしは No. 順 */
 const dbCmp=(k,a,b,d)=>{if(k==="no")return (a.no-b.no)*d;const x=a[k],y=b[k];if(x===y)return a.no-b.no;if(x===DB_NA)return 1;if(y===DB_NA)return -1;
  const c=k==="name"?(a.yomi||a.name).localeCompare(b.yomi||b.name,"ja"):k==="date"?(x<y?-1:1):x.localeCompare(y,"ja");return (c||a.no-b.no)*d};
@@ -245,12 +250,12 @@ const dbFilters=()=>{const S=dbState,R=DB_ROWS,inG=R.filter(r=>!S.grp||r.grp===S
 const dbRender=()=>{const L=dbView(),S=dbState,na=v=>v===DB_NA?" na":"";window._dbList=L;
  $("dbcount").textContent=`${L.length.toLocaleString()}件${L.length<DB_ROWS.length?`（全${DB_ROWS.length.toLocaleString()}件中）`:""}`;
  document.querySelectorAll(".db-table th").forEach(th=>th.setAttribute("aria-sort",th.dataset.k===S.k?(S.dir>0?"ascending":"descending"):"none"));
- $("dbbody").innerHTML=L.length?L.map(r=>`<tr><td class="db-no">${r.no}</td><td class="db-name"><a href="#${esc(r.e.id)}">${esc(r.name)}</a></td><td class="db-c db-grp">${esc(r.grp)}</td><td class="db-c db-kind">${esc(r.kind)}</td><td class="db-c db-sub${na(r.sub)}">${esc(r.sub)}</td><td class="db-region${na(r.region)}">${esc(r.region)}</td><td class="db-src${na(r.src)}">${esc(r.src)}</td><td class="db-date${na(r.date)}">${esc(r.date)}</td></tr>`).join(""):`<tr class="db-empty"><td colspan="8">条件に合うデータがありません。</td></tr>`};
+ $("dbbody").innerHTML=L.length?L.map(r=>`<tr><td class="db-no">${r.no}</td><td class="db-name"><a href="#${esc(r.e.id)}">${esc(r.name)}</a></td><td class="db-c db-grp">${esc(r.grp)}</td><td class="db-c db-kind">${esc(r.kind)}</td><td class="db-c db-sub${na(r.sub)}">${esc(r.sub)}</td><td class="db-region${na(r.region)}">${esc(r.region)}</td><td class="db-src${na(r.src)}">${esc(r.src)}</td><td class="db-sho${na(r.sho)}">${esc(r.sho)}</td><td class="db-sym${na(r.sym)}">${esc(r.sym)}</td><td class="db-date${na(r.date)}">${esc(r.date)}</td></tr>`).join(""):`<tr class="db-empty"><td colspan="${DB_COLS.length}">条件に合うデータがありません。</td></tr>`};
 const dbTable=sep=>{const q=v=>sep===","?`"${String(v).replace(/"/g,'""')}"`:String(v).replace(/[\t\r\n]+/g," ");
  return [DB_COLS.map(c=>q(c[1])),...(window._dbList||[]).map(r=>DB_COLS.map(c=>q(r[c[0]])))].map(l=>l.join(sep)).join("\r\n")};
 const dataPage=()=>{const S=dbState;
  $("app").innerHTML=`<main class="wrap dpage db"><h1>データベース</h1><p class="db-lead" id="dblead">読み込み中…</p>
- <div class="db-tools"><input id="dbq" type="search" placeholder="名前・読み・別名・分類・地域・出典で検索" aria-label="データベースを検索" value="${esc(S.q)}" autocomplete="off">
+ <div class="db-tools"><input id="dbq" type="search" placeholder="名前・読み・別名・分類・地域・出典・象徴・シンボルで検索" aria-label="データベースを検索" value="${esc(S.q)}" autocomplete="off">
  <div class="db-sel"><select id="dbg" aria-label="カテゴリ"></select><select id="dbk" aria-label="中分類"></select><select id="dbs" aria-label="小分類"></select><select id="dbr" aria-label="国・地域"></select><select id="dbd" aria-label="登録日"></select>
  <select id="dbo" aria-label="並べ替え">${DB_COLS.map(([k,n])=>`<option value="${k}:1">並べ替え：${n}${k==="no"?"順":k==="date"?"（古い順）":"（昇順）"}</option><option value="${k}:-1">並べ替え：${n}${k==="no"?"（逆順）":k==="date"?"（新しい順）":"（降順）"}</option>`).join("")}</select></div>
  <div class="db-act"><span id="dbcount" aria-live="polite"></span><button type="button" id="dbclear">条件をクリア</button><button type="button" id="dbcopy">コピー</button><button type="button" id="dbcsv">CSV出力</button><span id="dmsg" aria-live="polite"></span></div></div>

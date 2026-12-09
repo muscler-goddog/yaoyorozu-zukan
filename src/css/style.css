@@ -424,6 +424,7 @@ nav .navr{display:flex;align-items:center;gap:14px}
 .db-no{color:var(--mut);text-align:right;font-variant-numeric:tabular-nums;width:3.5em}.db-h-no button{text-align:right}
 .db-name{min-width:8em}.db-name a{font-weight:700;text-decoration:none}.db-name a:hover{text-decoration:underline}
 .db-c{white-space:nowrap}.db-region{min-width:7em}.db-src{color:var(--mut);font-size:12.5px;min-width:14em}.db-date{white-space:nowrap;font-variant-numeric:tabular-nums}
+.db-sho{min-width:7.5em}.db-sym{color:var(--mut);font-size:12.5px;min-width:10em}
 .db-table td.na{color:var(--mut);opacity:.75}.db-empty td{text-align:center;color:var(--mut);padding:30px 8px}
 @media(max-width:700px){
  .dpage.db{padding:20px 12px 50px}.db-sel{grid-template-columns:1fr 1fr}
@@ -437,6 +438,8 @@ nav .navr{display:flex;align-items:center;gap:14px}
  .db-c{order:2;white-space:normal}.db-kind::before,.db-sub::before{content:"／";opacity:.7}
  .db-region{order:4;min-width:0;margin-right:12px}.db-region::before{content:"国・地域：";opacity:.7}
  .db-date{order:4}.db-date::before{content:"登録日：";opacity:.7}
+ .db-sho{order:4;min-width:0;margin-right:12px}.db-sho::before{content:"象徴：";opacity:.7}
+ .db-sym{order:5;flex-basis:100%;min-width:0;font-size:12px}.db-sym::before{content:"シンボル：";opacity:.7}
  .db-src{order:5;flex-basis:100%;min-width:0;font-size:12px}.db-src::before{content:"出典：";opacity:.7}
  .db-table td.na{opacity:.8}
  .db-empty{display:block!important;padding:0!important}.db-empty::before{display:none}.db-empty td{text-align:center;padding:24px 0!important}
