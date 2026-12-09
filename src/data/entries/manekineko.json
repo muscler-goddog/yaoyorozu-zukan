@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ENGNOTE"},
 "lead": "招き猫は、片手を挙げて手招きをしている猫の置物で、商売繁盛や開運の縁起物として、お店や家に飾られます。江戸時代に広まったとされ、発祥についてはいくつもの言い伝えがあります。",
 "secs": [["豪徳寺の話","東京・世田谷の豪徳寺には、彦根藩主の井伊直孝が寺の前を通りかかったとき、手招きする猫に誘われて寺に立ち寄ったところ、雷雨を避けることができたという話が伝わり、招福猫児（まねきねこ）がまつられています。"],["右手と左手","一般に、右手を挙げた猫はお金を、左手を挙げた猫は人（お客）を招くといわれます。両手を挙げたものもありますが、「お手上げ」に通じるとして好まない人もいます。"],["色の意味","白い猫は福、黒い猫は魔除け、赤い猫は病除けなど、色によって意味がちがうともいわれます。"]],
-"rel": [["縁起物",{"$ref":"RENGI"}]],
+"rel": [],
 "src": "豪徳寺の資料、民俗資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, a white beckoning maneki-neko cat figurine with one paw raised, red collar with a golden bell, holding a gold koban coin, cheerful and auspicious, gold leaf accents, soft light, transparent background, no text. --ar 3:4",
 "energy": [["豊かさ","幸運"],["欲"]],

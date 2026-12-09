@@ -17,7 +17,7 @@
 "gnote": "天使の役割や性格は、聖書・外典・のちの伝承によって説明が異なります。",
 "lead": "東方正教会で七大天使の一人とされる天使で、名前は「神をたたえる者」を意味します。右手に金の冠、左手にむちを持つ姿で描かれ、神のために働く人に冠で報い、怠ける心をむちで戒めるとされます。",
 "secs": [["天使の名前","天使の名前の多くは「〜エル（神）」で終わり、その天使の役割や性格を表しています。"]],
-"rel": [["天使たち",{"$ref":"RANG"}],["ゆかりの天使",[["バラキエル","七大天使","barachiel"],["ミカエル","七大天使","michael"]]]],
+"rel": [["ゆかりの天使",[["バラキエル","七大天使","barachiel"],["ミカエル","七大天使","michael"]]]],
 "src": "聖書、外典・偽典、ユダヤ教・キリスト教・イスラム教の伝承。",
 "prompt": "Renaissance sacred painting style with luminous gold light, イェフディエル, a radiant angel with luminous wings, 金の冠とむち, serene and majestic, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","豊かさ"],["怠け"]],

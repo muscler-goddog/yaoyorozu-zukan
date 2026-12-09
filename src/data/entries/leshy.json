@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "スラヴの人々に伝わる森の主で、名前は「森の者」を意味します。木と同じくらいの大きさにも、草ほどの小ささにもなれると言われ、森に入った人を迷わせます。迷ったときは服を裏返しに着ると抜け出せるとされ、猟師や羊飼いは供え物をして森での安全を願いました。",
 "secs": [],
-"rel": [["精霊",{"$ref":"RSEIREI"}],["ゆかりの存在",[["天狗","山の主","tengu"],["ドリュアス","木の精霊","dryad"],["ルサールカ","スラヴの水の精","rusalka"]]]],
+"rel": [["ゆかりの存在",[["天狗","山の主","tengu"],["ドリュアス","木の精霊","dryad"],["ルサールカ","スラヴの水の精","rusalka"]]]],
 "src": "ロシア・東ヨーロッパの民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Leshy, a tall shaggy forest lord with moss beard and bark-like skin blending into a deep Russian birch and pine forest, mysterious, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","直感"],["迷い"]],

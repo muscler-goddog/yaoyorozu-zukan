@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "イザナギが火の神カグツチを斬ったときの剣「天之尾羽張」が神となったものです。剣についた血から、建御雷神などの神々が生まれました。国譲りのとき、天の神々が使者を選ぶ相談をすると、自分の子の建御雷神を推薦したといわれます。",
 "secs": [["天の安の河","この神は、天の安の河の水をせき止めて道をふさぎ、岩屋にこもっていたので、ほかの神は近づけなかったと書かれています。"],["剣の名前","「尾羽張」は、刃の先が広がった剣の形を表すともいわれます。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["家族",[["建御雷神","子","takemikazuchi"]]],["ゆかりの神",[["火之迦具土神","斬られた火の神","kagutsuchi"]]],["イザナギ・イザナミの物語",[["伊邪那岐命","","izanagi"],["伊邪那美命","","izanami"]]]],
+"rel": [["家族",[["建御雷神","子","takemikazuchi"]]],["ゆかりの神",[["火之迦具土神","斬られた火の神","kagutsuchi"]]],["イザナギ・イザナミの物語",[["伊邪那岐命","","izanagi"],["伊邪那美命","","izanami"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Itsu-no-Ohabari, a gleaming broad-tipped divine sword glowing in a mountain cave by a dammed heavenly river, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "剣"

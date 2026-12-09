@@ -17,7 +17,7 @@
 "gnote": {"$ref":"NNOTE"},
 "lead": "一年は12か月、干支は十二支、星占いは十二星座と、12は暦や時のめぐりを表す数として世界中で使われてきました。月の満ち欠けが一年でおよそ12回くり返されることが、そのもとになったと考えられています。",
 "secs": [["神話と宗教の12","ギリシャのオリンポス十二神や、キリスト教のイエスの十二使徒など、12は「そろった全体」を表す数としても使われています。"]],
-"rel": [["数字",{"$ref":"RNUM"}],["ゆかりの存在",[["牡羊座","十二星座","aries"],["20","数字","n20"]]]],
+"rel": [["ゆかりの存在",[["牡羊座","十二星座","aries"],["20","数字","n20"]]]],
 "src": "数学・文化史の資料、各地の民俗。",
 "prompt": "Symbolic decorative illustration, a golden zodiac wheel with twelve divisions around the numeral 12, celestial clock, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["安らぎ","幸運"],[]],

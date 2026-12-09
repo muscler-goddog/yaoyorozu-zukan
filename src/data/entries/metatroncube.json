@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ZNOTE"},
 "lead": "メタトロンキューブは、フラワーオブライフから取り出した13個の円の中心を、すべて直線で結んでできる図形です。立方体や正八面体など、プラトン立体を平面に描いた形が中に見つかることから、神聖幾何学で大切にされています。",
 "secs": [["名前の由来","ユダヤ教の伝承で神のそば近くに仕えるとされる大天使メタトロンの名で呼ばれます。ただし、古い宗教文献にこの図形が出てくるわけではなく、名付けは近代のスピリチュアル思想によるものです。"],["スピリチュアルでの説","この図を身につけたり眺めたりすると、悪いエネルギーを払い、守護を受けられるとされます。"]],
-"rel": [["図形",{"$ref":"RZU"}],["メタトロンのつながり",[["メタトロン","名前のもとの大天使","metatron"]]]],
+"rel": [["メタトロンのつながり",[["メタトロン","名前のもとの大天使","metatron"]]]],
 "src": "神聖幾何学の解説書、ユダヤ教の天使伝承の資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, Metatron's Cube, thirteen small circles connected by straight luminous lines forming nested hexagrams and cube outlines, glowing silver-blue and gold, gold leaf accents, soft light, transparent background, no text. --ar 3:4",
 "energy": [["守護","浄化"],[]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "『山海経』によると、炎帝の娘の女娃が東の海で遊んでいるうちにおぼれて亡くなり、精衛という鳥に生まれ変わりました。精衛は西の山から小枝や石をくわえて運び、自分を沈めた東の海を埋めようと、今もそれを続けているといわれます。",
 "secs": [["精衛填海","「精衛、海を埋む」は、どんなに難しくてもあきらめずに努力を続けることのたとえになりました。"]],
-"rel": [["中国の神々",{"$ref":"RCHN"}],["ゆかりの存在",[["神農（炎帝）","父","shinnou"],["夸父","挑み続ける巨人","kofu"]]]],
+"rel": [["ゆかりの存在",[["神農（炎帝）","父","shinnou"],["夸父","挑み続ける巨人","kofu"]]]],
 "src": "中国の古典（『山海経』『淮南子』『史記』など）、各地の廟の由緒。",
 "prompt": "Traditional Chinese gongbi painting style with fine lines and mineral colors, Jingwei, a small bird with a patterned head and white beak carrying a twig over a vast stormy eastern sea, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["悲しみ","執着"]],

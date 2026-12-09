@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "コラン・ド・プランシーの『地獄の辞典』で、魔女の集会「サバト」を取りしきる悪魔の総監とされます。三本の角をもつ黒い山羊の姿で、まん中の角に光がともり、集まった魔女たちはそこから火をもらったと書かれています。中世末から近世の魔女裁判の記録に見える、山羊の姿の悪魔のイメージを受けついだものです。",
 "secs": [],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["バフォメット","同じく山羊の姿の悪魔","baphomet"]]]],
+"rel": [["ゆかりの存在",[["バフォメット","同じく山羊の姿の悪魔","baphomet"]]]],
 "src": "コラン・ド・プランシー『地獄の辞典』（1818年、1863年版の挿絵）。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, 19th-century French engraving style, Leonard, a large black goat-headed demon with three horns and a candle flame burning between them, presiding over a night gathering, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["おごり"]],

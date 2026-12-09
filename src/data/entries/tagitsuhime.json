@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "宗像三女神の次女で、名前の「たぎつ」は水が激しく流れる様子を表すといわれます。筑前大島にある宗像大社中津宮にまつられています。",
 "secs": [["七夕の宮","中津宮の境内には天の川と呼ばれる川が流れ、牽牛社と織女社があることから、七夕伝説の地として知られています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["宗像三女神",[["タゴリヒメ","姉","tagorihime"],["イチキシマヒメ","妹","ichikishima"]]],["ゆかりの存在",[["宗像三女神","日本の神","munakata"]]]],
+"rel": [["宗像三女神",[["タゴリヒメ","姉","tagorihime"],["イチキシマヒメ","妹","ichikishima"]]],["ゆかりの存在",[["宗像三女神","日本の神","munakata"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Tagitsu-hime, a lively water goddess in flowing blue robes standing by a rushing stream on an island shrine, Milky Way above, sacred and dignified, no text, no anime style. --ar 3:4",
 "sym": "海、宗像"

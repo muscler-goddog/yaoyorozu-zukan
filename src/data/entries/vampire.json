@@ -17,7 +17,7 @@
 "gnote": "ヨーロッパの伝承の姿や性格は、地域や時代、物語によって大きく異なります。",
 "lead": "東ヨーロッパの民間伝承で、死んだ人がよみがえって夜な夜な人の血を吸うと恐れられた怪物です。にんにくや十字架をきらい、日の光を浴びると滅びるといわれます。1897年にブラム・ストーカーが小説『ドラキュラ』を書いたことで、マントをはおった貴族の姿が世界中に広まりました。",
 "secs": [["ドラキュラのモデル？","ドラキュラ伯爵の名前は、15世紀のワラキア公ヴラド3世（ヴラド・ドラキュラ）から取られたといわれますが、ヴラド自身に吸血の伝説があったわけではありません。"]],
-"rel": [["西洋の妖精・怪物",{"$ref":"RFAI"}],["夜のなかま",[["狼男","満月の怪物","werewolf"],["夢魔","夜の悪魔","muma"]]],["ゆかりの存在",[["アスワン","フィリピンの伝承","aswang"],["ストリゴイ","妖怪","strigoi"],["チュパカブラ","都市伝説","chupacabra"]]]],
+"rel": [["夜のなかま",[["狼男","満月の怪物","werewolf"],["夢魔","夜の悪魔","muma"]]],["ゆかりの存在",[["アスワン","フィリピンの伝承","aswang"],["ストリゴイ","妖怪","strigoi"],["チュパカブラ","都市伝説","chupacabra"]]]],
 "src": "ヨーロッパの民間伝承、19世紀の小説。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, an elegant pale vampire noble in a high-collared black cape standing in a gothic castle window under a full moon, bats in the sky, mysterious rather than gory, no seals or sigils, no text. --ar 3:4",
 "energy": [["変化・再生"],["執着","欲"]],

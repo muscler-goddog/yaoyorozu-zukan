@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ブーリの息子で、巨人ボルソルンの娘ベストラを妻とし、オーディン、ヴィリ、ヴェーの三兄弟をもうけました。名前のほかに伝わることはわずかです。",
 "secs": [],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["ブーリ","父","buri"],["ベストラ","妻","bestla"],["オーディン","子","odin"]]]],
+"rel": [["ゆかりの存在",[["ブーリ","父","buri"],["ベストラ","妻","bestla"],["オーディン","子","odin"]]]],
 "src": "スノッリ『散文のエッダ』「ギュルヴィたぶらかし」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Epic Nordic mythological scene, Borr, an ancient bearded Norse god, father of Odin, stern and dignified in furs, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","知恵"],[]],

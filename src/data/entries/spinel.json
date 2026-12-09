@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "赤やピンク、青などさまざまな色がある宝石で、赤いものはルビーとよく似ています。イギリス王室の大英帝国王冠を飾る「黒太子のルビー」は、のちの調査でスピネルだとわかりました。",
 "secs": [],
-"rel": [["パワーストーン",{"$ref":"RST"}],["ゆかりの存在",[["ルビー","よく似た宝石","ruby"]]]],
+"rel": [["ゆかりの存在",[["ルビー","よく似た宝石","ruby"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a brilliant red octahedral spinel crystal set in an antique royal crown, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","豊かさ"],[]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "『山海経』には肥遺という名の蛇が二か所に出てきます。西山経では太華の山にすむ六本足と四枚の翼をもつ蛇、北山経では渾夕の山にすむ一つの頭に二つの体をもつ蛇とされ、どちらも現れると大日照りになると書かれています。",
 "secs": [["二つの肥遺","同じ名前でも姿が異なるため、別の生き物とする見方と、同じ伝承の異なる形とする見方があります。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["応龍","雨を降らせる龍","oryu"]]]],
+"rel": [["ゆかりの存在",[["応龍","雨を降らせる龍","oryu"]]]],
 "src": "『山海経』西山経・北山経。",
 "prompt": "traditional East Asian ink and mineral pigment painting style, a six-legged four-winged serpent coiled on a sun-scorched mountain, cracked dry earth, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生"],["試練"]],

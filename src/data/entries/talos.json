@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "体に一本だけ通った血管をかかとの栓でふさいだ、青銅でできた巨人です。一日に三度クレタ島をめぐり、近づく船に岩を投げて島を守りました。アルゴ号の英雄たちが来たとき、魔女メデイアの術でかかとの栓を抜かれて倒れたと語られ、「最初のロボット」とも呼ばれます。",
 "secs": [],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["ヘパイストス","つくった神","hephaestus"],["ミノタウロス","クレタの怪物","minotaur"],["ゼウス","エウロペに贈ったとされる神","zeus"]]]],
+"rel": [["ゆかりの存在",[["ヘパイストス","つくった神","hephaestus"],["ミノタウロス","クレタの怪物","minotaur"],["ゼウス","エウロペに贈ったとされる神","zeus"]]]],
 "src": "アポロニオス『アルゴナウティカ』、アポロドーロス『ビブリオテーケー』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Talos, a towering bronze automaton giant striding around the coast of Crete hurling boulders at ships, glowing bronze, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["おごり"]],

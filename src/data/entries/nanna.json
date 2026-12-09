@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "メソポタミアの月の神で、三日月を舟に見立てて夜空をわたるといわれます。都市ウルの守り神で、巨大な階段状の神殿（ジッグラト）がささげられました。太陽神シャマシュや、イナンナの父とされます。",
 "secs": [["王女の神官","アッカドの王サルゴンの娘エンヘドゥアンナは、ウルでナンナの最高神官となり、世界で最初に名前の知られた作家ともいわれます。"],["ウルのジッグラト","イラク南部に残るウルのジッグラトは、ナンナにささげられた神殿です。"]],
-"rel": [["メソポタミア神話の神々",{"$ref":"RMESO"}],["家族",[["シャマシュ","子","shamash"],["イナンナ","子","inanna"]]],["月のなかま",[["月","月","moon"]]]],
+"rel": [["家族",[["シャマシュ","子","shamash"],["イナンナ","子","inanna"]]],["月のなかま",[["月","月","moon"]]]],
 "src": "シュメール・アッカドの粘土板文書、『ギルガメシュ叙事詩』『イナンナの冥界下り』。",
 "prompt": "Ancient Mesopotamian relief carving style with lapis and gold, Nanna, a bearded moon god sailing a crescent moon boat across the starry night above a ziggurat, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "三日月の舟"

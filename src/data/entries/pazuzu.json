@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "古代メソポタミアで信じられていた風の悪霊の王で、南西から吹く熱風とともにイナゴや飢饉、病気を運んでくるとおそれられました。一方で、妊婦や赤ちゃんを襲う女悪霊ラマシュトゥを追い払う力があると信じられ、パズズの頭をかたどったお守りが作られました。",
 "secs": [["映画『エクソシスト』","1973年の映画『エクソシスト』では、少女にとりつく悪霊としてパズズの像が登場し、世界的に知られるようになりました。"],["お守りのパズズ","パズズの頭部の小さな像は、妊婦のお守りとして身につけられたり、家につるされたりしたことが、出土品からわかっています。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["アヌンナキ","メソポタミアの神々","anunnaki"],["アマビエ","疫病除けの妖怪","amabie"]]]],
+"rel": [["ゆかりの存在",[["アヌンナキ","メソポタミアの神々","anunnaki"],["アマビエ","疫病除けの妖怪","amabie"]]]],
 "src": "古代メソポタミアの護符・碑文。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, Pazuzu, an ancient Mesopotamian wind demon with four wings, a lion-dog face, eagle talons and a scorpion tail, carved in the style of an Assyrian bronze relief, desert storm, mysterious rather than gory, no text. --ar 3:4",
 "energy": [["守護"],["怒り","恐れ"]]

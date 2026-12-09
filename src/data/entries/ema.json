@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ENGNOTE"},
 "lead": "絵馬は、願いごとや感謝のことばを書いて、神社やお寺に奉納する木の板です。昔は、神さまの乗り物として生きた馬を奉納していましたが、その代わりに木や土で作った馬、さらに馬の絵を描いた板を奉納するようになったのが始まりとされます。",
 "secs": [["古い絵馬","奈良時代の遺跡から、馬の絵を描いた板が見つかっており、絵馬の歴史は千年以上前にさかのぼります。"],["いろいろな絵馬","今では、干支の動物や、神社ゆかりの絵が描かれたものが多く、受験シーズンには天満宮に合格祈願の絵馬がたくさん奉納されます。"]],
-"rel": [["縁起物",{"$ref":"RENGI"}]],
+"rel": [],
 "src": "神社・民俗の資料、考古学の資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, wooden ema votive tablets with painted horses hanging in rows on a shrine rack, red and white cords, soft sunlight and fluttering paper, gold leaf accents, soft light, transparent background, no text. --ar 3:4",
 "energy": [["幸運","知恵"],[]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "中国の古い伝承で、世に害をなした四つの悪い怪物「四凶」の一つで、何でもむさぼり食う貪欲な怪物とされます。殷や周の時代の青銅器には、大きな目と角をもつ獣の顔の模様が多く刻まれていて、「饕餮文」と呼ばれています。",
 "secs": [["魔除けとして","何でも食べてしまう力から、悪いものも食べてしまう魔除けとして、器に刻まれたとも考えられています。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["獏","悪夢を食べる霊獣","baku"]]]],
+"rel": [["ゆかりの存在",[["獏","悪夢を食べる霊獣","baku"]]]],
 "src": "『春秋左氏伝』、殷周の青銅器。",
 "prompt": "Medieval bestiary illumination style with gold leaf, a stylized ancient bronze taotie mask motif with huge eyes and curling horns glowing on a ritual cauldron, dark museum light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "饕餮文（大きな目の獣面）"

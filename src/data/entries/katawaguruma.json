@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "近江国の甲賀などに伝わる妖怪です。夜になると、炎に包まれた片輪だけの車に乗った女が村を走り、その姿を見た者にはたたりがあると恐れられました。ある女が戸のすき間からのぞき見たところ、わが子がさらわれてしまい、反省の歌を詠んで戸に貼ると、子どもが返されたといいます。",
 "secs": [["輪入道との違い","同じく炎の車輪の妖怪に輪入道がいますが、そちらは車輪の真ん中に男の顔がある姿です。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["輪入道","炎の車輪の妖怪","wanyudo"],["朧車","牛車の妖怪","oboroguruma"]]]],
+"rel": [["ゆかりの存在",[["輪入道","炎の車輪の妖怪","wanyudo"],["朧車","牛車の妖怪","oboroguruma"]]]],
 "src": "『諸国里人談』、鳥山石燕の妖怪画。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a woman riding a single flaming wheel cart racing down a dark village road at night, villagers hiding behind shutters, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["恐れ"]],

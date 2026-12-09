@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "家屋そのものを守る神で、木材の神である屋船久久遅命と、稲（わら）の神である屋船豊宇気姫命の二柱からなります。木の柱とわらぶきの屋根でできた昔の家を表しているといわれます。家を建てるときの上棟祭（棟上げ）などでまつられます。",
 "secs": [["船と家","「屋船」という名前は、家を、人を乗せて守る船にたとえたものともいわれます。"],["上棟祭","棟上げのときに、もちや小銭をまく「もちまき」の風習が残る地域もあります。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["久久能智神","木の神","kukunochi"],["豊受大御神","稲と食物の神","toyouke"],["奥津日子神・奥津比売命","かまどの神","okitsuhiko"]]]],
+"rel": [["ゆかりの神",[["久久能智神","木の神","kukunochi"],["豊受大御神","稲と食物の神","toyouke"],["奥津日子神・奥津比売命","かまどの神","okitsuhiko"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, a gentle pair of house guardian deities above a newly framed wooden Japanese house during a ridgepole ceremony, rice straw roof, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "家、棟"

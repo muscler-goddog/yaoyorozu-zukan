@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ZNOTE"},
 "lead": "シードオブライフは、中心の円のまわりに、同じ大きさの6つの円を、それぞれが中心の円の中心を通るように重ねた図形です。6枚の花びらのような模様が現れ、これをさらに広げるとフラワーオブライフになります。",
 "secs": [["7つの円","中心とまわりで合わせて7つの円からできていることから、スピリチュアルの世界では、旧約聖書の天地創造の7日間と結びつけて語られることがあります。"],["身近な模様","コンパスで円を描くだけで作れる模様で、日本の伝統文様の「七宝（しっぽう）」とも形がよく似ています。"]],
-"rel": [["図形",{"$ref":"RZU"}]],
+"rel": [],
 "src": "神聖幾何学の解説書、文様の資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, seven overlapping golden circles forming a six-petaled rosette, the Seed of Life, drawn in luminous gold line on dark green, gold leaf accents, soft light, transparent background, no text. --ar 3:4",
 "energy": [["変化・再生"],[]],

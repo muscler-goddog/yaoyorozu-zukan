@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "掟の女神テミスとゼウスの娘たちで、季節の移り変わりと、人間の社会の秩序を守ります。ヘシオドスは、エウノミア（よい秩序）、ディケー（正義）、エイレーネー（平和）の三柱をあげています。英語の「アワー（時間）」の語源とされます。",
 "secs": [],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["テミス","母","themis"],["ゼウス","父","zeus"],["アストライア","同じく正義の女神","astraea"]]]],
+"rel": [["ゆかりの存在",[["テミス","母","themis"],["ゼウス","父","zeus"],["アストライア","同じく正義の女神","astraea"]]]],
 "src": "ヘシオドス『神統記』、ホメロス『イリアス』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, the Horae, three graceful goddesses of the seasons and order holding flowers, a scale and an olive branch, dancing in a ring, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["安らぎ","守護"],[]],

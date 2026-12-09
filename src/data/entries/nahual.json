@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "メキシコや中米で語られる存在で、動物に姿を変える力をもつ呪術師のことを指します。また、人が生まれたときから結ばれている分身のような動物を指すこともあり、その動物が傷つくと人も傷つくと考えられました。古代メソアメリカの信仰に根をもち、今も各地の伝承に残っています。",
 "secs": [],
-"rel": [["世界の妖怪",{"$ref":"RSEKAI"}],["ゆかりの存在",[["スキンウォーカー","動物に変わる者","skinwalker"],["狼男","動物に変わる者","werewolf"]]]],
+"rel": [["ゆかりの存在",[["スキンウォーカー","動物に変わる者","skinwalker"],["狼男","動物に変わる者","werewolf"]]]],
 "src": "メキシコ・中米の民間信仰、古代メソアメリカの信仰。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Nahual, a Mesoamerican shaman transforming into a jaguar amid jungle ruins and swirling mist, spirit-animal mood, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","直感"],["恐れ"]],

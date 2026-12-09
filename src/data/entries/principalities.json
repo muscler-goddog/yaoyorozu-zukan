@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ANG"},
 "lead": "天使の九階級の第7位で、下位の三つの階級（権天使・大天使・天使）の最初に置かれます。国や都市、民族などの大きな集まりを守り、その指導者たちを導く天使とされます。",
 "secs": [["下位の三隊","権天使・大天使・天使の三つは、人間の世界にもっとも近く、直接はたらきかける天使たちと考えられました。"]],
-"rel": [["大天使",{"$ref":"RANG"}],["天使の九階級",[["セラフィム","第1位","seraphim"],["ケルビム","第2位","cherubim"],["ソロネ","第3位","thrones"],["ドミニオン","第4位","dominions"],["ヴァーチャー","第5位","virtues"],["パワー","第6位","powers"],["プリンシパリティ","第7位","principalities"]]]],
+"rel": [["天使の九階級",[["セラフィム","第1位","seraphim"],["ケルビム","第2位","cherubim"],["ソロネ","第3位","thrones"],["ドミニオン","第4位","dominions"],["ヴァーチャー","第5位","virtues"],["パワー","第6位","powers"],["プリンシパリティ","第7位","principalities"]]]],
 "src": "偽ディオニシウス・アレオパギタ『天上位階論』（5〜6世紀）、新約聖書。",
 "prompt": "Renaissance oil painting with luminous light, an angel of the Principalities wearing a crown and holding a scepter, watching over a medieval city from the clouds, protective golden light, noble and serene, no text. --ar 3:4"
 }

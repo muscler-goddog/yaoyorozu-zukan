@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "旧約聖書の列王記で、セファルワイムの人々がまつった神として名前が出てきます。のちのキリスト教の悪魔学ではサタンに仕える地獄の高官とされ、19世紀の『地獄の辞典』では地獄の大法官として、ラバや孔雀の姿で描かれました。",
 "secs": [["伝承の違い","悪魔や悪霊の姿や役割は、時代や書物によって大きく異なります。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["モロク","同じく異教の神から悪魔へ","moloch"],["サタン","地獄の王","satan"]]]],
+"rel": [["ゆかりの存在",[["モロク","同じく異教の神から悪魔へ","moloch"],["サタン","地獄の王","satan"]]]],
 "src": "『レメゲトン』ゴエティア、ヴァイヤー『悪魔の偽王国』、聖書と外典、各地の伝承。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, アドラメレク, 孔雀, a legendary dark being, mysterious and imposing, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵"],["おごり"]],

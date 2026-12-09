@@ -17,7 +17,7 @@
 "gnote": {"$ref":"NNOTE"},
 "lead": "日本では長く20歳が成人の年齢とされ、「はたち」という特別な読み方があります。1月20日は正月の祝いをしめくくる「二十日正月」です。マヤ文明のように、手と足の指をあわせた20を基本に数える二十進法を使った文化もあります。",
 "secs": [],
-"rel": [["数字",{"$ref":"RNUM"}],["ゆかりの存在",[["10","20は10の2倍","n10"],["12","十二支","n12"]]]],
+"rel": [["ゆかりの存在",[["10","20は10の2倍","n10"],["12","十二支","n12"]]]],
 "src": "数学・文化史の資料、各地の民俗。",
 "prompt": "Symbolic decorative illustration, the numeral 20 with a coming-of-age kimono, twenty fingers and toes motif, Maya glyph accents, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","変化・再生"],[]],

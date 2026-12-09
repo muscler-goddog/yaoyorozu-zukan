@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "朝鮮半島では、結婚しないまま亡くなった人は思いを残し、鬼神（クィシン）となって祟ると考えられてきました。未婚の若い男の霊が総角鬼神で、未婚の女の霊（処女鬼神）と並んで恐れられました。そのため、亡くなった者どうしの結婚式をあげて霊を慰める習わしがありました。",
 "secs": [],
-"rel": [["世界の妖怪",{"$ref":"RSEKAI"}]],
+"rel": [],
 "src": "朝鮮半島の民間信仰（巫俗）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Chonggak gwisin, a melancholy ghost of a young unmarried Korean man with braided hair in pale clothes beneath a willow at dusk, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","癒やし"],["悲しみ","執着"]],

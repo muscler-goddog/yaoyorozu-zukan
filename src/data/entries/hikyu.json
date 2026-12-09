@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "中国の伝説上の獣で、古くは『史記』に、黄帝が戦いのために手なずけた猛獣の一つとして名前が見えます。のちの民間信仰では、金銀を食べても外に出さないため財をため込む霊獣とされ、金運を招く置物やお守りとして親しまれています。",
 "secs": [["魔除けとして","勇猛な獣であることから、悪いものを寄せつけない魔除けとしても飾られます。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["霊獣のなかま",[["麒麟","仁の霊獣","kirin"],["饕餮","四凶","toutetsu"]]]],
+"rel": [["霊獣のなかま",[["麒麟","仁の霊獣","kirin"],["饕餮","四凶","toutetsu"]]]],
 "src": "『史記』、中国の民間信仰・風水。",
 "prompt": "Medieval bestiary illumination style with gold leaf, a majestic winged lion-like Chinese guardian beast with a single horn, golden and jade colors, sitting on a pile of ancient coins, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","守護"],["欲"]],

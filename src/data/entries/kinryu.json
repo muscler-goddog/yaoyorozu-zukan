@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "金色に輝く龍の神で、繁栄や金運、物事が上向く「昇運」の象徴とされています。各地に金龍神社や金龍をまつる社があり、寺院の天井には金の龍が描かれることも多くあります。金の龍が天へ昇る姿は、成功や出世の願いを表します。",
 "secs": [["龍神信仰","日本では、龍は水の神として各地の神社でまつられ、色によって異なるご利益があると語られることもあります。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["白龍神","白い龍","hakuryu"],["黒龍神","黒い龍","kokuryu"],["龍神","龍の神","ryujin"],["黄龍","中央の黄金の龍","koryu"]]]],
+"rel": [["ゆかりの存在",[["白龍神","白い龍","hakuryu"],["黒龍神","黒い龍","kokuryu"],["龍神","龍の神","ryujin"],["黄龍","中央の黄金の龍","koryu"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, 金龍神, Japanese golden dragon deity, 金のうろこ, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","幸運"],["欲"]],

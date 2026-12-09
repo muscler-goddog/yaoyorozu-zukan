@@ -17,7 +17,7 @@
 "gnote": "ヨーロッパの伝承の姿や性格は、地域や時代、物語によって大きく異なります。",
 "lead": "アイルランドの民間伝承に登場する小さな妖精で、靴屋の仕事をしているといわれます。金のつぼをどこかに隠していて、つかまえると隠し場所を教えてくれますが、ちょっと目をそらしたすきに姿を消してしまいます。",
 "secs": [["聖パトリックの日","3月17日の聖パトリックの日には、緑の服とレプラコーンの姿がアイルランドのシンボルとして世界中で親しまれています。"]],
-"rel": [["西洋の妖精・怪物",{"$ref":"RFAI"}],["妖精のなかま",[["フェアリー","妖精","fairy"],["ルチルクォーツ","金運の石","rutile"]]]],
+"rel": [["妖精のなかま",[["フェアリー","妖精","fairy"],["ルチルクォーツ","金運の石","rutile"]]]],
 "src": "ヨーロッパの民間伝承。",
 "prompt": "Victorian storybook illustration style, a tiny old cobbler fairy in a green coat sitting by a pot of gold at the end of a rainbow in Irish hills, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],["欲"]]

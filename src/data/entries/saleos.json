@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "ソロモン72柱の19番目で、公爵の位をもつとされる悪魔です。公爵の冠をかぶった勇ましい兵士がワニに乗った姿で現れ、男女の間に愛情を生むといわれます。性格はおだやかで、人に害を与えない悪魔とされています。",
 "secs": [["やさしい悪魔","72柱の中には、サレオスのように「おだやか」と説明される悪魔もいます。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["愛の悪魔",[["ベレト","愛情を生む王","beleth"]]],["ゆかりの存在",[["ザエボス","悪魔","zaebos"]]]],
+"rel": [["愛の悪魔",[["ベレト","愛情を生む王","beleth"]]],["ゆかりの存在",[["ザエボス","悪魔","zaebos"]]]],
 "src": "17世紀の魔術書『ゴエティア（レメゲトン）』、ヨーハン・ヴァイヤー『悪魔の偽王国』（1577年）。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, a gallant crowned soldier riding a crocodile along a moonlit river, calm and noble mood, mysterious rather than gory, no seals or sigils, no text. --ar 3:4",
 "energy": [["愛・ご縁"],["嫉妬"]],

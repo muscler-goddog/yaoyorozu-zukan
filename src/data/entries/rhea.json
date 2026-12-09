@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "ティタン神族の女神で、クロノスの妻です。クロノスは「自分の子に王の座を奪われる」という予言をおそれ、生まれた子をつぎつぎに飲みこみました。レアは末っ子のゼウスを守るため、石をおくるみに包んでクロノスに飲ませ、ゼウスをクレタ島の洞窟でこっそり育てました。",
 "secs": [["その後","大人になったゼウスは、クロノスに薬を飲ませて兄や姉たちを吐き出させ、ともにティタン神族と戦いました。"],["大地母神","レアは、小アジアの大地母神キュベレと同一視されることもあります。"]],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["家族",[["クロノス","夫","cronus"],["ゼウス","息子","zeus"],["ガイア","母","gaia"]]]],
+"rel": [["家族",[["クロノス","夫","cronus"],["ゼウス","息子","zeus"],["ガイア","母","gaia"]]]],
 "src": "ヘシオドス『神統記』、ホメロス、ギリシャ神話の伝承。",
 "prompt": "Classical Greek red-figure and Neoclassical painting style, Rhea, a noble mother goddess secretly handing a stone wrapped in swaddling cloth, a hidden cave with a baby behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "おくるみに包んだ石"

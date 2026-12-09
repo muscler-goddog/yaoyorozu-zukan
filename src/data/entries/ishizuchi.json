@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "西日本で最も高い石鎚山にまつられる神です。役小角や寂仙が開いたと伝わり、空海も修行したとされます。神仏習合の時代には「石鈇山蔵王権現」と呼ばれ、明治の神仏分離で石鎚毘古命をまつる石鎚神社となりました。毎年7月のお山開きには、仁・智・勇を表す三体の御神像が山頂へ運ばれ、白装束の信者が鎖場を登ります。",
 "secs": [],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["蔵王権現","権現の名のもとになった尊","zaogongen"],["役行者","開山と伝わる","ennogyoja"],["空海","修行したとされる","kukai"],["石土毘古神・石巣比売神","石鎚毘古命は『古事記』の石土毘古神とされる","iwatsuchibiko"]]]],
+"rel": [["ゆかりの存在",[["蔵王権現","権現の名のもとになった尊","zaogongen"],["役行者","開山と伝わる","ennogyoja"],["空海","修行したとされる","kukai"],["石土毘古神・石巣比売神","石鎚毘古命は『古事記』の石土毘古神とされる","iwatsuchibiko"]]]],
 "src": "石鎚神社の由緒、修験道の資料。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Ishizuchi Zao Gongen, fierce mountain deity of Mount Ishizuchi, a wrathful blue figure with one leg raised standing on the rocky summit ridge, iron chains hanging down sheer cliffs, white-clad pilgrims far below, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],["試練"]],

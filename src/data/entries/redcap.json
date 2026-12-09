@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "スコットランドとイングランドの国境地方で、争いの多かった古い城の廃墟にすむとされる小鬼です。鉄の靴をはいた小柄な老人の姿で、城に迷いこんだ旅人を襲い、その血で帽子を赤く染めると言われます。聖書の言葉を唱えると、歯を一本残して消えると伝わります。",
 "secs": [],
-"rel": [["西洋の妖精",{"$ref":"RFAI"}],["ゆかりの存在",[["ゴブリン","小鬼","goblin"],["ボガート","家の悪い妖精","boggart"]]]],
+"rel": [["ゆかりの存在",[["ゴブリン","小鬼","goblin"],["ボガート","家の悪い妖精","boggart"]]]],
 "src": "ウィリアム・ヘンダーソン『北イングランドの民俗』（1866年）ほか。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Redcap, a small grim old goblin in a blood-red cap and iron boots lurking in a ruined border castle tower at night, eerie not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["恐れ","怒り"]],

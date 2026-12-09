@@ -17,7 +17,7 @@
 "gnote": {"$ref":"NNOTE"},
 "lead": "漢字の「八」は下に向かって広がる形をしていることから「末広がり」といわれ、日本では縁起の良い数字とされます。中国でも、8の発音が「財をなす（発財）」の「発」に似ているため、もっとも縁起の良い数字とされています。",
 "secs": [["八百万（やおよろず）","日本の神話では「八」が「たくさん」の意味で使われることがあり、「八百万の神」は数えきれないほどたくさんの神々を表します。天照大御神の八咫鏡、スサノオが退治した八岐大蛇など、神話には「八」がたくさん登場します。"],["北京オリンピック","2008年の北京オリンピックは、縁起をかついで8月8日午後8時8分に開会式が始まりました。"]],
-"rel": [["数字",{"$ref":"RNUM"}],["八のつながり",[["天照大御神","八咫鏡","amaterasu"],["16","数字","n16"]]]],
+"rel": [["八のつながり",[["天照大御神","八咫鏡","amaterasu"],["16","数字","n16"]]]],
 "src": "『古事記』、中国の言語文化の資料。",
 "prompt": "Symbolic decorative illustration, the numeral 8 in red and gold like an unfolding fan, spreading wider toward the bottom, auspicious clouds and gold coins, no text except the numeral, no anime style. --ar 3:4",
 "sym": "末広がり（八の字）、無限"

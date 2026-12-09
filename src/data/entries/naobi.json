@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "イザナギの禊で、禍津日神が生まれたあとに、その災いを直すために生まれた神です。まがったもの、悪くなったものを正しい状態にもどす「直す」力を表しています。神社の祝詞でも、祓いのあとの立て直しの神として唱えられます。",
 "secs": [["直毘霊","本居宣長は、日本古来の道について論じた文章に『直毘霊（なおびのみたま）』と名づけました。"],["直会","神事のあと、お供えを下げてみんなでいただく「直会（なおらい）」も、「直る」ということばと関係があるといわれます。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["対になる神",[["禍津日神","災いの神","magatsuhi"]]],["イザナギ・イザナミの物語",[["伊邪那岐命","","izanagi"],["伊邪那美命","","izanami"],["伊豆能売","神","izunome"]]]],
+"rel": [["対になる神",[["禍津日神","災いの神","magatsuhi"]]],["イザナギ・イザナミの物語",[["伊邪那岐命","","izanagi"],["伊邪那美命","","izanami"],["伊豆能売","神","izunome"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Naobi, a serene deity of renewal straightening a bent stream into clear flowing water at dawn, purifying light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化","変化・再生"],[]],

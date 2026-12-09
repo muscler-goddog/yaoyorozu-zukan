@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "『エノク書』69章で、人間に死をもたらす武器（盾、鎧、剣）を教え、エバを惑わしたとされる堕天使です。",
 "secs": [["69章の堕天使たち","エノク書の8章では武器づくりを教えたのはアザゼルとされますが、69章ではガドリエルの名があげられています。"]],
-"rel": [["堕天使",{"$ref":"RDEM"}],["ゆかりの存在",[["アザゼル","武器を教えた堕天使","azazel"],["ペネムエ","69章の堕天使","penemue"]]]],
+"rel": [["ゆかりの存在",[["アザゼル","武器を教えた堕天使","azazel"],["ペネムエ","69章の堕天使","penemue"]]]],
 "src": "『エノク書（第一エノク書）』69章。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Gadreel, a stern fallen angel presenting a sword and shield forged in dark fire, muted crimson, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["怒り"]],

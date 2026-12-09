@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "笠をかぶり、もみじの模様の豆腐をのせたお盆を持って歩く子どもの妖怪です。江戸時代後期の草双紙などで人気を集めましたが、特に悪さをしない、どこかとぼけたキャラクターとして描かれています。",
 "secs": [["伝承について","妖怪や妖精の話は、地域や時代によって内容が大きく異なります。"]],
-"rel": [["日本の妖怪",{"$ref":"RYO"}],["ゆかりの妖怪",[["一つ目小僧","子どもの妖怪","hitotsume"],["座敷童子","子どもの妖怪","zashiki"]]]],
+"rel": [["ゆかりの妖怪",[["一つ目小僧","子どもの妖怪","hitotsume"],["座敷童子","子どもの妖怪","zashiki"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, 豆腐小僧, a Japanese yokai, 豆腐のお盆, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],[]],

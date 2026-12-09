@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "神々の衣（神衣）を織る機織りの女神です。日本では古くから、水辺の機屋で神の衣を織る「棚機女（たなばたつめ）」という信仰があり、それが中国から伝わった織女と牽牛の七夕伝説と結びついて、今の七夕になったと考えられています。",
 "secs": [["たなばた","「七夕」を「たなばた」と読むのは、この棚機（たなばた）の信仰に由来するといわれます。"],["神衣祭","伊勢神宮では、天照大御神に織りたての絹と麻の衣を奉る「神御衣祭」が行われています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["七夕",[["ベガ（織姫星）","織姫","vega"],["アルタイル（彦星）","彦星","altair"]]],["機織りのなかま",[["建葉槌命","倭文の神","takehazuchi"]]]],
+"rel": [["七夕",[["ベガ（織姫星）","織姫","vega"],["アルタイル（彦星）","彦星","altair"]]],["機織りのなかま",[["建葉槌命","倭文の神","takehazuchi"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Ame-no-Tanabata-hime, a gentle weaving goddess at a loom beside a riverside hut under the Milky Way, threads of starlight, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "機織り、天の川"

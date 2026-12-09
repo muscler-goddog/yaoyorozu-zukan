@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "古い風呂屋や屋敷の風呂場に夜中に現れ、湯船や桶についた垢をなめるといわれる妖怪です。長い舌をもつ子どものような姿で描かれます。掃除をおこたるとやって来るといわれ、お風呂をきれいにしておくための戒めでもありました。",
 "secs": [["ほとんど害はない","人に直接悪さをすることはなく、ただ垢をなめるだけといわれます。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["家の妖怪",[["座敷童子","家の妖怪","zashiki"]]]],
+"rel": [["家の妖怪",[["座敷童子","家の妖怪","zashiki"]]]],
 "src": "各地の民間伝承、妖怪画。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a small wild-haired yokai with a long tongue licking a wooden bathtub in an old bathhouse at night, steam and lantern light, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
 "energy": [["浄化"],["怠け"]],

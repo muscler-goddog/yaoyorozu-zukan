@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "リンを含む鉱物で、青や緑、黄色などさまざまな色があります。ほかの鉱物とまちがえられやすかったことから、ギリシャ語の「欺く」にちなんで名づけられました。人の骨や歯の主な成分も、アパタイトのなかまです。",
 "secs": [],
-"rel": [["パワーストーン",{"$ref":"RST"}]],
+"rel": [],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, vivid neon blue apatite crystals on a dark velvet cloth, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["癒やし","知恵"],[]],

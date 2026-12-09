@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "2011年に見つかった冥王星の小さな衛星です。名前は冥界の入り口を守る三つの頭の番犬ケルベロスにちなみます。",
 "secs": [],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["冥王星","まわりを回る天体","pluto"],["ケルベロス","名前のもとの番犬","cerberus"],["ステュクス","冥王星の衛星","styx_moon"]]]],
+"rel": [["ゆかりの存在",[["冥王星","まわりを回る天体","pluto"],["ケルベロス","名前のもとの番犬","cerberus"],["ステュクス","冥王星の衛星","styx_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, a tiny double-lobed moon Kerberos guarding the dark near Pluto, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": ["守護","恐れ"],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "アイルランドとマン島に伝わる海の神です。波の上を陸のように走る馬や、ひとりでに進む船、姿を隠す霧のマントを持っていました。海のかなたにある不老不死の楽園「ティル・ナ・ノーグ（常若の国）」の主とされることもあります。",
 "secs": [["マン島","イギリスとアイルランドの間にあるマン島の名前は、マナナンに由来するという説があり、島を霧で守る神として親しまれています。"]],
-"rel": [["ケルト神話の神々",{"$ref":"RCELT"}],["海の神々",[["ポセイドン","ギリシャの海の神","poseidon"],["ワタツミ","日本の海の神","watatsumi"]]]],
+"rel": [["海の神々",[["ポセイドン","ギリシャの海の神","poseidon"],["ワタツミ","日本の海の神","watatsumi"]]]],
 "src": "アイルランドの神話（『来寇の書』『マグ・トゥレドの戦い』など）、ウェールズの『マビノギオン』、ガリアの碑文。",
 "prompt": "Celtic mythological painting in the style of Celtic Revival art (late 19th century) with intricate knotwork borders, Manannan mac Lir, a mysterious sea god in a shimmering cloak of mist riding a white horse galloping across ocean waves, a misty island on the horizon, misty green Irish landscape, original design, no text. --ar 3:4"
 }

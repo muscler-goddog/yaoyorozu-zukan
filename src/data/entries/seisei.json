@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "『山海経』南山経の最初に登場する獣で、招揺の山にすみます。猿のような姿で耳が白く、はって歩くことも人のように走ることもでき、その肉を食べると足が速くなると書かれています。",
 "secs": [["猩猩とのつながり","「狌狌」はのちの「猩猩（しょうじょう）」と同じものとされることがあります。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["灌灌","南山経の鳥","kankan"]]]],
+"rel": [["ゆかりの存在",[["灌灌","南山経の鳥","kankan"]]]],
 "src": "『山海経』南山経。",
 "prompt": "traditional East Asian ink and mineral pigment painting style, a white-eared ape-like creature running upright through a mountain forest of laurel trees, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["怠け"]],

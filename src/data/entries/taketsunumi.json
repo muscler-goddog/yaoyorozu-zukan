@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "京都の下鴨神社にまつられる神で、娘の玉依日売とともに賀茂氏の祖神とされます。神武天皇が熊野から大和へ進むとき、八咫烏に姿を変えて道案内をしたと伝えられ、その後、京都の賀茂の地に移り住んだといわれます。",
 "secs": [["糺の森","下鴨神社をかこむ「糺の森」は、古代の山城の森の姿を今に伝える原生林です。"],["サッカーの守り","日本サッカー協会のシンボルの八咫烏にちなんで、サッカーの守り神としてもお参りする人がいます。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["八咫烏","化身","yatagarasu"],["神武天皇","導いた","jimmu"],["賀茂別雷命","孫","wakeikazuchi"]]]],
+"rel": [["ゆかりの存在",[["八咫烏","化身","yatagarasu"],["神武天皇","導いた","jimmu"],["賀茂別雷命","孫","wakeikazuchi"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Kamo-Taketsunumi, an elder god transforming into a great three-legged crow leading the way through misty forests, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "八咫烏"

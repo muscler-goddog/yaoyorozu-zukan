@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "鳥山石燕が『百器徒然袋』に描いた付喪神で、水があふれ出る瓶の姿です。石燕は中国の故事にある、いくらくんでも水が尽きない瓶にかけて、よいことのしるしとして描いています。",
 "secs": [["福を呼ぶ道具","めでたい道具の妖怪で、こわい存在というより縁起のよいものとされます。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["付喪神","道具の妖怪","tsukumogami"]]]],
+"rel": [["ゆかりの存在",[["付喪神","道具の妖怪","tsukumogami"]]]],
 "src": "鳥山石燕『百器徒然袋』。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a water jar spirit with small legs, clear water endlessly flowing from its mouth, auspicious and cheerful, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","幸運"],["欲"]],

@@ -17,7 +17,7 @@
 "gnote": "天使の役割や性格は、聖書・外典・のちの伝承によって説明が異なります。",
 "lead": "イスラム教の聖典コーランに名前が出てくる天使で、地獄を守る番人たちの長とされます。地獄に落ちた人々の嘆願にも動じない、厳格な天使として語られます。",
 "secs": [["天使の名前","天使の名前や役割は、聖書・外典・のちの伝承によって異なります。"]],
-"rel": [["天使たち",{"$ref":"RANG"}],["ゆかりの天使",[["イスラーフィール","イスラム教の天使","israfil"],["ガブリエル","ジブリール","gabriel"]]]],
+"rel": [["ゆかりの天使",[["イスラーフィール","イスラム教の天使","israfil"],["ガブリエル","ジブリール","gabriel"]]]],
 "src": "聖書、外典・偽典、ユダヤ教・キリスト教・イスラム教の伝承。",
 "prompt": "Renaissance sacred painting style with luminous gold light, マーリク, an angel with luminous wings, 地獄の門, serene and majestic, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["恐れ"]],

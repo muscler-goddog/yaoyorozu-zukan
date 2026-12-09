@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "神々が若さを保つために食べる、特別なりんごを守っている女神です。神々は年をとりそうになると、イズンのりんごを食べて若返りました。",
 "secs": [["さらわれたイズン","ロキにだまされた巨人スィアチにイズンがさらわれると、神々はみるみる年をとってしまいました。ロキは鷹に化けてイズンを取り返し、スィアチは神々に倒されました。"]],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["ロキ","さらわせて取り戻した","loki"],["西王母","不老の桃","seioubo"],["シアチ","北欧神話の巨人","thiazi"]]]],
+"rel": [["ゆかりの存在",[["ロキ","さらわせて取り戻した","loki"],["西王母","不老の桃","seioubo"],["シアチ","北欧神話の巨人","thiazi"]]]],
 "src": "『詩のエッダ』、スノッリ『散文のエッダ』（13世紀）。",
 "prompt": "Epic Nordic illustration inspired by Viking-age carvings and Romantic painting, Idun, a gentle golden-haired goddess holding a basket of glowing golden apples in a spring orchard of Asgard, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

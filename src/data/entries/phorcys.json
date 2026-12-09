@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "海の深みを表す神で、妹ケトとのあいだに、一つの目と歯を三人で分け合うグライアイや、メドゥーサを含むゴルゴン三姉妹など、恐ろしい海の怪物たちをもうけたとされます。黄金の林檎を守る竜ラドンも二人の子とする説があります。",
 "secs": [],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["ケト","妻","ceto"],["ポントス","父","pontus"],["グライアイ","子","graeae"],["メドゥーサ","子","medusa"],["タウマス","兄弟","thaumas"]]]],
+"rel": [["ゆかりの存在",[["ケト","妻","ceto"],["ポントス","父","pontus"],["グライアイ","子","graeae"],["メドゥーサ","子","medusa"],["タウマス","兄弟","thaumas"]]]],
 "src": "ヘシオドス『神統記』、アポロドーロス『ビブリオテーケー』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Phorcys, an ancient grey-bearded god of the hidden sea depths with crab-claw like features, dark water around him, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["恐れ"]],

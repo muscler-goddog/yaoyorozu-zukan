@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ANG"},
 "lead": "『第三エノク書』で、自然のそれぞれをつかさどる天使たちの一人として登場し、嵐（暴風）を受けもつ天使です。名前は激しい怒りを意味する言葉に由来します。",
 "secs": [],
-"rel": [["天使たち",{"$ref":"RANG"}],["ゆかりの存在",[["バラディエル","雹をつかさどる天使","baradiel"],["マタリエル","雨をつかさどる天使","matariel"]]]],
+"rel": [["ゆかりの存在",[["バラディエル","雹をつかさどる天使","baradiel"],["マタリエル","雨をつかさどる天使","matariel"]]]],
 "src": "『第三エノク書（ヘブライ語エノク書）』。",
 "prompt": "Renaissance oil painting with luminous light, reverent and serene, Za'aphiel, a powerful angel within a raging hurricane, dark swirling clouds and lightning, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","変化・再生"],[]],

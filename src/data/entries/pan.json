@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "野山と羊飼い、家畜を守る神で、上半身は人間、下半身と角は山羊の姿をしています。妖精シュリンクスに恋をして追いかけたとき、彼女は葦に姿を変えてしまい、パンはその葦で笛を作ったといわれます。これが「パンフルート」です。",
 "secs": [["パニック","パンが急に大声を出して人々や動物をおびえさせたことから、突然の恐怖を「パニック」と呼ぶようになったといわれます。"]],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["ヘルメス","父","hermes"],["山羊座","山羊座の由来とも","capricorn"],["サテュロス","ギリシャ神話の精霊","satyr"]]]],
+"rel": [["ゆかりの存在",[["ヘルメス","父","hermes"],["山羊座","山羊座の由来とも","capricorn"],["サテュロス","ギリシャ神話の精霊","satyr"]]]],
 "src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
 "prompt": "Neoclassical oil painting style inspired by ancient Greek art, Pan, a cheerful goat-legged horned god playing reed pipes in a sunlit Arcadian meadow with goats and nymphs, original design not based on any film or game character, no text. --ar 3:4",
 "energy": [["遊び心"],["恐れ"]]

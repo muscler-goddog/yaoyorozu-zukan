@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "オーディンに仕える女性の神霊たちで、名前は「戦死者を選ぶ者」という意味です。鎧をまとい、空を馬で駆けて戦場に現れ、勇敢に戦って死んだ戦士の魂を選んで、オーディンの宮殿ヴァルハラへ連れていきました。",
 "secs": [["ワーグナー","19世紀の作曲家ワーグナーの楽劇『ワルキューレ』と、その中の「ワルキューレの騎行」は、とても有名です。"]],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["オーディン","仕える神","odin"],["フレイヤ","戦死者の半分を迎える女神","freyja"]]]],
+"rel": [["ゆかりの存在",[["オーディン","仕える神","odin"],["フレイヤ","戦死者の半分を迎える女神","freyja"]]]],
 "src": "『詩のエッダ』、スノッリ『散文のエッダ』（13世紀）。",
 "prompt": "Epic Nordic illustration inspired by Viking-age carvings and Romantic painting, a Valkyrie, a noble armored shield-maiden with a winged helmet riding a winged horse through aurora-lit skies above a battlefield, original design not based on any film or comic character, no text. --ar 3:4",
 "sym": "翼のかぶと、槍、白鳥の羽衣"

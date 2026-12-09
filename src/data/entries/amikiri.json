@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "鳥山石燕が描いた、エビのような体にはさみのような手をもつ妖怪です。知らないうちに蚊帳や漁の網が切られていたとき、網剪のしわざだといわれました。",
 "secs": [["名前の遊び","石燕の妖怪には、身近な出来事をもとに考えられたものも多く、網剪もその一つと考えられています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["鎌鼬","切る妖怪","kamaitachi"]]]],
+"rel": [["ゆかりの存在",[["鎌鼬","切る妖怪","kamaitachi"]]]],
 "src": "鳥山石燕の妖怪画集、各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a small shrimp-like yokai with scissor claws snipping a hanging fishing net and a mosquito net at night, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],["怒り"]],

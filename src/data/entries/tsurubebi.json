@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "夜の木の枝から、井戸の釣瓶のようにぶら下がって揺れる青白い火の妖怪です。火の中に人や獣の顔が見えることもあり、燃えているのに木に燃え移らないといわれます。",
 "secs": [["釣瓶落としとの違い","同じく木から下りてくる妖怪に釣瓶落としがいますが、そちらは大きな首や桶が落ちてくる姿で語られます。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["釣瓶落とし","木から落ちてくる妖怪","tsurubeotoshi"],["鬼火","夜の怪火","onibi"]]]],
+"rel": [["ゆかりの存在",[["釣瓶落とし","木から落ちてくる妖怪","tsurubeotoshi"],["鬼火","夜の怪火","onibi"]]]],
 "src": "鳥山石燕の妖怪画集、各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a pale blue flame dangling from a twisted tree branch like a well bucket in a dark forest at night, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["恐れ"]],

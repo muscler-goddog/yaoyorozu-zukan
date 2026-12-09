@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "黄金色と茶色のしま模様をもつ石で、光を当てると虎の目のように光の筋が動いて見えます。この輝きから、パワーストーンの世界では、金運や仕事運、決断力をもたらす石として人気があります。",
 "secs": [["光の筋のひみつ","石の中に細い繊維のような構造が並んでいるため、光が一本の筋になって反射します。これを「キャッツアイ効果（シャトヤンシー）」といいます。"]],
-"rel": [["パワーストーン",{"$ref":"RST"}]],
+"rel": [],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, a polished tiger's eye cabochon with shimmering golden bands of chatoyant light, soft studio light, dark velvet background, no text. --ar 3:4",
 "sym": "金茶のしま模様、虎の目"

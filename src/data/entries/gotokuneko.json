@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "鳥山石燕が『百器徒然袋』に描いた妖怪で、囲炉裏の上に置く五徳を冠のようにかぶり、火吹き竹で火をおこす猫の姿です。石燕は『徒然草』で「七徳の舞」のうち二つを忘れて「五徳の冠者」と呼ばれた人の話にかけています。",
 "secs": [["五徳とは","五徳は火鉢や囲炉裏で鍋などをのせる三本足の台です。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["猫又","猫の妖怪","nekomata"],["付喪神","道具の妖怪","tsukumogami"]]]],
+"rel": [["ゆかりの存在",[["猫又","猫の妖怪","nekomata"],["付喪神","道具の妖怪","tsukumogami"]]]],
 "src": "鳥山石燕『百器徒然袋』。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a cat yokai wearing an iron trivet as a crown, blowing on a hearth fire with a bamboo tube, cozy Edo kitchen, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],["怠け"]],

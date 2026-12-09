@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "引っ越しのときに捨てられた西洋人形「メリーさん」から電話がかかってきて、「わたしメリーさん、今ごみ捨て場にいるの」「今あなたの家の前にいるの」と、電話のたびに近づいてくるという怪談です。最後の電話は「今あなたの後ろにいるの」で終わります。",
 "secs": [["物を大切に","捨てられた人形が戻ってくる話は、物を大切にしなさいという付喪神の考えにも通じています。"],["電話の怪談","電話が家庭に広まった時代ならではの怪談として、長く語りつがれています。"]],
-"rel": [["都市伝説",{"$ref":"RURBAN"}],["ゆかりの存在",[["付喪神","道具の妖怪","tsukumogami"]]]],
+"rel": [["ゆかりの存在",[["付喪神","道具の妖怪","tsukumogami"]]]],
 "src": "昭和・平成のうわさ話、ネット上の怪談。",
 "prompt": "Modern Japanese urban legend illustration, eerie night street, not gory, an antique porcelain doll beside an old rotary telephone in a dark hallway, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [[],["執着","孤独"]],

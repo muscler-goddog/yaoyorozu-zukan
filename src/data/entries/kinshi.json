@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "『日本書紀』によると、神武天皇が長髄彦と戦って苦戦していたとき、空がにわかに暗くなり雹が降ると、金色の鵄が飛んできて天皇の弓の先にとまりました。その輝きは稲妻のようで、敵の兵はみな目がくらんで戦えなくなったといいます。道案内をした八咫烏とともに、神武東征を助けた鳥として知られます。",
 "secs": [],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["八咫烏","同じく神武天皇を導いた鳥","yatagarasu"],["神武天皇","弓にとまった天皇","jimmu"]]]],
+"rel": [["ゆかりの存在",[["八咫烏","同じく神武天皇を導いた鳥","yatagarasu"],["神武天皇","弓にとまった天皇","jimmu"]]]],
 "src": "『日本書紀』巻3 神武天皇即位前紀。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Kinshi, a radiant golden kite bird perched on the tip of an ancient royal bow, blinding light like lightning, dark stormy sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","幸運"],[]],

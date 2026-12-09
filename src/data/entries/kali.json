@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "名前は「黒い者」「時間」を意味し、すべてを飲みこむ時間と破壊をつかさどる女神です。魔神との戦いで、ドゥルガーの怒りから生まれたといわれ、黒い肌に長い舌を出した恐ろしい姿で表されます。しかし信者にとっては、悪から子どもを守ってくれる、やさしい母なる神でもあります。",
 "secs": [["シヴァを踏む","勝利に酔って踊り狂うカーリーを止めるため、夫のシヴァがその足元に横たわり、夫を踏んだと気づいたカーリーが驚いて舌を出した、という話があります。"],["コルカタ","インドのコルカタ（カルカッタ）の名前は、カーリーをまつる聖地カーリーガートに由来するといわれます。"]],
-"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["ゆかりの神",[["ドゥルガー","怒りから生まれた","durga"],["シヴァ","夫","shiva"],["パールヴァティー","同じ女神の別の姿","parvati"],["マヒシャ","悪魔","mahisha"]]]],
+"rel": [["ゆかりの神",[["ドゥルガー","怒りから生まれた","durga"],["シヴァ","夫","shiva"],["パールヴァティー","同じ女神の別の姿","parvati"],["マヒシャ","悪魔","mahisha"]]]],
 "src": "ヴェーダ、『マハーバーラタ』『ラーマーヤナ』、プラーナ文献。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Kali, a powerful dark-blue goddess with many arms and flowing black hair dancing in triumph against demons, protective motherly fierceness, not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化","変化・再生"],["怒り"]]

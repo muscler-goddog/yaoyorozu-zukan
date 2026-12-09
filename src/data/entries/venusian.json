@@ -17,7 +17,7 @@
 "gnote": {"$ref":"COSNOTE"},
 "lead": "1952年11月20日、アメリカのジョージ・アダムスキーは、カリフォルニアの砂漠で金星から来た宇宙人オーソンと会ったと発表しました。オーソンは人間とそっくりの金髪の美しい人物で、テレパシーで核兵器への心配を伝えたといいます。この話は世界中で読まれ、UFOブームのきっかけになりました。",
 "secs": [["空飛ぶ円盤実見記","アダムスキーは1953年に共著『空飛ぶ円盤実見記』を出版し、望遠鏡で撮ったという円盤の写真も発表しました。この「アダムスキー型円盤」は、UFOのイメージとして広く知られています。"],["本当の金星","その後の探査で、金星の表面は約460℃の高温と非常に濃い二酸化炭素の大気におおわれていることがわかり、人間のような生物がすめる環境ではないことが明らかになりました。"],["この図鑑の立場",{"$ref":"STANCE"}]],
-"rel": [["宇宙的存在",{"$ref":"RCOS"}],["同じ時代のコンタクティ",[["アシュタール","ヴァン・タッセルの交信","ashtar"]]]],
+"rel": [["同じ時代のコンタクティ",[["アシュタール","ヴァン・タッセルの交信","ashtar"]]]],
 "src": "ジョージ・アダムスキーの著作、金星探査の資料。",
 "prompt": "Ethereal cosmic digital painting, deep space, soft glow, 1950s retro sci-fi illustration, a bell-shaped glowing flying saucer landing in the California desert at dusk, a tall serene blond figure in a simple one-piece suit greeting a man, Venus shining bright in the sky, gold, desert peach and teal palette, no text, no anime style. --ar 3:4",
 "sym": "金星、光の衣"

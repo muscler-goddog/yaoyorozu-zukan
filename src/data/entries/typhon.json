@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "オリュンポスの神々にティターン神族を倒されたガイアが、タルタロスと交わって生んだ怪物です。神々はおそれて動物に姿を変えてエジプトへ逃げたといわれます。ゼウスとの激しい戦いの末に雷で打たれ、シチリアのエトナ山の下に閉じ込められ、今も噴火はテュポンが暴れるためだと語られました。",
 "secs": [],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["ゼウス","戦った神","zeus"],["エキドナ","妻","echidna"],["ガイア","母","gaia"],["ケルベロス","子","cerberus"],["ヒュドラ","子","hydra"],["ギガンテス","ギリシャ神話の巨人族","gigantes"]]]],
+"rel": [["ゆかりの存在",[["ゼウス","戦った神","zeus"],["エキドナ","妻","echidna"],["ガイア","母","gaia"],["ケルベロス","子","cerberus"],["ヒュドラ","子","hydra"],["ギガンテス","ギリシャ神話の巨人族","gigantes"]]]],
 "src": "ヘシオドス『神統記』、アポロドーロス『ビブリオテーケー』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Typhon, a colossal storm giant with a hundred serpent heads sprouting from his shoulders battling lightning, volcanic sky, awe-inspiring rather than gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["怒り","恐れ"]],

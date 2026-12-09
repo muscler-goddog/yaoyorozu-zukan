@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "織田信長・豊臣秀吉に仕えた戦国武将で、槍の名手として「槍の又左」と呼ばれました。加賀藩の祖として、のちの加賀百万石の基礎を築きました。金沢の尾山神社にまつられ、和洋中の様式を合わせた神門は国の重要文化財です。",
 "secs": [["まつ","妻のまつは賢い女性として知られ、尾山神社には利家とともにまつられています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["織田信長","主君","nobunaga"],["豊臣秀吉","主君・友","hideyoshi"]]]],
+"rel": [["ゆかりの存在",[["織田信長","主君","nobunaga"],["豊臣秀吉","主君・友","hideyoshi"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Maeda Toshiie deified as a proud warrior with a long spear, Kanazawa shrine gate with stained glass, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","豊かさ"],[]],

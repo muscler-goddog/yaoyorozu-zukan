@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "山で仕事をしていると、どこからともなく小石が飛んできたり、石が落ちる大きな音がするのに何も見当たらなかったりする現象で、天狗のしわざと考えられました。これに当たると病気になるともいわれ、山の神や天狗への畏れを表す話として各地に伝わります。",
 "secs": [],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["天狗","しわざとされる妖怪","tengu"],["山彦","山の怪異","yamabiko"]]]],
+"rel": [["ゆかりの存在",[["天狗","しわざとされる妖怪","tengu"],["山彦","山の怪異","yamabiko"]]]],
 "src": "江戸時代の随筆、各地の民俗資料。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Tengu-tsubute, pebbles falling mysteriously through a deep misty cedar forest, the faint shadow of a tengu among the treetops, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["恐れ"]],

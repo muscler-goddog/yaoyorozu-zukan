@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "大地の神で、横たわったその体が大地そのものであり、植物はその体から生えると考えられていました。空の女神ヌトの夫で、オシリスやイシスたちの父です。緑色の肌で描かれることもあります。",
 "secs": [["地震","ゲブが笑うと地震が起きる、という言い伝えもあります。"],["ガチョウ","頭にガチョウをのせた姿で描かれることがあり、世界の卵を生んだガチョウと結びつけられることもあります。"]],
-"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["家族",[["ヌト","妻","nut"],["シュー","父","shu"],["オシリス","子","osiris"],["イシス","子","isis"]]]],
+"rel": [["家族",[["ヌト","妻","nut"],["シュー","父","shu"],["オシリス","子","osiris"],["イシス","子","isis"]]]],
 "src": "古代エジプトの神話と信仰。",
 "prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, Geb, a green-skinned earth god reclining beneath the arching sky goddess, plants growing from his body, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "ガチョウ、緑の肌"

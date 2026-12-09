@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "ソロモン72柱の20番目で、王の位をもつとされる悪魔です。獅子の顔をした男が手に毒蛇を持ち、熊にまたがって、ラッパの音とともに現れるといわれます。隠された宝のありかや、過去・現在・未来のことを知っていると書かれています。",
 "secs": [["天地のこと","世界の成り立ちについても語ることができるとされます。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["獅子のなかま",[["獅子座","ライオン","leo"]]]],
+"rel": [["獅子のなかま",[["獅子座","ライオン","leo"]]]],
 "src": "17世紀の魔術書『ゴエティア（レメゲトン）』、ヨーハン・ヴァイヤー『悪魔の偽王国』（1577年）。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, a lion-faced king holding a viper riding a great bear, trumpets sounding, dark treasure cavern, mysterious rather than gory, no seals or sigils, no text. --ar 3:4",
 "energy": [["知恵","直感"],["迷い"]],

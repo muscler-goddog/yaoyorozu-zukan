@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "『山海経』南山経に登場する鳥で、九尾の狐と同じ青丘の山にすみます。鳩のような姿で、声は人が叱りつけるようであり、これを身につけると惑わなくなると書かれています。",
 "secs": [],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["九尾の狐","同じ青丘の山の獣","kyubi"],["狌狌","南山経の獣","seisei"]]]],
+"rel": [["ゆかりの存在",[["九尾の狐","同じ青丘の山の獣","kyubi"],["狌狌","南山経の獣","seisei"]]]],
 "src": "『山海経』南山経。",
 "prompt": "traditional East Asian ink and mineral pigment painting style, a dove-like bird calling sharply on a green hill, a nine-tailed fox faintly in the distance, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","直感"],["迷い"]],

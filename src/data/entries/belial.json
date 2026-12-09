@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "旧約聖書では、もともと「ならず者」「よこしまな者」を意味する言葉として使われていました。のちにそれが悪の存在そのものの名となり、死海文書では光の子らと戦う闇の軍勢のかしらとして描かれています。",
 "secs": [["ソロモン72柱のベリアル","17世紀の魔術書『ゴエティア』では、火の戦車に乗った二人の美しい天使の姿で現れる悪魔とされ、美しく話すが中身は偽りだと説明されています。"],["失楽園","ミルトンの『失楽園』では、上品で優雅に見えるが中身は空っぽの堕天使として描かれています。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["ルシファー","堕天使の長","lucifer"],["ピュートーン","悪魔","pytho"]]]],
+"rel": [["ゆかりの存在",[["ルシファー","堕天使の長","lucifer"],["ピュートーン","悪魔","pytho"]]]],
 "src": "旧約聖書、死海文書、『ゴエティア』、ミルトン『失楽園』。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, a beautiful but hollow fallen angel riding a chariot of fire, elegant face with cold empty eyes, dark violet smoke, mysterious rather than gory, no text. --ar 3:4",
 "energy": [["勇気"],["うそ","おごり"]],

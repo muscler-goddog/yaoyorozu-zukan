@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "天照大御神が天岩戸にこもって世界が真っ暗になったとき、岩戸の前で桶を踏み鳴らして踊り、八百万の神々を大笑いさせた女神です。その笑い声が気になった天照大御神が岩戸を少し開けたことで、太陽が戻りました。日本で最初の踊り子ともいわれ、芸能の神としてまつられています。",
 "secs": [["天岩戸の踊り","神々は鶏を鳴かせ、鏡や勾玉を用意し、アメノウズメが神がかりして踊りました。「外は暗いはずなのに、なぜみんな笑っているの」と天照大御神がのぞいたところを、力持ちの天手力男神が岩戸を開いて引き出しました。"],["猿田彦との出会い","天孫降臨のとき、光り輝く猿田彦に誰もが気おくれする中、アメノウズメが進み出て名をたずねました。のちに二柱は夫婦になったと伝えられます。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["猿田彦","夫","sarutahiko"],["天照大御神","天岩戸","amaterasu"]]]],
+"rel": [["ゆかりの神",[["猿田彦","夫","sarutahiko"],["天照大御神","天岩戸","amaterasu"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Ame-no-Uzume, a joyful goddess dancing energetically on an overturned wooden tub before the dark rock cave, holding sakaki branches and bamboo grass, gods laughing around bonfires, the first rays of sun breaking out, sacred and dignified, no text, no anime style. --ar 3:4",
 "energy": [["遊び心"],[]],

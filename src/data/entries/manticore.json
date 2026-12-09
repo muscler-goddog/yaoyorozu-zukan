@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "ペルシャの宮廷医クテシアスがインドの珍しい動物として書き留め、のちにローマのプリニウス『博物誌』を通じてヨーロッパに広まりました。中世の動物寓意譚（ベスティアリ）にも描かれています。トラの話が誇張されたものではないかという説もあります。",
 "secs": [],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["キマイラ","合成獣のなかま","chimera"],["スフィンクス","人の顔の獣","sphinx"],["グリフォン","合成獣のなかま","griffin"]]]],
+"rel": [["ゆかりの存在",[["キマイラ","合成獣のなかま","chimera"],["スフィンクス","人の顔の獣","sphinx"],["グリフォン","合成獣のなかま","griffin"]]]],
 "src": "クテシアス『インド誌』、プリニウス『博物誌』巻8、中世の動物寓意譚。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, medieval bestiary illustration style, the Manticore, a red lion-bodied beast with a human face and a scorpion tail raised, mysterious rather than gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["恐れ"]],

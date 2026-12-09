@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "『日本書紀』によると、仁徳天皇のころ、飛騨国に一つの体に二つの顔、四本の腕と足をもつ宿儺という者がいて、朝廷に従わずに人々から略奪したため、武振熊命によって討たれたと記されています。一方、地元の飛騨では、悪い竜を退治した英雄や、寺をひらいた救い主として語り継がれています。",
 "secs": [["地元の英雄","岐阜県高山市の千光寺は、両面宿儺がひらいたと伝えられ、両面宿儺の像がまつられています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["鬼","日本の鬼","oni"]]]],
+"rel": [["ゆかりの存在",[["鬼","日本の鬼","oni"]]]],
 "src": "『日本書紀』、飛騨の伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, Ryomen-sukuna, a powerful ancient figure with two faces looking in opposite directions and four arms holding weapons, standing in the mountains of Hida, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],["怒り"]],

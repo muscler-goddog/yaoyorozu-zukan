@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "淡い黄緑色の鉱物で、丸い粒がぶどうの房のように集まった形で見つかることから、日本では「ぶどう石」と呼ばれます。18世紀に南アフリカでこの石を見つけたオランダのプレーン大佐の名前から名づけられました。",
 "secs": [],
-"rel": [["パワーストーン",{"$ref":"RST"}],["ゆかりの存在",[["ペリドット","緑の石","peridot"]]]],
+"rel": [["ゆかりの存在",[["ペリドット","緑の石","peridot"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, translucent pale green botryoidal prehnite clusters like grapes, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["安らぎ","癒やし"],[]],

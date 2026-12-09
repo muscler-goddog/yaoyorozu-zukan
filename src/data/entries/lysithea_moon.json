@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "ヒマリアと似た軌道を回る、ヒマリア群の小さな衛星です。名前はギリシャ神話でゼウスに愛された女性の一人の名からとられています。",
 "secs": [],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["木星","まわりを回る天体","jupiter"],["ヒマリア","同じ群の衛星","himalia_moon"]]]],
+"rel": [["ゆかりの存在",[["木星","まわりを回る天体","jupiter"],["ヒマリア","同じ群の衛星","himalia_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, a small gray moon Lysithea in the darkness beyond Jupiter, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": ["安らぎ","孤独"],

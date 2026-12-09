@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ANG"},
 "lead": "ユダヤ教の伝承で、天の門を守るとされる大きな天使です。モーセが律法を受けるために天にのぼったとき、ハドラニエルの声にモーセがおそれおののき、神がとりなしたという話が伝わります。『ゾーハル』にも名前が見えます。",
 "secs": [],
-"rel": [["天使たち",{"$ref":"RANG"}],["ゆかりの存在",[["ケムエル","同じく天の門の天使","kemuel"],["メタトロン","天使たちの上に立つ天使","metatron"]]]],
+"rel": [["ゆかりの存在",[["ケムエル","同じく天の門の天使","kemuel"],["メタトロン","天使たちの上に立つ天使","metatron"]]]],
 "src": "『ゾーハル』、ミドラシュ（『ペスィクタ・ラッバティ』ほか）。",
 "prompt": "Renaissance oil painting with luminous light, reverent and serene, Hadraniel, a towering majestic angel guarding a great gate of heaven, voice like thunder, lightning around, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],[]],

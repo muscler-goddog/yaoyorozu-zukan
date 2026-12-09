@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "美しい娘ゲルズの父として「スキールニルの旅」に登場する巨人です。館は猛犬と炎の垣根で守られていました。スノッリの『詩語法』では、海の巨人エーギルがギュミルとも呼ばれると書かれており、同じ巨人とみる説もあります。",
 "secs": [],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["ゲルズ","娘","gerd"],["エーギル","同じとされることもある巨人","aegir"],["フレイ","娘の夫","freyr"]]]],
+"rel": [["ゆかりの存在",[["ゲルズ","娘","gerd"],["エーギル","同じとされることもある巨人","aegir"],["フレイ","娘の夫","freyr"]]]],
 "src": "『詩のエッダ』「スキールニルの旅」、スノッリ『散文のエッダ』「詩語法」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Epic Nordic mythological scene, Gymir, a stern giant chieftain in a fortress hall guarded by fierce hounds and a ring of fire, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["孤独"]],

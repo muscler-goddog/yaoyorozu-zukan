@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ANG"},
 "lead": "『第三エノク書』では、七つの天にそれぞれをおさめる大いなる君（天使の長）がいるとされ、サハキエルはその一人として名前があげられます。名前は「空」を意味する言葉と結びつけられます。名前のほかに伝わる話は多くありません。",
 "secs": [],
-"rel": [["天使たち",{"$ref":"RANG"}],["ゆかりの存在",[["メタトロン","天使たちの上に立つ天使","metatron"]]]],
+"rel": [["ゆかりの存在",[["メタトロン","天使たちの上に立つ天使","metatron"]]]],
 "src": "『第三エノク書（ヘブライ語エノク書）』。",
 "prompt": "Renaissance oil painting with luminous light, reverent and serene, Sahaqiel, a princely angel ruling over one of the seven heavens, vast blue sky and layered clouds, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],[]],

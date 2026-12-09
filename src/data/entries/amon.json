@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "ソロモン72柱の7番目の悪魔で、侯爵の位をもつとされます。蛇の尾をもつ狼の姿で口から炎を吐き、命じられるとカラスの頭をもつ人間の姿に変わるといわれます。過去と未来のことを語り、仲たがいした友人を和解させるとも書かれています。",
 "secs": [["エジプトの神との関係","名前はエジプトの神アメン（アモン）に由来するという説もありますが、はっきりしていません。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["フェンリル","北欧の巨狼","fenrir"]]]],
+"rel": [["ゆかりの存在",[["フェンリル","北欧の巨狼","fenrir"]]]],
 "src": "17世紀の魔術書『ゴエティア（レメゲトン）』、ヨーハン・ヴァイヤー『悪魔の偽王国』（1577年）。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, a fearsome wolf with a serpent tail breathing fire in a dark ruined temple, ravens circling, mysterious, mysterious rather than gory, no seals or sigils, no text. --ar 3:4",
 "energy": [["直感","愛・ご縁"],["怒り"]],

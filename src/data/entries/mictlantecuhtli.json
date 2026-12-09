@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "アステカ神話で、地下の死者の国ミクトランを治める神です。骸骨の姿で描かれ、妻のミクテカシワトルとともに死者の国にすむとされます。",
 "secs": [["骨をめぐる話","ケツァルコアトルは人間をつくり直すために、ミクトランテクートリから前の時代の人々の骨をもらいうけたと語られます。"]],
-"rel": [["中南米・太平洋の神々",{"$ref":"RAME"}],["ゆかりの存在",[["ケツァルコアトル","骨を取りにきた神","quetzalcoatl"],["テスカトリポカ","アステカの神","tezcatlipoca"],["ミクテカシワトル","妻","mictecacihuatl"]]]],
+"rel": [["ゆかりの存在",[["ケツァルコアトル","骨を取りにきた神","quetzalcoatl"],["テスカトリポカ","アステカの神","tezcatlipoca"],["ミクテカシワトル","妻","mictecacihuatl"]]]],
 "src": "『フィレンツェ絵文書』（サアグン『ヌエバ・エスパーニャ諸事物概史』）ほか。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Mictlantecuhtli, an Aztec skeletal lord of the underworld with an owl-feather headdress, in the style of an Aztec codex, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生"],["恐れ"]],

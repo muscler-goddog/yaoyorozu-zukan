@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "「水分（みくまり）」とは、山から流れ出た水が分かれるところのことで、そこにまつられた水の分配の神です。古事記では、河口の神・速秋津日子と速秋津比売の子とされます。「みくまり」がなまって「みこもり（御子守）」となり、子授けや子育ての神としても信仰されるようになりました。",
 "secs": [["本居宣長","江戸時代の国学者・本居宣長は、両親が吉野水分神社に祈って授かった子だといわれ、宣長は生涯この神社をうやまったと伝えられます。"],["吉野の桜","吉野水分神社は、吉野山の桜の名所「上千本」の近くにあります。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["水のなかま",[["速開都比売","親","hayaakitsu"],["罔象女神","水の女神","mizuhanome"],["高龗神","雨の龍神","takaokami"]]]],
+"rel": [["水のなかま",[["速開都比売","親","hayaakitsu"],["罔象女神","水の女神","mizuhanome"],["高龗神","雨の龍神","takaokami"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Mikumari, a gentle water deity at a mountain stream dividing into channels toward rice terraces, a child sleeping nearby, cherry blossoms, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "水の分かれ目"

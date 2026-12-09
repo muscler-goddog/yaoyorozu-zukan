@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "ナトリウムを多く含む鉱物で、名前もナトリウムを表す「ソーダ」に由来します。深い青に白い筋が入る見た目は、ラピスラズリに似ていますが、金色の粒は入っていません。パワーストーンの世界では、考えを整理する知性の石とされます。",
 "secs": [],
-"rel": [["パワーストーン",{"$ref":"RST"}],["ゆかりの存在",[["ラピスラズリ","似た青い石","lapis"]]]],
+"rel": [["ゆかりの存在",[["ラピスラズリ","似た青い石","lapis"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, deep royal blue sodalite with white veins polished into smooth stones, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","直感"],[]],

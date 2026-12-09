@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "こぐま座の星で、地球の自転軸を北へのばした先のすぐ近くにあるため、ほかの星が回る中でほとんど動かずに見えます。昔から方角を知る目印として、旅人や船乗りに大切にされてきました。北斗七星のひしゃくの先を5倍のばすと見つけられます。",
 "secs": [["妙見さま","日本では、北極星や北斗七星を神格化した妙見菩薩として信仰され、明治以降は天之御中主神と結びつけられました。"],["北極星は交代する","地球の自転軸の首ふり運動のため、北極星は長い年月の間に交代します。約1万2000年後にはベガが北極星になります。"]],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["天之御中主神","北極星と結びつけられた","amenominakanushi"],["7","北斗七星","n7"],["ベガ（織姫星）","未来の北極星","vega"]]]],
+"rel": [["ゆかりの存在",[["天之御中主神","北極星と結びつけられた","amenominakanushi"],["7","北斗七星","n7"],["ベガ（織姫星）","未来の北極星","vega"]]]],
 "src": "天文学の資料、各地の神話と伝承。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, Polaris shining steadily at the center of swirling star trails over a dark landscape, the Big Dipper pointing to it, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "動かない星、北斗七星"

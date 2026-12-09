@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "神々が吸う、天の高いところの澄みきった輝く空気を神格化した存在です。地上の人間が吸う空気（アエール）とは区別されました。のちの哲学では、天体をつくる「第五元素（エーテル）」の考え方につながりました。",
 "secs": [],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["ヘメラ","きょうだい","hemera"],["エレボス","父","erebus"],["ニュクス","母","nyx"]]]],
+"rel": [["ゆかりの存在",[["ヘメラ","きょうだい","hemera"],["エレボス","父","erebus"],["ニュクス","母","nyx"]]]],
 "src": "ヘシオドス『神統記』、アリストテレス『天体論』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Aether, a radiant primordial god made of shining upper sky light, translucent glowing body among high clouds, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化","直感"],[]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "日本各地に伝わる巨人で、山を運んだり、湖を掘ったりして、土地の形を作ったといわれます。土を掘ったあとが琵琶湖になり、その土を積み上げたのが富士山になったという話や、足あとが池や沼になったという話が各地に残っています。",
 "secs": [["地名に残る巨人","東京・世田谷の「代田」は、だいだらぼっちの足あとに由来するという言い伝えがあります。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["大地のつながり",[["オオヤマツミ","山の神","oyamatsumi"]]]],
+"rel": [["大地のつながり",[["オオヤマツミ","山の神","oyamatsumi"]]]],
 "src": "各地の民間伝承、妖怪画。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a gentle colossal giant carrying a mountain on his back across the land, tiny villages below, Mount Fuji and a lake, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
 "energy": [["勇気"],[]]

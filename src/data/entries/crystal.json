@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "石英という鉱物が六角柱の結晶になったもので、透明に輝くことから、古くから世界中で神聖な石とされてきました。パワーストーンの世界では、悪いものを清め、ほかの石の力を高める「万能の石」とされます。",
 "secs": [["水晶玉と占い","丸く磨いた水晶玉は、西洋の占い師が未来を映す道具として使ったことでも知られます。日本でも、山梨県の甲府は水晶の採掘と細工で栄えました。"],["仲間の石","石英には、紫色のアメジスト（紫水晶）、ピンク色のローズクォーツ（紅水晶）など、色ちがいの仲間がたくさんあります。"]],
-"rel": [["パワーストーン",{"$ref":"RST"}],["ゆかりの存在",[["アラゴナイト","パワーストーン","aragonite"],["セレスタイト","パワーストーン","celestite"],["ハウライト","パワーストーン","howlite"],["モリオン","パワーストーン","morion"],["ギベオン","パワーストーン","gibeon"],["スーパーセブン","パワーストーン","superseven"]]]],
+"rel": [["ゆかりの存在",[["アラゴナイト","パワーストーン","aragonite"],["セレスタイト","パワーストーン","celestite"],["ハウライト","パワーストーン","howlite"],["モリオン","パワーストーン","morion"],["ギベオン","パワーストーン","gibeon"],["スーパーセブン","パワーストーン","superseven"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, a large perfectly clear quartz crystal point with hexagonal facets catching rainbow light, soft studio light, dark velvet background, no text. --ar 3:4",
 "sym": "六角柱の透明な結晶",

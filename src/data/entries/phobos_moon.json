@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "火星のまわりを1日に3回ほど回る、じゃがいものような形の小さな衛星です。名前はギリシャ神話の戦の神アレス（ローマのマルス）の息子で、「恐怖」を意味するポボスにちなみます。",
 "secs": [["少しずつ近づく衛星","フォボスは少しずつ火星に近づいていて、数千万年後には火星の重力でくだけるか、落ちてしまうと考えられています。"]],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["火星","まわりを回る天体","mars"],["ダイモス","兄弟の衛星","deimos_moon"]]]],
+"rel": [["ゆかりの存在",[["火星","まわりを回る天体","mars"],["ダイモス","兄弟の衛星","deimos_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the small potato-shaped moon Phobos with a large crater, orbiting close above the red planet Mars, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": ["勇気","恐れ"],

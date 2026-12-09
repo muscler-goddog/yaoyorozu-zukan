@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "青いアンハイドライトのうち、ペルーで産出する空色のものに1980年代以降つけられた流通名です。水にふれると石膏に変わってしまうため、水で洗うのは避けます。名前のとおり、天使とつながり心をおだやかにする石として親しまれています。",
 "secs": [],
-"rel": [["パワーストーン",{"$ref":"RST"}],["ゆかりの存在",[["セレスタイト","同じ空色の石","celestite"],["ラリマー","空色の石","larimar"],["ミカエル","天使","michael"]]]],
+"rel": [["ゆかりの存在",[["セレスタイト","同じ空色の石","celestite"],["ラリマー","空色の石","larimar"],["ミカエル","天使","michael"]]]],
 "src": "鉱物図鑑・鉱物学の資料。石の意味はパワーストーンとしての言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a soft pale sky-blue angelite stone with a gentle matte sheen, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["安らぎ","癒やし"],[]],

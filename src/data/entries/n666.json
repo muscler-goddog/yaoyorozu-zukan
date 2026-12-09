@@ -17,7 +17,7 @@
 "gnote": {"$ref":"NNOTE"},
 "lead": "新約聖書のヨハネの黙示録13章に「ここに知恵が必要である。賢い人は獣の数字を解き明かしなさい」とあり、その数字が666とされています。映画や小説などで、悪魔や反キリストのシンボルとしてたびたび使われてきました。",
 "secs": [["皇帝ネロ説","ヘブライ語の文字には数の値があり、「皇帝ネロ」をヘブライ文字で書いて数値を足すと666になることから、黙示録が書かれた時代にキリスト教徒を迫害したネロを暗号で表したという説が有力です。"],["616という写本","古い写本の中には、獣の数字を666ではなく616と書いたものもあります。"]],
-"rel": [["数字",{"$ref":"RNUM"}],["黙示録のつながり",[["サタン","黙示録の竜","satan"],["ミカエル","竜と戦った大天使","michael"]]]],
+"rel": [["黙示録のつながり",[["サタン","黙示録の竜","satan"],["ミカエル","竜と戦った大天使","michael"]]]],
 "src": "ヨハネの黙示録、聖書学の資料。",
 "prompt": "Symbolic decorative illustration, the numeral 666 etched in dark crimson on an ancient parchment scroll with apocalyptic beasts in medieval manuscript style, no text except the numeral, no anime style. --ar 3:4",
 "energy": [["直感"],["恐れ"]],

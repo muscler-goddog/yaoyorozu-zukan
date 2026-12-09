@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "各地の山奥に現れると伝わる女で、『遠野物語』には、山の奥で長い黒髪をすいている美しい女に出会い、猟師が鉄砲で撃った話などが収められています。里から姿を消した娘が山女になったと語られることもあります。",
 "secs": [["山と里","山女の話には、里を離れて山で暮らすことになった人の運命が重ねられていることもあります。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["山男","山の男","yamaotoko"],["山姥","山の老婆","yamauba"]]]],
+"rel": [["ゆかりの存在",[["山男","山の男","yamaotoko"],["山姥","山の老婆","yamauba"]]]],
 "src": "柳田国男『遠野物語』、各地の伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a pale beautiful woman with very long black hair combing it beside a mountain stream deep in a misty forest, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["孤独","悲しみ"]],

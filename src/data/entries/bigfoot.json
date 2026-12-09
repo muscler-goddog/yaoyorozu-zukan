@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "北アメリカ太平洋岸北西部の森にすむと言われる、全身毛におおわれた大きな人型の生き物です。先住民の言い伝えにある「サスクワッチ」の名でも呼ばれます。1958年に巨大な足あとが新聞で報じられて「ビッグフット」の名が広まり、1967年に撮影されたとされるフィルムも有名ですが、実在は確かめられていません。",
 "secs": [],
-"rel": [["都市伝説",{"$ref":"RURBAN"}],["ゆかりの存在",[["トロール","森や山の大きな怪物","troll"],["モスマン","アメリカの未確認生物","mothman"]]]],
+"rel": [["ゆかりの存在",[["トロール","森や山の大きな怪物","troll"],["モスマン","アメリカの未確認生物","mothman"]]]],
 "src": "太平洋岸北西部の先住民の伝承、1958年以降の報道。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Bigfoot, a huge hairy ape-like figure walking between towering redwoods in a misty Pacific Northwest forest, giant footprints, cryptid mood, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心","直感"],["恐れ"]],

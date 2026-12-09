@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "古事記では、天忍穂耳命の子で、天孫・邇邇芸命の兄とされます。名前の「ほあかり」は稲穂が赤く実るさま、あるいは太陽の光を表すといわれ、尾張氏や海部氏の祖神とされています。",
 "secs": [["日本の神々","日本神話や各地の神社の由緒によって、神の役割や系譜の伝え方が異なることがあります。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["天忍穂耳命","父","oshihomimi"],["邇邇芸命","弟","ninigi"],["饒速日命","同一とする伝承もある","nigihayahi"]]]],
+"rel": [["ゆかりの存在",[["天忍穂耳命","父","oshihomimi"],["邇邇芸命","弟","ninigi"],["饒速日命","同一とする伝承もある","nigihayahi"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, 天火明命, Japanese mythological deity, 赤く実る稲穂, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","幸運"],[]],

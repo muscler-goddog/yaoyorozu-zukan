@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "雪国の昔話に登場する女の妖怪です。男が軒にさがる美しいつららを見て「こんな嫁がほしい」とつぶやくと、その夜、美しい女が訪ねてきて妻になります。ところが、風呂に入るようすすめられて湯に入ると、女の姿は消え、湯の中に櫛やつららの残りだけが浮かんでいた、と語られます。",
 "secs": [["雪国の物語","雪女と同じく、冬の厳しさと美しさ、春になれば消えてしまうはかなさを伝える物語です。"]],
-"rel": [["日本の妖怪",{"$ref":"RYO"}],["雪の妖怪",[["雪女","雪の精","yukionna"]]]],
+"rel": [["雪の妖怪",[["雪女","雪の精","yukionna"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, a pale translucent beautiful woman made of icicles standing at the snowy eaves of an old farmhouse in the moonlight, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化","愛・ご縁"],["悲しみ","孤独"]],

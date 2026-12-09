@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "人が生まれた土地を守る神で、生まれる前から亡くなったあとまで、その人を見守ってくれると信じられてきました。「うぶすな」は生まれた土地を意味する言葉です。もとは一族の神である「氏神」、その土地を守る「鎮守」とは別のものでしたが、今ではほぼ同じ意味で使われています。",
 "secs": [["お宮参り","赤ちゃんが生まれて初めて神社にお参りする「お宮参り」は、産土神に誕生を報告し、氏子として仲間入りするための行事です。"],["引っ越したら","生まれた土地の神と、いま住む土地の神（氏神）の両方を大切にするとよいといわれます。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["道祖神","村の守り","dosojin"],["竈神","家の守り","kamadogami"]]]],
+"rel": [["ゆかりの神",[["道祖神","村の守り","dosojin"],["竈神","家の守り","kamadogami"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, a warm benevolent village guardian deity watching over a newborn at a small shrine in the countryside, spring light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","安らぎ"],["孤独","迷い"]],

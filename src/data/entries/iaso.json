@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "医神アスクレピオスの娘たちの一人です。病気からの回復をつかさどる女神です。古代の医師の誓い「ヒポクラテスの誓い」の冒頭で、アポロン、アスクレピオス、ヒュギエイアとともに名前をあげて誓われています。",
 "secs": [],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["アスクレピオス","父","asclepius"],["ヒュギエイア","姉妹","hygieia"],["パナケイア","姉妹","panacea"]]]],
+"rel": [["ゆかりの存在",[["アスクレピオス","父","asclepius"],["ヒュギエイア","姉妹","hygieia"],["パナケイア","姉妹","panacea"]]]],
 "src": "「ヒポクラテスの誓い」、パウサニアス『ギリシア案内記』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Iasō, a gentle healing goddess daughter of Asclepius holding a bowl of medicine and herbs, soft green light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["癒やし"],[]],

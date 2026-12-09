@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ANG"},
 "lead": "『第三エノク書』5章で、人間のエノクが天に上げられたとき、ウザ、アザとともに「人間を天に入れるべきではない」と神に訴えた天使として名前が出てきます。ほかのユダヤ教の伝承では、地上に降りて人間に悪を教えた天使ともされ、『エノク書』の堕天使アザゼル（アサエル）と結びつける見方もあります。",
 "secs": [],
-"rel": [["天使たち",{"$ref":"RANG"}],["ゆかりの存在",[["メタトロン","天使になったエノク","metatron"],["アザゼル","結びつけられる堕天使","azazel"]]]],
+"rel": [["ゆかりの存在",[["メタトロン","天使になったエノク","metatron"],["アザゼル","結びつけられる堕天使","azazel"]]]],
 "src": "『第三エノク書（ヘブライ語エノク書）』。ユダヤ教の伝承。",
 "prompt": "Renaissance oil painting with luminous light, reverent and serene, Aza'el, an austere angel protesting before a heavenly throne, wings half-raised, shadowed expression, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵"],["嫉妬"]],

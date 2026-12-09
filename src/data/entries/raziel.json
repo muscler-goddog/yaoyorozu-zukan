@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ANG"},
 "lead": "ユダヤ教の伝承に登場する天使で、名前は「神の秘密」という意味です。神の玉座のそばで、天で語られるすべてを聞き、書き留めているとされます。楽園を追われて悲しむアダムに、宇宙と知恵の秘密を記した書物を授けたという話が伝わっています。",
 "secs": [["ラジエルの書","中世には『天使ラジエルの書』と呼ばれる魔術書がまとめられ、この本を家に置くと火事などの災いから守られると信じられたこともありました。"]],
-"rel": [["大天使",{"$ref":"RANG"}],["知恵のつながり",[["メタトロン","天の書記","metatron"],["ウリエル","神の光","uriel"]]]],
+"rel": [["知恵のつながり",[["メタトロン","天の書記","metatron"],["ウリエル","神の光","uriel"]]]],
 "src": "ユダヤ教の伝承、『セーフェル・ラジエル・ハ・マラク』。",
 "prompt": "Renaissance oil painting with luminous light, a mysterious angel of secrets with deep indigo and silver wings, holding an ancient glowing book filled with cosmic symbols, stars swirling around, noble and serene, no text. --ar 3:4",
 "sym": "秘密の書物"

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "フッ素とカルシウムからなる鉱物で、加熱すると青白く光ることから和名を「蛍石」といいます。紫、緑、青などの色が層になって混じり合うものが多く、とても美しい石です。紫外線を当てると光る「蛍光（フルオレッセンス）」という言葉は、この石の名前から生まれました。",
 "secs": [["割れやすい","八面体にきれいに割れる性質があり、八面体の形にした標本も人気です。"]],
-"rel": [["パワーストーン",{"$ref":"RST"}],["勉強の守り",[["アメジスト","紫の石","amethyst"],["文殊菩薩","知恵の仏","monju"]]]],
+"rel": [["勉強の守り",[["アメジスト","紫の石","amethyst"],["文殊菩薩","知恵の仏","monju"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, a translucent octahedral fluorite crystal with purple and green bands glowing, soft studio light, dark velvet background, no text. --ar 3:4",
 "sym": "紫と緑の八面体"

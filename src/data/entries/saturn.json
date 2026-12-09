@@ -17,7 +17,7 @@
 "gnote": {"$ref":"PNOTE"},
 "lead": "氷と岩のかけらでできた大きな環をもつ、太陽系で2番目に大きな惑星です。ローマ神話の農耕の神サトゥルヌス（ギリシャ神話のクロノス）の名前がつけられました。平均密度が水より小さく、大きなお風呂があれば浮くといわれます。",
 "secs": [["肉眼で見える最も遠い惑星","土星は肉眼で見える惑星の中でいちばん遠く、古代の人にとっては天の果てを回る、ゆっくり動く星でした。そこから占星術では「時間」や「限界」を表す星とされました。"],["七曜",{"$ref":"SHICHIYO"}]],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["カシエル","天使","cassiel"]]]],
+"rel": [["ゆかりの存在",[["カシエル","天使","cassiel"]]]],
 "src": "天文学の資料、ギリシャ・ローマ神話、占星術の資料。",
 "prompt": "Beautiful astronomical illustration, the ringed planet Saturn with its magnificent golden rings tilted against the stars, deep space background, no text. --ar 3:4",
 "sym": "美しい環"

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "鳥山石燕などが描いた妖怪で、牛のように大きな体に、前足に鋭い爪をもつ姿をしています。ところが説明文が一切ないため、どんな妖怪なのかはわかっていません。後世になって、山奥で土を掘ってモグラなどを食べるという説明がつけられました。",
 "secs": [["謎の妖怪","おとろしなどと同じく、古い妖怪絵巻に描かれた姿だけが伝わる、謎の多い妖怪です。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["おとろし","説明のない妖怪","otoroshi"]]]],
+"rel": [["ゆかりの存在",[["おとろし","説明のない妖怪","otoroshi"]]]],
 "src": "鳥山石燕の妖怪画集、各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a large mysterious ox-like yokai with sharp claws crouching in a misty mountain hollow, half hidden, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心","直感"],["迷い"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "水をふくんだ二酸化ケイ素の小さな粒が規則正しく並んでいるため、光が当たると虹色にゆらめく「遊色効果」が生まれます。10月の誕生石で、オーストラリアが世界的な産地です。",
 "secs": [["乾燥に注意","水分をふくむ石なので、乾燥しすぎるとひびが入ることがあります。"]],
-"rel": [["パワーストーン",{"$ref":"RST"}],["光の石",[["ラブラドライト","オーロラの石","labradorite"],["ムーンストーン","月の光の石","moonstone"],["マザーオブパール","パワーストーン","motherofpearl"]]]],
+"rel": [["光の石",[["ラブラドライト","オーロラの石","labradorite"],["ムーンストーン","月の光の石","moonstone"],["マザーオブパール","パワーストーン","motherofpearl"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, an iridescent opal with flashes of rainbow play-of-color, soft studio light, dark velvet background, no text. --ar 3:4",
 "sym": "虹色の遊色"

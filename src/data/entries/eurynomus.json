@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "2世紀の旅行家パウサニアスは、デルポイにあった画家ポリュグノトスの冥界の絵に、死者の肉を食べて骨だけにするという霊「エウリュノモス」が描かれていたと記しています。『地獄の辞典』では、狐の皮をまとい、大きな牙と傷だらけの体をした死の君主として紹介されました。ティタン神族の女神エウリュノメとは別の存在です。",
 "secs": [],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["ハデス","ギリシャの冥界の王","hades"],["ケルベロス","冥界の番犬","cerberus"],["ベルゼブブ","地獄の君主","beelzebub"]]]],
+"rel": [["ゆかりの存在",[["ハデス","ギリシャの冥界の王","hades"],["ケルベロス","冥界の番犬","cerberus"],["ベルゼブブ","地獄の君主","beelzebub"]]]],
 "src": "パウサニアス『ギリシャ案内記』第10巻、コラン・ド・プランシー『地獄の辞典』（1818年、1863年版の挿絵）。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Eurynomus, a gaunt dark-skinned underworld spirit seated on a vulture skin in a shadowy cavern, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生"],["恐れ"]],

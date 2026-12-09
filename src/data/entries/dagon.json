@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "旧約聖書で、イスラエルの敵だったペリシテ人がまつっていた神です。サムエル記上5章では、ペリシテ人が奪った神の「契約の箱」をダゴンの神殿に置いたところ、翌朝ダゴンの像が箱の前にうつぶせに倒れていたと記されています。",
 "secs": [["半魚人の姿","ダゴンという名前がヘブライ語の「魚（ダグ）」に似ていることから、中世以降、上半身が人、下半身が魚の姿で描かれるようになりました。実際には「穀物」を意味する言葉に由来する、農業の神だったという説が有力です。"],["サムソンの最期","士師記では、怪力の英雄サムソンが、ダゴンの神殿の柱を押し倒して、自らもろともペリシテ人を倒したと語られます。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["ベルゼブブ","同じくペリシテ人の神から","beelzebub"],["レヴィアタン","海の怪物","leviathan"]]]],
+"rel": [["ゆかりの存在",[["ベルゼブブ","同じくペリシテ人の神から","beelzebub"],["レヴィアタン","海の怪物","leviathan"]]]],
 "src": "旧約聖書（士師記、サムエル記上）。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, Dagon depicted in medieval imagination as a half-man half-fish idol fallen face-down before a glowing ark in a dark ancient temple with broken columns, mysterious rather than gory, no text. --ar 3:4",
 "energy": [["豊かさ"],["執着"]],

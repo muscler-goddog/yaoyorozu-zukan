@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ZNOTE"},
 "lead": "生命の樹は、ユダヤ教の神秘思想カバラで使われる図で、神から世界が生まれ出るしくみを、10個の円（セフィロト）と、それらを結ぶ22本の道で表しています。名前は、『創世記』のエデンの園に生えていた「生命の樹」に由来します。",
 "secs": [["10のセフィロト","いちばん上の「ケテル（王冠）」から、いちばん下の「マルクト（王国）」まで、10のセフィロトは神の性質や世界の段階を表すとされます。"],["22の道","セフィロトを結ぶ22本の道は、ヘブライ語のアルファベット22文字に当てはめられています。19世紀の西洋魔術では、これをタロットの大アルカナ22枚と結びつけました。"],["図の形","現在よく知られる図は、16〜17世紀ごろにヨーロッパで描かれたものがもとになっています。"]],
-"rel": [["図形",{"$ref":"RZU"}]],
+"rel": [],
 "src": "カバラの概説書、『創世記』。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, the Kabbalistic Tree of Life diagram of ten glowing spheres connected by twenty-two paths of light, overlaid on a faint ancient tree with golden roots and branches, gold leaf accents, soft light, transparent background, no text. --ar 3:4",
 "energy": [["知恵","変化・再生"],[]],

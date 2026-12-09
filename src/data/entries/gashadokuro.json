@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "見上げるほど巨大な骸骨の妖怪で、夜中にガシャガシャと音を立てて歩きまわり、人をおそうといわれます。古くからの言い伝えではなく、昭和になってから妖怪の本で紹介されて広まった、比較的新しい妖怪と考えられています。",
 "secs": [["国芳の大骸骨","江戸時代の浮世絵師・歌川国芳の『相馬の古内裏』には、妖術使いの滝夜叉姫が呼び出した巨大な骸骨が描かれていて、がしゃどくろのイメージとしてよく使われます。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["鬼","日本の妖怪の代表","oni"]]]],
+"rel": [["ゆかりの存在",[["鬼","日本の妖怪の代表","oni"]]]],
 "src": "各地の民間伝承、妖怪画。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a colossal skeleton looming over the roof of a ruined Heian-era palace at night, peering down at warriors, dramatic composition, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
 "energy": [[],["悲しみ","孤独"]]

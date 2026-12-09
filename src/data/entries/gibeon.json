@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "はるか昔に地球に落ち、アフリカ南部のナミビアで多数見つかった鉄隕石です。切って磨き、酸で処理すると、宇宙空間で何百万年もかけてゆっくり冷えたことでできる格子模様が浮かび上がります。宇宙から来た石として、運命を切りひらく石といわれます。",
 "secs": [],
-"rel": [["パワーストーン",{"$ref":"RST"}],["ゆかりの存在",[["モルダバイト","隕石にかかわる石","moldavite"],["リビアングラス","隕石にかかわる天然ガラス","libyanglass"],["水晶","代表的な鉱物","crystal"]]]],
+"rel": [["ゆかりの存在",[["モルダバイト","隕石にかかわる石","moldavite"],["リビアングラス","隕石にかかわる天然ガラス","libyanglass"],["水晶","代表的な鉱物","crystal"]]]],
 "src": "鉱物図鑑・鉱物学の資料。石の意味はパワーストーンとしての言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a polished slice of Gibeon iron meteorite with shimmering geometric Widmanstatten crosshatch patterns, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","幸運"],[]],

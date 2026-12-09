@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "木星のすぐ近くを回る小さな衛星で、探査機ボイジャー1号の画像から見つかりました。表面からまき上がったちりが、木星のうすい環の一部をつくっています。名前はゼウスに愛されたニンフのテーベにちなみます。",
 "secs": [],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["木星","まわりを回る天体","jupiter"],["アマルテア","となりの内側の衛星","amalthea_moon"]]]],
+"rel": [["ゆかりの存在",[["木星","まわりを回る天体","jupiter"],["アマルテア","となりの内側の衛星","amalthea_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, a small reddish moon Thebe shedding fine dust into Jupiter's faint gossamer ring, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": ["愛・ご縁","孤独"],

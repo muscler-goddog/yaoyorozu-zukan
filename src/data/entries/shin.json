@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "中国の伝承で、海にすんで気を吐き、その気で空中に楼閣や城を浮かび上がらせるとされた生き物です。正体は大きなハマグリとも、龍のなかまともいわれます。ここから、遠くの景色が浮かんで見える現象を「蜃気楼」と呼ぶようになりました。",
 "secs": [["科学では","蜃気楼は、温度の違う空気の層で光が曲がることで、遠くの景色が浮き上がったり逆さに見えたりする現象です。富山湾の蜃気楼がよく知られています。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["不知火","海に現れるふしぎな光","shiranui"],["乾闥婆","蜃気楼を乾闥婆城とも","kendatsuba"]]]],
+"rel": [["ゆかりの存在",[["不知火","海に現れるふしぎな光","shiranui"],["乾闥婆","蜃気楼を乾闥婆城とも","kendatsuba"]]]],
 "src": "中国の古典、鳥山石燕『今昔百鬼拾遺』。",
 "prompt": "traditional East Asian ink and mineral pigment painting style, a giant clam on the sea breathing out a shimmering mist in which a phantom palace with towers floats above the waves, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感","遊び心"],["迷い"]],

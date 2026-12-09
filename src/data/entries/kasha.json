@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "葬式の最中や墓場から、亡きがらを奪い去るとされる妖怪です。仏教では、罪人を地獄へ運ぶ燃える車として描かれ、民間では年をとった猫が化けたものとされることもあります。各地の寺には、火車から亡きがらを守った僧の話が伝わります。",
 "secs": [["伝承について","妖怪や妖精の話は、地域や時代によって内容が大きく異なります。"]],
-"rel": [["日本の妖怪",{"$ref":"RYO"}],["ゆかりの妖怪",[["化け猫","猫の妖怪","bakeneko"],["閻魔大王","地獄の王","enma"]]]],
+"rel": [["ゆかりの妖怪",[["化け猫","猫の妖怪","bakeneko"],["閻魔大王","地獄の王","enma"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, 火車, a Japanese yokai, 燃える車, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化"],["恐れ"]],

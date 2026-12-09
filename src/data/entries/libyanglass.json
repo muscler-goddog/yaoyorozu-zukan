@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "砂漠の砂の上に散らばって見つかる、透明な黄色のガラスです。でき方は今もはっきりせず、隕石の衝突か、空中での爆発の熱で砂がとけたという説があります。ツタンカーメン王の胸飾りの中央のスカラベは、この石でつくられていることがわかっています。",
 "secs": [],
-"rel": [["パワーストーン",{"$ref":"RST"}],["ゆかりの存在",[["モルダバイト","同じ天然ガラス","moldavite"],["ギベオン","隕石","gibeon"],["ケプリ","スカラベの神","khepri"]]]],
+"rel": [["ゆかりの存在",[["モルダバイト","同じ天然ガラス","moldavite"],["ギベオン","隕石","gibeon"],["ケプリ","スカラベの神","khepri"]]]],
 "src": "鉱物図鑑・鉱物学の資料。石の意味はパワーストーンとしての言い伝え。ツタンカーメンの胸飾りの分析（1998年の報告）。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a translucent pale golden Libyan desert glass nugget on desert sand under bright sunlight, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["幸運","豊かさ"],[]],

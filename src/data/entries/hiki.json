@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "龍が産んだ九匹の子「龍生九子」の一匹で、亀に似た姿をしています。重いものを背負うのが好きで、力が強いとされ、中国や日本では石碑の台座として、碑を背中にのせた姿で彫られてきました。",
 "secs": [["ひいきの語源","力をこめて踏んばる様子を表す「贔屓」が、のちに特定の人を引き立てて助ける「ひいき」という言葉になったという説があります。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["龍","親とされる神獣","ryu"],["霊亀","亀の霊獣","reiki"]]]],
+"rel": [["ゆかりの存在",[["龍","親とされる神獣","ryu"],["霊亀","亀の霊獣","reiki"]]]],
 "src": "中国の古典、各地の石碑。",
 "prompt": "Medieval bestiary illumination style with gold leaf, a strong turtle-like dragon son carrying a tall inscribed stone stele on its back in a temple courtyard, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],[]],

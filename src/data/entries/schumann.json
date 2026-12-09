@@ -17,7 +17,7 @@
 "gnote": {"$ref":"VNOTE"},
 "lead": "シューマン共振は、地面と、上空の電離層とのあいだの空間で、雷が出す電磁波が共振して生まれる現象です。いちばん低い周波数は約7.83Hzで、約14Hz、約21Hzと続きます。物理学で確かめられた現象で、地球の雷の活動を調べる手がかりにもなっています。",
 "secs": [["発見","1952年、ドイツの物理学者ヴィンフリート・オットー・シューマンが理論的に予言し、1960年に観測で確かめられたことから、この名で呼ばれます。"],["音ではない","「共振」「共鳴」と呼ばれますが、空気の振動である音ではなく電磁波なので、耳で聞くことはできません。"],["スピリチュアルでの説","約7.83Hzという値が人の脳波（アルファ波やシータ波）の範囲に近いことから、「地球の鼓動」と呼ばれ、心身の調子と結びつけて語られます。「シューマン共振の値が上がっている」という話も広まっていますが、こうした主張は科学的には確かめられていません。"]],
-"rel": [["音・周波数",{"$ref":"RVIB"}],["地球のつながり",[["地球","わたしたちの星","earth"]]]],
+"rel": [["地球のつながり",[["地球","わたしたちの星","earth"]]]],
 "src": "地球物理学の資料、W.O.シューマンの研究に関する資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, the Earth seen from space wrapped in a thin luminous shell of the ionosphere, soft glowing standing waves circling between the ground and the sky, tiny flashes of lightning on the night side, deep blue and gold, transparent background, no text. --ar 3:4",
 "energy": [["安らぎ","直感"],[]],

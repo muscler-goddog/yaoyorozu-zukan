@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "『リグ・ヴェーダ』で、矢で病をもたらす恐ろしい神であると同時に、薬で病をいやす「最高の医者」とたたえられる神です。その恐ろしさとやさしさを合わせもつ性格は、のちに破壊と再生の神シヴァへと受けつがれました。",
 "secs": [],
-"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["ゆかりの存在",[["シヴァ","のちの姿","shiva"],["伊舎那天","仏教の守護神","ishanaten"],["プーシャン","神","pushan"],["アシュヴィン双神","神","ashvins"],["マルト神群","子","maruts"]]]],
+"rel": [["ゆかりの存在",[["シヴァ","のちの姿","shiva"],["伊舎那天","仏教の守護神","ishanaten"],["プーシャン","神","pushan"],["アシュヴィン双神","神","ashvins"],["マルト神群","子","maruts"]]]],
 "src": "『リグ・ヴェーダ』。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Rudra, a fierce Vedic storm god with a bow and arrows amid dark thunderclouds, wild hair, protective healing herbs at his belt, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["癒やし","勇気"],["怒り"]],

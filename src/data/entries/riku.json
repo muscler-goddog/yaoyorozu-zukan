@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "『山海経』南山経に登場する魚で、柢山にすみます。牛のような姿で丘の上にすみ、蛇の尾と翼をもち、声は牛のようです。冬に死んで夏に生き返り、食べると腫れ物の病にならないと書かれています。",
 "secs": [],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["旋亀","南山経の生き物","senki"]]]],
+"rel": [["ゆかりの存在",[["旋亀","南山経の生き物","senki"]]]],
 "src": "『山海経』南山経。",
 "prompt": "traditional East Asian ink and mineral pigment painting style, a strange ox-like fish with wings and a serpent tail resting on a grassy hill, summer light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","癒やし"],["悲しみ"]],

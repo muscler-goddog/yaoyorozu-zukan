@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "山梨県の長源寺などに伝わる話です。寺に来る僧が次々といなくなるなか、ある旅の僧が泊まると、夜中に大きな坊主が現れて「両足八足、大足二足、横行自在にして眼天をさす時いかん」と問いかけました。僧が「蟹だ」と見破って仏具で打つと、坊主は大きな蟹の姿になって逃げていったといいます。",
 "secs": [["なぞの答え","足が八本、大きな足（はさみ）が二本、横に自由に歩き、目が天を向く。答えはそのまま蟹の姿を表しています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["覚（さとり）","心を読む妖怪","satori"],["栄螺鬼","妖怪","sazaeoni"]]]],
+"rel": [["ゆかりの存在",[["覚（さとり）","心を読む妖怪","satori"],["栄螺鬼","妖怪","sazaeoni"]]]],
 "src": "各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a giant crab disguised as a large monk confronting a calm traveling monk with a vajra in a dark temple hall at night, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","勇気"],["うそ"]],

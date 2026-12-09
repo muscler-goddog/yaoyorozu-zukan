@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "思い上がった創造神ブラフマーの五つ目の首を切り落としたシヴァの姿とされ、その罪をつぐなうためにブラフマーの頭蓋骨を手にさまよったと語られます。犬を連れた恐ろしい姿ですが、寺院や町を守る守護神としてあつく信仰されています。",
 "secs": [],
-"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["ゆかりの存在",[["シヴァ","もとの神","shiva"],["ブラフマー","首を切られた神","brahma"]]]],
+"rel": [["ゆかりの存在",[["シヴァ","もとの神","shiva"],["ブラフマー","首を切られた神","brahma"]]]],
 "src": "プラーナ文献（『バーガヴァタ・プラーナ』『ヴィシュヌ・プラーナ』ほか）",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Bhairava, a fierce dark-skinned protector form of Shiva with a trident and a skull bowl, accompanied by a dog, flames behind, awe-inspiring rather than gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","勇気"],["恐れ"]],

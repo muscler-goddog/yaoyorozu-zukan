@@ -17,7 +17,7 @@
 "gnote": "ヨーロッパの伝承の姿や性格は、地域や時代、物語によって大きく異なります。",
 "lead": "16世紀の錬金術師パラケルススが、世界をつくる四つの元素に対応する精霊の一つとして説いた、土（地）の精霊です。地中を自由に動き、鉱物や宝のありかを知っているとされました。19世紀以降、とんがり帽子のひげの小人の姿の庭の置き物「ガーデンノーム」として広く親しまれています。",
 "secs": [["四大精霊","パラケルススは、地のノーム、水のウンディーネ、風のシルフ、火のサラマンダーの四つの精霊を考えました。"]],
-"rel": [["西洋の妖精・怪物",{"$ref":"RFAI"}],["小人のなかま",[["ドワーフ","地下の小人","dwarf"],["トロール","北欧の山の住人","troll"]]],["ゆかりの存在",[["ノッカー","妖怪","knocker"]]]],
+"rel": [["小人のなかま",[["ドワーフ","地下の小人","dwarf"],["トロール","北欧の山の住人","troll"]]],["ゆかりの存在",[["ノッカー","妖怪","knocker"]]]],
 "src": "ヨーロッパの民間伝承。",
 "prompt": "Victorian storybook illustration style, a cheerful bearded gnome in a red pointed hat sitting on a mushroom in a lush garden, crystals glinting underground, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ"],[]]

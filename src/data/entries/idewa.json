@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "羽黒山にまつられる出羽の国の神で、国の名前と同じ「いでは」の名をもちます。崇峻天皇の皇子・蜂子皇子が、三本足の烏に導かれて羽黒山に入り、山を開いたと伝わります。中世以降は羽黒修験の中心として栄え、今も山伏の修行が続けられています。羽黒山の三神合祭殿には、月山・湯殿山の神もあわせてまつられています。",
 "secs": [],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["湯殿山神","出羽三山の神","yudonosan"],["月読命","月山の神","tsukuyomi"],["宇迦之御魂神","稲倉魂命としてまつられる","ukanomitama"],["聖観音","本地仏","shokannon"]]]],
+"rel": [["ゆかりの存在",[["湯殿山神","出羽三山の神","yudonosan"],["月読命","月山の神","tsukuyomi"],["宇迦之御魂神","稲倉魂命としてまつられる","ukanomitama"],["聖観音","本地仏","shokannon"]]]],
 "src": "出羽神社の由緒、『延喜式』神名帳、羽黒修験の資料。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, a mountain ascetic yamabushi blowing a conch shell beside a five-story pagoda among giant cedar trees on Mount Haguro, a three-legged crow above, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","勇気"],["試練"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "ふつうの人の姿をしているのに、顔を見ると目も鼻も口もなく、つるんとしている妖怪です。正体は人を化かす狢（むじな）や狐だと考えられていました。",
 "secs": [["小泉八雲の「狢」","夜の紀国坂で、泣いている女の顔を見るとのっぺらぼう。驚いて逃げた男がそば屋に駆けこみ、主人に話すと「それはこんな顔でしたか」とつるりと顔をなで、その顔ものっぺらぼうだった、という「二度おどかし」の話です。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["化けるなかま",[["化け狸","化け上手","bakedanuki"]]]],
+"rel": [["化けるなかま",[["化け狸","化け上手","bakedanuki"]]]],
 "src": "小泉八雲『怪談』、各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a faceless yokai woman in an Edo-period kimono turning around under a lantern on a dark slope at night, her smooth egg-like face blank, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
 "energy": [["遊び心"],["恐れ","迷い"]]

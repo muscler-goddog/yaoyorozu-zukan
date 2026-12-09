@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "スノッリ『散文のエッダ』「ギュルヴィたぶらかし」35章は、アース神族の女神を列挙しています。サーガはその一柱で、水の流れる館ソックヴァベックでオーディンと毎日金の杯で酒をくみかわす女神。伝わることは多くありません。",
 "secs": [],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["フリッグ","アース神族の女神の長","frigg"],["エイル","同じく列挙される女神","eir"]]]],
+"rel": [["ゆかりの存在",[["フリッグ","アース神族の女神の長","frigg"],["エイル","同じく列挙される女神","eir"]]]],
 "src": "スノッリ『散文のエッダ』「ギュルヴィたぶらかし」35章。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Epic Nordic mythological scene, Sága, a Norse goddess of the Aesir in a simple woven gown, quiet dignified presence, northern light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","愛・ご縁"],[]],

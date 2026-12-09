@@ -17,7 +17,7 @@
 "gnote": {"$ref":"NNOTE"},
 "lead": "3は、世界中の宗教や文化で「完全」「調和」を表す特別な数字です。日本では天皇家に伝わる三種の神器、キリスト教では父・子・聖霊の三位一体など、大切なものが3つ組で語られることがよくあります。",
 "secs": [["3つ組のふしぎ","三脚が倒れにくいように、3は安定を表します。日本三景、三大祭り、御三家など、「三」でまとめる文化も根づいています。"]],
-"rel": [["数字",{"$ref":"RNUM"}],["三のつながり",[["天照大御神","三種の神器を授けた","amaterasu"],["文殊菩薩","三人寄れば文殊の知恵","monju"]]]],
+"rel": [["三のつながり",[["天照大御神","三種の神器を授けた","amaterasu"],["文殊菩薩","三人寄れば文殊の知恵","monju"]]]],
 "src": "各地の文化・宗教の資料。",
 "prompt": "Symbolic decorative illustration, the numeral 3 in gold surrounded by a sacred mirror, sword and magatama jewel, harmonious triangle composition, no text except the numeral, no anime style. --ar 3:4",
 "sym": "三角形、三種の神器"

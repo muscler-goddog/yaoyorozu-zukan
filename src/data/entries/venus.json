@@ -17,7 +17,7 @@
 "gnote": {"$ref":"PNOTE"},
 "lead": "夜明け前の東の空や夕方の西の空に明るく輝くことから「明けの明星」「宵の明星」と呼ばれます。その美しさから、ローマ神話の愛と美の女神ヴィーナスの名前がつけられましたが、実際の表面は約460℃の灼熱の世界です。",
 "secs": [["明けの明星をめぐって","金星（明けの明星）は、仏教では虚空蔵菩薩の化身とされ、ラテン語の「ルーキフェル（ルシファー）」も、もともとは明けの明星を指すことばでした。"],["七曜",{"$ref":"SHICHIYO"}]],
-"rel": [["太陽系",{"$ref":"RPL"}],["名前の由来の神",[["アフロディテ","ヴィーナス","aphrodite"]]],["明けの明星つながり",[["虚空蔵菩薩","明けの明星はその化身","kokuzo"],["ルシファー","明けの明星の名","lucifer"],["金星人","アダムスキーの体験談","venusian"]]]],
+"rel": [["名前の由来の神",[["アフロディテ","ヴィーナス","aphrodite"]]],["明けの明星つながり",[["虚空蔵菩薩","明けの明星はその化身","kokuzo"],["ルシファー","明けの明星の名","lucifer"],["金星人","アダムスキーの体験談","venusian"]]]],
 "src": "天文学の資料、ギリシャ・ローマ神話、占星術の資料。",
 "prompt": "Beautiful astronomical illustration, the brilliant cloud-covered planet Venus glowing pale gold as the morning star above a dawn horizon, deep space background, no text. --ar 3:4",
 "sym": "明けの明星、手鏡"

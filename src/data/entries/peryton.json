@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "アルゼンチンの作家ボルヘスが『幻獣辞典』で紹介した幻獣で、古代アトランティスにすみ、人を殺すと自分の影を取り戻せると書かれています。ボルヘスはこれを古い文献からの引用としていますが、その元の資料は確認されておらず、近代の創作と考えられています。",
 "secs": [],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["グリフォン","合成獣のなかま","griffin"]]]],
+"rel": [["ゆかりの存在",[["グリフォン","合成獣のなかま","griffin"]]]],
 "src": "ボルヘス『幻獣辞典』（1957年・1967年版）。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Peryton, a strange creature with the head and legs of a stag and the wings of a great bird, casting the shadow of a man, twilight sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["迷い"]],

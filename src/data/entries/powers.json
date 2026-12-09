@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ANG"},
 "lead": "天使の九階級の第6位で、悪魔が天や人間の世界に入りこまないよう、境界を守る戦士の天使とされます。剣や、悪魔を縛る鎖を持った姿で描かれることがあります。",
 "secs": [["最初に堕ちた？","中世の伝承の中には、堕天使の多くはこの階級から出たと考えるものもあります。"]],
-"rel": [["大天使",{"$ref":"RANG"}],["天使の九階級",[["セラフィム","第1位","seraphim"],["ケルビム","第2位","cherubim"],["ソロネ","第3位","thrones"],["ドミニオン","第4位","dominions"],["ヴァーチャー","第5位","virtues"],["パワー","第6位","powers"],["プリンシパリティ","第7位","principalities"]]]],
+"rel": [["天使の九階級",[["セラフィム","第1位","seraphim"],["ケルビム","第2位","cherubim"],["ソロネ","第3位","thrones"],["ドミニオン","第4位","dominions"],["ヴァーチャー","第5位","virtues"],["パワー","第6位","powers"],["プリンシパリティ","第7位","principalities"]]]],
 "src": "偽ディオニシウス・アレオパギタ『天上位階論』（5〜6世紀）、新約聖書。",
 "prompt": "Renaissance oil painting with luminous light, a warrior angel of the Powers in silver armor holding a sword and chains, guarding a bright gate against shadows, stern and protective, noble and serene, no text. --ar 3:4"
 }

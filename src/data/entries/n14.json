@@ -17,7 +17,7 @@
 "gnote": {"$ref":"NNOTE"},
 "lead": "新月から満月まではおよそ14〜15日で、月の満ち欠けの半分にあたります。東洋医学では、体をめぐる気の主な通り道を十二経に任脈・督脈を加えた「十四経」と数えます。中世ドイツで広まった「十四救難聖人」の信仰もあります。",
 "secs": [],
-"rel": [["数字",{"$ref":"RNUM"}],["ゆかりの存在",[["月","満ち欠けの天体","moon"],["7","14は7の2倍","n7"]]]],
+"rel": [["ゆかりの存在",[["月","満ち欠けの天体","moon"],["7","14は7の2倍","n7"]]]],
 "src": "数学・文化史の資料、各地の民俗。",
 "prompt": "Symbolic decorative illustration, the numeral 14 beside a waxing moon growing toward full over fourteen small circles, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["癒やし","変化・再生"],[]],

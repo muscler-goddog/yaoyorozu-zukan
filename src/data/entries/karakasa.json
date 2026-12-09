@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "古い傘が妖怪になったもので、一つ目と長い舌をもち、柄の部分が一本足になってぴょんぴょん跳ねまわる姿で知られます。古くからの伝承というより、江戸時代のおもちゃ絵や「おばけかるた」などで人気になった妖怪です。",
 "secs": [["百鬼夜行絵巻","室町時代の百鬼夜行絵巻にも、傘の妖怪らしきものが描かれていて、道具の妖怪の代表になりました。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["道具の妖怪",[["付喪神","道具の妖怪","tsukumogami"],["提灯お化け","提灯の妖怪","chochinobake"]]]],
+"rel": [["道具の妖怪",[["付喪神","道具の妖怪","tsukumogami"],["提灯お化け","提灯の妖怪","chochinobake"]]]],
 "src": "各地の民間伝承、妖怪画。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a cheerful one-eyed paper umbrella yokai hopping on a single leg with its tongue out in the rain, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
 "energy": [["遊び心"],["孤独"]]

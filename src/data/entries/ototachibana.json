@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "倭建命の妃で、東国へ向かう夫に付き従いました。走水の海を渡るとき、海の神が波を荒立てて船が進めなくなると、比売は夫の代わりに海に入ると言って、波の上に畳を敷いて身を投じました。すると波はおさまり、船は無事に向こう岸へ渡ることができました。",
 "secs": [["櫛と「あづま」","七日後、比売の櫛が海辺に流れ着き、御陵を作っておさめたといわれます。のちに倭建命は足柄の坂で「吾妻はや（ああ、わが妻よ）」と嘆き、これが東国を「あづま」と呼ぶ由来になったと『古事記』は伝えます。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["日本武尊（ヤマトタケル）","夫","yamatotakeru"]]]],
+"rel": [["ゆかりの存在",[["日本武尊（ヤマトタケル）","夫","yamatotakeru"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Ototachibana-hime, a noble ancient Japanese princess in flowing robes standing calmly on layered mats upon stormy waves, the sea becoming calm around her, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","勇気"],["悲しみ"]],

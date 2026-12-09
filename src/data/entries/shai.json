@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "古代エジプトで、人に与えられた寿命や運命をあらわす神です。『アニの死者の書』の心臓をはかる審判の場面にも描かれ、死者の生前の行いを見届ける存在とされます。",
 "secs": [],
-"rel": [["エジプトの神々",{"$ref":"REGY"}],["ゆかりの存在",[["アヌビス","審判の神","anubis"],["トート","審判を記録する神","thoth"],["マアト","真理の女神","maat"]]]],
+"rel": [["ゆかりの存在",[["アヌビス","審判の神","anubis"],["トート","審判を記録する神","thoth"],["マアト","真理の女神","maat"]]]],
 "src": "『アニの死者の書』ほか古代エジプトの文献。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Shai, an Egyptian god of fate standing beside the scales of judgment in a papyrus-style scene, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["迷い"]],

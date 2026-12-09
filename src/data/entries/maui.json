@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ポリネシアの島々に広く伝わる、半分神の英雄です。魔法の釣り針で海の底から島々を釣り上げたといわれ、ニュージーランドの北島は「マウイの魚」と呼ばれます。また、太陽の動きが速すぎて昼が短かったので、ロープで太陽をつかまえて、ゆっくり進むよう約束させたといわれます。",
 "secs": [["マウイ島","ハワイのマウイ島の名前は、この英雄にちなむといわれます。"]],
-"rel": [["中南米・太平洋の神々",{"$ref":"RAME"}],["英雄のなかま",[["ヘラクレス","ギリシャの英雄","heracles"],["ヤマトタケル","日本の英雄","yamatotakeru"]]]],
+"rel": [["英雄のなかま",[["ヘラクレス","ギリシャの英雄","heracles"],["ヤマトタケル","日本の英雄","yamatotakeru"]]]],
 "src": "ポリネシアの神話と伝承。",
 "prompt": "Polynesian-inspired painterly illustration with tapa cloth patterns, Maui, a strong cheerful Polynesian demigod pulling an island up from the ocean with a giant magical fishhook, sunrise over the sea, original design, respectful and original, not based on any animated film, no text. --ar 3:4"
 }

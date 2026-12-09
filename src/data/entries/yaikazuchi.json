@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "イザナギが「のぞかないで」というイザナミとの約束をやぶって黄泉の国の御殿をのぞくと、イザナミの体には八柱の雷の神がいました。おどろいて逃げ出したイザナギを、八雷神は黄泉の軍勢を率いて追いかけたといわれます。",
 "secs": [["火雷神社","群馬の火雷神社（玉村町）など、八雷神をまつる神社も各地にあります。"],["桃で退散","八雷神と黄泉の軍勢は、黄泉比良坂で桃の実を投げつけられて逃げ帰りました。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["イザナギ・イザナミの物語",[["伊邪那岐命","","izanagi"],["伊邪那美命","","izanami"]]],["ゆかりの神",[["意富加牟豆美命","桃の神","okamuzumi"],["道反之大神","黄泉の入り口の岩","chigaeshi"]]]],
+"rel": [["イザナギ・イザナミの物語",[["伊邪那岐命","","izanagi"],["伊邪那美命","","izanami"]]],["ゆかりの神",[["意富加牟豆美命","桃の神","okamuzumi"],["道反之大神","黄泉の入り口の岩","chigaeshi"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, eight crackling thunder spirits swirling in the darkness of the underworld chasing a fleeing god, eerie and not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "八つの雷"

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "毎朝、太陽より先に空へ昇って、夜明けの扉を開く女神です。ホメロスは「バラ色の指をもつエオス」とうたいました。人間の青年ティトノスに恋をして不死を願いましたが、若さを願い忘れたため、ティトノスは年をとり続けたという話があります。",
 "secs": [["露のなみだ","エオスの息子メムノンがトロイア戦争で亡くなり、毎朝流す悲しみの涙が朝露になったといわれます。"],["ティトノス","年をとり続けたティトノスは、最後にセミに変えられたとも伝えられます。"]],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["光のなかま",[["ヘリオス","兄","helios"],["セレネ","姉","selene"],["ヘメラ","ギリシャ神話の女神","hemera"],["ボレアス","子","boreas"],["ゼピュロス","子","zephyrus"],["ノトス","子","notus"],["エウロス","子","eurus"],["アストライオス","夫","astraeus"]]]],
+"rel": [["光のなかま",[["ヘリオス","兄","helios"],["セレネ","姉","selene"],["ヘメラ","ギリシャ神話の女神","hemera"],["ボレアス","子","boreas"],["ゼピュロス","子","zephyrus"],["ノトス","子","notus"],["エウロス","子","eurus"],["アストライオス","夫","astraeus"]]]],
 "src": "ヘシオドス『神統記』、ホメロス、ギリシャ神話の伝承。",
 "prompt": "Classical Greek red-figure and Neoclassical painting style, Eos, a winged goddess with rosy fingers opening the gates of dawn, pink and gold sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "バラ色の指、翼"

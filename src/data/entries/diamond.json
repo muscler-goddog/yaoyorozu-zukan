@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "炭素だけでできた鉱物で、天然の物質の中でもっともかたい石です。名前はギリシャ語の「征服できない」という意味の言葉から来ています。4月の誕生石で、その強さから永遠の愛の象徴として婚約指輪によく使われます。",
 "secs": [["金剛","仏教の「金剛」は、ダイヤモンドのように何にもこわされない強さを表す言葉で、金剛力士（仁王）や金剛界の名前にも使われています。"]],
-"rel": [["パワーストーン",{"$ref":"RST"}],["金剛のつながり",[["金剛力士（仁王）","金剛＝ダイヤモンド","nio"],["大日如来","金剛界","dainichi"]]]],
+"rel": [["金剛のつながり",[["金剛力士（仁王）","金剛＝ダイヤモンド","nio"],["大日如来","金剛界","dainichi"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, a brilliant-cut diamond sparkling with rainbow fire on black velvet, soft studio light, dark velvet background, no text. --ar 3:4",
 "sym": "透明な輝き、八面体"

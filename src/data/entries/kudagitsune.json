@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "竹の管に入るほど小さな狐の霊で、修験者や飯縄使いが管に入れて持ち歩き、占いや不思議な術に使ったとされます。家につくと七十五匹に増えるともいわれ、恐れられた憑きものの一つでした。",
 "secs": [["伝承について","妖怪や妖精の話は、地域や時代によって内容が大きく異なります。"]],
-"rel": [["日本の妖怪",{"$ref":"RYO"}],["ゆかりの妖怪",[["飯縄権現","飯縄使いの信仰","izuna"],["九尾の狐","狐の妖怪","kyubi"]]]],
+"rel": [["ゆかりの妖怪",[["飯縄権現","飯縄使いの信仰","izuna"],["九尾の狐","狐の妖怪","kyubi"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, 管狐, a Japanese yokai, 竹の管, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["執着"]],

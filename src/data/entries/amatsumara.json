@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "天照大御神が天岩戸にこもったとき、神々は天の安の河原の堅い石と天の金山の鉄をとり、鍛冶の天津麻羅をさがしてきて、伊斯許理度売命に鏡を作らせたと古事記は書いています。神の名なのか鍛冶職人の名なのかはっきりしないふしぎな存在で、天目一箇神と同じだという説もあります。",
 "secs": [["麻羅","「まら」は古いことばで、一つ目の鍛冶師を意味したともいわれます。"],["鏡づくり","古代の鏡は青銅でつくられることが多く、鍛冶と鋳造の技術が欠かせませんでした。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["天岩戸の神々",[["伊斯許理度売命","鏡を作った","ishikoridome"],["思兼神","作戦を考えた","omoikane"]]],["鍛冶のなかま",[["天目一箇神","同じとする説","amenomahitotsu"]]]],
+"rel": [["天岩戸の神々",[["伊斯許理度売命","鏡を作った","ishikoridome"],["思兼神","作戦を考えた","omoikane"]]],["鍛冶のなかま",[["天目一箇神","同じとする説","amenomahitotsu"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Amatsumara, a powerful smith deity hammering glowing iron on a heavenly riverbank anvil beside a goddess casting a mirror, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "鉄、鍛冶"

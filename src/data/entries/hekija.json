@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "名前は「邪を辟ける（さける）」を意味し、悪いものを追い払う霊獣とされます。翼のある獅子のような姿で表され、中国の南朝の皇帝たちの陵墓には、墓を守る大きな石の辟邪が今も残っています。",
 "secs": [["天禄と辟邪","一本角のものを天禄、二本角のものを辟邪と呼び分けることもあり、どちらも墓や宮殿を守る役目をもちました。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["貔貅","似た霊獣","hikyu"],["狛犬","日本の守り獣","komainu"]]]],
+"rel": [["ゆかりの存在",[["貔貅","似た霊獣","hikyu"],["狛犬","日本の守り獣","komainu"]]]],
 "src": "中国の古典、南朝の陵墓の石像。",
 "prompt": "Medieval bestiary illumination style with gold leaf, a powerful winged lion-like stone guardian beast standing before an ancient imperial tomb in mist, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","勇気"],[]],

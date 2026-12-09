@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ENGNOTE"},
 "lead": "破魔矢は、正月の初詣で神社から授かる矢で、魔を破り、一年の災いを遠ざけるお守りです。神棚や玄関の高いところなどに飾り、一年たつと神社に納めます。",
 "secs": [["名前の由来","昔、正月に弓で的を射て、その年の吉凶を占う行事がありました。その的を「はま」と呼んだことから「はま矢」と呼ばれ、のちに「破魔」の字が当てられたとされます。"],["初正月の贈り物","男の子が初めて迎える正月に、健やかな成長を願って破魔矢や破魔弓を贈る習わしがある地域もあります。"]],
-"rel": [["縁起物",{"$ref":"RENGI"}]],
+"rel": [],
 "src": "神社・民俗の資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, a hamaya sacred arrow with white feathers, a small bell and an ema tablet attached, resting against a shrine offering stand in new year morning light, gold leaf accents, soft light, transparent background, no text. --ar 3:4",
 "energy": [["守護","浄化"],["恐れ"]],

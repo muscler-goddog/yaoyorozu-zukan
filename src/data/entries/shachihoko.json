@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "虎のような頭に魚の体をもつ想像上の生き物で、城や寺の屋根の両端に、尾を空に反り上げた姿で置かれます。火事のときに水を吐いて火を消すと考えられ、火除けのお守りとされました。",
 "secs": [["名古屋城の金鯱","名古屋城の天守にのる金鯱は、金の板で覆われた豪華なもので、名古屋のシンボルになっています。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["龍","水を操る神獣","ryu"]]]],
+"rel": [["ゆかりの存在",[["龍","水を操る神獣","ryu"]]]],
 "src": "日本の城郭建築の伝承。",
 "prompt": "Medieval bestiary illumination style with gold leaf, a pair of golden shachihoko tiger-headed fish ornaments on the roof of a Japanese castle at sunset, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","豊かさ"],[]],

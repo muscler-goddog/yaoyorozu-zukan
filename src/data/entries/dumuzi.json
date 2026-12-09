@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "羊飼いの神で、イナンナの夫です。冥界から戻ったイナンナの身代わりとして冥界へ連れていかれますが、姉ゲシュティンアンナが半年ずつ代わることになり、半年ごとに地上と冥界を行き来するようになったといわれます。季節のめぐりを表す神話と考えられています。",
 "secs": [["嘆きの祭り","古代では、ドゥムジが冥界へ去る季節に人々が嘆き悲しむ祭りが行われ、のちの時代まで続いたといわれます。"],["タンムーズの月","ドゥムジのアッカド語名タンムーズは、のちに夏の月の名前として、ヘブライ語やアラビア語の暦にも残りました。"]],
-"rel": [["メソポタミア神話の神々",{"$ref":"RMESO"}],["家族",[["イナンナ","妻","inanna"]]],["季節の神話",[["ペルセポネ","同じく冥界と地上を行き来","persephone"]]]],
+"rel": [["家族",[["イナンナ","妻","inanna"]]],["季節の神話",[["ペルセポネ","同じく冥界と地上を行き来","persephone"]]]],
 "src": "シュメール・アッカドの粘土板文書、『ギルガメシュ叙事詩』『イナンナの冥界下り』。",
 "prompt": "Ancient Mesopotamian relief carving style with lapis and gold, Dumuzi, a young shepherd god with a crook among his flocks in green pastures, a gate to the underworld in the distance, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "羊飼いの杖"

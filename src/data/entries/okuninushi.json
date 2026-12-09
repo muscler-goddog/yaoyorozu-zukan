@@ -16,7 +16,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "スサノオの子孫で、出雲を中心に国づくりをした神です。兄神たちにいじめられ何度も命を落としかけますが、そのたびに助けられて立ち上がり、少名毘古那神とともに国を豊かにしました。最後は天照大御神の子孫に国をゆずり、そのかわりに建てられた大きな宮が出雲大社だと伝えられています。",
 "secs": [["因幡の白兎","皮をはがれて泣いている兎に、兄神たちはうそを教えてさらに苦しめましたが、オオクニヌシは「真水で体を洗い、蒲の穂にくるまりなさい」と正しい治し方を教えました。兎はすっかり元に戻り、オオクニヌシが八上比売と結ばれることを予言しました。"],["何度もよみがえる","兄神たちの企みで焼けた大岩を受け止めて命を落としたときは、神産巣日神が送った貝の女神たちの手当てでよみがえりました。"],["縁結びの神","旧暦10月には全国の神々が出雲大社に集まり、人々の縁を話し合うといわれます。そのため出雲では10月を「神在月」、ほかの地域では「神無月」と呼びます。"],["大黒さま","「大国」が「だいこく」とも読めることから、七福神の大黒天と同じ神と考えられるようになりました。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["大黒天","同一視される","daikoku"],["神産巣日神","命を救った","kamimusubi"],["スサノオ","祖先（義父）","susanoo"],["山王権現","神仏習合の神","sanno"],["湯殿山神","日本の神","yudonosan"]]]],
+"rel": [["ゆかりの存在",[["大黒天","同一視される","daikoku"],["神産巣日神","命を救った","kamimusubi"],["スサノオ","祖先（義父）","susanoo"],["山王権現","神仏習合の神","sanno"],["湯殿山神","日本の神","yudonosan"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Okuninushi, a kind and noble deity in ancient Kofun-period robes with a large sack over his shoulder, gently healing a white rabbit at the seashore, the tall wooden Izumo shrine in the background, warm sunset, sacred and dignified, no text, no anime style. --ar 3:4",
 "sym": "大きな袋、白うさぎ"

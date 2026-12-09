@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "大地に眠る財宝を守る富の神で、ヒマラヤのアラカーという都に住み、夜叉（ヤクシャ）たちを従えて北の方角を守るとされます。おなかがふっくらした姿で、財布や宝の入ったつぼを持って表されます。仏教に入って毘沙門天（多聞天）になりました。",
 "secs": [["ラクシュミーとともに","富の女神ラクシュミーとともに、商売繁盛を願う人々にまつられています。"]],
-"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["仏教での姿",[["毘沙門天","仏教に入った姿","bishamon"],["夜叉","従える者たち","yasha"]]],["富の神",[["ラクシュミー","富の女神","lakshmi"],["大黒天","福の神","daikoku"]]]],
+"rel": [["仏教での姿",[["毘沙門天","仏教に入った姿","bishamon"],["夜叉","従える者たち","yasha"]]],["富の神",[["ラクシュミー","富の女神","lakshmi"],["大黒天","福の神","daikoku"]]]],
 "src": "ヴェーダ、叙事詩、プラーナ文献。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Kubera, a jolly plump god of wealth with a jeweled crown holding a money bag and a pot of treasure, mongoose spitting jewels, golden palace, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "財布、宝のつぼ"

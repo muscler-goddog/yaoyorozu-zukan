@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "淡路島に住んでいた狸で、人に化けて大坂の芝居小屋へ通うほどの芝居好きだったといわれます。ある日、芝居小屋で犬に正体を見破られてかみつかれ、命を落としたと伝わります。そののち大坂の芝居小屋では客の入りが悪くなり、芝右衛門をまつったところ客足が戻ったという話もあります。",
 "secs": [["芝居の神様に","今では洲本八幡神社に芝右衛門大明神としてまつられ、芝居や商売の神として親しまれています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["刑部狸","三名狸","gyobudanuki"],["団三郎狸","三名狸","danzaburo"],["化け狸","狸の妖怪","bakedanuki"]]]],
+"rel": [["ゆかりの存在",[["刑部狸","三名狸","gyobudanuki"],["団三郎狸","三名狸","danzaburo"],["化け狸","狸の妖怪","bakedanuki"]]]],
 "src": "各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a cheerful tanuki disguised as an Edo-period gentleman watching a kabuki play in a crowded theater, his tail peeking out, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心","豊かさ"],[]],

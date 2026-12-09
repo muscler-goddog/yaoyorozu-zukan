@@ -17,7 +17,7 @@
 "gnote": {"$ref":"WNOTE"},
 "lead": "ヴィシュッダは、ヨーガ・タントラの伝統で体の中にあるとされる7つのチャクラのうち、下から5番目のチャクラです。サンスクリット語で「清らかなもの」を意味し、のどにあるとされます。",
 "secs": [["伝統での姿","16世紀インドの文献『シャット・チャクラ・ニルーパナ』などでは、16枚の花びらの蓮の姿であらわされ、元素は空（アーカーシャ）、種字はハム（HAM）、中には白い円（満月）が描かれます。白い象が乗り物の動物とされます。"],["近代の考え","20世紀以降の西洋のスピリチュアルの世界では、青の色と、「表現、ことば、真実」といったテーマが結びつけられています。これは伝統の文献にはない、近代に加わった考えです。"]],
-"rel": [["チャクラ",{"$ref":"RCHAKRA"}]],
+"rel": [],
 "src": "『シャット・チャクラ・ニルーパナ』（アーサー・アヴァロン『蛇の力』英訳）、ヨーガ・チャクラに関する解説書。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, a sixteen-petaled lotus of clear sky-blue light with a luminous white full-moon circle at its center and a white elephant within, airy and serene, transparent background, no text. --ar 3:4",
 "energy": [["知恵","浄化"],["うそ"]],

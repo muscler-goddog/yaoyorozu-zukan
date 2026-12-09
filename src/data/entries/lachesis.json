@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "運命の三女神モイライの一人で、クロトがつむいだ命の糸の長さをはかり、それぞれの人に運命を割りあてるとされます。",
 "secs": [],
-"rel": [["ギリシャの神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["モイライ","運命の三女神","moirai"],["クロト","姉妹","clotho"],["アトロポス","姉妹","atropos"]]]],
+"rel": [["ゆかりの存在",[["モイライ","運命の三女神","moirai"],["クロト","姉妹","clotho"],["アトロポス","姉妹","atropos"]]]],
 "src": "ヘシオドス『神統記』、プラトン『国家』10巻。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Lachesis, a woman of fate measuring a glowing thread of life with a rod, calm and wise, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵"],["迷い"]],

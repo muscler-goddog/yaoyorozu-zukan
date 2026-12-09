@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "中国の伝説に登場する霊鳥で、鳳凰のなかまとされます。五色の美しい羽をもち、その鳴き声は音楽のように美しく、天下が平和なときに姿を現すと考えられました。",
 "secs": [["鸞鏡","鸞は鏡に映った自分の姿を仲間だと思って鳴き、悲しみのあまり息絶えたという話から、鏡を「鸞鏡」と呼ぶことがあります。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["鳳凰","なかまの霊鳥","houou"]]]],
+"rel": [["ゆかりの存在",[["鳳凰","なかまの霊鳥","houou"]]]],
 "src": "中国の古典。",
 "prompt": "Medieval bestiary illumination style with gold leaf, an elegant five-colored luan phoenix bird dancing among auspicious clouds, Chinese gongbi painting, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","幸運"],["孤独"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "1610年ごろ南フランスのエクス＝アン＝プロヴァンスで起きた修道女の憑依事件で、取りついた悪魔の一人として名が挙がりました。人に冒涜や争いをそそのかすとされ、のちの悪魔学では、魔女たちが結ぶ契約に署名させる地獄の書記ともいわれます。名前は旧約聖書に出てくる神「バアル・ベリト（契約の主）」から来ていると考えられています。",
 "secs": [],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["ベリト","同一視されることもあるソロモン72柱","berith"],["アスモデウス","同じ事件で名が挙がった悪魔","asmodeus"],["ベルゼブブ","地獄の君主","beelzebub"]]]],
+"rel": [["ゆかりの存在",[["ベリト","同一視されることもあるソロモン72柱","berith"],["アスモデウス","同じ事件で名が挙がった悪魔","asmodeus"],["ベルゼブブ","地獄の君主","beelzebub"]]]],
 "src": "セバスチャン・ミカエリス『驚くべき物語』（1613年）、コラン・ド・プランシー『地獄の辞典』（1818年、1863年版の挿絵）。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Balberith, a demon scribe with a quill writing infernal contracts by candlelight, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵"],["うそ","執着"]],

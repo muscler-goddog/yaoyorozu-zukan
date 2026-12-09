@@ -17,7 +17,7 @@
 "gnote": {"$ref":"NNOTE"},
 "lead": "人の手の指が10本あることから、多くの文明で10を一区切りとして数える十進法が使われてきました。暦の「十干」、ユダヤ教・キリスト教の「十戒」、「十全（すべてそろっている）」ということばなど、完成やひとまとまりを表す数とされます。",
 "secs": [],
-"rel": [["数字",{"$ref":"RNUM"}],["ゆかりの存在",[["9","ひとつ前の数","n9"],["11","マスターナンバー","n11"]]]],
+"rel": [["ゆかりの存在",[["9","ひとつ前の数","n9"],["11","マスターナンバー","n11"]]]],
 "src": "数学・文化史の資料、各地の民俗。",
 "prompt": "Symbolic decorative illustration, the numeral 10 surrounded by two open hands with ten fingers and ten heavenly stems in gold, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["幸運","知恵"],[]],

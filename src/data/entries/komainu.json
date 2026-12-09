@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "神社の参道や社殿の前に置かれる一対の守護獣です。口を開けた「阿形」と、口を閉じた「吽形」がいて、これは物事の始まりと終わりを表すといわれます。もとは獅子（ライオン）の像が、シルクロードを通って伝わったものと考えられています。",
 "secs": [["獅子と狛犬","もともとは、角のない「獅子」と、角のある「狛犬」が一対になっていましたが、今ではまとめて狛犬と呼ばれています。"],["いろいろな狛犬","稲荷神社では狐、天満宮では牛、三峯神社では狼など、狛犬の代わりに神様の使いの動物が置かれている神社もあります。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["獅子に乗る仏",[["文殊菩薩","獅子に乗る","monju"]]]],
+"rel": [["獅子に乗る仏",[["文殊菩薩","獅子に乗る","monju"]]]],
 "src": "神社建築の資料。",
 "prompt": "realistic Japanese painting, a pair of weathered stone komainu guardian lion-dogs at a Shinto shrine gate, one with open mouth and one closed, moss and red torii, original design, not based on any film, comic or game character, no text. --ar 3:4"
 }

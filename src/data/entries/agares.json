@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "ソロモン72柱の2番目で、公爵の位をもつとされる悪魔です。腕に鷹をとまらせ、ワニに乗ったおだやかな老人の姿で現れるといわれます。あらゆる言葉を教え、逃げた者を連れ戻し、地震を起こすことができると書かれています。",
 "secs": [["72柱の2番","バアルに続いて2番目に書かれる、古くから知られた悪魔です。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["バエル","72柱の1番","bael"],["サレオス","同じくワニに乗る","saleos"]]]],
+"rel": [["ゆかりの存在",[["バエル","72柱の1番","bael"],["サレオス","同じくワニに乗る","saleos"]]]],
 "src": "17世紀の魔術書『ゴエティア（レメゲトン）』、ヨーハン・ヴァイヤー『悪魔の偽王国』（1577年）。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, mysterious rather than gory, no seals or sigils, a calm old man with a hawk on his wrist riding a crocodile across a misty marsh, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵"],["迷い"]]

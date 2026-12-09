@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "あらゆる技にすぐれた光の神です。神々の王の館を訪れたとき、門番に「大工、鍛冶、戦士、竪琴弾き、詩人、医者……すべてできる者は他にいるか」と問い、ただ一人の万能の者として迎え入れられたといわれます。巨人族フォモールとの戦いでは、魔眼の王バロルを倒して神々を勝利に導きました。",
 "secs": [["ルーナサ","8月1日ごろの収穫祭「ルーナサ」は、ルーが育ての母をしのんで始めた祭りとされ、今もアイルランドやスコットランドで行われています。"],["地名に残るルー","フランスのリヨン（ルグドゥヌム）など、ヨーロッパ各地の地名に、ルーと同じ神の名「ルグス」が残っているといわれます。"]],
-"rel": [["ケルト神話の神々",{"$ref":"RCELT"}],["ゆかりの神",[["ダグザ","神々の長老","dagda"]]],["光の神々",[["アポロン","ギリシャの光の神","apollo"],["クー・フーリン","ケルト神話の英雄","cuchulainn"]]]],
+"rel": [["ゆかりの神",[["ダグザ","神々の長老","dagda"]]],["光の神々",[["アポロン","ギリシャの光の神","apollo"],["クー・フーリン","ケルト神話の英雄","cuchulainn"]]]],
 "src": "アイルランドの神話（『来寇の書』『マグ・トゥレドの戦い』など）、ウェールズの『マビノギオン』、ガリアの碑文。",
 "prompt": "Celtic mythological painting in the style of Celtic Revival art (late 19th century) with intricate knotwork borders, Lugh, a radiant young hero god with golden hair holding a blazing spear of light, surrounded by symbols of crafts: hammer, harp and book, sunlight over green hills, misty green Irish landscape, original design, no text. --ar 3:4"
 }

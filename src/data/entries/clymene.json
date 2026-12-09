@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "オケアノスとテテュスの娘（オケアニス）で、名前は「名高い者」の意味です。ティターン神族イアペトスの妻となり、天を支えるアトラス、人間に火を与えたプロメテウスなど、名高い息子たちを生みました。",
 "secs": [],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["イアペトス","夫","iapetus"],["アトラス","子","atlas"],["プロメテウス","子","prometheus"],["メノイティオス","子","menoetius"],["テテュス","母","tethys"]]]],
+"rel": [["ゆかりの存在",[["イアペトス","夫","iapetus"],["アトラス","子","atlas"],["プロメテウス","子","prometheus"],["メノイティオス","子","menoetius"],["テテュス","母","tethys"]]]],
 "src": "ヘシオドス『神統記』、アポロドーロス『ビブリオテーケー』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, a graceful ocean nymph goddess in sea-blue robes, gentle motherly expression, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵"],[]],

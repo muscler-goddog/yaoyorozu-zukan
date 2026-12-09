@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "しわだらけの肉のかたまりに、短い手足がついたような姿の妖怪です。廃寺や墓場などに現れ、のそのそと歩くといわれます。鳥山石燕が描いたことで知られますが、くわしい言い伝えはほとんど残っていません。",
 "secs": [["駿府の肉人","江戸時代の記録には、徳川家康がいた駿府城の庭に、指のない手をもつ肉のかたまりのような「肉人」が現れ、城の外へ追い出したという話があります。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの妖怪",[["のっぺらぼう","顔のない妖怪","nopperabo"]]]],
+"rel": [["ゆかりの妖怪",[["のっぺらぼう","顔のない妖怪","nopperabo"]]]],
 "src": "各地の民間伝承、妖怪画。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, aged washi paper texture, a wrinkled blob-like flesh yokai with tiny arms and legs waddling through a ruined temple courtyard at night, odd and comical, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],["怠け"]]

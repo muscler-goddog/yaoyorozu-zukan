@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "鳥山石燕が『今昔画図続百鬼』に描いた怪火です。石燕は、戦いで死んだ人や馬の血が地にしみこんで火となったものと書いています。",
 "secs": [["鎮魂の思い","戦いで亡くなった人々を忘れず弔う気持ちが、こうした怪火の話にこめられているとも考えられます。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["姥ヶ火","怪火","ubagabi"],["釣瓶火","怪火","tsurubebi"]]]],
+"rel": [["ゆかりの存在",[["姥ヶ火","怪火","ubagabi"],["釣瓶火","怪火","tsurubebi"]]]],
 "src": "鳥山石燕『今昔画図続百鬼』。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, pale ghostly fireballs drifting over an old battlefield with broken armor and grass at night, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化"],["悲しみ"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "ソロモン72柱の45番目で、王と伯爵の位をもつとされる悪魔です。毒蛇を手に持ち、黒い馬に乗った獅子の姿で現れるといわれます。隠されたことや魔女を見抜き、塔を建てたり、石の壁をこわしたり、嵐を起こしたりすると書かれています。",
 "secs": [["建築と破壊","建てる力とこわす力の両方をもつのが特徴です。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["獅子のなかま",[["プルソン","獅子の顔の王","purson"]]]],
+"rel": [["獅子のなかま",[["プルソン","獅子の顔の王","purson"]]]],
 "src": "17世紀の魔術書『ゴエティア（レメゲトン）』、ヨーハン・ヴァイヤー『悪魔の偽王国』（1577年）。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, a lion riding a black horse holding a viper before a tower rising amid a thunderstorm, mysterious rather than gory, no seals or sigils, no text. --ar 3:4",
 "energy": [["勇気","直感"],["怒り"]],

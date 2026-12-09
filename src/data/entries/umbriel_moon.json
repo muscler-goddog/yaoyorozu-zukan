@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "天王星の五大衛星の一つで、表面が暗く、古いクレーターにおおわれています。北極近くには、明るいリング状の地形「ワンダ」があります。名前はアレキサンダー・ポープの詩『髪盗人』に出てくる憂うつの精ウンブリエルにちなみます。",
 "secs": [],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["天王星","まわりを回る天体","uranus"],["アリエル","同時に見つかった衛星","ariel_moon"]]]],
+"rel": [["ゆかりの存在",[["天王星","まわりを回る天体","uranus"],["アリエル","同時に見つかった衛星","ariel_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the dark ancient moon Umbriel with a bright ring-shaped feature, Uranus faintly glowing, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": ["安らぎ","悲しみ"],

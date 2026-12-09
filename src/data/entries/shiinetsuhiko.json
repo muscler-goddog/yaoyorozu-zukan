@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "神武天皇が東へ向かう途中、亀の背に乗り、釣りをしながら現れた神とされます。天皇の船の水先案内をつとめ、のちに大和の国造（倭国造）の祖になりました。大阪の大和田住吉神社などでまつられています。",
 "secs": [],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["神武天皇","案内した天皇","jimmu"],["八咫烏","同じく道案内をした鳥","yatagarasu"]]]],
+"rel": [["ゆかりの存在",[["神武天皇","案内した天皇","jimmu"],["八咫烏","同じく道案内をした鳥","yatagarasu"]]]],
 "src": "『古事記』中巻、『日本書紀』神武天皇紀。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Shiinetsuhiko, a Japanese sea guide deity riding on the back of a giant turtle while fishing, guiding ancient ships across a calm sea, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感","守護"],[]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "『山海経』西山経に登場する獣で、小次の山にすみます。猿のような姿で頭が白く足が赤く、これが現れると大きな戦が起こると書かれています。",
 "secs": [],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["窮奇","中国の怪物","kyuki"]]]],
+"rel": [["ゆかりの存在",[["窮奇","中国の怪物","kyuki"]]]],
 "src": "『山海経』西山経。",
 "prompt": "traditional East Asian ink and mineral pigment painting style, a white-headed ape with red feet standing on a mountain ridge, ominous red sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["怒り"]],

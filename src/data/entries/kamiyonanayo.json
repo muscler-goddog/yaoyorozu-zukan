@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "古事記で、別天津神のあとに現れた神々で、はじめの二代は一柱ずつの独神、三代目からは男女一組の神です。泥や砂、杭、大地、そして完全な姿の神へと、世界が少しずつ形になっていく様子を表しているといわれます。最後の七代目がイザナギとイザナミで、二柱が国生みをはじめます。",
 "secs": [["名前の意味","宇比地邇（泥）・須比智邇（砂）、角杙・活杙（芽ぐむ杭）、意富斗能地・大斗乃弁（大地や家）、淤母陀流（完全な顔）・阿夜訶志古泥（ああ畏れ多い）など、名前が世界の成り立ちを表すと解釈されています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["国之常立神","一代目","kuninotokotachi"],["伊邪那岐命","七代目","izanagi"],["伊邪那美命","七代目","izanami"],["7","七代","n7"]]]],
+"rel": [["ゆかりの神",[["国之常立神","一代目","kuninotokotachi"],["伊邪那岐命","七代目","izanagi"],["伊邪那美命","七代目","izanami"],["7","七代","n7"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、『延喜式』、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, seven generations of primordial deities emerging one after another from mud, sand and earth into radiant divine couples, misty creation, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "七代の神々"

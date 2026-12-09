@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "光の神バルドルの息子で、正義と裁きの神です。金の柱と銀の屋根でできた館グリトニルに住み、争いごとを持ちこまれると、どちらも納得するように見事におさめたといわれます。",
 "secs": [["フリジアの伝説","北海沿岸のフリジアには、法を作ろうとして迷った人々の前に、ふしぎな人物が現れて法を教えたという話があり、フォセテという神と結びつけられています。"],["光の家系","父バルドルは光と美の神で、フォルセティもその明るさを受けついでいるといわれます。"]],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["家族",[["バルドル","父","baldr"]]],["正義のなかま",[["テミス","ギリシャの正義の女神","themis"],["ナンナ","母","nanna_norse"]]]],
+"rel": [["家族",[["バルドル","父","baldr"]]],["正義のなかま",[["テミス","ギリシャの正義の女神","themis"],["ナンナ","母","nanna_norse"]]]],
 "src": "『詩のエッダ』、スノッリ『散文のエッダ』。",
 "prompt": "Epic Nordic illustration inspired by Viking-age carvings, Forseti, a wise calm god seated in a hall of gold pillars and silver roof listening to two disputing parties, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "金と銀の館"

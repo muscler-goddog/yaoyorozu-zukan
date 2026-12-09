@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "『エノク書』に登場する堕天使の一人で、人間にインクと紙を使って文字を書くことを教えたといわれます。エノク書では、それによって人が誤った道に進んだとされていますが、知恵を授けた天使として紹介されることもあります。",
 "secs": [["ことばの力","書くことは知恵を残す力であると同時に、使い方しだいで争いのもとにもなる、という考えが表れているともいわれます。"],["知識を教えた天使","エノク書の堕天使たちは、それぞれ武器づくり、化粧、天文学など、さまざまな知識を人間に教えたとされます。"]],
-"rel": [["堕天使",{"$ref":"RDEM"}],["ゆかりの存在",[["シェムハザ","見張りの天使の長","shemhazai"],["アザゼル","堕天使","azazel"]]]],
+"rel": [["ゆかりの存在",[["シェムハザ","見張りの天使の長","shemhazai"],["アザゼル","堕天使","azazel"]]]],
 "src": "『エノク書』。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Penemue, a melancholy fallen angel teaching a human scribe to write with ink and quill by candlelight, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [[],["うそ"]],

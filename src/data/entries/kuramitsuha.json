@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "伊邪那岐命が火の神・迦具土神を斬ったとき、剣の柄に集まった血が指の間からもれて、闇淤加美神と闇御津羽神が生まれました。「くら」は谷、「みつは」は水の出はじめを表すとされ、谷間を流れる水の神と考えられています。",
 "secs": [["水の神々","同じときに生まれた闇淤加美神は、高龗神とともに雨と龍の神としてまつられています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["高龗神","雨の龍神（闇淤加美神と対）","takaokami"],["火之迦具土神","血から生まれた","kagutsuchi"],["弥都波能売神","水の女神","mizuhanome"]]]],
+"rel": [["ゆかりの神",[["高龗神","雨の龍神（闇淤加美神と対）","takaokami"],["火之迦具土神","血から生まれた","kagutsuchi"],["弥都波能売神","水の女神","mizuhanome"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, a quiet water deity emerging from a dark valley stream between steep rocks, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化","直感"],[]],

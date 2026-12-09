@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ANG"},
 "lead": "ユダヤ教の伝承に登場する存在で、神の命令で人の命を取る「死の天使」とされることもあれば、人を誘惑する悪の存在、サタンと同じものとされることもあります。名前は「神の毒」を意味するともいわれますが、はっきりしていません。",
 "secs": [["リリスとの関係","中世の伝承では、リリスの伴侶とされることもあります。"]],
-"rel": [["大天使",{"$ref":"RANG"}],["ゆかりの存在",[["アズラエル","死の天使","azrael"],["サタン","同一視されることも","satan"],["リリス","伴侶とされる","lilith"]]]],
+"rel": [["ゆかりの存在",[["アズラエル","死の天使","azrael"],["サタン","同一視されることも","satan"],["リリス","伴侶とされる","lilith"]]]],
 "src": "タルムード、ミドラシュ、カバラの伝承。",
 "prompt": "Renaissance oil painting with luminous light, Samael, an ambiguous angel with dark grey wings holding a sword, half in light and half in shadow, solemn, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "黒灰色の翼、剣"

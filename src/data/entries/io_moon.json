@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "ガリレオが見つけた木星の四大衛星（ガリレオ衛星）の一つです。木星の強い引力で内部が熱くなり、400以上の活火山から噴煙が上がっています。名前はゼウスに愛され、女神ヘラの目をのがれるため雌牛の姿に変えられた女性イオにちなみます。",
 "secs": [],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["木星","まわりを回る天体","jupiter"],["ゼウス","名前のもとの神話の神","zeus"],["ヘラ","イオを追った女神","hera"],["エウロパ","ガリレオ衛星","europa_moon"]]]],
+"rel": [["ゆかりの存在",[["木星","まわりを回る天体","jupiter"],["ゼウス","名前のもとの神話の神","zeus"],["ヘラ","イオを追った女神","hera"],["エウロパ","ガリレオ衛星","europa_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the yellow volcanic moon Io with sulfur plumes erupting into space, Jupiter looming behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": ["変化・再生","怒り"],

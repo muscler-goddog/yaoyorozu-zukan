@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "天照大御神とスサノオが誓約をしたとき、スサノオの剣から生まれた三柱の女神です。天照大御神から「海の道の途中にいて、天孫を助けまつれ」と命じられ、九州と朝鮮半島を結ぶ玄界灘の沖ノ島・大島・九州本土にまつられました。どの女神がどの宮にまつられるかは、古事記と日本書紀、その異伝で異なります。沖ノ島からは古代の祭りで捧げられた約8万点の宝物が見つかり、「海の正倉院」と呼ばれます。",
 "secs": [],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["田心姫神","三女神の一柱","tagorihime"],["湍津姫神","三女神の一柱","tagitsuhime"],["市杵島姫命","三女神の一柱","ichikishima"],["須佐之男命","剣から生んだ神","susanoo"],["天照大御神","誓約の相手","amaterasu"],["比売大神","宇佐神宮では同じ神とされる","himegami"]]]],
+"rel": [["ゆかりの存在",[["田心姫神","三女神の一柱","tagorihime"],["湍津姫神","三女神の一柱","tagitsuhime"],["市杵島姫命","三女神の一柱","ichikishima"],["須佐之男命","剣から生んだ神","susanoo"],["天照大御神","誓約の相手","amaterasu"],["比売大神","宇佐神宮では同じ神とされる","himegami"]]]],
 "src": "『古事記』『日本書紀』、宗像大社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, three sister sea goddesses standing on three islands across the dark blue Genkai sea, ancient ships, sacred island of Okinoshima, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","幸運"],[]],

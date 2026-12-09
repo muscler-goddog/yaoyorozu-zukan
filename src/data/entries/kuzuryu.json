@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "九つの頭をもつ龍の神です。箱根の芦ノ湖では、かつて村人を苦しめた毒龍が、奈良時代の万巻上人に調伏されて改心し、湖の守り神「九頭龍大神」になったと伝わります。戸隠山でも、九頭龍は山と水を守る地主神としてまつられています。",
 "secs": [["月次祭","箱根の九頭龍神社本宮では毎月13日に月次祭が行われ、縁結びを願う人々が全国から集まります。"],["湖水祭","毎年7月31日には、芦ノ湖に赤飯をしずめて九頭龍大神にささげる「湖水祭」が行われます。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["黒龍神","黒い龍","kokuryu"],["龍神","龍の神","ryujin"],["八大龍王","龍の王たち","hachidairyuo"],["白山権現","神仏習合の神","hakusan"],["箱根権現","神仏習合の神","hakone"]]]],
+"rel": [["ゆかりの神",[["黒龍神","黒い龍","kokuryu"],["龍神","龍の神","ryujin"],["八大龍王","龍の王たち","hachidairyuo"],["白山権現","神仏習合の神","hakusan"],["箱根権現","神仏習合の神","hakone"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, a majestic nine-headed dragon rising from a misty mountain lake with a red torii gate on the water, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","変化・再生"],["怒り","孤独"]],

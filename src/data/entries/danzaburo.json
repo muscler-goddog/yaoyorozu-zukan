@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "佐渡島の狸の総大将で、二ツ岩大明神としてまつられています。人に化けてお金を貸してくれたという話や、人を化かして楽しんだという話など、多くの伝説が残っています。佐渡に狐がいないのは、団三郎狸が追い払ったからだともいわれます。",
 "secs": [["狸の島","佐渡には団三郎狸をはじめ、狸にまつわる話が数多く伝わっています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["刑部狸","三名狸","gyobudanuki"],["芝右衛門狸","三名狸","shibaemon"],["化け狸","狸の妖怪","bakedanuki"]]]],
+"rel": [["ゆかりの存在",[["刑部狸","三名狸","gyobudanuki"],["芝右衛門狸","三名狸","shibaemon"],["化け狸","狸の妖怪","bakedanuki"]]]],
 "src": "各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a wise old tanuki chief in a merchant's kimono sitting before a mossy rock shrine on Sado Island, coins and a ledger beside him, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","遊び心"],[]],

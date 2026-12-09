@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ANG"},
 "lead": "『第三エノク書』で、自然のそれぞれをつかさどる天使たちの一人として登場し、太陽を受けもつ天使です。名前は車輪や天球を意味する「ガルガル」に由来し、太陽の運行をめぐる車輪にたとえられます。",
 "secs": [],
-"rel": [["天使たち",{"$ref":"RANG"}],["ゆかりの存在",[["オファニエル","月をつかさどる天使","ophanniel"],["マタリエル","雨をつかさどる天使","matariel"]]]],
+"rel": [["ゆかりの存在",[["オファニエル","月をつかさどる天使","ophanniel"],["マタリエル","雨をつかさどる天使","matariel"]]]],
 "src": "『第三エノク書（ヘブライ語エノク書）』。",
 "prompt": "Renaissance oil painting with luminous light, reverent and serene, Galgaliel, an angel turning a great blazing golden wheel of the sun across the sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["幸運","勇気"],[]],

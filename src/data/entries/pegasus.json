@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "ギリシャ神話に登場する翼をもつ天馬です。英雄ペルセウスが怪物メドゥーサの首を切ったとき、その血から生まれたとされ、父は海の神ポセイドンです。最後は天に昇り、星座になりました。",
 "secs": [["英雄ベレロフォン","英雄ベレロフォンは女神アテナから黄金の手綱を授かってペガサスを乗りこなし、怪物キマイラを退治しました。"],["詩の泉","ペガサスがひづめで地面を打つと、ヘリコン山に泉「ヒッポクレネ（馬の泉）」がわき、詩人にひらめきを与える泉になったといわれます。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの神",[["ポセイドン","父","poseidon"],["アテナ","黄金の手綱を授けた","athena"]]]],
+"rel": [["ゆかりの神",[["ポセイドン","父","poseidon"],["アテナ","黄金の手綱を授けた","athena"]]]],
 "src": "ギリシャ神話（ヘシオドス『神統記』ほか）。",
 "prompt": "Neoclassical oil painting style inspired by ancient Greek art, the winged horse Pegasus with great white feathered wings rising from the sea into a starry sky, marble temple and golden light, original design, not based on any film, comic or game character, no text. --ar 3:4",
 "sym": "白い翼の馬"

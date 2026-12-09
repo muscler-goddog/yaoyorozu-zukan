@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "太陽の神で、天からすべてを照らし見ていることから、正義と真実の神とされました。毎朝、東の山の門から昇り、天を渡って西へ沈むと考えられていました。",
 "secs": [["ハンムラビ法典","「目には目を、歯には歯を」で知られる、紀元前18世紀ごろのハンムラビ法典の石碑の上部には、玉座に座るシャマシュが、ハンムラビ王に法を授ける場面が刻まれています。"]],
-"rel": [["メソポタミア神話の神々",{"$ref":"RMESO"}],["世界の太陽神",[["ラー","エジプトの太陽神","ra"],["天照大御神","日本の太陽神","amaterasu"],["太陽","太陽そのもの","sun"]]]],
+"rel": [["世界の太陽神",[["ラー","エジプトの太陽神","ra"],["天照大御神","日本の太陽神","amaterasu"],["太陽","太陽そのもの","sun"]]]],
 "src": "シュメール・アッカドの粘土板文書（『エヌマ・エリシュ』『ギルガメシュ叙事詩』『イナンナの冥界下り』など）。",
 "prompt": "Ancient Mesopotamian art style inspired by Assyrian and Babylonian reliefs and glazed brick, lapis lazuli blue and gold, Shamash, a dignified sun god seated on a throne with rays rising from his shoulders, handing a rod and ring to a king, carved basalt stele style with golden sunlight, original composition, no readable text. --ar 3:4"
 }

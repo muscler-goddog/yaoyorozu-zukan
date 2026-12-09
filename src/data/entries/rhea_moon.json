@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "土星の衛星の中でタイタンの次に大きな衛星で、ほとんどが氷でできています。名前はクロノス（ローマのサトゥルヌス＝土星）の妻で、ゼウスら神々の母であるレアにちなみます。",
 "secs": [],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["土星","まわりを回る天体","saturn"],["レア","名前のもとの女神","rhea"],["クロノス","夫","cronus"],["タイタン","土星最大の衛星","titan_moon"]]]],
+"rel": [["ゆかりの存在",[["土星","まわりを回る天体","saturn"],["レア","名前のもとの女神","rhea"],["クロノス","夫","cronus"],["タイタン","土星最大の衛星","titan_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the large icy moon Rhea with ancient craters, Saturn's rings in the background, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": ["守護","悲しみ"],

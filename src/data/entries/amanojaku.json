@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "人の心を見抜いて、わざと反対のことを言ったりしたりする小鬼です。へそまがりな人を「あまのじゃく」と呼ぶのはここから来ています。昔話『瓜子姫』では、姫をだましてなりすます悪者として登場します。",
 "secs": [["踏まれる小鬼","お寺の四天王や仁王の足元で踏みつけられている小鬼も天邪鬼と呼ばれ、人の悪い心をおさえる姿を表しているともいわれます。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["持国天","足元に天邪鬼","jikoku"],["鬼","鬼のなかま","oni"]]]],
+"rel": [["ゆかりの存在",[["持国天","足元に天邪鬼","jikoku"],["鬼","鬼のなかま","oni"]]]],
 "src": "各地の民間伝承、妖怪画。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a small grinning contrarian imp squatting under the foot of a guardian king statue, mischievous eyes, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
 "energy": [["遊び心"],["うそ","おごり"]],

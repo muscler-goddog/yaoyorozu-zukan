@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "オケアノスとテテュスの娘で、名前は「広く治める者」を意味します。ゼウスとのあいだに、美・喜び・祝祭の三女神カリテスを生んだとヘシオドスは語ります。母ヘラに天から投げ落とされたヘパイストスを、テティスとともに海の洞窟で9年間かくまって育てたとも伝わります。",
 "secs": [],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["カリテス","娘たち","charis"],["テテュス","母","tethys"],["ゼウス","カリテスの父","zeus"],["ヘパイストス","育てた神","hephaestus"]]]],
+"rel": [["ゆかりの存在",[["カリテス","娘たち","charis"],["テテュス","母","tethys"],["ゼウス","カリテスの父","zeus"],["ヘパイストス","育てた神","hephaestus"]]]],
 "src": "ヘシオドス『神統記』、アポロドーロス『ビブリオテーケー』ほか。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Eurynome, a beautiful ocean goddess with flowing sea-green robes, three small graces dancing in light beside her, gentle sea cave, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","遊び心"],[]],

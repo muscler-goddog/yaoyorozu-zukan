@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "地獄の番犬ケルベロスの兄弟で、二つの頭をもつ犬です。世界の西の果てで怪物ゲリュオンの赤い牛の群れを守っていましたが、牛を連れ帰る功業に来たヘラクレスに棍棒で倒されました。スフィンクスやネメアの獅子の父とする伝承もあります。",
 "secs": [],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["ケルベロス","兄弟","cerberus"],["ヒュドラ","きょうだい","hydra"],["ヘラクレス","倒した英雄","heracles"],["エキドナ","母","echidna"]]]],
+"rel": [["ゆかりの存在",[["ケルベロス","兄弟","cerberus"],["ヒュドラ","きょうだい","hydra"],["ヘラクレス","倒した英雄","heracles"],["エキドナ","母","echidna"]]]],
 "src": "ヘシオドス『神統記』、アポロドーロス『ビブリオテーケー』。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, ancient Greek mythological figure, Orthrus, a fierce two-headed hound guarding red cattle at the western edge of the world at sunset, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["怒り"]],

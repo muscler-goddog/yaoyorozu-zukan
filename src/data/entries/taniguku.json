@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "大国主命のもとに、小さな船に乗った見知らぬ神（少名毘古那神）がやってきたとき、だれもその名を知りませんでした。そこでヒキガエルの多邇具久が「久延毘古（かかし）なら知っているでしょう」と申し出たと古事記は語ります。ヒキガエルは地の果てまで歩き回るとされ、物知りの存在とされました。",
 "secs": [["物知りの二神","歩き回る多邇具久と、動けないが天下のことを知る久延毘古は、対になる知恵の象徴として語られます。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["久延毘古神","推薦した相手","kuebiko"],["少名毘古那神","名前を知りたかった神","sukunabikona"],["大国主命","国づくりの神","okuninushi"]]]],
+"rel": [["ゆかりの神",[["久延毘古神","推薦した相手","kuebiko"],["少名毘古那神","名前を知りたかった神","sukunabikona"],["大国主命","国づくりの神","okuninushi"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, a wise ancient toad deity sitting on a mossy stone at the edge of the world, gentle and knowing, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","直感"],[]],

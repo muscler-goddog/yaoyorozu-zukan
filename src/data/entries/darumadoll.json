@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ENGNOTE"},
 "lead": "だるまは、禅宗を開いた達磨大師が、壁に向かって長いあいだ座禅を続けた姿をかたどった人形です。底が重く、倒してもすぐに起き上がることから、「七転び八起き」の縁起物として親しまれています。",
 "secs": [["目入れ","願いごとをするとき、だるまの片方の目（向かって右目＝だるまの左目とすることが多い）を描き入れ、願いがかなったらもう片方の目を入れて感謝します。選挙の当選祈願でも知られます。"],["高崎だるま","群馬県高崎市の少林山達磨寺は、だるまの寺として知られ、毎年正月に「七草大祭だるま市」が開かれます。"],["赤い色","赤は昔から魔除けの色とされ、病気、とくに疱瘡（天然痘）をふせぐ意味もあったといわれます。"]],
-"rel": [["縁起物",{"$ref":"RENGI"}],["だるまのつながり",[["達磨大師","だるまのモデル","daruma"]]]],
+"rel": [["だるまのつながり",[["達磨大師","だるまのモデル","daruma"]]]],
 "src": "少林山達磨寺の資料、民俗資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, a bright red papier-mache daruma doll with one eye painted in and one left blank, golden calligraphic patterns on its belly, plum blossoms around, gold leaf accents, soft light, transparent background, no text. --ar 3:4",
 "energy": [["勇気","幸運"],["迷い"]],

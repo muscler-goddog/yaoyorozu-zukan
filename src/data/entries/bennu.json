@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "世界のはじめ、原初の水から現れた丘に最初にとまった鳥とされ、太陽神の魂とも考えられました。毎朝のぼる太陽のように再生をくり返す鳥で、ヘロドトスが伝えたフェニックスの話のもとになったといわれます。",
 "secs": [],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["フェニックス","のちの不死鳥伝説","phoenix"],["ラー","太陽神","ra"],["アトゥム","創造神","atum"]]]],
+"rel": [["ゆかりの存在",[["フェニックス","のちの不死鳥伝説","phoenix"],["ラー","太陽神","ra"],["アトゥム","創造神","atum"]]]],
 "src": "古代エジプトの神殿碑文・『死者の書』、大英博物館・メトロポリタン美術館の収蔵品解説。ヘロドトス『歴史』巻2。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, ancient Egyptian art style painting with gold and lapis, Bennu, a sacred golden heron with long crest feathers standing on a benben stone at sunrise, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","幸運"],[]],

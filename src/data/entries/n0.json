@@ -17,7 +17,7 @@
 "gnote": {"$ref":"NNOTE"},
 "lead": "「何もない」ことを表す数で、インドで数として扱われるようになりました。7世紀のインドの数学者ブラフマグプタは、0を使った足し算や引き算のきまりを書き残しています。0があることで、10や100のように位で数を表す書き方ができるようになりました。",
 "secs": [["空（くう）と0","インドのサンスクリット語で0は「シューニャ」と呼ばれ、仏教で使われる「空」と同じ言葉です。"]],
-"rel": [["数字",{"$ref":"RNUM"}],["ゆかりの存在",[["1","はじまりの数","n1"]]]],
+"rel": [["ゆかりの存在",[["1","はじまりの数","n1"]]]],
 "src": "数学・文化史の資料、各地の民俗。",
 "prompt": "Symbolic decorative illustration, the numeral 0 as a perfect golden circle in deep space with a soft glow, sacred geometry, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","直感"],[]],

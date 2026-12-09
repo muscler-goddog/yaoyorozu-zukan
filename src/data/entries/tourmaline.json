@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "熱したりこすったりすると電気を帯びる性質があり、和名を「電気石」といいます。ピンク、緑、黒などとても色が多く、1つの結晶でピンクと緑が分かれた「ウォーターメロン（すいか）トルマリン」もあります。10月の誕生石です。",
 "secs": [["灰を引きよせる","昔オランダでは、温めたトルマリンでパイプの灰を吸い寄せて掃除したといわれます。"]],
-"rel": [["パワーストーン",{"$ref":"RST"}],["10月の誕生石",[["オパール","10月の誕生石","opal"]]]],
+"rel": [["10月の誕生石",[["オパール","10月の誕生石","opal"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, a watermelon tourmaline crystal slice with pink center and green rim, soft studio light, dark velvet background, no text. --ar 3:4",
 "sym": "多色の柱状結晶"

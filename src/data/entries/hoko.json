@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "『捜神記』によると、三国時代の呉で、建安太守の陸敬叔が大きな樟の木を切らせたところ、切り口から血が流れ、人の顔に犬の体をもつものが出てきました。敬叔は、これは『白沢図』にある木の精「彭侯」だと言い、煮て食べたところ犬の肉のような味がしたといいます。日本でも鳥山石燕が描いています。",
 "secs": [],
-"rel": [["中国妖怪",{"$ref":"RCYO"}],["ゆかりの存在",[["木霊","日本の木の精","kodama"],["白澤","『白沢図』の名のもと","hakutaku"]]]],
+"rel": [["ゆかりの存在",[["木霊","日本の木の精","kodama"],["白澤","『白沢図』の名のもと","hakutaku"]]]],
 "src": "干宝『捜神記』巻18、鳥山石燕『今昔画図続百鬼』（1779年）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Penghou, a quiet tree spirit with a human face and a tailless dog body emerging from a cut ancient camphor tree, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["癒やし"],["恐れ"]],

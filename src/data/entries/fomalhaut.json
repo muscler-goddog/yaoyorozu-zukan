@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "みなみのうお座の魚の口にあたる位置にある一等星で、名前もアラビア語の「魚の口」に由来します。秋の夜空には明るい星が少ないため、南の空に一つだけ目立って輝くこの星は「秋のひとつ星」と呼ばれます。",
 "secs": [],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["魚座","うお座","pisces"]]]],
+"rel": [["ゆかりの存在",[["魚座","うお座","pisces"]]]],
 "src": "天文学の資料、各地の神話と伝承。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines, a single bright star Fomalhaut glowing in a sparse autumn southern sky above a calm sea, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["安らぎ","直感"],["孤独"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "かんらん石という鉱物のうち、宝石になる透明なものをペリドットと呼びます。明るいオリーブグリーンが特徴で、8月の誕生石です。古代エジプトでは「太陽の石」と呼ばれ、夜でも光ると信じられていました。",
 "secs": [["宇宙から来た石","隕石の中からペリドットが見つかることもあり、「宇宙から来た宝石」とも呼ばれます。"]],
-"rel": [["パワーストーン",{"$ref":"RST"}],["太陽のつながり",[["太陽","太陽の石","sun"]]]],
+"rel": [["太陽のつながり",[["太陽","太陽の石","sun"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, bright olive-green faceted peridots sparkling in warm sunlight, soft studio light, dark velvet background, no text. --ar 3:4",
 "sym": "オリーブグリーン"

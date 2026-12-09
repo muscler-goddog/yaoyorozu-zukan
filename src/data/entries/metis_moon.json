@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "木星のメインリングの中を回る、いちばん内側の衛星で、約7時間で木星を一周します。名前はゼウスの最初の妻で、知恵の女神メティスにちなみます。",
 "secs": [],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["木星","まわりを回る天体","jupiter"],["メティス","名前のもとの女神","metis"],["アドラステア","となりの内側の衛星","adrastea_moon"]]]],
+"rel": [["ゆかりの存在",[["木星","まわりを回る天体","jupiter"],["メティス","名前のもとの女神","metis"],["アドラステア","となりの内側の衛星","adrastea_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the small moon Metis racing inside Jupiter's main ring, glimmering, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": ["知恵","迷い"],

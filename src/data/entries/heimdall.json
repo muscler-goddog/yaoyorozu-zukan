@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "神々の国アースガルズと人間の世界をつなぐ虹の橋ビフレストのたもとに住み、巨人の侵入を見張る番人の神です。鳥よりも眠りが少なく、夜でも遠くまで見わたし、草や羊の毛が伸びる音まで聞き分けられるといわれます。",
 "secs": [["ギャラルホルン","世界の終わりの戦いラグナロクが始まるとき、ヘイムダルは角笛ギャラルホルンを吹き鳴らして神々に知らせ、宿敵ロキと相討ちになると予言されています。"]],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの神",[["ロキ","宿敵","loki"],["オーディン","父とされる","odin"]]]],
+"rel": [["ゆかりの神",[["ロキ","宿敵","loki"],["オーディン","父とされる","odin"]]]],
 "src": "『詩のエッダ』、スノッリ『散文のエッダ』（13世紀）。",
 "prompt": "Epic Nordic illustration inspired by Viking-age carvings and Romantic painting, Heimdall, a vigilant shining guardian god in white armor standing at the end of a rainbow bridge, holding a great golden horn, aurora sky, original design not based on any film or comic character, no text. --ar 3:4"
 }

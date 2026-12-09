@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "幼いころに病で右目を失い「独眼竜」と呼ばれた戦国武将で、仙台藩を開き、城下町仙台の基礎を築きました。支倉常長をヨーロッパへ派遣したことでも知られます。明治時代に仙台の青葉神社にまつられました。",
 "secs": [["伊達者","はなやかな装いの家臣団から、おしゃれな人を「伊達者」と呼ぶようになったという説があります。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["上杉謙信","戦国武将","kenshin"]]]],
+"rel": [["ゆかりの存在",[["上杉謙信","戦国武将","kenshin"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Date Masamune deified as a one-eyed warlord in black armor with a large crescent moon helmet crest, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","変化・再生"],["おごり"]],

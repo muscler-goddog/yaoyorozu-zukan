@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "甲斐（山梨県）の戦国武将で、上杉謙信と川中島で何度も戦いました。「信玄堤」と呼ばれる堤防を築いて洪水を防ぎ、領国の暮らしを豊かにしたことでも知られます。大正時代、館の跡に武田神社が建てられ、勝運の神としてまつられています。",
 "secs": [["人は城","「人は城、人は石垣、人は堀」という言葉が信玄のものとして伝わっています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["上杉謙信","宿敵","kenshin"]]]],
+"rel": [["ゆかりの存在",[["上杉謙信","宿敵","kenshin"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Takeda Shingen deified as a commanding warlord in armor and red-plumed helmet with a fan, mountain banners, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],[]],

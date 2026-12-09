@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "人のいない夜の野山や田んぼに、ちょうちんの行列のように、いくつもの火がついたり消えたりするふしぎな現象です。狐が灯す火だと考えられ、「狐の嫁入り」の行列の明かりともいわれました。",
 "secs": [["王子の狐火","東京の王子では、大晦日の夜に関東じゅうの狐が王子稲荷に集まり、狐火が並んだといわれ、歌川広重の浮世絵にも描かれました。今は「狐の行列」というお祭りになっています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["狐のつながり",[["お稲荷さん","狐は神の使い","ukanomitama"],["九尾の狐","狐の大妖怪","kyubi"]]]],
+"rel": [["狐のつながり",[["お稲荷さん","狐は神の使い","ukanomitama"],["九尾の狐","狐の大妖怪","kyubi"]]]],
 "src": "各地の民間伝承、妖怪画。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a procession of eerie blue and orange foxfires floating across dark rice fields at night, fox silhouettes under an old tree, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
 "energy": [["直感"],["迷い"]]

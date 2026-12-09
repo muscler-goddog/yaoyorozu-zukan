@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "徳島県や香川県などに伝わる、赤い髪をした子どもの姿の妖怪です。古い家にすみつき、夜中に寝ている人の足をくすぐるなどのいたずらをするといわれます。東北の座敷童子のように、いる家は栄え、いなくなると家が傾くとも伝えられています。",
 "secs": [["名前の由来","「しゃぐま」は赤く染めたヤクの毛のことで、赤い髪の様子を表しています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["家の妖怪",[["座敷童子","東北の家の妖怪","zashiki"]]]],
+"rel": [["家の妖怪",[["座敷童子","東北の家の妖怪","zashiki"]]]],
 "src": "各地の民間伝承、妖怪画。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, aged washi paper texture, a small red-haired child spirit peeking from behind a sliding door in an old farmhouse at night, mischievous smile, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],[]]

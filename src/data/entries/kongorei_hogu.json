@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HGNOTE"},
 "lead": "金剛鈴は、密教の修法で使われる鈴で、持ち手の部分が金剛杵の形をしています。その澄んだ音は、仏を招き、喜ばせ、目覚めさせるとされ、修法の大切な場面で鳴らされます。",
 "secs": [["持ち手の形","持ち手が独鈷杵の形のものを独鈷鈴、三鈷杵の形のものを三鈷鈴、五鈷杵の形のものを五鈷鈴といいます。"],["金剛鈴菩薩","金剛界曼荼羅には、鈴の音で人々を喜ばせ悟りへ導く金剛鈴菩薩がいます。"]],
-"rel": [["神具・法具",{"$ref":"RHOGU"}],["金剛鈴のつながり",[["金剛鈴菩薩","鈴の菩薩","kongorei"],["金剛杵","持ち手の形","vajra"]]]],
+"rel": [["金剛鈴のつながり",[["金剛鈴菩薩","鈴の菩薩","kongorei"],["金剛杵","持ち手の形","vajra"]]]],
 "src": "密教の法具に関する資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, a gilt bronze esoteric Buddhist bell with a five-pronged vajra handle, faint golden sound ripples spreading in incense-filled air, gold leaf accents, soft light, transparent background, no text. --ar 3:4",
 "energy": [["安らぎ","浄化"],[]],

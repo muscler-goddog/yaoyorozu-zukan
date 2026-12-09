@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "古代中国の思想で、東西南北の四つの方角を守る「四神」の一つです。東を守り、季節は春、色は青を表します。日本でも、奈良県のキトラ古墳などの壁画に四神が描かれています。",
 "secs": [["四神相応","東に川（青龍）、南に平地や池（朱雀）、西に大きな道（白虎）、北に山（玄武）がある土地は「四神相応」の良い土地とされ、平安京（京都）もこの考えで場所が選ばれたといわれます。"],["相撲の房","大相撲の土俵の屋根の四隅に下がる房は、青・赤・白・黒の四色で、四神を表しています。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["四神",[["朱雀","南","suzaku"],["白虎","西","byakko"],["玄武","北","genbu"]]],["東を守る仏",[["持国天","四天王・東","jikoku"]]]],
+"rel": [["四神",[["朱雀","南","suzaku"],["白虎","西","byakko"],["玄武","北","genbu"]]],["東を守る仏",[["持国天","四天王・東","jikoku"]]]],
 "src": "中国の五行思想、キトラ古墳壁画。",
 "prompt": "traditional East Asian ink and mineral pigment painting style, the Azure Dragon of the East, a blue dragon soaring over a spring river with cherry blossoms, ancient tomb mural style, original design, not based on any film, comic or game character, no text. --ar 3:4",
 "sym": "青い龍、春、東"

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "水晶が、地中の天然の放射線を長い年月浴びることで、煙のような茶色や黒っぽい色になったものです。スコットランドでは「ケアンゴーム」と呼ばれ、伝統衣装の飾りに使われてきました。パワーストーンの世界では、心を落ち着かせ、地に足をつける石とされます。",
 "secs": [],
-"rel": [["パワーストーン",{"$ref":"RST"}],["ゆかりの存在",[["水晶","同じなかまの石","crystal"]]]],
+"rel": [["ゆかりの存在",[["水晶","同じなかまの石","crystal"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a smoky brown quartz crystal point glowing softly with misty light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","安らぎ"],[]],

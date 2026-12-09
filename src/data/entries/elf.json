@@ -17,7 +17,7 @@
 "gnote": "ヨーロッパの妖精の姿や性格は、地域や時代、物語によって大きく異なります。",
 "lead": "北欧神話では「アールヴ」と呼ばれ、光のエルフの国アールヴヘイムにすむ、太陽よりも美しく輝く種族とされました。この国は豊穣の神フレイが治めているといわれます。",
 "secs": [["イメージの変化","中世以降は、いたずら好きの小さな妖精として語られることも多くなりましたが、20世紀の小説の影響で、背が高く美しく、長寿で弓の名手という今のイメージが広まりました。"]],
-"rel": [["西洋の妖精",{"$ref":"RFAI"}],["ゆかりの存在",[["フレイ","エルフの国の王","freyr"],["ドワーフ","対になる種族","dwarf"],["アルプ","妖怪","alp"],["エルケーニッヒ","妖怪","erlking"]]]],
+"rel": [["ゆかりの存在",[["フレイ","エルフの国の王","freyr"],["ドワーフ","対になる種族","dwarf"],["アルプ","妖怪","alp"],["エルケーニッヒ","妖怪","erlking"]]]],
 "src": "ヨーロッパ各地の民間伝承、北欧神話。",
 "prompt": "Victorian fairy painting style in the manner of 19th-century storybook illustration, a graceful tall luminous elf with pointed ears and silver hair in an ancient sunlit forest, soft golden glow, original design, original design not based on any film or game, no text. --ar 3:4",
 "energy": [[],["おごり"]],

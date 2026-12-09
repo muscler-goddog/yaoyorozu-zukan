@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "詩と雄弁の神で、舌にルーン文字が刻まれているともいわれます。戦死した勇士たちが集まるヴァルハラで、彼らを詩で迎えるとされます。若返りのりんごを守る女神イズンの夫です。",
 "secs": [["詩の蜜酒","北欧神話では、飲むと詩の才能が得られる「詩の蜜酒」があり、オーディンが巨人から取り戻して神々や詩人に分け与えたと語られます。"],["ブラガルフル","宴で誓いを立てるときに飲む杯を「ブラギの杯」と呼んだといわれます。"]],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["家族",[["イズン","妻","idun"]]]],
+"rel": [["家族",[["イズン","妻","idun"]]]],
 "src": "『詩のエッダ』、スノッリ『散文のエッダ』。",
 "prompt": "Epic Nordic illustration inspired by Viking-age carvings, Bragi, a bearded bard god with a harp reciting poetry in a golden mead hall, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "竪琴、ルーン"

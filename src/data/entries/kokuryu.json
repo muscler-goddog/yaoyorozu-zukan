@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "深い淵や大きな川に住むとされる黒い龍の神です。黒は北や水、冬を表す色で、黒龍は雨を降らせ、川の流れをおさめる力をもつと信じられてきました。福井の九頭竜川はかつて「黒龍川」と呼ばれ、川のほとりの黒龍神社では、川を守る黒龍大明神がまつられています。",
 "secs": [["五色の龍","陰陽五行では、青・赤・黄・白・黒の五色の龍が東西南北と中央を守るとされ、黒龍は北の守り神です。"],["雨乞いの龍","日照りが続くと、黒い馬や黒い龍を描いた絵を神にささげて、雨乞いをしました。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["白龍神","対の龍","hakuryu"],["九頭龍大神","九つの頭の龍","kuzuryu"],["高龗神","雨の龍神","takaokami"]]]],
+"rel": [["ゆかりの神",[["白龍神","対の龍","hakuryu"],["九頭龍大神","九つの頭の龍","kuzuryu"],["高龗神","雨の龍神","takaokami"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, a powerful black dragon with dark obsidian scales coiling through storm clouds above a deep river, lightning and rain, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],["怒り"]],

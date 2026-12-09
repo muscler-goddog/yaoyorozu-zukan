@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "ソロモン72柱の39番目で、総裁の位をもつとされる悪魔です。カラスの姿で現れ、人の姿になるとしわがれ声で話すといわれます。家や高い塔を建て、敵の建物をこわし、腕のよい職人を集めてくると書かれていますが、供え物をすると呼び出した者をだますともいわれます。",
 "secs": [["建てる悪魔","マルファスのように建築を得意とする悪魔は、ヴィネなど72柱にいくつかいます。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["建築のなかま",[["ヴィネ","塔を建てる王","vine"]]],["カラスのなかま",[["八咫烏","日本の霊鳥","yatagarasu"],["モリガン","カラスの女神","morrigan"]]]],
+"rel": [["建築のなかま",[["ヴィネ","塔を建てる王","vine"]]],["カラスのなかま",[["八咫烏","日本の霊鳥","yatagarasu"],["モリガン","カラスの女神","morrigan"]]]],
 "src": "17世紀の魔術書『ゴエティア（レメゲトン）』、ヨーハン・ヴァイヤー『悪魔の偽王国』（1577年）。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, mysterious rather than gory, no seals or sigils, a large black crow perched atop an unfinished tower under construction at dusk, shadowy workers below, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ"],["うそ"]]

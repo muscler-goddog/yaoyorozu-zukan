@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "火の神カグツチを産んで苦しむイザナミから生まれた土の神で、男女二柱の神として語られます。名前の「はに」は、焼き物や埴輪に使う粘土のことです。田畑の土の神として、また陶芸や土木の守り神として信仰されています。",
 "secs": [["火・水・土","火の神のあとに、水の神ミズハノメと土の神ハニヤスが生まれたことは、火を水と土でしずめることを表しているとも考えられています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["イザナギ・イザナミの子",[["伊邪那岐命","父","izanagi"],["伊邪那美命","母","izanami"]]],["自然の神",[["罔象女神","水の女神","mizuhanome"],["金山毘古神","金属の神","kanayama"]]]],
+"rel": [["イザナギ・イザナミの子",[["伊邪那岐命","父","izanagi"],["伊邪那美命","母","izanami"]]],["自然の神",[["罔象女神","水の女神","mizuhanome"],["金山毘古神","金属の神","kanayama"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Haniyasu, an earthy god and goddess shaping red clay into pottery and haniwa figures beside rice fields, warm terracotta tones, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "土、粘土"

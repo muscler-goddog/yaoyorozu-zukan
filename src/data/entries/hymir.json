@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "神々のビールを造るための巨大な鍋を手に入れに来たトールを迎えた巨人です。トールといっしょに海へ釣りに出かけ、トールが牛の頭をえさに大蛇ヨルムンガンドを釣り上げると、おそれたヒュミルが糸を切ってしまったと語られます。",
 "secs": [],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["トール","釣りをした神","thor"],["ヨルムンガンド","釣り上げられた大蛇","jormungandr"],["テュール","息子ともされる神","tyr"]]]],
+"rel": [["ゆかりの存在",[["トール","釣りをした神","thor"],["ヨルムンガンド","釣り上げられた大蛇","jormungandr"],["テュール","息子ともされる神","tyr"]]]],
 "src": "『詩のエッダ』、スノッリ『散文のエッダ』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Epic Nordic mythological scene, Hymir, a frost giant in a small boat at sea beside a god hauling up a giant serpent on a fishing line, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["おごり"]],

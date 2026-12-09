@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ANG"},
 "lead": "ユダヤ教の神秘思想カバラの「生命の樹」では、10のセフィラ（神の力のあらわれ）にそれぞれ大天使が割り当てられ、そのうち第3のビナー（理解）を受けもつのがザフキエルです。名前は「神の観照」を意味するとされ、近代の西洋魔術では土星とも結びつけられました。名前の似たザドキエル（ケセド）とは別の天使です。",
 "secs": [],
-"rel": [["天使たち",{"$ref":"RANG"}],["ゆかりの存在",[["ザドキエル","名前の似た別の大天使","zadkiel"],["メタトロン","生命の樹の頂点ケテルの大天使","metatron"]]]],
+"rel": [["ゆかりの存在",[["ザドキエル","名前の似た別の大天使","zadkiel"],["メタトロン","生命の樹の頂点ケテルの大天使","metatron"]]]],
 "src": "カバラの生命の樹の対応表、近代西洋魔術の資料。",
 "prompt": "Renaissance oil painting with luminous light, reverent and serene, Tzaphkiel, a contemplative archangel in deep indigo robes gazing into a starry void, the Tree of Life faintly glowing behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","直感"],[]],

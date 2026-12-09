@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "南アフリカのズールーやコサの人々に伝わる小鬼です。毛深い小人の姿で、水を飲むと姿が見えなくなると言われ、呪術師に送りこまれて人にいたずらや害をなすと恐れられました。背が低いので、ベッドの脚の下にれんがを置いて高くして寝ると届かない、という習わしがありました。",
 "secs": [],
-"rel": [["世界の妖怪",{"$ref":"RSEKAI"}]],
+"rel": [],
 "src": "南アフリカの民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Tokoloshe, a small hairy goblin peeking from under a bed raised high on bricks in a rural South African home at night, folk-tale mood, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["恐れ"]],

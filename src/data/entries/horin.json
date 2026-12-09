@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HGNOTE"},
 "lead": "法輪は、仏の教え（法）が人々の迷いを打ち破りながら世界に広まっていくさまを、古代インドの戦車の車輪にたとえたしるしです。仏像がまだ作られなかった時代には、法輪が仏そのものを表すしるしとしても使われました。",
 "secs": [["初転法輪","悟りを開いた釈迦が、インドのサールナートで5人の修行者に初めて教えを説いたことを「初転法輪（はじめて法の輪を転がす）」といいます。"],["8本の輻","法輪の8本の輻は、苦しみをなくすための8つの正しい道「八正道」を表すとされます。"],["インドの国旗","インドの国旗の中央に描かれた24本の輻をもつ車輪は、アショーカ王の石柱にある法輪に由来します。"]],
-"rel": [["神具・法具",{"$ref":"RHOGU"}],["法輪のつながり",[["釈迦如来","初転法輪","shaka"],["8","八正道の8","n8"]]]],
+"rel": [["法輪のつながり",[["釈迦如来","初転法輪","shaka"],["8","八正道の8","n8"]]]],
 "src": "仏教の概説書。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, a golden eight-spoked Dharma wheel standing on a lotus throne flanked by two deer, radiant light, ancient Indian stone carving style softened into watercolor, gold leaf accents, soft light, transparent background, no text. --ar 3:4",
 "energy": [["知恵","安らぎ"],["迷い"]],

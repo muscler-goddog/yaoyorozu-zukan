@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "姫路城の天守の最上階に隠れすむと伝わる妖怪で、ふだんは人前に姿を見せず、城主と年に一度だけ会って城の運命を告げたといわれます。剣豪・宮本武蔵が城で妖怪退治をしたとき、長壁から名刀を授かったという話も残ります。",
 "secs": [["城の守り神","天守の最上階には、長壁大神をまつる刑部神社があり、城の守り神としても大切にされています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["九尾の狐","正体を狐とする説も","kyubi"]]]],
+"rel": [["ゆかりの存在",[["九尾の狐","正体を狐とする説も","kyubi"]]]],
 "src": "鳥山石燕の妖怪画、姫路城の伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, Osakabe-hime, an elegant mysterious princess in an old-fashioned kimono sitting alone in the dim top floor of Himeji Castle keep, candlelight, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感","守護"],["孤独"]],

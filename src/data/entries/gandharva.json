@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "神々の宴で音楽を奏でる天の楽師です。香りを食べて生きるともいわれ、天女アプサラスとともに歌と踊りで天界をにぎわせます。仏教では八部衆の乾闥婆となりました。",
 "secs": [],
-"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["ゆかりの存在",[["乾闥婆","仏教での姿","kendatsuba"],["アプサラス","伴侶の天女","apsaras"],["インドラ","仕える神","indra"]]]],
+"rel": [["ゆかりの存在",[["乾闥婆","仏教での姿","kendatsuba"],["アプサラス","伴侶の天女","apsaras"],["インドラ","仕える神","indra"]]]],
 "src": "『リグ・ヴェーダ』、『マハーバーラタ』、プラーナ文献（『バーガヴァタ・プラーナ』『ヴィシュヌ・プラーナ』ほか）、仏典。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, a graceful celestial musician of Indian mythology playing a veena among clouds of a heavenly palace, flowing silk, fragrant incense, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心","愛・ご縁"],["迷い"]],

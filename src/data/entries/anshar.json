@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "バビロニアの創世神話『エヌマ・エリシュ』で、天の全体をあらわす神です。妻キシャルとの間に天空神アヌをもうけました。ティアマトとの戦いでは、マルドゥクを神々の代表として送りだします。",
 "secs": [],
-"rel": [["メソポタミアの神々",{"$ref":"RMESO"}],["ゆかりの存在",[["キシャル","妻","kishar"],["アヌ","子","anu"],["マルドゥク","戦いに送りだした神","marduk"]]]],
+"rel": [["ゆかりの存在",[["キシャル","妻","kishar"],["アヌ","子","anu"],["マルドゥク","戦いに送りだした神","marduk"]]]],
 "src": "『エヌマ・エリシュ』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Anshar, an ancient Mesopotamian sky god enthroned among stars, long beard and horned crown, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","知恵"],["恐れ"]],

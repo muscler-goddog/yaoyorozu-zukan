@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "シヴァとヴィシュヌの女性の姿モーヒニーのあいだに生まれたとされる神で、女魔神マヒシーを倒したと語られます。サバリマラ寺院への巡礼には毎年数千万人が訪れ、巡礼者は黒い衣を着て41日間身を清めてから山に登ります。",
 "secs": [],
-"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["ゆかりの存在",[["シヴァ","父","shiva"],["ヴィシュヌ","母（モーヒニー）","vishnu"]]]],
+"rel": [["ゆかりの存在",[["シヴァ","父","shiva"],["ヴィシュヌ","母（モーヒニー）","vishnu"]]]],
 "src": "サバリマラ寺院の伝承、ケーララ州の民間信仰。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Ayyappan, a youthful serene Hindu god seated in a yogic posture with a band around his knees, on a forested mountain shrine, tiger nearby, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","浄化"],[]],

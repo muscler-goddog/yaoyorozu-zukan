@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "古代エジプトで、世界がつくられる前にあった、果てしない暗い水をあらわす神です。太陽神や大地は、このヌンの水から現れたと語られます。",
 "secs": [["ナイルの洪水","毎年のナイル川の増水は、ヌンの水がこの世にあふれてくるものとも考えられました。"]],
-"rel": [["エジプトの神々",{"$ref":"REGY"}],["ゆかりの存在",[["アトゥム","水から現れた神","atum"],["ラー","太陽神","ra"]]]],
+"rel": [["ゆかりの存在",[["アトゥム","水から現れた神","atum"],["ラー","太陽神","ra"]]]],
 "src": "ピラミッド・テキスト、コフィン・テキストほか古代エジプトの文献。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Nun, a primeval water god with blue-green skin, raising the sun boat above an endless dark ocean, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","安らぎ"],["迷い"]],

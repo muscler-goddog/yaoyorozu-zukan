@@ -17,7 +17,7 @@
 "gnote": {"$ref":"COSNOTE"},
 "lead": "アシュタールは、1950年代のアメリカで、ジョージ・ヴァン・タッセルがチャネリングで交信したと語った宇宙の存在です。地球を見守る宇宙艦隊「アシュタール・コマンド」の司令官とされ、その後も多くのチャネラーが「アシュタールからのメッセージ」を伝えています。",
 "secs": [["ジャイアント・ロック","ヴァン・タッセルは1952年ごろから宇宙船との交信を始めたと主張し、カリフォルニアの砂漠にある巨岩「ジャイアント・ロック」で、UFOを信じる人々の大会を開きました。また、宇宙人の指示だとして、若返り装置「インテグラトロン」という建物も建てました。"],["コンタクティの時代","1950年代のアメリカでは、アダムスキーをはじめ「宇宙人と会った」と語る人々（コンタクティ）が次々と現れました。冷戦と核兵器への不安の中で、「宇宙の兄弟」が平和のメッセージを届けに来るという話が広まりました。"],["この図鑑の立場",{"$ref":"STANCE"}]],
-"rel": [["宇宙的存在",{"$ref":"RCOS"}],["同じ時代のコンタクティ",[["金星人","アダムスキーの体験","venusian"]]]],
+"rel": [["同じ時代のコンタクティ",[["金星人","アダムスキーの体験","venusian"]]]],
 "src": "ジョージ・ヴァン・タッセルの著作、コンタクティ運動の資料。",
 "prompt": "Ethereal cosmic digital painting, deep space, soft glow, a fleet of glowing silver starships hovering above a vast desert at twilight near a giant boulder, beams of soft light, a calm commander figure in white silhouetted on the bridge, teal, silver and dusk orange palette, no text, no anime style. --ar 3:4",
 "sym": "光の宇宙船"

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"COSNOTE"},
 "lead": "アヌンナキは、古代メソポタミアのシュメール神話に登場する神々の集団です。1976年、作家ゼカリア・シッチンは『第12番惑星』で、アヌンナキは惑星ニビルから来た宇宙人で、人類をつくったと主張し、「古代宇宙飛行士説」として世界中に広まりました。",
 "secs": [["本来のアヌンナキ","シュメールの神話では、アヌンナキは天の神アンの子孫である神々の集団で、運命を決めたり冥界で裁きを行ったりする存在として登場します。"],["シッチンの説と批判","シッチンは、ニビルという惑星が3600年ごとに太陽系の内側にやってきて、そこから来たアヌンナキが金を求めて地球に降り、人類をつくったと主張しました。しかし、メソポタミアの研究者たちは、シッチンの訳は誤りが多く、シュメールの文献にはアヌンナキとニビルや第12惑星を結びつける記述はないと指摘しています。天文学でも、ニビルの存在を示す証拠は見つかっていません。"],["この図鑑の立場",{"$ref":"STANCE"}]],
-"rel": [["宇宙的存在",{"$ref":"RCOS"}]],
+"rel": [],
 "src": "シュメール神話、ゼカリア・シッチン『第12番惑星』と、それへの研究者の批判。",
 "prompt": "Ethereal cosmic digital painting, deep space, soft glow, ancient Sumerian ziggurat under a dramatic night sky, a winged sun disc glowing above in the style of Mesopotamian relief, tall robed figures with horned crowns silhouetted against starlight, bronze, ochre and lapis palette, no text, no anime style. --ar 3:4",
 "sym": "有翼円盤、角のある冠"

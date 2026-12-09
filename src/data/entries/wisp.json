@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "夜の沼地や湿地にふわふわと浮かぶ青白い光で、近づくと遠ざかり、旅人を沼の奥へ迷いこませるといわれます。ヨーロッパ各地に伝承があり、いたずら好きの妖精や、さまよう魂だと考えられてきました。沼地のガスが自然に燃える現象ではないか、という説もあります。",
 "secs": [["ことばの意味","「ウィル・オ・ウィスプ」は「たいまつを持ったウィル（人の名前）」という意味です。"],["ジャック・オ・ランタン","アイルランドには、天国にも地獄にも行けないジャックがかぶの灯りを持ってさまよう話があり、ハロウィンのかぼちゃのランタンのもとになりました。"]],
-"rel": [["精霊",{"$ref":"RSEIREI"}],["怪火のなかま",[["狐火","日本の怪火","kitsunebi"],["提灯お化け","灯りの妖怪","chochinobake"]]],["ゆかりの存在",[["ボイタタ","ブラジルの伝承","boitata"],["ジャック・オー・ランタン","精霊","jackolantern"]]]],
+"rel": [["怪火のなかま",[["狐火","日本の怪火","kitsunebi"],["提灯お化け","灯りの妖怪","chochinobake"]]],["ゆかりの存在",[["ボイタタ","ブラジルの伝承","boitata"],["ジャック・オー・ランタン","精霊","jackolantern"]]]],
 "src": "パラケルスス『妖精の書』（16世紀）、ギリシャ神話、ヨーロッパの民間伝承。",
 "prompt": "Victorian storybook illustration style, luminous, Will-o'-the-wisp, glowing pale green lights floating over a misty marsh at night luring a lantern-bearing traveler, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["迷い"]],

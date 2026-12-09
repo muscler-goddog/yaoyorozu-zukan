@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "運命の女神ノルンの一人です。名前は「なりつつあるもの」を意味し、現在をあらわすと考えられています。姉妹とともに、人々の運命を木に刻むとされます。",
 "secs": [],
-"rel": [["北欧の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["ノルン","運命の女神たち","norns"],["ウルズ","姉妹","urd"],["スクルド","姉妹","skuld"]]]],
+"rel": [["ゆかりの存在",[["ノルン","運命の女神たち","norns"],["ウルズ","姉妹","urd"],["スクルド","姉妹","skuld"]]]],
 "src": "『古エッダ』（巫女の予言）、スノッリ『ギュルヴィたぶらかし』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Verdandi, a young woman of fate carving runes on a wooden staff beside the world tree, green light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","変化・再生"],["怠け"]],

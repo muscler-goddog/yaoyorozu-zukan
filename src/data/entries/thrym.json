@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ミョルニルを地下深くに隠し、返してほしければフレイヤを花嫁によこせと要求しました。怒ったフレイヤが断ったため、トールが花嫁衣装で変装してロキとともに乗りこみ、結婚式で槌が差し出された瞬間に取り返して巨人たちを打ち倒したと「スリュムの歌」は語ります。",
 "secs": [],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["トール","花嫁に変装した神","thor"],["フレイヤ","求めた女神","freyja"],["ミョルニル","盗んだ槌","mjolnir"],["ロキ","付き添った神","loki"]]]],
+"rel": [["ゆかりの存在",[["トール","花嫁に変装した神","thor"],["フレイヤ","求めた女神","freyja"],["ミョルニル","盗んだ槌","mjolnir"],["ロキ","付き添った神","loki"]]]],
 "src": "『詩のエッダ』、スノッリ『散文のエッダ』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Epic Nordic mythological scene, Thrym, a giant king on a throne in a frost hall awaiting a veiled bride, comic yet epic, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["おごり"]],

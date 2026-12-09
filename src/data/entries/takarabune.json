@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ENGNOTE"},
 "lead": "宝船は、七福神が米俵や打ち出の小槌などの宝物を積んで乗っている帆船の絵や飾りです。正月には、宝船の絵を枕の下に敷いて寝ると、よい初夢が見られるといわれてきました。",
 "secs": [["初夢と宝船","江戸時代には、正月に宝船の絵を売り歩く「宝船売り」がいました。悪い夢を見たときは、絵を川に流して縁起直しをしたともいわれます。"],["回文の歌","宝船の絵には、上から読んでも下から読んでも同じになる回文の歌「なかきよの とおのねふりの みなめさめ なみのりふねの おとのよきかな（長き夜の 遠の眠りの 皆目覚め 波乗り船の 音の良きかな）」が書かれることがあります。"]],
-"rel": [["縁起物",{"$ref":"RENGI"}],["七福神",{"$ref":"R7"}]],
+"rel": [["七福神",{"$ref":"R7"}]],
 "src": "民俗資料、七福神信仰の資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, a treasure ship sailing on golden waves carrying the seven lucky gods, sails marked with an auspicious emblem, rice bales, magic mallet and treasures aboard, gold leaf accents, soft light, transparent background, no text. --ar 3:4",
 "energy": [["幸運","豊かさ"],[]],

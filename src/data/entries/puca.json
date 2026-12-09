@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "アイルランドの伝承に出てくる、姿を変える妖精です。黒い馬の姿で現れることが多く、人を背に乗せて夜通し野山を駆け回り、明け方に溝へ放り出したりします。いたずら好きで恐れられる一方、人に忠告をしたり、助けたりする話もあります。",
 "secs": [],
-"rel": [["西洋の妖精",{"$ref":"RFAI"}],["ゆかりの存在",[["ケルピー","馬の姿の水の妖精","kelpie"],["ピクシー","いたずら好きの妖精","pixie"]]]],
+"rel": [["ゆかりの存在",[["ケルピー","馬の姿の水の妖精","kelpie"],["ピクシー","いたずら好きの妖精","pixie"]]]],
 "src": "アイルランドの民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Púca, a sleek black horse with glowing golden eyes galloping across moonlit Irish hills with a startled rider, mischievous mood, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心","変化・再生"],["うそ"]],

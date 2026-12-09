@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "アコヤガイやアワビなどの貝殻の内側にある、虹色に光る層です。真珠と同じしくみで、薄い層が何千も重なって光が干渉し、角度によって色が変わります。日本の螺鈿細工にも使われてきました。子を育む貝の母に見立てて、母性や守りの石とされます。",
 "secs": [],
-"rel": [["パワーストーン",{"$ref":"RST"}],["ゆかりの存在",[["真珠","同じ層でできた宝石","pearl"],["アラゴナイト","層をつくる鉱物","aragonite"],["オパール","遊色をもつ石","opal"]]]],
+"rel": [["ゆかりの存在",[["真珠","同じ層でできた宝石","pearl"],["アラゴナイト","層をつくる鉱物","aragonite"],["オパール","遊色をもつ石","opal"]]]],
 "src": "鉱物図鑑・鉱物学の資料。石の意味はパワーストーンとしての言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, an iridescent mother of pearl shell interior shimmering with rainbow colors, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","守護"],[]],

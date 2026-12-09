@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "チェコのモルダウ（ヴルタヴァ）川の流域で見つかる、深い緑色の天然ガラスです。約1500万年前に隕石が地球に衝突したとき、その熱で溶けた岩石が飛び散って固まったものと考えられています。表面に溶けたようなしわがあるのが特徴です。",
 "secs": [["偽物に注意","人気のある石なので、緑色のガラスで作った模造品も多く出回っています。"]],
-"rel": [["パワーストーン",{"$ref":"RST"}],["宇宙のつながり",[["プレアデス","星の存在","pleiades"],["ギベオン","パワーストーン","gibeon"],["リビアングラス","パワーストーン","libyanglass"]]]],
+"rel": [["宇宙のつながり",[["プレアデス","星の存在","pleiades"],["ギベオン","パワーストーン","gibeon"],["リビアングラス","パワーストーン","libyanglass"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, a rough green moldavite with wrinkled glassy surface glowing like a meteorite fragment, soft studio light, dark velvet background, no text. --ar 3:4",
 "sym": "緑のガラス、隕石"

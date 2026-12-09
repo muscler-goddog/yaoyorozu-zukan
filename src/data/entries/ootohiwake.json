@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "家宅六神の一柱で、名前の「大戸（おおと）」は大きな戸口を表すとされ、家の出入り口をつかさどる神と考えられています。人や福が出入りし、災いを防ぐ大切な場所を守る神です。",
 "secs": [["戸口の守り","入り口は内と外の境目であり、昔から門や戸口には魔よけのしるしが置かれてきました。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["石土毘古神・石巣比売神","家宅の神","iwatsuchibiko"],["櫛石窓神・豊石窓神","門の神","iwamado"]]]],
+"rel": [["ゆかりの神",[["石土毘古神・石巣比売神","家宅の神","iwatsuchibiko"],["櫛石窓神・豊石窓神","門の神","iwamado"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, a dignified guardian deity standing at the great wooden door of an ancient house, morning light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["恐れ"]],

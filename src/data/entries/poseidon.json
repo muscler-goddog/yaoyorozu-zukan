@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ゼウスの兄で、海を治める神です。三叉の矛（トライデント）を持ち、海を荒れさせたり静めたり、地震を起こしたりするといわれます。馬を生み出した神でもあり、天馬ペガサスの父とされます。",
 "secs": [["アテナとの勝負","アテネの町の守り神の座をめぐって、ポセイドンは塩水の泉を、アテナはオリーブの木を贈りました。人々はオリーブを選び、町はアテナのものになったと伝えられます。"],["海王星の名前","ローマ神話ではネプトゥヌスと呼ばれ、深い青色の惑星・海王星（ネプチューン）の名前になっています。"]],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["海王星","ネプチューン","neptune"],["ペガサス","息子の天馬","pegasus"],["オリオン","息子とされる狩人","orion"],["スキュラ","ギリシャ神話の怪物","scylla"],["カリュブディス","ギリシャ神話の怪物","charybdis"],["プロテウス","ギリシャ神話の神","proteus"]]]],
+"rel": [["ゆかりの存在",[["海王星","ネプチューン","neptune"],["ペガサス","息子の天馬","pegasus"],["オリオン","息子とされる狩人","orion"],["スキュラ","ギリシャ神話の怪物","scylla"],["カリュブディス","ギリシャ神話の怪物","charybdis"],["プロテウス","ギリシャ神話の神","proteus"]]]],
 "src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
 "prompt": "Neoclassical oil painting style inspired by ancient Greek art, Poseidon, the powerful sea god with a trident rising from crashing waves, white horses of sea foam around him, marble temple and golden light, original design, not based on any film, comic or game character, no text. --ar 3:4"
 }

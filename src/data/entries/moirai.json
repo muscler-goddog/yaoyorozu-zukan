@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "人の運命を一本の糸にたとえ、クロトが糸をつむぎ、ラケシスがその長さをはかり、アトロポスがはさみで断ち切るといわれる三姉妹の女神です。神々でさえ、その決定には逆らえないとされました。",
 "secs": [["糸車","モイライは糸車や物差し、はさみを持った姿で描かれ、運命を表すシンボルとなりました。"],["北欧のノルン","北欧神話にも、運命をつかさどるノルンという三人の女神がいます。"]],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["運命の女神",[["ノルン","北欧の運命の女神","norns"],["ニュクス","母","nyx"],["3","三人","n3"]]]],
+"rel": [["運命の女神",[["ノルン","北欧の運命の女神","norns"],["ニュクス","母","nyx"],["3","三人","n3"]]]],
 "src": "ヘシオドス『神統記』、ホメロス、ギリシャ神話の伝承。",
 "prompt": "Classical Greek red-figure and Neoclassical painting style, the three Fates spinning, measuring and cutting a golden thread of life in a dim cosmic hall, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "糸、物差し、はさみ"

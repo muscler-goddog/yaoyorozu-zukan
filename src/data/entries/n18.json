@@ -17,7 +17,7 @@
 "gnote": {"$ref":"NNOTE"},
 "lead": "得意なことを「十八番（おはこ）」というのは、市川團十郎家が得意とした「歌舞伎十八番」から生まれたことばです。浄土教では、阿弥陀如来の誓いのうち念仏する人をみな救うという第十八願がもっとも大切にされ、「王本願」と呼ばれます。",
 "secs": [],
-"rel": [["数字",{"$ref":"RNUM"}],["ゆかりの存在",[["阿弥陀如来","第十八願","amida"],["9","18は9の2倍","n9"]]]],
+"rel": [["ゆかりの存在",[["阿弥陀如来","第十八願","amida"],["9","18は9の2倍","n9"]]]],
 "src": "数学・文化史の資料、各地の民俗。",
 "prompt": "Symbolic decorative illustration, the numeral 18 on a kabuki stage curtain with a lotus and a glowing Amida halo, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","幸運"],[]],

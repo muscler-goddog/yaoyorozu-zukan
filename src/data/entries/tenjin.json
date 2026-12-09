@@ -16,7 +16,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "平安時代の学者・政治家で、幼いころから漢詩や学問にすぐれ、右大臣まで出世しました。しかし無実の罪で九州の大宰府に左遷され、その地で亡くなりました。その後、都で雷などの災いが続いたため、道真の祟りを恐れた人々が北野天満宮を建て、天神さまとしてまつりました。やがて学問の神として広く親しまれるようになりました。",
 "secs": [["東風吹かば","都を離れるとき、庭の梅に別れを告げて「東風吹かば にほひおこせよ 梅の花 あるじなしとて 春な忘れそ」と詠みました。その梅が道真を慕って大宰府まで飛んできたという「飛梅伝説」が伝わっています。"],["天満宮の牛","道真が丑年生まれであったことや、亡きがらを運ぶ牛車の牛が動かなくなった場所に墓を造ったという言い伝えから、牛は天神さまの使いとされます。境内の「なで牛」は、なでると頭がよくなるといわれます。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["学問の神仏",[["文殊菩薩","知恵の仏","monju"],["虚空蔵菩薩","記憶力の仏","kokuzo"],["雷神","雷のつながり","raijin"]]],["ゆかりの存在",[["妙義権現","神仏習合の神","myogi"]]]],
+"rel": [["学問の神仏",[["文殊菩薩","知恵の仏","monju"],["虚空蔵菩薩","記憶力の仏","kokuzo"],["雷神","雷のつながり","raijin"]]],["ゆかりの存在",[["妙義権現","神仏習合の神","myogi"]]]],
 "src": "各天満宮の由緒、平安時代の史料。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Sugawara no Michizane as a revered scholar deity in Heian-period court robes holding a scroll and brush, plum blossoms in full bloom, a gentle ox lying beside him, soft spring light, sacred and dignified, no text, no anime style. --ar 3:4"
 }

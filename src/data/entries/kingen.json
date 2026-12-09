@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "『山海経』西山経に登場する鳥で、崑崙の丘にすみます。蜂のような姿でおしどりほどの大きさがあり、鳥や獣を刺せば死に、木を刺せば枯れると書かれています。",
 "secs": [],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["陸吾","崑崙山の神","rikugo"],["土螻","同じ山の獣","dorou"]]]],
+"rel": [["ゆかりの存在",[["陸吾","崑崙山の神","rikugo"],["土螻","同じ山の獣","dorou"]]]],
 "src": "『山海経』西山経。",
 "prompt": "traditional East Asian ink and mineral pigment painting style, a giant wasp-like bird the size of a mandarin duck hovering among strange trees of Kunlun, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["怒り"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "火の神を産んで亡くなったイザナミのまくらもとで、イザナギが泣きくずれたとき、その涙から生まれた女神です。香具山のふもとにすむとされ、泉や水の女神とも考えられています。古代には、人の死を嘆き悲しむ「泣き女」の役目と結びつけられたともいわれます。",
 "secs": [["万葉集","『万葉集』には、泣沢の森の神に命が延びるよう祈った歌が残されています。"],["ご神体","畝尾都多本神社には本殿がなく、井戸（空井戸）をご神体としています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["イザナギ・イザナミの物語",[["伊邪那岐命","","izanagi"],["伊邪那美命","","izanami"]]],["ゆかりの神",[["火之迦具土神","同じときの物語","kagutsuchi"]]]],
+"rel": [["イザナギ・イザナミの物語",[["伊邪那岐命","","izanagi"],["伊邪那美命","","izanami"]]],["ゆかりの神",[["火之迦具土神","同じときの物語","kagutsuchi"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Nakisawame, a sorrowful gentle goddess born from falling tears beside a spring at the foot of a sacred hill, soft blue light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["安らぎ"],["悲しみ"]],

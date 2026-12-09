@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "従兄弟たちとの王位をめぐる大戦争の前、親族と戦うことに迷って弓を置いたアルジュナに、御者を務めたクリシュナが義務と心のあり方を説きました。この対話が『バガヴァッド・ギーター』で、ヒンドゥー教の大切な聖典になっています。",
 "secs": [],
-"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["ゆかりの存在",[["クリシュナ","導いた神","krishna"],["カルナ","宿命の好敵手","karna"],["インドラ","父","indra"]]]],
+"rel": [["ゆかりの存在",[["クリシュナ","導いた神","krishna"],["カルナ","宿命の好敵手","karna"],["インドラ","父","indra"]]]],
 "src": "『マハーバーラタ』、『バガヴァッド・ギーター』。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Arjuna, a noble archer prince in a war chariot on the battlefield of Kurukshetra, Krishna as his charioteer counseling him, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","知恵"],["迷い"]],

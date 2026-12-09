@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "山や谷で声を出すと、少し遅れて同じ言葉が返ってくる「こだま」を、山にすむ妖怪や神のしわざと考えたものです。鳥山石燕の『画図百鬼夜行』では、犬のような手足の長い獣の姿で描かれています。",
 "secs": [["木霊","木に宿る精霊「木霊（こだま）」が声を返していると考える地方もあり、山の神と結びつけられることもありました。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["山のなかま",[["天狗","山の妖怪","tengu"],["山姥","山の老婆","yamauba"],["天狗礫","妖怪","tengutsubute"]]]],
+"rel": [["山のなかま",[["天狗","山の妖怪","tengu"],["山姥","山の老婆","yamauba"],["天狗礫","妖怪","tengutsubute"]]]],
 "src": "各地の民間伝承、妖怪画。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, Yamabiko, a playful long-limbed dog-like mountain spirit perched on a cliff echoing a traveler's call across misty valleys, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
 "energy": [["遊び心"],["孤独"]],

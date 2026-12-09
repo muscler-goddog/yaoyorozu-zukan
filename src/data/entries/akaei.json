@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "『絵本百物語』によると、嵐で流された船が見知らぬ島に着き、乗組員が上陸して水を探しましたが見つかりませんでした。船に戻って沖に出ると、その島が沈んでいきました。島だと思ったのは、背中に砂がつもり草が生えた巨大な赤えいだったと語られます。",
 "secs": [["世界の大魚伝説","大きな魚を島とまちがえる話は、ヨーロッパのアスピドケロンや中東のシンドバッドの物語など、世界各地に見られます。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["海坊主","海の妖怪","umibozu"],["人魚","海の妖怪","ningyo"]]]],
+"rel": [["ゆかりの存在",[["海坊主","海の妖怪","umibozu"],["人魚","海の妖怪","ningyo"]]]],
 "src": "竹原春泉『絵本百物語』、各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a gigantic stingray with sand and grass on its back mistaken for an island in a misty sea, a small wooden boat nearby, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心","直感"],["迷い"]],

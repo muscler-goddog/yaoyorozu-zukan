@@ -17,7 +17,7 @@
 "gnote": "お経の意味や功徳は、宗派や解釈によってさまざまに説かれています。現代語訳は、わかりやすさを優先した意訳です。",
 "lead": "ひとつのお経ではなく、もとは十万の詩からなるとされる大きな経典群で、日本でおもに読まれるのはその最初の部分です。修行中のお釈迦さま（一切義成就菩薩）が、仏たちから五つの段階の瞑想（五相成身観）を教わり、たちまち仏となった様子を説きます。その世界を絵に表したのが金剛界曼荼羅です。",
 "secs": [["五相成身観","自分の心を見つめ（通達菩提心）、さとりを求める心を起こし（修菩提心）、心に金剛杵を思い描き（成金剛心）、自分の体が金剛になったと観じ（証金剛身）、ついに仏と一体になる（仏身円満）、という五つのステップです。"],["両部の大経","『大日経』と『金剛頂経』は、真言密教の「両部の大経」と呼ばれ、それぞれ胎蔵界・金剛界の曼荼羅のもとになっています。"]],
-"rel": [["お経",{"$ref":"RKYO"}],["関係するほとけ",[["大日如来","中心の仏","dainichi"],["金剛界曼荼羅","このお経の世界","kongokai"],["金剛界十六大菩薩","登場する菩薩","juroku"]]],["ゆかりのお経",[["大日経","両部の大経","dainichikyo"],["理趣経","金剛頂経のなかま","rishukyo"]]]],
+"rel": [["関係するほとけ",[["大日如来","中心の仏","dainichi"],["金剛界曼荼羅","このお経の世界","kongokai"],["金剛界十六大菩薩","登場する菩薩","juroku"]]],["ゆかりのお経",[["大日経","両部の大経","dainichikyo"],["理趣経","金剛頂経のなかま","rishukyo"]]]],
 "src": "漢訳仏典（大正新脩大蔵経など）。現代語訳は本図鑑による意訳。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, a meditating bodhisattva transforming into a Buddha in five stages of light, a geometric nine-square diamond mandala above, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "金剛界、五相成身"

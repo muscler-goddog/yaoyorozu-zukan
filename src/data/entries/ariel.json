@@ -17,7 +17,7 @@
 "gnote": "天使の役割や性格は、聖書・外典・のちの伝承によって説明が異なります。",
 "lead": "名前はヘブライ語で「神の獅子」を意味します。聖書のイザヤ書ではエルサレムの呼び名として現れ、のちのユダヤ教の伝承や魔術書で天使の名となりました。ミルトンの『失楽園』では反逆天使の一人として登場しますが、現代のスピリチュアルでは自然と動物を守る天使として親しまれています。",
 "secs": [["天使の名前","天使の名前の多くは「〜エル（神）」で終わり、その天使の役割や性格を表しています。"]],
-"rel": [["天使たち",{"$ref":"RANG"}],["ゆかりの天使",[["ラファエル","癒やしの天使","raphael"],["ウリエル","大天使","uriel"]]]],
+"rel": [["ゆかりの天使",[["ラファエル","癒やしの天使","raphael"],["ウリエル","大天使","uriel"]]]],
 "src": "聖書、外典・偽典、ユダヤ教・キリスト教・イスラム教の伝承。",
 "prompt": "Renaissance sacred painting style with luminous gold light, アリエル, a radiant angel with luminous wings, 獅子, serene and majestic, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["癒やし","勇気"],[]],

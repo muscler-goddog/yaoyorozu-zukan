@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ANG"},
 "lead": "ミカエル、ラファエルと並ぶ三大天使の一人で、神のことばを人々に伝える使者です。聖書では、マリアにイエスの誕生を告げた「受胎告知」の天使として知られ、イスラム教では預言者ムハンマドにコーランを伝えた天使ジブリールとされます。",
 "secs": [["受胎告知","新約聖書『ルカによる福音書』で、ガブリエルはまず祭司ザカリアに洗礼者ヨハネの誕生を、次に乙女マリアにイエスの誕生を告げます。この「受胎告知」の場面は、フラ・アンジェリコやレオナルド・ダ・ヴィンチなど多くの画家に描かれ、ガブリエルは純潔の象徴である白百合を持つ姿で表されます。"],["三つの宗教のガブリエル",{"$myth":[["ユダヤ教","ダニエル書で、預言者ダニエルに幻の意味を説明する天使。"],["キリスト教","マリアに受胎を告げた天使。郵便や放送など、メッセージを届ける仕事の守護聖人です。"],["イスラム教","ジブリール。預言者ムハンマドにコーランのはじまりを伝えた天使です。"]]}],["七大天使",{"$ref":"SEVEN"}]],
-"rel": [["大天使",{"$ref":"RANG"}],["ゆかりの存在",[["ゼフォン","天使","zephon"]]]],
+"rel": [["ゆかりの存在",[["ゼフォン","天使","zephon"]]]],
 "src": "聖書（ダニエル書、ルカによる福音書）、カトリック教会の聖人暦。",
 "prompt": "Renaissance oil painting with luminous light, Archangel Gabriel kneeling in a sunlit loggia, large white and gold wings, flowing pale robes, holding a white lily, gentle announcing gesture, golden light streaming from above, ivory, gold and soft blue palette, no text, no modern elements, no anime style. --ar 3:4"
 }

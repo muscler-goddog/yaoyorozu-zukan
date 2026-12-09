@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "群馬県館林市の茂林寺に伝わる話で、寺の僧・守鶴が持っていた茶釜は、いくら湯をくんでも尽きないふしぎな茶釜でした。のちに守鶴は狸の化身であったことがわかり、寺を去っていったといいます。昔話では、狸が茶釜に化けて綱渡りなどの芸を見せ、恩返しをする話として親しまれています。",
 "secs": [["福を分ける","「分福」は福を分け与えることを表すともいわれ、茂林寺では今も茶釜が大切に伝えられています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["化け狸","狸の妖怪","bakedanuki"],["狸囃子","狸の怪異","tanukibayashi"]]]],
+"rel": [["ゆかりの存在",[["化け狸","狸の妖怪","bakedanuki"],["狸囃子","狸の怪異","tanukibayashi"]]]],
 "src": "茂林寺の縁起、昔話。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a cheerful tanuki with its head, tail and legs sticking out of an iron tea kettle performing a tightrope act, a temple in the background, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","遊び心"],[]],

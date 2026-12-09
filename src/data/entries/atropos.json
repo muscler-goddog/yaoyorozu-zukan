@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "運命の三女神モイライの一人で、命の糸をはさみで断ち切るとされます。名前は「変えることのできない者」という意味で、だれも逃れられない運命の終わりをあらわします。",
 "secs": [],
-"rel": [["ギリシャの神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["モイライ","運命の三女神","moirai"],["クロト","姉妹","clotho"],["ラケシス","姉妹","lachesis"]]]],
+"rel": [["ゆかりの存在",[["モイライ","運命の三女神","moirai"],["クロト","姉妹","clotho"],["ラケシス","姉妹","lachesis"]]]],
 "src": "ヘシオドス『神統記』、プラトン『国家』10巻。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Atropos, a solemn veiled woman of fate holding shears beside a glowing thread, dignified not frightening, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生"],["執着"]],

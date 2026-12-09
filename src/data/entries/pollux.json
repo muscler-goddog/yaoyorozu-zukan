@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "ふたご座で並んで輝く二つの星のうちの一つです。ギリシャ神話では、カストルとポルックス（ポリュデウケス）は仲のよい双子の兄弟でした。カストルが戦いで命を落とすと、不死の身だったポルックスは自分の不死を分け合いたいとゼウスに願い、二人はそろって星になったと語られます。",
 "secs": [["船乗りの守り","この双子は航海の守り神とされ、嵐のときに船のマストに現れる光は、二人の守りのしるしと考えられました。"]],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["カストル","双子のもう一人","castor"],["双子座","ふたご座","gemini"],["ゼウス","双子の父","zeus"]]]],
+"rel": [["ゆかりの存在",[["カストル","双子のもう一人","castor"],["双子座","ふたご座","gemini"],["ゼウス","双子の父","zeus"]]]],
 "src": "天文学の資料、各地の神話と伝承。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines, the twin stars of Gemini shining side by side, two brothers embracing in the constellation lines, golden star highlighted, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁"],["孤独"]],

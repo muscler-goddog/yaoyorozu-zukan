@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "ゴルゴンと呼ばれる三姉妹の一人で、髪の毛が生きた蛇になっており、その目を見た者は石に変わってしまいました。英雄ペルセウスは、アテナから借りた磨かれた盾に映る姿を見ながら近づき、その首を切り落としました。",
 "secs": [["ペガサスの誕生","メドゥーサの首を切ったとき、その血から天馬ペガサスが生まれたといわれます。"],["魔除けの顔","メドゥーサの顔は「ゴルゴネイオン」と呼ばれ、悪いものを石にして追い払う魔除けとして、盾や建物に飾られました。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["ペガサス","血から生まれた","pegasus"],["アテナ","盾にメドゥーサの顔","athena"],["バジリスク","視線の怪物","basilisk"],["グライアイ","ギリシャ神話の女神たち","graeae"],["ポルキュス","親","phorcys"],["ケト","親","ceto"]]]],
+"rel": [["ゆかりの存在",[["ペガサス","血から生まれた","pegasus"],["アテナ","盾にメドゥーサの顔","athena"],["バジリスク","視線の怪物","basilisk"],["グライアイ","ギリシャ神話の女神たち","graeae"],["ポルキュス","親","phorcys"],["ケト","親","ceto"]]]],
 "src": "ギリシャ神話、中世の動物寓意譚、ヨーロッパの伝承。",
 "prompt": "Medieval bestiary illumination style with gold leaf, Medusa, a gorgon with living serpents for hair and an intense gaze, stone statues around her, a polished bronze shield reflecting her, original design not based on any film or game, no text. --ar 3:4"
 }

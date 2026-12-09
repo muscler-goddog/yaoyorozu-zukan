@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "四国の山などに伝わる怪異で、夜の山道を歩いていると、雀のようなチッチッという鳴き声が、前後左右にまとわりつくようについてきます。地域によっては、山の神の使いとも、送り狼が現れる前ぶれともいわれました。",
 "secs": [["唱えごと","夜雀に出会ったときに唱える呪文が伝わる地域もあります。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["送り狼","山道の妖怪","okuriookami"]]]],
+"rel": [["ゆかりの存在",[["送り狼","山道の妖怪","okuriookami"]]]],
 "src": "各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a dark mountain path at night with tiny sparrow silhouettes fluttering around a lone traveler holding a lantern, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["恐れ","迷い"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "タイをはじめ東南アジアで語られる霊で、夜になると美しい女の首が体から抜け出し、内臓をぶら下げたまま光りながら飛ぶと言われます。朝までに体に戻らないと死んでしまうとされます。タイでは映画やドラマにもくり返し登場する、よく知られた霊です。",
 "secs": [],
-"rel": [["世界の妖怪",{"$ref":"RSEKAI"}],["ゆかりの存在",[["ろくろ首","首が飛ぶ日本の妖怪","rokurokubi"],["マナナンガル","体が離れて飛ぶ魔物","manananggal"]]]],
+"rel": [["ゆかりの存在",[["ろくろ首","首が飛ぶ日本の妖怪","rokurokubi"],["マナナンガル","体が離れて飛ぶ魔物","manananggal"]]]],
 "src": "タイ・カンボジア・ラオスの民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Krasue, a beautiful woman's floating head with faintly glowing trailing light drifting over a Thai rice field at night, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["恐れ"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "奈良県河合町の廣瀬大社にまつられる食物の女神です。川が合流する地にまつられ、古くから水の恵みと五穀豊穣を祈る大忌祭（おおいみのまつり）が行われてきました。食物の神である豊受大御神や宇迦之御魂神と同じ神とする説もあります。",
 "secs": [["砂かけ祭","毎年2月、雨に見立てた砂をかけあって豊作を祈る「砂かけ祭」は、奈良の奇祭として知られています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["豊受大御神","同じ神とする説","toyouke"],["宇迦之御魂神","同じ神とする説","ukanomitama"],["水分神","水の神","mikumari"]]]],
+"rel": [["ゆかりの神",[["豊受大御神","同じ神とする説","toyouke"],["宇迦之御魂神","同じ神とする説","ukanomitama"],["水分神","水の神","mikumari"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, a youthful goddess of food holding ripe rice ears beside a confluence of rivers, spring fields, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","癒やし"],[]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ENGNOTE"},
 "lead": "蹄鉄は、馬のひづめを守るために打ちつけるU字形の鉄です。ヨーロッパでは、鉄が魔を払う力をもつと信じられていたことや、力強い馬とのつながりから、家の戸口に掲げると魔除けや幸運のお守りになるとされてきました。",
 "secs": [["聖ダンスタンの伝説","イギリスには、鍛冶屋でもあった聖ダンスタンが、蹄鉄を打ってほしいとやって来た悪魔のひづめに蹄鉄を打ちつけて痛めつけ、蹄鉄が掲げてある家には二度と入らないと約束させた、という伝説があります。"],["向きの意味","U字を上向きにすると幸運がたまる、下向きにすると幸運が降り注ぐなど、飾る向きの意味は地域によってちがいます。"]],
-"rel": [["縁起物",{"$ref":"RENGI"}]],
+"rel": [],
 "src": "ヨーロッパの民俗資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, an old iron horseshoe hung upright above a rustic wooden door with a sprig of rowan, warm lantern light, protective and lucky atmosphere, gold leaf accents, soft light, transparent background, no text. --ar 3:4",
 "energy": [["守護","幸運"],["恐れ"]],

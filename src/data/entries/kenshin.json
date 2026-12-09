@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "越後の戦国武将で、自らを毘沙門天の化身と信じ、軍旗に「毘」の字を掲げたといわれます。武田信玄と川中島で何度も戦いました。上杉家が移った米沢の上杉神社にまつられています。",
 "secs": [["敵に塩を送る","塩不足に苦しむ宿敵・武田信玄の領国に塩を送ったという逸話から、「敵に塩を送る」ということわざが生まれたとされます。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["毘沙門天","信仰した仏","bishamon"],["飯縄権現","兜の前立","izuna"]]]],
+"rel": [["ゆかりの存在",[["毘沙門天","信仰した仏","bishamon"],["飯縄権現","兜の前立","izuna"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Uesugi Kenshin deified as a noble warrior monk in white hood and armor, banner with a single kanji, snowy mountains, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],[]],

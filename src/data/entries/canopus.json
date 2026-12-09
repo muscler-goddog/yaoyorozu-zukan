@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "シリウスに次いで全天で2番目に明るい恒星ですが、日本からは南の地平線近くにしか見えず、見られる地域も限られます。中国では「南極老人星」「寿星」と呼ばれ、この星を見ると長生きできるといわれました。",
 "secs": [["七福神とのつながり","南極老人星を人の姿にしたものが、七福神の寿老人や福禄寿だとされています。"]],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["寿老人","南極老人星の化身","jurojin"],["福禄寿","南極老人星の化身","fukurokuju"],["シリウス","全天一明るい星","sirius"]]]],
+"rel": [["ゆかりの存在",[["寿老人","南極老人星の化身","jurojin"],["福禄寿","南極老人星の化身","fukurokuju"],["シリウス","全天一明るい星","sirius"]]]],
 "src": "天文学の資料、各地の神話と伝承。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines, the bright star Canopus glowing low above a southern sea horizon, an old sage silhouette in the clouds, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["幸運","安らぎ"],[]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "中国の伝説上の三皇の一人で、人々に田畑を耕すことを教えたとされます。あらゆる草を自分でなめてその効き目や毒を確かめ、薬を見分けたと伝えられ、薬の祖としてあがめられています。中国最古の薬物書は、神農の名をとって『神農本草経』と呼ばれます。",
 "secs": [["日本の神農さん","大阪の薬の町・道修町の少彦名神社では、少彦名神とともに神農がまつられ、毎年11月に「神農祭」が行われます。"]],
-"rel": [["中国の神々",{"$ref":"RCHN"}],["ゆかりの存在",[["少名毘古那神（スクナビコナ）","ともにまつられる薬の神","sukunabikona"],["精衛","炎帝の娘","seiei"],["黄帝","並び称される帝王","koutei"]]]],
+"rel": [["ゆかりの存在",[["少名毘古那神（スクナビコナ）","ともにまつられる薬の神","sukunabikona"],["精衛","炎帝の娘","seiei"],["黄帝","並び称される帝王","koutei"]]]],
 "src": "中国の古典（『山海経』『淮南子』『史記』など）、各地の廟の由緒。",
 "prompt": "Traditional Chinese gongbi painting style with fine lines and mineral colors, Shennong, an ancient Chinese sage of agriculture and medicine with small horns, tasting herbs in a mountain field, wearing leaves, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["癒やし","知恵"],[]],

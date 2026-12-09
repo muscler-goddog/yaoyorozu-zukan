@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "家のトイレに住むとされる神で、地方によっていろいろな神が厠神とされます。土の神・埴安神と水の神・弥都波能売神の一対とする地域や、仏教の烏枢沙摩明王とする寺もあります。トイレは不浄でありながら、生まれ変わりの入り口のような特別な場所と考えられ、お産や子どもの成長を守る神とされてきました。",
 "secs": [["トイレ掃除と美人","「妊婦がトイレをきれいにすると、きれいな子が生まれる」という言い伝えは、全国に残っています。"],["雪隠参り","生まれた赤ちゃんを連れて近所のトイレをお参りし、厠神にあいさつする「雪隠参り」という風習もありました。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["烏枢沙摩明王","トイレの仏","ususama"],["埴安神","土の神","haniyasu"],["弥都波能売神","水の神","mizuhanome"]]]],
+"rel": [["ゆかりの神",[["烏枢沙摩明王","トイレの仏","ususama"],["埴安神","土の神","haniyasu"],["弥都波能売神","水の神","mizuhanome"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, a gentle pure deity of the household restroom in an old Japanese wooden house, clear water and white flowers, purifying light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化","幸運"],["怠け"]],

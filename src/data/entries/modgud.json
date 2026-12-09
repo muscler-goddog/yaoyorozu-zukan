@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "北欧神話で、冥界ヘルへ向かう途中のギョッル川にかかる橋を守る乙女です。バルドルを取りもどしに冥界へ向かったヘルモーズに、だれが何のために来たのかをたずね、道を教えたとされます。",
 "secs": [],
-"rel": [["北欧の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["ヘル","冥界の女王","hel"],["バルドル","冥界へ行った神","baldr"]]]],
+"rel": [["ゆかりの存在",[["ヘル","冥界の女王","hel"],["バルドル","冥界へ行った神","baldr"]]]],
 "src": "スノッリ『ギュルヴィたぶらかし』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Modgud, a solemn maiden guarding a golden-roofed bridge over a dark misty river to the underworld, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["恐れ"]],

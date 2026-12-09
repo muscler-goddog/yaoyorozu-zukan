@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "熱田大明神や八幡大菩薩など日本各地の神々30柱が、一か月の30日を一日ずつ交代で受けもち、国と人々を守るという神仏習合の信仰です。天台宗で始まったといわれ、のちに法華経を守る神々として日蓮宗で広く信仰され、寺院の番神堂にまつられました。",
 "secs": [["日替わりの守り","どの日にどの神が当たるかは、資料や宗派によって違いがあります。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["八幡神（八幡さま）","三十番神の一柱","hachiman"],["法華経","守る経典","hokekyo"],["日蓮","祖師・高僧","nichiren"]]]],
+"rel": [["ゆかりの存在",[["八幡神（八幡さま）","三十番神の一柱","hachiman"],["法華経","守る経典","hokekyo"],["日蓮","祖師・高僧","nichiren"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, thirty Japanese deities in ceremonial robes standing in a gentle arc around a glowing sutra scroll, a calendar of thirty days suggested by small lanterns, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","幸運"],[]],

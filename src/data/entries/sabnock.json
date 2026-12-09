@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "『ゴエティア』に記されるソロモン72柱の第43位の悪魔で、侯爵の位をもちます。獅子の頭の武装した兵士の姿で、青白い馬に乗って現れるとされます。城や塔、町を築いて武器を備えさせる力をもつ一方、敵の傷を腐らせる恐ろしい力もあると書かれています。",
 "secs": [["築く力と壊す力","守りを固める築城の力と、傷を悪化させる力という、正反対の性格をあわせもつ悪魔として描かれています。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}]],
+"rel": [],
 "src": "『レメゲトン』ゴエティア、ヴァイヤー『悪魔の偽王国』、各地の伝承。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals, Sabnock, a lion-headed armored warrior demon riding a pale horse before a dark fortress tower, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","勇気"],["怒り"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"COSNOTE"},
 "lead": "灰色の肌、大きな頭、アーモンド形の大きな黒い目をもつ小柄な宇宙人の姿で、1960年代以降の「宇宙人に連れ去られた」という体験談とともに広まりました。映画やテレビ、マンガを通じて、世界共通の「宇宙人」のイメージになっています。",
 "secs": [["ヒル夫妻事件","1961年、アメリカのニューハンプシャー州で、ベティとバーニー・ヒル夫妻が車で帰る途中に宇宙船に連れ込まれた、と催眠療法の中で語りました。この事件は「アブダクション（宇宙人による誘拐）」体験談の先がけとして有名になりました。"],["ロズウェル事件","1947年、ニューメキシコ州ロズウェル近くにUFOが墜落したといわれる事件です。しかし、回収されたといわれるUFOの残骸も宇宙人の遺体も、実際には見つかっていません。"],["この図鑑の立場",{"$ref":"STANCE"}]],
-"rel": [["宇宙的存在",{"$ref":"RCOS"}]],
+"rel": [],
 "src": "UFO研究の資料、ヒル夫妻事件の記録。",
 "prompt": "Ethereal cosmic digital painting, deep space, soft glow, mysterious slender grey being with a large head and huge dark almond-shaped eyes standing calmly in a beam of pale light in a misty forest at night, not scary, contemplative atmosphere, gray, silver and deep teal palette, no text, no anime style. --ar 3:4"
 }

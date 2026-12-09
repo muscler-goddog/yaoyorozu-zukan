@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "木を柱にするとき、生えていたときと上下を逆にして立てたものを逆柱といいます。逆柱のある家では、夜に柱がうめくような家鳴りがしたり、火事などの災いが起こったりすると恐れられました。",
 "secs": [["わざと逆にする魔除け","一方で、建物は完成した瞬間から崩れ始めるという考えから、わざと一か所を未完成にする魔除けもあります。日光東照宮の陽明門には、そのための逆柱が一本あるといわれます。"]],
-"rel": [["妖怪",{"$ref":"RYO"}]],
+"rel": [],
 "src": "各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, an old wooden pillar in a traditional Japanese house at night with a faint anguished face in the wood grain, creaking, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["恐れ"]],

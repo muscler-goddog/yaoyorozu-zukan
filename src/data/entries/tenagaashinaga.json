@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "手がとても長い手長と、足がとても長い足長の二人組の巨人で、足長が手長を背負って海に入り、手長が魚をとるといわれます。東北の鳥海山では、人々を苦しめたため、神によって退治されたと伝わります。中国の書物『山海経』にも、手の長い人の国と足の長い人の国が出てきます。",
 "secs": [["御所の障子","京都御所の清涼殿にある「荒海障子」には、手長と足長の姿が描かれています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["ダイダラボッチ","日本の巨人","daidarabotchi"]]]],
+"rel": [["ゆかりの存在",[["ダイダラボッチ","日本の巨人","daidarabotchi"]]]],
 "src": "各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a long-legged giant carrying a long-armed giant on his shoulders wading into the sea to catch fish, ancient Japanese coastline, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","遊び心"],["欲"]],

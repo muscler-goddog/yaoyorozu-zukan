@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "ドイツの伝承で、夜に眠っている人の胸の上に乗り、息苦しさと悪夢をもたらすとされる存在です。ドイツ語で悪夢を「アルプトラウム（アルプの夢）」と呼ぶのはここから来ています。眠りの中の重苦しさを、ふしぎな存在のしわざとして説明したものと考えられます。",
 "secs": [],
-"rel": [["西洋の妖精",{"$ref":"RFAI"}],["ゆかりの存在",[["夢魔","悪夢をもたらす魔物","muma"],["エルフ","名前の近い妖精","elf"]]]],
+"rel": [["ゆかりの存在",[["夢魔","悪夢をもたらす魔物","muma"],["エルフ","名前の近い妖精","elf"]]]],
 "src": "ドイツの民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Alp, a small shadowy creature in a soft cap crouching on a sleeping person's chest in a German cottage bedroom by moonlight, eerie not frightening, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["安らぎ"],["恐れ","迷い"]],

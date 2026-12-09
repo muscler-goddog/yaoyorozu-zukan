@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "ソロモン72柱の41番目で、公爵の位をもつとされる悪魔です。グリフォンの翼をもつ男の姿で現れ、風と海をあやつり、船を沈めることができるといわれます。1000年たったら天の第七の座に戻れることを望んでいるとも書かれています。",
 "secs": [["海の悪魔","フォルネウスとならぶ海の悪魔です。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["海のなかま",[["フォルネウス","海の悪魔","forneus"],["マルコシアス","同じく天に戻る望み","marchosias"]]]],
+"rel": [["海のなかま",[["フォルネウス","海の悪魔","forneus"],["マルコシアス","同じく天に戻る望み","marchosias"]]]],
 "src": "17世紀の魔術書『ゴエティア（レメゲトン）』、ヨーハン・ヴァイヤー『悪魔の偽王国』（1577年）。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, mysterious rather than gory, no seals or sigils, a man with great griffin wings hovering over a stormy sea, waves rising and a ship tossing below, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生"],["怒り"]]

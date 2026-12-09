@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ZNOTE"},
 "lead": "五芒星は、一筆書きで描ける、五つの角をもつ星の形です。始まりと終わりがつながっていることから、悪いものを入れない結界のしるしとして、東西で魔除けに使われてきました。",
 "secs": [["晴明紋","平安時代の陰陽師・安倍晴明は、五芒星を紋としたと伝えられ、京都の晴明神社の神紋にもなっています。陰陽道では、五芒星は木・火・土・金・水の五行を表すとされます。"],["海女のセーマン","三重県の志摩や鳥羽の海女は、五芒星を「セーマン」、格子の形を「ドーマン」と呼び、魔除けとして手ぬぐいなどに縫いつけてきました。"],["西洋の五芒星","古代ギリシャのピタゴラス派は、五芒星を健康のしるしとしました。中世以降は魔除けとして使われ、19世紀の魔術師エリファス・レヴィ以後、逆さの五芒星が悪魔を表すしるしとして知られるようになりました。"]],
-"rel": [["図形",{"$ref":"RZU"}],["五芒星のつながり",[["安倍晴明","晴明紋","seimei"],["5","五行・五芒星","n5"]]]],
+"rel": [["五芒星のつながり",[["安倍晴明","晴明紋","seimei"],["5","五行・五芒星","n5"]]]],
 "src": "晴明神社の資料、海女の民俗資料、西洋魔術史の資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, a glowing silver pentagram drawn in a single continuous stroke of light inside a circle, faint Japanese bellflower crest motif and ocean waves of a pearl diver's cloth, gold leaf accents, soft light, transparent background, no text. --ar 3:4",
 "energy": [["守護","浄化"],["恐れ"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "一つの結晶の中に、紫（アメジスト）と黄色（シトリン）の部分が分かれて現れる水晶です。成長するときの温度の違いで色が分かれたと考えられています。名前は二つの石の名前を組み合わせたものです。",
 "secs": [],
-"rel": [["パワーストーン",{"$ref":"RST"}],["ゆかりの存在",[["アメジスト","紫の部分","amethyst"],["シトリン","黄色の部分","citrine"]]]],
+"rel": [["ゆかりの存在",[["アメジスト","紫の部分","amethyst"],["シトリン","黄色の部分","citrine"]]]],
 "src": "鉱物学・宝石学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a faceted ametrine crystal showing distinct zones of violet purple and golden yellow, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["安らぎ","豊かさ"],[]],

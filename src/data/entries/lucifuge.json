@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "18〜19世紀の魔術書『大奥義書（グラン・グリモワール）』に登場する悪魔で、ルシファーに仕える地獄の宰相とされます。名前はラテン語で「光から逃げる者」という意味です。世界じゅうの財宝を管理しているとされ、魔術書では財宝を求める儀式の相手として書かれています。",
 "secs": [["契約の話","大奥義書では、ルキフゲ・ロフォカレとの契約の話が出てきますが、だまされないよう注意するようにと書かれた部分もあります。"],["グリモワール","グリモワールは、中世から近世のヨーロッパで書かれた魔術書のことで、悪魔や精霊の名前や呼び出し方が記されています。"]],
-"rel": [["グリモワールの悪魔",{"$ref":"RGRIM"}],["ゆかりの存在",[["ルシファー","地獄の皇帝","lucifer"],["ベルゼブブ","地獄の君主","beelzebub"],["アスタロト","地獄の大公","astaroth"]]]],
+"rel": [["ゆかりの存在",[["ルシファー","地獄の皇帝","lucifer"],["ベルゼブブ","地獄の君主","beelzebub"],["アスタロト","地獄の大公","astaroth"]]]],
 "src": "『大奥義書（グラン・グリモワール）』（18〜19世紀）、『真正奥義書（グリモリウム・ウェルム）』など。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Lucifuge Rofocale, a shadowy hooded minister of hell turning away from light, guarding chests of treasure, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [[],["欲"]],

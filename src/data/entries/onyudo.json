@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "見上げるほど大きな坊主の姿で現れる妖怪で、全国各地に話が伝わります。正体は狸や狐が化けたものとされることが多く、見越し入道のように見上げるほど大きくなるともいわれます。",
 "secs": [["伝承について","妖怪や妖精の話は、地域や時代によって内容が大きく異なります。"]],
-"rel": [["日本の妖怪",{"$ref":"RYO"}],["ゆかりの妖怪",[["見越し入道","似た妖怪","mikoshinyudo"],["だいだらぼっち","巨人","daidarabotchi"]]]],
+"rel": [["ゆかりの妖怪",[["見越し入道","似た妖怪","mikoshinyudo"],["だいだらぼっち","巨人","daidarabotchi"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, 大入道, a Japanese yokai, 巨大な坊主, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["恐れ"]],

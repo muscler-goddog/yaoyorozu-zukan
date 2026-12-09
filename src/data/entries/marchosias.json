@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "ソロモン72柱の35番目で、侯爵の位をもつとされる悪魔です。グリフォンの翼と蛇の尾をもつ狼の姿で、口から火を吐くといわれます。主人にとても忠実で、質問には正直に答えると書かれています。",
 "secs": [["天に戻る望み","もとは座天使（ソロネ）の位にあった天使で、1200年たったら天の第七の座に戻れると望んでいる、と伝えられています。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["ソロネ","もとの階級とされる","thrones"],["アモン","同じく狼の悪魔","amon"]]]],
+"rel": [["ゆかりの存在",[["ソロネ","もとの階級とされる","thrones"],["アモン","同じく狼の悪魔","amon"]]]],
 "src": "17世紀の魔術書『ゴエティア（レメゲトン）』、ヨーハン・ヴァイヤー『悪魔の偽王国』（1577年）。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, a winged she-wolf with a serpent tail breathing fire, loyal and noble, standing before a gate of heavenly light, mysterious rather than gory, no seals or sigils, no text. --ar 3:4",
 "energy": [["勇気","守護"],["悲しみ"]],

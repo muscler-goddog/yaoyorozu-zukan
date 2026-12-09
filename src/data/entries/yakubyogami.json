@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "はやり病をもたらすと考えられた神で、厄病神とも書きます。人々は疫病神を恐れながらも、供え物をして丁寧にもてなし、人形や舟に乗せて村の外へ送り出す「疫神送り」などの行事を行ってきました。",
 "secs": [["祇園祭とのつながり","京都の祇園祭は、平安時代に疫病をしずめるために行われた御霊会が始まりとされています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["牛頭天王","疫病をしずめる神","gozutenno"],["貧乏神","家に住みつく神","binbogami"],["アマビエ","疫病除けの妖怪","amabie"]]]],
+"rel": [["ゆかりの存在",[["牛頭天王","疫病をしずめる神","gozutenno"],["貧乏神","家に住みつく神","binbogami"],["アマビエ","疫病除けの妖怪","amabie"]]]],
 "src": "各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a gaunt pale deity in gray robes carried away on a straw boat with paper dolls along a village river, villagers praying, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化","守護"],["恐れ"]],

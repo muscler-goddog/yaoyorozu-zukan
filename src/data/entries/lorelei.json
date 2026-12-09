@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "ドイツのライン川にそびえる岩山の名前で、そこで金の髪をとかしながら歌う美しい娘の姿で語られます。舟人はその歌声に見とれて岩にぶつかり、舟が沈んでしまうと言われます。この物語はブレンターノの詩から広まり、ハイネの詩にジルヒャーが曲をつけた歌で世界的に知られました。",
 "secs": [],
-"rel": [["精霊",{"$ref":"RSEIREI"}],["ゆかりの存在",[["セイレーン","歌で誘う海の怪物","siren"],["イアーラ","歌で誘う川の女","iara"],["ウンディーネ","水の精霊","undine"]]]],
+"rel": [["ゆかりの存在",[["セイレーン","歌で誘う海の怪物","siren"],["イアーラ","歌で誘う川の女","iara"],["ウンディーネ","水の精霊","undine"]]]],
 "src": "ブレンターノ『ゴドヴィ』所収の詩（1801年）、ハイネ『ローレライ』（1824年）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Lorelei, a golden-haired maiden singing atop a high cliff above the Rhine at sunset, combing her hair, a small boat below, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁"],["執着"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "『山海経』西山経に登場する鳥で、符禺の山に多くいるとされます。カワセミのような姿で赤いくちばしをもち、火を防ぐことができると書かれています。",
 "secs": [],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["畢方","火にかかわる鳥","hippo"],["翡翠","カワセミの神使","kawasemi_shinshi"]]]],
+"rel": [["ゆかりの存在",[["畢方","火にかかわる鳥","hippo"],["翡翠","カワセミの神使","kawasemi_shinshi"]]]],
 "src": "『山海経』西山経。",
 "prompt": "traditional East Asian ink and mineral pigment painting style, a small kingfisher-like bird with a bright red beak perched on a branch, calm water and distant mountains, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["恐れ"]],

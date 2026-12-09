@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "旧約聖書で、イスラエルの人々に禁じられた異教の神として何度も名前が出てきます。子どもを火に通していけにえにする儀式と結びつけられ、神がもっとも忌み嫌う行いとして厳しく非難されました。のちのキリスト教文学では、悪魔・堕天使の一人として描かれます。",
 "secs": [["失楽園のモロク","ミルトンの『失楽園』では、天使との戦いで戦い続けることを主張する、荒々しい堕天使として登場します。"],["比喩としてのモロク","現代では、人々に大きな犠牲を強いる制度や考え方を「モロク」にたとえることがあります。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["ルシファー","堕天使の長","lucifer"],["ベルゼブブ","同じく異教の神から悪魔へ","beelzebub"]]]],
+"rel": [["ゆかりの存在",[["ルシファー","堕天使の長","lucifer"],["ベルゼブブ","同じく異教の神から悪魔へ","beelzebub"]]]],
 "src": "旧約聖書、ミルトン『失楽園』。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, Moloch as a towering bronze idol with a bull head and glowing furnace in its chest, dark temple in shadow, symbolic and solemn, no victims shown, mysterious rather than gory, no text. --ar 3:4",
 "energy": [["豊かさ"],["執着","恐れ"]],

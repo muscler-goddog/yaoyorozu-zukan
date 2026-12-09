@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "伊邪那岐命が筑紫の日向の橘の小門で禊をしたとき、海の中ほどで身をすすいで生まれた神です。三柱そろって「住吉三神（住吉大神）」と呼ばれ、航海の安全、和歌、祓いの神として信仰されています。",
 "secs": [],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["住吉三神","三柱そろっての名前","sumiyoshi"],["伊邪那岐命","生んだ神","izanagi"],["綿津見神","同じ禊で生まれた海の神","watatsumi"]]]],
+"rel": [["ゆかりの存在",[["住吉三神","三柱そろっての名前","sumiyoshi"],["伊邪那岐命","生んだ神","izanagi"],["綿津見神","同じ禊で生まれた海の神","watatsumi"]]]],
 "src": "『古事記』上巻、『日本書紀』神代紀、住吉大社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, 中筒男命, a dignified Japanese sea deity rising from the middle waters of the ocean, white robes, waves and light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","浄化"],[]],

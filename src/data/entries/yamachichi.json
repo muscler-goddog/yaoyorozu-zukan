@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "『絵本百物語』によると、年を経たこうもりが化けたもので、夜、眠っている人の息を吸い取り、胸をたたいて去っていくといいます。吸われた人は寿命が縮みますが、そのようすをだれかに見られていると、反対に寿命がのびるとされます。",
 "secs": [["見られると長生き","見守る人がいると災いが福に変わる、というふしぎな言い伝えがついています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["覚（さとり）","山の妖怪","satori"]]]],
+"rel": [["ゆかりの存在",[["覚（さとり）","山の妖怪","satori"]]]],
 "src": "竹原春泉『絵本百物語』、各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a monkey-like bat yokai leaning over a sleeping person to suck their breath in a dark room, while someone peeks from behind a screen, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["恐れ"]],

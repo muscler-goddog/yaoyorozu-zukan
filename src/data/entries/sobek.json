@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ワニの頭をもつ神で、ナイル川の水と豊かさ、そして力をつかさどります。人々はおそろしいワニの力をうやまい、神殿ではワニを大切に飼い、亡くなるとミイラにしてほうむりました。",
 "secs": [["ワニの町","ファイユームのワニの神殿があった町は、ギリシャ人に「クロコディロポリス（ワニの町）」と呼ばれました。"],["ワニのミイラ","コム・オンボ神殿のそばの博物館には、たくさんのワニのミイラが展示されています。"]],
-"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["水のなかま",[["金毘羅","インドのワニの神から","konpira"]]]],
+"rel": [["水のなかま",[["金毘羅","インドのワニの神から","konpira"]]]],
 "src": "古代エジプトの神話と信仰。",
 "prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, Sobek, a powerful crocodile-headed god with a sun disk crown rising from the Nile among papyrus, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "『エノク書』69章で、霊や悪霊の打ち方など、人を害するさまざまな方法を人間に教えたとされる堕天使です。",
 "secs": [["69章の堕天使たち","69章には、イェクン、アスベエル、ガドリエル、ペネムエ、カスデヤなど、堕天使それぞれの罪が書かれています。"]],
-"rel": [["堕天使",{"$ref":"RDEM"}],["ゆかりの存在",[["ペネムエ","69章の堕天使","penemue"],["シェムハザ","見張りの天使の長","shemhazai"],["アザゼル","堕天使","azazel"]]]],
+"rel": [["ゆかりの存在",[["ペネムエ","69章の堕天使","penemue"],["シェムハザ","見張りの天使の長","shemhazai"],["アザゼル","堕天使","azazel"]]]],
 "src": "『エノク書（第一エノク書）』69章。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Kasdeya, a shadowy fallen angel holding a lantern among restless spirits, eerie green light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["恐れ"]],

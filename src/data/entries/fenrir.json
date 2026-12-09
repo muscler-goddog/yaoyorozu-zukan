@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ロキの息子の巨大な狼で、日に日に大きく強くなったため、神々はおそれて縛りつけることにしました。二度は鎖を引きちぎりましたが、ドワーフが猫の足音や魚の息など「ありえないもの」から作った細いひもグレイプニルで、ついに縛られました。",
 "secs": [["ラグナロク","世界の終わりの戦いラグナロクでは、縛めが解けてオーディンを飲みこみ、オーディンの息子ヴィーザルに倒されると予言されています。"]],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["テュール","腕をかみちぎった","tyr"],["ロキ","父","loki"],["オーディン","ラグナロクの敵","odin"]]]],
+"rel": [["ゆかりの存在",[["テュール","腕をかみちぎった","tyr"],["ロキ","父","loki"],["オーディン","ラグナロクの敵","odin"]]]],
 "src": "『詩のエッダ』、スノッリ『散文のエッダ』（13世紀）。",
 "prompt": "Epic Nordic illustration inspired by Viking-age carvings and Romantic painting, Fenrir, a colossal grey wolf with glowing eyes bound by a thin shimmering magical ribbon on a rocky island, stormy northern sky, original design not based on any film or comic character, no text. --ar 3:4",
 "energy": [[],["怒り"]],

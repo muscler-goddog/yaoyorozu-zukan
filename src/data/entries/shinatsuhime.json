@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "風の神・志那都比古神と対になる女神とされます。『日本書紀』では、イザナギが国を覆う朝霧を吹き払った息から生まれた風の神の名として「級長戸辺命、またの名は級長津彦命」と記され、もとは一柱の神の二つの名とも読めます。のちの神社の伝えでは男神・志那都比古神と女神・志那都比売神の二柱とされ、龍田大社では天御柱命・国御柱命としてまつられて、作物を風の害から守る龍田の風神祭が行われてきました。",
 "secs": [],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["志那都比古神","対になる風の神","shinatsuhiko"],["伊邪那岐命","息から生まれた","izanagi"]]]],
+"rel": [["ゆかりの存在",[["志那都比古神","対になる風の神","shinatsuhiko"],["伊邪那岐命","息から生まれた","izanagi"]]]],
 "src": "『日本書紀』神代紀、『延喜式』祝詞（龍田風神祭）、龍田大社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Shinatobe, a graceful wind goddess with flowing scarves and long hair swept by the wind over autumn fields and maple trees of Tatsuta, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化","変化・再生"],[]],

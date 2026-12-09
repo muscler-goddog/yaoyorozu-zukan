@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "大山津見神の娘で、妹のコノハナサクヤヒメとともにニニギに嫁ぎましたが、容姿をきらわれて一人だけ送り返されてしまいました。父は「イワナガヒメをめとれば、天の神の子の命は岩のように永遠に続くはずだった」と嘆き、そのため天皇の寿命は花のようにはかなくなった、と古事記は語ります。",
 "secs": [["縁結びの神","京都の貴船神社の結社（ゆいのやしろ）には、イワナガヒメがまつられています。自分のように悲しい思いをする人がないように、と縁結びの神になったと伝えられます。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["家族",[["木花之佐久夜毘売","妹","konohana"],["大山津見神","父","oyamatsumi"],["邇邇芸命","嫁いだ相手","ninigi"]]]],
+"rel": [["家族",[["木花之佐久夜毘売","妹","konohana"],["大山津見神","父","oyamatsumi"],["邇邇芸命","嫁いだ相手","ninigi"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Iwanaga-hime, a dignified serene goddess with grey-silver robes seated before an ancient moss-covered boulder, enduring and calm, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [[],["悲しみ"]],

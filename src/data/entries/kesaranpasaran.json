@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "東北地方などに伝わる、白い綿毛のような不思議なもので、持っていると幸せになるといわれます。桐の箱に入れておしろいを与えると増えるとされ、人に見せると幸せが逃げるともいわれます。正体は植物の綿毛や動物の毛などと考えられています。",
 "secs": [["伝承について","妖怪や妖精の話は、地域や時代によって内容が大きく異なります。"]],
-"rel": [["日本の妖怪",{"$ref":"RYO"}],["ゆかりの妖怪",[["座敷童子","幸運の妖怪","zashiki"]]]],
+"rel": [["ゆかりの妖怪",[["座敷童子","幸運の妖怪","zashiki"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, ケサランパサラン, a Japanese yokai, 白い綿毛, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["幸運","遊び心"],[]],

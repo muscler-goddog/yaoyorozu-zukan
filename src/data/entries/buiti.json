@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "『アヴェスター』のウィーデーウダート19章で、アンラ・マンユがゾロアスターを殺すために送った悪魔として登場します。ゾロアスターが祈りの言葉（アフナ・ワルヤ）をとなえると、悪魔は逃げ去ったと語られます。名前を「偶像」と結びつける説もあります。",
 "secs": [],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["アーリマン","送り出した悪の主","ahriman"],["アフラ・マズダー","ゾロアスターが祈った神","ahuramazda"]]]],
+"rel": [["ゆかりの存在",[["アーリマン","送り出した悪の主","ahriman"],["アフラ・マズダー","ゾロアスターが祈った神","ahuramazda"]]]],
 "src": "ゾロアスター教の聖典『アヴェスター』（ウィーデーウダート19章）。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Persian miniature style, Buiti, a sinister demon approaching a praying prophet in white robes who stands firm in sacred fire light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["迷い"]],

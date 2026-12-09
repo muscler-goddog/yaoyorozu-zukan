@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "海王星より遠くを回る準惑星で、約4時間という非常に速い自転のため、細長い卵のような形をしています。2017年には環があることもわかりました。名前はハワイの出産と豊かさの女神ハウメアにちなみ、二つの衛星はその娘たちの名前です。",
 "secs": [],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["ヒイアカ","名前のもとの女神の娘","hiiaka"],["ヒイアカ","ハウメアの衛星","hiiaka_moon"],["ナマカ","ハウメアの衛星","namaka_moon"],["冥王星","同じ準惑星","pluto"]]]],
+"rel": [["ゆかりの存在",[["ヒイアカ","名前のもとの女神の娘","hiiaka"],["ヒイアカ","ハウメアの衛星","hiiaka_moon"],["ナマカ","ハウメアの衛星","namaka_moon"],["冥王星","同じ準惑星","pluto"]]]],
 "src": "国際天文学連合（IAU）の命名、NASAの資料、ハワイ・ラパヌイ・ギリシャの神話。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the elongated egg-shaped dwarf planet Haumea spinning rapidly with a thin ring and two small moons, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": ["変化・再生","迷い"],

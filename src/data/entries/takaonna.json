@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "鳥山石燕が『画図百鬼夜行』に描いた妖怪で、背を高く伸ばして建物の二階をのぞき込む女の姿です。のちの伝承では、背が高いために嫁にいけなかった女の妖怪ともいわれます。",
 "secs": [["のぞく妖怪","高い所からのぞく姿は、見られているかもしれないという人の不安を形にしたものとも考えられます。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["屏風闚","のぞく妖怪","byobunozoki"],["ろくろ首","伸びる妖怪","rokurokubi"]]]],
+"rel": [["ゆかりの存在",[["屏風闚","のぞく妖怪","byobunozoki"],["ろくろ首","伸びる妖怪","rokurokubi"]]]],
 "src": "鳥山石燕『画図百鬼夜行』。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a tall woman yokai stretching her body up to peer into the second-floor window of an Edo house at night, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["嫉妬","孤独"]],

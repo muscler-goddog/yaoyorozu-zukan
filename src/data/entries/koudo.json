@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "中国で大地をつかさどる神で、天の神「皇天」と並んで「皇天后土」と呼ばれ、天と地をあわせた神々としてまつられてきました。道教では「后土皇地祇」として、天帝を助ける四御の一つに数えられます。",
 "secs": [["お墓の守り","中国や台湾では、お墓のそばに「后土」と刻んだ小さな石碑を立て、土地の神に供え物をする習わしがあります。"]],
-"rel": [["中国の神々",{"$ref":"RCHN"}],["ゆかりの存在",[["ガイア","ギリシャの大地の女神","gaia"]]]],
+"rel": [["ゆかりの存在",[["ガイア","ギリシャの大地の女神","gaia"]]]],
 "src": "中国の古典（『山海経』『淮南子』『史記』など）、各地の廟の由緒。",
 "prompt": "Traditional Chinese gongbi painting style with fine lines and mineral colors, Houtu, a serene Chinese earth deity in earthen-colored robes holding a jade tablet, standing over fertile fields and mountains, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","豊かさ"],[]],
