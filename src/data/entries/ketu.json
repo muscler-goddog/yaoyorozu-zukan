@@ -16,7 +16,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "ヴィシュヌに首を切られたアスラの、残った胴体が星になったものとされます。インド占星術ではラーフとともに月の通り道と太陽の通り道の交わる点を表し、執着を手放すことや霊的な悟りに関わる星と考えられています。",
 "secs": [],
-"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["ゆかりの存在",[["ラーフ","切られた首","rahu"],["九曜","九つの星の神","kuyo"]]]],
+"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["ゆかりの存在",[["ラーフ","切られた首","rahu"],["九曜","九つの星の神","kuyo"],["彗星天","仏","suiseiten"]]]],
 "src": "プラーナ文献（『バーガヴァタ・プラーナ』『ヴィシュヌ・プラーナ』ほか）、インド占星術書。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Ketu, a mysterious headless celestial figure with a serpent tail and a comet trailing light across the night sky, Indian astrology, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感","浄化"],["迷い"]],

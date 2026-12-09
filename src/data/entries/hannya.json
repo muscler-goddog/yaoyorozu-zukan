@@ -16,7 +16,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "「般若」とは、物事の本当のすがたを見抜く最高の智慧のことです。般若菩薩は、『般若心経』などに説かれるその智慧を菩薩の姿で表したもので、手に経典を持っています。胎蔵界曼荼羅では、不動明王や降三世明王など力強い明王たちがならぶ持明院の中央に、おだやかな姿で座ります。",
 "secs": [["般若の面との違い","能の「般若」の面は鬼女の顔ですが、名前の由来には諸説あり、般若菩薩とは直接の関係はありません。"]],
-"rel": [["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["持明院のなかま",[["不動明王","持明院","fudo"],["降三世明王","持明院","gozanze"],["大威徳明王","持明院","daiitoku"]]],["ゆかりの仏",[["文殊菩薩","智慧の菩薩","monju"]]],["関係するお経",[["般若心経","「空」の教えを262字にまと","hannyashingyo"],["金剛般若経","ダイヤモンドのように、こだわ","kongokyo"]]]],
+"rel": [["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["持明院のなかま",[["不動明王","持明院","fudo"],["降三世明王","持明院","gozanze"],["大威徳明王","持明院","daiitoku"]]],["ゆかりの仏",[["文殊菩薩","智慧の菩薩","monju"]]],["関係するお経",[["般若心経","「空」の教えを262字にまと","hannyashingyo"],["金剛般若経","ダイヤモンドのように、こだわ","kongokyo"],["般若波羅蜜菩薩","仏","hannyaharamitsu"]]]],
 "src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, Hannya Bosatsu, a calm six-armed bodhisattva holding a palm-leaf sutra book, flanked by fierce wisdom kings in flames, gold and indigo, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

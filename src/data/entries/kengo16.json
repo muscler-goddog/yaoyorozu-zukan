@@ -16,7 +16,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "仏教では、今わたしたちが生きている時代を「賢劫」と呼び、その間に千人の仏が現れるとされます。賢劫十六尊は、その千仏を代表する十六人の菩薩で、金剛界曼荼羅の成身会の外側に四人ずつならびます。次に仏になるとされる弥勒菩薩もその一人です。",
 "secs": [["千仏","賢劫の千仏のうち、お釈迦さまは四番目、弥勒菩薩は五番目の仏になるとされています。"]],
-"rel": [["金剛界曼荼羅のほとけ",{"$ref":"RKONGO"}],["ゆかりの仏",[["弥勒菩薩","メンバー","miroku"],["虚空蔵菩薩","メンバー","kokuzo"],["普賢菩薩","メンバー","fugen"],["除蓋障菩薩","メンバー","jogaisho"]]],["単独で紹介している菩薩",[["無尽意菩薩","観音経に登場","mujini"],["跋陀婆羅菩薩","賢護","batsudabara"],["金剛蔵菩薩","華厳経に登場","kongozo"]]]],
+"rel": [["金剛界曼荼羅のほとけ",{"$ref":"RKONGO"}],["ゆかりの仏",[["弥勒菩薩","メンバー","miroku"],["虚空蔵菩薩","メンバー","kokuzo"],["普賢菩薩","メンバー","fugen"],["除蓋障菩薩","メンバー","jogaisho"]]],["単独で紹介している菩薩",[["無尽意菩薩","観音経に登場","mujini"],["跋陀婆羅菩薩","賢護","batsudabara"],["金剛蔵菩薩","華厳経に登場","kongozo"],["不空見菩薩","仏","fukuken"],["除一切憂冥菩薩","仏","joissaiyumyo"],["光網菩薩","仏","komo"],["香象菩薩","仏","kozo"],["大精進菩薩","仏","daishojin"],["智幢菩薩","仏","chido"],["無量光菩薩","仏","muryoko_bosatsu"],["弁積菩薩","仏","benshaku"]]]],
 "src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, sixteen bodhisattvas seated in rows along the four sides of a mandala square, each with a distinct attribute, calm and orderly, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "十六の菩薩"

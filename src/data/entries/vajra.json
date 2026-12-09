@@ -16,7 +16,7 @@
 "gnote": {"$ref":"HGNOTE"},
 "lead": "金剛杵は、密教で使われる法具で、サンスクリット語では「ヴァジュラ」と呼ばれます。もとはインド神話の雷神インドラが持つ武器で、どんなものも打ち砕く雷やダイヤモンドを意味しました。仏教では、煩悩を打ち砕く、決してこわれない悟りの心の象徴とされます。",
 "secs": [["独鈷・三鈷・五鈷","両端の先が1本のものを独鈷杵、3本に分かれたものを三鈷杵、5本のものを五鈷杵といいます。金剛薩埵は右手に五鈷杵を持つ姿で表されます。"],["空海の飛行三鈷杵","空海が唐から帰国する前、密教を広める地を求めて三鈷杵を投げたところ、のちに高野山の松の木にかかっているのが見つかったという伝説があります。この松は「三鈷の松」と呼ばれています。"],["チベットのドルジェ","チベット仏教ではドルジェと呼ばれ、鈴（ティルブ）と一組で、慈悲の方法と智慧を表します。"]],
-"rel": [["神具・法具",{"$ref":"RHOGU"}],["金剛杵のつながり",[["金剛薩埵","五鈷杵を持つ菩薩","kongosatta"],["空海","飛行三鈷杵の伝説","kukai"],["インドラ","雷の武器の持ち主","indra"]]]],
+"rel": [["神具・法具",{"$ref":"RHOGU"}],["金剛杵のつながり",[["金剛薩埵","五鈷杵を持つ菩薩","kongosatta"],["空海","飛行三鈷杵の伝説","kukai"],["インドラ","雷の武器の持ち主","indra"],["虚空無垢持金剛菩薩","仏","kokumuku"]]]],
 "src": "密教の法具に関する資料、空海の伝記。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, a gilt bronze five-pronged vajra (gokosho) resting on a lotus cushion on an esoteric Buddhist altar, crackling soft golden lightning and incense smoke around it, gold leaf accents, soft light, transparent background, no text. --ar 3:4",
 "energy": [["勇気","浄化"],["迷い"]],

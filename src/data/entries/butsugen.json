@@ -16,7 +16,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "仏の眼、つまり物事をありのままに見通す智慧を、女性のほとけとして表したものです。すべての仏はこの智慧から生まれるため、「仏母（仏の母）」と呼ばれます。胎蔵界曼荼羅では遍知院に描かれます。",
 "secs": [["明恵上人","鎌倉時代の高僧・明恵上人は仏眼仏母を母のように慕い、その画像に「母御前」と書き添えたと伝えられます。この画像は国宝として京都の高山寺に伝わります。"]],
-"rel": [["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["ゆかりの仏",[["一切如来智印","遍知院の中心","issaichiin"],["大日如来","仏眼の本体とも","dainichi"]]]],
+"rel": [["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["ゆかりの仏",[["一切如来智印","遍知院の中心","issaichiin"],["大日如来","仏眼の本体とも","dainichi"],["大勇猛菩薩","仏","daiyumyo"]]]],
 "src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, Butsugen Butsumo, a serene white-robed female Buddha seated on a lotus with gentle half-closed eyes, a moon halo, pure and luminous, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "仏の眼、白い衣"
