@@ -1496,3 +1496,15 @@ nav .navr{display:flex;align-items:center;gap:14px}
  [data-theme="light"] .card.vc.em .emb-yomi{color:var(--mut)!important}
  [data-theme="light"] .card.vc.em:hover{border-color:rgba(0,0,0,.2)!important;border-top-color:var(--c)!important}
 }
+
+/* ===== 2026-12-09 PC：ライトテーマではトップの検索窓・詳細検索ボタンも明るく ===== */
+@media(min-width:768px){
+ [data-theme="light"] .spq{background:#fffdf8;border-color:rgba(122,94,44,.35);box-shadow:0 8px 24px rgba(60,50,30,.12)}
+ [data-theme="light"] .spq:focus-within{border-color:#b8903a;box-shadow:0 0 0 3px rgba(184,144,58,.18),0 8px 24px rgba(60,50,30,.12)}
+ [data-theme="light"] .spq svg{stroke:#8a6a2a}
+ [data-theme="light"] .spq input{color:#2b241a}
+ [data-theme="light"] .spq input::placeholder{color:#8a7f6c}
+ [data-theme="light"] .spcond{background:#fffdf8;border-color:rgba(122,94,44,.35);color:#6e521c;box-shadow:0 8px 24px rgba(60,50,30,.12)}
+ [data-theme="light"] .spcond:hover{border-color:#b8903a}
+ [data-theme="light"] .spgo{box-shadow:0 8px 24px rgba(60,50,30,.12)}
+}
