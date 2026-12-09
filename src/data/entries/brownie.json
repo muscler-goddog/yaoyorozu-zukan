@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "スコットランドなどに伝わる家の妖精で、夜のうちに掃除や農作業を手伝ってくれるといわれます。お礼にはミルクやお菓子を置いておくのがよいとされますが、服を贈ったり、仕事にけちをつけたりすると、怒って出ていってしまうといわれます。",
 "secs": [["伝承について","妖怪や妖精の話は、地域や時代によって内容が大きく異なります。"]],
-"rel": [["妖精たち",{"$ref":"RFAI"}],["ゆかりの妖怪",[["座敷童子","家の妖怪","zashiki"],["レプラコーン","小さな妖精","leprechaun"]]]],
+"rel": [["妖精たち",{"$ref":"RFAI"}],["ゆかりの妖怪",[["座敷童子","家の妖怪","zashiki"],["レプラコーン","小さな妖精","leprechaun"]]],["ゆかりの存在",[["アルーシェ","マヤの伝承","alux"],["コボルト","精霊","kobold"],["ドモヴォーイ","精霊","domovoi"],["キキーモラ","精霊","kikimora"],["ニッセ","精霊","nisse"]]]],
 "src": "ヨーロッパの民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, ブラウニー, a European folklore fairy creature, ミルクとお菓子, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","豊かさ"],["怠け"]],

@@ -16,7 +16,7 @@
 "gnote": {"$ref":"ANG"},
 "lead": "ユダヤ教・キリスト教・イスラム教に登場する大天使で、天使の軍勢を率いる長です。『ヨハネの黙示録』では、竜（サタン）と戦って天から追い落とす姿が描かれます。",
 "secs": [["名前の意味","ヘブライ語で「ミ（誰が）・カ（〜のように）・エル（神）」。<strong>「誰が神のようであろうか（いや、神に並ぶ者はいない）」</strong>という問いかけで、天の戦いで善い天使たちが上げた叫び声だとも言われます。"],["天の戦い","新約聖書『ヨハネの黙示録』12章では、天で戦いが起こり、ミカエルと天使たちが大きな竜（サタン）と戦って、地上へ投げ落とします。旧約聖書『ダニエル書』では「大いなる君」と呼ばれ、イスラエルの民を守る存在として描かれます。"],["姿の特徴","鎧を身につけ、剣や槍を持ち、足元に竜や悪魔を踏みつける姿で描かれます。最後の審判で魂の善し悪しをはかる<strong>天秤</strong>を持つこともあります。"],["三つの宗教のミカエル",{"$myth":[["ユダヤ教","イスラエルの民を守る大天使。"],["キリスト教","天使の軍勢の長。カトリックでは9月29日にガブリエル・ラファエルとともに祝われます。"],["イスラム教","「ミーカーイール」と呼ばれ、ジブリール（ガブリエル）と並ぶ天使です。"]]}],["祈りと聖地","カトリックには、悪から守ってくれるよう願う「聖ミカエルへの祈り」があります。聖地としては、8世紀はじめにミカエルが司教の前に現れたと伝わるフランスのモン・サン＝ミシェル（「聖ミカエルの山」）や、イタリアのモンテ・サンタンジェロの洞窟が知られています。"]],
-"rel": [["大天使",{"$ref":"RANG"}],["戦った相手",[["サタン","竜として描かれる","satan"],["ルシファー","天から落とされた堕天使","lucifer"],["カシエル","天使","cassiel"],["エンジェライト","パワーストーン","angelite"]]]],
+"rel": [["大天使",{"$ref":"RANG"}],["戦った相手",[["サタン","竜として描かれる","satan"],["ルシファー","天から落とされた堕天使","lucifer"],["カシエル","天使","cassiel"],["エンジェライト","パワーストーン","angelite"]]],["ゆかりの存在",[["アブディエル","天使","abdiel"]]]],
 "src": "聖書（ダニエル書、ユダの手紙、ヨハネの黙示録12章）、カトリック教会の聖人暦。",
 "prompt": "Renaissance oil painting, luminous sky, dramatic light, noble and heroic.\nArchangel Michael, youthful warrior angel with large white feathered wings, wearing gleaming armor and a flowing blue cloak, raising a sword in one hand and holding golden scales of justice in the other, standing triumphantly on a defeated dragon.\nBackground: radiant clouds parting with beams of heavenly light.\nDeep blue, white and gold palette, no text, no modern elements, no anime style.\n--ar 3:4"
 }

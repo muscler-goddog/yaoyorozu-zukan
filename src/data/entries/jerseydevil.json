@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "18世紀、リーズという母親が13人目の子を産むとき「悪魔にでもなればいい」と言ったところ、生まれた子が怪物に変わって煙突から飛び去ったという話が伝わります。1909年には目撃談が新聞で騒がれ、町の学校が休みになるほどでした。今ではプロアイスホッケーチームの名前にもなっています。",
 "secs": [],
-"rel": [["ゆかりの存在",[["ドラゴン","翼をもつ怪物","dragon"]]]],
+"rel": [["ゆかりの存在",[["ドラゴン","翼をもつ怪物","dragon"],["チュパカブラ","都市伝説","chupacabra"],["モスマン","都市伝説","mothman"]]]],
 "src": "ニュージャージー州の民間伝承、1909年の新聞報道。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, a mysterious winged creature with a horse-like head, bat wings, hooves and a forked tail flying over a dark pine forest at night, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],["恐れ"]],

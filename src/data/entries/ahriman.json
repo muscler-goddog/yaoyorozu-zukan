@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "古代ペルシャのゾロアスター教で、光と善の神アフラ・マズダに対立する、悪と闇の霊です。うそや病気、破壊をもたらすとされます。ゾロアスター教では、世界は善と悪の戦いの場であり、人は善い思い・善い言葉・善い行いを選ぶことで善の側に立つと教えます。",
 "secs": [["悪魔のルーツ","善と悪がはっきり分かれて戦うという考え方は、のちのユダヤ教やキリスト教の悪魔のイメージにも影響を与えたと考えられています。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["悪の象徴",[["サタン","キリスト教の悪魔","satan"],["マーラ","仏教の魔王","mara"]]]],
+"rel": [["悪魔たち",{"$ref":"RDEM"}],["悪の象徴",[["サタン","キリスト教の悪魔","satan"],["マーラ","仏教の魔王","mara"]]],["ゆかりの存在",[["ダエーワ","悪魔","daeva"],["ドゥルジ","悪魔","druj"],["アカ・マナフ","悪魔","akamanah"],["タルウィ","悪魔","taurvi"],["ザリチュ","悪魔","zairi"],["ブーティ","悪魔","buiti"],["ナス","悪魔","nasu"]]]],
 "src": "ゾロアスター教の聖典『アヴェスター』ほか。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, Ahriman, a vast shadowy spirit of darkness opposing a radiant figure of light in an ancient Persian cosmic battle, fire altar between them, mysterious rather than gory, no seals or sigils, no text. --ar 3:4",
 "energy": [[],["怒り","うそ","迷い"]],

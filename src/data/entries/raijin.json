@@ -16,7 +16,7 @@
 "gnote": "雷は稲を実らせる「稲妻」ともいわれ、豊作をもたらすとも考えられてきました。",
 "lead": "雷をつかさどる神さまで、輪のようにつないだ太鼓を背負い、ばちで打ち鳴らして雷を起こします。風神とペアで、千手観音の従者として仏法を守ります。",
 "secs": [["風神雷神図屏風","俵屋宗達の「風神雷神図屏風」では、右に風神、左に雷神が描かれています。宗達は、平安時代の天神さま（菅原道真）の絵巻に描かれた雷神の姿を参考にしたといわれます。"],["稲妻","雷が多い年は豊作になるといわれ、雷の光は「稲の妻（つま）」＝稲を実らせるものと考えられて「稲妻」と呼ばれました。"]],
-"rel": [["ペア",[["風神","風の神","fujin"]]],["仕える仏",[["千手観音","三十三間堂の本尊","senju"]]]],
+"rel": [["ペア",[["風神","風の神","fujin"]]],["仕える仏",[["千手観音","三十三間堂の本尊","senju"]]],["ゆかりの存在",[["旱魃","中国","kanbatsu"]]]],
 "src": "三十三間堂の情報、文化遺産オンライン。",
 "prompt": "Classical Japanese Buddhist painting, mineral pigments and gold, Raijin, Japanese thunder god with pale skin and fierce joyful face, flying on dark storm clouds, beating a ring of small drums with drumsticks, lightning bolts crackling, inspired by Rinpa folding screens on gold leaf, white, gold and storm-gray palette, no text, no modern elements, no anime style. --ar 3:4"
 }

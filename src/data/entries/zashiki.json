@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "岩手県を中心とした東北地方に伝わる、家にすむ子どもの姿の妖怪です。座敷童子がいる家は栄え、いなくなると家が衰えるといわれ、福の神のように大切にされてきました。",
 "secs": [["遠野物語","民俗学者の柳田国男がまとめた『遠野物語』（1910年）には、座敷童子がいなくなった家が没落した話などが記録されています。"],["座敷童子に会える宿","岩手県には「座敷童子が出る」といわれる旅館があり、会えると幸運が訪れるとして、多くの人が泊まりに訪れています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}]],
+"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["トヨル","マレーシアの伝承","toyol"],["ドモヴォーイ","精霊","domovoi"],["ニッセ","精霊","nisse"]]]],
 "src": "柳田国男『遠野物語』、東北地方の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a small child with a bob haircut in a red kimono peeking from behind a sliding paper door in an old farmhouse, a temari ball rolling on tatami, warm lantern light, aged washi paper texture, no text, no anime style. --ar 3:4",
 "energy": [["遊び心"],[]]

@@ -10,7 +10,7 @@ const TABS=[
  ["天使",e=>kd(e)==="天使",[["聖書の三大天使",e=>["michael","gabriel","raphael"].includes(e.id)],["エノク書",e=>has(e,"エノク書")],["天使の九階級",e=>has(e,"天使の九階級")],["そのほか",e=>!["michael","gabriel","raphael"].includes(e.id)&&!has(e,"エノク書")&&!has(e,"天使の九階級")]]],
  ["悪魔",e=>kd(e)==="悪魔",[["ソロモン72柱",e=>has(e,"ソロモン72柱")],["キリスト教悪魔",e=>e.tags.includes("キリスト教")],["グリモワール系",e=>e.tags.includes("グリモワール")],["堕天使",e=>e.tags.includes("堕天使")],["世界の悪魔",e=>e.tags.includes("世界の悪魔")]]],
  ["宇宙的存在",e=>kd(e)==="宇宙的存在",[["星の存在",e=>has(e,"宇宙的存在（スピリチュアル）")],["UFO・伝説",e=>!has(e,"宇宙的存在（スピリチュアル）")]]],
- ["妖怪",e=>e.kind==="妖怪",[["日本妖怪",e=>!["西洋の妖精","中国妖怪","都市伝説","精霊"].some(t=>e.tags.includes(t))],["中国妖怪",e=>e.tags.includes("中国妖怪")],["欧州妖精",e=>e.tags.includes("西洋の妖精")&&!e.tags.includes("精霊")],["都市伝説",e=>e.tags.includes("都市伝説")],["精霊",e=>e.tags.includes("精霊")]]],
+ ["妖怪",e=>e.kind==="妖怪",[["日本妖怪",e=>!["西洋の妖精","中国妖怪","世界の妖怪","都市伝説","精霊"].some(t=>e.tags.includes(t))],["中国妖怪",e=>e.tags.includes("中国妖怪")],["世界の妖怪",e=>e.tags.includes("世界の妖怪")],["欧州妖精",e=>e.tags.includes("西洋の妖精")&&!e.tags.includes("精霊")],["都市伝説",e=>e.tags.includes("都市伝説")],["精霊",e=>e.tags.includes("精霊")]]],
  ["神獣・霊獣",e=>e.kind==="神獣・霊獣",[["四神",e=>e.tags.includes("四神")],["東洋",e=>e.tags.includes("東洋")&&!e.tags.includes("四神")],["西洋",e=>e.tags.includes("西洋")]]],
  ["神使",e=>e.kind==="神使",[["獣",e=>e.tags.includes("獣")],["鳥",e=>e.tags.includes("鳥")],["水辺・その他",e=>e.tags.includes("水辺・その他")]]],
  ["花",e=>e.kind==="花",[["日本の花",e=>e.tags.includes("日本の花")],["仏教の花",e=>e.tags.includes("仏教の花")],["世界の花",e=>e.tags.includes("世界の花")]]],

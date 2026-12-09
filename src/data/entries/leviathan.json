@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "旧約聖書に登場する巨大な海の怪物で、ヨブ記では口から火を吐き、どんな武器も通じない存在として描かれます。イザヤ書では、終わりの日に神が「曲がりくねる蛇レヴィアタン」を罰すると語られます。",
 "secs": [["ヨブ記のレヴィアタン","神はヨブに「おまえはレヴィアタンを釣り針で釣り上げられるか」と問いかけ、人間の力ではとても及ばない存在を示すことで、神の創造の偉大さを語ります。"],["ホッブズの『リヴァイアサン』","17世紀の哲学者ホッブズは、人々が力を集めてつくる国家を、この巨大な怪物になぞらえて『リヴァイアサン』という本を書きました。"],["七つの大罪と悪魔",{"$ref":"SINS"}]],
-"rel": [["七つの大罪の悪魔",{"$ref":"R7S"}]],
+"rel": [["七つの大罪の悪魔",{"$ref":"R7S"}],["ゆかりの存在",[["ラハブ","海の怪物","rahab"]]]],
 "src": "ヨブ記、イザヤ書、ホッブズ『リヴァイアサン』。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, Leviathan as a colossal sea serpent rising from a storm-tossed ocean, glittering armored scales, fire glowing in its jaws, tiny ships below, deep navy, teal and storm gray palette, not gory, no text, no modern elements, no anime style. --ar 3:4",
 "energy": [["守護"],["嫉妬"]]

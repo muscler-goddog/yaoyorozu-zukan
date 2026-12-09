@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "ギリシャ神話に登場する海の魔物で、島の岩場で美しい歌を歌い、それを聞いた船乗りを引き寄せて船を難破させたといわれます。古代は鳥の体に女性の頭をもつ姿で描かれましたが、中世以降は人魚の姿で表されることが多くなりました。",
 "secs": [["オデュッセウスの知恵","英雄オデュッセウスは、仲間の耳を蜜蝋でふさぎ、自分は帆柱に体を縛りつけさせて、セイレーンの歌を聞きながら無事に通り過ぎたといわれます。"],["サイレン","危険を知らせる「サイレン」は、セイレーンの名前に由来しています。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["海のなかま",[["人魚","日本の人魚","ningyo"],["磯女","日本の海辺の妖怪","isoonna"]]]],
+"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["海のなかま",[["人魚","日本の人魚","ningyo"],["磯女","日本の海辺の妖怪","isoonna"]]],["ゆかりの存在",[["イアーラ","ブラジルの伝承","iara"],["ローレライ","精霊","lorelei"]]]],
 "src": "ギリシャ神話、中世の動物寓意譚、ヨーロッパの伝承。",
 "prompt": "Medieval bestiary illumination style with gold leaf, sirens with enchanting voices singing on misty sea rocks as a ship with a sailor tied to the mast passes by, twilight, original design not based on any film or game, no text. --ar 3:4"
 }

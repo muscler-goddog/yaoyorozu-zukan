@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "イングランド北部に伝わる家の妖精で、物を落としたり、ミルクをこぼしたり、夜中に騒いだりします。名前をつけると手がつけられなくなるともいわれ、ブラウニーが怒ってボガートになるという話もあります。",
 "secs": [["伝承について","妖怪や妖精の話は、地域や時代によって内容が大きく異なります。"]],
-"rel": [["妖精たち",{"$ref":"RFAI"}],["ゆかりの妖怪",[["ブラウニー","家の妖精","brownie"],["ゴブリン","いたずら妖精","goblin"]]]],
+"rel": [["妖精たち",{"$ref":"RFAI"}],["ゆかりの妖怪",[["ブラウニー","家の妖精","brownie"],["ゴブリン","いたずら妖精","goblin"]]],["ゆかりの存在",[["レッドキャップ","妖怪","redcap"]]]],
 "src": "ヨーロッパの民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, ボガート, a European folklore fairy creature, 散らかった台所, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],["怒り"]],

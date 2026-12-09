@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "14世紀のはじめ、フランス王がテンプル騎士団を弾圧したとき、騎士団が「バフォメット」という偶像を崇拝していたという罪状が持ち出されました。真相は不明で、多くは拷問による自白だったと考えられています。19世紀に神秘思想家エリファス・レヴィが描いた山羊頭の有翼像によって、現在のイメージが定着しました。",
 "secs": [["レヴィの絵の意味","レヴィの絵では、片腕は天を、もう片腕は地を指し、腕には「溶かせ」「固めよ」を意味するラテン語が書かれています。正反対のものが一つにまとまる「調和」を表す象徴として描かれたものでした。"],["濡れ衣の歴史","テンプル騎士団の事件は、権力者が財産を奪うために「悪魔崇拝」というレッテルを使った例として語られることもあります。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["数字のつながり",[["5","額の五芒星","n5"]]]],
+"rel": [["悪魔たち",{"$ref":"RDEM"}],["数字のつながり",[["5","額の五芒星","n5"]]],["ゆかりの存在",[["レオナール","悪魔","leonard"]]]],
 "src": "テンプル騎士団裁判の記録、エリファス・レヴィ『高等魔術の教理と祭儀』（1856年）。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, a symbolic winged figure with a goat head and a pentagram on the forehead, one arm pointing up to a white crescent and the other down to a dark crescent, in the style of a 19th-century occult engraving, mysterious rather than gory, no text. --ar 3:4",
 "energy": [["知恵","直感"],["迷い"]]
