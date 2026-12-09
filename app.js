@@ -2596,7 +2596,7 @@ const vlen=t=>[...t].reduce((a,c)=>a+(/[ -~｡-ﾟ]/.test(c)?.55:1),0);
 const fitName=(t,max=9)=>{t=t.replace(/（.+?）/,"");const n=vlen(t);if(n<=max)return `<span class="fit" style="--n:${Math.max(n,4).toFixed(2)}">${esc(t)}</span>`;
  const ch=[...t];let best=-1,bd=1e9;const kind=c=>/[ァ-ヿ]/.test(c)?"k":/[ぁ-ゟ]/.test(c)?"h":/[一-龯々]/.test(c)?"j":"o";
  for(let i=1;i<ch.length;i++){const a=ch[i-1],b=ch[i];let ok=/[・／ 　＝=]/.test(a)||b==="（";let w=ok?0:(kind(a)!==kind(b)&&kind(a)!=="o"&&kind(b)!=="o"?3:99);if(w>=99)continue;const d=Math.abs(vlen(ch.slice(0,i).join(""))-n/2)+w;if(d<bd){bd=d;best=i}}
- if(best<0)return `<span class="fit" style="--n:${n.toFixed(2)}">${esc(t)}</span>`;
+ if(best<0)best=Math.ceil(ch.length/2);
  const l1=ch.slice(0,best).join("").replace(/[ 　]$/,""),l2=ch.slice(best).join("").replace(/^[ 　]/,"");
  return `<span class="fit two" style="--n:${Math.max(vlen(l1),vlen(l2),4).toFixed(2)}">${esc(l1)}<br>${esc(l2)}</span>`};
 const cardDesign=(()=>{
@@ -2671,12 +2671,13 @@ const THEME_ICON={
  "幸運":'<path d="M12 12C9 12 6 10 7 7s5-2 5 5Zm0 0c0-3 2-6 5-5s2 5-5 5Zm0 0c3 0 6 2 5 5s-5 2-5-5Zm0 0c0 3-2 6-5 5s-2-5 5-5Z"/><path d="M12 12c1 3 2 6 5 9"/>'
 };
 const THEME_COL=Object.fromEntries(NE.map(([n,,c])=>[n,c]));
-const themeIcons=e=>{const t=(e.en||[]).filter(n=>THEME_ICON[n]);return t.length?`<span class="thm" aria-label="テーマ：${t.join("・")}">${t.map(n=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="--tc:${THEME_COL[n]}"><title>${n}</title>${THEME_ICON[n]}</svg>`).join("")}</span>`:`<span class="thm" aria-hidden="true"></span>`};
+const themeSvg=(n,cls="")=>`<svg${cls?` class="${cls}"`:""} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="--tc:${THEME_COL[n]}" aria-hidden="true">${THEME_ICON[n]}</svg>`;
+const themeIcons=e=>{const t=(e.en||[]).filter(n=>THEME_ICON[n]).slice(0,4);return t.length?`<span class="thm" aria-label="テーマ：${t.join("・")}">${t.map(n=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="--tc:${THEME_COL[n]}"><title>${n}</title>${THEME_ICON[n]}</svg>`).join("")}</span>`:`<span class="thm" aria-hidden="true"></span>`};
 const card=e=>{
  const seal=Object.hasOwn(sevenBuddhaSeals,e.id)?sevenBuddhaSeals[e.id]:null;
  const stamp=seal?`<svg viewBox="22 16 176 176" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g stroke-width="1.65">${seal.art}</g></svg>`:e.id==="satan"?`<span class="stamp-satan-glyph">${e.ch}</span>`:e.ch;
  const yomi=String(e.yomi||"").split("／")[0].trim();
- return `<a class="card vc em${seal?" seven-buddha-card":""}" data-kind="${esc(kd(e))}" href="#${e.id}" style="--c:${seal?seal.wash.slice(0,7):e.col};--k:${(TICON[kd(e)]||["","#c9a24a"])[1]};--frame-color:${cardDesign.theme(kd(e))[0]}${seal?`;--seal-ink:${seal.ink};--seal-wash:${seal.wash}`:""}">${cardDesign.frame(kd(e))}<span class="thumb emb" aria-hidden="true">${cardRing(e)}<span class="stamp" style="--c:${seal?seal.wash.slice(0,7):e.col}">${stamp}</span>${yomi?`<span class="emb-yomi${[...yomi].length>11?" long":""}">${esc(yomi)}</span>`:""}</span><small class="no">${e.no}</small><b>${fitName(e.name)}</b>${themeIcons(e)}</a>`;
+ return `<a class="card vc em${seal?" seven-buddha-card":""}" data-kind="${esc(kd(e))}" href="#${e.id}" title="${esc(e.name)}${yomi?`（${esc(yomi)}）`:""}${(e.en||[]).length?`\nテーマ：${esc(e.en.join("・"))}`:""}" style="--c:${seal?seal.wash.slice(0,7):e.col};--k:${(TICON[kd(e)]||["","#c9a24a"])[1]};--frame-color:${cardDesign.theme(kd(e))[0]}${seal?`;--seal-ink:${seal.ink};--seal-wash:${seal.wash}`:""}">${cardDesign.frame(kd(e))}<span class="thumb emb" aria-hidden="true">${cardRing(e)}<span class="stamp" style="--c:${seal?seal.wash.slice(0,7):e.col}">${stamp}</span>${yomi?`<span class="emb-yomi${[...yomi].length>11?" long":""}">${esc(yomi)}</span>`:""}</span><small class="no">${e.no}</small><b>${fitName(e.name)}</b>${themeIcons(e)}</a>`;
 };
 /* スマートフォン版の一覧行：シンボル・読み・名前・分類／中分類・矢印（画像は読み込まない） */
 const rowCls=new Map();
@@ -2784,9 +2785,10 @@ const list=()=>{const min=listMinNext;listMinNext=0;
  $("tarot-list-filters").innerHTML=s2.length?`<div class="tarot-filters" role="group" aria-label="${esc(sub)}の内訳">${[["すべて",()=>true],...s2].map(([n,f])=>{const v=n==="すべて"?"":n;const c=allEntries().filter(e=>curTab()[1](e)&&curTab()[2].find(x=>x[0]===sub)[1](e)&&f(e)).length;return `<button type="button" data-sub2="${esc(v)}" aria-pressed="${v===sub2}">${n}<small>${c}</small></button>`}).join("")}</div>`:"";
  const ptab=!vdFavMode&&tab==="元素";$("cards").classList.toggle("ptab-on",ptab);
  if(ptab){stopCardObserver();$("cards").classList.remove("rows");$("cards-more").hidden=true;$("cards").innerHTML=periodicTable(new Set(r.filter(e=>e.fortune).map(e=>e.fortune.item.z)));fitPtab()}else renderCardBatches(r,min);
- if(!r.length&&!ptab)$("cards").innerHTML=`<p class="empty">見つかりませんでした。ほかの言葉やタブで探してみてください。</p>`;
+ if(!r.length&&!ptab)$("cards").innerHTML=`<div class="empty"><p>見つかりませんでした。ほかの言葉やカテゴリで探してみてください。</p>${q.trim()||gs.length||ga.length||tab!=="すべて"?`<button type="button" class="empty-reset" data-empty-reset>条件をすべてクリア</button>`:""}</div>`;
  if(vdFavMode&&!r.length)$("cards").innerHTML='<p class="empty">お気に入りはまだありません。</p>';
- for(const b of $("goods").children)b.setAttribute("aria-pressed",b.dataset.g===good);};
+ for(const b of $("goods").children)b.setAttribute("aria-pressed",b.dataset.g===good);
+ {const ts=$("thstrip");if(ts){ts.hidden=vdFavMode;for(const b of ts.querySelectorAll("button[data-th]"))b.setAttribute("aria-pressed",gs.includes(b.dataset.th))}}};
 const heroBg=()=>{let st="";const R=(a,b)=>a+Math.random()*(b-a);for(let i=0;i<90;i++)st+=`<circle cx="${R(0,1200).toFixed(0)}" cy="${R(0,600).toFixed(0)}" r="${R(.6,2.2).toFixed(1)}" fill="#fff" opacity="${R(.35,1).toFixed(2)}"${i%6?"":` class="tw" style="animation-delay:${R(0,4).toFixed(1)}s"`}/>`;
  let rays="";for(let i=0;i<28;i++){const a=i*Math.PI*2/28,w=.05;rays+=`<path d="M0 0L${(Math.cos(a-w)*1400).toFixed(0)} ${(Math.sin(a-w)*1400).toFixed(0)}L${(Math.cos(a+w)*1400).toFixed(0)} ${(Math.sin(a+w)*1400).toFixed(0)}Z"/>`}
  const cl=(x,y,k,o)=>`<g opacity="${o}" transform="translate(${x} ${y}) scale(${k})"><ellipse cx="0" cy="0" rx="120" ry="34"/><ellipse cx="-60" cy="-18" rx="60" ry="34"/><ellipse cx="40" cy="-26" rx="70" ry="42"/><ellipse cx="100" cy="-6" rx="50" ry="26"/></g>`;
@@ -2902,7 +2904,7 @@ const top=(showKinship=false)=>{
 <aside class="side" id="side" aria-label="カテゴリ"></aside><div class="lmain">
 <div class="chips subtabs" id="subtabs"></div>
 <details class="gfilter" open hidden><summary>ご利益でしぼりこむ</summary><div class="chips" id="goods" style="margin-top:10px">${GOOD.map(g=>`<button data-g="${g}">${g}</button>`).join("")}</div></details>
-<div id="mzban"></div><div id="active"></div><section id="tarot-draw" aria-labelledby="tarot-draw-heading" hidden></section><h2 id="count" style="margin-top:8px"></h2>
+<div id="mzban"></div><div class="thstrip" id="thstrip" role="group" aria-label="テーマで探す"><span class="thl">テーマで探す</span>${NE.filter(([n])=>THEME_ICON[n]).map(([n])=>`<button type="button" data-th="${n}" aria-pressed="false">${themeSvg(n)}<span>${n}</span></button>`).join("")}</div><div id="active"></div><section id="tarot-draw" aria-labelledby="tarot-draw-heading" hidden></section><h2 id="count" style="margin-top:8px"></h2>
 <div id="tarot-list-filters"></div>
 <div class="cards" id="cards"></div>
 <button type="button" id="cards-more" aria-controls="cards" hidden>さらに表示</button>
@@ -2937,6 +2939,8 @@ const top=(showKinship=false)=>{
   paintTop();list();
   $("tarot-list-filters").querySelector('[aria-pressed="true"]')?.focus({preventScroll:true});
  });
+ $("thstrip").addEventListener("click",e=>{const b=e.target.closest("button[data-th]");if(!b)return;const n=b.dataset.th;setG(gs.includes(n)?gs.filter(x=>x!==n):[...gs,n]);list()});
+ $("cards").addEventListener("click",e=>{if(!e.target.closest("[data-empty-reset]"))return;q="";sub="";setG([]);setA([]);grp=tab="すべて";renderTabs();list()});
  $("goods").addEventListener("click",e=>{const b=e.target.closest("button");if(b){good=good===b.dataset.g?"":b.dataset.g;list()}});
  if(good)$("goods").parentElement.open=true;
  if(showKinship)bindKinshipZoom();else list();};

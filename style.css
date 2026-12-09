@@ -1540,3 +1540,29 @@ nav .navr{display:flex;align-items:center;gap:14px}
  .card.vc.em:hover,.card.vc.em:focus-visible{border-color:rgba(201,162,74,.75)!important;outline:none}
  [data-theme="light"] .card.vc.em:hover,[data-theme="light"] .card.vc.em:focus-visible{border-color:rgba(138,106,42,.7)!important}
 }
+
+/* ===== 2026-12-09 PC：分かりやすさの改善（テーマで探す帯・カードの反応・長い名前・見つからない時） ===== */
+.thstrip{display:none}
+@media(min-width:768px){
+ .thstrip{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:4px 0 14px}
+ .thstrip[hidden]{display:none}
+ .thstrip .thl{margin-right:6px;font:600 12px "Noto Sans JP",sans-serif;letter-spacing:.2em;color:var(--mut)}
+ .thstrip button{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 11px 0 8px;border:1px solid rgba(255,255,255,.1);border-radius:15px;background:rgba(255,255,255,.03);color:#d8cdb6;font:500 12.5px "Noto Sans JP",sans-serif;cursor:pointer;transition:border-color .15s,background-color .15s,color .15s}
+ .thstrip button svg{width:16px;height:16px;color:color-mix(in srgb,var(--tc) 72%,#fff)}
+ .thstrip button:hover{border-color:color-mix(in srgb,var(--tc,#c9a24a) 60%,transparent);color:#fff}
+ .thstrip button:has(svg:hover),.thstrip button:hover{background:rgba(255,255,255,.07)}
+ .thstrip button[aria-pressed=true]{border-color:rgba(201,162,74,.9);background:rgba(201,162,74,.18);color:#fff3d6}
+ [data-theme="light"] .thstrip button{border-color:rgba(0,0,0,.12);background:#fffdf8;color:#4a4030}
+ [data-theme="light"] .thstrip button svg{color:var(--tc)}
+ [data-theme="light"] .thstrip button[aria-pressed=true]{border-color:#b8903a;background:#f6ecd4;color:#3a2c10}
+ .card.vc.em{cursor:pointer;transition:border-color .15s,background-color .15s,transform .15s,box-shadow .15s}
+ .card.vc.em:hover,.card.vc.em:focus-visible{transform:translateY(-2px);background:#211b13!important;box-shadow:0 6px 16px rgba(0,0,0,.45)!important}
+ .card.vc.em:hover b,.card.vc.em:focus-visible b{color:#fff3d6!important}
+ [data-theme="light"] .card.vc.em:hover,[data-theme="light"] .card.vc.em:focus-visible{background:#fff!important;box-shadow:0 6px 16px rgba(60,50,30,.14)!important}
+ [data-theme="light"] .card.vc.em:hover b{color:#3a2c10!important}
+ .card.vc .thm{flex-wrap:nowrap;overflow:hidden}
+ .cards>.empty{grid-column:1/-1;display:flex;flex-direction:column;align-items:flex-start;gap:14px;padding:36px 4px}
+ .cards>.empty p{margin:0;color:var(--mut);font-size:15px}
+ .empty-reset{height:40px;padding:0 20px;border:1px solid rgba(201,162,74,.6);border-radius:20px;background:transparent;color:var(--gold2);font:600 14px "Noto Sans JP",sans-serif;cursor:pointer}
+ .empty-reset:hover{background:rgba(201,162,74,.12)}
+}
