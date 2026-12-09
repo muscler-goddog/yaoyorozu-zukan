@@ -177,10 +177,16 @@ const renderTabs=()=>{document.body&&document.body.dataset&&(document.body.datas
  const spsel=`<div class="spsel"><label class="${tab!=="すべて"?"on":""}"><span>カテゴリ</span><select data-sp="c" aria-label="カテゴリ">${opt1.map(([n,c])=>`<option value="${esc(n)}"${n===tab?" selected":""}>${esc(n)}（${c}）</option>`).join("")}</select></label><label class="${sub?"on":""}"><span>中分類</span><select data-sp="s" aria-label="中分類"${opt2.length?"":" disabled"}>${opt2.length?opt2.map(([n,c])=>{const v=n==="すべて"?"":n;return `<option value="${esc(v)}"${v===sub?" selected":""}>${esc(n)}（${c}）</option>`}).join(""):`<option>${tab==="すべて"?"カテゴリを選択":"なし"}</option>`}</select></label></div>`;
  $("subtabs").innerHTML=`${spsel}<div class="crow">${row1}</div>${row2?`<div class="srow">${row2}</div>`:""}`;layerShiori();
  $("subtabs").hidden=false;renderSide();typeof paintTop==="function"&&paintTop();keepSel();};
-/* PC：左サイドバーのカテゴリ（大分類の下に中分類を並べる） */
+/* PC：左サイドバーのカテゴリ（大分類 › 中分類 › 小分類 のツリー。▸で開閉、選択中の枝は自動で開く） */
+const sideOpen=new Set();
 const renderSide=()=>{const el=$("side");if(!el)return;const n=f=>allEntries().filter(f).length;
+ if(grp!=="すべて")sideOpen.add("g:"+grp);if(tab!=="すべて")sideOpen.add("c:"+tab);
+ const CHEV='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5L10.5 8 6 12.5"/></svg>';
+ const tog=(key,label,has)=>has?`<button type="button" class="stg" data-tg="${esc(key)}" aria-expanded="${sideOpen.has(key)}" aria-label="${esc(label)}の内訳を開閉">${CHEV}</button>`:`<span class="stg-sp" aria-hidden="true"></span>`;
  const item=(attr,on,ic,col,label,c,cls)=>`<button type="button" class="${cls}" ${attr} aria-current="${on}" style="--c:${col}">${ic?`<i aria-hidden="true">${ic}</i>`:""}<span>${label}</span><small>${c}</small></button>`;
- el.innerHTML=`<p class="side-h">カテゴリ</p>`+item('data-sg="すべて"',grp==="すべて"&&tab==="すべて","全","#c9361b","すべて",allEntries().length,"sg")+GROUPS.map(([g,cats,ic,col])=>`<div class="sgp">${item(`data-sg="${g}"`,grp===g&&tab==="すべて",ic,col,g,n(e=>inGroup(e,g)),"sg")}<div class="scs">${cats.map(c=>{const T=TABS.find(t=>t[0]===c);return T?item(`data-sc="${c}"`,tab===c,"",(TICON[c]||["","#c9a24a"])[1],c,n(e=>T[1](e)),"sc"):""}).join("")}</div></div>`).join("")};
+ el.innerHTML=`<p class="side-h">カテゴリ</p>`+`<div class="srw">${tog("","",false)}${item('data-sg="すべて"',grp==="すべて"&&tab==="すべて","全","#c9361b","すべて",allEntries().length,"sg")}</div>`+GROUPS.map(([g,cats,ic,col])=>{const gk="g:"+g;
+  return `<div class="sgp${sideOpen.has(gk)?" open":""}"><div class="srw">${tog(gk,g,true)}${item(`data-sg="${g}"`,grp===g&&tab==="すべて",ic,col,g,n(e=>inGroup(e,g)),"sg")}</div><div class="scs">${cats.map(c=>{const T=TABS.find(t=>t[0]===c);if(!T)return"";const ck="c:"+c,subs=T[2]||[];
+   return `<div class="scp${sideOpen.has(ck)?" open":""}"><div class="srw">${tog(ck,c,subs.length>0)}${item(`data-sc="${c}"`,tab===c&&!sub,"",(TICON[c]||["","#c9a24a"])[1],c,n(e=>T[1](e)),"sc")}</div>${subs.length?`<div class="sss">${subs.map(([s,f])=>item(`data-sc="${c}" data-ss="${esc(s)}"`,tab===c&&sub===s,"","",s,n(e=>T[1](e)&&f(e)),"ss")).join("")}</div>`:""}</div>`}).join("")}</div></div>`}).join("")};
 /* 中分類のしおり：折り返した2段目を1段目の下に重ねる（PC） */
 const layerShiori=()=>{const r=document.querySelector("#subtabs .crow");if(!r)return;const bs=[...r.querySelectorAll("button")];if(!bs.length)return;
  bs.forEach(b=>b.classList.remove("lower"));const t0=bs[0].offsetTop;bs.forEach((b,i)=>{b.style.zIndex=String(bs.length-i);if(b.offsetTop>t0+4)b.classList.add("lower")})};
@@ -371,7 +377,9 @@ const top=(showKinship=false)=>{
 </div></div></div>${showKinship?kinshipMarkup():""}`;
  renderTabs();
  document.querySelector(".tchips").addEventListener("click",e=>{const b=e.target.closest("button[data-jt]");if(!b)return;tab=b.dataset.jt;sub="";sub2="";save();renderTabs();list();document.querySelector(".tabbar").scrollIntoView({behavior:"smooth"})});
- $("side").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;vdLeaveFav();if(b.dataset.sc!==undefined){tab=b.dataset.sc;grp=grpOf(tab)}else{grp=b.dataset.sg;tab="すべて"}sub="";sub2="";save();if(showKinship){location.hash="";return}renderTabs();list();const c=$("count");c&&c.getBoundingClientRect().top<0&&c.scrollIntoView({block:"start"})});
+ $("side").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.tg!==undefined){const k=b.dataset.tg,o=!sideOpen.has(k);o?sideOpen.add(k):sideOpen.delete(k);const p=b.closest(".sgp,.scp");p&&p.classList.toggle("open",o);b.setAttribute("aria-expanded",o);return}
+  vdLeaveFav();if(b.dataset.sc!==undefined){tab=b.dataset.sc;grp=grpOf(tab);sub=b.dataset.ss||""}else{grp=b.dataset.sg;tab="すべて";sub=""}sub2="";save();if(showKinship){location.hash="";return}renderTabs();list();const c=$("count");c&&c.getBoundingClientRect().top<0&&c.scrollIntoView({block:"start"})});
  $("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.disabled)return;if(KINSHIP_ENABLED&&b.hasAttribute("data-kinship")){location.hash=KINSHIP_HASH;return}vdLeaveFav();grp=b.dataset.g;tab="すべて";sub="";sub2="";save();if(showKinship){location.hash="";return}renderTabs();list()});
  {let t=0;const sq=$("spq");const run=()=>{clearTimeout(t);if(q===sq.value)return;vdLeaveFav();q=sq.value;list()};
   sq.addEventListener("input",()=>{clearTimeout(t);t=setTimeout(run,250)});
