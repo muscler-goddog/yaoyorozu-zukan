@@ -28,8 +28,10 @@ const TABS=[
 ];
 const ENI={"開運":["開","#e0a020"],"願いごと":["願","#c98a1a"],"守り本尊":["尊","#a8762a"],"厄除け":["守","#5a5a6a"],"勝運":["勝","#d23a1c"],"商売繁盛":["商","#c99a00"],"学業":["学","#2f6fd6"],"縁結び":["縁","#d6489a"],"健康":["健","#3f9b3a"],"心の安らぎ":["安","#3f9b8a"],"未来":["未","#8e3fa8"]};
 const GOOD=["開運","願いごと","守り本尊","厄除け","勝運","商売繁盛","学業","縁結び","健康","心の安らぎ","未来"];
-let tab="すべて",sub="",good="",q="",gs=[];
-let ga=[];const gmatch=e=>(!gs.length||gs.every(g=>e.en.includes(g)||e.sh.includes(g)))&&(!ga.length||ga.some(a=>e.at.includes(a)));const setA=a=>{ga=a;good=[...ga,...gs].join("・")};const setG=a=>{gs=a;good=[...ga,...gs].join("・")};
+let tab="すべて",sub="",good="",q="",gs=[],gn="";
+let ga=[];const gmatch=e=>(!gs.length||gs.every(g=>e.en.includes(g)||e.sh.includes(g)))&&(!ga.length||ga.some(a=>e.at.includes(a)))&&(!gn||nyOf(e).includes(gn));
+/* 今の状態・お悩みを選んでいるときは、分類ごとの件数もそのタグに当てはまるものだけで数える */
+const nyPool=()=>gn?allEntries().filter(e=>nyOf(e).includes(gn)):allEntries();const setA=a=>{ga=a;good=[...ga,...gs].join("・")};const setG=a=>{gs=a;good=[...ga,...gs].join("・")};
 let grp="すべて";
 try{const v=JSON.parse(localStorage.getItem("kz-tab")||"null");if(v&&TABS.some(t=>t[0]===v.t)){tab=v.t;sub=v.s||"";grp=v.g&&GROUPS.some(g=>g[0]===v.g)?v.g:"すべて"}}catch(_){}
 const save=()=>{try{localStorage.setItem("kz-tab",JSON.stringify({t:tab,s:sub,g:grp}))}catch(_){}};
@@ -167,10 +169,10 @@ const selected=()=>{const t=q.trim(),T=curTab(),S=T[2].find(x=>x[0]===sub),S2=S?
 const selLabel=()=>sub?(sub2?sub+"／"+sub2:sub):(tab!=="すべて"?tab:grp);
 const renderTabs=()=>{document.body&&document.body.dataset&&(document.body.dataset.cat=(tab!=="すべて"&&CAT[tab])||GCAT[grp]||"all");
  const gF=e=>grp==="すべて"||GROUPS.find(g=>g[0]===grp)[1].includes(kindOf(e));
- $("tabs").innerHTML=[["すべて",null,"全","#c9361b"],...GROUPS].map(([n,cats,ic,col])=>{const c=allEntries().filter(e=>inGroup(e,n)).length;return `<button role="tab" data-g="${n}" aria-selected="${!isKinshipRoute()&&n===grp}" style="--c:${col}"><i aria-hidden="true">${ic}</i><span class="ln">${n}</span><span class="sn" aria-hidden="true">${n}</span><small>${c}</small></button>`}).join("")+(KINSHIP_ENABLED?`<button type="button" role="tab" data-kinship aria-selected="${isKinshipRoute()}" style="--c:#c5a675"><i aria-hidden="true">系</i><span class="ln">家系図</span><span class="sn" aria-hidden="true">家系図</span></button>`:"");
+ $("tabs").innerHTML=[["すべて",null,"全","#c9361b"],...GROUPS].map(([n,cats,ic,col])=>{const c=nyPool().filter(e=>inGroup(e,n)).length;return `<button role="tab" data-g="${n}" aria-selected="${!isKinshipRoute()&&n===grp}" style="--c:${col}"><i aria-hidden="true">${ic}</i><span class="ln">${n}</span><span class="sn" aria-hidden="true">${n}</span><small>${c}</small></button>`}).join("")+(KINSHIP_ENABLED?`<button type="button" role="tab" data-kinship aria-selected="${isKinshipRoute()}" style="--c:#c5a675"><i aria-hidden="true">系</i><span class="ln">家系図</span><span class="sn" aria-hidden="true">家系図</span></button>`:"");
  const T=curTab();const cats=grp==="すべて"?TABS.slice(1).map(t=>t[0]):GROUPS.find(g=>g[0]===grp)[1];
- const opt1=[["すべて",e=>gF(e)],...cats.map(c=>[c,TABS.find(t=>t[0]===c)[1]])].map(([n,f])=>[n,allEntries().filter(e=>gF(e)&&f(e)).length]);
- const opt2=T[2].length&&tab!=="すべて"?[["すべて",T[1]],...T[2]].map(([n,f])=>[n,allEntries().filter(e=>T[1](e)&&f(e)).length]):[];
+ const opt1=[["すべて",e=>gF(e)],...cats.map(c=>[c,TABS.find(t=>t[0]===c)[1]])].map(([n,f])=>[n,nyPool().filter(e=>gF(e)&&f(e)).length]);
+ const opt2=T[2].length&&tab!=="すべて"?[["すべて",T[1]],...T[2]].map(([n,f])=>[n,nyPool().filter(e=>T[1](e)&&f(e)).length]):[];
  const row1=opt1.map(([n,c])=>{const ic=TICON[n]||["","#c9a24a"];return `<button data-c="${n}" aria-pressed="${n===tab}" style="--c:${ic[1]}">${n}<small>${c}</small></button>`}).join("");
  const row2=opt2.map(([n,c])=>{const v=n==="すべて"?"":n;return `<button data-s="${v}" aria-pressed="${v===sub}">${n}<small>${c}</small></button>`}).join("");
  /* スマートフォン版：カテゴリ・中分類はプルダウン（PCでは CSS で隠す） */
@@ -180,20 +182,20 @@ const renderTabs=()=>{document.body&&document.body.dataset&&(document.body.datas
 /* PC：左サイドバーのカテゴリ（大分類 › 中分類 › 小分類 のツリー。▸で開閉、選択中の枝は自動で開く） */
 const SIDE_SYM={"神・仏":"神","神獣・神使":"神獣・霊獣","霊":"妖怪","宇宙":"宇宙的存在","自然":"花","占い":"星座","エネルギー":"気・オーラ","神秘":"図形","科学":"元素"};
 const sideOpen=new Set();let sideLast="";
-const renderSide=()=>{const el=$("side");if(!el)return;const n=f=>allEntries().filter(f).length;
+const renderSide=()=>{const el=$("side");if(!el)return;const P=nyPool(),n=f=>P.filter(f).length;
  /* 選んだ分類が変わったときだけ、その枝を自動で開く（閉じた状態は再描画で戻さない） */
  const pk=grp+"|"+tab;if(pk!==sideLast){sideLast=pk;if(grp!=="すべて")sideOpen.add("g:"+grp);if(tab!=="すべて")sideOpen.add("c:"+tab)}
  const CHEV='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5L10.5 8 6 12.5"/></svg>';
  const tog=(key,label,has)=>has?`<button type="button" class="stg" data-tg="${esc(key)}" aria-expanded="${sideOpen.has(key)}" aria-label="${esc(label)}の内訳を開閉">${CHEV}</button>`:`<span class="stg-sp" aria-hidden="true"></span>`;
  const item=(attr,on,ic,col,label,c,cls)=>`<button type="button" class="${cls}" ${attr} aria-current="${on}" style="--c:${col}">${ic?`<i class="sym" data-m="${ic}" aria-hidden="true"></i>`:""}<span>${label}</span><small>${c}</small></button>`;
- el.innerHTML=`<p class="side-h">カテゴリ</p>`+`<div class="srw">${tog("","",false)}${item('data-sg="すべて"',grp==="すべて"&&tab==="すべて","すべて","#c9361b","すべて",allEntries().length,"sg")}</div>`+GROUPS.map(([g,cats,ic,col])=>{const gk="g:"+g;
+ el.innerHTML=`<p class="side-h">カテゴリ</p>`+`<div class="srw">${tog("","",false)}${item('data-sg="すべて"',grp==="すべて"&&tab==="すべて","すべて","#c9361b","すべて",P.length,"sg")}</div>`+GROUPS.map(([g,cats,ic,col])=>{const gk="g:"+g;
   return `<div class="sgp${sideOpen.has(gk)?" open":""}"><div class="srw">${tog(gk,g,true)}${item(`data-sg="${g}"`,grp===g&&tab==="すべて",SIDE_SYM[g]||cats[0]||"すべて",col,g,n(e=>inGroup(e,g)),"sg")}</div><div class="scs">${cats.map(c=>{const T=TABS.find(t=>t[0]===c);if(!T)return"";const ck="c:"+c,subs=T[2]||[];
    return `<div class="scp${sideOpen.has(ck)?" open":""}"><div class="srw">${tog(ck,c,subs.length>0)}${item(`data-sc="${c}"`,tab===c&&!sub,c,(TICON[c]||["","#c9a24a"])[1],c,n(e=>T[1](e)),"sc")}</div>${subs.length?`<div class="sss">${subs.map(([s,f])=>item(`data-sc="${c}" data-ss="${esc(s)}"`,tab===c&&sub===s,"","",s,n(e=>T[1](e)&&f(e)),"ss")).join("")}</div>`:""}</div>`}).join("")}</div></div>`}).join("")};
 /* 中分類のしおり：折り返した2段目を1段目の下に重ねる（PC） */
 const layerShiori=()=>{const r=document.querySelector("#subtabs .crow");if(!r)return;const bs=[...r.querySelectorAll("button")];if(!bs.length)return;
  bs.forEach(b=>b.classList.remove("lower"));const t0=bs[0].offsetTop;bs.forEach((b,i)=>{b.style.zIndex=String(bs.length-i);if(b.offsetTop>t0+4)b.classList.add("lower")})};
 window.addEventListener("resize",()=>{clearTimeout(window._ls);window._ls=setTimeout(layerShiori,120)});
-const keepSel=()=>{for(const r of document.querySelectorAll("#tabs,#subtabs .crow,#subtabs .srow")){const b=r.querySelector("[aria-selected=true],[aria-pressed=true]");if(b&&r.scrollWidth>r.clientWidth+2){const x=b.getBoundingClientRect(),y=r.getBoundingClientRect();r.scrollLeft+=x.left-y.left-(y.width-x.width)/2}}};
+const keepSel=()=>{for(const r of document.querySelectorAll("#tabs,#subtabs .crow,#subtabs .srow,#nyrow .nyb")){const b=r.querySelector("[aria-selected=true],[aria-pressed=true]");if(b&&r.scrollWidth>r.clientWidth+2){const x=b.getBoundingClientRect(),y=r.getBoundingClientRect();r.scrollLeft+=x.left-y.left-(y.width-x.width)/2}}};
 const VD_FAV_KEY="yaoyorozu-favorites-v1",VD_BOOKMARK='<svg viewBox="0 0 24 28" aria-hidden="true"><path d="M5 2H19V25L12 19L5 25Z"/></svg>';
 let vdFavorites=new Set(),vdFavMode=false,vdStorageOK=true;
 try{const a=JSON.parse(localStorage.getItem(VD_FAV_KEY)||"[]");if(Array.isArray(a))vdFavorites=new Set(a.filter(x=>typeof x==="string"))}catch(_){vdStorageOK=false}
@@ -237,12 +239,12 @@ const renderCardBatches=(entries,min=0)=>{
 };
 /* 詳細画面から一覧に戻ったとき、同じ条件なら表示件数とスクロール位置を戻す（router.js） */
 let listPos=null,listMinNext=0;
-const listSig=()=>JSON.stringify([grp,tab,sub,sub2,q,gs,ga,vdFavMode]);
+const listSig=()=>JSON.stringify([grp,tab,sub,sub2,q,gs,ga,gn,vdFavMode]);
 const list=()=>{const min=listMinNext;listMinNext=0;
- {const sq=$("spq");if(sq&&document.activeElement!==sq&&sq.value!==q)sq.value=q;const sc=$("spcond");if(sc){const n=gs.length+ga.length;sc.querySelector("small").textContent=n?String(n):"";sc.classList.toggle("on",!!n)}}
+ {const sq=$("spq");if(sq&&document.activeElement!==sq&&sq.value!==q)sq.value=q;const sc=$("spcond");if(sc){const n=gs.length+ga.length+(gn?1:0);sc.querySelector("small").textContent=n?String(n):"";sc.classList.toggle("on",!!n)}}
  const r=vdFavMode?E.filter(e=>vdFavorites.has(e.id)):selected();
- $("active").innerHTML=!vdFavMode&&(q.trim()||gs.length||ga.length)?`<div class="actb">${q.trim()?`<button data-rm="q">「${esc(q.trim())}」<b>×</b></button>`:""}${ga.map(g=>`<button data-rma="${esc(g)}">属性：${esc(g)}<b>×</b></button>`).join("")}${gs.map(g=>`<button data-rm="${esc(g)}">${esc(g)}<b>×</b></button>`).join("")}<button class="actm" data-open-s>条件を変える</button></div>`:"";
- $("count").textContent=vdFavMode?`お気に入り（${r.length}）`:`${good?good+"／":""}${selLabel()}（${r.length}）`;
+ $("active").innerHTML=!vdFavMode&&(q.trim()||gs.length||ga.length||gn)?`<div class="actb">${gn?`<button data-rmn>${esc(gn)}<b>×</b></button>`:""}${q.trim()?`<button data-rm="q">「${esc(q.trim())}」<b>×</b></button>`:""}${ga.map(g=>`<button data-rma="${esc(g)}">属性：${esc(g)}<b>×</b></button>`).join("")}${gs.map(g=>`<button data-rm="${esc(g)}">${esc(g)}<b>×</b></button>`).join("")}<button class="actm" data-open-s>条件を変える</button></div>`:"";
+ $("count").textContent=vdFavMode?`お気に入り（${r.length}）`:`${gn?gn+"／":""}${good?good+"／":""}${selLabel()}（${r.length}）`;
  document.querySelectorAll(".egrid button").forEach(x=>x.classList.toggle("on",x.dataset.eg===good));
  {const sh=$("show");if(typeof paintTop==="function"&&sh&&sh.dataset&&sh.dataset.g!==good){sh.dataset.g=good;paintTop()}}
  $("mzban").innerHTML=!vdFavMode&&SHOWMORE&&(tab==="すべて"||tab==="仏")&&!q.trim()?`<div class="mzban"><b>両界曼荼羅の地図</b><span>タップでほとけを探せる</span><div><a href="#kongokai">金剛界 →</a><a href="#taizokai">胎蔵界 →</a></div></div>`:"";
@@ -250,13 +252,14 @@ const list=()=>{const min=listMinNext;listMinNext=0;
  $("tarot-draw").hidden=!tarotVisible;
  if(tarotVisible&&!$("tarot-draw").innerHTML)$("tarot-draw").innerHTML=tarotDrawMarkup();
  const s2=!vdFavMode?fortuneSub2(tab,sub):[];
- $("tarot-list-filters").innerHTML=s2.length?`<div class="tarot-filters" role="group" aria-label="${esc(sub)}の内訳">${[["すべて",()=>true],...s2].map(([n,f])=>{const v=n==="すべて"?"":n;const c=allEntries().filter(e=>curTab()[1](e)&&curTab()[2].find(x=>x[0]===sub)[1](e)&&f(e)).length;return `<button type="button" data-sub2="${esc(v)}" aria-pressed="${v===sub2}">${n}<small>${c}</small></button>`}).join("")}</div>`:"";
+ $("tarot-list-filters").innerHTML=s2.length?`<div class="tarot-filters" role="group" aria-label="${esc(sub)}の内訳">${[["すべて",()=>true],...s2].map(([n,f])=>{const v=n==="すべて"?"":n;const c=nyPool().filter(e=>curTab()[1](e)&&curTab()[2].find(x=>x[0]===sub)[1](e)&&f(e)).length;return `<button type="button" data-sub2="${esc(v)}" aria-pressed="${v===sub2}">${n}<small>${c}</small></button>`}).join("")}</div>`:"";
  const ptab=!vdFavMode&&tab==="元素";$("cards").classList.toggle("ptab-on",ptab);
  if(ptab){stopCardObserver();$("cards").classList.remove("rows");$("cards-more").hidden=true;$("cards").innerHTML=periodicTable(new Set(r.filter(e=>e.fortune).map(e=>e.fortune.item.z)));fitPtab()}else renderCardBatches(r,min);
- if(!r.length&&!ptab)$("cards").innerHTML=`<div class="empty"><p>見つかりませんでした。ほかの言葉やカテゴリで探してみてください。</p>${q.trim()||gs.length||ga.length||tab!=="すべて"?`<button type="button" class="empty-reset" data-empty-reset>条件をすべてクリア</button>`:""}</div>`;
+ if(!r.length&&!ptab)$("cards").innerHTML=`<div class="empty"><p>見つかりませんでした。ほかの言葉やカテゴリで探してみてください。</p>${q.trim()||gs.length||ga.length||gn||tab!=="すべて"?`<button type="button" class="empty-reset" data-empty-reset>条件をすべてクリア</button>`:""}</div>`;
  if(vdFavMode&&!r.length)$("cards").innerHTML='<p class="empty">お気に入りはまだありません。</p>';
  for(const b of $("goods").children)b.setAttribute("aria-pressed",b.dataset.g===good);
- {const ts=$("thstrip");if(ts){ts.hidden=vdFavMode;for(const b of ts.querySelectorAll("button[data-th]"))b.setAttribute("aria-pressed",gs.includes(b.dataset.th))}}};
+ {const ts=$("thstrip");if(ts){ts.hidden=vdFavMode;for(const b of ts.querySelectorAll("button[data-th]"))b.setAttribute("aria-pressed",gs.includes(b.dataset.th))}}
+ {const ny=$("nyrow");if(ny){ny.hidden=vdFavMode;for(const b of ny.querySelectorAll("button[data-ny]"))b.setAttribute("aria-pressed",b.dataset.ny===gn);keepSel()}}};
 const heroBg=()=>{let st="";const R=(a,b)=>a+Math.random()*(b-a);for(let i=0;i<90;i++)st+=`<circle cx="${R(0,1200).toFixed(0)}" cy="${R(0,600).toFixed(0)}" r="${R(.6,2.2).toFixed(1)}" fill="#fff" opacity="${R(.35,1).toFixed(2)}"${i%6?"":` class="tw" style="animation-delay:${R(0,4).toFixed(1)}s"`}/>`;
  let rays="";for(let i=0;i<28;i++){const a=i*Math.PI*2/28,w=.05;rays+=`<path d="M0 0L${(Math.cos(a-w)*1400).toFixed(0)} ${(Math.sin(a-w)*1400).toFixed(0)}L${(Math.cos(a+w)*1400).toFixed(0)} ${(Math.sin(a+w)*1400).toFixed(0)}Z"/>`}
  const cl=(x,y,k,o)=>`<g opacity="${o}" transform="translate(${x} ${y}) scale(${k})"><ellipse cx="0" cy="0" rx="120" ry="34"/><ellipse cx="-60" cy="-18" rx="60" ry="34"/><ellipse cx="40" cy="-26" rx="70" ry="42"/><ellipse cx="100" cy="-6" rx="50" ry="26"/></g>`;
@@ -372,6 +375,7 @@ const top=(showKinship=false)=>{
 <aside class="side" id="side" aria-label="カテゴリ"></aside><div class="lmain">
 <div class="chips subtabs" id="subtabs"></div>
 <details class="gfilter" open hidden><summary>ご利益でしぼりこむ</summary><div class="chips" id="goods" style="margin-top:10px">${GOOD.map(g=>`<button data-g="${g}">${g}</button>`).join("")}</div></details>
+<div class="nyrow" id="nyrow" role="group" aria-labelledby="nyrow-h"><p class="nyl" id="nyrow-h">今の状態・お悩みから探す</p><div class="nyb">${NAYAMI.map(T=>`<button type="button" data-ny="${esc(T.name)}" aria-pressed="${T.name===gn}" style="--nc:${T.col}">${esc(T.name)}</button>`).join("")}</div></div>
 <div id="mzban"></div><div class="thstrip" id="thstrip" role="group" aria-label="テーマで探す"><span class="thl">テーマで探す</span>${NE.filter(([n])=>THEME_ICON[n]).map(([n])=>`<button type="button" data-th="${n}" aria-pressed="false" style="--tc:${THEME_COL[n]}" title="${n}" aria-label="${n}">${themeSvg(n)}<span>${n}</span></button>`).join("")}</div><div id="active"></div><section id="tarot-draw" aria-labelledby="tarot-draw-heading" hidden></section><h2 id="count" style="margin-top:8px"></h2>
 <div id="tarot-list-filters"></div>
 <div class="cards" id="cards"></div>
@@ -392,7 +396,7 @@ const top=(showKinship=false)=>{
    /* PC：詳細検索が開いていればその条件で、閉じていれば全カテゴリから探す */
    if(window.matchMedia&&matchMedia("(min-width:768px)").matches){const m=$("smodal");
     if(m&&!m.hidden&&m.classList.contains("inline")){const iq=$("sq");iq.value=sq.value;iq.dispatchEvent(new Event("input"));$("sgo").click();sq.blur();return}
-    vdLeaveFav();q=sq.value;grp="すべて";tab="すべて";sub="";sub2="";setA([]);setG([]);save();renderTabs();list();sq.blur();const c=$("count");c&&c.scrollIntoView({behavior:"smooth",block:"start"});return}
+    vdLeaveFav();q=sq.value;grp="すべて";tab="すべて";sub="";sub2="";gn="";setA([]);setG([]);save();renderTabs();list();sq.blur();const c=$("count");c&&c.scrollIntoView({behavior:"smooth",block:"start"});return}
    run();sq.blur()})}
  $("subtabs").addEventListener("change",e=>{const s=e.target.closest("select[data-sp]");if(!s)return;vdLeaveFav();if(s.dataset.sp==="c"){tab=s.value;sub=""}else sub=s.value;sub2="";save();renderTabs();list()});
  $("subtabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;vdLeaveFav();if(b.dataset.c!==undefined){tab=b.dataset.c;sub=""}else sub=b.dataset.s;sub2="";save();renderTabs();list()});
@@ -413,7 +417,8 @@ const top=(showKinship=false)=>{
   $("tarot-list-filters").querySelector('[aria-pressed="true"]')?.focus({preventScroll:true});
  });
  $("thstrip").addEventListener("click",e=>{const b=e.target.closest("button[data-th]");if(!b)return;const n=b.dataset.th;setG(gs.includes(n)?gs.filter(x=>x!==n):[...gs,n]);list()});
- $("cards").addEventListener("click",e=>{if(!e.target.closest("[data-empty-reset]"))return;q="";sub="";setG([]);setA([]);grp=tab="すべて";renderTabs();list()});
+ $("nyrow").addEventListener("click",e=>{const b=e.target.closest("button[data-ny]");if(!b)return;vdLeaveFav();gn=gn===b.dataset.ny?"":b.dataset.ny;renderTabs();list()});
+ $("cards").addEventListener("click",e=>{if(!e.target.closest("[data-empty-reset]"))return;q="";sub="";gn="";setG([]);setA([]);grp=tab="すべて";renderTabs();list()});
  $("goods").addEventListener("click",e=>{const b=e.target.closest("button");if(b){good=good===b.dataset.g?"":b.dataset.g;list()}});
  if(good)$("goods").parentElement.open=true;
  if(showKinship)bindKinshipZoom();else list();};

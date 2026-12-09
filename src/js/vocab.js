@@ -50,3 +50,25 @@ const attrsOf=e=>{if(ATOV[e.name])return ATOV[e.name];const k=e.kind==="世界�
  const out=[r[0][0]];if(r[1]&&r[1][1]>=Math.max(2,r[0][1]*0.5))out.push(r[1][0]);return ATTR.map(a=>a[0]).filter(a=>out.includes(a))};
 for(const e of E)e.at=attrsOf(e);
 
+/* ---------- 今の状態・お悩み（辞書は data/shared.json の NAYAMI・NAYAMI_RULE） ----------
+ 各項目にすでにある御利益（keys）・光のエネルギー（en）・説明文の語句から、タグに当てはまるかを決める（データは書きかえない）。
+ ・御利益が当てはまる／エネルギーと語句が両方当てはまる／語句が2つ以上当てはまる、のどれかでヒット
+ ・exclude のカテゴリ（悪魔：ご利益の考えがない）は対象外。block の語が説明にある存在（怪物など）も対象外
+ ・awe のカテゴリ（神獣・霊獣）は、ng の語や「戒め」の象徴（ngCards）をもつもの（凶兆・怪物の伝承）を対象外
+ ・strict のカテゴリ（妖怪）は、畏怖・凶兆の語（ng）や影のテーマ（strictShadow）がなく、名前・説明・タグ・象徴の見出しに語句があるものだけ
+ ・占い（fortune：タロットカード）は正位置の意味の語句で判定 */
+const NAYAMI=DATA_SHARED.NAYAMI||[],NYR=DATA_SHARED.NAYAMI_RULE||{};
+const NY_FACTS=new Set(NYR.facts||[]);
+const nyOf=e=>{if(e.ny)return e.ny;const out=[],L=k=>NYR[k]||[];
+ if(e.fortune){if(L("fortune").includes(e.kind)){const x=e.fortune.item,t=[x.theme,x.upright].filter(Boolean).join(" ");for(const T of NAYAMI)if(T.words.some(w=>t.includes(w)))out.push(T.name)}return e.ny=out}
+ const sh=e.short||"";
+ if(L("exclude").includes(e.kind)||L("block").some(w=>sh.includes(w)))return e.ny=out;
+ const strict=L("strict").includes(e.kind),ng=L("ng").some(w=>(e.name+" "+sh).includes(w));
+ if(strict&&(ng||L("strictShadow").some(s=>e.sh.includes(s))))return e.ny=out;
+ const t=strict?[sh,...e.tags,...e.cards.map(c=>c[1])].join(" "):[sh,...e.tags,...e.cards.map(c=>c[1]+" "+(c[2]||"")),...(e.facts||[]).filter(f=>NY_FACTS.has(f[0])).map(f=>f[1])].join(" ");
+ if(L("awe").includes(e.kind)&&(ng||e.cards.some(c=>L("ngCards").some(w=>c[1].includes(w)))))return e.ny=out;
+ for(const T of NAYAMI){const W=T.words.filter(w=>t.includes(w)&&!(strict&&L("strictSkip").includes(w)));
+  const kh=T.keys.some(x=>e.keys.includes(x)),eh=T.en.some(x=>e.en.includes(x));
+  const ok=strict?(kh||eh)&&W.length>0:kh||(eh&&W.length>0)||W.length>=2;
+  if(ok&&(strict||kh||!ng))out.push(T.name)}
+ return e.ny=out};
