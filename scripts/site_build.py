@@ -256,10 +256,12 @@ def build_site(r=None, img_cache=None):
     out['data/shared.json'] = r.bytes('src/data/shared.json')
     json.loads(out['data/shared.json'])  # 構文確認
     out['data/index.json'] = dumps({'e': index, 'x': energy, 'd': where}).encode()
-    # データベース画面用：出典（src）と登録日（git の履歴から）。起動時には読まない
+    # データベース画面用：出典（src）・象徴（shocho）・シンボル（sym）と登録日（git の履歴から）。起動時には読まない
     reg, freg = registered_dates(getattr(r, 'sha', 'HEAD'))
     out['data/db.json'] = dumps({
         's': {e['id']: e.get('src') or '' for e in entries},
+        'y': {e['id']: e['shocho'] for e in entries if e.get('shocho')},
+        'm': {e['id']: e['sym'] for e in entries if e.get('sym')},
         'r': {e['id']: reg[e['id']] for e in entries if e['id'] in reg},
         'f': freg,
     }).encode()
