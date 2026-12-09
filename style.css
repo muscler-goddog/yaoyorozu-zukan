@@ -1704,3 +1704,33 @@ nav .navr{display:flex;align-items:center;gap:14px}
  .card.vc .bonji svg{display:block;width:100%;height:100%;fill:currentColor}
  [data-theme="light"] .card.vc .bonji{color:#8a6a24;opacity:.9}
 }
+
+/* ===== 2026-12-09 今の状態・お悩みから探す（一覧上部・検索画面）：外枠なしの文字タグ、色は小さな点だけ ===== */
+.nyrow{margin:2px 0 12px}
+.nyrow[hidden]{display:none}
+.nyrow .nyl{margin:0 0 6px;font:600 12px "Noto Sans JP",sans-serif;letter-spacing:.2em;color:var(--mut)}
+.nyb,.snyg{display:flex;flex-wrap:wrap;gap:4px 6px}
+.nyb button,.snyg button{display:inline-flex;align-items:center;gap:7px;min-height:32px;padding:0 12px 0 10px;border:0;border-radius:16px;background:none;color:#d8cdb6;font:500 13px "Noto Sans JP",sans-serif;white-space:nowrap;cursor:pointer;transition:background-color .15s,color .15s}
+.nyb button::before,.snyg button::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--nc);opacity:.8}
+.nyb button:hover,.snyg button:hover{background:rgba(255,255,255,.06);color:#fff}
+.nyb button[aria-pressed=true],.snyg button[aria-pressed=true]{background:color-mix(in srgb,var(--nc) 22%,transparent);color:#fff3d6;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--nc) 55%,transparent)}
+.nyb button[aria-pressed=true]::before,.snyg button[aria-pressed=true]::before{opacity:1;box-shadow:0 0 6px var(--nc)}
+.nyb button:focus-visible,.snyg button:focus-visible{outline:2px solid var(--gold2);outline-offset:1px}
+[data-theme="light"] .nyb button,[data-theme="light"] .snyg button{color:#4a4030}
+[data-theme="light"] .nyb button:hover,[data-theme="light"] .snyg button:hover{background:rgba(0,0,0,.04);color:#2a2010}
+[data-theme="light"] .nyb button[aria-pressed=true],[data-theme="light"] .snyg button[aria-pressed=true]{background:color-mix(in srgb,var(--nc) 14%,#fff);color:#2a2010}
+.sbody .sny{margin:12px 0 4px}
+.sbody .sny .snyg{margin-top:8px}
+@media(max-width:767px){
+ /* スマートフォン：1行で横にスクロール */
+ .nyrow{margin:4px 0 8px}
+ .nyrow .nyl{margin-bottom:4px;font-size:11.5px;letter-spacing:.12em}
+ .nyb{flex-wrap:nowrap;overflow-x:auto;margin:0 -16px;padding:0 16px 2px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+ .nyb::-webkit-scrollbar{display:none}
+ .nyb button{flex:none;font-size:12.5px;background:rgba(255,255,255,.04)}
+ [data-theme="light"] .nyb button{background:rgba(0,0,0,.035)}
+}
+@media(min-width:768px){
+ .nyb{display:grid;grid-template-columns:repeat(auto-fill,minmax(236px,max-content));gap:2px 6px}
+ .nyb button{justify-content:flex-start}
+}
