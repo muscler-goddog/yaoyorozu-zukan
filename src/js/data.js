@@ -20,4 +20,20 @@ const detailReady=e=>!e||dataFull.has(e.id);
 const loadDetail=e=>{if(detailReady(e))return Promise.resolve(e);const k=DATA_INDEX.d[e.id];
  const p=dataShards[k]||(dataShards[k]=dataFetch("data/d/"+k+".json").catch(err=>{delete dataShards[k];throw err}));
  return p.then(L=>{for(const id in L){const t=dataById.get(id);if(!t||dataFull.has(id))continue;const {sym,prof,...rest}=L[id];Object.assign(t,dataRef(rest));if(sym!==undefined)SYM[id]=sym;if(prof)PROF[id]=prof;dataFull.add(id)}return e})};
+/* 詳細の先読み（カードを押してから詳細ファイルを取りに行くと待ちが出るため）
+ ・カードやリンクに触れた・指を置いた・フォーカスしたとき：その項目の詳細ファイルをすぐ読む
+ ・ページの読み込みが済んだあと、一覧で画面に見えているカードの詳細ファイルを手すきのときに1つずつ読む */
+const prefetchDetail=id=>{const e=dataById.get(id);if(e&&!detailReady(e))return loadDetail(e).catch(()=>{});return Promise.resolve()};
+const linkEntryId=a=>{const h=a&&a.getAttribute("href");return h&&h[0]==="#"&&dataById.has(h.slice(1))?h.slice(1):""};
+for(const t of ["pointerover","pointerdown","touchstart","focusin"])document.addEventListener(t,ev=>{const a=ev.target.closest&&ev.target.closest("a[href^='#']");const id=linkEntryId(a);if(id)prefetchDetail(id)},{passive:true,capture:true});
+{let ready=document.readyState==="complete",timer=0,busy=false;
+ const idle=f=>window.requestIdleCallback?requestIdleCallback(f,{timeout:1500}):setTimeout(f,200);
+ const run=()=>{timer=0;if(busy||!ready)return;const app=$("cards");if(!app)return;const vh=window.innerHeight,keys=[],ids=[];
+  for(const a of app.querySelectorAll("a[href^='#']")){const id=linkEntryId(a);if(!id||dataFull.has(id))continue;const k=DATA_INDEX.d[id];if(!k||dataShards[k]||keys.includes(k))continue;const r=a.getBoundingClientRect();if(r.bottom<-vh*.5||r.top>vh*1.5||!r.width)continue;keys.push(k);ids.push(id)}
+  if(!ids.length)return;busy=true;prefetchDetail(ids[0]).then(()=>{busy=false;schedule()})};
+ const schedule=()=>{if(!timer)timer=setTimeout(()=>idle(run),250)};
+ if(!ready)window.addEventListener("load",()=>{ready=true;schedule()},{once:true});
+ window.addEventListener("scroll",()=>{clearTimeout(timer);timer=0;schedule()},{passive:true});
+ window.addEventListener("hashchange",schedule);
+ document.addEventListener("click",schedule)}
 const dataError=retry=>{$("app").innerHTML=`<main class="wrap"><p>データを読み込めませんでした。通信状況を確かめて、<a href="#" id="data-retry">もう一度読み込む</a>か、ページを再読み込みしてください。</p></main>`;const a=$("data-retry");a&&a.addEventListener("click",ev=>{ev.preventDefault();retry()})};
