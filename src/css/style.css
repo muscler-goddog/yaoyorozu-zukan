@@ -1408,3 +1408,42 @@ nav .navr{display:flex;align-items:center;gap:14px}
  .dtl-fold>summary::after{content:"";flex:none;width:9px;height:9px;margin:0 6px 0 auto;border-right:1.6px solid var(--gold);border-bottom:1.6px solid var(--gold);transform:translateY(-3px) rotate(45deg)}
  .dtl-fold[open]>summary::after{transform:translateY(2px) rotate(-135deg)}
 }
+
+/* ===== 2026-12-09 PC：カテゴリを左サイドバーに、トップに検索窓（768px以上） ===== */
+.side,.spc-pc{display:none}
+@media(min-width:768px){
+ .tabbar{display:none}
+ #subtabs .crow{display:none}
+ .spc-sp{display:none}.spc-pc{display:inline}
+ .spsearch{display:block;position:relative;z-index:2;margin:-38px auto 0;padding:0 max(5vw,16px) 28px}
+ .spsearch .wrap{display:flex;gap:10px;max-width:760px}
+ .spq{flex:1;min-width:0;display:flex;align-items:center;gap:12px;height:56px;box-sizing:border-box;padding:0 18px;border:1px solid rgba(201,162,74,.5);border-radius:28px;background:#120e0a;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+ .spq:focus-within{border-color:var(--gold2);box-shadow:0 0 0 3px rgba(201,162,74,.18),0 10px 30px rgba(0,0,0,.5)}
+ .spq svg{flex:none;width:20px;height:20px;fill:none;stroke:var(--gold);stroke-width:1.8}
+ .spq input{flex:1;min-width:0;height:100%;padding:0;border:0;outline:0;background:transparent;color:var(--ink);font:400 17px "Noto Sans JP",sans-serif}
+ .spq input::placeholder{color:var(--mut);opacity:.8}
+ .spcond{flex:none;display:inline-flex;align-items:center;gap:8px;height:56px;padding:0 22px;border:1px solid rgba(201,162,74,.5);border-radius:28px;background:linear-gradient(180deg,#2a2014,#16110b);color:var(--gold2);font:600 15px "Noto Sans JP",sans-serif;letter-spacing:.08em;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+ .spcond:hover{border-color:var(--gold2)}
+ .spcond small:empty{display:none}
+ .spcond small{min-width:20px;height:20px;border-radius:10px;background:var(--gold);color:#120e0a;font:700 11px/20px "Noto Sans JP",sans-serif;text-align:center}
+ .lgrid{display:grid;grid-template-columns:220px minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start;max-width:1320px}
+ .lmain{min-width:0}
+ .side{display:block;position:sticky;top:76px;max-height:calc(100vh - 92px);overflow:auto;scrollbar-width:thin;padding:4px 6px 16px 0;margin-top:6px}
+ .side-h{margin:0 0 8px 10px;font:600 12px "Noto Sans JP",sans-serif;letter-spacing:.3em;color:var(--mut)}
+ .side button{display:flex;align-items:center;gap:10px;width:100%;box-sizing:border-box;border:0;background:none;color:var(--ink);text-align:left;cursor:pointer;border-radius:6px;font-family:"Noto Sans JP",sans-serif}
+ .side button span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ .side button small{color:var(--mut);font-size:11px;font-variant-numeric:tabular-nums}
+ .side .sg{padding:8px 10px;font-size:14.5px;font-weight:600;letter-spacing:.06em}
+ .side .sg i{flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;font:600 12px "Shippori Mincho B1",serif;font-style:normal;color:var(--gold2);box-shadow:inset 0 0 0 1px var(--c)}
+ .side .sc{padding:6px 10px 6px 44px;font-size:13.5px;color:#cfc4b0;position:relative}
+ .side .sc::before{content:"";position:absolute;left:31px;top:50%;width:6px;height:6px;margin-top:-3px;border-radius:50%;background:var(--c);opacity:.7}
+ .side .sgp{margin-top:4px;padding-top:4px;border-top:1px solid rgba(201,162,74,.12)}
+ .side button:hover{background:rgba(201,162,74,.08)}
+ .side button[aria-current=true]{background:linear-gradient(90deg,rgba(201,162,74,.22),rgba(201,162,74,.04));color:var(--gold2)}
+ .side button[aria-current=true]::after{content:"";position:absolute;left:0;top:6px;bottom:6px;width:3px;border-radius:2px;background:var(--gold)}
+ .side .sg[aria-current=true]{position:relative}
+ #subtabs{margin-top:10px}
+ .thero[hidden]+.spsearch{margin-top:0;padding-top:24px}
+ .thero .show{height:clamp(200px,20vw,260px)}
+ .thero .big{font-size:clamp(44px,5vw,64px)}
+}

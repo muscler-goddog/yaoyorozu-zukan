@@ -137,7 +137,11 @@ const renderTabs=()=>{document.body&&document.body.dataset&&(document.body.datas
  /* スマートフォン版：カテゴリ・中分類はプルダウン（PCでは CSS で隠す） */
  const spsel=`<div class="spsel"><label class="${tab!=="すべて"?"on":""}"><span>カテゴリ</span><select data-sp="c" aria-label="カテゴリ">${opt1.map(([n,c])=>`<option value="${esc(n)}"${n===tab?" selected":""}>${esc(n)}（${c}）</option>`).join("")}</select></label><label class="${sub?"on":""}"><span>中分類</span><select data-sp="s" aria-label="中分類"${opt2.length?"":" disabled"}>${opt2.length?opt2.map(([n,c])=>{const v=n==="すべて"?"":n;return `<option value="${esc(v)}"${v===sub?" selected":""}>${esc(n)}（${c}）</option>`}).join(""):`<option>${tab==="すべて"?"カテゴリを選択":"なし"}</option>`}</select></label></div>`;
  $("subtabs").innerHTML=`${spsel}<div class="crow">${row1}</div>${row2?`<div class="srow">${row2}</div>`:""}`;layerShiori();
- $("subtabs").hidden=false;typeof paintTop==="function"&&paintTop();keepSel();};
+ $("subtabs").hidden=false;renderSide();typeof paintTop==="function"&&paintTop();keepSel();};
+/* PC：左サイドバーのカテゴリ（大分類の下に中分類を並べる） */
+const renderSide=()=>{const el=$("side");if(!el)return;const n=f=>allEntries().filter(f).length;
+ const item=(attr,on,ic,col,label,c,cls)=>`<button type="button" class="${cls}" ${attr} aria-current="${on}" style="--c:${col}">${ic?`<i aria-hidden="true">${ic}</i>`:""}<span>${label}</span><small>${c}</small></button>`;
+ el.innerHTML=`<p class="side-h">カテゴリ</p>`+item('data-sg="すべて"',grp==="すべて"&&tab==="すべて","全","#c9361b","すべて",allEntries().length,"sg")+GROUPS.map(([g,cats,ic,col])=>`<div class="sgp">${item(`data-sg="${g}"`,grp===g&&tab==="すべて",ic,col,g,n(e=>inGroup(e,g)),"sg")}<div class="scs">${cats.map(c=>{const T=TABS.find(t=>t[0]===c);return T?item(`data-sc="${c}"`,tab===c,"",(TICON[c]||["","#c9a24a"])[1],c,n(e=>T[1](e)),"sc"):""}).join("")}</div></div>`).join("")};
 /* 中分類のしおり：折り返した2段目を1段目の下に重ねる（PC） */
 const layerShiori=()=>{const r=document.querySelector("#subtabs .crow");if(!r)return;const bs=[...r.querySelectorAll("button")];if(!bs.length)return;
  bs.forEach(b=>b.classList.remove("lower"));const t0=bs[0].offsetTop;bs.forEach((b,i)=>{b.style.zIndex=String(bs.length-i);if(b.offsetTop>t0+4)b.classList.add("lower")})};
@@ -314,18 +318,20 @@ const top=(showKinship=false)=>{
 </div>
 <div class="show" id="show" aria-live="polite"></div>
 </div></header>
-<form class="spsearch" id="spsearch" role="search" action="#"><div class="wrap"><label class="spq"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input id="spq" type="search" enterkeyhint="search" autocomplete="off" placeholder="名前・キーワード" aria-label="名前・キーワードで探す" value="${esc(q)}"></label><button type="button" class="spcond" id="spcond" data-open-s aria-label="属性・テーマで絞り込む">絞り込み<small></small></button></div></form>
+<form class="spsearch" id="spsearch" role="search" action="#"><div class="wrap"><label class="spq"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input id="spq" type="search" enterkeyhint="search" autocomplete="off" placeholder="名前・キーワード" aria-label="名前・キーワードで探す" value="${esc(q)}"></label><button type="button" class="spcond" id="spcond" data-open-s aria-label="カテゴリ・属性・テーマで絞り込む"><span class="spc-sp">絞り込み</span><span class="spc-pc">詳細検索</span><small></small></button></div></form>
 <div class="tabbar"><div class="wrap"><div class="tabs" id="tabs" role="tablist" aria-label="種類"></div></div></div>
-<div class="band listtop" style="padding-top:0" ${showKinship?"hidden":""}><div class="wrap fl">
+<div class="band listtop" style="padding-top:0" ${showKinship?"hidden":""}><div class="wrap fl lgrid">
+<aside class="side" id="side" aria-label="カテゴリ"></aside><div class="lmain">
 <div class="chips subtabs" id="subtabs"></div>
 <details class="gfilter" open hidden><summary>ご利益でしぼりこむ</summary><div class="chips" id="goods" style="margin-top:10px">${GOOD.map(g=>`<button data-g="${g}">${g}</button>`).join("")}</div></details>
 <div id="mzban"></div><div id="active"></div><section id="tarot-draw" aria-labelledby="tarot-draw-heading" hidden></section><h2 id="count" style="margin-top:8px"></h2>
 <div id="tarot-list-filters"></div>
 <div class="cards" id="cards"></div>
 <button type="button" id="cards-more" aria-controls="cards" hidden>さらに表示</button>
-</div></div>${showKinship?kinshipMarkup():""}`;
+</div></div></div>${showKinship?kinshipMarkup():""}`;
  renderTabs();
  document.querySelector(".tchips").addEventListener("click",e=>{const b=e.target.closest("button[data-jt]");if(!b)return;tab=b.dataset.jt;sub="";sub2="";save();renderTabs();list();document.querySelector(".tabbar").scrollIntoView({behavior:"smooth"})});
+ $("side").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;vdLeaveFav();if(b.dataset.sc!==undefined){tab=b.dataset.sc;grp=grpOf(tab)}else{grp=b.dataset.sg;tab="すべて"}sub="";sub2="";save();if(showKinship){location.hash="";return}renderTabs();list();const c=$("count");c&&c.getBoundingClientRect().top<0&&c.scrollIntoView({block:"start"})});
  $("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.disabled)return;if(KINSHIP_ENABLED&&b.hasAttribute("data-kinship")){location.hash=KINSHIP_HASH;return}vdLeaveFav();grp=b.dataset.g;tab="すべて";sub="";sub2="";save();if(showKinship){location.hash="";return}renderTabs();list()});
  {let t=0;const sq=$("spq");const run=()=>{clearTimeout(t);if(q===sq.value)return;vdLeaveFav();q=sq.value;list()};
   sq.addEventListener("input",()=>{clearTimeout(t);t=setTimeout(run,250)});
