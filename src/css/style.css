@@ -1508,3 +1508,9 @@ nav .navr{display:flex;align-items:center;gap:14px}
  [data-theme="light"] .spcond:hover{border-color:#b8903a}
  [data-theme="light"] .spgo{box-shadow:0 8px 24px rgba(60,50,30,.12)}
 }
+
+/* ===== 2026-12-09 PC：カードの文字（ふりがな・名前）を上寄せに ===== */
+@media(min-width:768px){
+ .card.vc.em{justify-content:flex-start;padding:14px 8px 12px}
+ .card.vc.em .thumb{margin:0 0 0}
+}
