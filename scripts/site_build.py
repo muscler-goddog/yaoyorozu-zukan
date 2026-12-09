@@ -8,6 +8,7 @@ src/（HTML・CSS・JS・データJSON）と img/ から、公開用のファイ
   data/shared.json  共有の一覧・注記（src/data/shared.json）
   data/index.json   一覧・検索・占いに使う項目（起動時に読む）
   data/d/<区分>.json 詳細ページ用の項目（開いたときに読む。図鑑番号200ごとに1ファイル）
+  data/db.json      データベース画面（#data）用の出典と登録日（画面を開いたときに読む）
   img/<名前>_l.webp 図鑑の画像（img/*_l.webp を 480x640・WebP品質80 に縮小。従来と同じ処理）
   img/ui/…          デザイン用画像（img/embedded/ をそのまま）
 
@@ -18,6 +19,7 @@ import io
 import json
 import re
 import subprocess
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -110,6 +112,78 @@ def sort_key(e):
     return (NOPFX.index(no[0]) if no and no[0] in NOPFX else 99, no)
 
 
+JST = timezone(timedelta(hours=9))
+# 占い専用データ（タロット）の登録日：その分類のデータが初めて書かれたコミットを、目印の文字列で探す
+FORTUNE_MARKS = {'大アルカナ': 'const tarotArcana', '小アルカナ': 'tarotDeckGroups'}
+_REG_CACHE = {}
+
+
+def _git(*a):
+    return subprocess.run(['git', *a], cwd=ROOT, capture_output=True, check=True).stdout
+
+
+def registered_dates(rev):
+    """登録日（データベース画面用）：各項目が git の履歴に初めて現れた日（日本時間・YYYY-MM-DD）。
+
+    図鑑データは「src/data/entries/<id>.json が追加されたコミット」と「data.json（分割前の正本）に
+    その id が初めて載ったコミット」のうち早いほう。履歴の最初のコミット（移行時・浅い clone の境目）に
+    すでにあった項目は、それより前の登録日が分からないので「YYYY-MM-DD以前」とする。
+    git が使えない・履歴にない（未コミットの追加など）項目は含めない（画面では「未確認」）。
+    戻り値：({id: 日付}, {占いの分類: 日付})
+    """
+    try:
+        sha = _git('rev-parse', rev).decode().strip()
+    except (OSError, subprocess.CalledProcessError):
+        return {}, {}
+    if sha in _REG_CACHE:
+        return _REG_CACHE[sha]
+    first = {}  # id -> (時刻, コミット)
+
+    def seen(i, t, c):
+        if i not in first or t < first[i][0]:
+            first[i] = (t, c)
+
+    commit = t = None
+    for line in _git('log', '--diff-filter=A', '--format=@%H %at', '--name-only', sha, '--',
+                     'src/data/entries/').decode('utf-8').splitlines():
+        if line.startswith('@'):
+            commit, t = line[1:].split()
+            t = int(t)
+        elif line.endswith('.json'):
+            seen(Path(line.strip('"')).stem, t, commit)
+    for line in _git('log', '--format=%H %at', sha, '--', 'data.json').decode().splitlines():
+        c, t = line.split()
+        key = ('data.json', c)
+        if key not in _REG_CACHE:
+            try:
+                _REG_CACHE[key] = [e['id'] for e in json.loads(_git('show', f'{c}:data.json'))['entries']]
+            except (subprocess.CalledProcessError, ValueError, KeyError, TypeError):
+                _REG_CACHE[key] = []
+        for i in _REG_CACHE[key]:
+            seen(i, int(t), c)
+    # 履歴の始まり（最初のコミット・浅い clone の境目）
+    edge = set(_git('rev-list', '--max-parents=0', sha).decode().split())
+    try:
+        sh = ROOT / _git('rev-parse', '--git-path', 'shallow').decode().strip()
+        if sh.exists():
+            edge |= set(sh.read_text().split())
+    except (OSError, subprocess.CalledProcessError):
+        pass
+
+    def day(t, c):
+        d = datetime.fromtimestamp(t, JST).strftime('%Y-%m-%d')
+        return d + '以前' if c in edge else d
+
+    dates = {i: day(t, c) for i, (t, c) in first.items()}
+    fortune = {}
+    for k, mark in FORTUNE_MARKS.items():
+        out = _git('log', '--reverse', f'-S{mark}', '--format=%H %at', sha, '--', 'src').decode().split()
+        if out:
+            fortune[k] = day(int(out[1]), out[0])
+    _REG_CACHE[sha] = (dates, fortune)
+    return dates, fortune
+
+
 def read_entries(r):
     paths = r.list('src/data/entries', '.json')
     raw = r.many(paths) if hasattr(r, 'many') else {p: r.bytes(p) for p in paths}
@@ -182,6 +256,13 @@ def build_site(r=None, img_cache=None):
     out['data/shared.json'] = r.bytes('src/data/shared.json')
     json.loads(out['data/shared.json'])  # 構文確認
     out['data/index.json'] = dumps({'e': index, 'x': energy, 'd': where}).encode()
+    # データベース画面用：出典（src）と登録日（git の履歴から）。起動時には読まない
+    reg, freg = registered_dates(getattr(r, 'sha', 'HEAD'))
+    out['data/db.json'] = dumps({
+        's': {e['id']: e.get('src') or '' for e in entries},
+        'r': {e['id']: reg[e['id']] for e in entries if e['id'] in reg},
+        'f': freg,
+    }).encode()
     for sk, d in shards.items():
         out[f'data/d/{sk}.json'] = dumps(d).encode()
     ver = {p: h(b) for p, b in out.items() if p.startswith('data/')}

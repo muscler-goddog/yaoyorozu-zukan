@@ -404,8 +404,43 @@ nav .navr{display:flex;align-items:center;gap:14px}
 }
 
 .dpage{padding:28px 18px 60px}.dpage h1{font-size:22px;color:var(--gold2);letter-spacing:.1em;margin:0 0 10px}.dpage p{font-size:14px;color:var(--mut)}
-.dbtn{display:flex;align-items:center;gap:14px;margin:14px 0}.dbtn .sgo{width:auto;padding:0 30px;min-height:48px;font-size:16px}#dmsg{font-size:13px;color:var(--gold2)}
-#dtsv{width:100%;height:60vh;background:#0a0806;color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:10px;font:12px/1.5 ui-monospace,Menlo,monospace;white-space:pre;overflow:auto}
+/* データベース（#data）：表形式の一覧。スマホ（700px以下）は1件1ブロックで縦に並べる */
+.db{max-width:1400px}.db .db-lead{margin:0 0 14px;line-height:1.7}
+.db-tools{display:grid;gap:10px;margin:0 0 14px}
+.db-tools input,.db-tools select,.db-act button{font:14px "Noto Sans JP",sans-serif;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:6px;min-height:40px;padding:0 10px}
+.db-tools input{width:100%;font-size:16px}.db-tools input:focus,.db-tools select:focus{outline:2px solid var(--gold);outline-offset:1px}
+.db-sel{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px}.db-sel select{width:100%;min-width:0;cursor:pointer}
+.db-act{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}#dbcount{font-size:15px;color:var(--gold2);margin-right:auto;font-weight:700}
+.db-act button{cursor:pointer;padding:0 16px}.db-act button:hover{border-color:var(--gold);color:var(--gold2)}#dbcsv{border-color:var(--gold);color:var(--gold2)}
+#dmsg{flex-basis:100%;font-size:13px;color:var(--gold2)}#dmsg:empty{display:none}
+.db-table{width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.55}
+.db-table th{position:sticky;top:var(--db-top,60px);z-index:2;background:var(--panel);border-bottom:2px solid var(--line);padding:0;text-align:left;white-space:nowrap}
+.db-table th button{all:unset;box-sizing:border-box;display:block;width:100%;padding:9px 8px;cursor:pointer;color:var(--mut);font-size:12.5px;font-weight:700}
+.db-table th button:hover,.db-table th[aria-sort=ascending] button,.db-table th[aria-sort=descending] button{color:var(--gold2)}
+.db-table th button:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.db-table th[aria-sort=ascending] button::after{content:" ▲";font-size:10px}.db-table th[aria-sort=descending] button::after{content:" ▼";font-size:10px}
+.db-table td{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.db-table tbody tr:hover td{background:color-mix(in srgb,var(--gold) 7%,transparent)}
+.db-no{color:var(--mut);text-align:right;font-variant-numeric:tabular-nums;width:3.5em}.db-h-no button{text-align:right}
+.db-name{min-width:8em}.db-name a{font-weight:700;text-decoration:none}.db-name a:hover{text-decoration:underline}
+.db-c{white-space:nowrap}.db-region{min-width:7em}.db-src{color:var(--mut);font-size:12.5px;min-width:14em}.db-date{white-space:nowrap;font-variant-numeric:tabular-nums}
+.db-table td.na{color:var(--mut);opacity:.75}.db-empty td{text-align:center;color:var(--mut);padding:30px 8px}
+@media(max-width:700px){
+ .dpage.db{padding:20px 12px 50px}.db-sel{grid-template-columns:1fr 1fr}
+ .db-act button{flex:1 1 auto}#dbcount{flex-basis:100%}
+ .db-table thead{display:none}.db-table,.db-table tbody{display:block}
+ .db-table tr{display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 0;position:relative;padding:10px 4px 10px 3.1em;border-bottom:1px solid var(--line)}
+ .db-table tr::before{content:"";order:3;flex-basis:100%;height:0}
+ .db-table td{display:block;padding:0;border:0;min-width:0;font-size:12.5px;color:var(--mut)}
+ .db-no{position:absolute;left:0;top:12px;width:2.6em;font-size:11px}
+ .db-name{order:1;flex-basis:100%;font-size:16px}
+ .db-c{order:2;white-space:normal}.db-kind::before,.db-sub::before{content:"／";opacity:.7}
+ .db-region{order:4;min-width:0;margin-right:12px}.db-region::before{content:"国・地域：";opacity:.7}
+ .db-date{order:4}.db-date::before{content:"登録日：";opacity:.7}
+ .db-src{order:5;flex-basis:100%;min-width:0;font-size:12px}.db-src::before{content:"出典：";opacity:.7}
+ .db-table td.na{opacity:.8}
+ .db-empty{display:block!important;padding:0!important}.db-empty::before{display:none}.db-empty td{text-align:center;padding:24px 0!important}
+}
 
 .sgrid.attr .st i{border-radius:50%}.sgrid.attr .st span{display:none}.sgrid.attr{grid-template-columns:repeat(6,1fr)}
 .facts .pk.at{border-color:var(--gold)}
