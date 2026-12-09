@@ -178,9 +178,10 @@ const renderTabs=()=>{document.body&&document.body.dataset&&(document.body.datas
  $("subtabs").innerHTML=`${spsel}<div class="crow">${row1}</div>${row2?`<div class="srow">${row2}</div>`:""}`;layerShiori();
  $("subtabs").hidden=false;renderSide();typeof paintTop==="function"&&paintTop();keepSel();};
 /* PC：左サイドバーのカテゴリ（大分類 › 中分類 › 小分類 のツリー。▸で開閉、選択中の枝は自動で開く） */
-const sideOpen=new Set();
+const sideOpen=new Set();let sideLast="";
 const renderSide=()=>{const el=$("side");if(!el)return;const n=f=>allEntries().filter(f).length;
- if(grp!=="すべて")sideOpen.add("g:"+grp);if(tab!=="すべて")sideOpen.add("c:"+tab);
+ /* 選んだ分類が変わったときだけ、その枝を自動で開く（閉じた状態は再描画で戻さない） */
+ const pk=grp+"|"+tab;if(pk!==sideLast){sideLast=pk;if(grp!=="すべて")sideOpen.add("g:"+grp);if(tab!=="すべて")sideOpen.add("c:"+tab)}
  const CHEV='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5L10.5 8 6 12.5"/></svg>';
  const tog=(key,label,has)=>has?`<button type="button" class="stg" data-tg="${esc(key)}" aria-expanded="${sideOpen.has(key)}" aria-label="${esc(label)}の内訳を開閉">${CHEV}</button>`:`<span class="stg-sp" aria-hidden="true"></span>`;
  const item=(attr,on,ic,col,label,c,cls)=>`<button type="button" class="${cls}" ${attr} aria-current="${on}" style="--c:${col}">${ic?`<i aria-hidden="true">${ic}</i>`:""}<span>${label}</span><small>${c}</small></button>`;
@@ -377,8 +378,11 @@ const top=(showKinship=false)=>{
 </div></div></div>${showKinship?kinshipMarkup():""}`;
  renderTabs();
  document.querySelector(".tchips").addEventListener("click",e=>{const b=e.target.closest("button[data-jt]");if(!b)return;tab=b.dataset.jt;sub="";sub2="";save();renderTabs();list();document.querySelector(".tabbar").scrollIntoView({behavior:"smooth"})});
- $("side").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
-  if(b.dataset.tg!==undefined){const k=b.dataset.tg,o=!sideOpen.has(k);o?sideOpen.add(k):sideOpen.delete(k);const p=b.closest(".sgp,.scp");p&&p.classList.toggle("open",o);b.setAttribute("aria-expanded",o);return}
+ $("side").addEventListener("click",e=>{let b=e.target.closest("button");if(!b)return;
+  /* 選択中の分類をもう一度押したら、その枝を開閉する */
+  let tg=b.dataset.tg!==undefined?b:null;
+  if(!tg&&b.getAttribute("aria-current")==="true"&&b.dataset.ss===undefined)tg=b.parentNode.querySelector(".stg");
+  if(tg){b=tg;const k=b.dataset.tg,o=!sideOpen.has(k);o?sideOpen.add(k):sideOpen.delete(k);const p=b.closest(".sgp,.scp");p&&p.classList.toggle("open",o);b.setAttribute("aria-expanded",o);return}
   vdLeaveFav();if(b.dataset.sc!==undefined){tab=b.dataset.sc;grp=grpOf(tab);sub=b.dataset.ss||""}else{grp=b.dataset.sg;tab="すべて";sub=""}sub2="";save();if(showKinship){location.hash="";return}renderTabs();list();const c=$("count");c&&c.getBoundingClientRect().top<0&&c.scrollIntoView({block:"start"})});
  $("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.disabled)return;if(KINSHIP_ENABLED&&b.hasAttribute("data-kinship")){location.hash=KINSHIP_HASH;return}vdLeaveFav();grp=b.dataset.g;tab="すべて";sub="";sub2="";save();if(showKinship){location.hash="";return}renderTabs();list()});
  {let t=0;const sq=$("spq");const run=()=>{clearTimeout(t);if(q===sq.value)return;vdLeaveFav();q=sq.value;list()};
