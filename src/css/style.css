@@ -1696,3 +1696,11 @@ nav .navr{display:flex;align-items:center;gap:14px}
  [data-theme="light"] .sbody .sgrid.attr .st.on i{background:color-mix(in srgb,var(--ec) 70%,#fff);box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--ec) 85%,#000);color:#fff}
  [data-theme="light"] .sbody .sgrid.attr .st.on i::before{border-color:color-mix(in srgb,var(--ec) 60%,transparent)}
 }
+
+/* ===== 2026-12-09 PC：種子（梵字）はカード左上に小さく ===== */
+.card .bonji{display:none}
+@media(min-width:768px){
+ .card.vc .bonji{display:block;position:absolute;top:9px;left:10px;width:20px;height:20px;z-index:2;color:#c9a24a;opacity:.85}
+ .card.vc .bonji svg{display:block;width:100%;height:100%;fill:currentColor}
+ [data-theme="light"] .card.vc .bonji{color:#8a6a24;opacity:.9}
+}
