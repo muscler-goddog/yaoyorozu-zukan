@@ -41,19 +41,19 @@ const profile=e=>{const src=PROF[e.id]||e.facts;const k=kd(e);PSHOWN=new Set();c
  else if(k==="神具・法具"){add("ゆかりの神仏",pick(/^ゆかりの神仏$/,1));add("使われる場面",pick(/^使われる場面$/,1))}
  else if(k==="縁起物"){add("ご利益（言い伝え）",pick(/^ご利益（言い伝え）$/,1));add("ゆかりの行事・場所",pick(/^ゆかりの行事・場所$/,1))}
  else if(k==="宇宙的存在"){add("実際の天体",pick(/^(本物の天体|実際の金星)$/,1));add("語られている説",pick(/^(説の内容|スピリチュアル)$/,1))}
- const rows=[["名称",`<span class="nmw">${fitName(e.name,13)}</span>`],["読み方",esc(e.yomi)],["別名・異称",esc(al.join("、"))],["分類",esc(cl)],["系統・文化圏",esc(culture(e))],["属性",e.at.map(a=>`<a class="pk at" href="#" data-goa="${esc(a)}">${esc(a)}</a>`).join("")],["概要",esc(e.short)],["象徴",esc(sym)],...X,
+ const rows=[["名称",`<span class="nmw">${fitName(e.name,13)}</span>`],["読み方",esc(e.yomi)],["別名・異称",esc(al.join("、"))],["分類",esc(cl)],["系統・文化圏",esc(culture(e))],["属性",e.at.map(a=>`<a class="pk at" href="#" data-goa="${esc(a)}">${esc(a)}</a>`).join("")],["象徴",esc(e.shocho||"")],["概要",esc(e.short)],["シンボル・持ち物",esc(sym)],...X,
   ["テーマ",chip(e.en,"")+chip(e.sh," shd")],["関連項目",relList(e)]];
  return rows.filter(r=>r[1])};
 
 const profileMarkup=e=>{
- const common=["分類","系統・文化圏","別名・異称","属性","概要","象徴"];
+ const common=["分類","系統・文化圏","別名・異称","属性","象徴","概要","シンボル・持ち物"];
  const other=["テーマ","関連項目"];
  const rows=profile(e);
  const commonRows=common.map(label=>rows.find(([key])=>key===label)).filter(Boolean);
  const otherRows=rows.filter(([key])=>other.includes(key));
  const specificRows=rows.filter(([key])=>!common.includes(key)&&!other.includes(key)&&key!=="名称"&&key!=="読み方");
  const group=(title,items,extraClass="")=>`<section class="prof-group${extraClass}"><h3>${esc(title)}</h3>${items.length?`<dl>${items.map(([key,value])=>`<dt>${esc(key)}</dt><dd>${value}</dd>`).join("")}</dl>`:"<p>表示できる固有情報はありません。</p>"}</section>`;
- return `<section class="facts prof"><h2 class="ptitle">基本情報</h2><div class="prof-groups">${group("共通プロフィール",commonRows)}${group(kd(e)+"の固有プロフィール",specificRows)}${otherRows.length?group("その他の情報",otherRows," prof-group--other"):""}</div><p class="pnote">※属性とテーマは、伝承や象徴をもとにした図鑑独自の解釈です。</p></section>`;
+ return `<section class="facts prof"><h2 class="ptitle">基本情報</h2><div class="prof-groups">${group("共通プロフィール",commonRows)}${group(kd(e)+"の固有プロフィール",specificRows)}${otherRows.length?group("その他の情報",otherRows," prof-group--other"):""}</div><p class="pnote">※属性・象徴・テーマは、伝承や象徴をもとにした図鑑独自の解釈です。</p></section>`;
 };
 
 /* 詳細情報：既存データを DETAIL_SETS の項目へ振り分けて、開いた状態で表示（データのない項目は出さない） */
