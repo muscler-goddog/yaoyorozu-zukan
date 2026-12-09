@@ -178,16 +178,17 @@ const renderTabs=()=>{document.body&&document.body.dataset&&(document.body.datas
  $("subtabs").innerHTML=`${spsel}<div class="crow">${row1}</div>${row2?`<div class="srow">${row2}</div>`:""}`;layerShiori();
  $("subtabs").hidden=false;renderSide();typeof paintTop==="function"&&paintTop();keepSel();};
 /* PC：左サイドバーのカテゴリ（大分類 › 中分類 › 小分類 のツリー。▸で開閉、選択中の枝は自動で開く） */
+const SIDE_SYM={"神・仏":"神","神獣・神使":"神獣・霊獣","霊":"妖怪","宇宙":"宇宙的存在","自然":"花","占い":"星座","エネルギー":"気・オーラ","神秘":"図形","科学":"元素"};
 const sideOpen=new Set();let sideLast="";
 const renderSide=()=>{const el=$("side");if(!el)return;const n=f=>allEntries().filter(f).length;
  /* 選んだ分類が変わったときだけ、その枝を自動で開く（閉じた状態は再描画で戻さない） */
  const pk=grp+"|"+tab;if(pk!==sideLast){sideLast=pk;if(grp!=="すべて")sideOpen.add("g:"+grp);if(tab!=="すべて")sideOpen.add("c:"+tab)}
  const CHEV='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5L10.5 8 6 12.5"/></svg>';
  const tog=(key,label,has)=>has?`<button type="button" class="stg" data-tg="${esc(key)}" aria-expanded="${sideOpen.has(key)}" aria-label="${esc(label)}の内訳を開閉">${CHEV}</button>`:`<span class="stg-sp" aria-hidden="true"></span>`;
- const item=(attr,on,ic,col,label,c,cls)=>`<button type="button" class="${cls}" ${attr} aria-current="${on}" style="--c:${col}">${ic?`<i aria-hidden="true">${ic}</i>`:""}<span>${label}</span><small>${c}</small></button>`;
- el.innerHTML=`<p class="side-h">カテゴリ</p>`+`<div class="srw">${tog("","",false)}${item('data-sg="すべて"',grp==="すべて"&&tab==="すべて","全","#c9361b","すべて",allEntries().length,"sg")}</div>`+GROUPS.map(([g,cats,ic,col])=>{const gk="g:"+g;
-  return `<div class="sgp${sideOpen.has(gk)?" open":""}"><div class="srw">${tog(gk,g,true)}${item(`data-sg="${g}"`,grp===g&&tab==="すべて",ic,col,g,n(e=>inGroup(e,g)),"sg")}</div><div class="scs">${cats.map(c=>{const T=TABS.find(t=>t[0]===c);if(!T)return"";const ck="c:"+c,subs=T[2]||[];
-   return `<div class="scp${sideOpen.has(ck)?" open":""}"><div class="srw">${tog(ck,c,subs.length>0)}${item(`data-sc="${c}"`,tab===c&&!sub,"",(TICON[c]||["","#c9a24a"])[1],c,n(e=>T[1](e)),"sc")}</div>${subs.length?`<div class="sss">${subs.map(([s,f])=>item(`data-sc="${c}" data-ss="${esc(s)}"`,tab===c&&sub===s,"","",s,n(e=>T[1](e)&&f(e)),"ss")).join("")}</div>`:""}</div>`}).join("")}</div></div>`}).join("")};
+ const item=(attr,on,ic,col,label,c,cls)=>`<button type="button" class="${cls}" ${attr} aria-current="${on}" style="--c:${col}">${ic?`<i class="sym" data-m="${ic}" aria-hidden="true"></i>`:""}<span>${label}</span><small>${c}</small></button>`;
+ el.innerHTML=`<p class="side-h">カテゴリ</p>`+`<div class="srw">${tog("","",false)}${item('data-sg="すべて"',grp==="すべて"&&tab==="すべて","すべて","#c9361b","すべて",allEntries().length,"sg")}</div>`+GROUPS.map(([g,cats,ic,col])=>{const gk="g:"+g;
+  return `<div class="sgp${sideOpen.has(gk)?" open":""}"><div class="srw">${tog(gk,g,true)}${item(`data-sg="${g}"`,grp===g&&tab==="すべて",SIDE_SYM[g]||cats[0]||"すべて",col,g,n(e=>inGroup(e,g)),"sg")}</div><div class="scs">${cats.map(c=>{const T=TABS.find(t=>t[0]===c);if(!T)return"";const ck="c:"+c,subs=T[2]||[];
+   return `<div class="scp${sideOpen.has(ck)?" open":""}"><div class="srw">${tog(ck,c,subs.length>0)}${item(`data-sc="${c}"`,tab===c&&!sub,c,(TICON[c]||["","#c9a24a"])[1],c,n(e=>T[1](e)),"sc")}</div>${subs.length?`<div class="sss">${subs.map(([s,f])=>item(`data-sc="${c}" data-ss="${esc(s)}"`,tab===c&&sub===s,"","",s,n(e=>T[1](e)&&f(e)),"ss")).join("")}</div>`:""}</div>`}).join("")}</div></div>`}).join("")};
 /* 中分類のしおり：折り返した2段目を1段目の下に重ねる（PC） */
 const layerShiori=()=>{const r=document.querySelector("#subtabs .crow");if(!r)return;const bs=[...r.querySelectorAll("button")];if(!bs.length)return;
  bs.forEach(b=>b.classList.remove("lower"));const t0=bs[0].offsetTop;bs.forEach((b,i)=>{b.style.zIndex=String(bs.length-i);if(b.offsetTop>t0+4)b.classList.add("lower")})};
@@ -371,7 +372,7 @@ const top=(showKinship=false)=>{
 <aside class="side" id="side" aria-label="カテゴリ"></aside><div class="lmain">
 <div class="chips subtabs" id="subtabs"></div>
 <details class="gfilter" open hidden><summary>ご利益でしぼりこむ</summary><div class="chips" id="goods" style="margin-top:10px">${GOOD.map(g=>`<button data-g="${g}">${g}</button>`).join("")}</div></details>
-<div id="mzban"></div><div class="thstrip" id="thstrip" role="group" aria-label="テーマで探す"><span class="thl">テーマで探す</span>${NE.filter(([n])=>THEME_ICON[n]).map(([n])=>`<button type="button" data-th="${n}" aria-pressed="false">${themeSvg(n)}<span>${n}</span></button>`).join("")}</div><div id="active"></div><section id="tarot-draw" aria-labelledby="tarot-draw-heading" hidden></section><h2 id="count" style="margin-top:8px"></h2>
+<div id="mzban"></div><div class="thstrip" id="thstrip" role="group" aria-label="テーマで探す"><span class="thl">テーマで探す</span>${NE.filter(([n])=>THEME_ICON[n]).map(([n])=>`<button type="button" data-th="${n}" aria-pressed="false" style="--tc:${THEME_COL[n]}" title="${n}" aria-label="${n}">${themeSvg(n)}<span>${n}</span></button>`).join("")}</div><div id="active"></div><section id="tarot-draw" aria-labelledby="tarot-draw-heading" hidden></section><h2 id="count" style="margin-top:8px"></h2>
 <div id="tarot-list-filters"></div>
 <div class="cards" id="cards"></div>
 <button type="button" id="cards-more" aria-controls="cards" hidden>さらに表示</button>
