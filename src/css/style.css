@@ -1533,3 +1533,10 @@ nav .navr{display:flex;align-items:center;gap:14px}
  [data-theme="light"] .card.vc.em:hover{border-top-color:rgba(0,0,0,.2)!important}
  [data-theme="light"] .card.vc .thm svg{color:var(--tc)}
 }
+
+/* ===== 2026-12-09 PC：カードの枠はカーソルを乗せたとき（キーボード選択時）だけ表示 ===== */
+@media(min-width:768px){
+ .card.vc.em,[data-theme="light"] .card.vc.em{border-color:transparent!important;transition:border-color .15s,background-color .15s}
+ .card.vc.em:hover,.card.vc.em:focus-visible{border-color:rgba(201,162,74,.75)!important;outline:none}
+ [data-theme="light"] .card.vc.em:hover,[data-theme="light"] .card.vc.em:focus-visible{border-color:rgba(138,106,42,.7)!important}
+}
