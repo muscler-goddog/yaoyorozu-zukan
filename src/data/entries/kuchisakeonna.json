@@ -16,7 +16,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "1979年ごろ、岐阜県から全国の子どもたちの間に一気に広まった都市伝説です。マスクをした女の人が「わたし、きれい？」とたずね、マスクを外すと口が耳まで裂けていた、という話で、多くの学校で集団下校が行われるほどの騒ぎになりました。",
 "secs": [["おまじない","「ポマード」と三回唱えると逃げる、べっこう飴が好きなのでそれを渡すと助かる、などの対処法も一緒に広まりました。"],["現代の妖怪","テレビや口コミで広まった、昭和を代表する「現代の妖怪」として、今もよく語られています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["学校の怪談",[["トイレの花子さん","学校の怪談","hanakosan"]]]],
+"rel": [["妖怪",{"$ref":"RYO"}],["学校の怪談",[["トイレの花子さん","学校の怪談","hanakosan"],["牛女","妖怪","ushionna"]]]],
 "src": "各地の民間伝承、妖怪画、現代の都市伝説。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a mysterious woman in a long coat and white face mask standing under a flickering streetlight on a 1970s Japanese street at dusk, eerie atmosphere, not gory, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
 "energy": [[],["嫉妬","恐れ"]],

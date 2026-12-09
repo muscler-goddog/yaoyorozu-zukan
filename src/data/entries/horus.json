@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "オシリスとイシスの息子で、ハヤブサの姿で表される天空の神です。父を殺した叔父セトと長い戦いを続け、ついに勝って王座を取り戻しました。ファラオは地上に現れたホルスだと考えられていました。",
 "secs": [["ホルスの目","セトとの戦いで傷つけられた左目は、のちに癒やされたと伝えられます。そこから「ホルスの目（ウジャト）」は、守りと回復のシンボルとして、お守りや装飾品に描かれました。"],["右目は太陽、左目は月","ホルスの右目は太陽、左目は月を表すとも考えられました。"]],
-"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["ゆかりの神",[["イシス","母","isis"],["ラー","同じハヤブサの姿の太陽神","ra"],["ホルスの四人の息子","子","sonsofhorus"],["ミン","エジプト神話の神","min"]]]],
+"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["ゆかりの神",[["イシス","母","isis"],["ラー","同じハヤブサの姿の太陽神","ra"],["ホルスの四人の息子","子","sonsofhorus"],["ミン","エジプト神話の神","min"],["ソカル","エジプト神話の神","sokar"]]]],
 "src": "古代エジプトの神話と信仰（ピラミッド・テキスト、死者の書など）。",
 "prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, Horus, a falcon-headed sky god with the double crown, holding an ankh, the Eye of Horus glowing above him, deep blue sky with gold stars, profile view, hieroglyph-like decorative borders without readable text, no text. --ar 3:4"
 }

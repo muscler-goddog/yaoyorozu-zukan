@@ -15,7 +15,7 @@
 "gnote": "六道の一つ「修羅道」は、争いが絶えない阿修羅の世界のことです。",
 "lead": "もとはインド神話で神々と戦うアスラで、帝釈天と激しい戦いを繰り返したとされます。仏教ではお釈迦さまの教えに触れて、仏法を守る八部衆の一員になりました。",
 "secs": [["興福寺の阿修羅像","奈良・興福寺の阿修羅像（国宝、奈良時代）は、3つの顔と細い6本の腕をもち、少年のような悩ましげな表情で知られます。戦いの神でありながら、悔い改めて仏に向かう心を表しているともいわれます。"],["修羅場","激しい争いの場を「修羅場」というのは、阿修羅が帝釈天と戦い続けた場所に由来します。"]],
-"rel": [["戦った相手",[["帝釈天","神々の王","taishaku"]]],["修羅道を救う観音",[["十一面観音","修羅道の担当","juichimen"]]]],
+"rel": [["戦った相手",[["帝釈天","神々の王","taishaku"]]],["修羅道を救う観音",[["十一面観音","修羅道の担当","juichimen"],["アスラ","悪魔","asura"]]]],
 "src": "仏典、興福寺の情報。",
 "prompt": "Classical Japanese Buddhist painting, mineral pigments and gold, Ashura, youthful guardian deity with three faces and six slender arms, the upper hands holding a sun disc and a moon disc, wistful earnest expression, standing on a lotus, terracotta red, ochre and gold palette, inspired by Nara-period dry-lacquer sculpture, no text, no modern elements, no anime style. --ar 3:4",
 "energy": [["勇気"],["怒り"]]

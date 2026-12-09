@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ジャッカルの頭をもつ死者の神で、ミイラづくりを司り、墓を守り、死者の魂を冥界へ案内する役目をもっていました。墓地のまわりをうろつくジャッカルを見た人々が、墓の守り神として信仰するようになったと考えられています。",
 "secs": [["心臓の計量","『死者の書』では、死者の心臓を、真理の女神マアトの羽と天秤にかける場面が描かれます。アヌビスはこの天秤を見守り、心臓が羽より重ければ、怪物アメミットに食べられてしまうとされました。"],["黒い色","アヌビスの黒い色は、ミイラの色であると同時に、ナイル川が運ぶ肥えた黒い土の色でもあり、再生のシンボルとされました。"]],
-"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["ゆかりの存在",[["ハデス","ギリシャの冥界の王","hades"],["アズラエル","死を司る天使","azrael"],["ホルスの四人の息子","エジプト神話の神々","sonsofhorus"],["ウプウアウト","エジプト神話の神","wepwawet"]]]],
+"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["ゆかりの存在",[["ハデス","ギリシャの冥界の王","hades"],["アズラエル","死を司る天使","azrael"],["ホルスの四人の息子","エジプト神話の神々","sonsofhorus"],["ウプウアウト","エジプト神話の神","wepwawet"],["メレトセゲル","エジプト神話の神","meretseger"]]]],
 "src": "古代エジプトの神話と信仰（ピラミッド・テキスト、死者の書など）。",
 "prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, Anubis, a jackal-headed god in black and gold collar holding scales that weigh a heart against a feather, inside a torch-lit tomb chamber, profile view, hieroglyph-like decorative borders without readable text, no text. --ar 3:4"
 }

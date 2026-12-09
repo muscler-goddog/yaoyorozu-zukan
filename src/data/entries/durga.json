@@ -16,7 +16,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "どんな神にも倒せない水牛の魔神マヒシャースラが天界を支配したとき、神々の怒りの光が集まって生まれた女神です。神々からそれぞれの武器を授かり、十本の腕にそれを持ち、獅子に乗って戦い、ついに魔神を倒しました。シヴァの妻パールヴァティーの戦う姿ともされます。",
 "secs": [["ドゥルガー・プージャー","秋に行われるドゥルガー・プージャーは、とくにベンガル地方で盛大に祝われ、町じゅうに華やかなドゥルガー像がかざられます。"]],
-"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["ゆかりの神",[["カーリー","怒りから生まれた","kali"],["パールヴァティー","同じ女神の別の姿","parvati"],["シヴァ","夫","shiva"]]]],
+"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["ゆかりの神",[["カーリー","怒りから生まれた","kali"],["パールヴァティー","同じ女神の別の姿","parvati"],["シヴァ","夫","shiva"],["マヒシャ","悪魔","mahisha"]]]],
 "src": "ヴェーダ、『マハーバーラタ』『ラーマーヤナ』、プラーナ文献。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Durga, a radiant ten-armed warrior goddess riding a lion and holding the weapons of the gods, triumphant over a buffalo demon, golden light, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

@@ -16,7 +16,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "ふつうの女性に見えますが、後頭部の髪の中にもう一つ大きな口があり、髪がへびのように動いて食べ物をその口へ運ぶという妖怪です。江戸時代の『絵本百物語』では、継子にごはんを与えずに死なせてしまった継母の頭に、口ができたという話が書かれています。",
 "secs": [["少食の嫁","「ごはんを食べない嫁がほしい」と言った男が嫁をもらうと、実は二口女だった、という昔話もあります。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの妖怪",[["ろくろ首","首の妖怪","rokurokubi"],["のっぺらぼう","顔の妖怪","nopperabo"]]]],
+"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの妖怪",[["ろくろ首","首の妖怪","rokurokubi"],["のっぺらぼう","顔の妖怪","nopperabo"],["絡新婦","妖怪","jorogumo"]]]],
 "src": "各地の民間伝承、妖怪画、現代の都市伝説。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, an Edo-period woman whose long black hair parts to reveal a second mouth on the back of her head, hair strands reaching for rice balls, eerie but not gory, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
 "energy": [[],["欲","うそ"]]

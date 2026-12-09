@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "オーディンの息子で、雷と嵐を司る力持ちの神です。投げても必ず手元に戻ってくるハンマー「ミョルニル」で、神々や人間をおびやかす巨人たちと戦いました。農民たちにとくに人気があり、ハンマーの形のお守りが北欧各地で見つかっています。",
 "secs": [["木曜日","英語の木曜日（Thursday）は「トールの日」という意味です。日本語の木曜日は木星から来ていますが、木星（ジュピター）もトールと同じ雷の神ゼウスにつながっています。"],["ラグナロク","世界の終わりの戦い「ラグナロク」で、トールは大蛇ヨルムンガンドと戦って倒しますが、その毒を浴びて九歩進んだところで倒れると予言されています。"]],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["雷の神々",[["ゼウス","ギリシャの雷神","zeus"],["雷神","日本の雷神","raijin"],["帝釈天","インドの雷神インドラ","taishaku"]]],["ゆかりの神",[["オーディン","父","odin"],["ミョルニル","神具・法具","mjolnir"],["タングリスニ","神使","tanngrisnir"],["タングニョースト","神使","tanngnjostr"],["スリュム","北欧神話の巨人","thrym"],["ヒュミル","北欧神話の巨人","hymir"]]]],
+"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["雷の神々",[["ゼウス","ギリシャの雷神","zeus"],["雷神","日本の雷神","raijin"],["帝釈天","インドの雷神インドラ","taishaku"]]],["ゆかりの神",[["オーディン","父","odin"],["ミョルニル","神具・法具","mjolnir"],["タングリスニ","神使","tanngrisnir"],["タングニョースト","神使","tanngnjostr"],["スリュム","北欧神話の巨人","thrym"],["ヒュミル","北欧神話の巨人","hymir"],["フルングニル","北欧神話の存在","hrungnir"],["ウートガルザ・ロキ","北欧神話の存在","utgardaloki"]]]],
 "src": "『詩のエッダ』、スノッリ『散文のエッダ』（13世紀）。",
 "prompt": "Epic Nordic illustration inspired by Viking-age carvings and Romantic painting, Thor, the red-bearded thunder god swinging a short-handled hammer crackling with lightning, a chariot drawn by two goats in a storm, aurora sky and fjord, original design, not based on any film, comic or game character, no text. --ar 3:4"
 }

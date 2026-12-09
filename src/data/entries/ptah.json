@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "古代エジプトの都メンフィスで信仰された創造神で、心で考え、ことばで名前を呼ぶことによって世界をつくったといわれます。職人や建築家の守り神とされました。",
 "secs": [["聖牛アピス","メンフィスでは、聖なる牛アピスがプタハの魂の現れとして大切に飼われていました。"],["エジプトの名前","「エジプト」という名前は、メンフィスにあったプタハの神殿の呼び名から来たという説があります。"]],
-"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["ゆかりの神",[["セクメト","妻","sekhmet"],["アピス","神使","apis"],["ネフェルトゥム","子","nefertum"],["イムホテプ","エジプト神話の神","imhotep"]]]],
+"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["ゆかりの神",[["セクメト","妻","sekhmet"],["アピス","神使","apis"],["ネフェルトゥム","子","nefertum"],["イムホテプ","エジプト神話の神","imhotep"],["ソカル","エジプト神話の神","sokar"]]]],
 "src": "古代エジプトの神話と信仰。",
 "prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, Ptah, a calm creator god in close-fitting robes holding a composite scepter in a temple of craftsmen, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

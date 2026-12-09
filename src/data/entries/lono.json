@@ -16,7 +16,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ハワイの四大神の一柱で、豊穣と雨、平和をつかさどります。毎年秋から冬にかけての収穫祭マカヒキの期間は、戦いが禁じられ、ロノをたたえる祭りが行われました。",
 "secs": [["ポリネシアの神々","ポリネシアの神々の名前や役割は、ハワイ、ニュージーランドなど島ごとに少しずつ異なります。"]],
-"rel": [["ゆかりの存在",[["ペレ","ハワイの女神","pele"],["トゥ","戦いの神","tu"]]]],
+"rel": [["ゆかりの存在",[["ペレ","ハワイの女神","pele"],["トゥ","戦いの神","tu"],["カーネ","ハワイの神","kanehawaii"],["クー","ハワイの神","ku"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ロノ, Polynesian deity, 雨雲, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","安らぎ"],[]],
