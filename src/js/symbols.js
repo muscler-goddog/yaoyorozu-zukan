@@ -9,7 +9,8 @@ const symArt=(()=>{
  const hex=(r,rot=-90,n=6)=>[...Array(n)].map((_,i)=>P(r,rot+i*360/n));
  /* 花・種：六角格子の円 */
  const lattice=(r,rings)=>{const out=[[0,0]];for(let k=1;k<=rings;k++)for(let s=0;s<6;s++)for(let j=0;j<k;j++){const a=(s*60-90)*Math.PI/180,b=((s+2)*60-90)*Math.PI/180;out.push([r*(k*Math.cos(a)+j*Math.cos(b)),r*(k*Math.sin(a)+j*Math.sin(b))])}return out};
- const flower=()=>{const r=20,pts=lattice(r,2);return `<defs><clipPath id="sym-fol"><circle cx="110" cy="104" r="${3*r}"/></clipPath></defs>${circ(110,104,3*r,".1")}<g clip-path="url(#sym-fol)">${lattice(r,3).map(([x,y])=>circ(C[0]+x,C[1]+y,r)).join("")}</g>${circ(110,104,3*r)}${circ(110,104,3*r+5)}`};
+ /* 生命の花：19の円と外周の円だけ（小さな一覧カードでも潰れないように） */
+ const flower=()=>{const r=21;return `<g stroke-width="2.4">${lattice(r,2).map(([x,y])=>circ(C[0]+x,C[1]+y,r)).join("")}</g>`+circ(110,104,3*r)};
  const seed=()=>{const r=25;return circ(110,104,2*r,".1")+lattice(r,1).map(([x,y])=>circ(C[0]+x,C[1]+y,r)).join("")+circ(110,104,2*r)+circ(110,104,2*r+5)};
  const vesica=()=>{const r=42,d=21,h=Math.sqrt(r*r-d*d);return `<path d="M110 ${f(104-h)}A${r} ${r} 0 0 1 110 ${f(104+h)}A${r} ${r} 0 0 1 110 ${f(104-h)}Z" fill="currentColor" fill-opacity=".22"/>${circ(110-d,104,r)}${circ(110+d,104,r)}<path d="${line([110,f(104-h-10)],[110,f(104+h+10)])}${line([110-d-r,104],[110+d+r,104])}" stroke-width="1" opacity=".6"/>`};
  const metatron=()=>{const d=29,pts=[[110,104],...hex(d),...hex(2*d)];let l="";for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++)l+=line(pts[i],pts[j]);return `<path d="${l}" stroke-width=".8" opacity=".75"/>${pts.map(([x,y])=>circ(x,y,12.5,".14")).join("")}`};
