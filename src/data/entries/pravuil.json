@@ -17,7 +17,7 @@
 "gnote": "天使の役割や性格は、聖書・外典・のちの伝承によって説明が異なります。",
 "lead": "『スラブ語エノク書』に登場する天使で、天の書庫を管理し、知恵にすぐれた書記とされます。エノクに天地のあらゆることを伝えて書き記させたと語られています。",
 "secs": [["天使の名前","天使の名前や役割は、聖書・外典・のちの伝承によって異なります。"]],
-"rel": [["天使たち",{"$ref":"RANG"}],["ゆかりの天使",[["メタトロン","エノクがのちになった天使とされる","metatron"],["ラジエル","神秘の書の天使","raziel"]]]],
+"rel": [["ゆかりの天使",[["メタトロン","エノクがのちになった天使とされる","metatron"],["ラジエル","神秘の書の天使","raziel"]]]],
 "src": "聖書、外典・偽典、ユダヤ教・キリスト教・イスラム教の伝承。",
 "prompt": "Renaissance sacred painting style with luminous gold light, プラヴイル, an angel with luminous wings, 天の書物, serene and majestic, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵"],[]],

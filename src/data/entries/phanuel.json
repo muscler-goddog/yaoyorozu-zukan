@@ -17,7 +17,7 @@
 "gnote": "天使の役割や性格は、聖書・外典・のちの伝承によって説明が異なります。",
 "lead": "旧約聖書の外典『エノク書』で、神の前に立つ四人の天使の一人として、ミカエル、ラファエル、ガブリエルとともに挙げられます。名前は「神の顔」を意味し、悔い改める人を導き、人を訴えるサタンたちを退ける役目をもつとされます。",
 "secs": [["四天使の顔ぶれ","四天使の四人目は、書物によってウリエルとされることも多く、ファヌエルはその別の伝え方に登場します。"]],
-"rel": [["天使たち",{"$ref":"RANG"}],["ゆかりの存在",[["ミカエル","四天使","michael"],["ラファエル","四天使","raphael"],["ガブリエル","四天使","gabriel"],["ウリエル","四天使とされることも","uriel"]]]],
+"rel": [["ゆかりの存在",[["ミカエル","四天使","michael"],["ラファエル","四天使","raphael"],["ガブリエル","四天使","gabriel"],["ウリエル","四天使とされることも","uriel"]]]],
 "src": "聖書、外典・偽典、ユダヤ教・キリスト教・イスラム教の伝承。",
 "prompt": "Renaissance sacred painting style with luminous gold light, Phanuel, a solemn luminous angel with silver wings holding back shadowy figures, standing before a radiant throne of light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化","守護"],["迷い"]],

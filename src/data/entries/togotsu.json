@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "『春秋左氏伝』で四凶の一つに数えられる存在で、教えを聞き入れない乱暴な者とされます。『神異経』では、虎のような体に人の顔、長い毛と猪のような牙をもち、荒野で暴れる獣として描かれています。",
 "secs": [["楚の歴史書","『孟子』には、晋の国の歴史書を『乗』、楚の国の歴史書を『檮杌』、魯の国の歴史書を『春秋』と呼んだと書かれています。悪をいましめる記録という意味が込められているともいわれます。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["四凶",[["饕餮","四凶","toutetsu"],["窮奇","四凶","kyuki"],["渾沌","四凶","konton"]]]],
+"rel": [["四凶",[["饕餮","四凶","toutetsu"],["窮奇","四凶","kyuki"],["渾沌","四凶","konton"]]]],
 "src": "『春秋左氏伝』、『神異経』、『孟子』。",
 "prompt": "Medieval bestiary illumination style with gold leaf, a wild tiger-bodied beast with a stern human-like face, long shaggy hair and boar tusks in a desolate wilderness, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["怒り","おごり"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "イザナギが火の神カグツチを斬ったとき、剣の柄にたまった血から生まれた神で、「龗（おかみ）」は龍のことです。山の上の龍神である高龗神と、谷の底の龍神である闇龗神は、ともに雨と水をつかさどる神とされます。京都の貴船神社の祭神で、昔から雨乞いには黒い馬を、雨止めには白い馬を奉納したといわれます。",
 "secs": [["絵馬のはじまり","生きた馬の代わりに板に馬の絵を描いて奉納したのが、絵馬のはじまりの一つといわれます。"],["水占みくじ","貴船神社では、おみくじを水に浮かべると文字が浮かび上がる「水占（みずうら）みくじ」が有名です。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["龍神","龍の神","ryujin"],["火之迦具土神","その血から生まれた","kagutsuchi"],["罔象女神","水の女神","mizuhanome"],["石長比売","貴船の結社","iwanaga"]]]],
+"rel": [["ゆかりの存在",[["龍神","龍の神","ryujin"],["火之迦具土神","その血から生まれた","kagutsuchi"],["罔象女神","水の女神","mizuhanome"],["石長比売","貴船の結社","iwanaga"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、『延喜式』、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Takaokami, a majestic blue water dragon god coiling above a mountain shrine in summer rain, red lanterns and a white and black horse, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "龍、雨"

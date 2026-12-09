@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "夜の野原や墓地などに現れ、ふわふわと浮かんだり、いくつも並んだりする怪しい火の総称です。死者の魂や恨みが火になったもの、狐などのしわざなどと言われ、各地で人魂や狐火などと呼び分けられてきました。",
 "secs": [["怪火のなかま","姥ヶ火、叢原火、釣瓶火、蓑火など、場所や由来ごとに名前のついた怪火が各地に伝わっています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["狐火","狐の怪火","kitsunebi"],["不知火","海の怪火","shiranui"]]]],
+"rel": [["ゆかりの存在",[["狐火","狐の怪火","kitsunebi"],["不知火","海の怪火","shiranui"]]]],
 "src": "各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, several pale blue ghost flames floating over a misty graveyard and grassy field at night, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["恐れ","悲しみ"]],

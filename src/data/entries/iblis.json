@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "クルアーンで、神がアダムをつくり天使たちにひれ伏すよう命じたとき、「私は火から、彼は泥からつくられた」と言って、ただ一人ひれ伏すことを拒んだ存在です。そのため神の前から追われ、最後の審判の日まで人間を惑わすことを許されたとされます。天使だったのか、ジンだったのかについては解釈が分かれます。",
 "secs": [],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["シャイターン","従う悪魔たち","shaitan"],["ジン","火からつくられた存在","jinn"],["サタン","キリスト教の悪魔の王","satan"],["ルシファー","高慢により堕ちた天使","lucifer"]]]],
+"rel": [["ゆかりの存在",[["シャイターン","従う悪魔たち","shaitan"],["ジン","火からつくられた存在","jinn"],["サタン","キリスト教の悪魔の王","satan"],["ルシファー","高慢により堕ちた天使","lucifer"]]]],
 "src": "クルアーン（雌牛章、高壁章ほか）、イスラム教の伝承。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Iblis, a proud figure formed of smokeless fire turning away from a radiant throne while angels bow, Persian miniature style, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["おごり","嫉妬"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"COSNOTE"},
 "lead": "1952年、ウェストバージニア州の小さな町フラットウッズで、空から光る物体が丘に落ちるのを見た少年たちと大人が丘に登り、光る目をもつ大きな姿を見たと語った出来事です。強い刺激臭がしたとも伝えられ、のちに「3メートルの宇宙人」として広く知られるようになりました。",
 "secs": [["懐疑的な見方","調査した人たちからは、落ちた光は流星、巨人の姿は木にとまったメンフクロウを見まちがえたもの、という説明が出されています。"]],
-"rel": [["宇宙的存在",{"$ref":"RCOS"}],["ゆかりの存在",[["ケリー・ホプキンスビルの怪物","同じ1950年代の目撃談","kellyhopkinsville"],["グレイ","宇宙人のイメージ","grey"]]]],
+"rel": [["ゆかりの存在",[["ケリー・ホプキンスビルの怪物","同じ1950年代の目撃談","kellyhopkinsville"],["グレイ","宇宙人のイメージ","grey"]]]],
 "src": "1952年の新聞報道と調査記録、懐疑的調査（ジョー・ニッケルほか）。",
 "prompt": "Ethereal cosmic digital painting, deep space, soft glow, mysterious rather than scary, a tall mysterious figure with glowing eyes and a spade-shaped hood standing on a dark hillside under a pulsing light, misty night, not frightening, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["恐れ"]],

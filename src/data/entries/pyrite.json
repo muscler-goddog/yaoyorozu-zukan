@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "鉄と硫黄でできた鉱物で、金色に光ることから、金とまちがえられて「愚者の金」とも呼ばれました。名前はギリシャ語の「火」に由来し、打ちつけると火花が出ることから、火打ち石として使われたこともあります。パワーストーンの世界では、金運や魔除けの石とされます。",
 "secs": [["ラピスラズリの金の粒","ラピスラズリの中に星のように光る金色の粒は、このパイライトです。"]],
-"rel": [["パワーストーン",{"$ref":"RST"}],["ゆかりの石",[["ラピスラズリ","金色の粒","lapis"],["ヘマタイト","鉄の石","hematite"]]]],
+"rel": [["ゆかりの石",[["ラピスラズリ","金色の粒","lapis"],["ヘマタイト","鉄の石","hematite"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography, soft studio light, dark velvet background, brilliant golden metallic pyrite cubes in natural cluster, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","守護"],[]],

@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "土星の大きな衛星で、公転の進む側の半球はまっ黒、反対側は白く明るいという、二つの色をもつふしぎな衛星です。赤道にそって高い山脈がのびています。名前はティタン族の神イアペトスにちなみます。",
 "secs": [],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["土星","まわりを回る天体","saturn"],["イアペトス","名前のもとの神","iapetus"],["フェーベ","黒いちりのもととされる衛星","phoebe_moon"]]]],
+"rel": [["ゆかりの存在",[["土星","まわりを回る天体","saturn"],["イアペトス","名前のもとの神","iapetus"],["フェーベ","黒いちりのもととされる衛星","phoebe_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the two-toned moon Iapetus, one hemisphere dark as coal and the other bright white, with an equatorial ridge, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": ["安らぎ","迷い"],

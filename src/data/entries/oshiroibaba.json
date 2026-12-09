@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "鳥山石燕は、白粉の神に仕える侍女として、破れ傘をさし白粉をべったり塗った老婆の姿で描きました。石川県の能登地方では、雪の夜に鏡を引きずる音をたてて現れる老婆の妖怪が伝わっています。",
 "secs": [["化粧の妖怪","化粧をする女性の姿を題材にした妖怪は、江戸時代の妖怪画にいくつも見られます。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["雪女","雪の夜の妖怪","yukionna"]]]],
+"rel": [["ゆかりの存在",[["雪女","雪の夜の妖怪","yukionna"]]]],
 "src": "鳥山石燕の妖怪画集、各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, an old woman with thickly whitened face and a torn umbrella walking through a snowy night street, dragging a mirror, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],["おごり"]],

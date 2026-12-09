@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "日本書紀で、建御雷神とともに出雲へ派遣され、オオクニヌシに国を譲らせた神です。名前は剣で物をふっつりと断ち切る音を表すともいわれ、剣の神とされます。千葉の香取神宮にまつられ、茨城の鹿島神宮の建御雷神とともに、武道の神として信仰されてきました。",
 "secs": [["香取と鹿島","利根川をはさんで向かい合う香取神宮と鹿島神宮は、古くから東国を守る神社とされ、剣道や柔道の道場には両神宮の名前を書いたかけ軸がかけられることがあります。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["建御雷神","ともに国譲り","takemikazuchi"],["大国主命","国を譲った","okuninushi"],["春日権現","神仏習合の神","kasuga"]]]],
+"rel": [["ゆかりの神",[["建御雷神","ともに国譲り","takemikazuchi"],["大国主命","国を譲った","okuninushi"],["春日権現","神仏習合の神","kasuga"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Futsunushi, a dignified warrior god in ancient armor holding a long straight sword, standing by a wide river at sunrise, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "剣"

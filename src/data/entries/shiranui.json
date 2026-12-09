@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "九州の八代海や有明海で、旧暦8月1日ごろの夜、沖にたくさんの火が現れて横に広がっていく現象です。『日本書紀』では、景行天皇がこの火を目印に船を進めたと語られ、「火の国（肥の国）」の名の由来ともされます。現在では、気温差による光の屈折（蜃気楼）の一種と考えられています。",
 "secs": [["伝承について","妖怪の話は、地域や時代によって内容が大きく異なります。鳥山石燕の妖怪画には、石燕の創作とされるものも含まれます。"]],
-"rel": [["日本の妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["狐火","怪しい火","kitsunebi"],["青鷺火","光る怪異","aosagibi"]]]],
+"rel": [["ゆかりの存在",[["狐火","怪しい火","kitsunebi"],["青鷺火","光る怪異","aosagibi"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, 不知火, Japanese yokai, eerie but not gory, 海の火, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感","変化・再生"],["迷い"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "『大奥義書』に登場する悪魔で、地獄の准将とされます。人の姿を見えなくしたり、どんな場所へでも運んだり、どんな鍵でも開けたりする力があるといわれます。",
 "secs": [["鍵を開ける","どんな鍵でも開けられるとされ、閉ざされた部屋の中を見せることができるとも書かれています。"],["透明人間","姿を消す力は、古くから人々のあこがれでした。"]],
-"rel": [["グリモワールの悪魔",{"$ref":"RGRIM"}],["ゆかりの存在",[["ルシファー","地獄の皇帝","lucifer"],["ベルゼブブ","地獄の君主","beelzebub"],["アスタロト","地獄の大公","astaroth"]]]],
+"rel": [["ゆかりの存在",[["ルシファー","地獄の皇帝","lucifer"],["ベルゼブブ","地獄の君主","beelzebub"],["アスタロト","地獄の大公","astaroth"]]]],
 "src": "『大奥義書（グラン・グリモワール）』（18〜19世紀）、『真正奥義書（グリモリウム・ウェルム）』など。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Sargatanas, a cloaked demon fading into invisibility beside an opened lock and a swirling portal, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生"],["うそ"]],

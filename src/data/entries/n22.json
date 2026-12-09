@@ -17,7 +17,7 @@
 "gnote": {"$ref":"NNOTE"},
 "lead": "数秘術では、11、22、33のぞろ目を特別な「マスターナンバー」とする考え方があります。22は、大きな理想や夢を現実の形にする力を表す数とされます。",
 "secs": [["数秘術について","数秘術は占いの一つで、科学的な根拠があるものではありません。"]],
-"rel": [["数字",{"$ref":"RNUM"}],["ゆかりの存在",[["11","マスターナンバー","n11"],["33","マスターナンバー","n33"]]]],
+"rel": [["ゆかりの存在",[["11","マスターナンバー","n11"],["33","マスターナンバー","n33"]]]],
 "src": "数学・文化史の資料、各地の民俗。",
 "prompt": "Symbolic decorative illustration, the number 22 as two luminous builder's pillars supporting a radiant temple arch, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","知恵"],["おごり"]],

@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "土星の大きな衛星のうち、いちばん内側を回る衛星です。直径の3分の1ほどもある巨大なクレーター「ハーシェル」があり、大きな目のように見えます。名前はギリシャ神話の巨人族ギガースの一人ミマスにちなみます。",
 "secs": [],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["土星","まわりを回る天体","saturn"],["エンケラドゥス","となりの衛星","enceladus_moon"]]]],
+"rel": [["ゆかりの存在",[["土星","まわりを回る天体","saturn"],["エンケラドゥス","となりの衛星","enceladus_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the small icy moon Mimas with an enormous crater like a single eye, Saturn's rings behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": ["直感","おごり"],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "ソロモン72柱の30番目で、侯爵の位をもつとされる悪魔です。大きな海の怪物の姿で現れ、修辞学（話し方の技術）や言語、学問を教え、名声を与え、敵からも好かれるようにすると書かれています。",
 "secs": [["海の悪魔","エイやサメなど、海の生き物の姿で描かれることもあります。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["海の怪物",[["レヴィアタン","海の怪物","leviathan"],["クラーケン","北の海の怪物","kraken"]]]],
+"rel": [["海の怪物",[["レヴィアタン","海の怪物","leviathan"],["クラーケン","北の海の怪物","kraken"]]]],
 "src": "17世紀の魔術書『ゴエティア（レメゲトン）』、ヨーハン・ヴァイヤー『悪魔の偽王国』（1577年）。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, a vast shadowy sea monster rising from dark waves under a stormy sky, scrolls of ancient languages floating, mysterious rather than gory, no seals or sigils, no text. --ar 3:4",
 "energy": [["愛・ご縁"],["嫉妬"]],

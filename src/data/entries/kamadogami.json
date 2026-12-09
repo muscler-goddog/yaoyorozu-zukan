@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "家のかまど（台所）にいて、家族の行いを一年中見守る神です。年の暮れには天に昇って、玉皇大帝にその家の一年の善い行いと悪い行いを報告するといわれます。",
 "secs": [["あめで口止め","天へ送り出す日には、竈神が甘いことだけを報告するように、あめなど甘いものをお供えする風習があります。"],["日本のかまど神","日本でも台所に「荒神さま」などのかまどの神をまつる習わしがあります。"]],
-"rel": [["中国の神々",{"$ref":"RCHN"}],["ゆかりの存在",[["玉皇大帝","報告する相手","gyokkotei"],["カグツチ","日本の火の神","kagutsuchi"]]]],
+"rel": [["ゆかりの存在",[["玉皇大帝","報告する相手","gyokkotei"],["カグツチ","日本の火の神","kagutsuchi"]]]],
 "src": "『封神演義』『西遊記』など中国の古典、民間信仰。",
 "prompt": "Traditional Chinese gongbi painting with fine lines and mineral colors, the Kitchen God, a kindly official-looking deity with a notebook seated above a traditional brick stove, steam and sweet offerings, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "かまど、帳面"

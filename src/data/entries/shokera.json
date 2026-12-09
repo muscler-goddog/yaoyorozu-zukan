@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "鳥山石燕が描いた妖怪で、屋根の天窓から家の中をのぞく姿です。庚申の夜に眠ると体の中の三尸（さんし）の虫が天にのぼって罪を告げるという庚申信仰と結びつけられています。",
 "secs": [["庚申待ち","庚申の夜には眠らずに過ごす「庚申待ち」という習わしがあり、精螻蛄を遠ざけるまじないの歌も伝わります。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["屏風闚","のぞく妖怪","byobunozoki"]]]],
+"rel": [["ゆかりの存在",[["屏風闚","のぞく妖怪","byobunozoki"]]]],
 "src": "鳥山石燕『今昔画図続百鬼』。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a dark horned creature peering down through a skylight of a thatched house on a moonlit night, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["怠け","うそ"]],

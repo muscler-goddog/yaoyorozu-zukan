@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "火星と木星の間にある小惑星帯の中で、いちばん大きな天体です。1801年にイタリアの天文学者ピアッツィが発見し、最初は惑星、その後は小惑星とされ、2006年の定義の見直しで冥王星やエリスとともに準惑星になりました。",
 "secs": [["シリアル","名前のもとのローマの女神ケレスは、「シリアル（穀物）」の語源でもあります。"]],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["デメテル","ギリシャ名の女神","demeter"],["冥王星","同じ準惑星","pluto"]]]],
+"rel": [["ゆかりの存在",[["デメテル","ギリシャ名の女神","demeter"],["冥王星","同じ準惑星","pluto"]]]],
 "src": "天文学の資料、各地の神話と伝承。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the dwarf planet Ceres with bright white spots in its craters floating in the asteroid belt, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "小惑星帯、麦の穂"

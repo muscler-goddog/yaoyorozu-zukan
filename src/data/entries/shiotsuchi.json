@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "兄の釣り針をなくして海辺で泣いていた山幸彦の前に現れ、竹で編んだ小舟に乗せて、海の神・綿津見神の宮へ送り出した神です。日本書紀では、神武天皇に東に美しい国があることを教えたともいわれます。潮の流れを知る航海の神、道案内の神として信仰されています。",
 "secs": [["塩竈さま","宮城の鹽竈神社では、シオツチノオジが人々に海水から塩を作る方法を教えたと伝えられ、塩作りの神事が今も続いています。安産の神としても有名です。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["火遠理命","道を教えた","hoori"],["綿津見神","送り出した先","watatsumi"],["神武天皇","東の国を教えた","jimmu"],["猿田毘古神","同じく道案内の神","sarutahiko"]]]],
+"rel": [["ゆかりの神",[["火遠理命","道を教えた","hoori"],["綿津見神","送り出した先","watatsumi"],["神武天皇","東の国を教えた","jimmu"],["猿田毘古神","同じく道案内の神","sarutahiko"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Shiotsuchi, a wise old sea elder with a white beard guiding a young god into a small woven bamboo boat on the shore, tide and salt pans, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "竹の小舟、塩"

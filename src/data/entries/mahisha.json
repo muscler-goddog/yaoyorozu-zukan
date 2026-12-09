@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "苦行の末に「男には殺されない」という恵みを得て、天界を奪い神々を追い出しました。神々の怒りの光から生まれた女神ドゥルガーが、神々の武器を手にして戦い、姿を次々と変えるマヒシャを最後に槍で倒します。この勝利はインド各地のドゥルガー・プージャーで祝われ、南インドの町マイソールの名の由来ともいわれます。",
 "secs": [],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["ドゥルガー","倒した女神","durga"],["アスラ","属する神族","asura"],["カーリー","ドゥルガーとともに戦う女神","kali"]]]],
+"rel": [["ゆかりの存在",[["ドゥルガー","倒した女神","durga"],["アスラ","属する神族","asura"],["カーリー","ドゥルガーとともに戦う女神","kali"]]]],
 "src": "『デーヴィー・マーハートミャ』（『マールカンデーヤ・プラーナ』の一部）。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Mahishasura, a mighty buffalo demon king clashing with the goddess Durga riding a lion, dramatic Indian devotional painting, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["おごり","怒り"]],

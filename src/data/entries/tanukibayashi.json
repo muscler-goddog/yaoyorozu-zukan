@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "江戸の本所七不思議の一つで、夜中に太鼓や笛のにぎやかなお囃子が聞こえてくるのに、音のするほうへ行っても祭りはなく、音はまた別の方向から聞こえてくるといいます。狸が腹鼓を打っているのだといわれました。",
 "secs": [["證誠寺の狸囃子","千葉県木更津市の證誠寺に伝わる狸の腹鼓の話は、童謡『證城寺の狸囃子』になりました。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["化け狸","狸の妖怪","bakedanuki"],["足洗邸","本所七不思議","ashiaraiyashiki"]]]],
+"rel": [["ゆかりの存在",[["化け狸","狸の妖怪","bakedanuki"],["足洗邸","本所七不思議","ashiaraiyashiki"]]]],
 "src": "各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a group of tanuki playing festival drums and flutes, beating their bellies in a moonlit field near Edo, invisible to a puzzled passerby, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],["迷い"]],

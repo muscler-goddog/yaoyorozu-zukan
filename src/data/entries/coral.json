@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "鉱物ではなく、海にすむ生き物サンゴの骨格をみがいたもので、真珠と同じ生物から生まれた宝石です。日本では高知県が産地として知られ、3月の誕生石にも選ばれています。古くから魔除けのお守りとされ、地中海地方では子どものお守りにされました。",
 "secs": [["仏教の七宝","珊瑚は、仏教の七宝のひとつに数えられることもあります。"]],
-"rel": [["パワーストーン",{"$ref":"RST"}],["海のつながり",[["真珠","同じく生き物の宝石","pearl"],["ワタツミ","海の神","watatsumi"]]]],
+"rel": [["海のつながり",[["真珠","同じく生き物の宝石","pearl"],["ワタツミ","海の神","watatsumi"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, polished red coral branches and beads on dark silk, soft studio light, dark velvet background, no text. --ar 3:4",
 "sym": "赤い枝"

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "隠岐の島から因幡へ渡るため、うさぎはワニ（サメ）たちをだまして並ばせ、その背中をぴょんぴょん渡りました。最後に「だまされたな」と言ったため、怒ったワニに皮をはがれてしまいます。泣いていたうさぎに、オオクニヌシは「真水で体を洗い、がまの穂の上を転がりなさい」と教えて助けました。うさぎは「八上比売はあなたと結ばれるでしょう」と予言したといわれます。",
 "secs": [["縁結びの神","この話から、白兎神は縁結びの神として信仰され、白兎神社には恋の願いをかけにたくさんの人が訪れます。"],["がまの穂","がまの穂の花粉は、昔から止血などの薬に使われていました。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["大国主命","救った神","okuninushi"],["八上比売","予言の相手","yagamihime"]]]],
+"rel": [["ゆかりの神",[["大国主命","救った神","okuninushi"],["八上比売","予言の相手","yagamihime"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, a white hare resting on soft cattail pollen on a sandy beach with a kind young god, gentle sea, sacred and warm, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "白うさぎ、がまの穂"

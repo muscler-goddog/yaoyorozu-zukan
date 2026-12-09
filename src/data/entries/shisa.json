@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "沖縄で、家の屋根や門に置かれる獅子の像です。中国から伝わった獅子の像がもとになったとされ、悪いものが家に入るのを防ぐ魔除けとして親しまれています。口を開けたものと閉じたものを一対で置くことが多く、福を招き入れて逃がさないともいわれます。",
 "secs": [["火除けのシーサー","沖縄の八重瀬町富盛には、村の火事を防ぐために17世紀に作られたとされる、古い石のシーサーが残っています。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["狛犬","神社の守り","komainu"]]]],
+"rel": [["ゆかりの存在",[["狛犬","神社の守り","komainu"]]]],
 "src": "沖縄の民俗・伝承。",
 "prompt": "Medieval bestiary illumination style with gold leaf, a pair of red-tiled Okinawan shisa lion dogs on a traditional roof under a bright tropical sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","遊び心"],[]],

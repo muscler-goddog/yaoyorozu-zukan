@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "箱根山への山岳信仰に始まり、奈良時代に万巻上人が芦ノ湖のほとりにまつったと伝わる神です。万巻上人は湖にすむ毒龍を調伏し、龍は改心して湖の守り神・九頭龍大神になったとされます。鎌倉時代には源頼朝が伊豆山権現とあわせてお参りする「二所詣」を始め、武家の守り神として信仰されました。",
 "secs": [],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["邇邇芸命","まつられる神","ninigi"],["木花之佐久夜毘売","まつられる神","konohana"],["火遠理命","彦火火出見尊としてまつられる","hoori"],["九頭龍大神","芦ノ湖の龍神","kuzuryu"],["伊豆山権現","ともに二所詣でお参りされた","izusan"]]]],
+"rel": [["ゆかりの存在",[["邇邇芸命","まつられる神","ninigi"],["木花之佐久夜毘売","まつられる神","konohana"],["火遠理命","彦火火出見尊としてまつられる","hoori"],["九頭龍大神","芦ノ湖の龍神","kuzuryu"],["伊豆山権現","ともに二所詣でお参りされた","izusan"]]]],
 "src": "箱根神社の由緒、『箱根山縁起』、修験道の資料。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Hakone Gongen, guardian deity of Lake Ashi and the Hakone mountains, a triad of monk, nobleman and noblewoman forms beside a vermilion torii standing in the lake, nine-headed dragon in the mist, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","幸運"],[]],

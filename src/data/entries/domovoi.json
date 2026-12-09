@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "スラヴの人々に伝わる家の精で、名前は「家の者」を意味します。ひげのある小さな老人の姿でかまどの裏にすみ、家族と家畜を見守ると言われます。大切にすれば家を守りますが、粗末にすると物音を立てて騒ぎます。引っ越しのときには、古い家のかまどの炭を新しい家へ運んで、いっしょに連れていきました。",
 "secs": [],
-"rel": [["精霊",{"$ref":"RSEIREI"}],["ゆかりの存在",[["座敷童子","家にすむ日本の妖怪","zashiki"],["ブラウニー","家を手伝う妖精","brownie"],["キキーモラ","スラヴの家の精","kikimora"]]]],
+"rel": [["ゆかりの存在",[["座敷童子","家にすむ日本の妖怪","zashiki"],["ブラウニー","家を手伝う妖精","brownie"],["キキーモラ","スラヴの家の精","kikimora"]]]],
 "src": "ロシア・東ヨーロッパの民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Domovoi, a small bearded old house spirit peeking from behind a warm Russian brick stove, cozy wooden cottage, kind and protective, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","安らぎ"],["怠け"]],

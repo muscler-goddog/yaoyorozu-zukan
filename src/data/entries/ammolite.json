@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "約7000万年前の海にすんでいたアンモナイトの殻が、長い年月をかけて化石となり、虹色に輝くようになったものです。主にカナダのアルバータ州でとれ、宝石として認められています。",
 "secs": [],
-"rel": [["パワーストーン",{"$ref":"RST"}],["ゆかりの存在",[["琥珀","化石の宝石","amber"]]]],
+"rel": [["ゆかりの存在",[["琥珀","化石の宝石","amber"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, an iridescent ammolite fossil shell glowing with red green and blue colors, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","変化・再生"],[]],

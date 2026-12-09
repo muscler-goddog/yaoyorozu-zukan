@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "朧月の夜に、前に大きな顔のついた牛車が現れるという妖怪で、鳥山石燕が描きました。平安時代、祭り見物の場所をめぐって牛車どうしが争った「車争い」の恨みが妖怪になったものと説明されています。",
 "secs": [["伝承について","妖怪や妖精の話は、地域や時代によって内容が大きく異なります。"]],
-"rel": [["日本の妖怪",{"$ref":"RYO"}],["ゆかりの妖怪",[["輪入道","車の妖怪","wanyudo"]]]],
+"rel": [["ゆかりの妖怪",[["輪入道","車の妖怪","wanyudo"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, 朧車, a Japanese yokai, 顔のついた牛車, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["嫉妬","執着"]],

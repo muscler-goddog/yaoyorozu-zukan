@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ANG"},
 "lead": "旧約聖書イザヤ書6章に登場する天使で、6枚の翼をもち、神の玉座のまわりで「聖なるかな、聖なるかな、聖なるかな」と互いに呼びかわして神をたたえ続けているとされます。中世の『天上位階論』では、天使の九階級の最上位に置かれました。",
 "secs": [["イザヤを清める","預言者イザヤが「自分はけがれた者だ」とおそれたとき、セラフィムの一人が祭壇の燃える炭をはさんでイザヤのくちびるに触れ、罪を清めたと記されています。"],["天使の九階級","上から、熾天使（セラフィム）・智天使（ケルビム）・座天使（ソロネ）・主天使・力天使・能天使・権天使・大天使・天使の九つとされます。"]],
-"rel": [["大天使",{"$ref":"RANG"}],["天使の九階級",[["ケルビム","第2位","cherubim"],["ソロネ","第3位","thrones"]]]],
+"rel": [["天使の九階級",[["ケルビム","第2位","cherubim"],["ソロネ","第3位","thrones"]]]],
 "src": "聖書、偽ディオニシウス・アレオパギタ『天上位階論』（5〜6世紀）ほか。",
 "prompt": "Renaissance oil painting with luminous light, a fiery seraph with six blazing wings, two covering the face, two covering the feet and two outstretched, surrounded by golden flames and light around a heavenly throne, noble and serene, no text. --ar 3:4"
 }

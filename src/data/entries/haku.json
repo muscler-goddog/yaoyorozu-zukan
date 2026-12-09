@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "『山海経』西山経に登場する獣で、中曲の山にすみます。白い馬のような姿で尾は黒く、一本の角と虎のような牙と爪をもち、声は太鼓のようです。虎や豹を食べ、兵（戦）を防ぐことができると書かれています。",
 "secs": [],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["麒麟","一本角の霊獣","kirin"],["獬豸","一本角の霊獣","kaichi"]]]],
+"rel": [["ゆかりの存在",[["麒麟","一本角の霊獣","kirin"],["獬豸","一本角の霊獣","kaichi"]]]],
 "src": "『山海経』西山経。",
 "prompt": "traditional East Asian ink and mineral pigment painting style, a white horse-like beast with a black tail, a single horn and tiger fangs and claws, roaring like a drum, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],["恐れ"]],

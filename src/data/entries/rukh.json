@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "アラビアやペルシャの伝承に登場する巨大な鳥で、象をつかんで空高く運び上げ、落として食べるといわれます。『千夜一夜物語』では、船乗りシンドバッドがロック鳥の脚に体を結びつけて島から脱出する話が語られます。",
 "secs": [["遠い国の記録","マルコ・ポーロの『東方見聞録』にも、マダガスカルのほうにすむ巨大な鳥として書かれています。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["鵬（鯤鵬）","東洋の巨鳥","ho"]]]],
+"rel": [["ゆかりの存在",[["鵬（鯤鵬）","東洋の巨鳥","ho"]]]],
 "src": "『千夜一夜物語』、マルコ・ポーロ『東方見聞録』。",
 "prompt": "Medieval bestiary illumination style with gold leaf, a colossal roc bird carrying an elephant in its talons over the ocean, a tiny ship below, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","遊び心"],["恐れ"]],

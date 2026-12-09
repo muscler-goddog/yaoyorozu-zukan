@@ -17,7 +17,7 @@
 "gnote": {"$ref":"QNOTE"},
 "lead": "プラーナは、古代インドの思想やヨーガで、呼吸とともに体に入り、全身をめぐって命を支えるとされるエネルギーです。紀元前のウパニシャッド文献にも、息・生命力としてのプラーナが語られています。",
 "secs": [["呼吸法","ヨーガでは、呼吸をととのえてプラーナの流れをコントロールする「プラーナーヤーマ（調息）」が大切な修行の一つとされます。"],["ナーディとチャクラ","ヨーガの伝統では、プラーナは体中に張りめぐらされた「ナーディ」という通り道を流れ、背骨にそったチャクラとつながっていると考えられました。"],["5つのはたらき","伝統的には、プラーナ、アパーナ、サマーナ、ウダーナ、ヴィヤーナの5つの「風（ヴァーユ）」に分けて、体のはたらきを説明することもあります。"]],
-"rel": [["気・オーラ",{"$ref":"RQI"}],["チャクラ",{"$ref":"RCHAKRA"}]],
+"rel": [],
 "src": "ウパニシャッド、ヨーガの解説書。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, a meditating yogi breathing in streams of soft turquoise light that flow along luminous channels through the body, seven faint lotus glows along the spine, gold leaf accents, soft light, transparent background, no text. --ar 3:4",
 "energy": [["癒やし","安らぎ"],[]],

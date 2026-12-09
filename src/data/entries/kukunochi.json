@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "イザナギとイザナミの神生みで生まれた木の神です。「くく」は木の幹や茎がまっすぐ伸びる様子、「ち」は霊力を表すとされます。家を建てるときの上棟祭や、木材を扱う人々の守り神としてまつられることがあります。",
 "secs": [["山の神とのつながり","山の神である大山津見神とともに、山や森を守る神として信仰されてきました。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["イザナギ・イザナミの子",[["伊邪那岐命","父","izanagi"],["伊邪那美命","母","izanami"]]],["自然の神",[["大山津見神","山の神","oyamatsumi"],["木霊","木の精","kodama"]]]],
+"rel": [["イザナギ・イザナミの子",[["伊邪那岐命","父","izanagi"],["伊邪那美命","母","izanami"]]],["自然の神",[["大山津見神","山の神","oyamatsumi"],["木霊","木の精","kodama"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Kukunochi, a youthful forest god growing like a tall cedar, branches and leaves woven into hair, sunbeams through a sacred grove, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "木、茎"

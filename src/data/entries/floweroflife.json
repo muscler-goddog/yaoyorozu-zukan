@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ZNOTE"},
 "lead": "フラワーオブライフは、同じ大きさの円を、となりの円の中心を通るように重ねていくとできる、花のような模様です。昔から世界各地の装飾に見られる形で、1990年代にスピリチュアルの本で「フラワーオブライフ（生命の花）」と名付けられ、神聖幾何学の代表として広まりました。",
 "secs": [["古い例","エジプト・アビドスのオセイリオン（オシリスにまつわる建物）の柱に描かれたものが有名です。描かれた時代ははっきりせず、ずっと後の時代のものという見方もあります。古代ローマのモザイクや、レオナルド・ダ・ヴィンチの手稿にも似た図形が見られます。"],["図形のしくみ","中心の円のまわりに6つの円を重ねると「シードオブライフ」になり、さらに重ねていくとフラワーオブライフになります。円の交わる点をつなぐと、正三角形や正六角形がたくさん現れます。"],["スピリチュアルでの説","すべての生命や物質の形がこの図にふくまれているとされ、お守りやアクセサリー、瞑想の図として使われます。"]],
-"rel": [["図形",{"$ref":"RZU"}]],
+"rel": [],
 "src": "ドランヴァロ・メルキゼデク『フラワー・オブ・ライフ』、装飾文様の資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, the Flower of Life pattern of overlapping golden circles drawn in fine gold line on deep indigo, glowing softly like a blooming flower, gold leaf accents, soft light, transparent background, no text. --ar 3:4",
 "energy": [["安らぎ","幸運"],[]],

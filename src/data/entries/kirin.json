@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "古代中国の想像上の霊獣で、鹿のような体に一本の角をもち、うろこにおおわれています。生き物を踏むことも、草を折ることもないやさしい獣とされ、すぐれた王や聖人が現れるときに姿を見せるといわれます。",
 "secs": [["麒麟児","才能にあふれた子どもや若者を「麒麟児」と呼ぶのは、麒麟が特別な存在のしるしとされたことに由来します。"],["キリンとの関係","アフリカの動物のキリンは、15世紀に中国へ贈られたとき、伝説の麒麟だと考えられたことから、日本でも「キリン」と呼ばれるようになったといわれます。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}]],
+"rel": [],
 "src": "中国の古典。",
 "prompt": "traditional East Asian ink and mineral pigment painting style, a gentle golden qilin with deer body, scales, flowing mane and a single soft horn, walking on clouds without crushing the flowers below, original design, not based on any film, comic or game character, no text. --ar 3:4"
 }

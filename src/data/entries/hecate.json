@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ティタン族の血をひく女神で、魔術や夜、十字路、月をつかさどります。三つの道が交わる場所に立ち、三つの顔で三方向を見張る姿で表されることがあります。デメテルが娘ペルセポネを探したとき、たいまつを持っていっしょに探したともいわれます。",
 "secs": [["十字路の供え物","古代ギリシャでは、月末の夜に十字路にヘカテへの食べ物を供える習わしがありました。"]],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの神",[["ペルセポネ","探すのを手伝った","persephone"],["デメテル","いっしょに探した","demeter"],["アルテミス","月の女神","artemis"],["アステリア","母","asteria"],["ペルセス","親","perses"]]]],
+"rel": [["ゆかりの神",[["ペルセポネ","探すのを手伝った","persephone"],["デメテル","いっしょに探した","demeter"],["アルテミス","月の女神","artemis"],["アステリア","母","asteria"],["ペルセス","親","perses"]]]],
 "src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
 "prompt": "Neoclassical oil painting style inspired by ancient Greek art, Hecate, a mysterious triple goddess holding twin torches at a moonlit crossroads, black hounds at her side, original design not based on any film or game character, no text. --ar 3:4"
 }

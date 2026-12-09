@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "夜の女神ニュクスと闇の神エレボスから生まれた昼の女神です。ヘシオドスは、ニュクスとヘメラが大地の果ての館の入り口で入れかわり、一方が出かけると一方が帰って、決していっしょに館にいることはないと語ります。",
 "secs": [],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["ニュクス","母","nyx"],["エレボス","父","erebus"],["アイテール","きょうだい","aether"],["エオス","暁の女神","eos"]]]],
+"rel": [["ゆかりの存在",[["ニュクス","母","nyx"],["エレボス","父","erebus"],["アイテール","きょうだい","aether"],["エオス","暁の女神","eos"]]]],
 "src": "ヘシオドス『神統記』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Hemera, a luminous goddess of day with golden hair and white robes stepping out of a dark palace into bright daylight, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["幸運","勇気"],[]],

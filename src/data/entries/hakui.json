@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "『山海経』南山経に登場する獣で、基山にすみます。羊のような姿で尾が九本、耳が四つあり、目は背中についています。これを身につけると、ものをおそれなくなると書かれています。",
 "secs": [],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["九尾の狐","九本の尾をもつ獣","kyubi"]]]],
+"rel": [["ゆかりの存在",[["九尾の狐","九本の尾をもつ獣","kyubi"]]]],
 "src": "『山海経』南山経。",
 "prompt": "traditional East Asian ink and mineral pigment painting style, a goat-like beast with nine tails, four ears and eyes on its back, standing among jade rocks, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["恐れ"]],

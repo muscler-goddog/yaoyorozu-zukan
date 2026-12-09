@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "お産で亡くなった女性の霊が、赤ちゃんを抱いて道に現れるとされる妖怪です。通る人に赤子を抱いてほしいと頼み、抱くと赤子はどんどん重くなりますが、念仏を唱えながら抱き通すと、怪力を授かったという話も伝わります。中国の鳥の妖怪「姑獲鳥」の字があてられました。",
 "secs": [["伝承について","妖怪や妖精の話は、地域や時代によって内容が大きく異なります。"]],
-"rel": [["日本の妖怪",{"$ref":"RYO"}],["ゆかりの妖怪",[["子安観音","安産の観音","koyasu"],["鬼子母神","子を守る神","kishimojin"]]]],
+"rel": [["ゆかりの妖怪",[["子安観音","安産の観音","koyasu"],["鬼子母神","子を守る神","kishimojin"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, 姑獲鳥, a Japanese yokai, 赤子, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","勇気"],["悲しみ","執着"]],

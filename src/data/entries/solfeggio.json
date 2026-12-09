@@ -17,7 +17,7 @@
 "gnote": {"$ref":"VNOTE"},
 "lead": "ソルフェジオ周波数は、396Hz、417Hz、528Hz、639Hz、741Hz、852Hzの6つ（のちに174Hz、285Hz、963Hzなどが加えられた）の周波数の音に、心身を癒やす力があるとする説です。ヒーリング音楽や瞑想の動画などで広く使われています。",
 "secs": [["説の由来","アメリカのジョセフ・プレオが聖書の数字から見いだしたと唱え、1999年のレナード・ホロウィッツらの書籍などで広まりました。11世紀に音楽家グイド・ダレッツォが「聖ヨハネ賛歌」の歌詞から音名「ウト・レ・ミ・ファ・ソル・ラ」を作ったことに結びつけて説明されます。"],["歴史との違い","中世の聖歌には、何Hzという決まった音の高さはありませんでした。そのため、中世の聖歌がこれらの周波数で歌われていたという説明は、歴史的な根拠がありません。"],["528Hz","528Hzは「愛の周波数」「奇跡の周波数」と呼ばれ、DNAを修復するといった主張もありますが、科学的には確かめられていません。"]],
-"rel": [["音・周波数",{"$ref":"RVIB"}]],
+"rel": [],
 "src": "ソルフェジオ周波数に関する書籍・解説、音楽史の資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, an abstract composition of nine glowing concentric rings of light in violet, rose and gold, flowing medieval chant notation dissolving into luminous sound waves, transparent background, no readable text. --ar 3:4",
 "energy": [["癒やし","安らぎ","愛・ご縁"],[]],

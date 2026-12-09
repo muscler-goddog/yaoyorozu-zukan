@@ -17,7 +17,7 @@
 "gnote": "聖書の正典には名前が出てこないため、教会によって扱いが違います。",
 "lead": "名前は「神は我が光」という意味です。エノク書では、世界と冥府（タルタロス）を見守る天使とされ、エズラ記ラテン語では、嘆く預言者エズラのもとに遣わされ、終わりの時の秘密を教える天使として登場します。",
 "secs": [["エズラを導く","エズラ記ラテン語（第二エスドラス書）で、バビロン捕囚の苦しみに悩むエズラのもとにウリエルが遣わされ、神のはかり知れない計画について問答し、未来の幻を示します。"],["正典と外典","ウリエルは、カトリックやプロテスタントの正典の聖書には名前が出てきません。一方、エチオピア正教会など、エノク書を聖書に含める教会もあります。"],["七大天使",{"$ref":"SEVEN"}]],
-"rel": [["大天使",{"$ref":"RANG"}]],
+"rel": [],
 "src": "エノク書、エズラ記ラテン語。",
 "prompt": "Renaissance oil painting with luminous light, Archangel Uriel holding a small flame in his open palm and a book under his arm, amber and red robes, wings glowing like embers, contemplative expression, dark background with warm light, amber, crimson and gold palette, no text, no modern elements, no anime style. --ar 3:4"
 }

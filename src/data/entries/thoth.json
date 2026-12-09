@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "トキという鳥の頭をもつ、知恵と文字の神です。ヒエログリフ（神聖文字）や計算、暦を発明したとされ、神々の書記として働きました。死者の心臓を羽とはかる「心臓の計量」では、その結果を記録する役目をもっています。",
 "secs": [["ヘルメスとの合体","ギリシャ人はトートを伝令の神ヘルメスと同じと考え、のちに「ヘルメス・トリスメギストス（三倍偉大なヘルメス）」という神秘的な人物像が生まれました。"]],
-"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["ゆかりの存在",[["アヌビス","心臓の計量","anubis"],["ヘルメス","同一視された","hermes"],["文殊菩薩","知恵の仏","monju"],["セシャト","エジプト神話の女神","seshat"],["イムホテプ","エジプト神話の神","imhotep"],["ヘカ","エジプト神話の神","heka"]]]],
+"rel": [["ゆかりの存在",[["アヌビス","心臓の計量","anubis"],["ヘルメス","同一視された","hermes"],["文殊菩薩","知恵の仏","monju"],["セシャト","エジプト神話の女神","seshat"],["イムホテプ","エジプト神話の神","imhotep"],["ヘカ","エジプト神話の神","heka"]]]],
 "src": "古代エジプトの神話と信仰（ピラミッド・テキスト、死者の書など）。",
 "prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, Thoth, an ibis-headed god of wisdom holding a reed pen and a scribe's palette, a crescent moon disk on his head, recording on papyrus, profile view, decorative borders without readable text, no text. --ar 3:4"
 }

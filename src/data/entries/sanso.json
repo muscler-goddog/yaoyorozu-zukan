@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "中国の山にすむ妖怪で、一本足の小さな人のような姿とも、猿のような姿ともいわれます。夜、山小屋にやってきては塩や食べ物を盗むなど、いたずらをするといわれます。爆竹の音をきらうとされ、ここから魔よけの爆竹の習わしが生まれたという説もあります。",
 "secs": [["山の神とも","地域によっては、山魈は山の神のように敬われ、まつられることもありました。"],["マンドリル","アフリカにすむ猿の一種マンドリルは、漢字で「山魈」と書かれます。"]],
-"rel": [["中国妖怪",{"$ref":"RCYO"}],["山の妖怪",[["一本だたら","日本の一本足の妖怪","ipponndatara"],["狒々","山の大猿","hihi"]]]],
+"rel": [["山の妖怪",[["一本だたら","日本の一本足の妖怪","ipponndatara"],["狒々","山の大猿","hihi"]]]],
 "src": "中国の志怪小説、民間伝承。",
 "prompt": "Traditional Chinese ink and gongbi painting, eerie but not gory, a small one-legged mischievous mountain spirit sneaking into a hut to steal salt, bamboo forest at night, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],["欲"]]

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ANG"},
 "lead": "『第三エノク書』で、自然のそれぞれをつかさどる天使たちの一人として登場し、雹を受けもつ天使です。名前は雹を意味するヘブライ語「バラド」に由来します。同じ書では、天をおさめる君の一人としても名前があげられます。",
 "secs": [],
-"rel": [["天使たち",{"$ref":"RANG"}],["ゆかりの存在",[["マタリエル","雨をつかさどる天使","matariel"],["ザアフィエル","嵐をつかさどる天使","zaafiel"]]]],
+"rel": [["ゆかりの存在",[["マタリエル","雨をつかさどる天使","matariel"],["ザアフィエル","嵐をつかさどる天使","zaafiel"]]]],
 "src": "『第三エノク書（ヘブライ語エノク書）』。",
 "prompt": "Renaissance oil painting with luminous light, reverent and serene, Baradiel, a stern angel scattering crystalline hailstones from storm clouds, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","浄化"],[]],

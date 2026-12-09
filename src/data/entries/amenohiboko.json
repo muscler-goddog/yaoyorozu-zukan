@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "『古事記』によれば、新羅の王子が赤い玉から生まれた妻を追って日本に渡り、但馬に住みついたとされます。持ってきた八種の神宝は出石神社にまつられ、のちに子孫の多遅摩毛理（田道間守）は、天皇の命で常世の国へ橘を求めに行ったと語られます。",
 "secs": [],
-"rel": [["日本の神々",{"$ref":"RJP"}]],
+"rel": [],
 "src": "『古事記』中巻（応神天皇記）、『日本書紀』垂仁天皇紀、出石神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Amenohiboko, a noble ancient Korean prince deity crossing the sea in a ship carrying sacred treasures, wearing ancient Silla-style robes, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","豊かさ"],[]],

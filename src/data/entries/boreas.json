@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "冷たい北風の神で、翼をもつひげの老人の姿で表されます。アテナイの王女オレイテュイアをさらって妻にしたと語られ、ペルシャ戦争ではアテナイを助けて敵の艦隊を嵐で沈めたと信じられました。",
 "secs": [],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["エオス","母","eos"],["アイオロス","風を治める者","aeolus"]]]],
+"rel": [["ゆかりの存在",[["エオス","母","eos"],["アイオロス","風を治める者","aeolus"]]]],
 "src": "ヘシオドス『神統記』、ホメロス『イリアス』『オデュッセイア』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, a stern winged bearded god of the cold north wind blowing frost and snow, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生"],[]],

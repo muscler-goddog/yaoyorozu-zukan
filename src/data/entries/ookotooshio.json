@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "伊邪那岐命と伊邪那美命が国生みを終え、続けて神々を生んだとき、いちばん最初に生まれた神です。名前の「大事を忍（お）す」は、国生みという大事業をなしとげたことを表すともいわれます。古事記には名前だけが記され、くわしい物語は伝わっていません。",
 "secs": [["家の神々","この神のあとに、石土毘古神や天之吹男神など、家づくりにかかわる神々が続けて生まれました。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["伊邪那岐命","父","izanagi"],["伊邪那美命","母","izanami"],["石土毘古神・石巣比売神","続いて生まれた神","iwatsuchibiko"]]]],
+"rel": [["ゆかりの神",[["伊邪那岐命","父","izanagi"],["伊邪那美命","母","izanami"],["石土毘古神・石巣比売神","続いて生まれた神","iwatsuchibiko"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, a strong ancient god standing proudly after a great task, newly formed islands in mist behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["試練"]],

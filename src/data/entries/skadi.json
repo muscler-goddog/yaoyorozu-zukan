@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "巨人スィアチの娘で、父が神々に倒されたとき、よろいを着て一人でアースガルズへ仕返しに向かった勇ましい女神です。神々は和解のしるしに夫を選ばせ、スカジは海の神ニョルズと結婚しましたが、のちに雪山へ戻り、スキーをはいて弓で狩りをして暮らしたといわれます。",
 "secs": [["スカンジナビア","スカンジナビアという地名がスカジに由来するという説もあります。"]],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["ニョルズ","夫","njord"],["雪女","日本の雪の妖怪","yukionna"],["シアチ","親","thiazi"]]]],
+"rel": [["ゆかりの存在",[["ニョルズ","夫","njord"],["雪女","日本の雪の妖怪","yukionna"],["シアチ","親","thiazi"]]]],
 "src": "『詩のエッダ』、スノッリ『散文のエッダ』（13世紀）。",
 "prompt": "Epic Nordic illustration inspired by Viking-age carvings and Romantic painting, Skadi, a fierce winter huntress on skis with a bow in a snowy mountain landscape, aurora sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "スキー、弓"

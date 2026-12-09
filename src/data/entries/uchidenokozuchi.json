@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ENGNOTE"},
 "lead": "打ち出の小槌は、振ると望むものが何でも出てくるとされる、伝説の小さな槌です。七福神の大黒天が右手に持つ宝物として知られ、財運や願いごとの縁起物になっています。",
 "secs": [["一寸法師","昔話『一寸法師』では、一寸法師が鬼を退治したあと、鬼が落としていった打ち出の小槌を姫が振ると、一寸法師の体が大きくなりました。"],["大黒天の小槌","大黒天は、米俵の上に立ち、右手に打ち出の小槌、左手に大きな袋を持つ姿で表されます。"]],
-"rel": [["縁起物",{"$ref":"RENGI"}],["小槌のつながり",[["大黒天","小槌の持ち主","daikoku"]]]],
+"rel": [["小槌のつながり",[["大黒天","小槌の持ち主","daikoku"]]]],
 "src": "御伽草子『一寸法師』、七福神信仰の資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, a small polished wooden magic mallet decorated with a wish-granting jewel motif, gold coins and jewels spilling out as it is swung, warm golden glow, gold leaf accents, soft light, transparent background, no text. --ar 3:4",
 "energy": [["豊かさ","幸運"],["欲"]],

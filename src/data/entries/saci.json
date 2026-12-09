@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "ブラジルで最もよく知られた民話の存在の一つです。赤い帽子をかぶりパイプをくわえた一本足の少年で、つむじ風に乗って現れ、ミルクを腐らせたり、馬のたてがみを結んだりといたずらをします。魔法の力は赤い帽子にあり、帽子をとると願いをかなえてくれるとも言われます。",
 "secs": [],
-"rel": [["世界の妖怪",{"$ref":"RSEKAI"}],["ゆかりの存在",[["クルピラ","ブラジルの森の守り手","curupira"],["ピクシー","いたずら好きの妖精","pixie"]]]],
+"rel": [["ゆかりの存在",[["クルピラ","ブラジルの森の守り手","curupira"],["ピクシー","いたずら好きの妖精","pixie"]]]],
 "src": "ブラジルの民間伝承（モンテイロ・ロバートの作品などで広まる）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Saci-Pererê, a playful one-legged boy in a red cap smoking a pipe spinning inside a dusty whirlwind on a Brazilian farm, lively folk-tale mood, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心","幸運"],["怠け"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ZNOTE"},
 "lead": "プラトン立体は、すべての面が同じ大きさの正多角形で、どの頂点にも同じ数の面が集まっている立体のことです。正四面体、正六面体（立方体）、正八面体、正十二面体、正二十面体の5つしかありません。",
 "secs": [["プラトンの宇宙","古代ギリシャの哲学者プラトンは、著書『ティマイオス』で、火を正四面体、地を正六面体、空気を正八面体、水を正二十面体に当てはめ、正十二面体を宇宙全体の形としました。"],["5つしかない理由","1つの頂点に集まる正多角形の角の合計は360度より小さくなければならないため、正多面体は5種類しか作れません。このことは、ユークリッドの『原論』の最後の巻で証明されています。"],["ケプラーの夢","天文学者ケプラーは1596年の著書で、惑星の軌道の大きさを、5つの正多面体を入れ子にした形で説明しようとしました。"]],
-"rel": [["図形",{"$ref":"RZU"}]],
+"rel": [],
 "src": "プラトン『ティマイオス』、ユークリッド『原論』、ケプラー『宇宙の神秘』。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, five luminous crystal platonic solids floating in a circle, tetrahedron, cube, octahedron, dodecahedron and icosahedron, each glowing with a different elemental hue, gold leaf accents, soft light, transparent background, no text. --ar 3:4",
 "energy": [["知恵"],[]],

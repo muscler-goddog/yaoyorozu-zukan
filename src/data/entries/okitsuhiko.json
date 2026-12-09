@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "古事記で大年神の子とされる、かまどの神です。人々がかまどをあがめ、まつる神だと書かれています。家の台所の火を守る神として、のちに三宝荒神と結びついて「荒神さま」としてまつられることも多くなりました。",
 "secs": [["かまどの神","日本の家では、台所のかまどの近くに神棚を設けて、かまどの神をまつる習わしが広く見られました。"],["中国の竈神","中国でも、かまどの神（竈神）が一年の家族の行いを天に報告するという信仰があります。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["家族",[["大年神","父","otoshi"]]],["かまどの神",[["三宝荒神","荒神さま","sanbokojin"],["竈神","中国のかまどの神","kamadogami"]]]],
+"rel": [["家族",[["大年神","父","otoshi"]]],["かまどの神",[["三宝荒神","荒神さま","sanbokojin"],["竈神","中国のかまどの神","kamadogami"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, a kindly god and goddess couple tending the fire of a traditional earthen kitchen hearth with rice cooking, warm glow, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "かまど"

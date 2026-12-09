@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "雨や川、地下の宝を守る蛇の神々です。インドでは今も「ナーガ・パンチャミー」の祭りで蛇に祈ります。仏教では仏法を守る龍王として取り入れられ、雨乞いの対象にもなりました。宿敵は神鳥ガルダとされます。",
 "secs": [],
-"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["ゆかりの存在",[["シェーシャ","ナーガの王","shesha"],["ヴァースキ","ナーガの王","vasuki"],["ガルダ","宿敵の神鳥","garuda"],["八大龍王","仏教の龍王","hachidairyuo"]]]],
+"rel": [["ゆかりの存在",[["シェーシャ","ナーガの王","shesha"],["ヴァースキ","ナーガの王","vasuki"],["ガルダ","宿敵の神鳥","garuda"],["八大龍王","仏教の龍王","hachidairyuo"]]]],
 "src": "『マハーバーラタ』、プラーナ文献（『バーガヴァタ・プラーナ』『ヴィシュヌ・プラーナ』ほか）、仏典。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, a noble Naga deity with a human upper body and a great coiled serpent tail, a hood of cobras above the head, jewels, under a lotus pond, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","豊かさ"],["怒り"]],

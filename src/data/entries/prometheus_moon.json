@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "土星のF環の内側を回り、外側のパンドラとともに環のちりを細くまとめる「羊飼い衛星」です。その重力で環にすじやねじれをつくっています。名前は人間に火を与えたティタンのプロメテウスにちなみます。",
 "secs": [],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["土星","まわりを回る天体","saturn"],["プロメテウス","名前のもとの神","prometheus"],["エピメテウス","弟の名の衛星","epimetheus_moon"]]]],
+"rel": [["ゆかりの存在",[["土星","まわりを回る天体","saturn"],["プロメテウス","名前のもとの神","prometheus"],["エピメテウス","弟の名の衛星","epimetheus_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the elongated moon Prometheus shepherding the thin braided F ring of Saturn, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": ["守護","おごり"],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ANG"},
 "lead": "ユダヤ教の伝承で、天の門を守り、一万二千の破壊の天使を率いたとされる天使です。モーセが律法を受けに天にのぼったとき、それを妨げようとして、モーセに滅ぼされたと語られます。のちの天使論では、カマエル（チャミュエル）と同じ天使とされることもあります。",
 "secs": [],
-"rel": [["天使たち",{"$ref":"RANG"}],["ゆかりの存在",[["チャミュエル","同じ天使とされることがある","chamuel"],["ハドラニエル","同じく天の門の天使","hadraniel"]]]],
+"rel": [["ゆかりの存在",[["チャミュエル","同じ天使とされることがある","chamuel"],["ハドラニエル","同じく天の門の天使","hadraniel"]]]],
 "src": "タルムード、ミドラシュの伝承。",
 "prompt": "Renaissance oil painting with luminous light, reverent and serene, Kemuel, a fierce angel leading legions of destroying angels at the gate of heaven, red and iron tones, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["怒り"]],

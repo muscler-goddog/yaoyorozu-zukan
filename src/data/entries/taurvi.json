@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "『アヴェスター』のウィーデーウダート10章で、追い払われるべき悪魔の一人として名前があげられます。中世の書物では、健康・完全を表すハルワタートと対立する大悪魔とされ、ザリチュ（ザイリ）と組で語られます。伝わる話はあまり多くありません。",
 "secs": [],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["ザリチュ","組で語られる悪魔","zairi"],["アーリマン","悪の主","ahriman"]]]],
+"rel": [["ゆかりの存在",[["ザリチュ","組で語られる悪魔","zairi"],["アーリマン","悪の主","ahriman"]]]],
 "src": "ゾロアスター教の聖典『アヴェスター』（ウィーデーウダート10章）、『ブンダヒシュン』。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Persian miniature style, Taurvi, a withering demon draining the color from plants and water, dry cracked earth, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化"],["欲"]],

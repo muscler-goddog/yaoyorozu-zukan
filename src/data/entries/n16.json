@@ -17,7 +17,7 @@
 "gnote": {"$ref":"NNOTE"},
 "lead": "仏の教えを守るために世にとどまる十六人の聖者「十六羅漢」や、『大般若経』を守る「十六善神」など、仏教にゆかりの深い数です。皇室の紋章「十六八重表菊」も、十六枚の花びらの菊をかたどっています。",
 "secs": [],
-"rel": [["数字",{"$ref":"RNUM"}],["ゆかりの存在",[["十六羅漢","十六人の聖者","juroku_rakan"],["菊","十六弁の菊","kiku"],["8","16は8の2倍","n8"]]]],
+"rel": [["ゆかりの存在",[["十六羅漢","十六人の聖者","juroku_rakan"],["菊","十六弁の菊","kiku"],["8","16は8の2倍","n8"]]]],
 "src": "数学・文化史の資料、各地の民俗。",
 "prompt": "Symbolic decorative illustration, the numeral 16 within a golden sixteen-petal chrysanthemum crest, sixteen arhats in silhouette, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","知恵"],[]],

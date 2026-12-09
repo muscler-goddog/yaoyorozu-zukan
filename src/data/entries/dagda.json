@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "アイルランド神話の神々「トゥアハ・デ・ダナーン」の長老格で、「良き神」と呼ばれる父なる神です。誰が食べても満腹になるまでなくならない大鍋、片方で打てば命を奪い、もう片方で打てば命を与える棍棒、弾けば季節を呼ぶ竪琴という、三つの宝を持っていました。",
 "secs": [["トゥアハ・デ・ダナーン","女神ダヌの一族という意味で、魔法にすぐれた神々の一族です。のちに人間に敗れて地下の塚（シー）に移り住み、妖精になったと語られます。"]],
-"rel": [["ケルト神話の神々",{"$ref":"RCELT"}],["ゆかりの神",[["ブリギッド","娘","brigid"],["ダヌ","一族の母神","danu"],["クー・フーリン","ケルト神話の英雄","cuchulainn"]]]],
+"rel": [["ゆかりの神",[["ブリギッド","娘","brigid"],["ダヌ","一族の母神","danu"],["クー・フーリン","ケルト神話の英雄","cuchulainn"]]]],
 "src": "アイルランドの神話（『来寇の書』『マグ・トゥレドの戦い』など）、ウェールズの『マビノギオン』、ガリアの碑文。",
 "prompt": "Celtic mythological painting in the style of Celtic Revival art (late 19th century) with intricate knotwork borders, The Dagda, a huge bearded father god in a rough cloak holding an enormous club, beside a bubbling bottomless cauldron and a harp, stone circle at dusk, misty green Irish landscape, original design, no text. --ar 3:4"
 }

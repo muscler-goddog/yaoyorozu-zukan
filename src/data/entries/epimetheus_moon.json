@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "ヤヌスとほとんど同じ軌道を回る土星の衛星で、約4年ごとに軌道を入れかえます。はじめはヤヌスと同じ衛星だと思われていました。名前はプロメテウスの弟で、「あとで考える者」という意味のエピメテウスにちなみます。",
 "secs": [],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["土星","まわりを回る天体","saturn"],["ヤヌス","軌道を入れかえる衛星","janus_moon"],["プロメテウス","兄","prometheus"]]]],
+"rel": [["ゆかりの存在",[["土星","まわりを回る天体","saturn"],["ヤヌス","軌道を入れかえる衛星","janus_moon"],["プロメテウス","兄","prometheus"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the small moon Epimetheus near its twin-like companion Janus beside Saturn's rings, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": ["愛・ご縁","怠け"],

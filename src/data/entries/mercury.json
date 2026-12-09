@@ -17,7 +17,7 @@
 "gnote": {"$ref":"PNOTE"},
 "lead": "太陽にもっとも近く、太陽系でいちばん小さな惑星です。わずか約88日で太陽のまわりを一周するすばやさから、ローマ神話の足の速い伝令の神メルクリウス（ギリシャ神話のヘルメス）の名前がつけられました。",
 "secs": [["昼と夜の差","大気がほとんどないため、太陽が当たる昼は400℃をこえ、夜はマイナス100℃以下になるといわれます。"],["七曜",{"$ref":"SHICHIYO"}]],
-"rel": [["太陽系",{"$ref":"RPL"}],["名前の由来の神",[["ヘルメス","メルクリウス","hermes"]]]],
+"rel": [["名前の由来の神",[["ヘルメス","メルクリウス","hermes"]]]],
 "src": "天文学の資料、ギリシャ・ローマ神話、占星術の資料。",
 "prompt": "Beautiful astronomical illustration, the small gray cratered planet Mercury close to the blazing Sun, deep space background, no text. --ar 3:4",
 "sym": "翼のついたかかと、杖"

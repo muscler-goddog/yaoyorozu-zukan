@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "深い青色の中に金色の粒が星のようにちらばる石で、和名は「瑠璃」、12月の誕生石です。古代エジプトでは神聖な石として装飾品に使われ、すりつぶした粉は「ウルトラマリン」という青い絵の具になりました。",
 "secs": [["仏教の七宝","瑠璃は、金・銀などとともに仏教の「七宝」の一つに数えられる宝物です。病気を治す薬師如来は「薬師瑠璃光如来」と呼ばれ、瑠璃の光の浄土に住むとされます。"],["フェルメールの青","17世紀の画家フェルメールは、ラピスラズリから作った高価な青い絵の具を『真珠の耳飾りの少女』などに使いました。"]],
-"rel": [["パワーストーン",{"$ref":"RST"}],["瑠璃光の仏",[["薬師如来","薬師瑠璃光如来","yakushi"]]]],
+"rel": [["瑠璃光の仏",[["薬師如来","薬師瑠璃光如来","yakushi"]]]],
 "src": "鉱物学の資料、美術史の資料。",
 "prompt": "Elegant gemstone still life photography style, a polished lapis lazuli sphere and rough stones in deep ultramarine blue with golden pyrite flecks like stars, soft studio light, dark velvet background, no text. --ar 3:4",
 "sym": "群青に金の粒"

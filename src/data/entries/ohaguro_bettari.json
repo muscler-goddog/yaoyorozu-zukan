@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "『絵本百物語』に描かれた妖怪で、神社などで美しい着物の女に声をかけると、振り向いた顔には目も鼻もなく、お歯黒をつけた大きな口だけがあったといわれます。",
 "secs": [["お歯黒とは","お歯黒は歯を黒く染める化粧で、江戸時代には結婚した女性のしるしでした。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["白粉婆","化粧の妖怪","oshiroibaba"]]]],
+"rel": [["ゆかりの存在",[["白粉婆","化粧の妖怪","oshiroibaba"]]]],
 "src": "竹原春泉『絵本百物語』。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a woman in a fine kimono turning around at a shrine at dusk, her face blank except for a wide mouth with blackened teeth, eerie but comical, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],["うそ"]],

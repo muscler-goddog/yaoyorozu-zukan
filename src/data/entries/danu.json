@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "アイルランド神話の神々の一族「トゥアハ・デ・ダナーン（ダヌの一族）」の名のもとになった母なる女神です。物語の中で活躍する場面はほとんどありませんが、神々全体の母として重要な存在と考えられています。",
 "secs": [["川の名前","ドナウ川やドン川など、ヨーロッパの大きな川の名前が、ダヌと同じ「流れる水」を意味する古い言葉から来ているという説があります。"]],
-"rel": [["ケルト神話の神々",{"$ref":"RCELT"}],["ゆかりの神",[["ダグザ","一族の長老","dagda"],["イザナミ","日本の母神","izanami"]]]],
+"rel": [["ゆかりの神",[["ダグザ","一族の長老","dagda"],["イザナミ","日本の母神","izanami"]]]],
 "src": "アイルランドの神話（『来寇の書』『マグ・トゥレドの戦い』など）、ウェールズの『マビノギオン』、ガリアの碑文。",
 "prompt": "Celtic mythological painting in the style of Celtic Revival art (late 19th century) with intricate knotwork borders, Danu, a serene ancient mother goddess in flowing green and silver robes rising from a river mist over rolling Irish hills, children of light gathering around her, misty green Irish landscape, original design, no text. --ar 3:4",
 "sym": "川、豊かな大地"

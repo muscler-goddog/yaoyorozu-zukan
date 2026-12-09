@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "シュメール語でアン（天）と呼ばれた天空の神で、メソポタミアの神々の頂点に立つ最高神です。都市ウルクで信仰されました。神々の父とされますが、実際の政治や人間の世界のことは、息子のエンリルなどに任せていたと語られます。",
 "secs": [["アヌンナキ","アヌの子孫である神々は「アヌンナキ」と呼ばれました。現代では宇宙人説の名前としても知られますが、もとは古代の神々の集団の名前です。"],["星の神","アヌの天には星々が属するとされ、楔形文字で「神」を表す記号は星の形をしています。"]],
-"rel": [["メソポタミア神話の神々",{"$ref":"RMESO"}],["ゆかりの存在",[["アヌンナキ","子孫の神々（宇宙人説）","anunnaki"],["ゼウス","ギリシャの神々の王","zeus"]]]],
+"rel": [["ゆかりの存在",[["アヌンナキ","子孫の神々（宇宙人説）","anunnaki"],["ゼウス","ギリシャの神々の王","zeus"]]]],
 "src": "シュメール・アッカドの粘土板文書（『エヌマ・エリシュ』『ギルガメシュ叙事詩』『イナンナの冥界下り』など）。",
 "prompt": "Ancient Mesopotamian art style inspired by Assyrian and Babylonian reliefs and glazed brick, lapis lazuli blue and gold, Anu, a majestic bearded sky god with a horned crown seated on a throne among the stars, a vast starry sky above a ziggurat, original composition, no readable text. --ar 3:4",
 "sym": "角の冠、天空"

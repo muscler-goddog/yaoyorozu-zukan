@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "細かな石英の粒に、鉄などの不純物が混ざってできた不透明な石で、赤・黄・茶・緑などさまざまな色や模様があります。古代エジプトやメソポタミアでは、印章やお守りに使われていました。日本の古墳から出てくる勾玉や管玉にも碧玉で作られたものがあります。",
 "secs": [],
-"rel": [["パワーストーン",{"$ref":"RST"}],["ゆかりの存在",[["ブラッドストーン","ジャスパーのなかま","bloodstone"]]]],
+"rel": [["ゆかりの存在",[["ブラッドストーン","ジャスパーのなかま","bloodstone"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, polished red and ochre jasper stones and an ancient magatama bead, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","勇気"],[]],

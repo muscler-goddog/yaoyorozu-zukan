@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "伯耆（鳥取）の豪族で、1333年、隠岐を脱出した後醍醐天皇を迎えて船上山にたてこもり、幕府軍を退けました。建武の新政では重く用いられ、楠木正成らとあわせて「三木一草」の一人に数えられました。1336年、京都での足利尊氏との戦いで亡くなりました。明治時代に名和神社にまつられました。",
 "secs": [],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["楠木正成","ともに三木一草に数えられた","kusunoki"],["新田義貞","ともに南朝方で戦った","nittayoshisada"]]]],
+"rel": [["ゆかりの存在",[["楠木正成","ともに三木一草に数えられた","kusunoki"],["新田義貞","ともに南朝方で戦った","nittayoshisada"]]]],
 "src": "『太平記』、名和神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, portrait of the historical Japanese figure Nawa Nagatoshi, a samurai lord standing on Mount Senjo welcoming an emperor's boat, determined face, sails on the sea of Oki, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],[]],

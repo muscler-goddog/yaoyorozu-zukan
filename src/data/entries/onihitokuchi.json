@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "『伊勢物語』の「芥川」の段に出てくる話です。男が身分の高い女を連れ出して逃げる途中、雷雨になったため、あばら家の蔵に女を入れ、自分は戸口で見張っていました。ところが鬼が女を一口で食べてしまい、女の悲鳴は雷の音にかき消されて、男は気づかなかったといいます。",
 "secs": [["物語の結び","夜が明けて女がいないことに気づいた男は、深く嘆いて歌を詠みました。物語では、本当は女の兄たちが取り返しに来たのだとも書かれています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["鬼","日本の鬼","oni"]]]],
+"rel": [["ゆかりの存在",[["鬼","日本の鬼","oni"]]]],
 "src": "『伊勢物語』、鳥山石燕の妖怪画。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a dark storehouse in a thunderstorm at night with a shadowy oni silhouette inside, a Heian nobleman guarding the doorway, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁"],["悲しみ","恐れ"]],

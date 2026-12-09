@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "ヘリオポリスの神話で、何もない原初の海ヌンから、最初に現れた丘の上に立って世界をつくったとされる神です。自分ひとりで、大気の神シューと湿気の女神テフヌトを生み出し、そこから神々の家系がはじまりました。のちに太陽神ラーと合わさり、とくに夕日の太陽を表すとされました。",
 "secs": [["ヘリオポリスの九柱神","アトゥムから始まる九柱の神々（アトゥム、シュー、テフヌト、ゲブ、ヌト、オシリス、イシス、セト、ネフティス）は「エネアド」と呼ばれます。"],["ベンベン石","最初に現れた丘はベンベン石として神聖視され、ピラミッドやオベリスクの形のもとになったとも考えられています。"]],
-"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["家族",[["シュー","子","shu"],["テフヌト","子","tefnut"]]],["ゆかりの神",[["ラー","合わさった太陽神","ra"],["ベンヌ","エジプト神話の聖鳥","bennu"]]]],
+"rel": [["家族",[["シュー","子","shu"],["テフヌト","子","tefnut"]]],["ゆかりの神",[["ラー","合わさった太陽神","ra"],["ベンヌ","エジプト神話の聖鳥","bennu"]]]],
 "src": "古代エジプトの神話と信仰。",
 "prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, Atum, a crowned creator god standing on the first primordial mound rising from dark cosmic waters at sunset, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "二重冠、夕日"

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "獅子の頭をもつ女神で、名前は「力ある者」という意味です。砂漠の熱風のような炎の息を吐き、戦いと疫病をもたらす恐ろしい女神とされましたが、病を起こせる力は病を治す力でもあると考えられ、医師たちの守り神にもなりました。",
 "secs": [["赤いビール","人間を滅ぼしかけたセクメトを止めるため、神々は大量のビールを赤く染めて血に見せかけ、それを飲んで酔ったセクメトがおとなしくなった、という神話があります。"]],
-"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["ゆかりの存在",[["ハトホル","おだやかな姿","hathor"],["ラー","父とされる","ra"],["ネフェルトゥム","子","nefertum"]]]],
+"rel": [["ゆかりの存在",[["ハトホル","おだやかな姿","hathor"],["ラー","父とされる","ra"],["ネフェルトゥム","子","nefertum"]]]],
 "src": "古代エジプトの神話と信仰。",
 "prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, profile view, Sekhmet, a fierce lioness-headed goddess with a sun disk and red linen dress breathing desert fire, protective and powerful, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

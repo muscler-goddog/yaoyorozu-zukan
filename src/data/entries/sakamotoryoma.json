@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "土佐（高知）の郷士の家に生まれ、藩を抜けて勝海舟に学び、長崎で亀山社中（のちの海援隊）をつくりました。対立していた薩摩と長州の同盟を仲立ちし、大政奉還へ向けた動きにも関わったとされます。1867年、京都の近江屋で暗殺されました。京都霊山護国神社に、明治維新に命をささげた志士の一人としてまつられ、墓所もあります。",
 "secs": [],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["吉田松陰","同じ時代の志士","shoin"]]]],
+"rel": [["ゆかりの存在",[["吉田松陰","同じ時代の志士","shoin"]]]],
 "src": "京都霊山護国神社の由緒、坂本龍馬の書簡。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, portrait of the historical Japanese figure Sakamoto Ryoma, a bakumatsu-era samurai in a loose kimono and boots looking out at the sea from a cliff, sailing ship on the horizon, free spirit, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","変化・再生"],[]],

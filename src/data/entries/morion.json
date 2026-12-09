@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "スモーキークォーツの色が濃くなり、ほとんど光を通さない黒色になったものです。日本では岐阜県の苗木地方などで産出したことで知られます。市場には人工的に放射線を当てて黒くしたものも多くあります。強い魔除けの石として扱われてきました。",
 "secs": [],
-"rel": [["パワーストーン",{"$ref":"RST"}],["ゆかりの存在",[["水晶","同じ鉱物","crystal"],["オニキス","黒い石","onyx"],["黒曜石","黒い石","obsidian"]]]],
+"rel": [["ゆかりの存在",[["水晶","同じ鉱物","crystal"],["オニキス","黒い石","onyx"],["黒曜石","黒い石","obsidian"]]]],
 "src": "鉱物図鑑・鉱物学の資料。石の意味はパワーストーンとしての言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a lustrous jet-black morion quartz crystal point on dark velvet with a faint edge glow, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","浄化"],["恐れ"]],

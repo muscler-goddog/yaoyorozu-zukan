@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "『大奥義書』に登場する悪魔で、地獄の将軍とされます。どんな秘密でも見ぬき、明かすことができるといわれ、国家の秘密まで知っていると書かれています。",
 "secs": [["ヨーロッパの地獄","大奥義書では、アガリアレプトはヨーロッパとアジア小アジアを担当するとも書かれています。"],["秘密を知る悪魔","人の秘密を知りたいという願いは、昔から魔術書の大きなテーマの一つでした。"]],
-"rel": [["グリモワールの悪魔",{"$ref":"RGRIM"}],["ゆかりの存在",[["ルシファー","地獄の皇帝","lucifer"],["ベルゼブブ","地獄の君主","beelzebub"],["アスタロト","地獄の大公","astaroth"]]]],
+"rel": [["ゆかりの存在",[["ルシファー","地獄の皇帝","lucifer"],["ベルゼブブ","地獄の君主","beelzebub"],["アスタロト","地獄の大公","astaroth"]]]],
 "src": "『大奥義書（グラン・グリモワール）』（18〜19世紀）、『真正奥義書（グリモリウム・ウェルム）』など。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Agaliarept, a sly demon general holding an open book of secrets in a candlelit hall, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵"],[]],

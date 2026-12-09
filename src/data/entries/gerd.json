@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "フレイがオーディンの玉座から世界を見渡したとき、彼女が腕を上げると空と海が明るく輝き、フレイはひと目で恋に落ちました。使者スキールニルが黄金の林檎や腕輪を差し出し、最後はおどしの言葉で結婚を承知させ、九日後に森で会う約束をしたと語られます。",
 "secs": [],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["フレイ","夫","freyr"],["ギュミル","父","gymir"],["フレイヤ","夫の妹","freyja"]]]],
+"rel": [["ゆかりの存在",[["フレイ","夫","freyr"],["ギュミル","父","gymir"],["フレイヤ","夫の妹","freyja"]]]],
 "src": "『詩のエッダ』「スキールニルの旅」、スノッリ『散文のエッダ』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Epic Nordic mythological scene, Gerd, a radiant giantess whose raised arms make the sky and sea shine, standing before her father's hall in snowy mountains, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁"],["迷い"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "不吉とされることもあった東風（南東の風）の神です。ほかの三柱と比べて伝承は少なく、ホメロスの叙事詩などに名前が出てきます。",
 "secs": [],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["エオス","母","eos"],["アイオロス","風を治める者","aeolus"]]]],
+"rel": [["ゆかりの存在",[["エオス","母","eos"],["アイオロス","風を治める者","aeolus"]]]],
 "src": "ヘシオドス『神統記』、ホメロス『イリアス』『オデュッセイア』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, a winged god of the east wind, cloak billowing, dawn clouds behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生"],[]],

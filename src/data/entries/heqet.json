@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ナイル川の氾濫のあとに数多く現れるカエルは、命と豊かさのしるしと考えられました。ヘケトは、ろくろで人の体をつくるクヌムのそばで、生まれる子に命の息を吹きこむ女神とされ、出産のお守りにも描かれました。",
 "secs": [],
-"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["ゆかりの存在",[["クヌム","夫とされる創造神","khnum"],["タウエレト","同じく出産を守る女神","taweret"]]]],
+"rel": [["ゆかりの存在",[["クヌム","夫とされる創造神","khnum"],["タウエレト","同じく出産を守る女神","taweret"]]]],
 "src": "古代エジプトの神殿碑文・『死者の書』、大英博物館・メトロポリタン美術館の収蔵品解説。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Egyptian art style painting with gold and lapis, Heqet, a gentle Egyptian goddess with the head of a frog holding an ankh beside the Nile, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","癒やし"],[]],

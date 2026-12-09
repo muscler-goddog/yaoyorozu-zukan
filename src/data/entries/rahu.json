@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "乳海攪拌で神々が不死の霊薬アムリタを分けたとき、アスラのラーフは神に化けて飲みました。太陽と月に見破られ、ヴィシュヌに首を切られましたが、首だけは不死になりました。うらみからときどき太陽と月を飲みこむのが日食・月食だといわれます。",
 "secs": [],
-"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["ゆかりの存在",[["ケートゥ","切られた胴体","ketu"],["九曜","九つの星の神","kuyo"],["スーリヤ","太陽の神","surya"],["チャンドラ","月の神","chandra"]]]],
+"rel": [["ゆかりの存在",[["ケートゥ","切られた胴体","ketu"],["九曜","九つの星の神","kuyo"],["スーリヤ","太陽の神","surya"],["チャンドラ","月の神","chandra"]]]],
 "src": "プラーナ文献（『バーガヴァタ・プラーナ』『ヴィシュヌ・プラーナ』ほか）、インド占星術書。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Rahu, a dark celestial demon head of Indian astrology swallowing the sun among stars, dramatic eclipse light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生"],["恐れ","執着"]],

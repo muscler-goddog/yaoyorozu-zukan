@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "夜の山道を歩いていると、うしろからついてくる狼です。転んだら襲いかかってくるといわれ、転びそうになったら「どっこいしょ」と言ってひと休みしたふりをするとよいとされました。一方で、ほかの獣から旅人を守り、無事に家まで送ってくれる存在としても語られます。",
 "secs": [["言葉の由来","親切をよそおって女性を送っていき、すきを見て悪いことをしようとする人を「送り狼」と呼ぶのは、この妖怪が由来です。"],["狼は神の使い","秩父の三峯神社などでは、狼は「お犬さま」として神の使いとされています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["狼のなかま",[["フェンリル","北欧の巨狼","fenrir"]]]],
+"rel": [["狼のなかま",[["フェンリル","北欧の巨狼","fenrir"]]]],
 "src": "各地の民間伝承、妖怪画。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a grey wolf with glowing eyes silently following a traveler with a lantern along a dark mountain path at night, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
 "energy": [[],["恐れ"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "高知県などに伝わる亡霊の集団で、海や川で亡くなった人の霊が七人で行動するといわれます。出会った人は高熱を出すとされ、一人を取り殺すと七人のうちの一人が成仏できるため、いつも七人のままだと語られます。",
 "secs": [["伝承について","妖怪の話は、地域や時代によって内容が大きく異なります。"]],
-"rel": [["日本の妖怪",{"$ref":"RYO"}],["ゆかりの妖怪",[["船幽霊","海の亡霊","funayurei"]]]],
+"rel": [["ゆかりの妖怪",[["船幽霊","海の亡霊","funayurei"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, 七人ミサキ, a Japanese yokai, 七つの影, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["恐れ","悲しみ"]],

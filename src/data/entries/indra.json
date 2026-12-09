@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "古代インドの聖典『リグ・ヴェーダ』で最も多くたたえられる神で、神々の王とされます。雷の武器ヴァジュラをふるって、水をせき止めていた悪竜ヴリトラを倒し、世界に水と恵みの雨をもたらしたといわれます。白い象に乗った姿で表され、仏教に入って帝釈天になりました。",
 "secs": [["金剛杵","インドラの武器ヴァジュラは、仏教では煩悩を打ちくだく法具「金剛杵」になりました。"],["ソーマ","インドラは神の飲み物ソーマが大好きで、それを飲んで力をつけて戦ったといわれます。"]],
-"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["仏教での姿",[["帝釈天","仏教に入った姿","taishaku"],["金剛薩埵","金剛杵を持つ","kongosatta"]]],["雷のなかま",[["雷神","日本の雷神","raijin"],["ゼウス","ギリシャの雷神","zeus"],["トール","北欧の雷神","thor"],["ガンダルヴァ","神","gandharva"],["アプサラス","神","apsaras"],["ディヤウス","神","dyaus"],["プーシャン","神","pushan"],["トヴァシュトリ","神","tvashtr"],["マルト神群","神","maruts"],["アルジュナ","子","arjuna"],["ヴリトラ","悪魔","vritra"],["アスラ","悪魔","asura"]]]],
+"rel": [["仏教での姿",[["帝釈天","仏教に入った姿","taishaku"],["金剛薩埵","金剛杵を持つ","kongosatta"]]],["雷のなかま",[["雷神","日本の雷神","raijin"],["ゼウス","ギリシャの雷神","zeus"],["トール","北欧の雷神","thor"],["ガンダルヴァ","神","gandharva"],["アプサラス","神","apsaras"],["ディヤウス","神","dyaus"],["プーシャン","神","pushan"],["トヴァシュトリ","神","tvashtr"],["マルト神群","神","maruts"],["アルジュナ","子","arjuna"],["ヴリトラ","悪魔","vritra"],["アスラ","悪魔","asura"]]]],
 "src": "ヴェーダ、『マハーバーラタ』『ラーマーヤナ』、プラーナ文献。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indra, a majestic golden-crowned king of gods hurling a thunderbolt vajra from a white elephant amid storm clouds, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

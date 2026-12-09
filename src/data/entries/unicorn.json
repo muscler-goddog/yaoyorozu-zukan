@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "額に一本の角をもつ白い馬の姿の幻獣です。とても気性が荒く、清らかな乙女にだけ心を許すと伝えられました。中世ヨーロッパでは、その角は毒を清める力があると信じられ、高い値段で取り引きされました。",
 "secs": [["正体はイッカク？","中世に「ユニコーンの角」として売られていたものの多くは、北の海にすむクジラのなかま・イッカクの長い牙だったと考えられています。"],["スコットランドの国獣","ユニコーンはスコットランドの国の動物で、イギリス王室の紋章ではイングランドのライオンと向かい合って描かれています。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["翼の馬",[["ペガサス","ギリシャ神話の天馬","pegasus"]]]],
+"rel": [["翼の馬",[["ペガサス","ギリシャ神話の天馬","pegasus"]]]],
 "src": "中世ヨーロッパの動物寓意譚。",
 "prompt": "medieval tapestry inspired painting, a graceful white unicorn with a spiraling pearl horn standing in a misty enchanted forest glade, original design, not based on any film, comic or game character, no text. --ar 3:4"
 }

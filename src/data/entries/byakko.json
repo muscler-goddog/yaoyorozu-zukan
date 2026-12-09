@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "四神の一つで、西の方角を守る白い虎です。季節は秋、色は白を表します。中国では、虎は五百年生きると白くなるという言い伝えもあります。",
 "secs": [["白虎隊","幕末の会津藩で、16〜17歳の少年たちで作られた部隊は「白虎隊」と名づけられました。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["四神",[["青龍","東","seiryu"],["朱雀","南","suzaku"],["玄武","北","genbu"]]],["西を守る仏",[["広目天","四天王・西","komoku"]]]],
+"rel": [["四神",[["青龍","東","seiryu"],["朱雀","南","suzaku"],["玄武","北","genbu"]]],["西を守る仏",[["広目天","四天王・西","komoku"]]]],
 "src": "中国の五行思想、キトラ古墳壁画。",
 "prompt": "traditional East Asian ink and mineral pigment painting style, the White Tiger of the West, a powerful white tiger with dark stripes on an autumn mountain road under a full moon, ancient tomb mural style, original design, not based on any film, comic or game character, no text. --ar 3:4",
 "sym": "白い虎、秋、西"

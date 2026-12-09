@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "年を経て人間よりも大きくなった猿の妖怪です。山の神のようにふるまって、村人に娘を差し出させたという話が各地にあり、旅の武芸者がそれを退治する物語がたくさん伝わっています。",
 "secs": [["岩見重太郎","講談で有名な豪傑・岩見重太郎は、狒々を退治して村の娘を救ったといわれます。"],["猿の神","一方で、日吉大社のように猿を神の使いとする信仰もあります。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["山のなかま",[["覚","猿のような山の妖怪","satori"],["ハヌマーン","インドの猿の神","hanuman"]]]],
+"rel": [["山のなかま",[["覚","猿のような山の妖怪","satori"],["ハヌマーン","インドの猿の神","hanuman"]]]],
 "src": "各地の民間伝承、妖怪画。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, aged washi paper texture, a giant old baboon-like mountain spirit looming in a dark forest shrine, a brave wandering swordsman facing it, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["おごり","欲"]]

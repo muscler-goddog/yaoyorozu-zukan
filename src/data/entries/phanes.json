@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "オルペウス教という古代ギリシャの宗教で語られる神で、宇宙の卵から最初に生まれたとされます。金色の翼をもち、まばゆい光で世界を照らし、すべてのものの始まりになったと語られます。",
 "secs": [["オルペウス教","オルペウス教は、詩人オルペウスの教えとされる神話と儀式を伝えた宗教で、ヘシオドスとは別の世界の始まりの物語をもっています。"]],
-"rel": [["ギリシャの神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["エロス","同一視されることもある","eros"],["カオス","はじまりの存在","chaos"]]]],
+"rel": [["ゆかりの存在",[["エロス","同一視されることもある","eros"],["カオス","はじまりの存在","chaos"]]]],
 "src": "オルペウス教の讃歌と断片。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Phanes, a radiant golden-winged deity emerging from a cosmic egg encircled by a serpent, brilliant light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","幸運"],["迷い"]],

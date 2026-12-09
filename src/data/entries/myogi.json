@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "日本三大奇景にも数えられる妙義山の神で、古くは「波己曽神」と呼ばれ、岩山そのものを神とする山岳信仰に始まると考えられています。江戸時代には上野寛永寺の別院が別当をつとめ、白雲山石塔寺とともに妙義大権現として信仰されました。山では天狗信仰もさかんで、黒漆とあざやかな彫刻で飾られた江戸時代の社殿は国の重要文化財です。",
 "secs": [],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["日本武尊","まつられる神","yamatotakeru"],["菅原道真","まつられる神","tenjin"],["豊受大御神","まつられる神","toyouke"],["天狗","妙義山の天狗信仰","tengu"]]]],
+"rel": [["ゆかりの存在",[["日本武尊","まつられる神","yamatotakeru"],["菅原道真","まつられる神","tenjin"],["豊受大御神","まつられる神","toyouke"],["天狗","妙義山の天狗信仰","tengu"]]]],
 "src": "妙義神社の由緒、『日本三代実録』、山岳信仰の資料。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Myogi Gongen, the spirit of the jagged rock pinnacles of Mount Myogi, a black-lacquered shrine with ornate carvings on the mountainside, a long-nosed tengu among the crags, autumn colors, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","直感"],[]],

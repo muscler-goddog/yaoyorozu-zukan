@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "天照大御神とスサノオの誓約で生まれた宗像三女神の長女で、玄界灘の沖ノ島にある宗像大社沖津宮にまつられています。沖ノ島は島全体が御神体とされ、古代の祭祀の遺物が大量に見つかったことから「海の正倉院」と呼ばれ、世界遺産に登録されています。",
 "secs": [["神の島のおきて","沖ノ島には、島で見聞きしたことを口外してはならないなど、古くからの厳しいおきてが伝えられています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["宗像三女神",[["イチキシマヒメ","妹","ichikishima"],["タギツヒメ","妹","tagitsuhime"]]],["ゆかりの存在",[["宗像三女神","日本の神","munakata"]]]],
+"rel": [["宗像三女神",[["イチキシマヒメ","妹","ichikishima"],["タギツヒメ","妹","tagitsuhime"]]],["ゆかりの存在",[["宗像三女神","日本の神","munakata"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Tagori-hime, a dignified sea goddess in white robes standing on a sacred forested island in the rough Genkai Sea, mist and ancient ritual offerings, sacred and dignified, no text, no anime style. --ar 3:4",
 "sym": "海、宗像"

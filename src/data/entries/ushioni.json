@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "西日本の海辺に伝わる妖怪で、牛の頭に鬼の体、あるいは蜘蛛のような体をもつ姿で描かれます。海辺を歩く人をおそったり、毒の息をはいたりする恐ろしい怪物とされました。",
 "secs": [["宇和島の牛鬼まつり","愛媛県宇和島市では、竹と布で作った大きな牛鬼を担いで町をねり歩く祭りがあり、ここでの牛鬼は家々の悪霊をはらう魔除けの存在として親しまれています。"],["濡れ女といっしょに","島根県などでは、海辺に現れる「濡れ女」が赤ん坊を抱かせ、その間に牛鬼がおそってくる、という話も伝わっています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの妖怪",[["鬼","鬼のなかま","oni"],["土蜘蛛","蜘蛛の妖怪","tsuchigumo"]]]],
+"rel": [["ゆかりの妖怪",[["鬼","鬼のなかま","oni"],["土蜘蛛","蜘蛛の妖怪","tsuchigumo"]]]],
 "src": "各地の民間伝承、妖怪画。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, an ushi-oni yokai with a horned ox head and a spider-like body crouching on a rocky seashore at night, crashing waves, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
 "energy": [[],["怒り"]]

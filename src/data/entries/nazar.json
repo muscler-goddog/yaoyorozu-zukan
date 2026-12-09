@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ENGNOTE"},
 "lead": "ナザール・ボンジュウは、トルコで広く使われている、青いガラスでできた目玉の形のお守りです。人のねたみや悪意のこもった視線には災いをもたらす力がある（邪視、イーヴィル・アイ）という信仰があり、このお守りがその視線をはね返すとされます。",
 "secs": [["邪視の信仰","邪視の信仰は、地中海から中東、南アジアにかけて古くから広く見られます。とくに、ほめられた赤ちゃんや新しい家、商売などが邪視に狙われやすいとされます。"],["身代わりのお守り","ナザール・ボンジュウが割れたりひびが入ったりすると、持ち主の身代わりとなって悪いものを受け止めてくれたと考えられ、新しいものに取りかえます。"]],
-"rel": [["縁起物",{"$ref":"RENGI"}]],
+"rel": [],
 "src": "トルコ・地中海の民俗資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, a cobalt blue glass nazar evil-eye amulet with concentric white and light-blue rings, hanging by a cord in a sunlit Turkish bazaar doorway, gold leaf accents, soft light, transparent background, no text. --ar 3:4",
 "energy": [["守護"],["嫉妬"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "古代中国で生まれた神獣で、蛇のような長い体に角とひげ、うろこと鋭い爪をもちます。雲を呼び雨を降らせる水の神として、また皇帝のシンボルとして大切にされてきました。日本でも各地の神社や寺に龍がまつられています。",
 "secs": [["九つの動物の特徴","龍の姿は、角は鹿、頭はラクダ、目は鬼（またはウサギ）、首は蛇、腹は蜃（大ハマグリの妖怪）、うろこは鯉、爪は鷹、手のひらは虎、耳は牛に似ている、という「九似説」で説明されることがあります。"],["登竜門","黄河の急流「竜門」を登りきった鯉は龍になる、という中国の言い伝えから、成功への難関を「登竜門」と呼ぶようになりました。"],["西洋のドラゴンとの違い","西洋のドラゴンは翼をもち火を吐く怪物として退治されることが多いのに対し、東洋の龍はめでたい神獣として敬われてきました。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["龍とゆかりの神仏",[["不動明王","剣に巻きつく倶利伽羅龍","fudo"],["弁財天","龍神との縁","benzaiten"],["レヴィアタン","聖書の海の怪物","leviathan"]]]],
+"rel": [["龍とゆかりの神仏",[["不動明王","剣に巻きつく倶利伽羅龍","fudo"],["弁財天","龍神との縁","benzaiten"],["レヴィアタン","聖書の海の怪物","leviathan"]]]],
 "src": "中国の古典、日本各地の龍神信仰。",
 "prompt": "traditional East Asian ink and mineral pigment painting style, a majestic green-gold eastern dragon coiling through storm clouds, holding a glowing pearl, rain falling on mountains, original design, not based on any film, comic or game character, no text. --ar 3:4"
 }

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ANG"},
 "lead": "イザヤ書33章7節の「勇者たちが外で叫ぶ」という言葉が、のちに天使たちのことと解釈されて生まれた天使の位です。ミドラシュでは、アブラハムがイサクをささげようとしたとき、この「勇者たち」が嘆いたと語られます。マイモニデスは天使の十の位の3番目にエリムを置きました。",
 "secs": [],
-"rel": [["天使たち",{"$ref":"RANG"}],["ゆかりの存在",[["ハシュマリム","同じ十の位の天使","hashmallim"],["イシム","同じ十の位の天使","ishim"]]]],
+"rel": [["ゆかりの存在",[["ハシュマリム","同じ十の位の天使","hashmallim"],["イシム","同じ十の位の天使","ishim"]]]],
 "src": "イザヤ書33章、ミドラシュ（『創世記ラッバー』）、マイモニデス『ミシュネー・トーラー』（律法の基礎2章）。",
 "prompt": "Renaissance oil painting with luminous light, reverent and serene, Erelim, valiant angels with tearful faces crying out beneath a dark sky, strong and compassionate, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],["悲しみ"]],

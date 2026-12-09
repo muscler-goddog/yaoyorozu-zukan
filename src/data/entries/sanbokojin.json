@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "仏・法・僧という仏教の三つの宝（三宝）を守る神で、日本で生まれた信仰です。不浄をきらうことから、火を使う清らかな場所である台所のかまどの神としてまつられるようになりました。三つの顔と六本の腕をもつ、怒りの表情で表されます。",
 "secs": [["荒神松","台所の荒神さまには、松の枝（荒神松）をお供えする習わしがあります。"],["清荒神","兵庫の清荒神清澄寺は、かまどの神・荒神さまの総本山として知られ、家のかまど神のお札をいただく人でにぎわいます。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["火とかまどの神",[["竈神","中国のかまどの神","kamadogami"],["火之迦具土神","火の神","kagutsuchi"],["烏枢沙摩明王","トイレの明王","ususama"]]]],
+"rel": [["火とかまどの神",[["竈神","中国のかまどの神","kamadogami"],["火之迦具土神","火の神","kagutsuchi"],["烏枢沙摩明王","トイレの明王","ususama"]]]],
 "src": "各地の寺社の縁起、民間信仰。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Sanbo Kojin, a fierce three-faced six-armed guardian deity standing in flames above a traditional kitchen hearth with pine branches, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

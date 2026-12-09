@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "骸骨になってもなお、恋しい男のもとへ通い続ける女の妖怪で、鳥山石燕が描きました。中国の怪談をもとにした「牡丹灯籠」の、亡霊の女性が恋人のもとへ通う物語と重ねられています。",
 "secs": [["伝承について","妖怪や妖精の話は、地域や時代によって内容が大きく異なります。"]],
-"rel": [["日本の妖怪",{"$ref":"RYO"}],["ゆかりの妖怪",[["清姫","恋の情念の妖怪","kiyohime"],["橋姫","情念の神・妖怪","hashihime"]]]],
+"rel": [["ゆかりの妖怪",[["清姫","恋の情念の妖怪","kiyohime"],["橋姫","情念の神・妖怪","hashihime"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, 骨女, a Japanese yokai, 牡丹灯籠, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁"],["執着","孤独"]],

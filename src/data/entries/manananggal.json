@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "フィリピンの伝承で、夜になると腰から上だけが体から離れ、こうもりのような翼で飛び回る魔物です。名前はタガログ語で「自分を切り離す者」という意味です。残された下半身に塩やニンニクをかけると上半身が戻れなくなり、朝日を浴びて滅びると言われます。",
 "secs": [],
-"rel": [["世界の妖怪",{"$ref":"RSEKAI"}],["ゆかりの存在",[["アスワン","フィリピンの魔物","aswang"],["ろくろ首","首が離れる日本の妖怪","rokurokubi"],["ピー・クラスー","体から離れて飛ぶタイの霊","krasue"]]]],
+"rel": [["ゆかりの存在",[["アスワン","フィリピンの魔物","aswang"],["ろくろ首","首が離れる日本の妖怪","rokurokubi"],["ピー・クラスー","体から離れて飛ぶタイの霊","krasue"]]]],
 "src": "フィリピンの民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Manananggal, a woman's upper body with great bat wings flying over palm trees under a full moon, her lower half standing below, eerie not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生"],["恐れ"]],

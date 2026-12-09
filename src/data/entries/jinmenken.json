@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "人間のおじさんのような顔をした犬で、1989年ごろに全国の子どもたちの間で大流行したうわさです。夜の高速道路で車を追いぬいていく、話しかけると「ほっといてくれ」と言う、などのうわさが広まりました。",
 "secs": [["流行の理由","雑誌やテレビで取りあげられたことで、うわさが一気に全国へ広まったといわれます。"],["江戸時代にも","江戸時代の記録にも、人の顔をした犬が生まれたという話が残っています。"]],
-"rel": [["都市伝説",{"$ref":"RURBAN"}],["都市伝説のなかま",[["口裂け女","都市伝説","kuchisakeonna"],["件","人面の牛","kudan"]]]],
+"rel": [["都市伝説のなかま",[["口裂け女","都市伝説","kuchisakeonna"],["件","人面の牛","kudan"]]]],
 "src": "昭和・平成のうわさ話、ネット上の怪談。",
 "prompt": "Modern Japanese urban legend illustration, eerie night street, not gory, a stray dog with a tired middle-aged man's face glancing back under a highway streetlight at night, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],["孤独"]],

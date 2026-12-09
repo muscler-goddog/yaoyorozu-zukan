@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ゼウスとエウロペの子で、ミノスの兄弟です。たいへん公正な人物とされ、死後は冥界で死者を裁く裁判官になったといわれます。ホメロスの『オデュッセイア』では、英雄たちが住む楽園エリュシオンにいるとされています。",
 "secs": [["エリュシオン","エリュシオンは、神々に愛された人々が死後に住むとされる楽園です。"]],
-"rel": [["ギリシャの神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["ミノス","兄弟","minos"],["ゼウス","父","zeus"],["ハデス","冥界の王","hades"]]]],
+"rel": [["ゆかりの存在",[["ミノス","兄弟","minos"],["ゼウス","父","zeus"],["ハデス","冥界の王","hades"]]]],
 "src": "ホメロス『オデュッセイア』4巻、プラトン『ゴルギアス』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Rhadamanthys, a just judge in white robes standing in the golden fields of Elysium, holding scales, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","守護"],["うそ"]],

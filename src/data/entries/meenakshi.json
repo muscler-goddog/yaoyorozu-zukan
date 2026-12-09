@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "名前は「魚の目をもつ者」の意味で、魚のように美しい目をもつ女神です。パーンディヤ王家の姫として生まれ、各地を征服したのちシヴァと出会って結婚したと語られます。その結婚を祝う祭りが毎年盛大に行われます。",
 "secs": [],
-"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["ゆかりの存在",[["パールヴァティー","本来の姿","parvati"],["シヴァ","夫","shiva"]]]],
+"rel": [["ゆかりの存在",[["パールヴァティー","本来の姿","parvati"],["シヴァ","夫","shiva"]]]],
 "src": "ミーナークシ寺院の伝承、タミル語の聖典。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Meenakshi, a graceful green-skinned Hindu queen goddess holding a parrot, adorned with jewels and fish-shaped eyes, colorful temple tower behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","守護"],[]],

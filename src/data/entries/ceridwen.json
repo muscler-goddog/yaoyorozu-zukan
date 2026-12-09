@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ウェールズの伝説に登場する魔法の女神で、知恵と霊感を生む大釜をもっています。息子のために一年かけて煮つめた知恵の薬を、手伝いの少年グウィオンがうっかりなめてしまい、逃げる少年を追ってさまざまな動物に姿を変えて追いかけました。最後に少年を飲みこみ、のちに生まれた子が、偉大な詩人タリエシンだといわれます。",
 "secs": [["変身の追いかけっこ","逃げる少年がうさぎになるとケリドウェンは犬に、魚になるとカワウソに、鳥になると鷹になって追いかけ、最後に麦粒になった少年をめんどりになって飲みこみました。"],["大釜","ケルトの伝説には、ダグザの大釜など、魔法の大釜がよく登場します。"]],
-"rel": [["ケルト神話の神々",{"$ref":"RCELT"}],["ゆかりの神",[["ダグザ","大釜をもつ神","dagda"],["アリアンロッド","ウェールズの女神","arianrhod"]]]],
+"rel": [["ゆかりの神",[["ダグザ","大釜をもつ神","dagda"],["アリアンロッド","ウェールズの女神","arianrhod"]]]],
 "src": "アイルランドの『来寇の書』、ウェールズの『マビノギオン』、ローマ時代の碑文。",
 "prompt": "Celtic Revival painting with knotwork borders, Ceridwen, a wise enchantress stirring a great bubbling cauldron of inspiration in a moonlit stone hall, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

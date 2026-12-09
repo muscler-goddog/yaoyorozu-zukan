@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "ヒンドゥー教の神話に登場する聖なる雌牛で、名前は「願いをかなえる雌牛」を意味します。神々と魔族が乳の海をかき回した「乳海攪拌」のときに海から現れたとされ、すべての神々が宿る存在として、牛を大切にするインドの信仰の象徴になっています。",
 "secs": [],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["ラクシュミー","乳海攪拌から現れた女神","lakshmi"],["インドラ","インドの神","indra"]]]],
+"rel": [["ゆかりの存在",[["ラクシュミー","乳海攪拌から現れた女神","lakshmi"],["インドラ","インドの神","indra"]]]],
 "src": "インドの神話（プラーナ文献）。",
 "prompt": "Medieval bestiary illumination style with gold leaf, Kamadhenu, a sacred white cow with a crowned woman's face and peacock tail, Hindu deities within her body, Indian miniature style, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","愛・ご縁"],[]],

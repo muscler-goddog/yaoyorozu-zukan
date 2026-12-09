@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HGNOTE"},
 "lead": "ロキがドヴェルグの兄弟と腕くらべをさせたときにつくられた槌で、柄が少し短いのが欠点とされました。巨人から神々を守る最強の武器で、結婚式や葬儀で物を清めるのにも使われました。ヴァイキング時代には槌をかたどったお守りが広く身につけられていました。",
 "secs": [],
-"rel": [["神具・法具",{"$ref":"RHOGU"}],["ゆかりの存在",[["トール","持ち主","thor"],["ロキ","つくらせた神","loki"],["ドワーフ","つくった小人","dwarf"],["フルングニル","北欧神話の存在","hrungnir"]]]],
+"rel": [["ゆかりの存在",[["トール","持ち主","thor"],["ロキ","つくらせた神","loki"],["ドワーフ","つくった小人","dwarf"],["フルングニル","北欧神話の存在","hrungnir"]]]],
 "src": "スノッリ『散文のエッダ』「詩語法」、『詩のエッダ』「スリュムの歌」、ヴァイキング時代の出土品。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, gold leaf accents, soft light, Epic Nordic mythological scene, Mjolnir, the mighty short-handled hammer of Thor crackling with lightning, carved Norse knotwork, stormy sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","勇気"],[]],

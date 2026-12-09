@@ -17,7 +17,7 @@
 "gnote": {"$ref":"NNOTE"},
 "lead": "4は日本語で「し」と読むと「死」と同じ音になるため、縁起の悪い「忌み数」とされます。病院や旅館では4号室や4階を作らないこともあります。中国や韓国でも同じ理由で避けられることがあります。",
 "secs": [["縁起の良い4も","一方で、春夏秋冬の四季、東西南北を守る四天王、幸運のしるしの四つ葉のクローバーなど、まとまりや調和を表す4もたくさんあります。"]],
-"rel": [["数字",{"$ref":"RNUM"}],["四方を守る",[["持国天","四天王・東","jikoku"]]]],
+"rel": [["四方を守る",[["持国天","四天王・東","jikoku"]]]],
 "src": "日本の言語文化の資料。",
 "prompt": "Symbolic decorative illustration, the numeral 4 surrounded by the four seasons, cherry blossoms, summer sun, autumn maple and winter snow in four quadrants, no text except the numeral, no anime style. --ar 3:4",
 "energy": [["守護","安らぎ"],["恐れ"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "記憶の女神ムネモシュネとゼウスの九人の娘ムーサの一人です。それぞれの受けもちはローマ時代以降に定まったもので、クレイオは歴史をつかさどり、巻物をもつ姿で表されます。",
 "secs": [],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["ムーサ（ミューズ）","九人のムーサ","muses"],["ムネモシュネ","母","mnemosyne"],["アポロン","ムーサを率いる神","apollo"]]]],
+"rel": [["ゆかりの存在",[["ムーサ（ミューズ）","九人のムーサ","muses"],["ムネモシュネ","母","mnemosyne"],["アポロン","ムーサを率いる神","apollo"]]]],
 "src": "ヘシオドス『神統記』、ローマ時代以降の図像。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Kleiō, the Muse of 歴史, an elegant Greek goddess holding 巻物, laurel wreath, soft classical light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","遊び心"],[]],

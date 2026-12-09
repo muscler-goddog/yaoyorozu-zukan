@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "奄美大島に伝わる妖怪で、片方の耳しかない子豚の姿をしています。月夜でも影ができないのが特徴で、夜道でこの豚に股の下をくぐられると、魂を抜かれて死んでしまうなどといわれ、出会ったら足を交差させて立ち、くぐられないようにしたといいます。",
 "secs": [["奄美の妖怪","奄美にはほかにも、ケンムンなど独自の妖怪が多く伝わっています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["ケンムン","奄美の妖怪","kenmun"]]]],
+"rel": [["ゆかりの存在",[["ケンムン","奄美の妖怪","kenmun"]]]],
 "src": "各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a small shadowless piglet with one ear running along a moonlit path in a subtropical island village, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["恐れ"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "天空ウラノスと大地ガイアの子で、父を大鎌で倒して神々の王になりました。しかし「自分も子に王座を奪われる」という予言をおそれ、生まれた子どもたちを次々に飲みこんでしまいます。末っ子ゼウスだけは母レアにかくまわれて助かり、のちにクロノスを倒しました。",
 "secs": [["黄金時代","ローマではクロノスと同じ神とされたサトゥルヌスが農耕の神とされ、その治世は争いのない黄金時代だったといわれます。土星（サターン）の名前の由来です。"],["時の神クロノス","名前が「時」を意味するクロノスと似ているため、のちに時の神と混同され、大鎌と砂時計を持つ「時の翁」のイメージになりました。"]],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["ゼウス","息子","zeus"],["ガイア","母","gaia"],["土星","サトゥルヌス","saturn"],["時の神クロノス","ギリシャ神話の神","chronos"]]]],
+"rel": [["ゆかりの存在",[["ゼウス","息子","zeus"],["ガイア","母","gaia"],["土星","サトゥルヌス","saturn"],["時の神クロノス","ギリシャ神話の神","chronos"]]]],
 "src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
 "prompt": "Neoclassical oil painting style inspired by ancient Greek art, Cronus, a grim bearded titan king holding a great sickle, a golden age harvest field and a dark sky behind him, original design not based on any film or game character, no text. --ar 3:4",
 "sym": "大鎌"

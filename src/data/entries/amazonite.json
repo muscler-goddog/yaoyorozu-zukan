@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "長石のなかまの微斜長石のうち、青緑色のものをアマゾナイトと呼びます。名前は南米のアマゾン川に由来しますが、実際にはアマゾン川流域ではほとんど産出しないともいわれます。パワーストーンの世界では、希望をもたらす石とされます。",
 "secs": [],
-"rel": [["パワーストーン",{"$ref":"RST"}],["ゆかりの存在",[["ターコイズ","青緑の石","turquoise"]]]],
+"rel": [["ゆかりの存在",[["ターコイズ","青緑の石","turquoise"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, smooth polished turquoise-green amazonite stones with white streaks, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["安らぎ","勇気"],[]],

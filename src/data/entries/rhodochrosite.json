@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "マンガンをふくむ鉱物で、和名は菱マンガン鉱です。アルゼンチンのインカ帝国時代の銀山跡から産出したことから「インカローズ（インカのバラ）」と呼ばれます。バラ色としま模様が特徴です。",
 "secs": [["アルゼンチンの国石","アルゼンチンの国石に選ばれています。"]],
-"rel": [["パワーストーン",{"$ref":"RST"}],["愛の石",[["ローズクォーツ","愛の石","rosequartz"]]]],
+"rel": [["愛の石",[["ローズクォーツ","愛の石","rosequartz"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, a slice of rose-pink banded rhodochrosite like a blooming rose, soft studio light, dark velvet background, no text. --ar 3:4",
 "sym": "ばら色のしま模様"

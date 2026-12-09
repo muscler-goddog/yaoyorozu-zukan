@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "おおぐま座の背中からしっぽにあたる七つの星が、ひしゃくの形に並んだものです。ひしゃくの先の二つの星を結んで、その長さを5倍ほどのばすと北極星が見つかるため、昔から方角を知る目印にされてきました。",
 "secs": [["北斗信仰","中国の道教では、北斗七星は人の寿命や運命をつかさどる星とされ、日本でも妙見信仰の中で北斗七星がまつられてきました。"]],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["北極星（ポラリス）","北斗七星で探す星","polaris"],["妙見菩薩","北斗と北極星の仏","myoken"],["星曼荼羅","曼荼羅","hoshimandara"]]]],
+"rel": [["ゆかりの存在",[["北極星（ポラリス）","北斗七星で探す星","polaris"],["妙見菩薩","北斗と北極星の仏","myoken"],["星曼荼羅","曼荼羅","hoshimandara"]]]],
 "src": "天文学の資料、各地の神話と伝承。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines, the seven stars of the Big Dipper glowing in a dark northern sky with fine gold constellation lines, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","直感"],[]],

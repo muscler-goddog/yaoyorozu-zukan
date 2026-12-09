@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "鍛冶と工芸の神で、火山の地下の工房で、ゼウスの雷やアキレウスの盾など、神々や英雄の道具を作りました。生まれつき足が不自由で、母ヘラにオリンポスから投げ落とされたという話もありますが、その腕で神々に認められました。",
 "secs": [["ボルケーノ","ローマ神話のウルカヌスは、英語で火山を意味する「ボルケーノ」の語源です。"]],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの神",[["アフロディテ","妻","aphrodite"],["ゼウス","雷を作った","zeus"],["ハルモニア","ギリシャ神話の女神","harmonia"],["パンドラ","ギリシャ神話の登場人物","pandora"],["タロス","ギリシャ神話の青銅の巨人","talos"]]]],
+"rel": [["ゆかりの神",[["アフロディテ","妻","aphrodite"],["ゼウス","雷を作った","zeus"],["ハルモニア","ギリシャ神話の女神","harmonia"],["パンドラ","ギリシャ神話の登場人物","pandora"],["タロス","ギリシャ神話の青銅の巨人","talos"]]]],
 "src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
 "prompt": "Neoclassical oil painting style inspired by ancient Greek art, Hephaestus, a strong bearded smith god hammering glowing metal at an anvil inside a volcano forge, sparks flying, original design not based on any film or game character, no text. --ar 3:4",
 "sym": "ハンマー、金床"

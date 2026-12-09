@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "疫病を流行らせる力と、それをしずめる力をもつと考えられた神です。平安時代の京都では、疫病をしずめるために祇園社（今の八坂神社）でまつられ、そのお祭りが祇園祭のはじまりといわれます。スサノオや薬師如来と結びつけられ、全国の天王社でまつられました。",
 "secs": [["蘇民将来","旅をしていた牛頭天王に、貧しい蘇民将来は宿を貸し、裕福な弟は断りました。牛頭天王はお礼に「蘇民将来の子孫」と書いた茅の輪をつけた家を疫病から守ったといわれ、今も「蘇民将来子孫家」のお守りや茅の輪くぐりの風習が残っています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["須佐之男命","同一視","susanoo"],["薬師如来","本地仏とされた","yakushi"],["アマビエ","疫病除けの妖怪","amabie"]]]],
+"rel": [["ゆかりの存在",[["須佐之男命","同一視","susanoo"],["薬師如来","本地仏とされた","yakushi"],["アマビエ","疫病除けの妖怪","amabie"]]]],
 "src": "各地の寺社の縁起、民間信仰。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Gozu Tenno, a powerful deity with a bull's head crown and fierce yet protective expression, a great ring of woven reeds, Gion festival lanterns, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "牛の頭、茅の輪"

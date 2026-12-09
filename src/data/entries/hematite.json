@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "鉄の酸化物でできた鉱物で、鉄の重要な原料です。表面は銀黒色に光りますが、すりつぶすと赤い粉になり、名前はギリシャ語の「血」に由来します。古代から赤い顔料として使われ、ラスコーの洞窟壁画の赤もヘマタイトなどの鉄の顔料だといわれます。",
 "secs": [["火星の赤","火星が赤いのは、地表の砂に酸化鉄がふくまれているからで、火星ではヘマタイトも見つかっています。"]],
-"rel": [["パワーストーン",{"$ref":"RST"}],["鉄と赤",[["火星","赤い惑星","mars"],["アレス","戦いの神","ares"]]]],
+"rel": [["鉄と赤",[["火星","赤い惑星","mars"],["アレス","戦いの神","ares"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography, soft studio light, dark velvet background, metallic silver-black polished hematite spheres reflecting light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "銀黒色の金属光沢"

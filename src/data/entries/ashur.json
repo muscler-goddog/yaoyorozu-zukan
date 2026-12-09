@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "古代メソポタミア北部の都市アッシュルの守り神で、その町を中心に栄えた国アッシリアの最高神となりました。アッシリアの王たちは、アッシュルの代理として国を治めると考えていました。翼をもつ円盤に人の上半身がのった姿で表されることが多いです。",
 "secs": [["国の名前","「アッシリア」という国名は、この神と都市の名前「アッシュル」に由来します。"],["マルドゥクとの関係","バビロンの最高神マルドゥクの神話が、アッシリアではアッシュルの物語として語り直されたこともありました。"]],
-"rel": [["メソポタミア神話の神々",{"$ref":"RMESO"}],["ゆかりの神",[["マルドゥク","バビロンの最高神","marduk"],["エンリル","同一視されることも","enlil"]]]],
+"rel": [["ゆかりの神",[["マルドゥク","バビロンの最高神","marduk"],["エンリル","同一視されることも","enlil"]]]],
 "src": "シュメール・アッカド・アッシリアの碑文と神話。",
 "prompt": "Ancient Mesopotamian relief carving style with lapis and gold, Ashur, a winged sun disk with a bearded god drawing a bow above an Assyrian palace relief, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

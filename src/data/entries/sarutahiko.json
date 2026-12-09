@@ -16,7 +16,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "天照大御神の孫・邇邇芸命が地上に降りる「天孫降臨」のとき、天と地の分かれ道に立ち、道案内をした地上の神です。背が高く鼻が長く、目が鏡のように輝く姿で描かれ、これがのちの天狗のイメージのもとになったともいわれます。",
 "secs": [["アメノウズメとの出会い","光り輝く猿田彦の姿に神々がおそれる中、天岩戸の前で踊った女神アメノウズメが進み出て、誰なのかをたずねました。猿田彦が道案内に来たことがわかり、のちに二柱は夫婦になったと伝えられます。"],["道ひらきの神","道案内をしたことから、物事を良い方向へ導く「みちひらき」の神、交通安全や旅行安全の神として信仰されています。伊勢の猿田彦神社には、方角を示す八角形の「方位石」があります。"],["庚申信仰","「申（さる）」の字のつながりから、庚申信仰や道祖神とも結びつけられました。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["天狗","姿のイメージのもと","tengu"],["天照大御神","孫神の道案内をした","amaterasu"]]]],
+"rel": [["ゆかりの存在",[["天狗","姿のイメージのもと","tengu"],["天照大御神","孫神の道案内をした","amaterasu"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Sarutahiko, a tall kindly guardian deity with a long nose and shining eyes in ancient robes, holding a staff, standing at a crossroads of heavenly paths among clouds, guiding the way with a lantern of light, sacred and dignified, no text, no anime style. --ar 3:4"
 }

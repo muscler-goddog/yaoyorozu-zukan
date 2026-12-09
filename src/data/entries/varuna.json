@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "『リグ・ヴェーダ』の時代には、天空にいて宇宙の秩序（リタ）を守り、人のうそや罪をすべて見ぬく、おごそかな神でした。のちには海や水をつかさどる神とされ、海の怪物マカラに乗った姿で表されます。仏教に入って十二天の水天になりました。",
 "secs": [["ミトラとヴァルナ","ヴァルナは契約の神ミトラとならんでたたえられることが多く、二柱で約束と秩序を守ると考えられていました。"]],
-"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["仏教での姿",[["水天","十二天","suiten"]]],["水のなかま",[["ガンガー","川の女神","ganga"],["綿津見神","日本の海の神","watatsumi"],["ミトラ","神","mitra"]]]],
+"rel": [["仏教での姿",[["水天","十二天","suiten"]]],["水のなかま",[["ガンガー","川の女神","ganga"],["綿津見神","日本の海の神","watatsumi"],["ミトラ","神","mitra"]]]],
 "src": "ヴェーダ、叙事詩、プラーナ文献。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Varuna, a majestic deity of cosmic order and waters riding a makara sea creature holding a noose, star-filled sky above the ocean, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "縄、マカラ"

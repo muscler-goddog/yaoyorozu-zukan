@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "『山海経』では、黄帝が蚩尤と戦ったとき、蚩尤が起こした風雨を止めるために天から降りた黄帝の娘「魃」として語られます。魃は天に帰れなくなり、魃のいるところには雨が降らなくなったといいます。のちには日照りを起こす怪物と考えられ、『神異経』では頭の上に目がある小さな姿で描かれました。「旱魃」は今では日照りそのものを指す言葉になっています。",
 "secs": [],
-"rel": [["中国妖怪",{"$ref":"RCYO"}],["ゆかりの存在",[["雷神","雨と雷の神","raijin"]]]],
+"rel": [["ゆかりの存在",[["雷神","雨と雷の神","raijin"]]]],
 "src": "『山海経』大荒北経、『詩経』大雅「雲漢」、『神異経』。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Hanba, a small fierce drought spirit with an eye atop its head running like wind across cracked dry earth under a blazing sun, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生"],["試練"]],

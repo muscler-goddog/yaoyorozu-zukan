@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "京都・鞍馬寺の伝承では、今から650万年前に金星から鞍馬山に降り立ち、地球の霊王となった存在とされます。永遠に16歳の姿で、背に翼をもち、長いひげをたくわえた姿で表されます。鞍馬寺では、毘沙門天（光）・千手観音（愛）・護法魔王尊（力）が一体となった「尊天」を本尊としています。",
 "secs": [["天狗の総帥","鞍馬山の大天狗「僧正坊」と結びつけて語られることもあり、牛若丸（源義経）が修行した山としても有名です。"],["満月の祭り","5月の満月の夜に行われる「五月満月祭」は、清らかな月の光を受けて祈る神秘的な祭りです。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["毘沙門天","尊天の一体","bishamon"],["千手観音","尊天の一体","senju"],["天狗","鞍馬の大天狗","tengu"],["プレアデス","星からの存在","pleiades"]]]],
+"rel": [["ゆかりの神",[["毘沙門天","尊天の一体","bishamon"],["千手観音","尊天の一体","senju"],["天狗","鞍馬の大天狗","tengu"],["プレアデス","星からの存在","pleiades"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Mao-son, an ageless winged spirit king with long white hair and beard descending from the planet Venus onto a forested sacred mountain, starlight, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","直感"],["おごり"]],

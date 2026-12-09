@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "鳥山石燕が描いた妖怪で、山寺の庫裏にすみついて、檀家からの供え物や施しをこっそり盗み食いする老婆とされます。もとは寺の住職の妻だった者のなれの果てだといわれます。",
 "secs": [["欲の戒め","寺にささげられたものを自分のものにしてはならない、という戒めの意味がこめられています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["山姥","老婆の妖怪","yamauba"]]]],
+"rel": [["ゆかりの存在",[["山姥","老婆の妖怪","yamauba"]]]],
 "src": "鳥山石燕の妖怪画集、各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, an old hag yokai crouching in the dark kitchen of a mountain temple, secretly eating rice offerings by candlelight, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],["欲"]],

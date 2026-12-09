@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "旧約聖書の外典『ヨベル書』に登場する悪霊の長です。ノアの洪水のあと、悪霊をすべて閉じこめようとした神に願い出て、その十分の一を手元に残すことを許され、人間を試し、まどわせる役目をもつとされます。名前は「敵意」を意味します。",
 "secs": [["伝承の違い","悪魔や悪霊の姿や役割は、時代や書物によって大きく異なります。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["サタン","敵対する者","satan"],["ベリアル","悪の霊","belial"]]]],
+"rel": [["ゆかりの存在",[["サタン","敵対する者","satan"],["ベリアル","悪の霊","belial"]]]],
 "src": "『レメゲトン』ゴエティア、ヴァイヤー『悪魔の偽王国』、聖書と外典、各地の伝承。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, マステマ, 影の軍勢, a legendary dark being, mysterious and imposing, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵"],["迷い","恐れ"]],

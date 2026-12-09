@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "白と黒の同心円が目玉のように見える瑪瑙（アゲート）で、「天の眼」を意味する名がつけられています。チベットの護符「ジービーズ（天珠）」とも結びつけて語られ、魔除けの石として人気があります。市場に出回るものの多くは、瑪瑙を染めて模様をはっきりさせたものです。",
 "secs": [["目の魔除け","目の形のお守りは、トルコの「ナザール・ボンジュウ」やエジプトの「ホルスの目」など、世界中で魔除けとして使われてきました。"]],
-"rel": [["パワーストーン",{"$ref":"RST"}],["目の魔除け",[["ホルス","ホルスの目","horus"],["目目連","目の妖怪","mokumokuren"]]]],
+"rel": [["目の魔除け",[["ホルス","ホルスの目","horus"],["目目連","目の妖怪","mokumokuren"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, black and white eye agate beads with concentric circles on dark cloth, soft studio light, dark velvet background, no text. --ar 3:4",
 "sym": "目のような同心円"

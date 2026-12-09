@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "『荘子』では、中央の帝として登場します。南の海の帝・儵と北の海の帝・忽は、渾沌にもてなされたお礼に、人のように目・耳・鼻・口の七つの穴をあけてあげようと、一日に一つずつ穴をあけたところ、七日目に渾沌は死んでしまいました。『春秋左氏伝』では四凶の一つに数えられています。",
 "secs": [["『山海経』の帝江","『山海経』には、天山にすむ帝江という神が、黄色い袋のような体に六本の足と四枚の翼をもち、顔はないが歌と舞を知っていると書かれ、渾沌のことだとされます。"],["物語の教え","『荘子』の話は、自然のままのものに人の考えで手を加えると、かえって本来の姿を損なってしまうというたとえとして読まれています。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["四凶",[["饕餮","四凶","toutetsu"],["窮奇","四凶","kyuki"],["檮杌","四凶","togotsu"]]],["ゆかりの存在",[["盤古","混沌から生まれた巨人","pangu"]]]],
+"rel": [["四凶",[["饕餮","四凶","toutetsu"],["窮奇","四凶","kyuki"],["檮杌","四凶","togotsu"]]],["ゆかりの存在",[["盤古","混沌から生まれた巨人","pangu"]]]],
 "src": "『荘子』応帝王篇、『山海経』、『春秋左氏伝』。",
 "prompt": "Medieval bestiary illumination style with gold leaf, a mysterious faceless round golden being with six legs and four wings dancing in swirling primordial mist, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["安らぎ","変化・再生"],["迷い"]],

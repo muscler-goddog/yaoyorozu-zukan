@@ -17,7 +17,7 @@
 "gnote": {"$ref":"WNOTE"},
 "lead": "アージュニャーは、ヨーガ・タントラの伝統で体の中にあるとされる7つのチャクラのうち、下から6番目のチャクラです。サンスクリット語で「命令・知覚」を意味し、眉間にあるとされます。",
 "secs": [["伝統での姿","16世紀インドの文献『シャット・チャクラ・ニルーパナ』などでは、2枚の花びらの蓮の姿であらわされ、種字はオーム（OM）、中には光る点・三角形が描かれます。"],["第三の目","眉間は、インドでは古くから特別な場所とされ、ヒンドゥー教の人々が額につける印（ティラカやビンディ）もこの場所に結びつけて語られます。"],["近代の考え","20世紀以降の西洋のスピリチュアルの世界では、藍色（インディゴ）の色と、「直感、洞察、心の目」といったテーマが結びつけられています。これは伝統の文献にはない、近代に加わった考えです。"]],
-"rel": [["チャクラ",{"$ref":"RCHAKRA"}]],
+"rel": [],
 "src": "『シャット・チャクラ・ニルーパナ』（アーサー・アヴァロン『蛇の力』英訳）、ヨーガ・チャクラに関する解説書。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, a two-petaled lotus of deep indigo light glowing between the brows, a luminous point of white light at its center, the sacred syllable rendered only as a soft abstract glow, mystical and calm, transparent background, no text. --ar 3:4",
 "energy": [["直感","知恵"],["迷い"]],

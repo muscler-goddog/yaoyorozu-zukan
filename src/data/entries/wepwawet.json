@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "名前は「道を開く者」の意味です。祭りの行列や王の遠征の先頭に旗としてかかげられ、戦いの道を開くとされました。死者を冥界へ導く神でもあり、アヌビスとよく似た姿ですが、別の神です。",
 "secs": [],
-"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["ゆかりの存在",[["アヌビス","よく似たジャッカルの神","anubis"],["オシリス","行列で先導した神","osiris"]]]],
+"rel": [["ゆかりの存在",[["アヌビス","よく似たジャッカルの神","anubis"],["オシリス","行列で先導した神","osiris"]]]],
 "src": "古代エジプトの神殿碑文・『死者の書』、大英博物館・メトロポリタン美術館の収蔵品解説。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Egyptian art style painting with gold and lapis, Wepwawet, a standing grey jackal-headed Egyptian warrior god holding a mace and bow at the head of a procession, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","豊かさ"],[]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "古王国時代からまつられた冥界と墓地の神で、サッカラの地名は彼の名に由来するといわれます。職人の神としての面もあり、メンフィスの守護神プタハや、死と再生の神オシリスと結びつきました。毎年、神をのせた舟を引いてまわる大きな祭りが行われました。",
 "secs": [],
-"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["ゆかりの存在",[["プタハ","結びついた神","ptah"],["オシリス","結びついた神","osiris"],["ホルス","同じ隼の神","horus"]]]],
+"rel": [["ゆかりの存在",[["プタハ","結びついた神","ptah"],["オシリス","結びついた神","osiris"],["ホルス","同じ隼の神","horus"]]]],
 "src": "ピラミッド・テキスト、新王国時代の神殿浮き彫り（メディネト・ハブなど）。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Egyptian tomb painting style with gold leaf and lapis blue, Sokar, a falcon-headed god of the necropolis in a sacred barque, dark green and gold, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","変化・再生"],["悲しみ"]],

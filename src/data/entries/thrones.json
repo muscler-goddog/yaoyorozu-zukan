@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ANG"},
 "lead": "天使の九階級の第3位で、「座（玉座）」の名のとおり、神の玉座を支え、運ぶ天使とされます。エゼキエル書に登場する、目で満ちた車輪「オファニム」と同じ存在と考えられることもあり、燃える車輪の姿で描かれることがあります。",
 "secs": [["エゼキエルの見た車輪","預言者エゼキエルは、輪の中に輪があるような車輪で、そのふちが目でいっぱいの不思議なものが、ケルビムとともに動くのを見たと記しています。"]],
-"rel": [["大天使",{"$ref":"RANG"}],["天使の九階級",[["セラフィム","第1位","seraphim"],["ケルビム","第2位","cherubim"]]],["ゆかりの存在",[["ハシュマリム","天使","hashmallim"],["リクビエル","天使","rikbiel"]]]],
+"rel": [["天使の九階級",[["セラフィム","第1位","seraphim"],["ケルビム","第2位","cherubim"]]],["ゆかりの存在",[["ハシュマリム","天使","hashmallim"],["リクビエル","天使","rikbiel"]]]],
 "src": "聖書、偽ディオニシウス・アレオパギタ『天上位階論』（5〜6世紀）ほか。",
 "prompt": "Renaissance oil painting with luminous light, the Thrones angels depicted as interlocking fiery wheels covered with eyes, spinning with golden light beneath a heavenly throne among clouds, noble and serene, no text. --ar 3:4"
 }

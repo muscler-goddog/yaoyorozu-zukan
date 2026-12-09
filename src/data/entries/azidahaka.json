@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "古代ペルシャのゾロアスター教の聖典『アヴェスター』に登場する、三つの頭をもつ竜です。悪の霊アンラ・マンユがつくった最強の怪物とされ、英雄スラエータオナに倒されてダマーヴァンド山に封じられたといわれます。のちの『シャー・ナーメ』では、両肩から蛇が生えた暴君ザッハークとして語られます。",
 "secs": [["伝承の違い","悪魔や悪霊の姿や役割は、時代や書物によって大きく異なります。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["アーリマン","創造主","ahriman"],["レヴィアタン","竜の怪物","leviathan"]]]],
+"rel": [["ゆかりの存在",[["アーリマン","創造主","ahriman"],["レヴィアタン","竜の怪物","leviathan"]]]],
 "src": "『レメゲトン』ゴエティア、ヴァイヤー『悪魔の偽王国』、聖書と外典、各地の伝承。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, アジ・ダハーカ, 三つの頭の竜, a legendary dark being, mysterious and imposing, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["欲","恐れ"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "運命の三女神モイライの一人で、人が生まれるときに命の糸をつむぐとされます。プラトンの『国家』では、ラケシスが過去を、クロトが現在を、アトロポスが未来を歌うと語られます。",
 "secs": [],
-"rel": [["ギリシャの神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["モイライ","運命の三女神","moirai"],["ラケシス","姉妹","lachesis"],["アトロポス","姉妹","atropos"]]]],
+"rel": [["ゆかりの存在",[["モイライ","運命の三女神","moirai"],["ラケシス","姉妹","lachesis"],["アトロポス","姉妹","atropos"]]]],
 "src": "ヘシオドス『神統記』、プラトン『国家』10巻。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Klotho, a young woman of fate spinning a glowing thread of life on a distaff, soft starlight, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","愛・ご縁"],["迷い"]],

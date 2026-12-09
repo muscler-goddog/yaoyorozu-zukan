@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "ドイツの伝承に出てくる精で、家にすんで台所の仕事などを手伝うものと、鉱山にすむものがいます。家のコボルトは大切にすれば家を助けますが、軽んじるといたずらをします。鉱山では、銀が取れそうで取れない厄介な鉱石を「コボルトのしわざ」と呼び、これが元素「コバルト」の名前の由来になりました。",
 "secs": [],
-"rel": [["精霊",{"$ref":"RSEIREI"}],["ゆかりの存在",[["ブラウニー","家を手伝う妖精","brownie"],["ノッカー","鉱山の妖精","knocker"],["ドモヴォーイ","家の精","domovoi"]]]],
+"rel": [["ゆかりの存在",[["ブラウニー","家を手伝う妖精","brownie"],["ノッカー","鉱山の妖精","knocker"],["ドモヴォーイ","家の精","domovoi"]]]],
 "src": "ドイツの民間伝承、グリム兄弟『ドイツ伝説集』。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Kobold, a small earthy house and mine spirit with a lantern among glittering blue cobalt ore and a cozy German kitchen hearth, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","遊び心"],["怠け"]],

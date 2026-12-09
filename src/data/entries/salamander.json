@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "16世紀の錬金術師パラケルススが説いた四大精霊のうち、火の精霊です。火の中に平気ですむトカゲの姿で表されます。古代から「サラマンダーは火の中でも燃えない」と信じられていて、実在のサンショウウオ（英語でサラマンダー）の名前にもなりました。",
 "secs": [["王の紋章","フランス王フランソワ1世は、炎の中のサラマンダーを自分の紋章にしました。"],["燃えない布","石綿（アスベスト）でできた燃えない布は、昔は「サラマンダーの毛」と呼ばれたことがあります。"]],
-"rel": [["精霊",{"$ref":"RSEIREI"}],["四大精霊",[["ノーム","地","gnome"],["サラマンダー","火","salamander"],["ウンディーネ","水","undine"],["シルフ","風","sylph"]]],["火のなかま",[["火之迦具土神","火の神","kagutsuchi"]]]],
+"rel": [["四大精霊",[["ノーム","地","gnome"],["サラマンダー","火","salamander"],["ウンディーネ","水","undine"],["シルフ","風","sylph"]]],["火のなかま",[["火之迦具土神","火の神","kagutsuchi"]]]],
 "src": "パラケルスス『妖精の書』（16世紀）、ギリシャ神話、ヨーロッパの民間伝承。",
 "prompt": "Victorian storybook illustration style, luminous, Salamander, a glowing fiery lizard spirit coiled in the heart of a crackling flame, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","浄化"],["怒り"]]

@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "火星の外側を回る、とても小さな衛星です。名前はギリシャ神話の戦の神アレスの息子で、「おびえ・恐慌」を意味するデイモスにちなみます。兄弟のフォボスとともに、戦の神の戦車を引くともいわれました。",
 "secs": [],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["火星","まわりを回る天体","mars"],["フォボス","兄弟の衛星","phobos_moon"]]]],
+"rel": [["ゆかりの存在",[["火星","まわりを回る天体","mars"],["フォボス","兄弟の衛星","phobos_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the tiny smooth moon Deimos glowing faintly far above Mars, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": ["安らぎ","恐れ"],

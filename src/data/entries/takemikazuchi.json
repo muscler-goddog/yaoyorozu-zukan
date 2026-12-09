@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "イザナギが火の神カグツチを斬ったとき、剣についた血から生まれた神です。天照大御神の命を受けて出雲へ降り、オオクニヌシに国をゆずるよう交渉しました。剣を波の上に逆さに立て、その切っ先にあぐらをかいて座ったと古事記は伝えています。",
 "secs": [["力くらべ","国譲りに反対したオオクニヌシの子・建御名方神と力くらべをして勝ちました。これが相撲の起源ともいわれます。負けた建御名方神は諏訪まで逃げ、諏訪大社の神になったと伝えられます。"],["要石と大鯰","鹿島神宮には「要石」があり、地震を起こす大鯰の頭を押さえていると言い伝えられています。"],["鹿に乗って奈良へ","奈良の春日大社は、タケミカヅチが白い鹿に乗って鹿島からやってきたという伝承があり、奈良の鹿は神の使いとして大切にされています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["オオクニヌシ","国譲りの交渉相手","okuninushi"],["雷神","雷のつながり","raijin"],["大鯰","妖怪","onamazu"],["春日権現","神仏習合の神","kasuga"]]]],
+"rel": [["ゆかりの神",[["オオクニヌシ","国譲りの交渉相手","okuninushi"],["雷神","雷のつながり","raijin"],["大鯰","妖怪","onamazu"],["春日権現","神仏習合の神","kasuga"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Takemikazuchi, a mighty warrior god sitting cross-legged on the tip of a sword planted upside down in ocean waves, lightning crackling, a white sacred deer on the shore, sacred and dignified, no text, no anime style. --ar 3:4",
 "sym": "剣、鹿"

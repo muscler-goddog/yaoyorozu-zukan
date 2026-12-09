@@ -17,7 +17,7 @@
 "gnote": "お経の意味や功徳は、宗派や解釈によってさまざまに説かれています。現代語訳は、わかりやすさを優先した意訳です。",
 "lead": "お釈迦さまが、クシナガラの沙羅双樹の間で、80年の生涯を終えようとする場面で説いたとされるお経です。大乗の涅槃経では、お釈迦さまの体は亡くなっても、仏そのものは永遠であること、そして「生きとし生けるものすべてに、仏になる性質（仏性）がある」と説きます。",
 "secs": [["一切衆生悉有仏性","「いっさいしゅじょう しつう ぶっしょう」。現代語にすると「生きとし生けるものは、ことごとく仏になる性質をもっている」。日本の仏教に大きな影響を与えた言葉です。"],["涅槃図","2月15日の涅槃会には、横たわるお釈迦さまのまわりで、弟子や菩薩、天の神々、たくさんの動物たちが悲しむ様子を描いた「涅槃図」がかけられます。"],["沙羅双樹","お釈迦さまが亡くなったとき、沙羅双樹の花が季節はずれに咲き、白く色が変わったと伝えられます。"]],
-"rel": [["お経",{"$ref":"RKYO"}],["関係するほとけ",[["釈迦如来","説き手","shaka"],["十大弟子","最期を見守った弟子たち","juudaideshi"]]]],
+"rel": [["関係するほとけ",[["釈迦如来","説き手","shaka"],["十大弟子","最期を見守った弟子たち","juudaideshi"]]]],
 "src": "漢訳仏典（大正新脩大蔵経など）。現代語訳は本図鑑による意訳。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, the reclining Buddha entering nirvana between twin sala trees with white blossoms, disciples, deities and animals mourning, moonlight, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [[],["悲しみ"]],

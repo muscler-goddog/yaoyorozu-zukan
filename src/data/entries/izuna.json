@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "長野県の飯縄山で信仰された山の神で、白い狐に乗った烏天狗の姿で、剣と索（なわ）を持ち、炎を背負っています。不動明王や荼枳尼天、迦楼羅などが合わさった神とされます。勝利をもたらす神として戦国武将にあつく信仰され、上杉謙信は兜に飯縄権現の像をつけていたといわれます。",
 "secs": [["高尾山","東京の高尾山薬王院では飯縄大権現が本尊で、山には天狗の像がたくさんあります。"],["飯縄使い","飯縄の行者は「管狐（くだぎつね）」をあやつる不思議な術を使うと恐れられ、「飯縄使い」と呼ばれました。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの仏・神",[["天狗","烏天狗の姿","tengu"],["荼枳尼天","白狐に乗る","dakiniten"],["不動明王","本地仏とされる","fudo"],["迦楼羅","鳥の姿","karura"]]]],
+"rel": [["ゆかりの仏・神",[["天狗","烏天狗の姿","tengu"],["荼枳尼天","白狐に乗る","dakiniten"],["不動明王","本地仏とされる","fudo"],["迦楼羅","鳥の姿","karura"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Izuna Gongen, a crow-beaked tengu deity with wings riding a white fox through clouds holding a sword and rope, flames behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","直感"],["恐れ"]],

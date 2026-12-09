@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "古代中国で生まれた想像上の鳥で、すぐれた天子が現れて世の中が平和になると姿を見せるとされる、めでたい鳥（瑞鳥）です。「鳳」がオス、「凰」がメスで、仲のよい夫婦の象徴にもなりました。",
 "secs": [["10円玉の鳳凰","京都・宇治の平等院鳳凰堂の屋根には、一対の金色の鳳凰が飾られています。10円玉に描かれているのがこの鳳凰堂です。"],["桐と竹","鳳凰は桐の木にだけとまり、竹の実だけを食べるといわれ、「桐に鳳凰」はおめでたい図柄として着物や工芸品によく使われます。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ほかの聖なる鳥",[["フェニックス","西洋の不死鳥","phoenix"],["朱雀","四神の南の鳥","suzaku"]]]],
+"rel": [["ほかの聖なる鳥",[["フェニックス","西洋の不死鳥","phoenix"],["朱雀","四神の南の鳥","suzaku"]]]],
 "src": "中国の古典、平等院。",
 "prompt": "traditional East Asian ink and mineral pigment painting style, a radiant five-colored phoenix-like sacred bird with long flowing tail feathers perched on a paulownia tree, golden clouds, original design, not based on any film, comic or game character, no text. --ar 3:4"
 }

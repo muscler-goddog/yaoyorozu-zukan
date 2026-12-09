@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "木星から遠い軌道を、惑星の自転と逆向き（逆行）に回る衛星の仲間（パシファエ群）の代表です。名前はクレタ王ミノスの妻で、ミノタウロスの母パシパエにちなみます。",
 "secs": [],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["木星","まわりを回る天体","jupiter"],["ミノス","夫","minos"],["ミノタウロス","子","minotaur"],["シノーペ","逆行する衛星","sinope_moon"]]]],
+"rel": [["ゆかりの存在",[["木星","まわりを回る天体","jupiter"],["ミノス","夫","minos"],["ミノタウロス","子","minotaur"],["シノーペ","逆行する衛星","sinope_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, a dark small moon Pasiphae orbiting backwards far from Jupiter, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": ["変化・再生","執着"],

@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "オリオン座の足もとにあたる位置で青白く輝く一等星で、名前はアラビア語の「足」に由来します。とても高温で明るい星です。日本では赤いベテルギウスの「平家星」に対して、「源氏星」と呼ぶ地域がありました。",
 "secs": [],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["ベテルギウス","オリオン座の星","betelgeuse"],["オリオン","オリオン座","orion"]]]],
+"rel": [["ゆかりの存在",[["ベテルギウス","オリオン座の星","betelgeuse"],["オリオン","オリオン座","orion"]]]],
 "src": "天文学の資料、各地の神話と伝承。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines, the brilliant blue-white star Rigel at the foot of the Orion constellation, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","浄化"],[]],

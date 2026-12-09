@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "17世紀の魔術書『レメゲトン』の「ゴエティア」に記された72の悪魔の一人で、侯爵の位をもつとされます。不死鳥の姿で、子どものような声で歌う姿で現れ、詩と学問に通じ、1200年後に天の座へ戻ることを望むとされると書かれています。これらは魔術書の中の記述で、宗教の教えそのものではありません。",
 "secs": [["ゴエティア","ソロモン王が真鍮の器に72の悪魔を封じたという伝説をもとに、悪魔の名前・姿・能力をまとめた魔術書です。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["バエル","第1位","bael"],["アスタロト","第29位","astaroth"],["ベリアル","第68位","belial"]]]],
+"rel": [["ゆかりの存在",[["バエル","第1位","bael"],["アスタロト","第29位","astaroth"],["ベリアル","第68位","belial"]]]],
 "src": "『レメゲトン』ゴエティア、ヴァイヤー『悪魔の偽王国』、聖書と外典、各地の伝承。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, フェネクス, a Goetic demon depicted as 不死鳥の姿で、子どものような声で歌う, eerie and enigmatic, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","知恵"],["孤独"]],

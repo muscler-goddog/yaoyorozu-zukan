@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "世界のはじめ、氷と炎の出会うところで霜のしずくから生まれた牝牛です。四つの乳房から流れる乳の川で原初の巨人ユミルを養いました。自分は塩からい霜の石をなめて生き、三日なめ続けると、石の中から神々の祖先ブーリが現れたと語られます。",
 "secs": [],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["ユミル","養った巨人","ymir"],["ブーリ","なめ出した神","buri"]]]],
+"rel": [["ゆかりの存在",[["ユミル","養った巨人","ymir"],["ブーリ","なめ出した神","buri"]]]],
 "src": "スノッリ『散文のエッダ』「ギュルヴィたぶらかし」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Epic Nordic mythological scene, Audhumla, a vast primordial white cow licking a block of salty ice in a misty void of frost and fire, rivers of milk, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","守護"],[]],

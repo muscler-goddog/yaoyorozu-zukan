@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "道教や中国の民間信仰で、天界を治める最高の神です。地上の皇帝と同じように、天の宮廷で多くの神々を役人のように従え、人間の善い行いと悪い行いを見ているとされます。",
 "secs": [["十二支の決め方","十二支の動物の順番は、玉皇大帝が動物たちにレースをさせて決めたという民話があります。"]],
-"rel": [["中国の神々",{"$ref":"RCHN"}],["ゆかりの存在",[["西王母","天界の女神","seioubo"],["孫悟空","天界で大暴れした","songoku"]]]],
+"rel": [["ゆかりの存在",[["西王母","天界の女神","seioubo"],["孫悟空","天界で大暴れした","songoku"]]]],
 "src": "中国の古典（『山海経』『淮南子』『三国志演義』『西遊記』など）、各地の廟の由緒。",
 "prompt": "Traditional Chinese gongbi painting style with fine lines and mineral colors, the Jade Emperor, a dignified heavenly emperor in golden imperial robes and beaded crown seated on a throne among clouds, celestial officials around, original design not based on any manga, anime or game, no text. --ar 3:4",
 "sym": "笏、天の宮殿"

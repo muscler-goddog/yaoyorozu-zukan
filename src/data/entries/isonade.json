@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "西日本の海に伝わる巨大な魚の妖怪で、海面に姿を見せずに近づき、トゲのある尾びれで船の上の人をなでるように引っかけて、海へさらっていくといわれます。",
 "secs": [["伝承について","妖怪の話は、地域や時代によって内容が大きく異なります。"]],
-"rel": [["日本の妖怪",{"$ref":"RYO"}],["ゆかりの妖怪",[["海坊主","海の妖怪","umibozu"],["船幽霊","海の亡霊","funayurei"]]]],
+"rel": [["ゆかりの妖怪",[["海坊主","海の妖怪","umibozu"],["船幽霊","海の亡霊","funayurei"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, 磯撫で, a Japanese yokai, トゲのある尾びれ, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["恐れ"]],

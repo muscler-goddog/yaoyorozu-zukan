@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "明治維新から近代日本の歩みの時代に在位した天皇です。亡くなったあと、昭憲皇太后とともに東京の明治神宮にまつられました。明治神宮の森は、全国から献木された木々によってつくられた人工の森として知られています。",
 "secs": [["和歌","生涯に約9万首の和歌を詠んだといわれ、明治神宮のおみくじ「大御心」には和歌が記されています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}]],
+"rel": [],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, a serene imperial shrine forest scene with a dignified emperor in formal attire, solemn and respectful, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["安らぎ","守護"],[]],

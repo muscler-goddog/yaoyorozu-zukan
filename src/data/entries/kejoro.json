@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "鳥山石燕が描いた妖怪で、後ろ姿は髪の長い遊女ですが、なじみの女だと思って声をかけると、振り向いた顔までが長い髪におおわれていたといいます。",
 "secs": [["見かけと正体","後ろ姿で人違いをしてしまう怖さを描いた妖怪とも考えられています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["毛羽毛現","毛の妖怪","kekeogen"],["のっぺらぼう","顔のない妖怪","nopperabo"]]]],
+"rel": [["ゆかりの存在",[["毛羽毛現","毛の妖怪","kekeogen"],["のっぺらぼう","顔のない妖怪","nopperabo"]]]],
 "src": "鳥山石燕の妖怪画集、各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a woman in an elegant Edo-period courtesan kimono turning around to reveal her face completely covered by long black hair, lantern-lit corridor, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["恐れ","うそ"]],

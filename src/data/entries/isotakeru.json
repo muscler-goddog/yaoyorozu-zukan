@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "日本書紀によると、スサノオの子で、父とともに天から降りるとき、たくさんの木の種を持ってきました。朝鮮半島には植えずに日本に持ち帰り、九州から始めて日本じゅうにまいたので、国じゅうが青々とした山になったといわれます。紀伊国（和歌山）は「木の国」と呼ばれ、イソタケルがまつられています。",
 "secs": [["木の国","和歌山の伊太祁曽神社では、イソタケルが「木の神」として信仰され、林業や木材の仕事をする人々に親しまれています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["須佐之男命","父","susanoo"],["久久能智神","木の神","kukunochi"],["大山津見神","山の神","oyamatsumi"]]]],
+"rel": [["ゆかりの神",[["須佐之男命","父","susanoo"],["久久能智神","木の神","kukunochi"],["大山津見神","山の神","oyamatsumi"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、『延喜式』、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Isotakeru, a youthful god scattering seeds from a bag that sprout into lush forests across green mountains of Japan, sunlit, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "木の種、青い山"

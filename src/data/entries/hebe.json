@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "ゼウスとヘラの娘で、若さと青春を表す女神です。オリュンポスの宴で、神々に不死の神酒ネクタルをそそぐ役目をしていました。のちに、天に昇って神となった英雄ヘラクレスの妻になりました。",
 "secs": [["若返り","ヘベには人を若返らせる力があるとされ、ヘラクレスの甥イオラオスを若返らせた話も伝わっています。"],["ことば","思春期を意味するギリシャ語「ヘーベー」が名前のもとです。"]],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["家族",[["ゼウス","父","zeus"],["ヘラ","母","hera"],["ヘラクレス","夫","heracles"]]]],
+"rel": [["家族",[["ゼウス","父","zeus"],["ヘラ","母","hera"],["ヘラクレス","夫","heracles"]]]],
 "src": "ヘシオドス『神統記』、ホメロス、ギリシャ神話の伝承。",
 "prompt": "Classical Greek red-figure and Neoclassical painting style, Hebe, a youthful goddess in a flowing peplos pouring golden nectar from a pitcher at a heavenly banquet, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "神酒をそそぐ水差し"

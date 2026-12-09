@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "『古事記』では、禊のときに生まれた災いの神（禍津日神）の後に、その災いを直すために神直毘神・大直毘神が生まれ、続いて伊豆能売が生まれたとされます。『古事記』には名前だけが出てくる神で、清めのはたらきをもつ女神と考えられています。",
 "secs": [],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["直毘神","ともに生まれた神","naobi"],["禍津日神","同じ禊で生まれた神","magatsuhi"],["伊邪那岐命","禊をした神","izanagi"]]]],
+"rel": [["ゆかりの存在",[["直毘神","ともに生まれた神","naobi"],["禍津日神","同じ禊で生まれた神","magatsuhi"],["伊邪那岐命","禊をした神","izanagi"]]]],
 "src": "『古事記』上巻。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Izunome, a pure serene Japanese goddess of purification in white robes standing in clear river water, light reflecting, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化"],[]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "『山海経』に登場する神で、虎の体に九つの尾、人の顔に虎の爪をもちます。天帝が地上に置いた都である崑崙山を治め、天の九つの区域や季節の移り変わりをつかさどるとされます。",
 "secs": [],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["開明獣","崑崙山の門番","kaimeiju"],["西王母","崑崙の女神","seioubo"]]]],
+"rel": [["ゆかりの存在",[["開明獣","崑崙山の門番","kaimeiju"],["西王母","崑崙の女神","seioubo"]]]],
 "src": "『山海経』ほか中国の古典。",
 "prompt": "Medieval bestiary illumination style with gold leaf, a majestic tiger-bodied deity with nine tails and a human face presiding over the sacred Kunlun mountain, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","知恵"],["おごり"]],

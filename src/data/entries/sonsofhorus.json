@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ミイラづくりで取り出した内臓は、四つのカノプス壺に分けて納められました。その壺のふたには、人・ヒヒ・ジャッカル・ハヤブサの頭をもつ四柱の神がかたどられ、それぞれ肝臓・肺・胃・腸を守ると考えられました。ナイルの神ハピとは別の神です。",
 "secs": [],
-"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["ゆかりの存在",[["ホルス","父","horus"],["イシス","守護の女神","isis"],["アヌビス","ミイラづくりの神","anubis"]]]],
+"rel": [["ゆかりの存在",[["ホルス","父","horus"],["イシス","守護の女神","isis"],["アヌビス","ミイラづくりの神","anubis"]]]],
 "src": "古代エジプトの神殿碑文・『死者の書』、大英博物館・メトロポリタン美術館の収蔵品解説。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Egyptian art style painting with gold and lapis, the Four Sons of Horus as four canopic jars with human, baboon, jackal and falcon heads in a tomb, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],[]],

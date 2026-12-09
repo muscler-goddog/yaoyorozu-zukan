@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "ティタン神族の女神で、神々や人間が守るべき正しいおきてと秩序を表します。ゼウスの二番目の妻ともされ、季節の女神ホーライや運命の女神モイライの母とする伝承もあります。デルフォイの神託を、アポロンより前に守っていたともいわれます。",
 "secs": [["正義の女神像","裁判所などにある、天秤と剣を持った正義の女神像は、テミスやローマの女神ユースティティアがもとになっています。"],["目隠し","正義の女神が目隠しをしているのは、相手がだれでも公平に裁くという意味です。"]],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["モイライ","娘とも","moirai"],["マアト","エジプトの正義の女神","maat"],["ホーライ","子","horae"]]]],
+"rel": [["ゆかりの存在",[["モイライ","娘とも","moirai"],["マアト","エジプトの正義の女神","maat"],["ホーライ","子","horae"]]]],
 "src": "ヘシオドス『神統記』、ホメロス、ギリシャ神話の伝承。",
 "prompt": "Classical Greek red-figure and Neoclassical painting style, Themis, a dignified goddess holding golden scales of justice before a temple, calm and wise, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

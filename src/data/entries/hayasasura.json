@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "『大祓詞』に登場する祓戸四神の一柱で、四柱のうち最後に登場します。気吹戸主が根の国・底の国へ吹き放った罪けがれを、持ってさすらい（さまよい歩き）、どこかへ失わせてしまうといわれます。こうして、人々の罪けがれは跡形もなく消えると考えられました。",
 "secs": [["四柱のリレー","川（瀬織津姫）→海（速開都比売）→息吹（気吹戸主）→根の国（速佐須良比売）と、四柱の女神と神がリレーのように罪けがれを運び、消してしまいます。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["祓戸四神",[["瀬織津姫","川の流れで海へ","seoritsu"],["速開都比売","海の底で飲みこむ","hayaakitsu"],["気吹戸主","息吹で根の国へ","ibukidonushi"],["速佐須良比売","さすらって消す","hayasasura"]]]],
+"rel": [["祓戸四神",[["瀬織津姫","川の流れで海へ","seoritsu"],["速開都比売","海の底で飲みこむ","hayaakitsu"],["気吹戸主","息吹で根の国へ","ibukidonushi"],["速佐須良比売","さすらって消す","hayasasura"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、『延喜式』、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Haya-sasura-hime, a mysterious veiled goddess wandering through a dim underworld carrying away shadows that dissolve into light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化"],[]],

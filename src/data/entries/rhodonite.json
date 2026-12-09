@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "マンガンを含む鉱物で、名前はギリシャ語で「バラ」を意味することばに由来します。ピンク色の地に、マンガンが酸化してできた黒い筋や斑点が入るのが特徴です。パワーストーンの世界では、愛情や心の傷を癒やす石とされます。",
 "secs": [],
-"rel": [["パワーストーン",{"$ref":"RST"}],["ゆかりの存在",[["インカローズ","マンガンのピンクの石","rhodochrosite"],["ローズクォーツ","愛の石","rosequartz"]]]],
+"rel": [["ゆかりの存在",[["インカローズ","マンガンのピンクの石","rhodochrosite"],["ローズクォーツ","愛の石","rosequartz"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, polished pink rhodonite with black manganese veins on dark cloth, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","癒やし"],[]],

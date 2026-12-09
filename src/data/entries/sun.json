@@ -17,7 +17,7 @@
 "gnote": {"$ref":"PNOTE"},
 "lead": "太陽系の中心にある恒星で、地球をはじめとする惑星はそのまわりを回っています。直径は地球の約109倍。光と熱で地球上のすべての命を支えていて、世界中で神としてあがめられてきました。",
 "secs": [["世界の太陽神","日本の天照大御神、ギリシャのヘリオス、エジプトのラー、インドのスーリヤなど、太陽は世界中で最高の神の一つとして信仰されてきました。"],["七曜",{"$ref":"SHICHIYO"}]],
-"rel": [["太陽系",{"$ref":"RPL"}],["名前の由来の神",[["アポロン","太陽神とされる","apollo"]]],["太陽の神仏",[["天照大御神","日本の太陽神","amaterasu"],["大日如来","偉大な太陽","dainichi"],["日光菩薩","太陽の光の菩薩","nikko"]]]],
+"rel": [["名前の由来の神",[["アポロン","太陽神とされる","apollo"]]],["太陽の神仏",[["天照大御神","日本の太陽神","amaterasu"],["大日如来","偉大な太陽","dainichi"],["日光菩薩","太陽の光の菩薩","nikko"]]]],
 "src": "天文学の資料、ギリシャ・ローマ神話、占星術の資料。",
 "prompt": "Beautiful astronomical illustration, the blazing Sun with swirling golden plasma, solar flares and corona, deep space background, no text. --ar 3:4",
 "sym": "太陽の円、光線"

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "名前は「逃れられない者」を意味し、行いへの報いを与える女神ネメシスの別名、あるいは同じ存在とされることがあります。また、クレタ島で幼いゼウスを育てたニンフにも同じ名前の者がいます。",
 "secs": [],
-"rel": [["ギリシャの神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["ネメシス","同一視される女神","nemesis"],["ゼウス","育てたとされる神","zeus"]]]],
+"rel": [["ゆかりの存在",[["ネメシス","同一視される女神","nemesis"],["ゼウス","育てたとされる神","zeus"]]]],
 "src": "アポロドーロス『ビブリオテーケー』、プラトン『パイドロス』ほか。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Adrasteia, a stern goddess of inescapable fate holding a bronze cymbal and a wheel, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["おごり"]],

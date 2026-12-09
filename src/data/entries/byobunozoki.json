@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "鳥山石燕が描いた妖怪で、寝所に立てた屏風の上から、長い髪の女がそっと顔を出して寝ている人をのぞき込むといわれます。古い屏風に宿った付喪神とも考えられています。",
 "secs": [["のぞかれる怖さ","だれかに見られているような夜の不安を形にした妖怪です。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["付喪神","道具の妖怪","tsukumogami"],["天井下り","家の妖怪","tenjosagari"]]]],
+"rel": [["ゆかりの存在",[["付喪神","道具の妖怪","tsukumogami"],["天井下り","家の妖怪","tenjosagari"]]]],
 "src": "鳥山石燕の妖怪画集、各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a long-haired woman yokai peeking over the top of a folding screen at a sleeping person in a dim Edo bedroom, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["恐れ"]],

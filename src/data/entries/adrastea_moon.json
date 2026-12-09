@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "木星のメインリングのふちを回る、とても小さな衛星です。1日もかからず木星を一周します。名前は幼いゼウスを育てたニンフのアドラステイアにちなみます。",
 "secs": [],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["木星","まわりを回る天体","jupiter"],["アドラステイア","名前のもとの女神","adrasteia"],["メティス","となりの内側の衛星","metis_moon"]]]],
+"rel": [["ゆかりの存在",[["木星","まわりを回る天体","jupiter"],["アドラステイア","名前のもとの女神","adrasteia"],["メティス","となりの内側の衛星","metis_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, a tiny moon Adrastea skimming the edge of Jupiter's main ring, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": ["守護","迷い"],

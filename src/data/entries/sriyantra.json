@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ZNOTE"},
 "lead": "シュリー・ヤントラは、ヒンドゥー教で女神を礼拝するときに使われる聖なる図形です。上向きの4つの三角形と下向きの5つの三角形が重なり合い、その中心には一つの点（ビンドゥ）があります。",
 "secs": [["三角形の意味","上向きの三角形は男性原理のシヴァ、下向きの三角形は女性原理のシャクティを表し、2つが重なり合うことで宇宙が生まれるさまを表すとされます。"],["女神そのもの","シュリー・ヴィディヤーの伝統では、シュリー・ヤントラは女神ラリター（トリプラスンダリー）の姿そのものとされ、像の代わりに礼拝されます。"],["瞑想の図","外側から中心の点へ向かって視線を進めていく瞑想に使われます。"]],
-"rel": [["図形",{"$ref":"RZU"}],["ヒンドゥー教のつながり",[["シヴァ","上向きの三角形","shiva"],["パールヴァティー","シヴァの妃","parvati"]]]],
+"rel": [["ヒンドゥー教のつながり",[["シヴァ","上向きの三角形","shiva"],["パールヴァティー","シヴァの妃","parvati"]]]],
 "src": "ヒンドゥー教・タントラの解説書。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, the Sri Yantra, nine interlocking triangles around a central bindu point, encircled by lotus petals and a square gateway, painted in crimson, gold and rose, gold leaf accents, soft light, transparent background, no text. --ar 3:4",
 "energy": [["豊かさ","愛・ご縁"],[]],

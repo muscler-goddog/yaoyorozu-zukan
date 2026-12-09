@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "生まれたときから白髪の老女の姿をした三姉妹で、一つの目と一つの歯をかわるがわる使っていました。英雄ペルセウスはメドゥーサ退治のとき、その目を奪って、ゴルゴンの住みかや必要な道具の場所を聞き出したと語られます。",
 "secs": [],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["メドゥーサ","姉妹（ゴルゴン）","medusa"],["ペルセウス座","目を奪った英雄","perseus_con"],["ポルキュス","親","phorcys"]]]],
+"rel": [["ゆかりの存在",[["メドゥーサ","姉妹（ゴルゴン）","medusa"],["ペルセウス座","目を奪った英雄","perseus_con"],["ポルキュス","親","phorcys"]]]],
 "src": "ヘシオドス『神統記』、アポロドーロス『ビブリオテーケー』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, the Graeae, three ancient grey-haired sister goddesses passing a single glowing eye between them in a misty cave, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感","知恵"],[]],

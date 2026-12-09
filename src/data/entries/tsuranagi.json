@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "速秋津日子神と速秋津比売神から生まれた水の神の一対で、「頬（つら）」は水面を表すといわれます。「なぎ」は凪（なぎ）に通じ、波の立たないおだやかな水面の神と考えられています。",
 "secs": [["凪の名","「那芸（なぎ）」「那美（なみ）」は男神・女神を表す語で、伊邪那岐・伊邪那美の名にも同じ形が見られます。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["沫那芸神・沫那美神","兄弟","awanagi"],["速秋津日子神・速秋津比売神","父母","hayaakitsu"]]]],
+"rel": [["ゆかりの神",[["沫那芸神・沫那美神","兄弟","awanagi"],["速秋津日子神・速秋津比売神","父母","hayaakitsu"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, two calm deities reflected on a perfectly still mirror-like water surface at dawn, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["安らぎ","直感"],["迷い"]],

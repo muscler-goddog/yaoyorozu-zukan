@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "夏の田んぼや川原の遠くで、白いものが人とも思えない動きでくねくねと動いている、という怪談です。遠くから見るだけならよいけれど、それが何かをくわしく見て「わかって」しまうと、心がおかしくなってしまう、と語られます。インターネットの掲示板から広まりました。",
 "secs": [["見ないこと","昔から「見てはいけない」「振り返ってはいけない」という禁止の話は世界中にあり、くねくねもその一つといえます。"],["正体不明","正体がわからないこと自体がこわさの中心になっている、新しいタイプの怪談です。"]],
-"rel": [["都市伝説",{"$ref":"RURBAN"}],["ゆかりの存在",[["一反木綿","白い布の妖怪","ittanmomen"]]]],
+"rel": [["ゆかりの存在",[["一反木綿","白い布の妖怪","ittanmomen"]]]],
 "src": "昭和・平成のうわさ話、ネット上の怪談。",
 "prompt": "Modern Japanese urban legend illustration, eerie night street, not gory, a distant white figure twisting strangely in the heat haze over summer rice fields, unsettling, not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [[],["迷い","恐れ"]],

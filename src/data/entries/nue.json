@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "猿の顔、狸の胴、虎の手足、蛇の尾をもつとされる怪物で、夜な夜な不気味な声で鳴いて天皇を苦しめたと伝えられます。正体がよくわからない人や物事を「鵺のような」とたとえるのは、ここから来ています。",
 "secs": [["源頼政の鵺退治","『平家物語』によると、平安時代の末、毎夜黒雲とともに御所に現れて天皇を病ませた怪物を、弓の名人・源頼政が射落としました。落ちてきたのが、猿・狸・虎・蛇が混ざった姿の鵺だったといいます。"],["鳴き声の正体","鵺の不気味な声は、夜に「ヒィー、ヒョー」と鳴く鳥・トラツグミの声だと考えられています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["九頭鳥","中国","kyutocho"]]]],
+"rel": [["ゆかりの存在",[["九頭鳥","中国","kyutocho"]]]],
 "src": "『平家物語』。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a chimera yokai with a monkey face, tanuki body, tiger legs and a snake tail, falling from dark storm clouds over a Heian palace roof, struck by an arrow, lightning, aged washi paper texture, no text, no anime style. --ar 3:4",
 "energy": [["変化・再生"],["恐れ","迷い"]]

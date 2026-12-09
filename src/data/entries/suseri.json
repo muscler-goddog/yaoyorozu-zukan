@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "スサノオの娘で、根の国を訪れたオオクニヌシとひとめで恋に落ちました。父スサノオはオオクニヌシに、蛇やむかでの部屋に寝かせるなどの試練を与えますが、スセリビメはそれを払う不思議な布（比礼）をこっそり渡して夫を助けました。最後は二人で根の国から逃げ出し、オオクニヌシの正妻になりました。",
 "secs": [["やきもちの歌","オオクニヌシにはたくさんの妻がいたため、スセリビメはとてもやきもちを焼いたと語られています。二人が仲直りする歌のやりとりも、古事記に残されています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["家族",[["須佐之男命","父","susanoo"],["大国主命","夫","okuninushi"],["櫛名田比売","母とされることも","kushinada"]]]],
+"rel": [["家族",[["須佐之男命","父","susanoo"],["大国主命","夫","okuninushi"],["櫛名田比売","母とされることも","kushinada"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Suseri-bime, a spirited princess handing a magical shimmering scarf to her beloved in a dark underworld palace with serpents, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "比礼（ひれ）"

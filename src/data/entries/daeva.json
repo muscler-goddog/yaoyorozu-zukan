@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "ゾロアスター教で、アンラ・マンユ（アーリマン）に従って世界に悪をもたらす悪魔たちの総称です。インドでは同じ語源の「デーヴァ」が神々をさすのに対し、イランでは悪魔とされました。のちのペルシャの叙事詩『シャー・ナーメ』では、英雄ロスタムと戦う怪物ディーウ（デーウ）として登場します。",
 "secs": [],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["アーリマン","悪魔たちの主","ahriman"],["アエーシュマ","ダエーワの一人","aeshma"],["ドゥルジ","虚偽の悪魔","druj"]]]],
+"rel": [["ゆかりの存在",[["アーリマン","悪魔たちの主","ahriman"],["アエーシュマ","ダエーワの一人","aeshma"],["ドゥルジ","虚偽の悪魔","druj"]]]],
 "src": "ゾロアスター教の聖典『アヴェスター』、フェルドウスィー『シャー・ナーメ』。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Persian miniature style, Daevas, a horde of horned dark demons from ancient Persian lore battling a hero in a mountain pass, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化"],["怒り","うそ"]],

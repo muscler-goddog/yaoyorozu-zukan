@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "鳥山石燕が描いた、古い石灯籠に宿る火の妖怪です。長い年月を経た道具には魂が宿るという考えから生まれたものとされ、だれも火を入れていないのに、古い灯籠にぽっと火がともることがあるといいます。",
 "secs": [["付喪神のなかま","長く使われた道具に魂が宿る「付喪神」の考えにつながる妖怪です。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["付喪神","道具の妖怪","tsukumogami"],["鬼火","夜の怪火","onibi"]]]],
+"rel": [["ゆかりの存在",[["付喪神","道具の妖怪","tsukumogami"],["鬼火","夜の怪火","onibi"]]]],
 "src": "鳥山石燕の妖怪画集、各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, an old mossy stone lantern in a quiet Japanese garden at night with a mysterious flame spirit glowing inside, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["安らぎ"],["孤独"]],

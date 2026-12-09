@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "透明や白っぽい瑪瑙の中に、緑泥石などの鉱物が苔や小さな木のような形で入りこんだ石です。本物の植物ではありませんが、森や庭をのぞきこんでいるような景色が見えます。昔から農作物の実りを願う石とされてきました。",
 "secs": [],
-"rel": [["パワーストーン",{"$ref":"RST"}],["ゆかりの存在",[["アベンチュリン","緑の石","aventurine"]]]],
+"rel": [["ゆかりの存在",[["アベンチュリン","緑の石","aventurine"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, translucent moss agate slice with green moss-like inclusions resembling a tiny forest, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","安らぎ"],[]],

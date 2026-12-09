@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ゼウスとエウロペの子で、クレタ島を治めた王です。ミノタウロスを閉じこめる迷宮を名工ダイダロスに造らせた話で知られます。死後は冥界で、兄弟のラダマンテュスやアイアコスとともに死者を裁く裁判官になったとされます。",
 "secs": [["冥界の裁判","プラトンの『ゴルギアス』では、裁判官の中でもミノスが最終的な判断をくだす役とされています。"]],
-"rel": [["ギリシャの神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["ゼウス","父","zeus"],["ミノタウロス","迷宮の怪物","minotaur"],["ラダマンテュス","兄弟","rhadamanthys"],["ハデス","冥界の王","hades"]]]],
+"rel": [["ゆかりの存在",[["ゼウス","父","zeus"],["ミノタウロス","迷宮の怪物","minotaur"],["ラダマンテュス","兄弟","rhadamanthys"],["ハデス","冥界の王","hades"]]]],
 "src": "ホメロス『オデュッセイア』、プラトン『ゴルギアス』、アポロドーロス『ビブリオテーケー』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Minos, a stern bearded king seated on a throne as judge of the underworld, holding a golden scepter, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","知恵"],["おごり"]],

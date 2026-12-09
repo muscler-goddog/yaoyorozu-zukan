@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "炎に包まれた牛車の車輪の真ん中に、いかつい男の顔がついた妖怪です。京都の夜の通りを転がりまわり、その姿を見た者は魂を抜かれるといわれました。",
 "secs": [["のぞき見した女","ある女が戸のすき間から輪入道をのぞくと、「わが子を見よ」と言われ、振り返ると自分の子どもが引き裂かれていた、というこわい話があります。「此所勝母の里」と書いたお札を貼ると近寄らないとされました。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["車輪のなかま",[["付喪神","道具の妖怪","tsukumogami"]]]],
+"rel": [["車輪のなかま",[["付喪神","道具の妖怪","tsukumogami"]]]],
 "src": "各地の民間伝承、妖怪画。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, Wanyudo, a burning oxcart wheel with a large fierce man's face at its hub rolling through a dark Kyoto street at night, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
 "energy": [["守護"],["怒り","恐れ"]]

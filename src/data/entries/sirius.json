@@ -17,7 +17,7 @@
 "gnote": {"$ref":"COSNOTE"},
 "lead": "シリウスはおおいぬ座の一等星で、太陽をのぞけば夜空でいちばん明るい恒星です。地球から約8.6光年と近く、主星シリウスAと白色矮星シリウスBの連星です。スピリチュアルの世界では、高い知恵と癒やしの力をもつ「シリウス星人」の故郷として語られます。",
 "secs": [["本物のシリウス","シリウス星系は地球から約8.6光年の距離にあり、人類にもっとも近い星系の一つです。古代エジプトでは、シリウスが夜明け前に東の空に昇るころナイル川が氾濫したため、暦の目印として大切にされました。"],["ドゴン族の謎","1976年、作家ロバート・テンプルは『シリウスの謎』で、アフリカ・マリのドゴン族が、肉眼では見えないシリウスBの存在を昔から知っていたと主張しました。しかし、のちの人類学者の現地調査ではそうした伝承は確認されず、学者の多くはこの説を否定しています。"],["スピリチュアルでのシリウス","1990年代のチャネリング本などでは、シリウスの存在は肉体の癒やしを助け、イルカやクジラはシリウスのエネルギーをもつ生き物だ、などと語られています。"],["この図鑑の立場",{"$ref":"STANCE"}]],
-"rel": [["宇宙的存在",{"$ref":"RCOS"}]],
+"rel": [],
 "src": "天文資料、ロバート・テンプル『シリウスの謎』、チャネリング文献。",
 "prompt": "Ethereal cosmic digital painting, deep space, soft glow, the brilliant blue-white star Sirius with its tiny white dwarf companion, a pod of luminous dolphins swimming through a sea of stars toward it, sapphire, silver and white palette, no text, no anime style. --ar 3:4",
 "sym": "青白く輝く星、犬"

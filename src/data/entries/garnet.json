@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "ざくろ石とも呼ばれる鉱物のなかまで、小さな結晶がザクロの実の粒に似ていることから名づけられました。1月の誕生石で、パワーストーンの世界では、努力を実らせ、友情や絆を深める石とされます。",
 "secs": [["ノアの方舟の灯り","旧約聖書のノアは、方舟を照らすのにガーネットを使ったという言い伝えがあります。"]],
-"rel": [["パワーストーン",{"$ref":"RST"}]],
+"rel": [],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, deep crimson faceted garnets scattered like pomegranate seeds, soft studio light, dark velvet background, no text. --ar 3:4",
 "sym": "深紅の粒、ざくろ"

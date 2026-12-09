@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "建御雷神が国譲りのときに使った剣で、剣そのものに宿る霊力が神としてまつられています。神武天皇が熊野で、悪い神の毒気にあたって軍勢とともに倒れてしまったとき、高倉下という人がこの剣を天から授かって献上すると、その霊力で全員が目を覚まし、敵を退けたといわれます。",
 "secs": [["石上神宮","奈良の石上神宮は日本最古級の神社の一つで、布都御魂大神をまつっています。七支刀という国宝の刀も伝わっています。"],["剣の発掘","明治時代、石上神宮の禁足地から実際に古い剣が掘り出されたことでも知られています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["建御雷神","持ち主","takemikazuchi"],["神武天皇","救った","jimmu"],["伊都之尾羽張","剣の神","itsunoohabari"]]]],
+"rel": [["ゆかりの神",[["建御雷神","持ち主","takemikazuchi"],["神武天皇","救った","jimmu"],["伊都之尾羽張","剣の神","itsunoohabari"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Futsunomitama, a gleaming ancient straight sword radiating divine light that awakens fallen warriors in a misty forest, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "霊剣"

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "須佐之男命が高天原にのぼったとき、心が清いことを示すために天照大御神と誓約（うけい）を行いました。須佐之男命が天照大御神の勾玉をかみくだいて吹き出した息の霧から五柱の男神が生まれ、この神はそのうちの一柱です。古事記には系譜が中心に記され、くわしい物語は多くありません。",
 "secs": [["五男三女神","同じ誓約で、天照大御神が須佐之男命の剣から生んだのが宗像三女神で、合わせて「五男三女神」と呼ばれます。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["天照大御神","勾玉の持ち主","amaterasu"],["須佐之男命","誓約の相手","susanoo"],["天忍穂耳命","兄","oshihomimi"],["天穂日命","兄","amenohohi"]]]],
+"rel": [["ゆかりの神",[["天照大御神","勾玉の持ち主","amaterasu"],["須佐之男命","誓約の相手","susanoo"],["天忍穂耳命","兄","oshihomimi"],["天穂日命","兄","amenohohi"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, a young noble god born from mist and a jeweled magatama beads necklace in the high heavens, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","幸運"],[]],

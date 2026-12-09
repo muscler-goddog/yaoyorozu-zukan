@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "光の種類によって色が変わる「変色効果」をもつ、たいへん珍しい宝石です。ロシアのウラル山脈で見つかり、皇太子（のちの皇帝アレクサンドル2世）にちなんで名づけられました。赤と緑がロシア帝国の軍の色だったことから大切にされたといわれます。",
 "secs": [],
-"rel": [["パワーストーン",{"$ref":"RST"}],["ゆかりの存在",[["エメラルド","緑の宝石","emerald"],["ルビー","赤の宝石","ruby"]]]],
+"rel": [["ゆかりの存在",[["エメラルド","緑の宝石","emerald"],["ルビー","赤の宝石","ruby"]]]],
 "src": "鉱物学・宝石学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, an alexandrite gemstone glowing green in daylight on one side and red in candlelight on the other, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","直感"],[]],

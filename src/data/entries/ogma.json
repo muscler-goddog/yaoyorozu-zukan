@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "アイルランド神話の神々トゥアハ・デ・ダナーンの一人で、力が強く、ことばにもすぐれた戦士の神です。木の幹や石の角に線を刻んで書く古いアイルランドの文字「オガム文字」を考え出したと伝えられています。",
 "secs": [["ガリアのオグミオス","ガリアでは、口から伸びた金の鎖で人々の耳をつなぎ、ことばの力で人を引きつける老人の神オグミオスがいたと記録され、オグマと関係があると考えられています。"],["オガム文字","オガム文字は、まっすぐな線の組み合わせで書かれ、アイルランドやブリテン島の石碑に残っています。"]],
-"rel": [["ケルト神話の神々",{"$ref":"RCELT"}],["ゆかりの神",[["ダグザ","兄弟とも","dagda"],["ルー","ともに戦った","lugh"]]]],
+"rel": [["ゆかりの神",[["ダグザ","兄弟とも","dagda"],["ルー","ともに戦った","lugh"]]]],
 "src": "アイルランドの『来寇の書』、ウェールズの『マビノギオン』、ローマ時代の碑文。",
 "prompt": "Celtic Revival painting with knotwork borders, Ogma, a strong eloquent warrior god carving ogham lines into a standing stone, misty Irish hills, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "オガム文字"

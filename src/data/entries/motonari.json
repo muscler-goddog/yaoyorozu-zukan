@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "安芸の小さな領主から、知略によって中国地方の大部分を治める大名となった戦国武将です。一本の矢は折れても三本束ねれば折れない、と三人の息子に結束を説いた「三本の矢」の逸話で知られます。山口の豊栄神社などにまつられています。",
 "secs": [["三子教訓状","実際に元就が三人の息子にあてて書いた「三子教訓状」が残っており、逸話のもとになったと考えられています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[]]],
+"rel": [["ゆかりの存在",[]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Mori Motonari deified as a wise elderly lord holding three arrows bound together, calm and strategic, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","愛・ご縁"],["孤独"]],

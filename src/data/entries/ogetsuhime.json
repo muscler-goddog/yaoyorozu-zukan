@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "高天原を追放されたスサノオが食べ物を求めると、オオゲツヒメは鼻や口、おしりから食べ物を取り出して料理しました。それを見たスサノオは、汚いものを出したと怒って殺してしまいます。すると、その体の頭から蚕、目から稲、耳から粟、鼻から小豆、陰部から麦、おしりから大豆が生まれました。",
 "secs": [["食べ物の起源","殺された神の体から作物が生まれる話は、東南アジアなど世界各地にも見られ、「ハイヌウェレ型神話」と呼ばれます。"],["阿波の国","古事記では四国の阿波国（徳島）の別名がオオゲツヒメとされ、「粟」の国という地名と結びつけて考えられています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["食べ物の神",[["保食神","日本書紀の似た話","ukemochi"],["宇迦之御魂神","稲の神","ukanomitama"],["豊受大御神","食物の神","toyouke"],["須佐之男命","殺した神","susanoo"]]]],
+"rel": [["食べ物の神",[["保食神","日本書紀の似た話","ukemochi"],["宇迦之御魂神","稲の神","ukanomitama"],["豊受大御神","食物の神","toyouke"],["須佐之男命","殺した神","susanoo"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Ogetsuhime, a generous food goddess surrounded by baskets of rice, millet, beans, wheat and silkworm cocoons, harvest gold, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "五穀、蚕"

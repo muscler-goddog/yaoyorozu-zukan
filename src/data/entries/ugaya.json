@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "山幸彦と、海の神の娘・豊玉毘売の子です。海辺に鵜の羽で屋根をふいた産屋を建てていたところ、屋根をふき終わらないうちに生まれたため、この名前がつけられました。母が海へ帰ってしまったあとは、母の妹の玉依毘売に育てられ、のちに彼女と結婚して神武天皇の父になりました。",
 "secs": [["鵜戸神宮","宮崎の鵜戸神宮は、海に面した洞窟の中に本殿がある神社で、産屋の跡と伝えられています。崖の下の亀石のくぼみに「運玉」を投げ入れる願かけが有名です。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["家族",[["火遠理命","父","hoori"],["豊玉毘売","母","toyotamahime"],["玉依毘売","妻・育ての親","tamayori"],["神武天皇","子","jimmu"]]]],
+"rel": [["家族",[["火遠理命","父","hoori"],["豊玉毘売","母","toyotamahime"],["玉依毘売","妻・育ての親","tamayori"],["神武天皇","子","jimmu"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, a newborn divine child glowing in a seaside cave birthing hut with a half-finished roof of cormorant feathers, waves outside, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "鵜の羽の産屋"

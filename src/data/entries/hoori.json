@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "山で狩りをする山幸彦は、海で漁をする兄の海幸彦と道具を取りかえましたが、兄の大切な釣り針をなくしてしまいます。困って海辺で泣いていると、塩椎神に導かれて海の神ワタツミの宮へ行き、娘の豊玉毘売と結婚しました。",
 "secs": [["潮満珠と潮干珠","3年後、ワタツミの助けで釣り針を見つけた山幸彦は、潮をあやつる二つの珠をもらって地上へ戻り、意地悪をする兄をこらしめました。この話は浦島太郎のもとになったともいわれます。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["家族",[["トヨタマビメ","妻","toyotamahime"],["ワタツミ","妻の父","watatsumi"],["ニニギ","父","ninigi"]]],["ゆかりの存在",[["箱根権現","神仏習合の神","hakone"]]]],
+"rel": [["家族",[["トヨタマビメ","妻","toyotamahime"],["ワタツミ","妻の父","watatsumi"],["ニニギ","父","ninigi"]]],["ゆかりの存在",[["箱根権現","神仏習合の神","hakone"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Yamasachihiko, a young prince in ancient robes sitting at a seashore holding a fishhook, a shimmering undersea palace visible beneath the waves, sacred and dignified, no text, no anime style. --ar 3:4",
 "sym": "釣り針、潮満珠・潮干珠"

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "20世紀に飛行機乗りたちの間で生まれた新しい妖精で、原因のわからない機械の故障はグレムリンのしわざだと言われました。第二次世界大戦中のイギリス空軍で広まり、作家ロアルド・ダールの絵本『グレムリン』（1943年）で世界に知られるようになりました。",
 "secs": [],
-"rel": [["西洋の妖精",{"$ref":"RFAI"}],["ゆかりの存在",[["ゴブリン","いたずら小鬼","goblin"],["ピクシー","いたずら好きの妖精","pixie"]]]],
+"rel": [["ゆかりの存在",[["ゴブリン","いたずら小鬼","goblin"],["ピクシー","いたずら好きの妖精","pixie"]]]],
 "src": "イギリス空軍の伝承、ロアルド・ダール『グレムリン』（1943年）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Gremlins, tiny impish creatures tinkering with the engine of a 1940s propeller airplane in a hangar, playful vintage mood, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],["怠け"]],

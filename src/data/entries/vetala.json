@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "インドの伝承で、墓地にすみ、死体にとりついて動かす霊です。説話集『屍鬼二十五話』では、木にぶら下がった死体を運ぶ王に、死体にとりついたヴェーターラが道中で謎かけの話を語り、王が答えると死体ごと木へ戻ってしまう、というやりとりが25回くり返されます。仏典では「起屍鬼」と訳されました。",
 "secs": [],
-"rel": [["世界の妖怪",{"$ref":"RSEKAI"}],["ゆかりの存在",[["毘舎闍","インドの鬼","bishaja"],["ラークシャサ","インドの鬼","rakshasa"]]]],
+"rel": [["ゆかりの存在",[["毘舎闍","インドの鬼","bishaja"],["ラークシャサ","インドの鬼","rakshasa"]]]],
 "src": "ソーマデーヴァ『カター・サリット・サーガラ』所収『屍鬼二十五話』（11世紀）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Vetala, a gaunt spirit animating a corpse hanging from a tree in an Indian cremation ground, a king carrying it at night, riddling mood, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵"],["恐れ"]],

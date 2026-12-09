@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "フィリピンで最もよく知られた魔物で、変身したり血を吸ったりする魔物をまとめて呼ぶ名前でもあります。昼間はふつうの村人として暮らし、夜になると犬や豚、黒い鳥などに姿を変えて人を襲うと言われます。とくに妊婦をねらうと恐れられ、ニンニクや塩で身を守りました。",
 "secs": [],
-"rel": [["世界の妖怪",{"$ref":"RSEKAI"}],["ゆかりの存在",[["マナナンガル","フィリピンの魔物","manananggal"],["ヴァンパイア","血を吸う魔物","vampire"]]]],
+"rel": [["ゆかりの存在",[["マナナンガル","フィリピンの魔物","manananggal"],["ヴァンパイア","血を吸う魔物","vampire"]]]],
 "src": "フィリピンの民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Aswang, a shadowy shape-shifter half-transformed into a black dog under a bamboo house on a moonlit Philippine night, eerie not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["恐れ","うそ"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "朝鮮半島の昔話に出てくる妖怪です。人をからかうのが好きですが、どこか抜けていて、相撲を挑んだり、人にだまされたりもします。振ると金銀が出る魔法の棒を持ち、正直者には富を授け、欲ばりはこらしめる話が多く、日本の「こぶとりじいさん」に似た昔話もあります。",
 "secs": [],
-"rel": [["世界の妖怪",{"$ref":"RSEKAI"}],["ゆかりの存在",[["鬼","日本の鬼","oni"],["付喪神","道具の妖怪","tsukumogami"]]]],
+"rel": [["ゆかりの存在",[["鬼","日本の鬼","oni"],["付喪神","道具の妖怪","tsukumogami"]]]],
 "src": "朝鮮半島の昔話・民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Dokkaebi, a mischievous horned Korean goblin with a magic club scattering gold coins in a moonlit village, playful not scary, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心","豊かさ"],["欲"]],

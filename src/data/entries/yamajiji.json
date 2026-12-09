@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "四国の山に伝わる妖怪で、一つ目、一本足の老人の姿をしているといわれます。とても大きな声を出し、山じゅうの木の葉をふるわせるほどだと語られます。狼を恐れさせるので、山の人々に頼りにされたという話もあります。",
 "secs": [["伝承について","妖怪の話は、地域や時代によって内容が大きく異なります。"]],
-"rel": [["日本の妖怪",{"$ref":"RYO"}],["ゆかりの妖怪",[["一本だたら","一本足の妖怪","ipponndatara"],["山姥","山の妖怪","yamauba"]]]],
+"rel": [["ゆかりの妖怪",[["一本だたら","一本足の妖怪","ipponndatara"],["山姥","山の妖怪","yamauba"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, 山爺, a Japanese yokai, 一本足, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],[]],

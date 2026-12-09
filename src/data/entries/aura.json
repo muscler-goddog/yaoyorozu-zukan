@@ -17,7 +17,7 @@
 "gnote": {"$ref":"QNOTE"},
 "lead": "オーラは、人や生き物の体を包んでいるとされる、ふつうの目には見えない光の層です。スピリチュアルの世界では、オーラの色や明るさで、その人の性格や心と体の状態がわかると語られています。",
 "secs": [["神智学とオーラ","19世紀末から20世紀初めにかけて、神智学の思想家C.W.リードビーターらが、オーラの色とその意味を図入りで説明し、現在のオーラの考え方のもとになりました。"],["光背とのつながり","仏像の光背やキリスト教の聖人の後光（ハロー）を、オーラを描いたものとして説明することもあります。ただし、光背や後光は宗教美術の表現として生まれたものです。"],["キルリアン写真","1939年にソ連のキルリアン夫妻が見つけた撮影法では、物のまわりに光の輪が写ります。「オーラが写った」と話題になりましたが、これは高い電圧による放電の光で、湿り気などで変わる物理現象です。"]],
-"rel": [["気・オーラ",{"$ref":"RQI"}]],
+"rel": [],
 "src": "神智学の文献、キルリアン写真に関する資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, a calm human figure seen from the front surrounded by a softly glowing egg-shaped aura of layered colors, violet, gold and rose light, ethereal and gentle, gold leaf accents, soft light, transparent background, no text. --ar 3:4",
 "energy": [["直感","浄化"],[]],

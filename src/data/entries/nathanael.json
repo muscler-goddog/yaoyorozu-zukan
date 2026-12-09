@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ANG"},
 "lead": "1世紀ごろの書物『聖書古代誌』では、士師ヤイルがバアルの祭壇を築き、従わない7人を火で焼こうとしたとき、火をつかさどる天使ナタナエルが火を消して7人を救い、かわりにヤイルの家来たちを焼いたと語られます。",
 "secs": [],
-"rel": [["天使たち",{"$ref":"RANG"}]],
+"rel": [],
 "src": "偽フィロン『聖書古代誌（Liber Antiquitatum Biblicarum）』38章。",
 "prompt": "Renaissance oil painting with luminous light, reverent and serene, Nathanael, an angel of fire standing within a furnace, flames bending away from seven rescued people, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","浄化"],[]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "クルアーン蟻章で、ソロモン王に「シバの女王の玉座を、あなたが立ち上がるより早く運んできましょう」と申し出た「ジンのイフリート」に由来する名前です。『千夜一夜物語』では、ランプや壺から煙とともに現れる、強大で恐ろしい魔神として登場します。",
 "secs": [],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["ジン","イフリートが属する精霊","jinn"],["マリード","強いジンの一種","marid"]]]],
+"rel": [["ゆかりの存在",[["ジン","イフリートが属する精霊","jinn"],["マリード","強いジンの一種","marid"]]]],
 "src": "クルアーン（蟻章）、『千夜一夜物語』、アラビアの伝承。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Ifrit, a colossal fiery djinn rising from a brass vessel in billowing smoke, arms crossed, Arabian night, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["怒り","おごり"]],

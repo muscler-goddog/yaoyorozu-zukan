@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "木星のガリレオ衛星の一つで、直径は水星よりも大きく、太陽系の衛星の中でいちばん大きな天体です。衛星としてはめずらしく自分の磁場をもっています。名前はゼウスの鷲に天へ連れていかれ、神々の酒をつぐ役目をした美少年ガニュメデスにちなみます。",
 "secs": [],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["木星","まわりを回る天体","jupiter"],["わし座","ガニュメデスをさらった鷲","aquila_con"],["ゼウス","名前のもとの神話の神","zeus"],["カリスト","ガリレオ衛星","callisto_moon"]]]],
+"rel": [["ゆかりの存在",[["木星","まわりを回る天体","jupiter"],["わし座","ガニュメデスをさらった鷲","aquila_con"],["ゼウス","名前のもとの神話の神","zeus"],["カリスト","ガリレオ衛星","callisto_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the giant moon Ganymede with grooved bright and dark terrain, Jupiter in the background, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": ["豊かさ","おごり"],

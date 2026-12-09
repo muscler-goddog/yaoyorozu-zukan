@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "こいぬ座でいちばん明るい星で、ベテルギウス、シリウスとともに冬の大三角をつくります。名前はギリシャ語で「犬の前に」という意味で、おおいぬ座のシリウスより少し先に東の空に昇ってくることに由来します。",
 "secs": [],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["シリウス","おおいぬ座の星","sirius"],["ベテルギウス","冬の大三角","betelgeuse"]]]],
+"rel": [["ゆかりの存在",[["シリウス","おおいぬ座の星","sirius"],["ベテルギウス","冬の大三角","betelgeuse"]]]],
 "src": "天文学の資料、各地の神話と伝承。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines, the bright star Procyon in the small dog constellation rising before Sirius in a winter sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["幸運","愛・ご縁"],[]],

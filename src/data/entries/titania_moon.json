@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "天王星の衛星の中でいちばん大きな衛星で、表面には大きな谷や断層があります。名前はシェイクスピアの『夏の夜の夢』に登場する妖精の女王ティターニアにちなみます。",
 "secs": [],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["天王星","まわりを回る天体","uranus"],["オベロン","妖精の王の名の衛星","oberon_moon"],["天王星","まわりを回る惑星","uranus"]]]],
+"rel": [["ゆかりの存在",[["天王星","まわりを回る天体","uranus"],["オベロン","妖精の王の名の衛星","oberon_moon"],["天王星","まわりを回る惑星","uranus"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the large gray moon Titania with long canyons, a fairy-queen glow, Uranus in the background, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": ["愛・ご縁","おごり"],

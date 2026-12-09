@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "アメリカ・カリフォルニア州で見つかり、ティファニー社の宝石学者クンツにちなんで名づけられました。見る角度で色の濃さが変わる性質（多色性）があります。スピリチュアルの世界では、無条件の愛を表す石といわれます。",
 "secs": [],
-"rel": [["パワーストーン",{"$ref":"RST"}],["ゆかりの存在",[["ローズクォーツ","ピンクの石","rosequartz"],["モルガナイト","ピンクの宝石","morganite"]]]],
+"rel": [["ゆかりの存在",[["ローズクォーツ","ピンクの石","rosequartz"],["モルガナイト","ピンクの宝石","morganite"]]]],
 "src": "鉱物学・宝石学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a soft pink-violet kunzite crystal glowing gently in diffused light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","癒やし"],[]],

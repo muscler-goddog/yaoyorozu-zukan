@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ガリアなどで広く信仰された光と癒やしの神で、名前は「輝く者」を意味するといわれます。ローマ人はアポロンと同じ神と考えました。夏のはじまりを祝う五月祭「ベルテイン（ベルの火）」と結びつけて語られることもあります。",
 "secs": [["泉の神殿","ガリアでは、癒やしの泉のそばにベレヌスの神殿がつくられ、病気の治った人々が奉納品をささげました。"],["ベルテイン","5月1日のベルテインでは、大きなかがり火をたき、家畜にその間を通らせて病気を防いだといわれます。"]],
-"rel": [["ケルト神話の神々",{"$ref":"RCELT"}],["光のなかま",[["アポロン","同一視","apollo"],["ルー","光の神","lugh"]]]],
+"rel": [["光のなかま",[["アポロン","同一視","apollo"],["ルー","光の神","lugh"]]]],
 "src": "アイルランドの『来寇の書』、ウェールズの『マビノギオン』、ローマ時代の碑文。",
 "prompt": "Celtic Revival painting with knotwork borders, Belenus, a radiant sun-haloed god beside a great bonfire on May eve, cattle passing between flames, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "太陽、かがり火"

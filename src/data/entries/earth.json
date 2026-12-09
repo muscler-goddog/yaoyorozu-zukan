@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "太陽から3番目の惑星で、約365日かけて太陽のまわりを回り、約1日で1回自転しています。表面の約7割が海におおわれ、今のところ生命が確認されている唯一の天体です。月は地球のただ一つの衛星です。",
 "secs": [["神話の大地","ギリシャ神話のガイアをはじめ、世界の多くの神話で、大地は命を生み育てる母なる存在として語られてきました。"]],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["月","地球の衛星","moon"],["太陽","地球をめぐらせる星","sun"],["ガイア","大地の女神","gaia"]]]],
+"rel": [["ゆかりの存在",[["月","地球の衛星","moon"],["太陽","地球をめぐらせる星","sun"],["ガイア","大地の女神","gaia"]]]],
 "src": "天文学の資料、各地の神話と伝承。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines, the blue planet Earth seen from space with swirling white clouds and the Moon nearby, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["安らぎ","豊かさ"],[]],

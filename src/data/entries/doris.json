@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "オケアノスとテテュスの娘で、名前は「贈りもの・恵み」を意味します。海の老人ネーレウスの妻となり、アンピトリテやテティス、ガラテイアなど50人の海のニンフ（ネレイデス）を生みました。豊かな海の恵みを表す女神と考えられます。",
 "secs": [],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["ネーレウス","夫","nereus"],["テテュス","母","tethys"],["オケアノス","父","oceanus"],["アンピトリテ","娘","amphitrite"],["テティス","娘","thetis"]]]],
+"rel": [["ゆかりの存在",[["ネーレウス","夫","nereus"],["テテュス","母","tethys"],["オケアノス","父","oceanus"],["アンピトリテ","娘","amphitrite"],["テティス","娘","thetis"]]]],
 "src": "ヘシオドス『神統記』、アポロドーロス『ビブリオテーケー』ほか。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Doris, a graceful sea goddess in pale aquamarine robes, gentle smile, surrounded by small sea nymphs playing in the waves, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","愛・ご縁"],[]],

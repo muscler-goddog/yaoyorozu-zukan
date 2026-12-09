@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "中国の古い書物『春秋左氏伝』で、世に害をなした四つの悪い存在「四凶」の一つに数えられます。『山海経』では、牛のような体にハリネズミのような毛をもつ獣、あるいは翼のある虎として描かれ、人を食べるとされます。",
 "secs": [["かまいたちの字","江戸時代の鳥山石燕は『画図百鬼夜行』で、つむじ風に乗って人を切る「かまいたち」に「窮奇」の字を当てて描きました。"]],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["四凶",[["饕餮","四凶","toutetsu"],["檮杌","四凶","togotsu"],["渾沌","四凶","konton"]]],["ゆかりの存在",[["鎌鼬","石燕が字を当てた","kamaitachi"]]]],
+"rel": [["四凶",[["饕餮","四凶","toutetsu"],["檮杌","四凶","togotsu"],["渾沌","四凶","konton"]]],["ゆかりの存在",[["鎌鼬","石燕が字を当てた","kamaitachi"]]]],
 "src": "『春秋左氏伝』、『山海経』、鳥山石燕『画図百鬼夜行』。",
 "prompt": "Medieval bestiary illumination style with gold leaf, a fierce winged tiger beast with bristling quills soaring over ancient Chinese mountains in a storm, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["怒り"]],

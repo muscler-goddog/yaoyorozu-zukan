@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "鳥山石燕が『今昔画図続百鬼』に描いた怪鳥で、新しい死体の気が変じたものとされます。石燕は中国の書物の記述を引き、鶴のような姿で色は黒く、目の光は灯火のようで、羽をふるわせて高く鳴くと書いています。",
 "secs": [["供養の大切さ","経を読むのを怠った僧のもとに現れるという話もあり、死者をていねいに弔うことの大切さを伝える妖怪とも考えられています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["青鷺火","光る鳥の妖怪","aosagibi"],["以津真天","怪鳥","itsumade"]]]],
+"rel": [["ゆかりの存在",[["青鷺火","光る鳥の妖怪","aosagibi"],["以津真天","怪鳥","itsumade"]]]],
 "src": "鳥山石燕『今昔画図続百鬼』。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a dark crane-like ghost bird with glowing lantern eyes perched on a temple veranda at night, trembling wings, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["怠け"]],

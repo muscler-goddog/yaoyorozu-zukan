@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "西日本を中心に伝わる憑きもの（人や家に取りつく霊）の一種で、特定の家筋に代々ついて、その家に富をもたらすいっぽう、ほかの人に取りついて病気にするとされました。こうした言い伝えは、根拠のない差別を生んだ歴史もあります。",
 "secs": [["伝承について","妖怪や妖精の話は、地域や時代によって内容が大きく異なります。"]],
-"rel": [["日本の妖怪",{"$ref":"RYO"}],["ゆかりの妖怪",[["管狐","憑きもの","kudagitsune"],["送り狼","犬の妖怪","okuriookami"]]]],
+"rel": [["ゆかりの妖怪",[["管狐","憑きもの","kudagitsune"],["送り狼","犬の妖怪","okuriookami"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, 犬神, a Japanese yokai, 犬の霊, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["嫉妬","執着"]],

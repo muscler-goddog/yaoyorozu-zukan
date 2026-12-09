@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "晩夏から秋に嵐と雨を運ぶ、湿った南風の神です。作物をだめにする風としておそれられました。",
 "secs": [],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["エオス","母","eos"],["アイオロス","風を治める者","aeolus"]]]],
+"rel": [["ゆかりの存在",[["エオス","母","eos"],["アイオロス","風を治める者","aeolus"]]]],
 "src": "ヘシオドス『神統記』、ホメロス『イリアス』『オデュッセイア』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, a winged god of the warm wet south wind pouring rain from an urn, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生"],[]],

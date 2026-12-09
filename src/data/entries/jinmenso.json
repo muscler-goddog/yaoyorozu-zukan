@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "江戸時代の怪談集『伽婢子』に出てくる話です。ある男の膝に人の顔の形をした腫れ物ができ、口に食べ物や酒を入れると食べてしまいました。医者がいろいろな薬を試したところ、貝母という薬草だけはいやがって口を閉じたので、無理に口に入れると、やがて腫れ物は治ったといいます。",
 "secs": [["因果の物語","人面瘡は、昔の悪い行いの報いとして語られることも多く、仏教の因果の考えと結びついた話が伝わっています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["神農（炎帝）","薬の神","shinnou"]]]],
+"rel": [["ゆかりの存在",[["神農（炎帝）","薬の神","shinnou"]]]],
 "src": "浅井了意『伽婢子』、鳥山石燕の妖怪画。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, an Edo-period man in a sickroom looking at a strange human-like face on his knee, a physician offering herbal medicine, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["癒やし"],["恐れ"]],

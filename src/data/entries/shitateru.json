@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "オオクニヌシの娘で、国譲りの使者として降りてきた天若日子と結婚しました。天若日子が返し矢で亡くなると、その泣き声は風にのって天まで届いたといわれます。葬儀のとき、兄の阿遅鉏高日子根神の名をたたえる歌をよみ、これは「夷振（ひなぶり）」という歌として伝えられています。",
 "secs": [["名前","「シタテル」は、下の世界（地上）まで照りかがやくほど美しいことを表すといわれます。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["家族",[["大国主命","父","okuninushi"],["天若日子","夫","amenowakahiko"],["事代主神","きょうだい","kotoshironushi"]]]],
+"rel": [["家族",[["大国主命","父","okuninushi"],["天若日子","夫","amenowakahiko"],["事代主神","きょうだい","kotoshironushi"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、『延喜式』、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Shitateru-hime, a radiant beautiful princess in Izumo robes whose glow lights the land below, gentle tears, warm sunset, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "照りかがやく光"

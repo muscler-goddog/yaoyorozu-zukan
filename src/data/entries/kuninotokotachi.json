@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "古事記では別天津神のあとに現れる「神世七代」の最初の神で、日本書紀の本文では天地が分かれたとき最初に現れた神とされます。名前は「国（大地）が永遠に立ち続ける」という意味で、天之常立神と対になる大地の根源の神です。",
 "secs": [["天と地の対","天の土台を表す天之常立神に対して、国之常立神は大地の土台を表すと考えられています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["天之常立神","天の土台の神","amenotokotachi"],["天之御中主神","宇宙の中心","amenominakanushi"]]]],
+"rel": [["ゆかりの神",[["天之常立神","天の土台の神","amenotokotachi"],["天之御中主神","宇宙の中心","amenominakanushi"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Kuni-no-Tokotachi, an ancient solemn deity standing like a mountain rising from primordial earth and sea, golden mist, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "大地、柱"

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "名前は「世界の主」の意味です。大きな丸い目をもつ木像で、兄バララーマ、妹スバドラーとともにまつられます。毎年の山車祭りでは巨大な山車に乗って町を練り歩き、英語の「ジャガーノート（止められない巨大な力）」の語源にもなりました。",
 "secs": [],
-"rel": [["ヒンドゥー教の神々",{"$ref":"RHIN"}],["ゆかりの存在",[["クリシュナ","同じとされる神","krishna"],["バララーマ","兄","balarama"],["ヴィシュヌ","もとの神","vishnu"]]]],
+"rel": [["ゆかりの存在",[["クリシュナ","同じとされる神","krishna"],["バララーマ","兄","balarama"],["ヴィシュヌ","もとの神","vishnu"]]]],
 "src": "プリー・ジャガンナート寺院の伝承、オディシャ州の資料。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Jagannath, a wooden deity with large round eyes and a black face standing on a towering decorated festival chariot pulled through crowds, festive colors, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["幸運","遊び心"],[]],

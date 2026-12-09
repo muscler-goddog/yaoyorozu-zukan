@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "紀伊国（和歌山）に伝わる安珍・清姫伝説の娘です。旅の僧・安珍に恋した清姫は、約束を破って逃げた安珍を追ううちに大蛇の姿となり、道成寺の鐘の中に隠れた安珍を、鐘ごと炎で焼きつくしたと伝わります。能や歌舞伎の「道成寺」の題材として知られています。",
 "secs": [["伝承について","妖怪や妖精の話は、地域や時代によって内容が大きく異なります。"]],
-"rel": [["日本の妖怪",{"$ref":"RYO"}],["ゆかりの妖怪",[["橋姫","情念の神・妖怪","hashihime"],["骨女","恋の情念の妖怪","honeonna"]]]],
+"rel": [["ゆかりの妖怪",[["橋姫","情念の神・妖怪","hashihime"],["骨女","恋の情念の妖怪","honeonna"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, 清姫, a Japanese yokai, 道成寺の鐘, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","変化・再生"],["執着","怒り"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "家宅六神の最後の一柱で、名前に「風」をもつことから、家を風から守る神と考えられています。名前の意味には諸説あり、くわしいことはわかっていませんが、家の土台・戸口・屋根に続いて、家全体を守る神として並べられています。",
 "secs": [["風の神","同じ神生みでは、のちに風そのものの神・志那都比古神も生まれています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["志那都比古神","風の神","shinatsuhiko"],["天之吹男神","家宅の神","amenofukio"]]]],
+"rel": [["ゆかりの神",[["志那都比古神","風の神","shinatsuhiko"],["天之吹男神","家宅の神","amenofukio"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, a steadfast deity shielding a wooden house from a swirling wind with flowing sleeves, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],[]],

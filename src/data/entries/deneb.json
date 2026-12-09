@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "はくちょう座でいちばん明るい星で、ベガ、アルタイルとともに夏の大三角をつくります。名前はアラビア語の「尾」に由来します。とても遠くにありながら一等星に見えるほど、実際には太陽よりはるかに明るく輝く星です。",
 "secs": [["白鳥と七夕","ギリシャ神話では、はくちょう座はゼウスが白鳥に化けた姿とされます。七夕の物語では、天の川にかかる橋をつくるカササギにたとえられることもあります。"]],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["ベガ（織姫星）","夏の大三角","vega"],["アルタイル（彦星）","夏の大三角","altair"],["ゼウス","白鳥に化けた神","zeus"]]]],
+"rel": [["ゆかりの存在",[["ベガ（織姫星）","夏の大三角","vega"],["アルタイル（彦星）","夏の大三角","altair"],["ゼウス","白鳥に化けた神","zeus"]]]],
 "src": "天文学の資料、各地の神話と伝承。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines, the bright star Deneb in the tail of a swan constellation over the summer Milky Way, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感","愛・ご縁"],[]],

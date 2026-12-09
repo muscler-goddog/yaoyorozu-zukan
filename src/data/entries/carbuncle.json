@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "16世紀に南米を訪れたスペイン人たちが、額に燃える炭のように輝く宝石をもつ小さな生き物の話を書き残しました。宝石を手に入れれば富と幸運を得られるといわれましたが、捕まえた人はいないとされます。記録は少なく、正体ははっきりしません。",
 "secs": [],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["ルビー","赤い宝石","ruby"]]]],
+"rel": [["ゆかりの存在",[["ルビー","赤い宝石","ruby"]]]],
 "src": "16世紀のスペイン人の年代記（バルコ・センテネラ『アルゼンチナ』ほか）、ボルヘス『幻獣辞典』。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, a small mysterious furry creature with a glowing red gemstone on its forehead hiding in a misty South American forest, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["幸運"],["欲"]],

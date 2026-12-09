@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "『リグ・ヴェーダ』の古い時代には、ヴァルナなど力ある神々を呼ぶ称号でもありましたが、しだいに神々と敵対する一族を指す言葉になりました。乳海攪拌では神々と力を合わせて海をかき混ぜましたが、出てきた不死の甘露を奪い合って争います。ペルシャの最高神アフラ・マズダーの「アフラ」も同じ語源とされます。",
 "secs": [],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["阿修羅","仏教での姿","ashura"],["ダイティヤ","アスラの一族","daitya"],["アフラ・マズダー","同じ語源とされる神","ahuramazda"],["インドラ","争った神","indra"]]]],
+"rel": [["ゆかりの存在",[["阿修羅","仏教での姿","ashura"],["ダイティヤ","アスラの一族","daitya"],["アフラ・マズダー","同じ語源とされる神","ahuramazda"],["インドラ","争った神","indra"]]]],
 "src": "『リグ・ヴェーダ』、『マハーバーラタ』、プラーナ文献。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Asuras, a proud powerful race of dark-skinned titans with golden crowns churning the ocean of milk opposite the gods, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["嫉妬","怒り"]],

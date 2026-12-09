@@ -17,7 +17,7 @@
 "gnote": {"$ref":"VNOTE"},
 "lead": "シンギングボウルは、金属でできた鉢形の鳴りものです。木の棒でたたくと鐘のように響き、ふちをぐるりとこすると、振動がつづいて「歌う」ように音が鳴りつづけます。ネパールやチベットなどヒマラヤ地域のものが知られ、「チベタンボウル」とも呼ばれます。",
 "secs": [["由来と広まり","ヒマラヤ地域では、金属の鉢は食器や仏具などとして使われてきました。「シンギングボウル」という呼び名や、瞑想・ヒーリングの道具としての使い方は、1970年代ごろから欧米で広まったもので、古い宗教儀礼での使われ方ははっきりしない部分があります。"],["日本の仏具とのつながり","日本の寺院や仏壇で使う「りん（鈴・鏧子）」も、鉢の形をした金属の鳴りものです。読経の区切りなどに鳴らされます。"],["クリスタルボウル","近年は、石英（水晶の成分）のガラスで作られた「クリスタルボウル」も、サウンドヒーリングで使われています。"],["スピリチュアルでの説","シンギングボウルの響きは心身の緊張をほぐし、チャクラを整えるとされます。こうした効果は科学的には確かめられていません。"]],
-"rel": [["音・周波数",{"$ref":"RVIB"}],["チャクラ",{"$ref":"RCHAKRA"}]],
+"rel": [],
 "src": "民族楽器・サウンドヒーリングの資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, a hammered bronze Himalayan singing bowl resting on a small cushion with a wooden striker circling its rim, soft golden rings of sound rising like ripples, gold leaf highlights, transparent background, no text. --ar 3:4",
 "energy": [["安らぎ","浄化","癒やし"],[]],

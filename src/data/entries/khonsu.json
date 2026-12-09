@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "テーベでアメンとムトの息子として信仰された月の神で、名前は「旅する者」という意味です。夜空をわたる月の動きを表し、時の流れをはかる神とされました。病気を治す力をもつとされ、遠い国の王女の病を治すために像が送られた、という話が石碑に残っています。",
 "secs": [["テーベの三柱神","アメン・ムト・コンスの親子は「テーベの三柱神」としてカルナック神殿でまつられました。"],["トトとの関係","同じく月と結びつく知恵の神トトとも関係が深いとされます。"]],
-"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["家族",[["アメン","父","amun"]]],["月のなかま",[["トト","月と知恵の神","thoth"],["月","月","moon"],["ムト","母","mut"]]]],
+"rel": [["家族",[["アメン","父","amun"]]],["月のなかま",[["トト","月と知恵の神","thoth"],["月","月","moon"],["ムト","母","mut"]]]],
 "src": "古代エジプトの神話と信仰。",
 "prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, Khonsu, a youthful falcon-headed god with a crescent and full moon crown traveling across the night sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "三日月と満月の冠"

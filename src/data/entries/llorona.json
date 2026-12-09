@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "メキシコなどで語られる女の霊で、名前はスペイン語で「泣く女」を意味します。自分の子どもを川で失った女が、死後も「ああ、わが子よ」と泣きながら川辺をさまよっていると言われます。子どもたちに夜の水辺へ近づかないよう言い聞かせる話としても広く語られてきました。",
 "secs": [],
-"rel": [["世界の妖怪",{"$ref":"RSEKAI"}],["ゆかりの存在",[["バンシー","泣き声の霊","banshee"],["ポンティアナック","子を思う女の霊","pontianak"]]]],
+"rel": [["ゆかりの存在",[["バンシー","泣き声の霊","banshee"],["ポンティアナック","子を思う女の霊","pontianak"]]]],
 "src": "メキシコ・中南米の民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, La Llorona, a weeping woman in a flowing white dress wandering a moonlit Mexican riverbank, mist over the water, sorrowful not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["癒やし"],["悲しみ"]],

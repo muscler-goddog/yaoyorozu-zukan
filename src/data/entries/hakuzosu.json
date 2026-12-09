@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "仲間の狐を次々に捕る猟師に困った年老いた狐が、猟師の叔父である僧・白蔵主に化けて、殺生をやめるよう説いたという話です。猟師はいったん納得しましたが、帰り道で好物のねずみの油揚げのわなを見つけた狐は、ついそれに手を出してしまいます。",
 "secs": [["狂言『釣狐』","この話は狂言『釣狐』として演じられ、狂言師にとって大切な演目とされています。僧のことを「白蔵主（伯蔵主）」と呼ぶ由来の話としても知られます。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["狐（稲荷神の使い）","狐","kitsune_shinshi"],["九尾の狐","狐の妖怪","kyubi"]]]],
+"rel": [["ゆかりの存在",[["狐（稲荷神の使い）","狐","kitsune_shinshi"],["九尾の狐","狐の妖怪","kyubi"]]]],
 "src": "狂言『釣狐』、各地の伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, an old white fox disguised as a Buddhist monk with a staff, lecturing a hunter in a misty bamboo grove, a fox tail peeking out, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵"],["欲","うそ"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "鷲の姿でロキを捕まえ、イズンを連れ出させました。若さのリンゴを失った神々は老いはじめ、ロキに取り返させます。追ってきたシアチは神々の火に焼かれて倒れ、その両目は夜空の星にされたと語られます。娘スカジはその償いとして神々の一員になりました。",
 "secs": [],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["ゆかりの存在",[["イズン","さらった女神","idun"],["スカジ","娘","skadi"],["ロキ","関わった神","loki"]]]],
+"rel": [["ゆかりの存在",[["イズン","さらった女神","idun"],["スカジ","娘","skadi"],["ロキ","関わった神","loki"]]]],
 "src": "『詩のエッダ』、スノッリ『散文のエッダ』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Epic Nordic mythological scene, Thiazi, a giant transformed into a huge eagle carrying away a goddess holding golden apples, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["おごり"]],

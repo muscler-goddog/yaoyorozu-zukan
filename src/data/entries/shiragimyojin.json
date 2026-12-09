@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "天台宗寺門派の総本山・三井寺（園城寺）の守護神です。智証大師円珍が唐から帰る船の中に、白いひげの老人の姿で現れ、仏法を守ると約束したと伝わります。三井寺の新羅善神堂にまつられ、国宝の新羅明神坐像は、細長い顔に笑みを浮かべた、ほかに例のない姿をしています。",
 "secs": [["新羅三郎","源義光はこの神の前で元服したことから「新羅三郎」と呼ばれ、源氏の守り神としても信仰されました。"],["海を渡る神","名前の「新羅」は朝鮮半島の国の名で、海を越えてやってきた神と考えられています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["摩多羅神","同じく船中で感得","matarajin"],["赤山明神","円仁ゆかりの神","sekizanmyojin"]]]],
+"rel": [["ゆかりの神",[["摩多羅神","同じく船中で感得","matarajin"],["赤山明神","円仁ゆかりの神","sekizanmyojin"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Shiragi Myojin, an elderly mysterious god with a long narrow face and white beard in ancient robes appearing on a ship at sea, temple behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","知恵"],["恐れ"]],

@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "ほとんどが氷でできた土星の衛星で、巨大なクレーター「オデュッセウス」と、長さ2,000kmにもなる大峡谷「イタカ谷」があります。名前はティタン族の海の女神テテュスにちなみます。海の娘のテティスとは別の存在です。",
 "secs": [],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["土星","まわりを回る天体","saturn"],["テレスト","同じ軌道の衛星","telesto_moon"],["カリプソ","同じ軌道の衛星","calypso_moon"]]]],
+"rel": [["ゆかりの存在",[["土星","まわりを回る天体","saturn"],["テレスト","同じ軌道の衛星","telesto_moon"],["カリプソ","同じ軌道の衛星","calypso_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the icy moon Tethys with a huge crater and a long canyon, Saturn's rings glowing, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": ["安らぎ","迷い"],

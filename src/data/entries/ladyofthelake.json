@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "アーサー王伝説に登場する湖の精で、湖から腕を出してアーサー王に名剣エクスカリバーを授けたとされます。騎士ランスロットを湖で育てたとも語られ、名前はニムエ、ヴィヴィアンなど物語によってさまざまです。",
 "secs": [["剣の返却","アーサー王が最後の戦いで傷ついたとき、エクスカリバーは湖に投げ返され、湖から出た手がそれを受けとったといわれます。"]],
-"rel": [["ケルトの神々",{"$ref":"RCELT"}]],
+"rel": [],
 "src": "トマス・マロリー『アーサー王の死』ほか。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, the Lady of the Lake, a misty figure rising from a still lake offering a shining sword, mist and reeds, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","直感"],["迷い"]],

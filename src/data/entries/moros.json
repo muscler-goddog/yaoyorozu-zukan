@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ヘシオドスの『神統記』で、夜の女神ニュクスが生んだ子の一人として名前があげられる神です。人が避けることのできない運命、とくに死や破滅へ向かう定めをあらわします。",
 "secs": [],
-"rel": [["ギリシャの神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["ニュクス","母","nyx"],["タナトス","兄弟","thanatos"],["モイライ","運命の三女神","moirai"]]]],
+"rel": [["ゆかりの存在",[["ニュクス","母","nyx"],["タナトス","兄弟","thanatos"],["モイライ","運命の三女神","moirai"]]]],
 "src": "ヘシオドス『神統記』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Moros, a shadowy personification of doom, a veiled dark figure holding an hourglass under a night sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生"],["恐れ"]],

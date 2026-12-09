@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "ニニギが地上へ降りるとき、三種の神器とともにお供した神で、古事記では「天石門別神」とも呼ばれます。宮殿の門を守る神とされ、悪いものが入ってこないよう見張る二柱の門番の神として、櫛石窓神と豊石窓神と呼ばれます。",
 "secs": [["門の神","宮中の祭りでは、宮殿の四方の門でこの神々をまつり、外からの災いを防いだといわれます。"],["随神","神社の門に置かれる、弓矢を持った「随神（ずいしん）」の像は、この神々とされることもあります。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["邇邇芸命","お供した","ninigi"],["道祖神","境を守る神","dosojin"]]]],
+"rel": [["ゆかりの神",[["邇邇芸命","お供した","ninigi"],["道祖神","境を守る神","dosojin"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, two dignified guardian deities standing at either side of an ancient palace gate holding bows, morning light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "門"

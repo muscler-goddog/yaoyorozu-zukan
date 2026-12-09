@@ -17,7 +17,7 @@
 "gnote": {"$ref":"WNOTE"},
 "lead": "ムーラダーラは、ヨーガ・タントラの伝統で体の中にあるとされる7つのチャクラのうち、下から1番目のチャクラです。サンスクリット語で「根の支え」を意味し、会陰（背骨の根もと）にあるとされます。",
 "secs": [["伝統での姿","16世紀インドの文献『シャット・チャクラ・ニルーパナ』などでは、4枚の花びらの蓮の姿であらわされ、元素は地、種字はラム（LAM）、中には黄色い正方形が描かれます。7本の鼻をもつ象が乗り物の動物とされます。"],["クンダリニー","ヨーガの伝統では、ムーラダーラには「クンダリニー」と呼ばれる力が、蛇のように3巻き半にとぐろを巻いて眠っているとされます。修行によってこの力を目覚めさせ、上のチャクラへ昇らせることが目指されました。"],["近代の考え","20世紀以降の西洋のスピリチュアルの世界では、赤の色と、「安心感、生きる土台、大地とのつながり」といったテーマが結びつけられています。これは伝統の文献にはない、近代に加わった考えです。"]],
-"rel": [["チャクラ",{"$ref":"RCHAKRA"}]],
+"rel": [],
 "src": "『シャット・チャクラ・ニルーパナ』（アーサー・アヴァロン『蛇の力』英訳）、ヨーガ・チャクラに関する解説書。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, a four-petaled crimson lotus glowing at the base of a meditating figure's spine, a yellow square and a seven-trunked white elephant within, a coiled serpent of light sleeping inside, earthy red and gold, transparent background, no text. --ar 3:4",
 "energy": [["守護","安らぎ"],["恐れ"]],

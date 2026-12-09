@@ -17,7 +17,7 @@
 "gnote": {"$ref":"VNOTE"},
 "lead": "ピアノやギター、人の声など多くの音は、いちばん低い基本の音（基音）に、その2倍、3倍、4倍…の周波数の音（倍音）が重なってできています。同じ「ド」でもピアノとバイオリンの音が違って聞こえるのは、倍音の混ざり方が違うためです。",
 "secs": [["倍音と音楽の歴史","弦の長さを2分の1、3分の2にすると、オクターブや5度の美しい響きになることは、古代ギリシャのピタゴラスが見つけたと伝えられています。こうした整数の比の響きが、西洋音楽の音階のもとになりました。"],["倍音を歌う文化","モンゴルのホーミーやトゥバの喉歌は、一人の声で低い音と笛のような高い倍音を同時に響かせる歌い方です。チベット仏教の一部の僧院では、低い声で倍音を響かせる詠唱が伝えられています。"],["スピリチュアルでの倍音","倍音の豊かな音や声は、心を落ち着かせ、意識を広げるとされ、瞑想やサウンドヒーリングで使われます。こうした効果は科学的には確かめられていません。"]],
-"rel": [["音・周波数",{"$ref":"RVIB"}]],
+"rel": [],
 "src": "音響学の資料、民族音楽の資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, an abstract visualization of a harmonic series, a vibrating string with standing waves dividing into halves, thirds and quarters, glowing nested arcs of light in indigo and gold, transparent background, no text. --ar 3:4",
 "energy": [["安らぎ","直感"],[]],

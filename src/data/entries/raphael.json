@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ANG"},
 "lead": "名前は「神は癒やす」という意味です。旧約聖書『トビト記』で、若者トビアの旅に人の姿でつき添い、悪魔を追い払い、父トビトの目を治した天使として登場します。旅人、病人、医療に関わる人の守護聖人です。",
 "secs": [["トビアとラファエル","『トビト記』では、目の見えなくなった父トビトの使いで旅に出た息子トビアに、ラファエルが人間の姿で同行します。旅の途中で捕まえた魚の内臓を使って、花嫁サラにとりついた悪魔を追い払い、最後に父の目を治すと、自分が「神の前に立つ7人の天使の一人」だと明かしました。"],["七大天使",{"$ref":"SEVEN"}]],
-"rel": [["大天使",{"$ref":"RANG"}],["ゆかりの存在",[["サキエル","天使","sachiel"]]]],
+"rel": [["ゆかりの存在",[["サキエル","天使","sachiel"]]]],
 "src": "トビト記、カトリック教会の聖人暦。",
 "prompt": "Renaissance oil painting with luminous light, Archangel Raphael walking beside the young traveler Tobias on a country road, green and gold robes, large soft wings, holding a pilgrim's staff, the boy carrying a fish, warm morning light, emerald, gold and earth palette, no text, no modern elements, no anime style. --ar 3:4"
 }

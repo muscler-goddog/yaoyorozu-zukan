@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "17世紀の魔術書『レメゲトン』の「ゴエティア」に記された72の悪魔の一人で、公爵の位をもつとされます。人・蛇・猫の三つの頭をもち、毒蛇に乗って松明を持つ姿で現れ、都市に火を放ち、知恵を授けると書かれています。これらは魔術書の中の記述で、宗教の教えそのものではありません。",
 "secs": [["ゴエティア","ソロモン王が真鍮の器に72の悪魔を封じたという伝説をもとに、悪魔の名前・姿・能力をまとめた魔術書です。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["バエル","第1位","bael"],["アスタロト","第29位","astaroth"],["ベリアル","第68位","belial"]]]],
+"rel": [["ゆかりの存在",[["バエル","第1位","bael"],["アスタロト","第29位","astaroth"],["ベリアル","第68位","belial"]]]],
 "src": "『レメゲトン』ゴエティア、ヴァイヤー『悪魔の偽王国』、聖書と外典、各地の伝承。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, アイム, a Goetic demon depicted as 人・蛇・猫の三つの頭をもち、毒蛇に乗って松明を持つ, eerie and enigmatic, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","変化・再生"],["怒り"]],

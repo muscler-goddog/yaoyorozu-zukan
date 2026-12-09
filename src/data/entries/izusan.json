@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "熱海の伊豆山にまつられる神で、海辺の洞窟から勢いよく湧き出る温泉「走り湯」にちなんで走湯権現とも呼ばれます。平安時代の終わりごろから修験道の霊場となり、本地仏は千手観音とされました。伊豆に流された源頼朝が北条政子と結ばれた場所とされ、縁結びの神としても信仰されます。鎌倉幕府は箱根権現とあわせて「二所」として重んじました。",
 "secs": [],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["箱根権現","ともに二所詣でお参りされた","hakone"],["千手観音","本地仏","senju"],["火之迦具土神","火牟須比命としてまつられる","kagutsuchi"],["伊邪那岐命","まつられる神","izanagi"]]]],
+"rel": [["ゆかりの存在",[["箱根権現","ともに二所詣でお参りされた","hakone"],["千手観音","本地仏","senju"],["火之迦具土神","火牟須比命としてまつられる","kagutsuchi"],["伊邪那岐命","まつられる神","izanagi"]]]],
 "src": "伊豆山神社の由緒、『走湯山縁起』、修験道の資料。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Izusan Gongen, deity of the running hot spring of Atami, a figure in court cap and monk's stole standing above steaming water flowing from a seaside cave into the ocean, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["癒やし","愛・ご縁"],[]],

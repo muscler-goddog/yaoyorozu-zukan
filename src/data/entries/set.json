@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "砂漠や嵐、混乱をつかさどる神で、兄オシリスを殺して王座を奪った悪役として知られます。オシリスの息子ホルスとは長い戦いを続けました。一方で、夜ごと太陽神ラーの船に乗って、太陽を飲みこもうとする大蛇アペプと戦う勇者でもありました。",
 "secs": [["ふしぎな頭","セトの頭は、長く曲がった鼻と四角い耳をもつ、実在のどの動物ともわからない姿で、「セト・アニマル」と呼ばれています。"]],
-"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["ゆかりの神",[["オシリス","兄","osiris"],["ホルス","宿敵","horus"],["ラー","太陽の船を守る","ra"]]]],
+"rel": [["ゆかりの神",[["オシリス","兄","osiris"],["ホルス","宿敵","horus"],["ラー","太陽の船を守る","ra"]]]],
 "src": "古代エジプトの神話と信仰（ピラミッド・テキスト、死者の書など）。",
 "prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, Set, a fierce desert storm god with the head of a mysterious long-snouted animal with square ears, holding a was-scepter, swirling red sandstorm, profile view, decorative borders without readable text, no text. --ar 3:4",
 "energy": [[],["嫉妬","怒り"]]

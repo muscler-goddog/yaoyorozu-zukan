@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ウラノスとガイアの子で、ティターン十二神の一柱です。名前は「雄羊」の意味で、春の星座おひつじ座と結びつけて考える説もあります。子のアストライオスは星と風の神々の父となりました。",
 "secs": [],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["ウラノス","父","ouranos"],["ガイア","母","gaia"],["ペルセス","子","perses"],["アストライオス","子","astraeus"]]]],
+"rel": [["ゆかりの存在",[["ウラノス","父","ouranos"],["ガイア","母","gaia"],["ペルセス","子","perses"],["アストライオス","子","astraeus"]]]],
 "src": "ヘシオドス『神統記』、アポロドーロス『ビブリオテーケー』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, a strong Titan god with curled ram horns standing under constellations, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵"],[]],

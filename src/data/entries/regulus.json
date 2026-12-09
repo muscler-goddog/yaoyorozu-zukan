@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "しし座の心臓の位置にある一等星で、名前はラテン語で「小さな王」を意味します。黄道（太陽の通り道）のすぐ近くにあるため、月や惑星がこの星のそばを通ったり、隠したりすることがよくあります。",
 "secs": [],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["獅子座","しし座","leo"]]]],
+"rel": [["ゆかりの存在",[["獅子座","しし座","leo"]]]],
 "src": "天文学の資料、各地の神話と伝承。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines, the blue-white star Regulus at the heart of a lion constellation, a small crown motif, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["おごり"]],

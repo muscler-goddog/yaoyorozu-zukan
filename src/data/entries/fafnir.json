@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "神々が賠償として払った呪われた黄金を独り占めするため、父フレイズマルを殺し、竜の姿になって宝を守りました。英雄シグルズは穴にひそんで下から剣グラムで心臓を突き、その血をなめると鳥の言葉がわかるようになったと語られます。ワーグナーの楽劇『ニーベルングの指環』の大蛇ファフナーのもとです。",
 "secs": [],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["ロキ","黄金をもたらした神","loki"],["ニーズヘッグ","北欧の竜","nidhogg"],["ドワーフ","もとの一族","dwarf"]]]],
+"rel": [["ゆかりの存在",[["ロキ","黄金をもたらした神","loki"],["ニーズヘッグ","北欧の竜","nidhogg"],["ドワーフ","もとの一族","dwarf"]]]],
 "src": "『ヴォルスンガ・サガ』、『詩のエッダ』「ファーヴニルの歌」、スノッリ『散文のエッダ』「詩語法」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Epic Nordic mythological scene, Fafnir, a great venomous dragon coiled on a hoard of cursed gold in a dark cave, Norse carving inspired, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["欲","執着"]],

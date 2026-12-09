@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "土星最大の衛星で、太陽系の衛星ではガニメデに次ぐ大きさです。衛星としてはめずらしく厚い大気をもち、地表には液体のメタンやエタンの湖や川があります。2005年には探査機ホイヘンスが着陸しました。名前は神々の前の世代の巨神族ティタンにちなみます。",
 "secs": [],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["土星","まわりを回る天体","saturn"],["クロノス","ティタン族","cronus"],["レア","ティタン族","rhea"],["土星","まわりを回る惑星","saturn"]]]],
+"rel": [["ゆかりの存在",[["土星","まわりを回る天体","saturn"],["クロノス","ティタン族","cronus"],["レア","ティタン族","rhea"],["土星","まわりを回る惑星","saturn"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the hazy orange moon Titan with methane lakes glimpsed through thick clouds, Saturn beyond, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": ["変化・再生","迷い"],

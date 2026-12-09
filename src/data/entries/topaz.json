@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "アルミニウムとフッ素などをふくむ鉱物で、黄金色やオレンジ、青など、さまざまな色があります。11月の誕生石で、名前は紅海の島の名前、あるいはサンスクリット語の「火」に由来するといわれます。",
 "secs": [["インペリアルトパーズ","赤みがかったオレンジ色のものは「インペリアル（皇帝の）トパーズ」と呼ばれ、とくに価値が高いとされます。"]],
-"rel": [["パワーストーン",{"$ref":"RST"}],["黄色い石",[["シトリン","11月の誕生石","citrine"]]]],
+"rel": [["黄色い石",[["シトリン","11月の誕生石","citrine"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, a glowing golden imperial topaz gem with warm amber light, soft studio light, dark velvet background, no text. --ar 3:4",
 "sym": "黄金色の結晶"

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "『日本書紀』によると、神武天皇が日向から東へ向かう途中、宇佐で宇佐津彦・宇佐津媛のもてなしを受けたとき、天皇の命によって宇佐津媛を妻とし、「中臣氏の遠い祖」と記されているのが天種子命です。中臣氏の系図では天児屋命の孫とされ、朝廷の祭祀を担った中臣氏、のちの藤原氏の祖先に位置づけられています。伝わる話はこのほかに多くありません。",
 "secs": [],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["天児屋命","祖父","amenokoyane"],["神武天皇","仕えた天皇","jimmu"]]]],
+"rel": [["ゆかりの存在",[["天児屋命","祖父","amenokoyane"],["神武天皇","仕えた天皇","jimmu"]]]],
 "src": "『日本書紀』神武天皇紀（720年）、中臣氏の系譜資料。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Ame-no-Taneko, an ancient Japanese ritualist in white priestly robes holding a sakaki branch, accompanying a procession on a misty coast of ancient Kyushu, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","愛・ご縁"],[]],

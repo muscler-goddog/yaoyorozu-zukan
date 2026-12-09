@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "朝鮮半島の伝承で、千年生きた狐が九本の尾をもち、美しい女に化けたものです。人間になるために人の肝を食べようとする恐ろしい存在として語られる一方、人間になりたいと願う切ない姿で描かれることもあり、今でもドラマなどの題材になっています。",
 "secs": [],
-"rel": [["世界の妖怪",{"$ref":"RSEKAI"}],["ゆかりの存在",[["九尾の狐","日本・中国の九尾の狐","kyubi"],["狐狸精","中国の狐の精","korisei"]]]],
+"rel": [["ゆかりの存在",[["九尾の狐","日本・中国の九尾の狐","kyubi"],["狐狸精","中国の狐の精","korisei"]]]],
 "src": "朝鮮半島の昔話・民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Gumiho, a beautiful woman in a pale hanbok with nine luminous fox tails behind her under a full moon in a Korean mountain forest, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生"],["欲","うそ"]],

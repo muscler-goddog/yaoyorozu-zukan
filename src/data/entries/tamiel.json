@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "『エノク書』で地上に降りた200人の見張りの天使のうち、10人ずつを率いた長の一人として名前があげられる天使です。写本や訳によって名前の書き方が異なり、名前のほかに伝わる話はほとんどありません。",
 "secs": [],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["グリゴリ","見張りの天使たち","grigori"],["シェムハザ","見張りの天使の長","shemhazai"]]]],
+"rel": [["ゆかりの存在",[["グリゴリ","見張りの天使たち","grigori"],["シェムハザ","見張りの天使の長","shemhazai"]]]],
 "src": "『エノク書（第一エノク書）』6章・69章。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Tamiel, a shadowy fallen angel among a group of ten descending angels, muted grey and violet, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵"],["迷い"]],

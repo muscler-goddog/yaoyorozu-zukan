@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "『山海経』西山経に登場する獣で、神々の山とされる崑崙の丘にすみます。羊のような姿で角が四本あり、人を食べると書かれています。",
 "secs": [],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["陸吾","崑崙山の神","rikugo"],["開明獣","崑崙山の番人","kaimeiju"]]]],
+"rel": [["ゆかりの存在",[["陸吾","崑崙山の神","rikugo"],["開明獣","崑崙山の番人","kaimeiju"]]]],
 "src": "『山海経』西山経。",
 "prompt": "traditional East Asian ink and mineral pigment painting style, a fierce four-horned ram-like beast on the rocky slopes of the sacred Kunlun mountain, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["恐れ"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "アステカで花や美しさ、愛をつかさどる女神で、名前は「花の羽」を意味します。若い女性や機織り、芸術の守り神ともされ、花とケツァール鳥のあざやかな羽で飾られた姿で描かれます。",
 "secs": [["花の祭り","アステカでは、花や美を祝う祭りでショチケツァルがたたえられました。"]],
-"rel": [["中南米・太平洋の神々",{"$ref":"RAME"}],["ゆかりの存在",[["トラロック","アステカの神","tlaloc"]]]],
+"rel": [["ゆかりの存在",[["トラロック","アステカの神","tlaloc"]]]],
 "src": "アステカの写本と伝承。",
 "prompt": "Mesoamerican codex-inspired illustration with bold colors, Xochiquetzal, a radiant Aztec goddess adorned with marigolds and shimmering green quetzal feathers, weaving among blooming flowers, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","遊び心"],[]],

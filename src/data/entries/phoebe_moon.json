@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "土星から遠くはなれて、逆向きに回る黒っぽい衛星です。写真乾板の観測で見つかった最初の衛星です。太陽系の外側から来て、土星にとらえられた天体と考えられています。名前はティタン族の女神ポイベにちなみます。",
 "secs": [],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["土星","まわりを回る天体","saturn"],["ポイベー","名前のもとの女神","phoebe"],["イアペトゥス","黒いちりを受ける衛星","iapetus_moon"]]]],
+"rel": [["ゆかりの存在",[["土星","まわりを回る天体","saturn"],["ポイベー","名前のもとの女神","phoebe"],["イアペトゥス","黒いちりを受ける衛星","iapetus_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the dark cratered moon Phoebe orbiting Saturn backwards far away, faint dusty ring, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": ["変化・再生","孤独"],

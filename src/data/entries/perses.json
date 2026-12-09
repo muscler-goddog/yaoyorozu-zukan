@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ティターン神族クレイオスの子で、「破壊者」を意味する名をもちます。知恵にすぐれた神とされ、アステリアとのあいだに魔術と夜の女神ヘカテをもうけました。",
 "secs": [],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["アステリア","妻","asteria"],["ヘカテ","子","hecate"],["クリオス","父","crius"]]]],
+"rel": [["ゆかりの存在",[["アステリア","妻","asteria"],["ヘカテ","子","hecate"],["クリオス","父","crius"]]]],
 "src": "ヘシオドス『神統記』、アポロドーロス『ビブリオテーケー』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, a wise stern Titan god with a dark mantle studded with stars, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵"],[]],

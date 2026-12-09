@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ペルーの海岸地方で、インカ帝国より前から信仰された創造の神です。リマ近くのパチャカマク神殿には神託を求めて多くの人々が巡礼し、怒ると地震を起こすと恐れられました。",
 "secs": [],
-"rel": [["中南米・太平洋の神々",{"$ref":"RAME"}],["ゆかりの存在",[["ヴィラコチャ","アンデスの創造神","viracocha"],["インティ","インカの太陽神","inti"]]]],
+"rel": [["ゆかりの存在",[["ヴィラコチャ","アンデスの創造神","viracocha"],["インティ","インカの太陽神","inti"]]]],
 "src": "スペイン人年代記（シエサ・デ・レオンほか）、パチャカマク遺跡。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Pachacamac, an Andean creator deity carved as a two-faced wooden idol at a sacred adobe temple by the Pacific, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","変化・再生"],["怒り"]],

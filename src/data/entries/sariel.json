@@ -17,7 +17,7 @@
 "gnote": "同じ名前でも、聖なる天使と堕天使の両方の伝承があり、混同されやすい天使です。",
 "lead": "名前は「神の命令」という意味です。エノク書20章では「サラカエル」として、人の魂を罪に誘う霊を見張る天使とされます。一方、エノク書の別の章には、人間に月の運行を教えた見張りの天使（堕天使）サリエルも登場します。",
 "secs": [["二人のサリエル？","エノク書には、神に仕える聖なる天使サラカエルと、地上に降りて人間に月の運行を教えた見張りの天使サリエルの両方が出てきます。同じ天使かどうかは、はっきりしていません。"],["七大天使",{"$ref":"SEVEN"}]],
-"rel": [["大天使",{"$ref":"RANG"}]],
+"rel": [],
 "src": "エノク書。",
 "prompt": "Renaissance oil painting with luminous light, Archangel Sariel standing watch under a crescent moon, deep violet robes, silver armor, holding a staff, wings dark violet with silver edges, solemn guarding expression, violet, silver and midnight blue palette, no text, no modern elements, no anime style. --ar 3:4",
 "sym": "月、書物"

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "名前は「海の怪物」を意味し、のちに大きな海の生き物を表す言葉になりました。夫ポルキュスとのあいだにグライアイやゴルゴン三姉妹をもうけ、ギリシャ神話の怪物の母の一人とされます。クジラなどを研究する鯨類学（cetology）の名前のもとにもなっています。",
 "secs": [],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["ポルキュス","夫","phorcys"],["ポントス","父","pontus"],["メドゥーサ","子","medusa"],["エキドナ","子とする説も","echidna"]]]],
+"rel": [["ゆかりの存在",[["ポルキュス","夫","phorcys"],["ポントス","父","pontus"],["メドゥーサ","子","medusa"],["エキドナ","子とする説も","echidna"]]]],
 "src": "ヘシオドス『神統記』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Keto, a majestic goddess of sea monsters rising from the deep ocean with whale-like forms swirling around her, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["恐れ"]],

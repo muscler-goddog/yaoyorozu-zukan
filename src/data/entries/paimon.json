@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "17世紀の魔術書『ゴエティア』に記されたソロモン72柱の悪魔の一つで、9番目に数えられる王です。ラッパやシンバルを鳴らす楽隊を引き連れ、ラクダに乗って現れるとされ、学問や芸術、世界の秘密について教えると書かれています。",
 "secs": [["西の王","伝承によっては、四方を治める悪魔の王の一人として、北西や西を支配するとされることもあります。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}]],
+"rel": [],
 "src": "17世紀の魔術書『ゴエティア（レメゲトン）』、ヨーハン・ヴァイヤー『悪魔の偽王国』（1577年）。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, a crowned figure with a feminine face riding a dromedary camel, preceded by a procession of musicians with trumpets and cymbals, mysterious desert night, mysterious rather than gory, no seals or sigils, no text. --ar 3:4",
 "energy": [["知恵"],["おごり"]],

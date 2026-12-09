@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "近江国の琵琶湖のあたりに伝わる怪火で、梅雨どきの雨の夜に、蓑を着て歩く人の体に、蛍のような小さな火がまとわりつくといわれます。あわてて払うと、かえってどんどん増えていき、静かに蓑を脱ぐと消えるといいます。",
 "secs": [["あわてない知恵","騒ぐほどひどくなるので落ち着いて対処する、という教えとしても読める話です。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["鬼火","夜の怪火","onibi"],["狐火","狐の怪火","kitsunebi"]]]],
+"rel": [["ゆかりの存在",[["鬼火","夜の怪火","onibi"],["狐火","狐の怪火","kitsunebi"]]]],
 "src": "鳥山石燕の妖怪画集、各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, small glowing firefly-like flames clinging to a straw raincoat of a traveler walking along Lake Biwa on a rainy night, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["安らぎ"],["迷い"]],

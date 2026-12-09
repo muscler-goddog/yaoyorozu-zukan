@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "出雲の国で、ヤマタノオロチに毎年娘を一人ずつ食べられていた老夫婦の、最後に残った娘です。スサノオはクシナダヒメを櫛に変えて自分の髪にさし、オロチを退治したあと、彼女を妻に迎えました。名前は「霊妙な稲田」を表すともいわれ、稲の豊かさを象徴する女神とも考えられています。",
 "secs": [["八雲立つ","スサノオがクシナダヒメと住む宮を建てたときによんだ歌は、日本で最初の和歌とされています。"],["鏡の池","島根の八重垣神社には、和紙に硬貨をのせて浮かべ、沈む早さで縁の時期を占う「鏡の池」があります。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["家族",[["須佐之男命","夫","susanoo"],["大国主命","子孫","okuninushi"]]]],
+"rel": [["家族",[["須佐之男命","夫","susanoo"],["大国主命","子孫","okuninushi"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Kushinada-hime, a graceful young maiden with a comb in her hair standing in golden rice fields, an eight-headed serpent's shadow far away in mist, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "櫛、稲田"

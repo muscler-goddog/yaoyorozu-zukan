@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "17世紀の魔術書『レメゲトン』の「ゴエティア」に記された72の悪魔の一人で、王の位をもつとされます。牛・人・羊の三つの頭と蛇の尾をもち、熊に乗って鷹を持つ姿で現れ、過去と未来を語り、人を見えなくし、機知を授けると書かれています。これらは魔術書の中の記述で、宗教の教えそのものではありません。",
 "secs": [["ゴエティア","ソロモン王が真鍮の器に72の悪魔を封じたという伝説をもとに、悪魔の名前・姿・能力をまとめた魔術書です。"]],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["バエル","第1位","bael"],["アスタロト","第29位","astaroth"],["ベリアル","第68位","belial"]]]],
+"rel": [["ゆかりの存在",[["バエル","第1位","bael"],["アスタロト","第29位","astaroth"],["ベリアル","第68位","belial"]]]],
 "src": "『レメゲトン』ゴエティア、ヴァイヤー『悪魔の偽王国』、聖書と外典、各地の伝承。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, バラム, a Goetic demon depicted as 牛・人・羊の三つの頭と蛇の尾をもち、熊に乗って鷹を持つ, eerie and enigmatic, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感","知恵"],["おごり"]],

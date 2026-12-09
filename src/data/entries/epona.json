@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ガリア（いまのフランス）で信仰された馬の女神で、馬に横向きに座った姿で表されます。ローマの騎兵たちにも信仰され、ローマ帝国じゅうの馬小屋にまつられたといわれます。豊かな実りの女神でもあります。",
 "secs": [["白い丘の馬","イギリスの丘に描かれた古代の巨大な地上絵「アフィントンの白馬」は、エポナと関係があるのではないかともいわれます。"],["ローマのお祭り","ケルトの神でありながら、ローマで公式のお祭りの日（12月18日）をもった、めずらしい女神です。"]],
-"rel": [["ケルト神話の神々",{"$ref":"RCELT"}],["馬のなかま",[["スレイプニル","北欧の神馬","sleipnir"],["ペガサス","翼の馬","pegasus"],["馬頭観音","馬の守り","batou"]]]],
+"rel": [["馬のなかま",[["スレイプニル","北欧の神馬","sleipnir"],["ペガサス","翼の馬","pegasus"],["馬頭観音","馬の守り","batou"]]]],
 "src": "アイルランドの『来寇の書』、ウェールズの『マビノギオン』、ローマ時代の碑文。",
 "prompt": "Celtic Revival painting with knotwork borders, Epona, a gentle goddess riding sidesaddle on a white mare with a basket of fruit among grazing horses, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

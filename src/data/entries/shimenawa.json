@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HGNOTE"},
 "lead": "注連縄は、神聖な場所と外の世界との境目を示し、けがれや災いが入らないようにするための縄です。神社の拝殿や鳥居、御神木、大きな岩などに張られ、白い紙を折った紙垂（しで）がさげられます。",
 "secs": [["天岩戸の神話","『古事記』では、天岩戸から出てきた天照大御神が再び隠れないよう、布刀玉命が岩戸の入口に「尻久米縄」を張ったと語られ、これが注連縄の始まりとされます。"],["大しめ縄","出雲大社の神楽殿には、長さ約13メートルの大しめ縄がかけられていることで知られます。"],["しめ飾り","正月に家の玄関に飾るしめ飾りも注連縄の一つで、年神さまを迎える清らかな場所であることを示します。"]],
-"rel": [["神具・法具",{"$ref":"RHOGU"}],["注連縄のつながり",[["布刀玉命","尻久米縄を張った神","futodama"],["天照大御神","天岩戸の女神","amaterasu"]]]],
+"rel": [["注連縄のつながり",[["布刀玉命","尻久米縄を張った神","futodama"],["天照大御神","天岩戸の女神","amaterasu"]]]],
 "src": "『古事記』、神社の資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, a massive twisted straw shimenawa rope with white zigzag shide paper streamers hanging across a shrine entrance, morning light filtering through cedar trees, gold leaf accents, soft light, transparent background, no text. --ar 3:4",
 "energy": [["守護","浄化"],[]],

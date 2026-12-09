@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "山道や峠で旅人に取りつき、急にひどい空腹と疲れで動けなくさせる霊です。行き倒れた人の霊とされ、取りつかれたときのために、弁当をひと口残しておくとよいといわれました。",
 "secs": [["伝承について","妖怪の話は、地域や時代によって内容が大きく異なります。"]],
-"rel": [["日本の妖怪",{"$ref":"RYO"}],["ゆかりの妖怪",[["送り狼","山道の妖怪","okuriookami"]]]],
+"rel": [["ゆかりの妖怪",[["送り狼","山道の妖怪","okuriookami"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, ヒダル神, a Japanese yokai, 残したひと口, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["欲"]],

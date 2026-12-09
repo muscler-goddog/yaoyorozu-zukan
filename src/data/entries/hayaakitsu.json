@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "6月と12月の「大祓」で唱えられる『大祓詞』に登場する、祓戸四神の一柱です。瀬織津姫が川の流れにのせて運んだ罪けがれを、たくさんの潮が渦を巻いて集まる海の底で、「かかのみてむ（がぶがぶと飲みこんでしまう）」と表現されています。古事記では、川が海にそそぐ河口（水戸）の女神として登場します。",
 "secs": [["大祓","大祓は、半年分の罪けがれをはらう神事で、6月の「夏越の祓」には茅の輪くぐり、12月の「年越の祓」には人形（ひとがた）に息を吹きかけて流す習わしがあります。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["祓戸四神",[["瀬織津姫","川の流れで海へ","seoritsu"],["速開都比売","海の底で飲みこむ","hayaakitsu"],["気吹戸主","息吹で根の国へ","ibukidonushi"],["速佐須良比売","さすらって消す","hayasasura"]]]],
+"rel": [["祓戸四神",[["瀬織津姫","川の流れで海へ","seoritsu"],["速開都比売","海の底で飲みこむ","hayaakitsu"],["気吹戸主","息吹で根の国へ","ibukidonushi"],["速佐須良比売","さすらって消す","hayasasura"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、『延喜式』、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Haya-akitsu-hime, a powerful sea goddess at a whirling river mouth where many tides meet, swallowing dark mist into deep blue water, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化"],[]],

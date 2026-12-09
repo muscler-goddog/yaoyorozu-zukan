@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "スコットランドやアイルランドの伝承に登場する老女神で、冬や嵐をもたらすとされます。エプロンからこぼれた石が山や島になったなど、大地の形をつくった話が各地に伝わります。",
 "secs": [["冬と春の交代","冬のあいだはカイレアッハが治め、春になるとブリギッドに役目をゆずるという伝承もあります。"]],
-"rel": [["ケルトの神々",{"$ref":"RCELT"}],["ゆかりの存在",[["ブリギッド","春の女神","brigid"]]]],
+"rel": [["ゆかりの存在",[["ブリギッド","春の女神","brigid"]]]],
 "src": "スコットランド・アイルランドの民間伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, the Cailleach, an ancient blue-faced winter hag with a staff striding over snowy Highland mountains, stones falling from her apron, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","変化・再生"],["試練"]],

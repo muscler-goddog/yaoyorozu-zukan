@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "海の巨人エーギルの妻で、大きな網を持ち、海でおぼれた人をその網で集めて、海の底の館へ連れていくといわれます。ロキは、ラーンから網を借りて、小人アンドヴァリを捕まえたことがあります。",
 "secs": [["金を持って","船乗りたちは、ラーンの館で歓迎されるよう、少しの金を身につけて航海に出たという言い伝えがあります。"],["こわさと敬い","海のこわさを表す女神として、船乗りたちにおそれられ、うやまわれました。"]],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["家族",[["エーギル","夫","aegir"]]],["ゆかりの存在",[["ロキ","網を借りた","loki"],["船幽霊","日本の海の怪","funayurei"]]]],
+"rel": [["家族",[["エーギル","夫","aegir"]]],["ゆかりの存在",[["ロキ","網を借りた","loki"],["船幽霊","日本の海の怪","funayurei"]]]],
 "src": "『詩のエッダ』、スノッリ『散文のエッダ』。",
 "prompt": "Epic Nordic illustration inspired by Viking-age carvings, Ran, a pale sea goddess casting a great net through dark green waves beneath a storm, eerie but not frightening, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

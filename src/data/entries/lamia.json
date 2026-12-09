@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "ゼウスに愛されたリビアの女王ラミアは、嫉妬したヘラに子どもたちを奪われ、悲しみのあまり他人の子をさらって食べる怪物になったと語られます。古代ギリシャでは子どもをしつける「こわい話」の主人公でした。のちには上半身が女性、下半身が蛇の姿で描かれ、キーツの詩『レイミア』などにも登場します。",
 "secs": [],
-"rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["ヘラ","子を奪った女神","hera"],["ゼウス","愛した神","zeus"],["リリス","子をさらう女の悪霊","lilith"]]]],
+"rel": [["ゆかりの存在",[["ヘラ","子を奪った女神","hera"],["ゼウス","愛した神","zeus"],["リリス","子をさらう女の悪霊","lilith"]]]],
 "src": "ディオドロス『歴史叢書』巻20、アリストパネス、ジョン・キーツ『レイミア』。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Lamia, a tragic half-woman half-serpent figure with a beautiful sorrowful face and dark scaled coils in moonlit ruins, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生"],["悲しみ","嫉妬"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "肥後（熊本）の豪族・菊池氏の当主で、1333年、後醍醐天皇の呼びかけに応えて博多の鎮西探題を攻めましたが、味方が集まらず討ち死にしました。この働きはのちに倒幕の先がけとたたえられ、子の武重・武光らも南朝方として九州で戦いました。明治時代に菊池神社が建てられ、武時・武重・武光がまつられています。",
 "secs": [],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["楠木正成","ともに倒幕に加わった","kusunoki"]]]],
+"rel": [["ゆかりの存在",[["楠木正成","ともに倒幕に加わった","kusunoki"]]]],
 "src": "『太平記』、菊池神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, portrait of the historical Japanese figure Kikuchi Taketoki, a fierce Kyushu samurai warrior charging forward with a spear, banners of the Kikuchi clan, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["試練"]],

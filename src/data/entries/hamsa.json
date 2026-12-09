@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ENGNOTE"},
 "lead": "ハムサは、中東や北アフリカで古くから使われてきた、手の形をしたお守りです。名前はアラビア語で「5」を意味し、5本の指を表しています。手のひらの中央に目が描かれることが多く、邪視や災いから持ち主を守るとされます。",
 "secs": [["宗教をこえたお守り","イスラム教徒のあいだでは、預言者ムハンマドの娘の名から「ファーティマの手」、ユダヤ教徒のあいだでは、モーセの姉の名から「ミリアムの手」とも呼ばれ、宗教をこえて親しまれています。"],["飾り方","アクセサリーとして身につけたり、家の入口や車の中に飾ったりします。"]],
-"rel": [["縁起物",{"$ref":"RENGI"}]],
+"rel": [],
 "src": "中東・北アフリカの民俗資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, an ornate silver and turquoise hamsa hand amulet with an eye in the palm, intricate filigree, hanging against a blue mosaic wall in warm light, gold leaf accents, soft light, transparent background, no text. --ar 3:4",
 "energy": [["守護","幸運"],["嫉妬"]],

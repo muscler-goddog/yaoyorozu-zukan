@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "インドで、思いがけない死をとげた人がなるとされる霊です。足が後ろ向きで、聖なる大地にふれないよう宙に浮いているなどと言われ、人にとりつくと恐れられました。いっぽう南インドのトゥル地方では、ブータは村や家を守る霊として、踊りと祈りの祭り「ブータ・コーラ」でまつられています。",
 "secs": [],
-"rel": [["世界の妖怪",{"$ref":"RSEKAI"}],["ゆかりの存在",[["ヴェーターラ","インドの霊","vetala"],["毘舎闍","インドの鬼","bishaja"]]]],
+"rel": [["ゆかりの存在",[["ヴェーターラ","インドの霊","vetala"],["毘舎闍","インドの鬼","bishaja"]]]],
 "src": "インドの民間伝承、南インド・トゥル地方の祭礼。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Bhuta, a hovering spirit with backward feet above a dusty Indian village path at night, and a vivid Bhuta Kola dancer with a golden halo headdress, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["恐れ"]],

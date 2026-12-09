@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "インドの神話に登場する水の聖獣で、ワニや魚の体に、象の鼻のような口をもつ姿などで表されます。聖なる川の女神ガンガーや、水の神ヴァルナの乗り物とされ、寺院の門や装飾に魔除けとして刻まれてきました。",
 "secs": [],
-"rel": [["神獣・霊獣",{"$ref":"RBEAST"}],["ゆかりの存在",[["ガンガー","マカラに乗る女神","ganga"],["ヴァルナ","水の神","varuna"]]]],
+"rel": [["ゆかりの存在",[["ガンガー","マカラに乗る女神","ganga"],["ヴァルナ","水の神","varuna"]]]],
 "src": "インドの神話、寺院の彫刻。",
 "prompt": "Medieval bestiary illumination style with gold leaf, Makara, an Indian mythical sea creature with crocodile body and elephant-like snout carrying the river goddess, temple carving style, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","豊かさ"],[]],

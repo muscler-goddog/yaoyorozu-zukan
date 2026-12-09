@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "『山海経』に登場する巨人で、太陽を追いかけて走り続けました。のどが渇いて黄河と渭水の水を飲み干してもまだ足りず、北の大きな沢へ向かう途中で渇きのために倒れてしまいます。そのとき投げ捨てた杖が、桃の林になったと語られます。",
 "secs": [["夸父追日","「夸父、日を追う」は、大きな志をもって挑むこと、また身のほどを知らない挑戦のたとえとして使われてきました。"]],
-"rel": [["中国の神々",{"$ref":"RCHN"}],["ゆかりの存在",[["精衛","あきらめない心の物語","seiei"]]]],
+"rel": [["ゆかりの存在",[["精衛","あきらめない心の物語","seiei"]]]],
 "src": "中国の古典（『山海経』『淮南子』『史記』など）、各地の廟の由緒。",
 "prompt": "Traditional Chinese gongbi painting style with fine lines and mineral colors, Kuafu, a giant running across vast plains toward a huge setting sun, a staff in hand that becomes a peach grove behind him, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","変化・再生"],["執着"]],

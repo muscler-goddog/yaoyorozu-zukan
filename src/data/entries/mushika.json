@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "インド神話で、象の頭をもつ神ガネーシャの乗り物（ヴァーハナ）とされるネズミです。ガネーシャ像の足もとには、供え物の菓子を前にしたネズミの姿がよく見られます。",
 "secs": [["小さなネズミの意味","すきまにも入りこむネズミは、障害を取りのぞくガネーシャの力を、また、それを乗りこなすことは、欲や落ち着かない心をおさめることを表すと説明されます。"],["伝説","プラーナ文献には、呪いでネズミにされた天の楽人がガネーシャに降参して乗り物になったという話などが伝わります。"]],
-"rel": [["インドの神々",{"$ref":"RHIN"}],["ゆかりの存在",[["ガネーシャ","乗せる神","ganesha"],["アイラーヴァタ","インドラの乗り物","airavata"]]]],
+"rel": [["ゆかりの存在",[["ガネーシャ","乗せる神","ganesha"],["アイラーヴァタ","インドラの乗り物","airavata"]]]],
 "src": "『ガネーシャ・プラーナ』『ムドガラ・プラーナ』ほか。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Mushika, a small cheerful mouse sitting at the feet of Ganesha beside a plate of sweet modaka, Indian miniature style, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["幸運","遊び心"],["欲"]],

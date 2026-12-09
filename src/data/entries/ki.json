@@ -17,7 +17,7 @@
 "gnote": {"$ref":"QNOTE"},
 "lead": "気（チー）は、古代中国の思想で、天地のすべてのものをつくり、動かしているとされるものです。人の体にも気がめぐっていて、その流れが滞ると病気になると考えられました。この考え方は東洋医学の土台となり、日本にも伝わりました。",
 "secs": [["体をめぐる気","東洋医学では、気は「経絡（けいらく）」という通り道を流れ、その上にあるツボを刺激すると流れが整うとされます。気功や太極拳は、呼吸と動きで気を整える健康法として広まりました。"],["ことばの中の気","日本語の「元気」「気持ち」「天気」「気配」など、気ということばは暮らしのあちこちに残っています。"],["この図鑑の立場","気は長い歴史をもつ思想・医学の考え方として紹介しています。気そのものは、科学的には確かめられていません。"]],
-"rel": [["気・オーラ",{"$ref":"RQI"}]],
+"rel": [],
 "src": "中国思想・東洋医学の概説書。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, flowing streams of luminous jade-green and gold energy swirling around a serene seated figure in meditation, subtle meridian lines of light, misty mountain backdrop, gold leaf accents, soft light, transparent background, no text. --ar 3:4",
 "energy": [["癒やし","安らぎ"],[]],

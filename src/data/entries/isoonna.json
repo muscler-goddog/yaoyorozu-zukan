@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "九州などの海辺に伝わる女の妖怪で、長い黒髪をもち、磯の岩場などに現れるといわれます。声をかけてきても近づくと、長い髪で人をからめとってしまうといわれ、漁師たちに恐れられました。",
 "secs": [["お盆と大晦日","お盆や大晦日の夜に現れやすいといわれ、その日は海に出ないようにする地方もありました。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["海の妖怪",[["船幽霊","海の幽霊","funayurei"],["人魚","海の妖怪","ningyo"]]]],
+"rel": [["海の妖怪",[["船幽霊","海の幽霊","funayurei"],["人魚","海の妖怪","ningyo"]]]],
 "src": "各地の民間伝承、妖怪画。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a mysterious woman with very long flowing black hair standing on wet seaside rocks under moonlight, mist over the waves, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
 "energy": [[],["孤独","恐れ"]]

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "川や沼のほとりで赤ん坊の泣き声が聞こえ、助けようと探すと、今度は別の場所から声がする。そうして人を水辺へ誘い、水に落とすといわれる妖怪です。鳥山石燕は、河童に近い水の妖怪として描いています。",
 "secs": [["水辺の戒め","水辺に近づきすぎないように、という戒めとして語られてきました。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["河童","水の妖怪","kappa"]]]],
+"rel": [["ゆかりの存在",[["河童","水の妖怪","kappa"]]]],
 "src": "鳥山石燕の妖怪画集、各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a small baby-like water yokai with green skin crying among reeds at the edge of a misty river at dusk, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["恐れ","迷い"]],

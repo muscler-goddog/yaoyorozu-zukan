@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ジェセル王に仕えた宰相・建築家で、サッカラに石造りの階段ピラミッドを設計しました。死後2,000年以上たってから知恵と医術の神としてあがめられ、病気の人々がその神殿にお参りしました。人が神になった、古代エジプトでも数少ない例です。",
 "secs": [],
-"rel": [["エジプト神話の神々",{"$ref":"REGY"}],["ゆかりの存在",[["プタハ","父とされた神","ptah"],["アスクレピオス","同一視されたギリシャの医神","asclepius"],["トート","知恵の神","thoth"]]]],
+"rel": [["ゆかりの存在",[["プタハ","父とされた神","ptah"],["アスクレピオス","同一視されたギリシャの医神","asclepius"],["トート","知恵の神","thoth"]]]],
 "src": "古代エジプトの神殿碑文・『死者の書』、大英博物館・メトロポリタン美術館の収蔵品解説。サッカラの階段ピラミッドの資料。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Egyptian art style painting with gold and lapis, Imhotep, a wise ancient Egyptian architect-priest with a shaved head holding an open papyrus scroll, step pyramid behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","癒やし"],[]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "越中の国司の子・佐伯有頼が、逃げた白い鷹を追って山に入り、矢を射た熊を追っていくと、熊は岩屋で阿弥陀如来の姿をあらわし、この山を開くように告げたと伝わります。立山には煙を上げる地獄谷と、なだらかな弥陀ヶ原があり、地獄と極楽浄土が一つの山にあると考えられました。江戸時代には、立山曼荼羅を使った絵解きによって信仰が全国に広まりました。",
 "secs": [],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["熊","開山を導いた熊","kuma_shinshi"],["阿弥陀如来","本地仏","amida"],["伊邪那岐命","雄山にまつられる神","izanagi"],["天手力男神","剱岳にまつられる神","tajikarao"],["不動明王","剱岳の本地仏","fudo"]]]],
+"rel": [["ゆかりの存在",[["熊","開山を導いた熊","kuma_shinshi"],["阿弥陀如来","本地仏","amida"],["伊邪那岐命","雄山にまつられる神","izanagi"],["天手力男神","剱岳にまつられる神","tajikarao"],["不動明王","剱岳の本地仏","fudo"]]]],
 "src": "雄山神社の由緒、『伊呂波字類抄』所収の立山縁起、立山曼荼羅。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Tateyama Gongen, deity of the Tateyama mountains, Amida Buddha appearing in a cave as a bear transforms, a white hawk in flight, volcanic hell valley steaming beside alpine meadows, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化","変化・再生"],["恐れ"]],

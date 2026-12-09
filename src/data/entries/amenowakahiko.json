@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "アメノホヒに続いて地上に送られた二番目の使者です。しかしオオクニヌシの娘・下照比売と結婚して、8年たっても帰りませんでした。ようすを見にきた雉の鳴女を弓で射ると、その矢は天まで届き、高御産巣日神が「心にやましいことがあれば当たれ」と投げ返した矢に当たって亡くなりました。",
 "secs": [["返し矢","この話から、射た矢が自分に返ってくることを「返し矢」と呼び、悪いことをすれば自分に返ってくるという戒めとして語られます。"],["喪屋","アメノワカヒコの葬儀の様子は、古代の葬送の習わしを伝える話としても知られています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["高御産巣日神","矢を返した","takamimusubi"],["天穂日命","最初の使者","amenohohi"],["大国主命","妻の父","okuninushi"],["鳴女","神の使いの鳥","nakime"]]]],
+"rel": [["ゆかりの神",[["高御産巣日神","矢を返した","takamimusubi"],["天穂日命","最初の使者","amenohohi"],["大国主命","妻の父","okuninushi"],["鳴女","神の使いの鳥","nakime"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Ame-no-Wakahiko, a handsome young archer god drawing a bow toward the sky, a pheasant flying above, tragic and beautiful, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "弓矢、雉"

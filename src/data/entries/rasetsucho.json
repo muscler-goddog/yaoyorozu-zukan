@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "清の文人・袁枚が集めた怪談集『子不語』に出てくる怪鳥です。墓場に積もった陰気から生まれた灰色の鶴のような大鳥で、人に化けることもでき、人の目玉を好んで食べるとされます。北京の婚礼で、花嫁の目がこの鳥に奪われたという話が書かれています。",
 "secs": [],
-"rel": [["中国妖怪",{"$ref":"RCYO"}],["ゆかりの存在",[["ラークシャサ","名前のもとの鬼","rakshasa"]]]],
+"rel": [["ゆかりの存在",[["ラークシャサ","名前のもとの鬼","rakshasa"]]]],
 "src": "袁枚『子不語』（18世紀）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Luocha bird, a large ash-grey crane-like bird perched on a gravestone in a misty Qing-era graveyard, uncanny glowing eyes, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["恐れ"]],

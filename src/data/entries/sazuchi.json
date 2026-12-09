@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "山の神・大山津見神と野の神・鹿屋野比売神のあいだに生まれた八柱の神のうち、最初の二柱です。天（あめ）と国（くに）の一対で、山と野の土、そして土地と土地の境目をつかさどるとされます。家を建てる前の地鎮祭など、土地にまつわる祈りとも深く結びついています。",
 "secs": [["八柱の兄弟","このとき生まれた八柱は、狭土（土）・狭霧（霧）・闇戸（谷）・大戸惑子（迷いやすい場所）の四組で、山野の地形そのものを表す神々です。"],["国狭槌尊","『日本書紀』で天地のはじめに現れる国狭槌尊は、名前が似ており、同じ土の神の流れとみる説もあります。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["大山津見神","父","oyamatsumi"],["鹿屋野比売神","母","kayanohime"],["天之狭霧神・国之狭霧神","兄弟","sagiri"]]]],
+"rel": [["ゆかりの神",[["大山津見神","父","oyamatsumi"],["鹿屋野比売神","母","kayanohime"],["天之狭霧神・国之狭霧神","兄弟","sagiri"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, twin earth deities rising from rich brown soil and mountain slopes, roots and stones around them, warm morning light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","豊かさ"],["迷い"]],

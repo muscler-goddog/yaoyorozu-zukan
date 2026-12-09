@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "中国の言い伝えで、毎年大みそかの夜に山や海から現れて、村の家畜や人をおそったという怪物です。ところが赤い色と大きな音と火がとても苦手だとわかり、人々は赤い紙をはり、爆竹を鳴らして年獣を追いはらうようになりました。これが中国の旧正月（春節）の風習のはじまりだといわれます。",
 "secs": [["赤い服","春節に赤い服を着たり、赤い飾りをつけたりするのも、年獣よけの意味があるといわれます。"],["過年","中国語で年を越すことを「過年（年を過ごす）」というのは、年獣をやり過ごすことに由来するという説もあります。"]],
-"rel": [["中国妖怪",{"$ref":"RCYO"}],["ゆかりの存在",[["大年神","日本のお正月の神","otoshi"],["鬼","節分の鬼","oni"]]]],
+"rel": [["ゆかりの存在",[["大年神","日本のお正月の神","otoshi"],["鬼","節分の鬼","oni"]]]],
 "src": "中国の志怪小説、民間伝承。",
 "prompt": "Traditional Chinese ink and gongbi painting, eerie but not gory, Nian, a horned lion-like beast retreating from red paper couplets, firecrackers and lanterns on a Chinese New Year night, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["恐れ"]],

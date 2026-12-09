@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "木星を逆向きに回る衛星の仲間（アナンケ群）の代表です。名前はギリシャ神話で、どうしても避けられない「必然」をあらわす女神アナンケにちなみ、運命の三女神モイライの母ともされます。",
 "secs": [],
-"rel": [["太陽系",{"$ref":"RPL"}],["ゆかりの存在",[["木星","まわりを回る天体","jupiter"],["モイライ（運命の三女神）","娘とされる女神たち","moirai"],["カルメ","逆行する衛星","carme_moon"]]]],
+"rel": [["ゆかりの存在",[["木星","まわりを回る天体","jupiter"],["モイライ（運命の三女神）","娘とされる女神たち","moirai"],["カルメ","逆行する衛星","carme_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, a small dark moon Ananke on a distant backward path, threads of fate faintly glowing, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": ["変化・再生","執着"],

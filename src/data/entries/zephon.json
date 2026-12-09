@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ANG"},
 "lead": "『失楽園』第4巻で、天使ガブリエルの命令を受け、イシュリエルとともにエデンの園を見回る天使です。眠るイヴの耳元でささやいていたサタンを見つけて捕らえ、その堕落した姿をとがめました。",
 "secs": [],
-"rel": [["天使",{"$ref":"RANG"}],["ゆかりの存在",[["ガブリエル","命令を下した天使","gabriel"],["ケルビム","属する階級","cherubim"],["サタン","見つけた相手","satan"]]]],
+"rel": [["ゆかりの存在",[["ガブリエル","命令を下した天使","gabriel"],["ケルビム","属する階級","cherubim"],["サタン","見つけた相手","satan"]]]],
 "src": "ジョン・ミルトン『失楽園』第4巻。",
 "prompt": "Renaissance oil painting with luminous light, reverent and serene, Zephon, a vigilant cherub with a spear patrolling the moonlit Garden of Eden, discovering a shadowy figure, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","直感"],[]],

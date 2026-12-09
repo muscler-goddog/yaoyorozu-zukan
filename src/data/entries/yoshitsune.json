@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "平家を壇ノ浦で滅ぼした武将で、幼いころは牛若丸と呼ばれ、鞍馬山で修行したと伝わります。のちに兄・頼朝と対立して奥州平泉で亡くなりました。藤沢の白旗神社などにまつられ、その悲劇的な生涯から「判官びいき」という言葉が生まれました。",
 "secs": [["鞍馬山の天狗","鞍馬山で天狗に兵法を学んだという伝説が語り継がれています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["天狗","修行の師とされる","tengu"],["護法魔王尊","鞍馬山の霊王","maouson"]]]],
+"rel": [["ゆかりの存在",[["天狗","修行の師とされる","tengu"],["護法魔王尊","鞍馬山の霊王","maouson"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Minamoto no Yoshitsune deified as a graceful young warrior with a sword leaping, tengu feathers and Kurama mountain, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["孤独","悲しみ"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ティタン神族の巨人で、ゼウスたちとの戦いに敗れたあと、世界の西の果てで天空を肩に背負い続ける罰を受けました。英雄ヘラクレスが一時的に天空をかわりに支えたという話もあります。",
 "secs": [["アトランティス","大西洋（アトランティック・オーシャン）は「アトラスの海」という意味で、伝説の島アトランティスもアトラスにちなむ名前です。"],["地図帳","地図帳を「アトラス」と呼ぶのは、16世紀の地図帳の表紙に天を支えるアトラスが描かれたことに由来するといわれます。"]],
-"rel": [["ギリシャ神話の神々",{"$ref":"RGREEK"}],["ゆかりの存在",[["ヘラクレス","かわりに支えた","heracles"],["プロメテウス","兄弟","prometheus"],["クリュメネ","親","clymene"]]]],
+"rel": [["ゆかりの存在",[["ヘラクレス","かわりに支えた","heracles"],["プロメテウス","兄弟","prometheus"],["クリュメネ","親","clymene"]]]],
 "src": "ヘシオドス『神統記』、ホメロス、ギリシャ神話の伝承。",
 "prompt": "Classical Greek red-figure and Neoclassical painting style, Atlas, a mighty titan kneeling at the edge of the world bearing the celestial sphere on his shoulders, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "天球"

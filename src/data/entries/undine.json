@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "パラケルススの四大精霊のうち、水の精霊です。泉や川にすむ美しい女性の姿で、人間と結婚すると魂を得られるといわれます。ドイツの作家フケーの小説『ウンディーネ』は、騎士と恋をした水の精の悲しい物語で、多くの作品に影響を与えました。",
 "secs": [["約束","ウンディーネの物語では、水辺で妻をののしってはいけないという約束がやぶられたことで、悲しい別れが訪れます。"],["人魚姫","アンデルセンの『人魚姫』も、ウンディーネの物語の影響を受けているといわれます。"]],
-"rel": [["精霊",{"$ref":"RSEIREI"}],["四大精霊",[["ノーム","地","gnome"],["サラマンダー","火","salamander"],["ウンディーネ","水","undine"],["シルフ","風","sylph"]]],["水のなかま",[["人魚","日本の人魚","ningyo"],["罔象女神","水の女神","mizuhanome"]]],["ゆかりの存在",[["ローレライ","精霊","lorelei"],["メリュジーヌ","精霊","melusine"],["ルサールカ","精霊","rusalka"]]]],
+"rel": [["四大精霊",[["ノーム","地","gnome"],["サラマンダー","火","salamander"],["ウンディーネ","水","undine"],["シルフ","風","sylph"]]],["水のなかま",[["人魚","日本の人魚","ningyo"],["罔象女神","水の女神","mizuhanome"]]],["ゆかりの存在",[["ローレライ","精霊","lorelei"],["メリュジーヌ","精霊","melusine"],["ルサールカ","精霊","rusalka"]]]],
 "src": "パラケルスス『妖精の書』（16世紀）、ギリシャ神話、ヨーロッパの民間伝承。",
 "prompt": "Victorian storybook illustration style, luminous, Undine, a graceful water spirit maiden rising from a forest spring, hair flowing like water, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化"],["悲しみ"]]

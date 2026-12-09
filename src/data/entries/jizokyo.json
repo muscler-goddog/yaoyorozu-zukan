@@ -17,7 +17,7 @@
 "gnote": "お経の意味や功徳は、宗派や解釈によってさまざまに説かれています。現代語訳は、わかりやすさを優先した意訳です。",
 "lead": "お釈迦さまが、天上で亡き母のために教えを説いたとき、地蔵菩薩の誓いの由来を語ったお経です。地蔵菩薩は、はるか昔、ある娘として生まれたとき、悪いことをして地獄に落ちた母を救うために供養をつくし、母を救い出しました。そして「地獄で苦しむ人々をすべて救い終わるまで、わたしは仏にならない」と誓ったといわれます。",
 "secs": [["地獄未空 誓不成仏","「地獄いまだ空ならざれば、誓って成仏せず」。地蔵菩薩の誓いを表す言葉として有名です。"],["お地蔵さまと子ども","日本では、地蔵菩薩は亡くなった子どもたちを守る仏として、道ばたや賽の河原の伝説とともに広く親しまれています。"]],
-"rel": [["お経",{"$ref":"RKYO"}],["関係するほとけ",[["地蔵菩薩","主役","jizo"],["閻魔大王","地獄の王","enma"],["釈迦如来","説き手","shaka"]]]],
+"rel": [["関係するほとけ",[["地蔵菩薩","主役","jizo"],["閻魔大王","地獄の王","enma"],["釈迦如来","説き手","shaka"]]]],
 "src": "漢訳仏典（大正新脩大蔵経など）。現代語訳は本図鑑による意訳。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Jizo bodhisattva with a ringed staff descending into dark underworld flames to rescue suffering beings, a young daughter praying for her mother, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "錫杖、地獄の救い"

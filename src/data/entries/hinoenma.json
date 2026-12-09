@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "『絵本百物語』に描かれた妖怪で、美しい女の姿で男の前に現れ、心を惑わせて財産も体もほろぼしてしまうといわれます。仏教の教えで、色欲におぼれることを戒めるたとえとして語られました。",
 "secs": [["迷信に注意","この妖怪は、ある年に生まれた女性を不吉とする古い迷信と結びつけられたこともありますが、根拠のない迷信です。"]],
-"rel": [["妖怪",{"$ref":"RYO"}]],
+"rel": [],
 "src": "竹原春泉『絵本百物語』、各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a beautiful mysterious woman in a red kimono standing in pale moonlight, a faint demonic shadow behind her, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["欲","執着"]],

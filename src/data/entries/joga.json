@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "弓の名人・后羿の妻でした。后羿が西王母からもらった不老不死の薬を、嫦娥が飲んでしまったため、体がふわりと浮き上がり、月の宮殿に昇ってそこで暮らすことになったといわれます。中秋節（十五夜）に月を眺める習わしとも結びついています。",
 "secs": [["月のうさぎ","月の宮殿には、不老不死の薬をつく白いうさぎ「玉兎」がいるとされます。日本の「月でうさぎがもちをつく」という話のもとになったともいわれます。"]],
-"rel": [["中国の神々",{"$ref":"RCHN"}],["月のつながり",[["月","月の天体","moon"],["ツクヨミ","日本の月の神","tsukuyomi"],["アルテミス","ギリシャの月の女神","artemis"]]]],
+"rel": [["月のつながり",[["月","月の天体","moon"],["ツクヨミ","日本の月の神","tsukuyomi"],["アルテミス","ギリシャの月の女神","artemis"]]]],
 "src": "中国の古典（『山海経』『淮南子』『三国志演義』『西遊記』など）、各地の廟の由緒。",
 "prompt": "Traditional Chinese gongbi painting style with fine lines and mineral colors, Chang'e, a graceful moon goddess in flowing pale robes ascending toward a giant full moon palace, a white jade rabbit with a mortar beside her, original design not based on any manga, anime or game, no text. --ar 3:4",
 "sym": "月、うさぎ、不老の薬"

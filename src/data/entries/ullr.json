@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "トールの妻シフの息子で、弓とスキーの名手として知られる神です。冬の狩りをつかさどり、戦いの前に祈るとよいとされました。神話の中で語られることは少ないものの、北欧には「ウル」の名がつく地名が多く残っていて、古い時代には広く信仰された神だと考えられています。",
 "secs": [["スキーの守り神","ウルは今もスキーヤーの守り神として親しまれ、ドイツなどではウルのメダルをつけて滑る人もいるといわれます。"],["盾の船","ウルの盾は船にもなる、という言い回しが古い詩に残っています。"]],
-"rel": [["北欧神話の神々",{"$ref":"RNORSE"}],["家族",[["シフ","母","sif"],["トール","継父","thor"]]],["冬のなかま",[["スカジ","スキーの女神","skadi"]]]],
+"rel": [["家族",[["シフ","母","sif"],["トール","継父","thor"]]],["冬のなかま",[["スカジ","スキーの女神","skadi"]]]],
 "src": "『詩のエッダ』、スノッリ『散文のエッダ』。",
 "prompt": "Epic Nordic illustration inspired by Viking-age carvings, Ullr, a skilled young hunter god on skis drawing a yew bow in a snowy northern forest under winter stars, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "弓、スキー"

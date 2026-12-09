@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "出羽の霊峰・鳥海山そのものを神とする山の神です。平安時代の歴史書には、鳥海山が噴火するたびに、神の怒りをしずめるため朝廷が神に位を授け、祈りをささげたことが記されています。名前の「物忌」は、けがれを避けて身をつつしむことを意味し、恐れつつしむべき強い力をもつ神と考えられました。正体については、穀物の神・宇迦之御魂神（倉稲魂命）と同じとする説などがあります。",
 "secs": [],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["宇迦之御魂神","同じ神とする説がある","ukanomitama"]]]],
+"rel": [["ゆかりの存在",[["宇迦之御魂神","同じ神とする説がある","ukanomitama"]]]],
 "src": "鳥海山大物忌神社の由緒、『日本三代実録』、『延喜式』神名帳。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, the sacred volcano Mount Chokai rising from the sea with smoke, a stern mountain deity in the clouds, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","浄化"],["恐れ"]],

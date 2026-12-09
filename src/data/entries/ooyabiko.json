@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "家宅六神の一柱で、大きな家屋をつかさどる神とされます。古事記では、兄の八十神たちに命をねらわれた大穴牟遅神（のちの大国主命）が木の国の大屋毘古神のもとへ逃げこみ、この神が木の股をくぐらせて須佐之男命のいる根の国へ送り出したと語られます。",
 "secs": [["木の国","木の国（紀伊国・和歌山）の伊太祁曽神社では、大屋毘古神を、木の神・五十猛命と同じ神とする説が伝わります。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["大国主命","助けた","okuninushi"],["須佐之男命","根の国の主","susanoo"],["天之吹男神","家宅の神","amenofukio"]]]],
+"rel": [["ゆかりの神",[["大国主命","助けた","okuninushi"],["須佐之男命","根の国の主","susanoo"],["天之吹男神","家宅の神","amenofukio"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, a kind forest god guiding a young fleeing prince through the fork of a great tree toward a hidden land, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","愛・ご縁"],["恐れ","孤独"]],
