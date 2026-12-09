@@ -1435,8 +1435,8 @@ nav .navr{display:flex;align-items:center;gap:14px}
  .side button small{color:var(--mut);font-size:11px;font-variant-numeric:tabular-nums}
  .side .sg{padding:8px 10px;font-size:14.5px;font-weight:600;letter-spacing:.06em}
  .side .sg i{flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;font:600 12px "Shippori Mincho B1",serif;font-style:normal;color:var(--gold2);box-shadow:inset 0 0 0 1px var(--c)}
- .side .sc{padding:6px 10px 6px 44px;font-size:13.5px;color:#cfc4b0;position:relative}
- .side .sc::before{content:"";position:absolute;left:31px;top:50%;width:6px;height:6px;margin-top:-3px;border-radius:50%;background:var(--c);opacity:.7}
+ .side .sc{padding:6px 10px 6px 26px;font-size:13.5px;color:#cfc4b0;position:relative}
+ .side .sc::before{content:"";position:absolute;left:12px;top:50%;width:6px;height:6px;margin-top:-3px;border-radius:50%;background:var(--c);opacity:.7}
  .side .sgp{margin-top:4px;padding-top:4px;border-top:1px solid rgba(201,162,74,.12)}
  .side button:hover{background:rgba(201,162,74,.08)}
  .side button[aria-current=true]{background:linear-gradient(90deg,rgba(201,162,74,.22),rgba(201,162,74,.04));color:var(--gold2)}
@@ -1602,3 +1602,25 @@ nav .navr{display:flex;align-items:center;gap:14px}
 /* ===== 2026-12-09 詳細検索のテーマを線画シンボルに ===== */
 .st i.tsv svg{width:56%;height:56%}
 @media(min-width:768px){.st i.tsv svg{width:84%;height:84%}}
+
+/* ===== 2026-12-09 PC：サイドバーを 大分類›中分類›小分類 の開閉ツリーに ===== */
+@media(min-width:768px){
+ .side .srw{display:flex;align-items:center;gap:2px;position:relative}
+ .side .srw>button:not(.stg){flex:1;min-width:0;position:relative}
+ .side .stg,.side .stg-sp{flex:none;width:22px;height:30px}
+ .side button.stg{display:grid;place-items:center;width:22px;padding:0;border-radius:4px;color:var(--mut)}
+ .side .stg svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
+ .side .stg[aria-expanded=true] svg{transform:rotate(90deg)}
+ .side button.stg:hover{color:var(--gold2);background:rgba(201,162,74,.08)}
+ .side .sgp:not(.open)>.scs,.side .scp:not(.open)>.sss{display:none}
+ .side .scs{margin-left:14px;padding-bottom:2px}
+ .side .scp .srw .stg,.side .scp .srw .stg-sp{width:18px}
+ .side .sss{margin:0 0 4px 30px;padding-left:8px;border-left:1px solid rgba(201,162,74,.18)}
+ .side .ss{padding:5px 10px;font-size:12.5px;color:#b9ad98;position:relative}
+ .side .ss[aria-current=true]{color:var(--gold2)}
+ .side .scp.open>.srw .sc:not([aria-current=true]){color:var(--ink)}
+ #subtabs .srow{display:none}
+ [data-theme="light"] .side .sc{color:#4a4034}
+ [data-theme="light"] .side .ss{color:#6b6052}
+ [data-theme="light"] .side .scp.open>.srw .sc:not([aria-current=true]){color:#2a2219}
+}
