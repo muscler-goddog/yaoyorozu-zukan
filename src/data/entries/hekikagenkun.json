@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "中国の聖なる山・泰山の女神で、泰山娘娘（たいざんにゃんにゃん）とも呼ばれます。子どもを授け、安産を守る女神として、特に女性たちからあつく信仰されてきました。",
 "secs": [["道教と民間信仰","中国の神々は、道教や民間信仰の中でまつられ、地域や時代によって位置づけが異なります。"]],
-"rel": [["ゆかりの存在",[["媽祖","中国の女神","maso"],["西王母","中国の女神","seioubo"]]]],
+"rel": [["ゆかりの存在",[["媽祖","中国の女神","maso"],["西王母","中国の女神","seioubo"],["泰山府君","天部","taizanfukun"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, 碧霞元君, Chinese Taoist deity in gongbi painting, 泰山, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","癒やし"],[]],

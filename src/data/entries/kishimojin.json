@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "もとは500人（または1000人）の子をもちながら、人の子をさらって食べていた鬼女でした。お釈迦さまがその末っ子を隠すと、鬼女は泣き叫んで探しまわりました。お釈迦さまに「一人を失ってもそれほど悲しいのに、子を食べられた親の悲しみはどれほどか」とさとされ、心を入れかえて子どもを守る神になったといわれます。",
 "secs": [["ざくろ","お釈迦さまは、人の子の代わりにざくろを食べるように教えたといわれ、鬼子母神はざくろを手にした姿で表されます。"],["角のない「鬼」","東京・雑司ヶ谷の鬼子母神堂では、改心して角がとれたことから、「鬼」の字の一画目（角）を書かない字を使っています。"]],
-"rel": [["ゆかりの存在",[["吉祥天","娘とされる","kichijoten"],["釈迦如来","改心させた","shaka"]]],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["関係するお経",[["法華経","「だれもが仏になれる」と説く","hokekyo"]]]],
+"rel": [["ゆかりの存在",[["吉祥天","娘とされる","kichijoten"],["釈迦如来","改心させた","shaka"],["日蓮","祖師・高僧","nichiren"],["氷掲羅天","子","hyogaraten"]]],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["関係するお経",[["法華経","「だれもが仏になれる」と説く","hokekyo"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting, gold leaf and mineral pigments, Kishimojin, a gentle motherly goddess in elegant Heian-period robes holding a baby and a pomegranate, children around her, soft warm light, solemn and respectful, no text, no anime style. --ar 3:4",
 "energy": [["守護"],["執着","悲しみ"]]

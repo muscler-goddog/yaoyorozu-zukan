@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "日本書紀の一書にだけ登場する女神で、黄泉の国から逃げてきたイザナギと、追ってきたイザナミの前に現れ、何かを申し上げたところ、イザナギがほめたと書かれています。何を言ったのかは記されておらず、なぞの多い神さまです。",
 "secs": [["名前の意味","「くくり」は糸をくくる、物事をまとめるという意味だといわれ、縁結びや和合の神として信仰されています。"],["白山信仰","石川・岐阜・福井にまたがる霊峰・白山の神として、全国約3000の白山神社にまつられています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["イザナギ","仲をとりもった","izanagi"],["イザナミ","仲をとりもった","izanami"]]]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["イザナギ","仲をとりもった","izanagi"],["イザナミ","仲をとりもった","izanami"],["白山権現","神仏習合の神","hakusan"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Kukuri-hime, a gentle goddess in white robes standing between two ancient deities on a misty slope, holding glowing red threads that tie them together, snowy sacred mountain behind, sacred and dignified, no text, no anime style. --ar 3:4",
 "sym": "白山、くくり（結び）"

@@ -17,7 +17,7 @@
 "gnote": "神使は、神さまの使いとして大切にされてきた動物です。どの動物がどの神の使いかは、神社ごとの由緒や言い伝えによります。",
 "lead": "比叡山のふもとの日吉大社や、東京の日枝神社では、猿が神の使いとされ「神猿（まさる）」と呼ばれます。「魔が去る」「何よりも勝る」に通じる縁起のよい動物として、魔よけや厄除けのお守りにもなっています。",
 "secs": [["庚申さん","猿は青面金剛をまつる庚申信仰とも結びつき、「見ざる・言わざる・聞かざる」の三猿としても知られます。"]],
-"rel": [["ゆかりの存在",[["猿田毘古神","猿の名をもつ神","sarutahiko"],["青面金剛","庚申信仰","shomenkongo"]]]],
+"rel": [["ゆかりの存在",[["猿田毘古神","猿の名をもつ神","sarutahiko"],["青面金剛","庚申信仰","shomenkongo"],["山王権現","神仏習合の神","sanno"]]]],
 "src": "各神社の由緒、民間の言い伝え。",
 "prompt": "sacred messenger animal of a Japanese shrine, gold leaf nihonga painting, dignified, 猿, 神猿, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","勇気"],[]],

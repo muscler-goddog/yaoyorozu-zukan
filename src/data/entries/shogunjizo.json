@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "やさしいお地蔵さまの姿とは違い、よろいかぶとを身につけ、馬に乗った勇ましい姿の地蔵菩薩です。これを信仰すると戦いに勝つといわれ、中世から戦国時代にかけて武士たちにあつく信仰されました。京都の愛宕山にまつられた愛宕権現の本地仏とされ、火事除けの神としての愛宕信仰とともに広まりました。",
 "secs": [["愛宕信仰","「火迺要慎（ひのようじん）」と書かれた愛宕神社のお札は、京都の家々の台所に貼られる火事除けのお守りです。"]],
-"rel": [["ゆかりの仏",[["地蔵菩薩","もとの菩薩","jizo"],["六地蔵","地蔵の姿","rokujizo"]]]],
+"rel": [["ゆかりの仏",[["地蔵菩薩","もとの菩薩","jizo"],["六地蔵","地蔵の姿","rokujizo"],["愛宕権現","本地仏とされる王","atago"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Shogun Jizo, a monk-faced bodhisattva in samurai armor and helmet riding a horse holding a staff and jewel, mountain shrine and flames, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

@@ -17,7 +17,7 @@
 "gnote": "神使は、神さまの使いとして大切にされてきた動物です。どの動物がどの神の使いかは、神社ごとの由緒や言い伝えによります。",
 "lead": "奈良の春日大社の神・武甕槌命は、鹿島から白い鹿に乗ってやってきたと伝わり、奈良公園の鹿は神の使い「神鹿」として大切に守られています。鹿島神宮でも鹿が神の使いとされ、境内で鹿が飼われています。",
 "secs": [["鹿せんべい","奈良の鹿は国の天然記念物に指定されています。"]],
-"rel": [["ゆかりの存在",[["建御雷神","仕える神","takemikazuchi"]]]],
+"rel": [["ゆかりの存在",[["建御雷神","仕える神","takemikazuchi"],["春日権現","神仏習合の神","kasuga"]]]],
 "src": "各神社の由緒、民間の言い伝え。",
 "prompt": "sacred messenger animal of a Japanese shrine, gold leaf nihonga painting, dignified, 鹿, 白い神鹿, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","安らぎ"],[]],

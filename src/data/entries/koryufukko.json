@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "中国では、十六羅漢に二人を加えた十八羅漢が広く親しまれ、その二人の代表が降龍羅漢と伏虎羅漢です。降龍羅漢は、海の龍王に奪われた経典を取り戻すため、龍をしずめて従えたといわれます。伏虎羅漢は、山から下りてきて人々を苦しめる虎を、えさを与えて手なずけたと伝えられます。",
 "secs": [["心の龍と虎","龍と虎は、人の心の荒々しい部分のたとえでもあり、それを力ではなく心でしずめることを表しているともいわれます。"],["龍虎図","龍と虎を向かい合わせて描く「龍虎図」は、禅寺のふすま絵などでよく見られます。"]],
-"rel": [["羅漢のなかま",[["十六羅漢","もとの十六人","juroku_rakan"],["羅漢とは","羅漢","rakan"]]],["ゆかりの存在",[["龍","龍","ryu"],["白虎","虎の霊獣","byakko"]]]],
+"rel": [["羅漢のなかま",[["十六羅漢","もとの十六人","juroku_rakan"],["羅漢（阿羅漢）","羅漢","rakan"]]],["ゆかりの存在",[["龍","龍","ryu"],["白虎","虎の霊獣","byakko"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, two arhat monks, one calmly subduing a coiling dragon in clouds and the other resting beside a tamed tiger, ink painting, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "龍と虎"

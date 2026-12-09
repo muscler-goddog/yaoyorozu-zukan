@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "太陽・月・火星・水星・木星・金星・土星の七つの天体に、日食や月食を起こすと考えられた「羅睺」「計都」という見えない星を加えた、九つの星の神々です。インドの占星術から密教に取り入れられ、胎蔵界曼荼羅の外金剛部院にも描かれています。人の運命は生まれた年の星に左右されると考えられ、その星をまつって災いをよける星供が行われました。",
 "secs": [["九曜紋","中央の大きな円を八つの円が囲む「九曜紋」は九曜を表した家紋で、細川家や伊達家などが用いました。"],["曜日","日曜から土曜までの七曜は、この星々に由来しています。"]],
-"rel": [["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["七曜の星",[["太陽","日曜","sun"],["月","月曜","moon"],["火星","火曜","mars"],["水星","水曜","mercury"],["木星","木曜","jupiter"],["金星","金曜","venus"],["土星","土曜","saturn"]]],["星のなかま",[["二十八宿","月の宿","nijuhasshuku"],["9","九","n9"],["ラーフ","神","rahu"],["ケートゥ","神","ketu"],["シャニ","神","shani"],["ブリハスパティ","神","brihaspati"],["シュクラ","神","shukra"],["ブダ","神","budha"],["マンガラ","神","mangala"],["彗星天","仏","suiseiten"],["熒惑天","仏","keikokuten"]]]],
+"rel": [["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["七曜の星",[["太陽","日曜","sun"],["月","月曜","moon"],["火星","火曜","mars"],["水星","水曜","mercury"],["木星","木曜","jupiter"],["金星","金曜","venus"],["土星","土曜","saturn"]]],["星のなかま",[["二十八宿","月の宿","nijuhasshuku"],["9","九","n9"],["ラーフ","神","rahu"],["ケートゥ","神","ketu"],["シャニ","神","shani"],["ブリハスパティ","神","brihaspati"],["シュクラ","神","shukra"],["ブダ","神","budha"],["マンガラ","神","mangala"],["彗星天","仏","suiseiten"],["熒惑天","仏","keikokuten"]]],["ゆかりの存在",[["星曼荼羅","曼荼羅","hoshimandara"]]]],
 "src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, nine celestial deities of the Sun, Moon, five planets and two shadow planets arranged in a circle like a crest of nine discs, star mandala, gold on deep blue, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "九つの円（九曜紋）"

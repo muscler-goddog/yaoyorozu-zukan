@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "平安時代に天文や占い、まじないを担当した陰陽師で、朝廷や貴族に重く用いられました。亡くなったあと、一条天皇の命で屋敷跡に晴明神社が建てられたと伝わります。式神を使った、母は狐だったなど、多くの伝説に彩られています。",
 "secs": [["五芒星","晴明神社の神紋は五芒星（晴明桔梗）で、魔よけのしるしとされています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["九尾の狐","退治の伝説","kyubi"]]]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["九尾の狐","退治の伝説","kyubi"],["泰山府君","天部","taizanfukun"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Abe no Seimei, an elegant Heian onmyoji in white court robes holding a fan, five-pointed star and stars behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感","守護"],["恐れ"]],

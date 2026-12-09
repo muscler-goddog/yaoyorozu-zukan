@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "月は約27〜28日で星空をひとめぐりします。その通り道を28の区画に分け、月が一晩ずつ泊まる「宿」と考えたのが二十八宿です。東西南北それぞれに七つずつ割り当てられ、四神（青龍・朱雀・白虎・玄武）と結びつけられました。密教では星の神として胎蔵界曼荼羅の外金剛部院に描かれ、空海が伝えた『宿曜経』による占い（宿曜道）にも使われました。",
 "secs": [["二十七宿","日本の宿曜占いでは、牛宿を除いた二十七宿を使うことが多いです。"],["キトラ古墳","奈良のキトラ古墳の天井には、二十八宿をふくむ本格的な天文図が描かれています。"]],
-"rel": [["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["四神",[["青龍","東の七宿","seiryu"],["朱雀","南の七宿","suzaku"],["白虎","西の七宿","byakko"],["玄武","北の七宿","genbu"]]],["星のなかま",[["九曜","九つの星","kuyo"],["月","月","moon"]]]],
+"rel": [["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["四神",[["青龍","東の七宿","seiryu"],["朱雀","南の七宿","suzaku"],["白虎","西の七宿","byakko"],["玄武","北の七宿","genbu"]]],["星のなかま",[["九曜","九つの星","kuyo"],["月","月","moon"]]],["ゆかりの存在",[["星曼荼羅","曼荼羅","hoshimandara"]]]],
 "src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, a circular star map of twenty-eight lunar mansions with the four guardian beasts at the cardinal points and the moon passing through, gold on indigo, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "月の宿、四神"

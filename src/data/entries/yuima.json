@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "古代インドの町ヴァイシャーリーの大富豪で、家族とともに暮らしながら深い悟りを得ていた在家の仏教者です。病気になったとき、見舞いに行く役を釈迦の弟子たちはみな遠慮し、智慧の菩薩・文殊菩薩が訪ねて問答をしました。「対立を超えた真理（不二の法門）とは何か」と問われ、維摩は黙ったまま答えなかったといい、これは「維摩の一黙、雷のごとし」とたたえられます。",
 "secs": [["日本との縁","聖徳太子が注釈を書いたとされる「三経義疏」の一つに『維摩経義疏』があり、奈良・法隆寺五重塔の塑像には文殊と問答する維摩の姿が表されています。"]],
-"rel": [["ゆかりの存在",[["維摩経","主人公のお経","yuimakyo"],["文殊菩薩","問答した菩薩","monju"],["舎利弗","見舞いを遠慮した弟子","sharihotsu"],["聖徳太子","維摩経義疏","shotoku"]]]],
+"rel": [["ゆかりの存在",[["維摩経","主人公のお経","yuimakyo"],["文殊菩薩","問答した菩薩","monju"],["舎利弗","見舞いを遠慮した弟子","sharihotsu"],["聖徳太子","維摩経義疏","shotoku"],["香積如来","如来","koshakunyorai"]]]],
 "src": "『維摩経』（鳩摩羅什訳『維摩詰所説経』）、法隆寺の資料。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Vimalakirti, a wise elderly Indian lay Buddhist with a long beard reclining on a couch, holding a fan, calm knowing silence, wearing fine layman robes, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","安らぎ"],[]],

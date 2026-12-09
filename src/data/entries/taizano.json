@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "四十九日に、生まれ変わる先を決めるとされる王。中国の泰山の神に由来する。本地仏は薬師如来とされ、七七日（49日目）の追善供養ではこの仏をまつります。",
 "secs": [],
-"rel": [["ゆかりの存在",[["十王","十人の王","juo"],["薬師如来","本地仏","yakushi"],["閻魔大王","十王の一人","enma"]]]],
+"rel": [["ゆかりの存在",[["十王","十人の王","juo"],["薬師如来","本地仏","yakushi"],["閻魔大王","十王の一人","enma"],["泰山府君","天部","taizanfukun"]]]],
 "src": "『地蔵菩薩発心因縁十王経』、十三仏信仰の資料、各寺院の十王図。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, 泰山王, one of the Ten Kings of the underworld, a stern dignified judge in Chinese official robes holding a tablet, ink painting colors, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","浄化"],["恐れ"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "出雲の国で毎年娘を食べていた、八つの頭と八つの尾をもつ巨大な蛇です。須佐之男命が強い酒を八つの樽に用意して酔わせ、眠ったところを斬って退治しました。尾の中から出てきた剣が、三種の神器の一つ・草薙剣です。",
 "secs": [["伝承について","妖怪の話は、地域や時代によって内容が大きく異なります。鳥山石燕の妖怪画には、石燕の創作とされるものも含まれます。"]],
-"rel": [["日本の妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["須佐之男命","退治した神","susanoo"],["櫛名田比売","救われた娘","kushinada"],["九頭龍大神","多頭の龍","kuzuryu"]]]],
+"rel": [["日本の妖怪",{"$ref":"RYO"}],["ゆかりの存在",[["須佐之男命","退治した神","susanoo"],["櫛名田比売","救われた娘","kushinada"],["九頭龍大神","多頭の龍","kuzuryu"],["伊吹大明神","日本の神","ibuki"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, 八岐大蛇, Japanese yokai, eerie but not gory, 八つの頭, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","変化・再生"],["恐れ","欲"]],
