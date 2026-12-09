@@ -1590,3 +1590,11 @@ nav .navr{display:flex;align-items:center;gap:14px}
  .card.vc .esym.seal{top:4px;right:4px;width:50px;height:50px}
  [data-theme="light"] .card.vc .esym{color:color-mix(in srgb,var(--ec) 85%,#000)}
 }
+
+/* ===== 2026-12-09 PC：シンボルを上の中央、名前をその下の中央に ===== */
+@media(min-width:768px){
+ .card.vc.em{height:112px;padding:12px 8px 12px;justify-content:flex-end;align-items:center}
+ .card.vc .esym{top:14px;left:50%;right:auto;translate:-50% 0;width:42px;height:42px}
+ .card.vc .esym.seal{top:10px;right:auto;width:50px;height:50px}
+ .card.vc.em b,.card.vc.em .fit{text-align:center}
+}
