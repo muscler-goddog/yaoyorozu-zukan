@@ -1514,3 +1514,10 @@ nav .navr{display:flex;align-items:center;gap:14px}
  .card.vc.em{justify-content:flex-start;padding:14px 8px 12px}
  .card.vc.em .thumb{margin:0 0 0}
 }
+
+/* ===== 2026-12-09 PC：カードをさらに小さく、ふりがなは一旦非表示 ===== */
+@media(min-width:768px){
+ .cards{grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:6px}
+ .card.vc.em{height:58px;padding:6px 6px 3px;justify-content:center}
+ .card.vc.em .emb-yomi{display:none}
+}
