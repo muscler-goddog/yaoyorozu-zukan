@@ -2735,9 +2735,10 @@ const renderTabs=()=>{document.body&&document.body.dataset&&(document.body.datas
  $("subtabs").innerHTML=`${spsel}<div class="crow">${row1}</div>${row2?`<div class="srow">${row2}</div>`:""}`;layerShiori();
  $("subtabs").hidden=false;renderSide();typeof paintTop==="function"&&paintTop();keepSel();};
 /* PC：左サイドバーのカテゴリ（大分類 › 中分類 › 小分類 のツリー。▸で開閉、選択中の枝は自動で開く） */
-const sideOpen=new Set();
+const sideOpen=new Set();let sideLast="";
 const renderSide=()=>{const el=$("side");if(!el)return;const n=f=>allEntries().filter(f).length;
- if(grp!=="すべて")sideOpen.add("g:"+grp);if(tab!=="すべて")sideOpen.add("c:"+tab);
+ /* 選んだ分類が変わったときだけ、その枝を自動で開く（閉じた状態は再描画で戻さない） */
+ const pk=grp+"|"+tab;if(pk!==sideLast){sideLast=pk;if(grp!=="すべて")sideOpen.add("g:"+grp);if(tab!=="すべて")sideOpen.add("c:"+tab)}
  const CHEV='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5L10.5 8 6 12.5"/></svg>';
  const tog=(key,label,has)=>has?`<button type="button" class="stg" data-tg="${esc(key)}" aria-expanded="${sideOpen.has(key)}" aria-label="${esc(label)}の内訳を開閉">${CHEV}</button>`:`<span class="stg-sp" aria-hidden="true"></span>`;
  const item=(attr,on,ic,col,label,c,cls)=>`<button type="button" class="${cls}" ${attr} aria-current="${on}" style="--c:${col}">${ic?`<i aria-hidden="true">${ic}</i>`:""}<span>${label}</span><small>${c}</small></button>`;
@@ -2934,8 +2935,11 @@ const top=(showKinship=false)=>{
 </div></div></div>${showKinship?kinshipMarkup():""}`;
  renderTabs();
  document.querySelector(".tchips").addEventListener("click",e=>{const b=e.target.closest("button[data-jt]");if(!b)return;tab=b.dataset.jt;sub="";sub2="";save();renderTabs();list();document.querySelector(".tabbar").scrollIntoView({behavior:"smooth"})});
- $("side").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
-  if(b.dataset.tg!==undefined){const k=b.dataset.tg,o=!sideOpen.has(k);o?sideOpen.add(k):sideOpen.delete(k);const p=b.closest(".sgp,.scp");p&&p.classList.toggle("open",o);b.setAttribute("aria-expanded",o);return}
+ $("side").addEventListener("click",e=>{let b=e.target.closest("button");if(!b)return;
+  /* 選択中の分類をもう一度押したら、その枝を開閉する */
+  let tg=b.dataset.tg!==undefined?b:null;
+  if(!tg&&b.getAttribute("aria-current")==="true"&&b.dataset.ss===undefined)tg=b.parentNode.querySelector(".stg");
+  if(tg){b=tg;const k=b.dataset.tg,o=!sideOpen.has(k);o?sideOpen.add(k):sideOpen.delete(k);const p=b.closest(".sgp,.scp");p&&p.classList.toggle("open",o);b.setAttribute("aria-expanded",o);return}
   vdLeaveFav();if(b.dataset.sc!==undefined){tab=b.dataset.sc;grp=grpOf(tab);sub=b.dataset.ss||""}else{grp=b.dataset.sg;tab="すべて";sub=""}sub2="";save();if(showKinship){location.hash="";return}renderTabs();list();const c=$("count");c&&c.getBoundingClientRect().top<0&&c.scrollIntoView({block:"start"})});
  $("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.disabled)return;if(KINSHIP_ENABLED&&b.hasAttribute("data-kinship")){location.hash=KINSHIP_HASH;return}vdLeaveFav();grp=b.dataset.g;tab="すべて";sub="";sub2="";save();if(showKinship){location.hash="";return}renderTabs();list()});
  {let t=0;const sq=$("spq");const run=()=>{clearTimeout(t);if(q===sq.value)return;vdLeaveFav();q=sq.value;list()};
@@ -2981,7 +2985,8 @@ const symArt=(()=>{
  const hex=(r,rot=-90,n=6)=>[...Array(n)].map((_,i)=>P(r,rot+i*360/n));
  /* 花・種：六角格子の円 */
  const lattice=(r,rings)=>{const out=[[0,0]];for(let k=1;k<=rings;k++)for(let s=0;s<6;s++)for(let j=0;j<k;j++){const a=(s*60-90)*Math.PI/180,b=((s+2)*60-90)*Math.PI/180;out.push([r*(k*Math.cos(a)+j*Math.cos(b)),r*(k*Math.sin(a)+j*Math.sin(b))])}return out};
- const flower=()=>{const r=20,pts=lattice(r,2);return `<defs><clipPath id="sym-fol"><circle cx="110" cy="104" r="${3*r}"/></clipPath></defs>${circ(110,104,3*r,".1")}<g clip-path="url(#sym-fol)">${lattice(r,3).map(([x,y])=>circ(C[0]+x,C[1]+y,r)).join("")}</g>${circ(110,104,3*r)}${circ(110,104,3*r+5)}`};
+ /* 生命の花：19の円と外周の円だけ（小さな一覧カードでも潰れないように） */
+ const flower=()=>{const r=21;return `<g stroke-width="2.4">${lattice(r,2).map(([x,y])=>circ(C[0]+x,C[1]+y,r)).join("")}</g>`+circ(110,104,3*r)};
  const seed=()=>{const r=25;return circ(110,104,2*r,".1")+lattice(r,1).map(([x,y])=>circ(C[0]+x,C[1]+y,r)).join("")+circ(110,104,2*r)+circ(110,104,2*r+5)};
  const vesica=()=>{const r=42,d=21,h=Math.sqrt(r*r-d*d);return `<path d="M110 ${f(104-h)}A${r} ${r} 0 0 1 110 ${f(104+h)}A${r} ${r} 0 0 1 110 ${f(104-h)}Z" fill="currentColor" fill-opacity=".22"/>${circ(110-d,104,r)}${circ(110+d,104,r)}<path d="${line([110,f(104-h-10)],[110,f(104+h+10)])}${line([110-d-r,104],[110+d+r,104])}" stroke-width="1" opacity=".6"/>`};
  const metatron=()=>{const d=29,pts=[[110,104],...hex(d),...hex(2*d)];let l="";for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++)l+=line(pts[i],pts[j]);return `<path d="${l}" stroke-width=".8" opacity=".75"/>${pts.map(([x,y])=>circ(x,y,12.5,".14")).join("")}`};
