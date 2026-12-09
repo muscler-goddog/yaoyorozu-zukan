@@ -16,7 +16,7 @@
 "gnote": {"$ref":"NNOTE"},
 "lead": "108は、仏教で人間の心を乱す「煩悩」の数とされます。大みそかの夜には、お寺で除夜の鐘を108回ついて、一年の煩悩をはらい、清らかな心で新年を迎えます。",
 "secs": [["108の数え方","目・耳・鼻・舌・体・心の6つの感覚に、好き・嫌い・どちらでもないの3つ、さらに清らか・汚れているの2つ、過去・現在・未来の3つをかけると、6×3×2×3＝108になる、という説がよく知られています。"],["四苦八苦","4×9＋8×9＝108になることから、「四苦八苦」を表すという、ことばあそびのような説もあります。"]],
-"rel": [["数字",{"$ref":"RNUM"}],["煩悩をのりこえた仏",[["釈迦如来","悟りを開いた","shaka"]]]],
+"rel": [["数字",{"$ref":"RNUM"}],["煩悩をのりこえた仏",[["釈迦如来","悟りを開いた","shaka"],["一百八臂金剛蔵王菩薩","仏","hyakuhachihi"]]]],
 "src": "仏教の資料、年中行事の資料。",
 "prompt": "Symbolic decorative illustration, the numeral 108 in bronze above a large Japanese temple bell being struck on New Year's Eve, snowy night, glowing lanterns, prayer beads, no text except the numeral, no anime style. --ar 3:4",
 "sym": "数珠、除夜の鐘"

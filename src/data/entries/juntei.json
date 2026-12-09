@@ -16,7 +16,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "「七倶胝仏母」とも呼ばれ、倶胝（数えきれないほどの数）の七倍もの仏の母という意味です。三つの目と十八本の腕をもつ姿で表されます。胎蔵界曼荼羅では観音院ではなく遍知院に描かれていて、もともとは観音ではなく仏母として信仰されていたと考えられています。",
 "secs": [["醍醐寺","京都・醍醐寺は、開山の聖宝（理源大師）が准胝観音と如意輪観音をまつったことに始まるといわれ、子授けを願う人々のお参りを集めてきました。"],["六観音","真言宗では、聖・千手・馬頭・十一面・准胝・如意輪を六観音とし、天台宗では准胝の代わりに不空羂索観音を入れます。"]],
-"rel": [["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["六観音",[["聖観音","六観音","shokannon"],["千手観音","六観音","senju"],["馬頭観音","六観音","batou"],["十一面観音","六観音","juichimen"],["如意輪観音","六観音","nyoirin"],["不空羂索観音","天台の六観音","fukukenjaku"]]]],
+"rel": [["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["六観音",[["聖観音","六観音","shokannon"],["千手観音","六観音","senju"],["馬頭観音","六観音","batou"],["十一面観音","六観音","juichimen"],["如意輪観音","六観音","nyoirin"],["不空羂索観音","天台の六観音","fukukenjaku"],["大安楽不空真実菩薩","仏","daianraku"]]]],
 "src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, Juntei Kannon, a compassionate three-eyed bodhisattva with eighteen arms holding sacred implements, seated on a lotus, soft pink light, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

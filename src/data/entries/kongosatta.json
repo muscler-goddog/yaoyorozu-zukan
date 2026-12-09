@@ -16,7 +16,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "密教で、さとりを求める心（菩提心）そのものを表す菩薩です。真言宗では、大日如来から教えを直接受けた二番目の祖師とされ、その教えが龍猛菩薩、龍智菩薩へと受けつがれ、やがて恵果から空海へ伝わったとされます。右手に五鈷杵、左手に五鈷鈴を持つ姿で表されます。",
 "secs": [["普賢菩薩との関係","金剛薩埵は普賢菩薩と同じ仏とされることもあり、「普賢金剛薩埵」とも呼ばれます。"],["理趣経","真言宗で毎日のように読まれる『理趣経』の中心となる菩薩です。"]],
-"rel": [["金剛界曼荼羅のほとけ",{"$ref":"RKONGO"}],["ゆかりの仏",[["大日如来","師","dainichi"],["普賢菩薩","同体とされる","fugen"],["阿閦如来","金剛界での位置","ashuku"]]],["関係するお経",[["理趣経","真言宗で毎日読まれるお経","rishukyo"],["大日経","胎蔵界曼荼羅のもとになった、","dainichikyo"]]]],
+"rel": [["金剛界曼荼羅のほとけ",{"$ref":"RKONGO"}],["ゆかりの仏",[["大日如来","師","dainichi"],["普賢菩薩","同体とされる","fugen"],["阿閦如来","金剛界での位置","ashuku"]]],["関係するお経",[["理趣経","真言宗で毎日読まれるお経","rishukyo"],["大日経","胎蔵界曼荼羅のもとになった、","dainichikyo"],["虚空無垢持金剛菩薩","仏","kokumuku"]]]],
 "src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, Vajrasattva, a serene crowned bodhisattva holding a five-pronged vajra at his chest and a vajra bell at his hip, seated on a moon disc and lotus, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

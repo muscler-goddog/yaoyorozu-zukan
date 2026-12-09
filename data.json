@@ -1,7 +1,7 @@
 {
  "project": "八百万図鑑",
  "exported": "2026-12-02",
- "count": 2106,
+ "count": 2157,
  "entries": [
   {
    "no": "G00010",
@@ -1117,6 +1117,16 @@
        "初江王",
        "本地仏とされる王",
        "shokoo"
+      ],
+      [
+       "優楼頻螺迦葉",
+       "仏",
+       "urubinrakasho"
+      ],
+      [
+       "伽耶迦葉",
+       "仏",
+       "gayakasho"
       ]
      ]
     ]
@@ -34600,6 +34610,11 @@
        "観音経",
        "法華経の第25章",
        "kannongyo"
+      ],
+      [
+       "一百八臂金剛蔵王菩薩",
+       "仏",
+       "hyakuhachihi"
       ]
      ]
     ]
@@ -37773,6 +37788,11 @@
        "不空羂索観音",
        "天台の六観音",
        "fukukenjaku"
+      ],
+      [
+       "大安楽不空真実菩薩",
+       "仏",
+       "daianraku"
       ]
      ]
     ]
@@ -40659,6 +40679,46 @@
        "宋帝王",
        "本地仏とされる王",
        "soteio"
+      ],
+      [
+       "光網菩薩",
+       "仏",
+       "komo"
+      ],
+      [
+       "宝冠菩薩",
+       "仏",
+       "hokan"
+      ],
+      [
+       "無垢光菩薩",
+       "仏",
+       "mukuko"
+      ],
+      [
+       "計設尼童子",
+       "仏",
+       "keishani"
+      ],
+      [
+       "優波計設尼童子",
+       "仏",
+       "upakeishani"
+      ],
+      [
+       "質多羅童子",
+       "仏",
+       "shittara"
+      ],
+      [
+       "地慧童子",
+       "仏",
+       "jie"
+      ],
+      [
+       "召請童子",
+       "仏",
+       "shosho"
       ]
      ]
     ]
@@ -42485,6 +42545,41 @@
        "十王",
        "仏",
        "juo"
+      ],
+      [
+       "宝手菩薩",
+       "仏",
+       "hoshu"
+      ],
+      [
+       "持地菩薩",
+       "仏",
+       "jiji"
+      ],
+      [
+       "堅固深心菩薩",
+       "仏",
+       "kengojinshin"
+      ],
+      [
+       "宝光菩薩",
+       "仏",
+       "hoko_bosatsu"
+      ],
+      [
+       "宝印手菩薩",
+       "仏",
+       "hoinshu"
+      ],
+      [
+       "不空見菩薩",
+       "仏",
+       "fukuken"
+      ],
+      [
+       "除一切憂冥菩薩",
+       "仏",
+       "joissaiyumyo"
       ]
      ]
     ]
@@ -44045,6 +44140,61 @@
        "地蔵菩薩",
        "大地の菩薩",
        "jizo"
+      ],
+      [
+       "檀波羅蜜菩薩",
+       "仏",
+       "danharamitsu"
+      ],
+      [
+       "戒波羅蜜菩薩",
+       "仏",
+       "kaiharamitsu"
+      ],
+      [
+       "忍辱波羅蜜菩薩",
+       "仏",
+       "ninharamitsu"
+      ],
+      [
+       "精進波羅蜜菩薩",
+       "仏",
+       "shojinharamitsu"
+      ],
+      [
+       "禅波羅蜜菩薩",
+       "仏",
+       "zenharamitsu"
+      ],
+      [
+       "般若波羅蜜菩薩",
+       "仏",
+       "hannyaharamitsu"
+      ],
+      [
+       "方便波羅蜜菩薩",
+       "仏",
+       "hobenharamitsu"
+      ],
+      [
+       "願波羅蜜菩薩",
+       "仏",
+       "ganharamitsu"
+      ],
+      [
+       "力波羅蜜菩薩",
+       "仏",
+       "rikiharamitsu"
+      ],
+      [
+       "智波羅蜜菩薩",
+       "仏",
+       "chiharamitsu"
+      ],
+      [
+       "一百八臂金剛蔵王菩薩",
+       "仏",
+       "hyakuhachihi"
       ]
      ]
     ],
@@ -47775,6 +47925,11 @@
        "大日経",
        "胎蔵界曼荼羅のもとになった、",
        "dainichikyo"
+      ],
+      [
+       "虚空無垢持金剛菩薩",
+       "仏",
+       "kokumuku"
       ]
      ]
     ]
@@ -69858,6 +70013,46 @@
        "金剛蔵菩薩",
        "華厳経に登場",
        "kongozo"
+      ],
+      [
+       "不空見菩薩",
+       "仏",
+       "fukuken"
+      ],
+      [
+       "除一切憂冥菩薩",
+       "仏",
+       "joissaiyumyo"
+      ],
+      [
+       "光網菩薩",
+       "仏",
+       "komo"
+      ],
+      [
+       "香象菩薩",
+       "仏",
+       "kozo"
+      ],
+      [
+       "大精進菩薩",
+       "仏",
+       "daishojin"
+      ],
+      [
+       "智幢菩薩",
+       "仏",
+       "chido"
+      ],
+      [
+       "無量光菩薩",
+       "仏",
+       "muryoko_bosatsu"
+      ],
+      [
+       "弁積菩薩",
+       "仏",
+       "benshaku"
       ]
      ]
     ]
@@ -71212,6 +71407,11 @@
        "大日如来",
        "仏眼の本体とも",
        "dainichi"
+      ],
+      [
+       "大勇猛菩薩",
+       "仏",
+       "daiyumyo"
       ]
      ]
     ]
@@ -72597,6 +72797,11 @@
        "金剛般若経",
        "ダイヤモンドのように、こだわ",
        "kongokyo"
+      ],
+      [
+       "般若波羅蜜菩薩",
+       "仏",
+       "hannyaharamitsu"
       ]
      ]
     ]
@@ -78673,6 +78878,41 @@
        "地蔵菩薩",
        "となりの地蔵院",
        "jizo"
+      ],
+      [
+       "施無畏菩薩",
+       "仏",
+       "semui"
+      ],
+      [
+       "破悪趣菩薩",
+       "仏",
+       "haakushu"
+      ],
+      [
+       "救護慧菩薩",
+       "仏",
+       "kugoe"
+      ],
+      [
+       "不思議慧菩薩",
+       "仏",
+       "fushigie"
+      ],
+      [
+       "悲愍慧菩薩",
+       "仏",
+       "himine"
+      ],
+      [
+       "慈発生菩薩",
+       "仏",
+       "jihassho"
+      ],
+      [
+       "折諸熱悩菩薩",
+       "仏",
+       "shakushonetsuno"
       ]
      ]
     ]
@@ -160466,6 +160706,11 @@
        "ガネーシャ",
        "兄弟",
        "ganesha"
+      ],
+      [
+       "倶摩羅天",
+       "仏",
+       "kumaraten"
       ]
      ]
     ]
@@ -189253,6 +189498,46 @@
        "歓喜天（聖天）",
        "毘那夜迦天",
        "kangiten"
+      ],
+      [
+       "倶摩羅天",
+       "仏",
+       "kumaraten"
+      ],
+      [
+       "金剛摧天",
+       "仏",
+       "kongosaiten"
+      ],
+      [
+       "金剛食天",
+       "仏",
+       "kongojikiten"
+      ],
+      [
+       "彗星天",
+       "仏",
+       "suiseiten"
+      ],
+      [
+       "熒惑天",
+       "仏",
+       "keikokuten"
+      ],
+      [
+       "金剛衣天",
+       "仏",
+       "kongoeten"
+      ],
+      [
+       "金剛面天",
+       "仏",
+       "kongomenten"
+      ],
+      [
+       "調伏天",
+       "仏",
+       "chobukuten"
       ]
      ]
     ]
@@ -195607,6 +195892,16 @@
        "マンガラ",
        "神",
        "mangala"
+      ],
+      [
+       "彗星天",
+       "仏",
+       "suiseiten"
+      ],
+      [
+       "熒惑天",
+       "仏",
+       "keikokuten"
       ]
      ]
     ]
@@ -261899,6 +262194,11 @@
        "孔雀明王",
        "孔雀のつながり",
        "kujaku"
+      ],
+      [
+       "倶摩羅天",
+       "仏",
+       "kumaraten"
       ]
      ]
     ]
@@ -321644,6 +321944,11 @@
        "光明如来",
        "法華経で予言された未来の姿",
        "komyonyorai"
+      ],
+      [
+       "優楼頻螺迦葉",
+       "仏",
+       "urubinrakasho"
       ]
      ]
     ]
@@ -324871,6 +325176,71 @@
        "金剛頂経",
        "金剛界曼荼羅のもとになった、",
        "kongochokyo"
+      ],
+      [
+       "香象菩薩",
+       "仏",
+       "kozo"
+      ],
+      [
+       "大精進菩薩",
+       "仏",
+       "daishojin"
+      ],
+      [
+       "智幢菩薩",
+       "仏",
+       "chido"
+      ],
+      [
+       "無量光菩薩",
+       "仏",
+       "muryoko_bosatsu"
+      ],
+      [
+       "弁積菩薩",
+       "仏",
+       "benshaku"
+      ],
+      [
+       "倶摩羅天",
+       "仏",
+       "kumaraten"
+      ],
+      [
+       "金剛摧天",
+       "仏",
+       "kongosaiten"
+      ],
+      [
+       "金剛食天",
+       "仏",
+       "kongojikiten"
+      ],
+      [
+       "彗星天",
+       "仏",
+       "suiseiten"
+      ],
+      [
+       "熒惑天",
+       "仏",
+       "keikokuten"
+      ],
+      [
+       "金剛衣天",
+       "仏",
+       "kongoeten"
+      ],
+      [
+       "金剛面天",
+       "仏",
+       "kongomenten"
+      ],
+      [
+       "調伏天",
+       "仏",
+       "chobukuten"
       ]
      ]
     ]
@@ -325188,6 +325558,181 @@
        "大日経",
        "胎蔵界曼荼羅のもとになった、",
        "dainichikyo"
+      ],
+      [
+       "宝手菩薩",
+       "仏",
+       "hoshu"
+      ],
+      [
+       "持地菩薩",
+       "仏",
+       "jiji"
+      ],
+      [
+       "堅固深心菩薩",
+       "仏",
+       "kengojinshin"
+      ],
+      [
+       "宝光菩薩",
+       "仏",
+       "hoko_bosatsu"
+      ],
+      [
+       "宝印手菩薩",
+       "仏",
+       "hoinshu"
+      ],
+      [
+       "不空見菩薩",
+       "仏",
+       "fukuken"
+      ],
+      [
+       "除一切憂冥菩薩",
+       "仏",
+       "joissaiyumyo"
+      ],
+      [
+       "施無畏菩薩",
+       "仏",
+       "semui"
+      ],
+      [
+       "破悪趣菩薩",
+       "仏",
+       "haakushu"
+      ],
+      [
+       "救護慧菩薩",
+       "仏",
+       "kugoe"
+      ],
+      [
+       "不思議慧菩薩",
+       "仏",
+       "fushigie"
+      ],
+      [
+       "悲愍慧菩薩",
+       "仏",
+       "himine"
+      ],
+      [
+       "慈発生菩薩",
+       "仏",
+       "jihassho"
+      ],
+      [
+       "折諸熱悩菩薩",
+       "仏",
+       "shakushonetsuno"
+      ],
+      [
+       "檀波羅蜜菩薩",
+       "仏",
+       "danharamitsu"
+      ],
+      [
+       "戒波羅蜜菩薩",
+       "仏",
+       "kaiharamitsu"
+      ],
+      [
+       "忍辱波羅蜜菩薩",
+       "仏",
+       "ninharamitsu"
+      ],
+      [
+       "精進波羅蜜菩薩",
+       "仏",
+       "shojinharamitsu"
+      ],
+      [
+       "禅波羅蜜菩薩",
+       "仏",
+       "zenharamitsu"
+      ],
+      [
+       "般若波羅蜜菩薩",
+       "仏",
+       "hannyaharamitsu"
+      ],
+      [
+       "方便波羅蜜菩薩",
+       "仏",
+       "hobenharamitsu"
+      ],
+      [
+       "願波羅蜜菩薩",
+       "仏",
+       "ganharamitsu"
+      ],
+      [
+       "力波羅蜜菩薩",
+       "仏",
+       "rikiharamitsu"
+      ],
+      [
+       "智波羅蜜菩薩",
+       "仏",
+       "chiharamitsu"
+      ],
+      [
+       "大勇猛菩薩",
+       "仏",
+       "daiyumyo"
+      ],
+      [
+       "大安楽不空真実菩薩",
+       "仏",
+       "daianraku"
+      ],
+      [
+       "光網菩薩",
+       "仏",
+       "komo"
+      ],
+      [
+       "宝冠菩薩",
+       "仏",
+       "hokan"
+      ],
+      [
+       "無垢光菩薩",
+       "仏",
+       "mukuko"
+      ],
+      [
+       "計設尼童子",
+       "仏",
+       "keishani"
+      ],
+      [
+       "優波計設尼童子",
+       "仏",
+       "upakeishani"
+      ],
+      [
+       "質多羅童子",
+       "仏",
+       "shittara"
+      ],
+      [
+       "地慧童子",
+       "仏",
+       "jie"
+      ],
+      [
+       "召請童子",
+       "仏",
+       "shosho"
+      ],
+      [
+       "虚空無垢持金剛菩薩",
+       "仏",
+       "kokumuku"
       ]
      ]
     ]
@@ -525526,6 +526071,11 @@
        "アレス",
        "マルス",
        "ares"
+      ],
+      [
+       "熒惑天",
+       "仏",
+       "keikokuten"
       ]
      ]
     ]
@@ -559602,6 +560152,11 @@
        "釈迦如来",
        "悟りを開いた",
        "shaka"
+      ],
+      [
+       "一百八臂金剛蔵王菩薩",
+       "仏",
+       "hyakuhachihi"
       ]
      ]
     ]
@@ -621150,6 +621705,11 @@
        "九曜",
        "九つの星の神",
        "kuyo"
+      ],
+      [
+       "彗星天",
+       "仏",
+       "suiseiten"
       ]
      ]
     ]
@@ -622470,6 +623030,11 @@
        "スーリヤ",
        "九曜の中心の太陽",
        "surya"
+      ],
+      [
+       "熒惑天",
+       "仏",
+       "keikokuten"
       ]
      ]
     ]
@@ -630346,6 +630911,11 @@
        "プリトヴィー",
        "救った大地の女神",
        "prithvi"
+      ],
+      [
+       "金剛面天",
+       "仏",
+       "kongomenten"
       ]
      ]
     ]
@@ -631332,6 +631902,4545 @@
     []
    ],
    "sym": "西風の翼"
+  },
+  {
+   "no": "B06750",
+   "id": "benshaku",
+   "name": "弁積菩薩",
+   "yomi": "べんしゃくぼさつ",
+   "kind": "仏",
+   "ch": "弁",
+   "col": "#c0903a",
+   "short": "すぐれた弁舌（説法の力）を積み重ねた菩薩。",
+   "keys": [
+    "学業",
+    "開運"
+   ],
+   "tags": [
+    "金剛界",
+    "賢劫十六尊"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "金剛界曼荼羅の成身会などの外周（賢劫十六尊）"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>弁積菩薩</strong>は、すぐれた弁舌（説法の力）を積み重ねた菩薩。",
+   "cards": [
+    [
+     "弁",
+     "弁積",
+     "賢劫の菩薩",
+     "#c0903a"
+    ],
+    [
+     "学",
+     "学業",
+     "知恵と学び",
+     "#2f6fd6"
+    ],
+    [
+     "開",
+     "開運",
+     "運をひらく",
+     "#c99a00"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "教えをわかりやすく説く力（弁才）を積み重ねた菩薩です。賢劫十六尊は、いまの時代（賢劫）に現れる千の仏を代表する十六の菩薩で、金剛界曼荼羅の外側の区画に描かれます。",
+   "secs": [],
+   "rel": [
+    [
+     "金剛界曼荼羅のほとけ",
+     {
+      "$ref": "RKONGO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "賢劫十六尊",
+       "十六尊のグループ",
+       "kengo16"
+      ],
+      [
+       "金剛界曼荼羅",
+       "描かれる曼荼羅",
+       "kongokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『金剛頂経』系の儀軌、現図金剛界曼荼羅（成身会）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, 弁積菩薩, one of the sixteen bodhisattvas of the auspicious eon, golden aura, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "知恵",
+     "勇気"
+    ],
+    []
+   ],
+   "sym": "弁積菩薩"
+  },
+  {
+   "no": "B06730",
+   "id": "chido",
+   "name": "智幢菩薩",
+   "yomi": "ちどうぼさつ",
+   "kind": "仏",
+   "ch": "幢",
+   "col": "#c0903a",
+   "short": "智慧の旗（幢）をかかげる菩薩。",
+   "keys": [
+    "学業",
+    "開運"
+   ],
+   "tags": [
+    "金剛界",
+    "賢劫十六尊"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "金剛界曼荼羅の成身会などの外周（賢劫十六尊）"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>智幢菩薩</strong>は、智慧の旗（幢）をかかげる菩薩。",
+   "cards": [
+    [
+     "幢",
+     "智幢",
+     "賢劫の菩薩",
+     "#c0903a"
+    ],
+    [
+     "学",
+     "学業",
+     "知恵と学び",
+     "#2f6fd6"
+    ],
+    [
+     "開",
+     "開運",
+     "運をひらく",
+     "#c99a00"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "智慧を旗（幢）のように高くかかげ、人々にその在りかを示す菩薩です。賢劫十六尊は、いまの時代（賢劫）に現れる千の仏を代表する十六の菩薩で、金剛界曼荼羅の外側の区画に描かれます。",
+   "secs": [],
+   "rel": [
+    [
+     "金剛界曼荼羅のほとけ",
+     {
+      "$ref": "RKONGO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "賢劫十六尊",
+       "十六尊のグループ",
+       "kengo16"
+      ],
+      [
+       "金剛界曼荼羅",
+       "描かれる曼荼羅",
+       "kongokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『金剛頂経』系の儀軌、現図金剛界曼荼羅（成身会）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, 智幢菩薩, one of the sixteen bodhisattvas of the auspicious eon, golden aura, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "知恵",
+     "勇気"
+    ],
+    []
+   ],
+   "sym": "智幢菩薩"
+  },
+  {
+   "no": "B06580",
+   "id": "chiharamitsu",
+   "name": "智波羅蜜菩薩",
+   "yomi": "ちはらみつぼさつ",
+   "kind": "仏",
+   "ch": "智",
+   "col": "#8a6ab0",
+   "short": "菩薩の修行「十波羅蜜」のうち、智（さとりの智）を表す菩薩。",
+   "keys": [
+    "学業",
+    "願いごと"
+   ],
+   "tags": [
+    "胎蔵界",
+    "虚空蔵院",
+    "十波羅蜜"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の虚空蔵院"
+    ],
+    [
+     "表す徳",
+     "智（さとりの智）"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>智波羅蜜菩薩</strong>は、菩薩の修行「十波羅蜜」のうち、智（さとりの智）を表す菩薩。",
+   "cards": [
+    [
+     "智",
+     "智",
+     "十波羅蜜の修行",
+     "#8a6ab0"
+    ],
+    [
+     "学",
+     "学業",
+     "知恵と学び",
+     "#2f6fd6"
+    ],
+    [
+     "願",
+     "願いごと",
+     "願いをかなえる",
+     "#c99a00"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "波羅蜜は、悟りの岸へ渡るための菩薩の修行です。六波羅蜜（布施・持戒・忍辱・精進・禅定・智慧）に方便・願・力・智を加えた十波羅蜜を、胎蔵界曼荼羅の虚空蔵院では十人の女性的な姿の菩薩として表します。智波羅蜜菩薩は「智（さとりの智）」、つまり真理を知り、それを人々のために生かす智慧を表します。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "虚空蔵菩薩",
+       "虚空蔵院の中心",
+       "kokuzo"
+      ],
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, a graceful female-form bodhisattva embodying the perfection of 智（さとりの智）, purple and gold palette, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "知恵",
+     "勇気"
+    ],
+    []
+   ],
+   "sym": "智"
+  },
+  {
+   "no": "B15880",
+   "id": "chobukuten",
+   "name": "調伏天",
+   "yomi": "ちょうぶくてん",
+   "kind": "仏",
+   "ch": "伏",
+   "col": "#7a5a3a",
+   "short": "悪を調伏する（おさえしずめる）天。",
+   "keys": [
+    "厄除け"
+   ],
+   "tags": [
+    "金剛界",
+    "金剛界二十天",
+    "天部"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（天部）"
+    ],
+    [
+     "位置",
+     "金剛界曼荼羅の外周（金剛界二十天）"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>調伏天</strong>は、悪を調伏する（おさえしずめる）天。",
+   "cards": [
+    [
+     "伏",
+     "調伏天の守り",
+     "仏法を守る",
+     "#7a5a3a"
+    ],
+    [
+     "厄",
+     "厄除け",
+     "災いを遠ざける",
+     "#5a6a8a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "金剛界曼荼羅の外側の区画には、仏法を守る二十の天（金剛界二十天）が描かれます。調伏天はその一尊です。悪や障りをおさえしずめる（調伏する）はたらきをもつ天とされます。",
+   "secs": [],
+   "rel": [
+    [
+     "金剛界曼荼羅のほとけ",
+     {
+      "$ref": "RKONGO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "金剛界二十天",
+       "二十天のグループ",
+       "nijutten"
+      ],
+      [
+       "金剛界曼荼羅",
+       "描かれる曼荼羅",
+       "kongokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『金剛頂経』系の儀軌、現図金剛界曼荼羅（成身会）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf, 調伏天, a guardian deva of the outer court of the Vajradhatu mandala, dignified, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "守護"
+    ],
+    []
+   ],
+   "sym": "調伏天"
+  },
+  {
+   "no": "B06610",
+   "id": "daianraku",
+   "name": "大安楽不空真実菩薩",
+   "yomi": "だいあんらくふくうしんじつぼさつ",
+   "kind": "仏",
+   "ch": "楽",
+   "col": "#6aa08a",
+   "short": "大きな安らぎをもたらす、まことの菩薩。",
+   "keys": [
+    "心の安らぎ",
+    "健康"
+   ],
+   "tags": [
+    "胎蔵界",
+    "遍知院"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の遍知院"
+    ],
+    [
+     "正式な名",
+     "大安楽不空金剛三昧耶真実菩薩"
+    ],
+    [
+     "姿",
+     "20本の腕をもつ"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>大安楽不空真実菩薩</strong>は、大きな安らぎをもたらす、まことの菩薩。",
+   "cards": [
+    [
+     "楽",
+     "大きな安らぎ",
+     "心の平安",
+     "#6aa08a"
+    ],
+    [
+     "安",
+     "心の安らぎ",
+     "おだやかに",
+     "#3f9b8a"
+    ],
+    [
+     "健",
+     "健康",
+     "心と体",
+     "#3f9b3a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "正式には「大安楽不空金剛三昧耶真実菩薩」という長い名前の菩薩で、遍知院に20本の腕をもつ姿で描かれます。人々に大きな安らぎ（大安楽）をもたらす、むだのない真実のはたらきを表すとされます。延命菩薩と同じとする説もあります。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ],
+      [
+       "准胝観音",
+       "同じ遍知院",
+       "juntei"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, a bodhisattva with twenty arms holding many implements, gentle smile radiating peace, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "安らぎ",
+     "癒やし"
+    ],
+    []
+   ],
+   "sym": "二十の腕"
+  },
+  {
+   "no": "B06720",
+   "id": "daishojin",
+   "name": "大精進菩薩",
+   "yomi": "だいしょうじんぼさつ",
+   "kind": "仏",
+   "ch": "進",
+   "col": "#c0903a",
+   "short": "たゆまない努力（精進）を表す菩薩。勇猛菩薩とも。",
+   "keys": [
+    "学業",
+    "開運"
+   ],
+   "tags": [
+    "金剛界",
+    "賢劫十六尊"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "金剛界曼荼羅の成身会などの外周（賢劫十六尊）"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>大精進菩薩</strong>は、たゆまない努力（精進）を表す菩薩。勇猛菩薩とも。",
+   "cards": [
+    [
+     "進",
+     "大精進",
+     "賢劫の菩薩",
+     "#c0903a"
+    ],
+    [
+     "学",
+     "学業",
+     "知恵と学び",
+     "#2f6fd6"
+    ],
+    [
+     "開",
+     "開運",
+     "運をひらく",
+     "#c99a00"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "おこたらず努力し続ける「精進」の心を表す菩薩で、勇猛菩薩とも呼ばれます。賢劫十六尊は、いまの時代（賢劫）に現れる千の仏を代表する十六の菩薩で、金剛界曼荼羅の外側の区画に描かれます。",
+   "secs": [],
+   "rel": [
+    [
+     "金剛界曼荼羅のほとけ",
+     {
+      "$ref": "RKONGO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "賢劫十六尊",
+       "十六尊のグループ",
+       "kengo16"
+      ],
+      [
+       "金剛界曼荼羅",
+       "描かれる曼荼羅",
+       "kongokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『金剛頂経』系の儀軌、現図金剛界曼荼羅（成身会）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, 大精進菩薩, one of the sixteen bodhisattvas of the auspicious eon, golden aura, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "知恵",
+     "勇気"
+    ],
+    []
+   ],
+   "sym": "大精進菩薩"
+  },
+  {
+   "no": "B06600",
+   "id": "daiyumyo",
+   "name": "大勇猛菩薩",
+   "yomi": "だいゆうみょうぼさつ",
+   "kind": "仏",
+   "ch": "勇",
+   "col": "#c0503a",
+   "short": "悟りに向かう、強く勇ましい心を表す菩薩。",
+   "keys": [
+    "勝運",
+    "学業"
+   ],
+   "tags": [
+    "胎蔵界",
+    "遍知院"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の遍知院"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>大勇猛菩薩</strong>は、悟りに向かう、強く勇ましい心を表す菩薩。",
+   "cards": [
+    [
+     "勇",
+     "勇気",
+     "ひるまない心",
+     "#c0503a"
+    ],
+    [
+     "勝",
+     "勝運",
+     "勝負に強く",
+     "#d23a1c"
+    ],
+    [
+     "学",
+     "学業",
+     "知恵と学び",
+     "#2f6fd6"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "遍知院は、仏の智慧の光を表す三角形の印（遍知印）を中心とする区画です。大勇猛菩薩はその中に描かれ、修行をつらぬく勇ましい心を表すとされます。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ],
+      [
+       "仏眼仏母",
+       "同じ遍知院",
+       "butsugen"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, a vigorous bodhisattva with a determined expression holding a sacred jewel, golden flames of wisdom, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "勇気"
+    ],
+    []
+   ],
+   "sym": "勇ましい心"
+  },
+  {
+   "no": "B06490",
+   "id": "danharamitsu",
+   "name": "檀波羅蜜菩薩",
+   "yomi": "だんはらみつぼさつ",
+   "kind": "仏",
+   "ch": "施",
+   "col": "#8a6ab0",
+   "short": "菩薩の修行「十波羅蜜」のうち、布施（ほどこし）を表す菩薩。",
+   "keys": [
+    "学業",
+    "願いごと"
+   ],
+   "tags": [
+    "胎蔵界",
+    "虚空蔵院",
+    "十波羅蜜"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の虚空蔵院"
+    ],
+    [
+     "表す徳",
+     "布施（ほどこし）"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>檀波羅蜜菩薩</strong>は、菩薩の修行「十波羅蜜」のうち、布施（ほどこし）を表す菩薩。",
+   "cards": [
+    [
+     "施",
+     "布施",
+     "十波羅蜜の修行",
+     "#8a6ab0"
+    ],
+    [
+     "学",
+     "学業",
+     "知恵と学び",
+     "#2f6fd6"
+    ],
+    [
+     "願",
+     "願いごと",
+     "願いをかなえる",
+     "#c99a00"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "波羅蜜は、悟りの岸へ渡るための菩薩の修行です。六波羅蜜（布施・持戒・忍辱・精進・禅定・智慧）に方便・願・力・智を加えた十波羅蜜を、胎蔵界曼荼羅の虚空蔵院では十人の女性的な姿の菩薩として表します。檀波羅蜜菩薩は「布施（ほどこし）」、つまり物や教え、安心を惜しみなく人に与えることを表します。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "虚空蔵菩薩",
+       "虚空蔵院の中心",
+       "kokuzo"
+      ],
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, a graceful female-form bodhisattva embodying the perfection of 布施（ほどこし）, purple and gold palette, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "知恵",
+     "勇気"
+    ],
+    []
+   ],
+   "sym": "布施"
+  },
+  {
+   "no": "B06400",
+   "id": "fukuken",
+   "name": "不空見菩薩",
+   "yomi": "ふくうけんぼさつ",
+   "kind": "仏",
+   "ch": "見",
+   "col": "#6a8a5a",
+   "short": "むなしくない（必ず救いにつながる）まなざしで人々を見る菩薩。",
+   "keys": [
+    "心の安らぎ",
+    "願いごと"
+   ],
+   "tags": [
+    "胎蔵界",
+    "地蔵院",
+    "賢劫十六尊"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の地蔵院"
+    ],
+    [
+     "金剛界では",
+     "賢劫十六尊の一人"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>不空見菩薩</strong>は、むなしくない（必ず救いにつながる）まなざしで人々を見る菩薩。",
+   "cards": [
+    [
+     "見",
+     "不空見",
+     "地蔵院の守り",
+     "#6a8a5a"
+    ],
+    [
+     "安",
+     "心の安らぎ",
+     "おだやかに",
+     "#3f9b8a"
+    ],
+    [
+     "願",
+     "願いごと",
+     "願いをかなえる",
+     "#c99a00"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "「不空見」は、見たものを必ず救いに導く、むだのないまなざしという意味です。金剛界曼荼羅では賢劫十六尊の一人にも数えられます。胎蔵界曼荼羅では、地蔵菩薩を中心とする地蔵院に並ぶ菩薩の一人です。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "地蔵菩薩",
+       "地蔵院の中心",
+       "jizo"
+      ],
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ],
+      [
+       "賢劫十六尊",
+       "金剛界のメンバー",
+       "kengo16"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, 不空見菩薩, holding a jewel, gentle face, green and gold palette, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "癒やし",
+     "守護"
+    ],
+    []
+   ],
+   "sym": "不空見菩薩"
+  },
+  {
+   "no": "B06450",
+   "id": "fushigie",
+   "name": "不思議慧菩薩",
+   "yomi": "ふしぎえぼさつ",
+   "kind": "仏",
+   "ch": "思",
+   "col": "#5a7aa0",
+   "short": "人の考えのおよばない、深い智慧をもつ菩薩。",
+   "keys": [
+    "心の安らぎ",
+    "厄除け"
+   ],
+   "tags": [
+    "胎蔵界",
+    "除蓋障院"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の除蓋障院"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>不思議慧菩薩</strong>は、人の考えのおよばない、深い智慧をもつ菩薩。",
+   "cards": [
+    [
+     "思",
+     "不思議慧",
+     "心の蓋を除く",
+     "#5a7aa0"
+    ],
+    [
+     "安",
+     "心の安らぎ",
+     "おだやかに",
+     "#3f9b8a"
+    ],
+    [
+     "厄",
+     "厄除け",
+     "災いを遠ざける",
+     "#5a6a8a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "「不思議」は、人の考え（思議）ではおしはかれないという意味で、その深い智慧を表す菩薩です。胎蔵界曼荼羅では、除蓋障菩薩を中心とする除蓋障院に並ぶ菩薩の一人です。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "除蓋障菩薩",
+       "除蓋障院の中心",
+       "jogaisho"
+      ],
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, 不思議慧菩薩, calm compassionate face, blue and gold palette, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "癒やし",
+     "浄化"
+    ],
+    []
+   ],
+   "sym": "不思議慧菩薩"
+  },
+  {
+   "no": "B06560",
+   "id": "ganharamitsu",
+   "name": "願波羅蜜菩薩",
+   "yomi": "がんはらみつぼさつ",
+   "kind": "仏",
+   "ch": "願",
+   "col": "#8a6ab0",
+   "short": "菩薩の修行「十波羅蜜」のうち、願（誓願）を表す菩薩。",
+   "keys": [
+    "学業",
+    "願いごと"
+   ],
+   "tags": [
+    "胎蔵界",
+    "虚空蔵院",
+    "十波羅蜜"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の虚空蔵院"
+    ],
+    [
+     "表す徳",
+     "願（誓願）"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>願波羅蜜菩薩</strong>は、菩薩の修行「十波羅蜜」のうち、願（誓願）を表す菩薩。",
+   "cards": [
+    [
+     "願",
+     "願",
+     "十波羅蜜の修行",
+     "#8a6ab0"
+    ],
+    [
+     "学",
+     "学業",
+     "知恵と学び",
+     "#2f6fd6"
+    ],
+    [
+     "願",
+     "願いごと",
+     "願いをかなえる",
+     "#c99a00"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "波羅蜜は、悟りの岸へ渡るための菩薩の修行です。六波羅蜜（布施・持戒・忍辱・精進・禅定・智慧）に方便・願・力・智を加えた十波羅蜜を、胎蔵界曼荼羅の虚空蔵院では十人の女性的な姿の菩薩として表します。願波羅蜜菩薩は「願（誓願）」、つまり人々を救おうという誓いを立て、持ち続けることを表します。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "虚空蔵菩薩",
+       "虚空蔵院の中心",
+       "kokuzo"
+      ],
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, a graceful female-form bodhisattva embodying the perfection of 願（誓願）, purple and gold palette, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "知恵",
+     "勇気"
+    ],
+    []
+   ],
+   "sym": "願"
+  },
+  {
+   "no": "B20330",
+   "id": "gayakasho",
+   "name": "伽耶迦葉",
+   "yomi": "がやかしょう",
+   "kind": "仏",
+   "ch": "伽",
+   "col": "#8a6a4a",
+   "short": "迦葉三兄弟の末弟。兄とともに釈迦の弟子となった。",
+   "keys": [
+    "学業",
+    "心の安らぎ"
+   ],
+   "tags": [
+    "胎蔵界",
+    "遍知院",
+    "羅漢"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の遍知院"
+    ],
+    [
+     "きょうだい",
+     "優楼頻螺迦葉、那提迦葉"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>伽耶迦葉</strong>は、迦葉三兄弟の末弟。兄とともに釈迦の弟子となった。",
+   "cards": [
+    [
+     "静",
+     "心の火を鎮める",
+     "燃える心を静める",
+     "#8a6a4a"
+    ],
+    [
+     "学",
+     "学業",
+     "知恵と学び",
+     "#2f6fd6"
+    ],
+    [
+     "安",
+     "心の安らぎ",
+     "おだやかに",
+     "#3f9b8a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "火をまつる修行者だった迦葉三兄弟の末弟で、200人の弟子とともに兄に続いて釈迦の弟子になったと伝えられます。釈迦はこの三兄弟たちに、ガヤーの山で「すべては燃えている」という有名な説法（燃焼の教え）を説いたといわれます。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "優楼頻螺迦葉",
+       "兄",
+       "urubinrakasho"
+      ],
+      [
+       "釈迦如来",
+       "師",
+       "shaka"
+      ]
+     ]
+    ]
+   ],
+   "src": "仏典（『律蔵』大品ほか）、『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, Gaya Kashyapa, a younger ascetic arhat monk with a sacred fire extinguished before him, serene, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "浄化"
+    ],
+    []
+   ],
+   "sym": "消えた火"
+  },
+  {
+   "no": "B06430",
+   "id": "haakushu",
+   "name": "破悪趣菩薩",
+   "yomi": "はあくしゅぼさつ",
+   "kind": "仏",
+   "ch": "破",
+   "col": "#5a7aa0",
+   "short": "地獄などの苦しい世界（悪趣）から人々を救う菩薩。",
+   "keys": [
+    "心の安らぎ",
+    "厄除け"
+   ],
+   "tags": [
+    "胎蔵界",
+    "除蓋障院"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の除蓋障院"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>破悪趣菩薩</strong>は、地獄などの苦しい世界（悪趣）から人々を救う菩薩。",
+   "cards": [
+    [
+     "破",
+     "破悪趣",
+     "心の蓋を除く",
+     "#5a7aa0"
+    ],
+    [
+     "安",
+     "心の安らぎ",
+     "おだやかに",
+     "#3f9b8a"
+    ],
+    [
+     "厄",
+     "厄除け",
+     "災いを遠ざける",
+     "#5a6a8a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "地獄・餓鬼・畜生などの苦しい世界（悪趣）を打ち破り、そこにいる人々を救う菩薩です。胎蔵界曼荼羅では、除蓋障菩薩を中心とする除蓋障院に並ぶ菩薩の一人です。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "除蓋障菩薩",
+       "除蓋障院の中心",
+       "jogaisho"
+      ],
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, 破悪趣菩薩, calm compassionate face, blue and gold palette, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "癒やし",
+     "浄化"
+    ],
+    []
+   ],
+   "sym": "破悪趣菩薩"
+  },
+  {
+   "no": "B06540",
+   "id": "hannyaharamitsu",
+   "name": "般若波羅蜜菩薩（虚空蔵院）",
+   "yomi": "はんにゃはらみつぼさつ",
+   "kind": "仏",
+   "ch": "慧",
+   "col": "#8a6ab0",
+   "short": "菩薩の修行「十波羅蜜」のうち、般若（智慧）を表す菩薩。",
+   "keys": [
+    "学業",
+    "願いごと"
+   ],
+   "tags": [
+    "胎蔵界",
+    "虚空蔵院",
+    "十波羅蜜"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の虚空蔵院"
+    ],
+    [
+     "表す徳",
+     "般若（智慧）"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>般若波羅蜜菩薩</strong>は、菩薩の修行「十波羅蜜」のうち、般若（智慧）を表す菩薩。",
+   "cards": [
+    [
+     "慧",
+     "般若",
+     "十波羅蜜の修行",
+     "#8a6ab0"
+    ],
+    [
+     "学",
+     "学業",
+     "知恵と学び",
+     "#2f6fd6"
+    ],
+    [
+     "願",
+     "願いごと",
+     "願いをかなえる",
+     "#c99a00"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "波羅蜜は、悟りの岸へ渡るための菩薩の修行です。六波羅蜜（布施・持戒・忍辱・精進・禅定・智慧）に方便・願・力・智を加えた十波羅蜜を、胎蔵界曼荼羅の虚空蔵院では十人の女性的な姿の菩薩として表します。般若波羅蜜菩薩は「般若（智慧）」、つまりものごとの本当の姿を見抜く智慧を表します。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "虚空蔵菩薩",
+       "虚空蔵院の中心",
+       "kokuzo"
+      ],
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ],
+      [
+       "般若菩薩",
+       "持明院の般若菩薩（別の尊）",
+       "hannya"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, a graceful female-form bodhisattva embodying the perfection of 般若（智慧）, purple and gold palette, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "知恵",
+     "勇気"
+    ],
+    []
+   ],
+   "sym": "般若"
+  },
+  {
+   "no": "B06460",
+   "id": "himine",
+   "name": "悲愍慧菩薩",
+   "yomi": "ひみんえぼさつ",
+   "kind": "仏",
+   "ch": "悲",
+   "col": "#5a7aa0",
+   "short": "人々の苦しみをあわれむ慈悲と智慧の菩薩。",
+   "keys": [
+    "心の安らぎ",
+    "厄除け"
+   ],
+   "tags": [
+    "胎蔵界",
+    "除蓋障院"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の除蓋障院"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>悲愍慧菩薩</strong>は、人々の苦しみをあわれむ慈悲と智慧の菩薩。",
+   "cards": [
+    [
+     "悲",
+     "悲愍慧",
+     "心の蓋を除く",
+     "#5a7aa0"
+    ],
+    [
+     "安",
+     "心の安らぎ",
+     "おだやかに",
+     "#3f9b8a"
+    ],
+    [
+     "厄",
+     "厄除け",
+     "災いを遠ざける",
+     "#5a6a8a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "人々の苦しみを自分のことのように悲しみ、あわれむ心（悲愍）をもつ菩薩です。胎蔵界曼荼羅では、除蓋障菩薩を中心とする除蓋障院に並ぶ菩薩の一人です。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "除蓋障菩薩",
+       "除蓋障院の中心",
+       "jogaisho"
+      ],
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, 悲愍慧菩薩, calm compassionate face, blue and gold palette, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "癒やし",
+     "浄化"
+    ],
+    []
+   ],
+   "sym": "悲愍慧菩薩"
+  },
+  {
+   "no": "B06550",
+   "id": "hobenharamitsu",
+   "name": "方便波羅蜜菩薩",
+   "yomi": "ほうべんはらみつぼさつ",
+   "kind": "仏",
+   "ch": "便",
+   "col": "#8a6ab0",
+   "short": "菩薩の修行「十波羅蜜」のうち、方便（たくみな手だて）を表す菩薩。",
+   "keys": [
+    "学業",
+    "願いごと"
+   ],
+   "tags": [
+    "胎蔵界",
+    "虚空蔵院",
+    "十波羅蜜"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の虚空蔵院"
+    ],
+    [
+     "表す徳",
+     "方便（たくみな手だて）"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>方便波羅蜜菩薩</strong>は、菩薩の修行「十波羅蜜」のうち、方便（たくみな手だて）を表す菩薩。",
+   "cards": [
+    [
+     "便",
+     "方便",
+     "十波羅蜜の修行",
+     "#8a6ab0"
+    ],
+    [
+     "学",
+     "学業",
+     "知恵と学び",
+     "#2f6fd6"
+    ],
+    [
+     "願",
+     "願いごと",
+     "願いをかなえる",
+     "#c99a00"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "波羅蜜は、悟りの岸へ渡るための菩薩の修行です。六波羅蜜（布施・持戒・忍辱・精進・禅定・智慧）に方便・願・力・智を加えた十波羅蜜を、胎蔵界曼荼羅の虚空蔵院では十人の女性的な姿の菩薩として表します。方便波羅蜜菩薩は「方便（たくみな手だて）」、つまり相手に合わせたたくみな方法で人々を導くことを表します。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "虚空蔵菩薩",
+       "虚空蔵院の中心",
+       "kokuzo"
+      ],
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, a graceful female-form bodhisattva embodying the perfection of 方便（たくみな手だて）, purple and gold palette, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "知恵",
+     "勇気"
+    ],
+    []
+   ],
+   "sym": "方便"
+  },
+  {
+   "no": "B06390",
+   "id": "hoinshu",
+   "name": "宝印手菩薩",
+   "yomi": "ほういんしゅぼさつ",
+   "kind": "仏",
+   "ch": "印",
+   "col": "#6a8a5a",
+   "short": "宝の印を手にした菩薩。",
+   "keys": [
+    "心の安らぎ",
+    "願いごと"
+   ],
+   "tags": [
+    "胎蔵界",
+    "地蔵院"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の地蔵院"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>宝印手菩薩</strong>は、宝の印を手にした菩薩。",
+   "cards": [
+    [
+     "印",
+     "宝印手",
+     "地蔵院の守り",
+     "#6a8a5a"
+    ],
+    [
+     "安",
+     "心の安らぎ",
+     "おだやかに",
+     "#3f9b8a"
+    ],
+    [
+     "願",
+     "願いごと",
+     "願いをかなえる",
+     "#c99a00"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "手に宝の印（しるし）をもつ菩薩で、地蔵菩薩の功徳を印として示すと考えられます。胎蔵界曼荼羅では、地蔵菩薩を中心とする地蔵院に並ぶ菩薩の一人です。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "地蔵菩薩",
+       "地蔵院の中心",
+       "jizo"
+      ],
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, 宝印手菩薩, holding a jewel, gentle face, green and gold palette, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "癒やし",
+     "守護"
+    ],
+    []
+   ],
+   "sym": "宝印手菩薩"
+  },
+  {
+   "no": "B06630",
+   "id": "hokan",
+   "name": "宝冠菩薩",
+   "yomi": "ほうかんぼさつ",
+   "kind": "仏",
+   "ch": "冠",
+   "col": "#c0a040",
+   "short": "宝の冠をいただく、文殊院の菩薩。",
+   "keys": [
+    "学業",
+    "心の安らぎ"
+   ],
+   "tags": [
+    "胎蔵界",
+    "文殊院"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の文殊院"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>宝冠菩薩</strong>は、宝の冠をいただく、文殊院の菩薩。",
+   "cards": [
+    [
+     "冠",
+     "宝冠",
+     "文殊の智慧に従う",
+     "#c0a040"
+    ],
+    [
+     "学",
+     "学業",
+     "知恵と学び",
+     "#2f6fd6"
+    ],
+    [
+     "安",
+     "心の安らぎ",
+     "おだやかに",
+     "#3f9b8a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "文殊菩薩の近くに描かれる菩薩で、宝の冠をいただくことから名づけられています。伝わることは多くありません。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "文殊菩薩",
+       "文殊院の中心",
+       "monju"
+      ],
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, 宝冠菩薩, a youthful bodhisattva with golden light, wisdom of Manjusri, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "知恵",
+     "浄化"
+    ],
+    []
+   ],
+   "sym": "宝冠菩薩"
+  },
+  {
+   "no": "B06380",
+   "id": "hoko_bosatsu",
+   "name": "宝光菩薩",
+   "yomi": "ほうこうぼさつ",
+   "kind": "仏",
+   "ch": "光",
+   "col": "#6a8a5a",
+   "short": "宝の光で人々を照らす菩薩。宝処菩薩とも。",
+   "keys": [
+    "心の安らぎ",
+    "願いごと"
+   ],
+   "tags": [
+    "胎蔵界",
+    "地蔵院"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の地蔵院"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>宝光菩薩</strong>は、宝の光で人々を照らす菩薩。宝処菩薩とも。",
+   "cards": [
+    [
+     "光",
+     "宝光",
+     "地蔵院の守り",
+     "#6a8a5a"
+    ],
+    [
+     "安",
+     "心の安らぎ",
+     "おだやかに",
+     "#3f9b8a"
+    ],
+    [
+     "願",
+     "願いごと",
+     "願いをかなえる",
+     "#c99a00"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "宝のように輝く光で人々を照らす菩薩で、資料によっては「宝処菩薩」と呼ばれます。胎蔵界曼荼羅では、地蔵菩薩を中心とする地蔵院に並ぶ菩薩の一人です。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "地蔵菩薩",
+       "地蔵院の中心",
+       "jizo"
+      ],
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, 宝光菩薩, holding a jewel, gentle face, green and gold palette, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "癒やし",
+     "守護"
+    ],
+    []
+   ],
+   "sym": "宝光菩薩"
+  },
+  {
+   "no": "B06300",
+   "id": "hoshu",
+   "name": "宝手菩薩",
+   "yomi": "ほうしゅぼさつ",
+   "kind": "仏",
+   "ch": "宝",
+   "col": "#6a8a5a",
+   "short": "宝を手にして、人々に分け与える菩薩。",
+   "keys": [
+    "心の安らぎ",
+    "願いごと"
+   ],
+   "tags": [
+    "胎蔵界",
+    "地蔵院"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の地蔵院"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>宝手菩薩</strong>は、宝を手にして、人々に分け与える菩薩。",
+   "cards": [
+    [
+     "宝",
+     "宝手",
+     "地蔵院の守り",
+     "#6a8a5a"
+    ],
+    [
+     "安",
+     "心の安らぎ",
+     "おだやかに",
+     "#3f9b8a"
+    ],
+    [
+     "願",
+     "願いごと",
+     "願いをかなえる",
+     "#c99a00"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "手に宝珠をもち、人々の願いに応じて宝を施す菩薩とされます。胎蔵界曼荼羅では、地蔵菩薩を中心とする地蔵院に並ぶ菩薩の一人です。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "地蔵菩薩",
+       "地蔵院の中心",
+       "jizo"
+      ],
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, 宝手菩薩, holding a jewel, gentle face, green and gold palette, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "癒やし",
+     "守護"
+    ],
+    []
+   ],
+   "sym": "宝手菩薩"
+  },
+  {
+   "no": "B06590",
+   "id": "hyakuhachihi",
+   "name": "一百八臂金剛蔵王菩薩",
+   "yomi": "いっぴゃくはっぴこんごうぞうおうぼさつ",
+   "kind": "仏",
+   "ch": "臂",
+   "col": "#8a3a5a",
+   "short": "108本の腕をもつ、胎蔵界曼荼羅でいちばん腕の多い菩薩。",
+   "keys": [
+    "厄除け",
+    "願いごと"
+   ],
+   "tags": [
+    "胎蔵界",
+    "虚空蔵院"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の虚空蔵院"
+    ],
+    [
+     "姿",
+     "108本の腕と多くの顔をもつ"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>一百八臂金剛蔵王菩薩</strong>は、108本の腕をもつ、胎蔵界曼荼羅でいちばん腕の多い菩薩。",
+   "cards": [
+    [
+     "臂",
+     "百八の力",
+     "煩悩を打ち破る",
+     "#8a3a5a"
+    ],
+    [
+     "厄",
+     "厄除け",
+     "災いを遠ざける",
+     "#5a6a8a"
+    ],
+    [
+     "願",
+     "願いごと",
+     "願いをかなえる",
+     "#c99a00"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "胎蔵界曼荼羅の虚空蔵院の端に描かれる、108本の腕をもつ菩薩です。108は煩悩の数とされ、多くの腕にさまざまな持物をもって、あらゆる煩悩を打ち破る力を表すと考えられています。修験道の蔵王権現とは別の尊です。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "虚空蔵菩薩",
+       "虚空蔵院の中心",
+       "kokuzo"
+      ],
+      [
+       "108",
+       "煩悩の数",
+       "n108"
+      ],
+      [
+       "千手観音",
+       "同じ虚空蔵院の多臂の尊",
+       "senju"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, a bodhisattva with one hundred and eight arms holding many ritual implements, multiple faces, fierce yet compassionate, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "守護",
+     "勇気"
+    ],
+    []
+   ],
+   "sym": "百八の腕"
+  },
+  {
+   "no": "B06680",
+   "id": "jie",
+   "name": "地慧童子",
+   "yomi": "じえどうじ",
+   "kind": "仏",
+   "ch": "地",
+   "col": "#d0a060",
+   "short": "文殊菩薩に仕える五人の使者（文殊五使者）の一人。",
+   "keys": [
+    "学業",
+    "縁結び"
+   ],
+   "tags": [
+    "胎蔵界",
+    "文殊院",
+    "文殊五使者"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の文殊院"
+    ],
+    [
+     "名前の意味",
+     "「大地の智慧」と解釈される"
+    ],
+    [
+     "グループ",
+     "文殊五使者（八大童子に数える資料もある）"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>地慧童子</strong>は、文殊菩薩に仕える五人の使者（文殊五使者）の一人。",
+   "cards": [
+    [
+     "地",
+     "文殊の使い",
+     "智慧を届ける",
+     "#d0a060"
+    ],
+    [
+     "学",
+     "学業",
+     "知恵と学び",
+     "#2f6fd6"
+    ],
+    [
+     "縁",
+     "縁結び",
+     "よい出会い",
+     "#d6489a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "文殊菩薩の使者として、文殊院に描かれる童子です。計設尼・優波計設尼・質多羅・地慧・召請の五人を「文殊五使者」と呼び、文殊菩薩の智慧のはたらきを人々に届けるとされます。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "文殊菩薩",
+       "仕える菩薩",
+       "monju"
+      ],
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。『文殊師利根本儀軌』系の資料。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, 地慧童子, a youthful attendant child of Manjusri holding a small staff, golden light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "知恵",
+     "遊び心"
+    ],
+    []
+   ],
+   "sym": "地慧童子"
+  },
+  {
+   "no": "B06470",
+   "id": "jihassho",
+   "name": "慈発生菩薩",
+   "yomi": "じはっしょうぼさつ",
+   "kind": "仏",
+   "ch": "慈",
+   "col": "#5a7aa0",
+   "short": "慈しみの心を人々の中に生み出す菩薩。",
+   "keys": [
+    "心の安らぎ",
+    "厄除け"
+   ],
+   "tags": [
+    "胎蔵界",
+    "除蓋障院"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の除蓋障院"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>慈発生菩薩</strong>は、慈しみの心を人々の中に生み出す菩薩。",
+   "cards": [
+    [
+     "慈",
+     "慈発生",
+     "心の蓋を除く",
+     "#5a7aa0"
+    ],
+    [
+     "安",
+     "心の安らぎ",
+     "おだやかに",
+     "#3f9b8a"
+    ],
+    [
+     "厄",
+     "厄除け",
+     "災いを遠ざける",
+     "#5a6a8a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "人々の中に慈しみの心を生み出し、育てる菩薩です。胎蔵界曼荼羅では、除蓋障菩薩を中心とする除蓋障院に並ぶ菩薩の一人です。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "除蓋障菩薩",
+       "除蓋障院の中心",
+       "jogaisho"
+      ],
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, 慈発生菩薩, calm compassionate face, blue and gold palette, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "癒やし",
+     "浄化"
+    ],
+    []
+   ],
+   "sym": "慈発生菩薩"
+  },
+  {
+   "no": "B06360",
+   "id": "jiji",
+   "name": "持地菩薩",
+   "yomi": "じじぼさつ",
+   "kind": "仏",
+   "ch": "地",
+   "col": "#6a8a5a",
+   "short": "大地のように、すべてを支え保つ菩薩。",
+   "keys": [
+    "心の安らぎ",
+    "願いごと"
+   ],
+   "tags": [
+    "胎蔵界",
+    "地蔵院"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の地蔵院"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>持地菩薩</strong>は、大地のように、すべてを支え保つ菩薩。",
+   "cards": [
+    [
+     "地",
+     "持地",
+     "地蔵院の守り",
+     "#6a8a5a"
+    ],
+    [
+     "安",
+     "心の安らぎ",
+     "おだやかに",
+     "#3f9b8a"
+    ],
+    [
+     "願",
+     "願いごと",
+     "願いをかなえる",
+     "#c99a00"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "大地がすべてのものを載せて支えるように、人々を支え守る菩薩とされます。名前の「持地」は大地を保つという意味です。胎蔵界曼荼羅では、地蔵菩薩を中心とする地蔵院に並ぶ菩薩の一人です。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "地蔵菩薩",
+       "地蔵院の中心",
+       "jizo"
+      ],
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, 持地菩薩, holding a jewel, gentle face, green and gold palette, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "癒やし",
+     "守護"
+    ],
+    []
+   ],
+   "sym": "持地菩薩"
+  },
+  {
+   "no": "B06410",
+   "id": "joissaiyumyo",
+   "name": "除一切憂冥菩薩",
+   "yomi": "じょいっさいゆうみょうぼさつ",
+   "kind": "仏",
+   "ch": "憂",
+   "col": "#6a8a5a",
+   "short": "すべての憂いと心の闇を取り除く菩薩。",
+   "keys": [
+    "心の安らぎ",
+    "願いごと"
+   ],
+   "tags": [
+    "胎蔵界",
+    "地蔵院",
+    "賢劫十六尊"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の地蔵院"
+    ],
+    [
+     "金剛界では",
+     "賢劫十六尊の一人"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>除一切憂冥菩薩</strong>は、すべての憂いと心の闇を取り除く菩薩。",
+   "cards": [
+    [
+     "憂",
+     "除一切憂冥",
+     "地蔵院の守り",
+     "#6a8a5a"
+    ],
+    [
+     "安",
+     "心の安らぎ",
+     "おだやかに",
+     "#3f9b8a"
+    ],
+    [
+     "願",
+     "願いごと",
+     "願いをかなえる",
+     "#c99a00"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "人々の心の憂い（なやみ）と闇を取り除く菩薩です。金剛界曼荼羅の賢劫十六尊では「除憂闇菩薩」と呼ばれます。胎蔵界曼荼羅では、地蔵菩薩を中心とする地蔵院に並ぶ菩薩の一人です。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "地蔵菩薩",
+       "地蔵院の中心",
+       "jizo"
+      ],
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ],
+      [
+       "賢劫十六尊",
+       "金剛界のメンバー",
+       "kengo16"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, 除一切憂冥菩薩, holding a jewel, gentle face, green and gold palette, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "癒やし",
+     "守護"
+    ],
+    []
+   ],
+   "sym": "除一切憂冥菩薩"
+  },
+  {
+   "no": "B06500",
+   "id": "kaiharamitsu",
+   "name": "戒波羅蜜菩薩",
+   "yomi": "かいはらみつぼさつ",
+   "kind": "仏",
+   "ch": "戒",
+   "col": "#8a6ab0",
+   "short": "菩薩の修行「十波羅蜜」のうち、持戒（いましめを守ること）を表す菩薩。",
+   "keys": [
+    "学業",
+    "願いごと"
+   ],
+   "tags": [
+    "胎蔵界",
+    "虚空蔵院",
+    "十波羅蜜"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の虚空蔵院"
+    ],
+    [
+     "表す徳",
+     "持戒（いましめを守ること）"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>戒波羅蜜菩薩</strong>は、菩薩の修行「十波羅蜜」のうち、持戒（いましめを守ること）を表す菩薩。",
+   "cards": [
+    [
+     "戒",
+     "持戒",
+     "十波羅蜜の修行",
+     "#8a6ab0"
+    ],
+    [
+     "学",
+     "学業",
+     "知恵と学び",
+     "#2f6fd6"
+    ],
+    [
+     "願",
+     "願いごと",
+     "願いをかなえる",
+     "#c99a00"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "波羅蜜は、悟りの岸へ渡るための菩薩の修行です。六波羅蜜（布施・持戒・忍辱・精進・禅定・智慧）に方便・願・力・智を加えた十波羅蜜を、胎蔵界曼荼羅の虚空蔵院では十人の女性的な姿の菩薩として表します。戒波羅蜜菩薩は「持戒（いましめを守ること）」、つまりいましめを守り、正しい行いをすることを表します。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "虚空蔵菩薩",
+       "虚空蔵院の中心",
+       "kokuzo"
+      ],
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, a graceful female-form bodhisattva embodying the perfection of 持戒（いましめを守ること）, purple and gold palette, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "知恵",
+     "勇気"
+    ],
+    []
+   ],
+   "sym": "持戒"
+  },
+  {
+   "no": "B15850",
+   "id": "keikokuten",
+   "name": "熒惑天",
+   "yomi": "けいこくてん",
+   "kind": "仏",
+   "ch": "熒",
+   "col": "#7a5a3a",
+   "short": "火星（熒惑星）を神格化した天。",
+   "keys": [
+    "厄除け"
+   ],
+   "tags": [
+    "金剛界",
+    "金剛界二十天",
+    "天部"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（天部）"
+    ],
+    [
+     "位置",
+     "金剛界曼荼羅の外周（金剛界二十天）"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>熒惑天</strong>は、火星（熒惑星）を神格化した天。",
+   "cards": [
+    [
+     "熒",
+     "熒惑天の守り",
+     "仏法を守る",
+     "#7a5a3a"
+    ],
+    [
+     "厄",
+     "厄除け",
+     "災いを遠ざける",
+     "#5a6a8a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "金剛界曼荼羅の外側の区画には、仏法を守る二十の天（金剛界二十天）が描かれます。熒惑天はその一尊です。中国で火星を「熒惑（けいこく）」と呼んだことによる名前で、火星の神です。九曜では火曜星にあたります。",
+   "secs": [],
+   "rel": [
+    [
+     "金剛界曼荼羅のほとけ",
+     {
+      "$ref": "RKONGO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "金剛界二十天",
+       "二十天のグループ",
+       "nijutten"
+      ],
+      [
+       "金剛界曼荼羅",
+       "描かれる曼荼羅",
+       "kongokai"
+      ],
+      [
+       "九曜",
+       "星の神々",
+       "kuyo"
+      ],
+      [
+       "マンガラ",
+       "インドの火星の神",
+       "mangala"
+      ],
+      [
+       "火星",
+       "惑星",
+       "mars"
+      ]
+     ]
+    ]
+   ],
+   "src": "『金剛頂経』系の儀軌、現図金剛界曼荼羅（成身会）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf, 熒惑天, a guardian deva of the outer court of the Vajradhatu mandala, dignified, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "守護"
+    ],
+    []
+   ],
+   "sym": "熒惑天"
+  },
+  {
+   "no": "B06650",
+   "id": "keishani",
+   "name": "計設尼童子",
+   "yomi": "けいしゃにどうじ",
+   "kind": "仏",
+   "ch": "髪",
+   "col": "#d0a060",
+   "short": "文殊菩薩に仕える五人の使者（文殊五使者）の一人。",
+   "keys": [
+    "学業",
+    "縁結び"
+   ],
+   "tags": [
+    "胎蔵界",
+    "文殊院",
+    "文殊五使者"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の文殊院"
+    ],
+    [
+     "名前の意味",
+     "「髪の美しい者」と解釈される"
+    ],
+    [
+     "グループ",
+     "文殊五使者（八大童子に数える資料もある）"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>計設尼童子</strong>は、文殊菩薩に仕える五人の使者（文殊五使者）の一人。",
+   "cards": [
+    [
+     "髪",
+     "文殊の使い",
+     "智慧を届ける",
+     "#d0a060"
+    ],
+    [
+     "学",
+     "学業",
+     "知恵と学び",
+     "#2f6fd6"
+    ],
+    [
+     "縁",
+     "縁結び",
+     "よい出会い",
+     "#d6489a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "文殊菩薩の使者として、文殊院に描かれる童子です。計設尼・優波計設尼・質多羅・地慧・召請の五人を「文殊五使者」と呼び、文殊菩薩の智慧のはたらきを人々に届けるとされます。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "文殊菩薩",
+       "仕える菩薩",
+       "monju"
+      ],
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。『文殊師利根本儀軌』系の資料。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, 計設尼童子, a youthful attendant child of Manjusri holding a small staff, golden light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "知恵",
+     "遊び心"
+    ],
+    []
+   ],
+   "sym": "計設尼童子"
+  },
+  {
+   "no": "B06370",
+   "id": "kengojinshin",
+   "name": "堅固深心菩薩",
+   "yomi": "けんごじんしんぼさつ",
+   "kind": "仏",
+   "ch": "堅",
+   "col": "#6a8a5a",
+   "short": "ゆるがない深い心（菩提心）を表す菩薩。",
+   "keys": [
+    "心の安らぎ",
+    "願いごと"
+   ],
+   "tags": [
+    "胎蔵界",
+    "地蔵院"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の地蔵院"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>堅固深心菩薩</strong>は、ゆるがない深い心（菩提心）を表す菩薩。",
+   "cards": [
+    [
+     "堅",
+     "堅固深心",
+     "地蔵院の守り",
+     "#6a8a5a"
+    ],
+    [
+     "安",
+     "心の安らぎ",
+     "おだやかに",
+     "#3f9b8a"
+    ],
+    [
+     "願",
+     "願いごと",
+     "願いをかなえる",
+     "#c99a00"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "悟りを求める心（菩提心）が金剛のように堅く、深いことを表す菩薩です。胎蔵界曼荼羅では、地蔵菩薩を中心とする地蔵院に並ぶ菩薩の一人です。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "地蔵菩薩",
+       "地蔵院の中心",
+       "jizo"
+      ],
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, 堅固深心菩薩, holding a jewel, gentle face, green and gold palette, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "癒やし",
+     "守護"
+    ],
+    []
+   ],
+   "sym": "堅固深心菩薩"
+  },
+  {
+   "no": "B06700",
+   "id": "kokumuku",
+   "name": "虚空無垢持金剛菩薩",
+   "yomi": "こくうむくじこんごうぼさつ",
+   "kind": "仏",
+   "ch": "空",
+   "col": "#5a8ac0",
+   "short": "空のようにけがれのない、金剛杵をもつ菩薩。",
+   "keys": [
+    "厄除け",
+    "心の安らぎ"
+   ],
+   "tags": [
+    "胎蔵界",
+    "金剛手院"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の金剛手院"
+    ],
+    [
+     "持物",
+     "金剛杵"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>虚空無垢持金剛菩薩</strong>は、空のようにけがれのない、金剛杵をもつ菩薩。",
+   "cards": [
+    [
+     "空",
+     "澄んだ心",
+     "けがれのない智慧",
+     "#5a8ac0"
+    ],
+    [
+     "厄",
+     "厄除け",
+     "災いを遠ざける",
+     "#5a6a8a"
+    ],
+    [
+     "安",
+     "心の安らぎ",
+     "おだやかに",
+     "#3f9b8a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "金剛薩埵を中心とする金剛手院に描かれる菩薩の一人で、虚空（大空）のようにけがれのない心と、金剛杵が表すかたい智慧を合わせもつとされます。台帳では「虚空無垢菩薩」として挙がっていた尊です。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "金剛薩埵",
+       "金剛手院の中心",
+       "kongosatta"
+      ],
+      [
+       "金剛杵",
+       "持物",
+       "vajra"
+      ],
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, a bodhisattva holding a vajra, clear sky-like serenity, blue and gold palette, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "浄化",
+     "守護"
+    ],
+    []
+   ],
+   "sym": "金剛杵と虚空"
+  },
+  {
+   "no": "B06620",
+   "id": "komo",
+   "name": "光網菩薩",
+   "yomi": "こうもうぼさつ",
+   "kind": "仏",
+   "ch": "網",
+   "col": "#c0a040",
+   "short": "光の網で人々を包み救う菩薩。網明菩薩とも。",
+   "keys": [
+    "学業",
+    "心の安らぎ"
+   ],
+   "tags": [
+    "胎蔵界",
+    "文殊院",
+    "賢劫十六尊"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の文殊院"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>光網菩薩</strong>は、光の網で人々を包み救う菩薩。網明菩薩とも。",
+   "cards": [
+    [
+     "網",
+     "光網",
+     "文殊の智慧に従う",
+     "#c0a040"
+    ],
+    [
+     "学",
+     "学業",
+     "知恵と学び",
+     "#2f6fd6"
+    ],
+    [
+     "安",
+     "心の安らぎ",
+     "おだやかに",
+     "#3f9b8a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "文殊菩薩につき従う菩薩で、光の網（網明）で人々を照らし救うとされます。金剛界曼荼羅では賢劫十六尊の一人「網明菩薩（光網菩薩）」にあたります。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "文殊菩薩",
+       "文殊院の中心",
+       "monju"
+      ],
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ],
+      [
+       "賢劫十六尊",
+       "金剛界のメンバー",
+       "kengo16"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, 光網菩薩, a youthful bodhisattva with golden light, wisdom of Manjusri, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "知恵",
+     "浄化"
+    ],
+    []
+   ],
+   "sym": "光網菩薩"
+  },
+  {
+   "no": "B15860",
+   "id": "kongoeten",
+   "name": "金剛衣天",
+   "yomi": "こんごうえてん",
+   "kind": "仏",
+   "ch": "衣",
+   "col": "#7a5a3a",
+   "short": "金剛界二十天の一尊。",
+   "keys": [
+    "厄除け"
+   ],
+   "tags": [
+    "金剛界",
+    "金剛界二十天",
+    "天部"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（天部）"
+    ],
+    [
+     "位置",
+     "金剛界曼荼羅の外周（金剛界二十天）"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>金剛衣天</strong>は、金剛界二十天の一尊。",
+   "cards": [
+    [
+     "衣",
+     "金剛衣天の守り",
+     "仏法を守る",
+     "#7a5a3a"
+    ],
+    [
+     "厄",
+     "厄除け",
+     "災いを遠ざける",
+     "#5a6a8a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "金剛界曼荼羅の外側の区画には、仏法を守る二十の天（金剛界二十天）が描かれます。金剛衣天はその一尊です。衣に関わる名をもつ天ですが、伝わることは多くありません。",
+   "secs": [],
+   "rel": [
+    [
+     "金剛界曼荼羅のほとけ",
+     {
+      "$ref": "RKONGO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "金剛界二十天",
+       "二十天のグループ",
+       "nijutten"
+      ],
+      [
+       "金剛界曼荼羅",
+       "描かれる曼荼羅",
+       "kongokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『金剛頂経』系の儀軌、現図金剛界曼荼羅（成身会）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf, 金剛衣天, a guardian deva of the outer court of the Vajradhatu mandala, dignified, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "守護"
+    ],
+    []
+   ],
+   "sym": "金剛衣天"
+  },
+  {
+   "no": "B15830",
+   "id": "kongojikiten",
+   "name": "金剛食天",
+   "yomi": "こんごうじきてん",
+   "kind": "仏",
+   "ch": "食",
+   "col": "#7a5a3a",
+   "short": "金剛界二十天の一尊。",
+   "keys": [
+    "厄除け"
+   ],
+   "tags": [
+    "金剛界",
+    "金剛界二十天",
+    "天部"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（天部）"
+    ],
+    [
+     "位置",
+     "金剛界曼荼羅の外周（金剛界二十天）"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>金剛食天</strong>は、金剛界二十天の一尊。",
+   "cards": [
+    [
+     "食",
+     "金剛食天の守り",
+     "仏法を守る",
+     "#7a5a3a"
+    ],
+    [
+     "厄",
+     "厄除け",
+     "災いを遠ざける",
+     "#5a6a8a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "金剛界曼荼羅の外側の区画には、仏法を守る二十の天（金剛界二十天）が描かれます。金剛食天はその一尊です。食べものに関わる名をもつ天ですが、伝わることは多くありません。",
+   "secs": [],
+   "rel": [
+    [
+     "金剛界曼荼羅のほとけ",
+     {
+      "$ref": "RKONGO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "金剛界二十天",
+       "二十天のグループ",
+       "nijutten"
+      ],
+      [
+       "金剛界曼荼羅",
+       "描かれる曼荼羅",
+       "kongokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『金剛頂経』系の儀軌、現図金剛界曼荼羅（成身会）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf, 金剛食天, a guardian deva of the outer court of the Vajradhatu mandala, dignified, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "守護"
+    ],
+    []
+   ],
+   "sym": "金剛食天"
+  },
+  {
+   "no": "B15870",
+   "id": "kongomenten",
+   "name": "金剛面天",
+   "yomi": "こんごうめんてん",
+   "kind": "仏",
+   "ch": "面",
+   "col": "#7a5a3a",
+   "short": "猪の顔をもつとされる天。",
+   "keys": [
+    "厄除け"
+   ],
+   "tags": [
+    "金剛界",
+    "金剛界二十天",
+    "天部"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（天部）"
+    ],
+    [
+     "位置",
+     "金剛界曼荼羅の外周（金剛界二十天）"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>金剛面天</strong>は、猪の顔をもつとされる天。",
+   "cards": [
+    [
+     "面",
+     "金剛面天の守り",
+     "仏法を守る",
+     "#7a5a3a"
+    ],
+    [
+     "厄",
+     "厄除け",
+     "災いを遠ざける",
+     "#5a6a8a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "金剛界曼荼羅の外側の区画には、仏法を守る二十の天（金剛界二十天）が描かれます。金剛面天はその一尊です。猪の顔で表される天で、ヒンドゥー教の女神ヴァーラーヒー（猪の顔の女神）や、ヴィシュヌの化身ヴァラーハと結びつける説があります。",
+   "secs": [],
+   "rel": [
+    [
+     "金剛界曼荼羅のほとけ",
+     {
+      "$ref": "RKONGO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "金剛界二十天",
+       "二十天のグループ",
+       "nijutten"
+      ],
+      [
+       "金剛界曼荼羅",
+       "描かれる曼荼羅",
+       "kongokai"
+      ],
+      [
+       "ヴァラーハ",
+       "猪の化身",
+       "varaha"
+      ]
+     ]
+    ]
+   ],
+   "src": "『金剛頂経』系の儀軌、現図金剛界曼荼羅（成身会）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf, 金剛面天, a guardian deva of the outer court of the Vajradhatu mandala, dignified, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "守護"
+    ],
+    []
+   ],
+   "sym": "金剛面天"
+  },
+  {
+   "no": "B15820",
+   "id": "kongosaiten",
+   "name": "金剛摧天",
+   "yomi": "こんごうさいてん",
+   "kind": "仏",
+   "ch": "摧",
+   "col": "#7a5a3a",
+   "short": "金剛の力で悪をくだく天。",
+   "keys": [
+    "厄除け"
+   ],
+   "tags": [
+    "金剛界",
+    "金剛界二十天",
+    "天部"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（天部）"
+    ],
+    [
+     "位置",
+     "金剛界曼荼羅の外周（金剛界二十天）"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>金剛摧天</strong>は、金剛の力で悪をくだく天。",
+   "cards": [
+    [
+     "摧",
+     "金剛摧天の守り",
+     "仏法を守る",
+     "#7a5a3a"
+    ],
+    [
+     "厄",
+     "厄除け",
+     "災いを遠ざける",
+     "#5a6a8a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "金剛界曼荼羅の外側の区画には、仏法を守る二十の天（金剛界二十天）が描かれます。金剛摧天はその一尊です。名前のとおり、金剛のかたい力で悪をくだく天とされます。",
+   "secs": [],
+   "rel": [
+    [
+     "金剛界曼荼羅のほとけ",
+     {
+      "$ref": "RKONGO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "金剛界二十天",
+       "二十天のグループ",
+       "nijutten"
+      ],
+      [
+       "金剛界曼荼羅",
+       "描かれる曼荼羅",
+       "kongokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『金剛頂経』系の儀軌、現図金剛界曼荼羅（成身会）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf, 金剛摧天, a guardian deva of the outer court of the Vajradhatu mandala, dignified, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "守護"
+    ],
+    []
+   ],
+   "sym": "金剛摧天"
+  },
+  {
+   "no": "B06710",
+   "id": "kozo",
+   "name": "香象菩薩",
+   "yomi": "こうぞうぼさつ",
+   "kind": "仏",
+   "ch": "象",
+   "col": "#c0903a",
+   "short": "香りを放つ象のように、力強く人々を導く菩薩。",
+   "keys": [
+    "学業",
+    "開運"
+   ],
+   "tags": [
+    "金剛界",
+    "賢劫十六尊"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "金剛界曼荼羅の成身会などの外周（賢劫十六尊）"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>香象菩薩</strong>は、香りを放つ象のように、力強く人々を導く菩薩。",
+   "cards": [
+    [
+     "象",
+     "香象",
+     "賢劫の菩薩",
+     "#c0903a"
+    ],
+    [
+     "学",
+     "学業",
+     "知恵と学び",
+     "#2f6fd6"
+    ],
+    [
+     "開",
+     "開運",
+     "運をひらく",
+     "#c99a00"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "香りを放つ象（香象）は、力強く深い川も渡るとされ、その力で人々を悟りへ導く菩薩です。賢劫十六尊は、いまの時代（賢劫）に現れる千の仏を代表する十六の菩薩で、金剛界曼荼羅の外側の区画に描かれます。",
+   "secs": [],
+   "rel": [
+    [
+     "金剛界曼荼羅のほとけ",
+     {
+      "$ref": "RKONGO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "賢劫十六尊",
+       "十六尊のグループ",
+       "kengo16"
+      ],
+      [
+       "金剛界曼荼羅",
+       "描かれる曼荼羅",
+       "kongokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『金剛頂経』系の儀軌、現図金剛界曼荼羅（成身会）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, 香象菩薩, one of the sixteen bodhisattvas of the auspicious eon, golden aura, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "知恵",
+     "勇気"
+    ],
+    []
+   ],
+   "sym": "香象菩薩"
+  },
+  {
+   "no": "B06440",
+   "id": "kugoe",
+   "name": "救護慧菩薩",
+   "yomi": "くごえぼさつ",
+   "kind": "仏",
+   "ch": "救",
+   "col": "#5a7aa0",
+   "short": "智慧によって人々を救い護る菩薩。",
+   "keys": [
+    "心の安らぎ",
+    "厄除け"
+   ],
+   "tags": [
+    "胎蔵界",
+    "除蓋障院"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の除蓋障院"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>救護慧菩薩</strong>は、智慧によって人々を救い護る菩薩。",
+   "cards": [
+    [
+     "救",
+     "救護慧",
+     "心の蓋を除く",
+     "#5a7aa0"
+    ],
+    [
+     "安",
+     "心の安らぎ",
+     "おだやかに",
+     "#3f9b8a"
+    ],
+    [
+     "厄",
+     "厄除け",
+     "災いを遠ざける",
+     "#5a6a8a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "苦しむ人々を、智慧のはたらきで救い護る菩薩です。胎蔵界曼荼羅では、除蓋障菩薩を中心とする除蓋障院に並ぶ菩薩の一人です。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "除蓋障菩薩",
+       "除蓋障院の中心",
+       "jogaisho"
+      ],
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, 救護慧菩薩, calm compassionate face, blue and gold palette, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "癒やし",
+     "浄化"
+    ],
+    []
+   ],
+   "sym": "救護慧菩薩"
+  },
+  {
+   "no": "B15810",
+   "id": "kumaraten",
+   "name": "倶摩羅天",
+   "yomi": "くまらてん",
+   "kind": "仏",
+   "ch": "童",
+   "col": "#7a5a3a",
+   "short": "ヒンドゥー教の軍神スカンダ（クマーラ）が仏教に取り入れられた天。",
+   "keys": [
+    "厄除け"
+   ],
+   "tags": [
+    "金剛界",
+    "金剛界二十天",
+    "天部"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（天部）"
+    ],
+    [
+     "位置",
+     "金剛界曼荼羅の外周（金剛界二十天）"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>倶摩羅天</strong>は、ヒンドゥー教の軍神スカンダ（クマーラ）が仏教に取り入れられた天。",
+   "cards": [
+    [
+     "童",
+     "倶摩羅天の守り",
+     "仏法を守る",
+     "#7a5a3a"
+    ],
+    [
+     "厄",
+     "厄除け",
+     "災いを遠ざける",
+     "#5a6a8a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "金剛界曼荼羅の外側の区画には、仏法を守る二十の天（金剛界二十天）が描かれます。倶摩羅天はその一尊です。名前はサンスクリット語のクマーラ（童子）で、ヒンドゥー教の軍神スカンダの別名です。",
+   "secs": [],
+   "rel": [
+    [
+     "金剛界曼荼羅のほとけ",
+     {
+      "$ref": "RKONGO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "金剛界二十天",
+       "二十天のグループ",
+       "nijutten"
+      ],
+      [
+       "金剛界曼荼羅",
+       "描かれる曼荼羅",
+       "kongokai"
+      ],
+      [
+       "スカンダ",
+       "ヒンドゥー教でのもとの神",
+       "skanda"
+      ],
+      [
+       "韋駄天",
+       "同じくスカンダに由来する天",
+       "idaten"
+      ]
+     ]
+    ]
+   ],
+   "src": "『金剛頂経』系の儀軌、現図金剛界曼荼羅（成身会）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf, 倶摩羅天, a guardian deva of the outer court of the Vajradhatu mandala, dignified, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "守護"
+    ],
+    []
+   ],
+   "sym": "倶摩羅天"
+  },
+  {
+   "no": "B06640",
+   "id": "mukuko",
+   "name": "無垢光菩薩",
+   "yomi": "むくこうぼさつ",
+   "kind": "仏",
+   "ch": "垢",
+   "col": "#c0a040",
+   "short": "けがれのない光を放つ、童子の姿の菩薩。",
+   "keys": [
+    "学業",
+    "心の安らぎ"
+   ],
+   "tags": [
+    "胎蔵界",
+    "文殊院"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の文殊院"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>無垢光菩薩</strong>は、けがれのない光を放つ、童子の姿の菩薩。",
+   "cards": [
+    [
+     "垢",
+     "無垢光",
+     "文殊の智慧に従う",
+     "#c0a040"
+    ],
+    [
+     "学",
+     "学業",
+     "知恵と学び",
+     "#2f6fd6"
+    ],
+    [
+     "安",
+     "心の安らぎ",
+     "おだやかに",
+     "#3f9b8a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "文殊菩薩の近くに描かれる、けがれのない（無垢）光の菩薩で、童子のような姿で表されます。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "文殊菩薩",
+       "文殊院の中心",
+       "monju"
+      ],
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, 無垢光菩薩, a youthful bodhisattva with golden light, wisdom of Manjusri, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "知恵",
+     "浄化"
+    ],
+    []
+   ],
+   "sym": "無垢光菩薩"
+  },
+  {
+   "no": "B06740",
+   "id": "muryoko_bosatsu",
+   "name": "無量光菩薩",
+   "yomi": "むりょうこうぼさつ",
+   "kind": "仏",
+   "ch": "光",
+   "col": "#c0903a",
+   "short": "はかりしれない光を放つ菩薩。",
+   "keys": [
+    "学業",
+    "開運"
+   ],
+   "tags": [
+    "金剛界",
+    "賢劫十六尊"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "金剛界曼荼羅の成身会などの外周（賢劫十六尊）"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>無量光菩薩</strong>は、はかりしれない光を放つ菩薩。",
+   "cards": [
+    [
+     "光",
+     "無量光",
+     "賢劫の菩薩",
+     "#c0903a"
+    ],
+    [
+     "学",
+     "学業",
+     "知恵と学び",
+     "#2f6fd6"
+    ],
+    [
+     "開",
+     "開運",
+     "運をひらく",
+     "#c99a00"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "はかりしれない（無量）光で人々を照らす菩薩です。阿弥陀如来の別名「無量光仏」とは別の尊です。賢劫十六尊は、いまの時代（賢劫）に現れる千の仏を代表する十六の菩薩で、金剛界曼荼羅の外側の区画に描かれます。",
+   "secs": [],
+   "rel": [
+    [
+     "金剛界曼荼羅のほとけ",
+     {
+      "$ref": "RKONGO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "賢劫十六尊",
+       "十六尊のグループ",
+       "kengo16"
+      ],
+      [
+       "金剛界曼荼羅",
+       "描かれる曼荼羅",
+       "kongokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『金剛頂経』系の儀軌、現図金剛界曼荼羅（成身会）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, 無量光菩薩, one of the sixteen bodhisattvas of the auspicious eon, golden aura, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "知恵",
+     "勇気"
+    ],
+    []
+   ],
+   "sym": "無量光菩薩"
+  },
+  {
+   "no": "B06510",
+   "id": "ninharamitsu",
+   "name": "忍辱波羅蜜菩薩",
+   "yomi": "にんにくはらみつぼさつ",
+   "kind": "仏",
+   "ch": "忍",
+   "col": "#8a6ab0",
+   "short": "菩薩の修行「十波羅蜜」のうち、忍辱（たえしのぶこと）を表す菩薩。",
+   "keys": [
+    "学業",
+    "願いごと"
+   ],
+   "tags": [
+    "胎蔵界",
+    "虚空蔵院",
+    "十波羅蜜"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の虚空蔵院"
+    ],
+    [
+     "表す徳",
+     "忍辱（たえしのぶこと）"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>忍辱波羅蜜菩薩</strong>は、菩薩の修行「十波羅蜜」のうち、忍辱（たえしのぶこと）を表す菩薩。",
+   "cards": [
+    [
+     "忍",
+     "忍辱",
+     "十波羅蜜の修行",
+     "#8a6ab0"
+    ],
+    [
+     "学",
+     "学業",
+     "知恵と学び",
+     "#2f6fd6"
+    ],
+    [
+     "願",
+     "願いごと",
+     "願いをかなえる",
+     "#c99a00"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "波羅蜜は、悟りの岸へ渡るための菩薩の修行です。六波羅蜜（布施・持戒・忍辱・精進・禅定・智慧）に方便・願・力・智を加えた十波羅蜜を、胎蔵界曼荼羅の虚空蔵院では十人の女性的な姿の菩薩として表します。忍辱波羅蜜菩薩は「忍辱（たえしのぶこと）」、つまりはずかしめや苦しみにたえ、怒らないことを表します。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "虚空蔵菩薩",
+       "虚空蔵院の中心",
+       "kokuzo"
+      ],
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, a graceful female-form bodhisattva embodying the perfection of 忍辱（たえしのぶこと）, purple and gold palette, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "知恵",
+     "勇気"
+    ],
+    []
+   ],
+   "sym": "忍辱"
+  },
+  {
+   "no": "B06570",
+   "id": "rikiharamitsu",
+   "name": "力波羅蜜菩薩",
+   "yomi": "りきはらみつぼさつ",
+   "kind": "仏",
+   "ch": "力",
+   "col": "#8a6ab0",
+   "short": "菩薩の修行「十波羅蜜」のうち、力（つよさ）を表す菩薩。",
+   "keys": [
+    "学業",
+    "願いごと"
+   ],
+   "tags": [
+    "胎蔵界",
+    "虚空蔵院",
+    "十波羅蜜"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の虚空蔵院"
+    ],
+    [
+     "表す徳",
+     "力（つよさ）"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>力波羅蜜菩薩</strong>は、菩薩の修行「十波羅蜜」のうち、力（つよさ）を表す菩薩。",
+   "cards": [
+    [
+     "力",
+     "力",
+     "十波羅蜜の修行",
+     "#8a6ab0"
+    ],
+    [
+     "学",
+     "学業",
+     "知恵と学び",
+     "#2f6fd6"
+    ],
+    [
+     "願",
+     "願いごと",
+     "願いをかなえる",
+     "#c99a00"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "波羅蜜は、悟りの岸へ渡るための菩薩の修行です。六波羅蜜（布施・持戒・忍辱・精進・禅定・智慧）に方便・願・力・智を加えた十波羅蜜を、胎蔵界曼荼羅の虚空蔵院では十人の女性的な姿の菩薩として表します。力波羅蜜菩薩は「力（つよさ）」、つまり正しい判断と修行をつらぬく力を表します。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "虚空蔵菩薩",
+       "虚空蔵院の中心",
+       "kokuzo"
+      ],
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, a graceful female-form bodhisattva embodying the perfection of 力（つよさ）, purple and gold palette, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "知恵",
+     "勇気"
+    ],
+    []
+   ],
+   "sym": "力"
+  },
+  {
+   "no": "B06420",
+   "id": "semui",
+   "name": "施無畏菩薩",
+   "yomi": "せむいぼさつ",
+   "kind": "仏",
+   "ch": "畏",
+   "col": "#5a7aa0",
+   "short": "人々から恐れを取り除き、安心を与える菩薩。",
+   "keys": [
+    "心の安らぎ",
+    "厄除け"
+   ],
+   "tags": [
+    "胎蔵界",
+    "除蓋障院"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の除蓋障院"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>施無畏菩薩</strong>は、人々から恐れを取り除き、安心を与える菩薩。",
+   "cards": [
+    [
+     "畏",
+     "施無畏",
+     "心の蓋を除く",
+     "#5a7aa0"
+    ],
+    [
+     "安",
+     "心の安らぎ",
+     "おだやかに",
+     "#3f9b8a"
+    ],
+    [
+     "厄",
+     "厄除け",
+     "災いを遠ざける",
+     "#5a6a8a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "「施無畏」は、おそれのない安心を施すという意味です。現図曼荼羅では「設無畏菩薩」と書かれることもあります。胎蔵界曼荼羅では、除蓋障菩薩を中心とする除蓋障院に並ぶ菩薩の一人です。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "除蓋障菩薩",
+       "除蓋障院の中心",
+       "jogaisho"
+      ],
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, 施無畏菩薩, calm compassionate face, blue and gold palette, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "癒やし",
+     "浄化"
+    ],
+    []
+   ],
+   "sym": "施無畏菩薩"
+  },
+  {
+   "no": "B06480",
+   "id": "shakushonetsuno",
+   "name": "折諸熱悩菩薩",
+   "yomi": "しゃくしょねつのうぼさつ",
+   "kind": "仏",
+   "ch": "涼",
+   "col": "#5a7aa0",
+   "short": "燃えるような悩みをくだき、心を涼やかにする菩薩。",
+   "keys": [
+    "心の安らぎ",
+    "厄除け"
+   ],
+   "tags": [
+    "胎蔵界",
+    "除蓋障院"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の除蓋障院"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>折諸熱悩菩薩</strong>は、燃えるような悩みをくだき、心を涼やかにする菩薩。",
+   "cards": [
+    [
+     "涼",
+     "折諸熱悩",
+     "心の蓋を除く",
+     "#5a7aa0"
+    ],
+    [
+     "安",
+     "心の安らぎ",
+     "おだやかに",
+     "#3f9b8a"
+    ],
+    [
+     "厄",
+     "厄除け",
+     "災いを遠ざける",
+     "#5a6a8a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "煩悩による燃えるような苦しみ（熱悩）をくだいて取り除く菩薩です。胎蔵界曼荼羅では、除蓋障菩薩を中心とする除蓋障院に並ぶ菩薩の一人です。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "除蓋障菩薩",
+       "除蓋障院の中心",
+       "jogaisho"
+      ],
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, 折諸熱悩菩薩, calm compassionate face, blue and gold palette, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "癒やし",
+     "浄化"
+    ],
+    []
+   ],
+   "sym": "折諸熱悩菩薩"
+  },
+  {
+   "no": "B06670",
+   "id": "shittara",
+   "name": "質多羅童子",
+   "yomi": "しったらどうじ",
+   "kind": "仏",
+   "ch": "彩",
+   "col": "#d0a060",
+   "short": "文殊菩薩に仕える五人の使者（文殊五使者）の一人。",
+   "keys": [
+    "学業",
+    "縁結び"
+   ],
+   "tags": [
+    "胎蔵界",
+    "文殊院",
+    "文殊五使者"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の文殊院"
+    ],
+    [
+     "名前の意味",
+     "「色とりどりの者」と解釈される"
+    ],
+    [
+     "グループ",
+     "文殊五使者（八大童子に数える資料もある）"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>質多羅童子</strong>は、文殊菩薩に仕える五人の使者（文殊五使者）の一人。",
+   "cards": [
+    [
+     "彩",
+     "文殊の使い",
+     "智慧を届ける",
+     "#d0a060"
+    ],
+    [
+     "学",
+     "学業",
+     "知恵と学び",
+     "#2f6fd6"
+    ],
+    [
+     "縁",
+     "縁結び",
+     "よい出会い",
+     "#d6489a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "文殊菩薩の使者として、文殊院に描かれる童子です。計設尼・優波計設尼・質多羅・地慧・召請の五人を「文殊五使者」と呼び、文殊菩薩の智慧のはたらきを人々に届けるとされます。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "文殊菩薩",
+       "仕える菩薩",
+       "monju"
+      ],
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。『文殊師利根本儀軌』系の資料。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, 質多羅童子, a youthful attendant child of Manjusri holding a small staff, golden light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "知恵",
+     "遊び心"
+    ],
+    []
+   ],
+   "sym": "質多羅童子"
+  },
+  {
+   "no": "B06520",
+   "id": "shojinharamitsu",
+   "name": "精進波羅蜜菩薩",
+   "yomi": "しょうじんはらみつぼさつ",
+   "kind": "仏",
+   "ch": "進",
+   "col": "#8a6ab0",
+   "short": "菩薩の修行「十波羅蜜」のうち、精進（努力）を表す菩薩。",
+   "keys": [
+    "学業",
+    "願いごと"
+   ],
+   "tags": [
+    "胎蔵界",
+    "虚空蔵院",
+    "十波羅蜜"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の虚空蔵院"
+    ],
+    [
+     "表す徳",
+     "精進（努力）"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>精進波羅蜜菩薩</strong>は、菩薩の修行「十波羅蜜」のうち、精進（努力）を表す菩薩。",
+   "cards": [
+    [
+     "進",
+     "精進",
+     "十波羅蜜の修行",
+     "#8a6ab0"
+    ],
+    [
+     "学",
+     "学業",
+     "知恵と学び",
+     "#2f6fd6"
+    ],
+    [
+     "願",
+     "願いごと",
+     "願いをかなえる",
+     "#c99a00"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "波羅蜜は、悟りの岸へ渡るための菩薩の修行です。六波羅蜜（布施・持戒・忍辱・精進・禅定・智慧）に方便・願・力・智を加えた十波羅蜜を、胎蔵界曼荼羅の虚空蔵院では十人の女性的な姿の菩薩として表します。精進波羅蜜菩薩は「精進（努力）」、つまりたゆまず努力を続けることを表します。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "虚空蔵菩薩",
+       "虚空蔵院の中心",
+       "kokuzo"
+      ],
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, a graceful female-form bodhisattva embodying the perfection of 精進（努力）, purple and gold palette, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "知恵",
+     "勇気"
+    ],
+    []
+   ],
+   "sym": "精進"
+  },
+  {
+   "no": "B06690",
+   "id": "shosho",
+   "name": "召請童子",
+   "yomi": "しょうしょうどうじ",
+   "kind": "仏",
+   "ch": "召",
+   "col": "#d0a060",
+   "short": "文殊菩薩に仕える五人の使者（文殊五使者）の一人。",
+   "keys": [
+    "学業",
+    "縁結び"
+   ],
+   "tags": [
+    "胎蔵界",
+    "文殊院",
+    "文殊五使者"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の文殊院"
+    ],
+    [
+     "名前の意味",
+     "「呼び寄せる者」と解釈される"
+    ],
+    [
+     "グループ",
+     "文殊五使者（八大童子に数える資料もある）"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>召請童子</strong>は、文殊菩薩に仕える五人の使者（文殊五使者）の一人。",
+   "cards": [
+    [
+     "召",
+     "文殊の使い",
+     "智慧を届ける",
+     "#d0a060"
+    ],
+    [
+     "学",
+     "学業",
+     "知恵と学び",
+     "#2f6fd6"
+    ],
+    [
+     "縁",
+     "縁結び",
+     "よい出会い",
+     "#d6489a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "文殊菩薩の使者として、文殊院に描かれる童子です。計設尼・優波計設尼・質多羅・地慧・召請の五人を「文殊五使者」と呼び、文殊菩薩の智慧のはたらきを人々に届けるとされます。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "文殊菩薩",
+       "仕える菩薩",
+       "monju"
+      ],
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。『文殊師利根本儀軌』系の資料。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, 召請童子, a youthful attendant child of Manjusri holding a small staff, golden light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "知恵",
+     "遊び心"
+    ],
+    []
+   ],
+   "sym": "召請童子"
+  },
+  {
+   "no": "B15840",
+   "id": "suiseiten",
+   "name": "彗星天",
+   "yomi": "すいせいてん",
+   "kind": "仏",
+   "ch": "彗",
+   "col": "#7a5a3a",
+   "short": "彗星を神格化した天。",
+   "keys": [
+    "厄除け"
+   ],
+   "tags": [
+    "金剛界",
+    "金剛界二十天",
+    "天部"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（天部）"
+    ],
+    [
+     "位置",
+     "金剛界曼荼羅の外周（金剛界二十天）"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>彗星天</strong>は、彗星を神格化した天。",
+   "cards": [
+    [
+     "彗",
+     "彗星天の守り",
+     "仏法を守る",
+     "#7a5a3a"
+    ],
+    [
+     "厄",
+     "厄除け",
+     "災いを遠ざける",
+     "#5a6a8a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "金剛界曼荼羅の外側の区画には、仏法を守る二十の天（金剛界二十天）が描かれます。彗星天はその一尊です。空を流れる彗星を神格化した天です。インド占星術のケートゥにあたるとする考えもあります。",
+   "secs": [],
+   "rel": [
+    [
+     "金剛界曼荼羅のほとけ",
+     {
+      "$ref": "RKONGO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "金剛界二十天",
+       "二十天のグループ",
+       "nijutten"
+      ],
+      [
+       "金剛界曼荼羅",
+       "描かれる曼荼羅",
+       "kongokai"
+      ],
+      [
+       "ケートゥ",
+       "彗星の神",
+       "ketu"
+      ],
+      [
+       "九曜",
+       "星の神々",
+       "kuyo"
+      ]
+     ]
+    ]
+   ],
+   "src": "『金剛頂経』系の儀軌、現図金剛界曼荼羅（成身会）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf, 彗星天, a guardian deva of the outer court of the Vajradhatu mandala, dignified, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "守護"
+    ],
+    []
+   ],
+   "sym": "彗星天"
+  },
+  {
+   "no": "B06660",
+   "id": "upakeishani",
+   "name": "優波計設尼童子",
+   "yomi": "うばけいしゃにどうじ",
+   "kind": "仏",
+   "ch": "髻",
+   "col": "#d0a060",
+   "short": "文殊菩薩に仕える五人の使者（文殊五使者）の一人。",
+   "keys": [
+    "学業",
+    "縁結び"
+   ],
+   "tags": [
+    "胎蔵界",
+    "文殊院",
+    "文殊五使者"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の文殊院"
+    ],
+    [
+     "名前の意味",
+     "「計設尼に次ぐ者」と解釈される"
+    ],
+    [
+     "グループ",
+     "文殊五使者（八大童子に数える資料もある）"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>優波計設尼童子</strong>は、文殊菩薩に仕える五人の使者（文殊五使者）の一人。",
+   "cards": [
+    [
+     "髻",
+     "文殊の使い",
+     "智慧を届ける",
+     "#d0a060"
+    ],
+    [
+     "学",
+     "学業",
+     "知恵と学び",
+     "#2f6fd6"
+    ],
+    [
+     "縁",
+     "縁結び",
+     "よい出会い",
+     "#d6489a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "文殊菩薩の使者として、文殊院に描かれる童子です。計設尼・優波計設尼・質多羅・地慧・召請の五人を「文殊五使者」と呼び、文殊菩薩の智慧のはたらきを人々に届けるとされます。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "文殊菩薩",
+       "仕える菩薩",
+       "monju"
+      ],
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。『文殊師利根本儀軌』系の資料。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, 優波計設尼童子, a youthful attendant child of Manjusri holding a small staff, golden light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "知恵",
+     "遊び心"
+    ],
+    []
+   ],
+   "sym": "優波計設尼童子"
+  },
+  {
+   "no": "B20320",
+   "id": "urubinrakasho",
+   "name": "優楼頻螺迦葉",
+   "yomi": "うるびんらかしょう",
+   "kind": "仏",
+   "ch": "迦",
+   "col": "#a06a3a",
+   "short": "釈迦の弟子となった三人の迦葉兄弟の長兄。",
+   "keys": [
+    "学業",
+    "心の安らぎ"
+   ],
+   "tags": [
+    "胎蔵界",
+    "遍知院",
+    "羅漢"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の遍知院"
+    ],
+    [
+     "もとは",
+     "火をまつる修行者（拝火教徒）の指導者"
+    ],
+    [
+     "きょうだい",
+     "伽耶迦葉、那提迦葉"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>優楼頻螺迦葉</strong>は、釈迦の弟子となった三人の迦葉兄弟の長兄。",
+   "cards": [
+    [
+     "帰",
+     "導き",
+     "新しい道へ",
+     "#a06a3a"
+    ],
+    [
+     "学",
+     "学業",
+     "知恵と学び",
+     "#2f6fd6"
+    ],
+    [
+     "安",
+     "心の安らぎ",
+     "おだやかに",
+     "#3f9b8a"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "もとは500人の弟子をもつ、火をまつる修行者の指導者でした。釈迦が神通力で火の龍を鎮めるのを見て弟子となり、弟の那提迦葉・伽耶迦葉もそれぞれの弟子とともに従ったため、教団は一度に1,000人ほど増えたと伝えられます。十大弟子の摩訶迦葉とは別の人物です。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "伽耶迦葉",
+       "弟",
+       "gayakasho"
+      ],
+      [
+       "釈迦如来",
+       "師",
+       "shaka"
+      ],
+      [
+       "摩訶迦葉",
+       "別の迦葉",
+       "kasho"
+      ]
+     ]
+    ]
+   ],
+   "src": "仏典（『仏本行集経』『四分律』ほか）、『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, Uruvilva Kashyapa, an elderly ascetic arhat monk beside a sacred fire bowl, calm and wise, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "知恵",
+     "変化・再生"
+    ],
+    []
+   ],
+   "sym": "火の器"
+  },
+  {
+   "no": "B06530",
+   "id": "zenharamitsu",
+   "name": "禅波羅蜜菩薩",
+   "yomi": "ぜんはらみつぼさつ",
+   "kind": "仏",
+   "ch": "禅",
+   "col": "#8a6ab0",
+   "short": "菩薩の修行「十波羅蜜」のうち、禅定（心を静めること）を表す菩薩。",
+   "keys": [
+    "学業",
+    "願いごと"
+   ],
+   "tags": [
+    "胎蔵界",
+    "虚空蔵院",
+    "十波羅蜜"
+   ],
+   "facts": [
+    [
+     "分類",
+     "仏（菩薩）"
+    ],
+    [
+     "位置",
+     "胎蔵界曼荼羅の虚空蔵院"
+    ],
+    [
+     "表す徳",
+     "禅定（心を静めること）"
+    ]
+   ],
+   "gtitle": "ご利益",
+   "hook": "<strong>禅波羅蜜菩薩</strong>は、菩薩の修行「十波羅蜜」のうち、禅定（心を静めること）を表す菩薩。",
+   "cards": [
+    [
+     "禅",
+     "禅定",
+     "十波羅蜜の修行",
+     "#8a6ab0"
+    ],
+    [
+     "学",
+     "学業",
+     "知恵と学び",
+     "#2f6fd6"
+    ],
+    [
+     "願",
+     "願いごと",
+     "願いをかなえる",
+     "#c99a00"
+    ]
+   ],
+   "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
+   "lead": "波羅蜜は、悟りの岸へ渡るための菩薩の修行です。六波羅蜜（布施・持戒・忍辱・精進・禅定・智慧）に方便・願・力・智を加えた十波羅蜜を、胎蔵界曼荼羅の虚空蔵院では十人の女性的な姿の菩薩として表します。禅波羅蜜菩薩は「禅定（心を静めること）」、つまり心を一つに集中させ、静めることを表します。",
+   "secs": [],
+   "rel": [
+    [
+     "胎蔵界曼荼羅のほとけ",
+     {
+      "$ref": "RTAIZO"
+     }
+    ],
+    [
+     "ゆかりの存在",
+     [
+      [
+       "虚空蔵菩薩",
+       "虚空蔵院の中心",
+       "kokuzo"
+      ],
+      [
+       "胎蔵界曼荼羅",
+       "描かれる曼荼羅",
+       "taizokai"
+      ]
+     ]
+    ]
+   ],
+   "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
+   "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, a graceful female-form bodhisattva embodying the perfection of 禅定（心を静めること）, purple and gold palette, original design not based on any manga, anime, film or game, no text. --ar 3:4",
+   "energy": [
+    [
+     "知恵",
+     "勇気"
+    ],
+    []
+   ],
+   "sym": "禅定"
   }
  ]
 }

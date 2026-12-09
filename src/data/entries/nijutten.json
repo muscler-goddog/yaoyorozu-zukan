@@ -16,7 +16,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "金剛界曼荼羅のいちばん外側（外金剛部）にならぶ二十の天部の神々です。多くはもともとインドで信仰されていた神々で、仏教の守り神として曼荼羅の外周を守っています。梵天や帝釈天、日天・月天のほか、星の神や象の頭をもつ毘那夜迦天（歓喜天）の姿も見られます。",
 "secs": [["十二天とのちがい","胎蔵界の十二天と重なる神も多いですが、金剛界二十天には彗星天や熒惑天（火星）など独自の神もいます。"]],
-"rel": [["金剛界曼荼羅のほとけ",{"$ref":"RKONGO"}],["十二天",{"$ref":"R12TEN"}],["ゆかりの存在",[["歓喜天（聖天）","毘那夜迦天","kangiten"]]]],
+"rel": [["金剛界曼荼羅のほとけ",{"$ref":"RKONGO"}],["十二天",{"$ref":"R12TEN"}],["ゆかりの存在",[["歓喜天（聖天）","毘那夜迦天","kangiten"],["倶摩羅天","仏","kumaraten"],["金剛摧天","仏","kongosaiten"],["金剛食天","仏","kongojikiten"],["彗星天","仏","suiseiten"],["熒惑天","仏","keikokuten"],["金剛衣天","仏","kongoeten"],["金剛面天","仏","kongomenten"],["調伏天","仏","chobukuten"]]]],
 "src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, twenty Hindu-origin guardian devas arrayed around the outer border of a Diamond Realm mandala, including sun and moon gods and an elephant-headed god, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "インドの神々"
