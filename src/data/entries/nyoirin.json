@@ -18,7 +18,7 @@
 "shingon": [["如意輪観音の真言","オン・ハンドメイ・シンダマニ・ジンバラ・ウン","「シンダマニ」は如意宝珠（チンターマニ）のことです"]],
 "shnote": "",
 "secs": [["6本の手","6本の手は、六道すべての人を救うためとされます。手には如意宝珠、法輪、数珠、蓮華などを持ち、1本は頬に、1本は地面について体を支えています。"],["観心寺の如意輪観音","大阪・観心寺の如意輪観音坐像は平安時代初めの国宝で、ふだんは見られない秘仏です。年に一度、4月17日と18日だけ公開されます。"],["六観音",{"$ref":"ROKU"}]],
-"rel": [["六観音",{"$ref":"R6"}],["似たポーズ",[["弥勒菩薩","考えごとをする半跏思惟の姿","miroku"]]],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}]],
+"rel": [["六観音",{"$ref":"R6"}],["似たポーズ",[["弥勒菩薩","考えごとをする半跏思惟の姿","miroku"]]],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["ゆかりの存在",[["六観音","菩薩","rokukannon"]]]],
 "src": "『如意輪陀羅尼経』、観心寺・室生寺の情報。",
 "prompt": "Classical Japanese esoteric Buddhist painting, rich mineral colors and gold, graceful and contemplative.\nNyoirin Kannon, six-armed bodhisattva seated with one knee raised, one hand gently touching the cheek in thought, other hands holding a glowing wish-fulfilling jewel, a dharma wheel, a rosary and a lotus, ornate crown.\nBackground: warm amber halo with a floating flaming jewel.\nAmber, vermilion and gold palette, no text, no modern elements, no anime style.\n--ar 3:4"
 }

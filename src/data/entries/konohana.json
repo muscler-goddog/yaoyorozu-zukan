@@ -16,7 +16,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "山の神・大山津見神の娘で、名前は「木の花（桜）が咲くように美しい姫」という意味です。地上に降りた天照大御神の孫・邇邇芸命に見そめられて結婚しました。富士山の神として、全国の浅間神社にまつられています。",
 "secs": [["石長比売と桜の命","父の大山津見神は、姉の石長比売もいっしょに嫁がせました。岩のように長い命を願ったものでしたが、邇邇芸命は姉を送り返してしまいます。そのため天皇の命は、桜の花のように美しくもはかないものになったと語られています。"],["燃える産屋","一夜で身ごもったため夫に疑われたサクヤヒメは、「天の神の子なら無事に生まれるはず」と産屋に火をつけ、炎の中で三柱の子を無事に生みました。このことから安産と火難除けの神とされます。"],["富士山と浅間神社","富士山を御神体とする富士山本宮浅間大社をはじめ、全国の浅間神社でまつられています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["天照大御神","夫の祖母","amaterasu"],["浅間大神","同じ神とされる富士山の神","sengen"]]]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["天照大御神","夫の祖母","amaterasu"],["浅間大神","同じ神とされる富士山の神","sengen"],["箱根権現","神仏習合の神","hakone"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Konohanasakuya-hime, a beautiful gentle goddess in white and pale pink ancient robes, cherry blossom petals swirling around her, majestic snow-capped Mount Fuji behind, spring dawn light, sacred and dignified, no text, no anime style. --ar 3:4",
 "sym": "桜の花、富士山"

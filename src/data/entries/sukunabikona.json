@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "オオクニヌシが出雲の海辺にいると、ガガイモの実の船に乗り、鳥の皮の着物を着た小さな神が波に乗ってやってきました。それが神産巣日神の子・スクナビコナです。オオクニヌシと力を合わせて国づくりを進め、病気の治し方や酒づくりを人々に教えたといわれます。",
 "secs": [["道修町の神農さん","薬の問屋が集まる大阪・道修町の少彦名神社は「神農さん」と呼ばれ、薬の神として親しまれています。"],["一寸法師のモデル？","小さな神が大きな仕事をする話は、のちの一寸法師などの物語のもとになったとも考えられています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["オオクニヌシ","国づくりの相棒","okuninushi"],["神産巣日神","親神","kamimusubi"],["大黒天","大国主と同一視","daikoku"]]]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["オオクニヌシ","国づくりの相棒","okuninushi"],["神産巣日神","親神","kamimusubi"],["大黒天","大国主と同一視","daikoku"],["湯殿山神","日本の神","yudonosan"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Sukunabikona, a tiny cheerful deity riding a boat made from a split milkweed pod on gentle waves, wearing a cloak of bird feathers, a giant kind god's hand reaching to welcome him, healing herbs and steam of hot springs, sacred and dignified, no text, no anime style. --ar 3:4"
 }

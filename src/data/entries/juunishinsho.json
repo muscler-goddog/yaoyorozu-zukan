@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "病気を治す仏・薬師如来を信じる人々を守ると誓った、12人の武神です。宮毘羅（くびら）大将、伐折羅（ばさら）大将などの名前があり、頭の上に十二支の動物をのせて表されることもあります。",
 "secs": [["新薬師寺の十二神将","奈良の新薬師寺には、奈良時代の十二神将の塑像が薬師如来を囲んで円形に並び、国宝に指定されています。"]],
-"rel": [["ゆかりの仏",[["薬師如来","守る仏","yakushi"]]],["関係するお経",[["薬師経","薬師如来が立てた十二の誓いと","yakushikyo"]]]],
+"rel": [["ゆかりの仏",[["薬師如来","守る仏","yakushi"],["薬師三尊","如来","yakushisanzon"]]],["関係するお経",[["薬師経","薬師如来が立てた十二の誓いと","yakushikyo"]]]],
 "src": "『薬師瑠璃光如来本願功徳経』、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting, gold leaf and mineral pigments, the Twelve Heavenly Generals, fierce armored guardian deities in dynamic poses arranged in a circle around a serene medicine Buddha, zodiac animals on their helmets, solemn and respectful, no text, no anime style. --ar 3:4",
 "sym": "十二支の冠、武器"

@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "不動明王の脇侍（そばに仕える者）として、制吒迦童子と左右に並ぶ少年の姿の童子です。白い肌で、手を合わせたり、蓮の花を持ったりして、すなおでおだやかな表情をしています。不動明王に仕える八大童子の一人でもあります。",
 "secs": [["名前の意味","「矜羯羅」はサンスクリット語で「何をすればよいでしょうか」と仕える者、という意味だといわれます。"],["二人の性格","すなおな矜羯羅と、やんちゃな制吒迦は、仏さまに仕える二つの心のあり方を表しているともいわれます。"]],
-"rel": [["不動明王の童子",[["不動明王","仕える主","fudo"],["制吒迦童子","相棒","seitaka"],["慧光童子","八大童子","ekodoji"],["慧喜童子","八大童子","ekidoji"],["阿耨達童子","八大童子","anokutatsudoji"],["指徳童子","八大童子","shitokudoji"],["烏倶婆誐童子","八大童子","ugubagadoji"],["清浄比丘","八大童子","shojobiku"],["倶利伽羅龍王","仏","kurikara"]]]],
+"rel": [["不動明王の童子",[["不動明王","仕える主","fudo"],["制吒迦童子","相棒","seitaka"],["慧光童子","八大童子","ekodoji"],["慧喜童子","八大童子","ekidoji"],["阿耨達童子","八大童子","anokutatsudoji"],["指徳童子","八大童子","shitokudoji"],["烏倶婆誐童子","八大童子","ugubagadoji"],["清浄比丘","八大童子","shojobiku"],["倶利伽羅龍王","仏","kurikara"]]],["ゆかりの存在",[["八大童子","天部","hachidaidoji"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Kongara Doji, a gentle fair-skinned boy attendant with palms joined in prayer standing beside flames, calm devoted expression, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

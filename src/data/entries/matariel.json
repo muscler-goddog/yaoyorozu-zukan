@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ANG"},
 "lead": "『第三エノク書』で、自然のそれぞれをつかさどる天使たちの一人として登場し、雨の担当とされます。",
 "secs": [["自然の天使たち","第三エノク書では、雹、風、雷、雪、太陽、月、星などにも、それぞれを受けもつ天使がいるとされます。"]],
-"rel": [["ゆかりの存在",[["オファニエル","月の天使","ophanniel"]]]],
+"rel": [["ゆかりの存在",[["オファニエル","月の天使","ophanniel"],["ガルガリエル","天使","galgaliel"],["バラディエル","天使","baradiel"],["ザアフィエル","天使","zaafiel"]]]],
 "src": "『第三エノク書（ヘブライ語エノク書）』。",
 "prompt": "Renaissance oil painting with luminous light, Matariel, angel of rain, pouring gentle silver rain from his hands over green fields, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","浄化"],["欲"]],

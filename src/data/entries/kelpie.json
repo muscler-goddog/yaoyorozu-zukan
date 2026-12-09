@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "スコットランドの湖や川にすむとされる水の妖精で、美しい馬の姿で水辺に現れます。うっかり背に乗ると、体がはりついて降りられなくなり、そのまま水の中へ引きずりこまれるといわれます。子どもを水辺から遠ざけるための言い伝えでもありました。",
 "secs": [["伝承について","妖怪や妖精の話は、地域や時代によって内容が大きく異なります。"]],
-"rel": [["妖精たち",{"$ref":"RFAI"}],["ゆかりの妖怪",[["ウンディーネ","水の精霊","undine"],["バンシー","ケルトの妖精","banshee"]]]],
+"rel": [["妖精たち",{"$ref":"RFAI"}],["ゆかりの妖怪",[["ウンディーネ","水の精霊","undine"],["バンシー","ケルトの妖精","banshee"]]],["ゆかりの存在",[["プーカ","妖怪","puca"],["ネック","精霊","neck"]]]],
 "src": "ヨーロッパの民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, ケルピー, a European folklore fairy creature, 水辺の馬, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["恐れ"]],

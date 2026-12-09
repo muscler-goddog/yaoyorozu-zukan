@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ゾロアスター教で、宇宙を正しく保つ真理と秩序そのものを表し、アフラ・マズダーに仕える聖なる存在（アムシャ・スプンタ）の一柱とされます。偽りを表す「ドゥルジ」と対立し、聖なる火と結びつけられています。",
 "secs": [["ゾロアスター教","古代ペルシャの神々は、ゾロアスター教の聖典『アヴェスター』などで語られています。"]],
-"rel": [["ゆかりの存在",[["アフラ・マズダー","最高神","ahuramazda"],["マアト","エジプトの真理と秩序","maat"]]]],
+"rel": [["ゆかりの存在",[["アフラ・マズダー","最高神","ahuramazda"],["マアト","エジプトの真理と秩序","maat"],["ドゥルジ","悪魔","druj"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, アシャ, ancient Persian deity, 聖なる火, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化","知恵"],["うそ"]],

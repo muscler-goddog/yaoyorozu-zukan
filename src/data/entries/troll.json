@@ -17,7 +17,7 @@
 "gnote": "ヨーロッパの伝承の姿や性格は、地域や時代、物語によって大きく異なります。",
 "lead": "北欧の民間伝承に登場する存在で、山や森の奥にすむ、毛深く鼻の大きな巨人や小人として語られます。力は強いけれどあまりかしこくなく、日の光を浴びると石になってしまうといわれ、北欧には「トロールが石になった」と伝わる岩がたくさんあります。",
 "secs": [["トロールの岩","ノルウェーの観光名所には、トロールの舌の形をした「トロルトゥンガ」という岩もあります。"]],
-"rel": [["西洋の妖精・怪物",{"$ref":"RFAI"}],["北欧のなかま",[["ドワーフ","地下の小人","dwarf"],["エルフ","光の種族","elf"]]]],
+"rel": [["西洋の妖精・怪物",{"$ref":"RFAI"}],["北欧のなかま",[["ドワーフ","地下の小人","dwarf"],["エルフ","光の種族","elf"]]],["ゆかりの存在",[["スプリガン","妖怪","spriggan"],["ビッグフット","都市伝説","bigfoot"]]]],
 "src": "ヨーロッパの民間伝承。",
 "prompt": "Victorian storybook illustration style, a big-nosed mossy troll turning to stone as the dawn sun rises over Norwegian mountains, storybook style, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["怠け","おごり"]]

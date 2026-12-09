@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "8世紀ごろ、チベット王の招きでインドから訪れ、密教を伝えたとされる大師で、チベットでは「グル・リンポチェ（尊い師）」と呼ばれ、仏陀と同じように敬われています。蓮の花から生まれたと伝えられ、土着の神々や魔を調伏して仏法の守り手にしたと語られます。",
 "secs": [["チベット仏教","チベット仏教では、教えを伝えた師（ラマ）が仏と同じように敬われます。"]],
-"rel": [["ゆかりの存在",[["空海（弘法大師）","密教を伝えた僧","kukai"],["多羅菩薩","チベットで信仰される菩薩","tara"]]]],
+"rel": [["ゆかりの存在",[["空海（弘法大師）","密教を伝えた僧","kukai"],["多羅菩薩","チベットで信仰される菩薩","tara"],["普賢王如来","如来","fugenonyorai"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, パドマサンバヴァ, Tibetan Buddhist thangka painting, 蓮の花と三叉の杖, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","変化・再生"],["恐れ"]],

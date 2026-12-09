@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "古事記・日本書紀に登場する伝説上の皇后で、住吉の神のお告げを受けて海を渡り、朝鮮半島へ出兵したと語られます。帰国後に応神天皇（八幡神）を生んだとされ、出産を遅らせるために石を身につけたという伝説から、安産の神としても信仰されています。",
 "secs": [["伝説上の人物","記紀の記述は伝説的な要素が多く、実在や出来事については学問的にさまざまな見方があります。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["八幡神","子","hachiman"],["住吉三神","お告げをした神","sumiyoshi"],["武内宿禰","仕えた大臣","takenouchi"]]]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["八幡神","子","hachiman"],["住吉三神","お告げをした神","sumiyoshi"],["武内宿禰","仕えた大臣","takenouchi"],["比売大神","日本の神","himegami"],["安曇磯良","日本の神","azuminoisora"],["高良玉垂命","日本の神","kora"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Empress Jingu, a dignified ancient empress in armor-like robes standing at a ship's bow on the sea, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],[]],

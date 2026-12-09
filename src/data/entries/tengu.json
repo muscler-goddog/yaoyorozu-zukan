@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "深い山にすみ、山伏（修験者）の姿で空を飛ぶとされる妖怪で、山の神として信仰されることもあります。赤い顔に高い鼻の「鼻高天狗」と、くちばしをもつ「烏天狗」がいます。",
 "secs": [["牛若丸と鞍馬の大天狗","京都・鞍馬山の大天狗（僧正坊）は、幼い牛若丸（のちの源義経）に剣術を教えたと伝えられます。鞍馬寺の本尊は毘沙門天です。"],["天狗になる","自慢して得意になることを「天狗になる」といいます。高い鼻が、うぬぼれた様子にたとえられたものです。"],["信仰の天狗","東京の高尾山（薬王院）などでは、天狗は本尊を守る存在としてまつられ、開運や魔除けを願う人々に親しまれています。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["鞍馬山の本尊",[["毘沙門天","鞍馬寺","bishamon"],["天狗礫","妖怪","tengutsubute"]]]],
+"rel": [["妖怪",{"$ref":"RYO"}],["鞍馬山の本尊",[["毘沙門天","鞍馬寺","bishamon"],["天狗礫","妖怪","tengutsubute"]]],["ゆかりの存在",[["愛宕権現","神仏習合の神","atago"],["妙義権現","神仏習合の神","myogi"],["レーシー","精霊","leshy"]]]],
 "src": "各地の天狗伝承、『義経記』。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a mountain tengu with a red face and long nose wearing yamabushi ascetic robes and a small black cap, holding a feathered fan, wings spread, standing on a cliff among cedar trees and swirling clouds, aged washi paper texture, no text, no anime style. --ar 3:4",
 "energy": [[],["おごり"]]

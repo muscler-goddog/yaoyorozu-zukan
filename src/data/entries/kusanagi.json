@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HGNOTE"},
 "lead": "草薙剣は、三種の神器の一つで、天叢雲剣とも呼ばれます。スサノオがヤマタノオロチを退治したとき、その尾の中から出てきた剣で、スサノオはこれを天照大御神に献上しました。",
 "secs": [["名前の由来","のちに、この剣はヤマトタケルに授けられました。東国へ向かう途中、野原で火を放たれて囲まれたヤマトタケルは、剣で草を薙ぎ払い、火を逆に向けて難を逃れたことから「草薙剣」と呼ばれるようになったと伝えられます。"],["熱田神宮","草薙剣は名古屋の熱田神宮の御神体とされ、皇居にはその形代がまつられています。"]],
-"rel": [["神具・法具",{"$ref":"RHOGU"}],["草薙剣のつながり",[["須佐之男命","大蛇の尾から剣を得た","susanoo"],["日本武尊","草を薙いだ英雄","yamatotakeru"]]]],
+"rel": [["神具・法具",{"$ref":"RHOGU"}],["草薙剣のつながり",[["須佐之男命","大蛇の尾から剣を得た","susanoo"],["日本武尊","草を薙いだ英雄","yamatotakeru"]]],["ゆかりの存在",[["伊吹大明神","日本の神","ibuki"]]]],
 "src": "『古事記』、『日本書紀』、熱田神宮の資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, an ancient straight double-edged bronze sword lying on white silk before a shrine, faint coils of an eight-headed serpent and swirling flames in the background mist, gold leaf accents, soft light, transparent background, no text. --ar 3:4",
 "energy": [["勇気","守護"],["怒り"]],

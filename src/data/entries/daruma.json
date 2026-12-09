@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "5〜6世紀ごろ、南インドから中国にわたって禅の教えを伝え、禅宗の初祖とされる僧です。嵩山少林寺の洞窟で、九年間ずっと壁に向かって坐禅を続けたといわれ、そのあいだに手足が腐ってなくなってしまったという伝説があります。この話から、手足のない丸い「だるま人形」が生まれました。",
 "secs": [["だるま人形","起き上がりこぼしのだるまは、たおれてもすぐ起き上がることから「七転び八起き」の縁起物となり、願いがかなったら目を入れる願かけにも使われます。"],["梁の武帝との問答","中国の皇帝に「寺をたくさん建てた私にはどんな功徳がありますか」と聞かれ、「無功徳（功徳などない）」と答えたという話が有名です。"]],
-"rel": [["ゆかりの存在",[["一葉観音","一葦渡江","ichiyo"],["摩訶迦葉","禅の第一祖","kasho"],["羅漢とは","聖者","rakan"]]]],
+"rel": [["ゆかりの存在",[["一葉観音","一葦渡江","ichiyo"],["摩訶迦葉","禅の第一祖","kasho"],["羅漢（阿羅漢）","聖者","rakan"],["栄西","祖師・高僧","eisai"],["道元","祖師・高僧","dogen"],["一休宗純","祖師・高僧","ikkyu"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Bodhidharma, a fierce-eyed bearded Indian monk in a red robe meditating facing a cave wall, and a round red daruma doll beside, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["迷い"]],

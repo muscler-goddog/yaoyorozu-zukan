@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "角と牙をもち、虎の皮の腰巻きをつけて金棒を持つ姿で知られる妖怪です。災いや病気、目に見えない恐ろしいものの象徴とされ、節分の豆まきで追い払われます。一方で、地域によっては福をもたらす鬼や、守り神としての鬼も伝わっています。",
 "secs": [["角と虎皮のわけ","災いが入ってくる方角とされる北東は「鬼門」と呼ばれ、十二支では丑（うし）と寅（とら）の間にあたります。そこで、鬼は牛の角をはやし、虎の皮を身につけた姿で描かれるようになったといわれます。"],["酒呑童子","京都の大江山に住み、都を荒らしたという鬼の頭領です。源頼光と四天王の武将たちが、山伏に変装して酒に酔わせ、退治したと伝えられます。"],["天邪鬼","四天王の像の足元に踏まれている小鬼は「天邪鬼（あまのじゃく）」と呼ばれます。"]],
-"rel": [["妖怪",{"$ref":"RYO"}],["鬼を踏む四天王",[["持国天","東","jikoku"],["毘沙門天","北","bishamon"]]]],
+"rel": [["妖怪",{"$ref":"RYO"}],["鬼を踏む四天王",[["持国天","東","jikoku"],["毘沙門天","北","bishamon"]]],["ゆかりの存在",[["吉備津彦命","日本の神","kibitsuhiko"],["牛頭馬頭","中国","gozumezu"],["トッケビ","朝鮮半島の伝承","dokkaebi"]]]],
 "src": "『大江山絵詞』、各地の節分行事。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a red oni ogre with two horns, fangs and a tiger-skin loincloth, holding a spiked iron club, roasted soybeans flying toward him, setsubun night with a lantern, aged washi paper texture, no text, no anime style. --ar 3:4",
 "energy": [["守護","勇気"],["怒り"]]

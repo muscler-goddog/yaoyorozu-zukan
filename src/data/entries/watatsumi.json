@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "海を治める神で、海の底に立派な宮殿をもつとされます。山幸彦（ホオリ）が兄の釣り針をなくして海の宮を訪れたとき、娘の豊玉毘売と結婚させ、潮の満ち引きをあやつる二つの珠を授けたと伝えられています。",
 "secs": [["海幸山幸","この海の宮の話は、のちの浦島太郎の竜宮城の物語のもとになったともいわれます。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["海のつながり",[["龍神","竜宮の龍神","ryujin"],["ポセイドン","ギリシャの海の神","poseidon"],["底筒男命","神","sokotsutsunoo"],["中筒男命","神","nakatsutsunoo"],["表筒男命","神","uwatsutsunoo"]]]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["海のつながり",[["龍神","竜宮の龍神","ryujin"],["ポセイドン","ギリシャの海の神","poseidon"],["底筒男命","神","sokotsutsunoo"],["中筒男命","神","nakatsutsunoo"],["表筒男命","神","uwatsutsunoo"]]],["ゆかりの存在",[["安曇磯良","日本の神","azuminoisora"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Watatsumi, a noble sea god in flowing blue-green robes seated in a luminous palace at the bottom of the sea, fish and coral around, holding two glowing tide jewels, sacred and dignified, no text, no anime style. --ar 3:4",
 "sym": "海、潮満珠・潮干珠"

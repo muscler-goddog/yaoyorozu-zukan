@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "古事記で大年神の子とされる山の神で、比叡山のふもとの日吉大社と、京都の松尾大社にまつられています。「咋（くい）」は、山に杭を打って領地を示す神という意味だといわれます。比叡山延暦寺の守り神「山王」として、天台宗とともに全国に広まりました。",
 "secs": [["お酒の神","京都の松尾大社は「日本第一酒造神」と呼ばれ、全国の酒造会社から酒だるが奉納されています。"],["神猿","日吉大社では猿が神の使いとされ、「魔が去る（まさる）」として大切にされています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["家族",[["大年神","父","otoshi"]]],["ゆかりの存在",[["賀茂別雷命","丹塗矢の伝承","wakeikazuchi"]]]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["家族",[["大年神","父","otoshi"]]],["ゆかりの存在",[["賀茂別雷命","丹塗矢の伝承","wakeikazuchi"],["山王権現","神仏習合の神","sanno"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Oyamakui, a strong mountain god holding a whistling arrow on a forested sacred mountain, a sacred monkey beside him, sake barrels, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

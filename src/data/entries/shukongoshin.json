@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "金剛杵という武器を手に持って、仏を守る神です。インドではお釈迦さまのそばにいつも付き従う守護者とされました。もとは一体の神でしたが、寺の門を守る二体の仁王（金剛力士）は、この執金剛神が二つに分かれたものだと考えられています。",
 "secs": [["東大寺の秘仏","東大寺法華堂の執金剛神立像は奈良時代の塑像で、ふだんは非公開の秘仏です。毎年12月16日の良弁僧正の命日だけ公開され、当時の色彩がよく残っています。"]],
-"rel": [["ゆかりの存在",[["金剛力士（仁王）","二体に分かれた姿","nio"],["金剛薩埵","金剛杵を持つ菩薩","kongosatta"],["インドラ","ヴァジュラの神","indra"]]]],
+"rel": [["ゆかりの存在",[["金剛力士（仁王）","二体に分かれた姿","nio"],["金剛薩埵","金剛杵を持つ菩薩","kongosatta"],["インドラ","ヴァジュラの神","indra"],["良弁","祖師・高僧","roben"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Shukongoshin, a fierce armored guardian deity raising a vajra above his head, vivid ancient colors, dim temple hall, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "尾張から天下統一へ道を開いた戦国武将で、本能寺の変で亡くなりました。明治時代、天下統一の功績をたたえて京都の船岡山に建勲神社（けんくんじんじゃ／たけいさおじんじゃ）が建てられ、大願成就や開運の神としてまつられています。",
 "secs": [["敦盛","桶狭間の戦いの前に「人間五十年…」と舞ったという話が『信長公記』に伝わります。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["豊臣秀吉","家臣","hideyoshi"],["徳川家康","同盟者","ieyasu"]]]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["豊臣秀吉","家臣","hideyoshi"],["徳川家康","同盟者","ieyasu"],["細川藤孝・忠興","人神","hosokawa"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Oda Nobunaga deified as a bold warlord in elegant armor and cape, dramatic sunrise, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","変化・再生"],["おごり"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "慈覚大師円仁が唐で修行したとき、山東半島の赤山にある法華院で守られたことから、帰国後にその神を日本にまつったものです。正体は中国・泰山の神で、人の寿命や運命をつかさどる「泰山府君」とされます。京都・赤山禅院は都の北東、鬼門の方角にあり、魔が入ってくるのを防いでいます。",
 "secs": [["五十日参り","江戸時代、5と10のつく日に赤山禅院へ参ると集金がうまくいくといわれ、「五十日（ごとび）に集金する」習慣が広まったと伝わります。"],["屋根の猿","拝殿の屋根には、鬼門を守る猿の像が、金網の中に置かれています。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["閻魔大王","冥界の王","enma"],["摩多羅神","円仁ゆかりの神","matarajin"],["福禄寿","都七福神","fukurokuju"]]]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの神",[["閻魔大王","冥界の王","enma"],["摩多羅神","円仁ゆかりの神","matarajin"],["福禄寿","都七福神","fukurokuju"],["泰山府君","天部","taizanfukun"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Sekizan Myojin, a dignified Chinese mountain deity in red and gold robes holding a ledger, guarding the northeast gate of an old capital, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","守護"],["欲"]],

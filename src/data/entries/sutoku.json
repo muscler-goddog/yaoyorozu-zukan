@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "保元の乱に敗れて讃岐に流され、都へ帰ることなく亡くなった上皇です。その後、都で災いが続いたことから怨霊として恐れられました。明治時代に京都に白峯神宮が建てられて魂がしずめられ、現在は球技やスポーツの神としても信仰されています。",
 "secs": [["歌人として","「瀬をはやみ 岩にせかるる 滝川の われても末に 逢はむとぞ思ふ」は百人一首に選ばれた崇徳院の歌です。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["菅原道真","三大怨霊","tenjin"],["平将門","三大怨霊","masakado"]]]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの存在",[["菅原道真","三大怨霊","tenjin"],["平将門","三大怨霊","masakado"],["佐倉惣五郎","人神","sakurasogoro"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Emperor Sutoku deified, a melancholic noble figure in court robes by a rushing waterfall, solemn and dignified, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["安らぎ","浄化"],["怒り","悲しみ"]],

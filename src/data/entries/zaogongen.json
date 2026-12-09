@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "修験道の開祖とされる役行者が、奈良の吉野・金峯山で、乱れた世の人々を救う仏を祈ったところ、釈迦・観音・弥勒の三仏が、怒りの姿の蔵王権現となって現れたといわれます。インドや中国にはいない、日本で生まれた信仰です。青い体で片足を高く上げ、三鈷杵をふりかざした姿で表されます。",
 "secs": [["金峯山寺の三体","吉野の金峯山寺蔵王堂には、高さ7メートルをこえる三体の蔵王権現像が秘仏としてまつられ、特別な期間だけ公開されます。"],["吉野の桜","吉野山の桜は、蔵王権現の御神木として人々が献木してきたものといわれます。"]],
-"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの仏",[["釈迦如来","本地仏","shaka"],["千手観音","本地仏（観音）","senju"],["弥勒菩薩","本地仏","miroku"],["天狗","修験道とつながる","tengu"]]]],
+"rel": [["日本の神々",{"$ref":"RJP"}],["ゆかりの仏",[["釈迦如来","本地仏","shaka"],["千手観音","本地仏（観音）","senju"],["弥勒菩薩","本地仏","miroku"],["天狗","修験道とつながる","tengu"],["石鎚蔵王権現","神仏習合の神","ishizuchi"]]]],
 "src": "各地の寺社の縁起、民間信仰。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Zao Gongen, a fierce blue-skinned deity with flaming hair raising one leg high and brandishing a vajra on a rocky mountain peak with cherry blossoms, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

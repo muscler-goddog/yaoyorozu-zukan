@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "讃岐（香川）に生まれ、唐で密教を学んで帰国し、真言宗を開きました。高野山を開き、書道や土木工事でも才能を発揮しました。高野山奥之院では、空海は亡くなったのではなく今も瞑想（入定）を続けていると信じられ、毎日食事が届けられています。",
 "secs": [["同行二人","四国八十八ヶ所をめぐるお遍路では、いつも弘法大師がともに歩いてくれるという意味の「同行二人」の言葉を笠に書きます。"]],
-"rel": [["ゆかりの存在",[["大日如来","真言宗の本尊","dainichi"],["丹生都比売大神","高野山を授けた神","niutsuhime"],["狩場明神","高野山へ導いた神","kariba"]]]],
+"rel": [["ゆかりの存在",[["大日如来","真言宗の本尊","dainichi"],["丹生都比売大神","高野山を授けた神","niutsuhime"],["狩場明神","高野山へ導いた神","kariba"],["石鎚蔵王権現","神仏習合の神","ishizuchi"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Kukai, a serene Buddhist monk in robes holding a vajra and prayer beads, seated in meditation on a sacred mountain, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","癒やし"],["迷い"]],

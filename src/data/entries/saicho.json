@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "近江に生まれ、比叡山で修行したのち唐へ渡り、天台の教えを学んで帰国し、天台宗を開きました。比叡山延暦寺からは、のちに法然・親鸞・道元・日蓮など多くの名僧が出ています。",
 "secs": [["一隅を照らす","自分のいる場所で精一杯生きる人こそ国の宝である、という最澄の言葉として知られています。"]],
-"rel": [["ゆかりの存在",[["薬師如来","延暦寺根本中堂の本尊","yakushi"],["空海（弘法大師）","同じ時代の僧","kukai"]]]],
+"rel": [["ゆかりの存在",[["薬師如来","延暦寺根本中堂の本尊","yakushi"],["空海（弘法大師）","同じ時代の僧","kukai"],["山王権現","神仏習合の神","sanno"],["栄西","祖師・高僧","eisai"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Saicho, a gentle Buddhist monk holding a lantern on misty Mount Hiei, quiet light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","安らぎ"],[]],

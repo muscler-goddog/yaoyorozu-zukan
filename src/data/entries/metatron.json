@@ -17,7 +17,7 @@
 "gnote": "メタトロン・キューブは、近代のスピリチュアルの世界で広まった図形です。",
 "lead": "ユダヤ教のタルムードやカバラの文献に登場する天使で、天の書記として、神の玉座の近くに仕えるとされます。第三エノク書では、人間だったエノクが天に上げられて変身した姿だと語られます。",
 "secs": [["人間から天使へ","旧約聖書の創世記には「エノクは神とともに歩み、神が取られたのでいなくなった」とあります。この不思議な一文から、エノクは死なずに天に上げられ、天使メタトロンになったという伝承が生まれました。"],["メタトロン・キューブ","13個の円を線で結んだ図形で、すべての立体図形の基本が隠されているといわれます。近代以降のスピリチュアルや神聖幾何学の世界で広まりました。"]],
-"rel": [["大天使",{"$ref":"RANG"}],["兄弟とされる天使",[["サンダルフォン","預言者エリヤが天使になった姿","sandalphon"],["ヴェフヤー","天使","vehuiah"],["イェリエル","天使","jeliel"],["シタエル","天使","sitael"],["エレミヤー","天使","elemiah"],["マハシア","天使","mahasiah"],["レラエル","天使","lelahel"],["アカイヤー","天使","achaiah"],["カヘテル","天使","cahetel"],["ハジエル","天使","haziel"],["アラディア","天使","aladiah"]]]],
+"rel": [["大天使",{"$ref":"RANG"}],["兄弟とされる天使",[["サンダルフォン","預言者エリヤが天使になった姿","sandalphon"],["ヴェフヤー","天使","vehuiah"],["イェリエル","天使","jeliel"],["シタエル","天使","sitael"],["エレミヤー","天使","elemiah"],["マハシア","天使","mahasiah"],["レラエル","天使","lelahel"],["アカイヤー","天使","achaiah"],["カヘテル","天使","cahetel"],["ハジエル","天使","haziel"],["アラディア","天使","aladiah"]]],["ゆかりの存在",[["ザフキエル","天使","zaphkiel"],["サハキエル","天使","sahaqiel"],["リクビエル","天使","rikbiel"],["ハドラニエル","天使","hadraniel"],["アザエル","天使","azael"]]]],
 "src": "タルムード、第三エノク書、カバラの文献。",
 "prompt": "Renaissance oil painting with luminous light, Archangel Metatron as a radiant celestial scribe seated before a vast glowing scroll, many layered wings filled with eyes of light, a luminous geometric cube of circles and lines floating above, deep teal, gold and white palette, no text, no modern elements, no anime style. --ar 3:4"
 }
