@@ -96,15 +96,17 @@ const realPrompt=e=>{const strip=x=>String(x).replace(/<[^>]+>/g,"");
  "・特定の作品やキャラクターに似せない、実在の人物に似せない"].filter(Boolean).join("\n")};
 
 const relItem=([n,s,id])=>id&&byId[id]?`<a href="#${id}">${esc(n)} →<small>${esc(s)}</small></a>`:`<span>${esc(n)}<small>${esc(s)}</small></span>`;
-/* 詳細ページ上部のタイトル：カテゴリ名・図鑑番号の行、印（図形はシンボル） */
+/* 詳細ページ上部のタイトル：カテゴリ名の行、印（図形はシンボル）。図鑑番号は表示しない */
 const heroKicker=e=>{const k=kd(e),g=(typeof GROUPS!=="undefined"&&GROUPS.find(x=>x[1].includes(kindOf(e))))||null;
- return `<p class="kicker"><span class="kc">${esc(g?g[0]:k)}</span><span class="ks">${esc(k===e.kind?k:e.kind)}</span><span class="kn">No.${esc(e.no||"")}</span></p>`};
+ return `<p class="kicker"><span class="kc">${esc(g?g[0]:k)}</span><span class="ks">${esc(k===e.kind?k:e.kind)}</span></p>`};
 const heroStamp=e=>Object.hasOwn(symArt,e.id)?`<svg viewBox="30 24 160 160" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${symArt[e.id]()}</svg>`:e.ch;
 const motifMask=k=>`url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 28 28" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${cardDesign.glyph(k)}"/></svg>`)}")`;
 const hexMix=(c1,c2,t)=>{const h=c=>{c=String(c||"#c9a24a").replace("#","");if(c.length===3)c=[...c].map(x=>x+x).join("");return [0,2,4].map(i=>parseInt(c.slice(i,i+2),16)||0)};const A=h(c1),B=h(c2);return "#"+A.map((v,i)=>Math.round(v*(1-t)+B[i]*t).toString(16).padStart(2,"0")).join("")};
 const heroScene=e=>SC[e.id]();
 /* 詳細ページでは登録画像（ちび・リアル）を表示せず、仮イラストを出す（大日如来は専用の絵のまま） */
 const HERO_IMAGE_IDS=new Set(["dainichi"]);
+/* 存在からのメッセージ（エネルギーの上）。データの msg（段落の配列）がある項目だけ表示。msgnote はもとにした伝承 */
+const msgMarkup=e=>Array.isArray(e.msg)&&e.msg.length?`<section class="emsg"><h2>${esc(e.name.replace(/（.*$/,""))}からのメッセージ</h2><blockquote>${e.msg.map(t=>`<p>${esc(t)}</p>`).join("")}</blockquote><p class="note">伝承をもとに、この存在からの言葉として書いたものです。${e.msgnote?esc(e.msgnote):""}</p></section>`:"";
 const page=e=>{if(!HERO_IMAGE_IDS.has(e.id)&&(e.img||e.real||e.realbg))e={...e,img:null,real:null,realbg:null};
  /* カード絵（img/<id>_card_l.webp）がある項目は、上部にその絵を出す（PCは右、スマートフォンは名前の上） */
  const art=e.id==="dainichi"?null:cardArt(e);seed=11;document.body&&document.body.dataset&&(document.body.dataset.cat=CAT[kd(e)]||"all");
@@ -115,6 +117,7 @@ ${e.real&&!REALONLY&&!dainichiArt?`<div class="vtog" role="group" aria-label="�
 <main class="band"><div class="wrap">
 <div>
 ${SHOWMORE?mzHTML(e):""}
+${msgMarkup(e)}
 <section><h2>エネルギー</h2><p class="hook">${e.hook}</p>
 <div class="gcards">${e.cards.map(([i,t,s,c])=>`<div style="--c:${c}"><i>${i}</i><b>${t}</b><span>${s}</span></div>`).join("")}</div>
 <p class="note">${e.gnote}</p></section>
