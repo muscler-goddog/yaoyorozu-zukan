@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "インドの月の神チャンドラが仏教に入ったもので、十二天の一つです。月を表す円盤を持つ姿で表され、日天と対になって夜を照らします。",
 "secs": [["月のうさぎ","月の円盤には、うさぎが描かれることがあります。"]],
-"rel": [["月のつながり",[["日天","対になる太陽の神","nitten"],["月光菩薩","月の光の菩薩","gakko"],["月","月","moon"]]],["十二天",{"$ref":"R12TEN"}]],
+"rel": [["月のつながり",[["日天","対になる太陽の神","nitten"],["月光菩薩","月の光の菩薩","gakko"],["月","月","moon"]]],["十二天",{"$ref":"R12TEN"}],["ゆかりの存在",[["二十四諸天","天部","nijushishoten"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Gatten, a gentle moon deity holding a silver moon disc with a rabbit, seated on a white goose among night clouds, Buddhist painting, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "胎蔵界曼荼羅の中央、蓮の花びらの北に座る如来です。名前の「天鼓」は、打たなくても自然に鳴りひびく天の太鼓のことで、さとりの教えが自然に人々に届くことを表しています。右手で大地にふれる触地印を結びます。",
 "secs": [["触地印","お釈迦さまがさとりを開く直前、悪魔に「大地が証人だ」と示した印と同じ形です。"]],
-"rel": [["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["胎蔵界の四仏",[["宝幢如来","東","hodo"],["開敷華王如来","南","kaifuke"],["阿弥陀如来","西（無量寿）","amida"]]]],
+"rel": [["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["胎蔵界の四仏",[["宝幢如来","東","hodo"],["開敷華王如来","南","kaifuke"],["阿弥陀如来","西（無量寿）","amida"]]],["ゆかりの存在",[["胎蔵界五仏","如来","taizogobutsu"]]]],
 "src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, Tenku Raion Nyorai, a calm seated Buddha touching the earth, a great celestial drum glowing in the night sky behind, northern stars, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

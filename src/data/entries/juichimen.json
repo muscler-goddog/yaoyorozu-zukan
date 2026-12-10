@@ -20,7 +20,7 @@
 "shingon": [["十一面観音の真言","オン・マカ・キャロニキャ・ソワカ","「マカ・キャロニキャ」は「大いなる慈悲の方」という意味です"]],
 "shnote": "",
 "secs": [["11の顔の意味",{"$myth":[["菩薩面（正面）","やさしい顔。善い行いをする人を励まします。"],["瞋怒面（左）","怒った顔。悪い行いをする人を戒めます。"],["狗牙上出面（右）","牙を出した顔。正しい道を進む人をさらに励まします。"],["暴悪大笑面（後ろ）","大笑いの顔。悪を笑い飛ばして改心させます。"],["仏面（頂上）","悟りを開いた仏の顔です。"]]}],["お水取り","奈良・東大寺二月堂の本尊は十一面観音です。毎年3月に行われる修二会（お水取り）は、十一面観音の前で人々の罪を懺悔し、世の平和を祈る行事で、1250年以上続いています。"],["六観音",{"$ref":"ROKU"}]],
-"rel": [["六観音",{"$ref":"R6"}],["11の顔を共通にもつ",[["千手観音","頭上の11の顔","senju"]]],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["関係するお経",[["観音経","法華経の第25章","kannongyo"]]],["ゆかりの存在",[["白山権現","本地仏とされる王","hakusan"],["六観音","菩薩","rokukannon"],["若一王子","神道・神仏習合","nyakuichioji"]]],["ゆかりの曼荼羅",[["春日曼荼羅","垂迹曼荼羅","kasugamandara"],["熊野曼荼羅","垂迹曼荼羅","kumanomandara"]]]],
+"rel": [["六観音",{"$ref":"R6"}],["11の顔を共通にもつ",[["千手観音","頭上の11の顔","senju"]]],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["関係するお経",[["観音経","法華経の第25章","kannongyo"]]],["ゆかりの存在",[["白山権現","本地仏とされる王","hakusan"],["六観音","菩薩","rokukannon"],["若一王子","神道・神仏習合","nyakuichioji"],["雨宝童子","神仏習合の神","uhodoji"]]],["ゆかりの曼荼羅",[["春日曼荼羅","垂迹曼荼羅","kasugamandara"],["熊野曼荼羅","垂迹曼荼羅","kumanomandara"]]]],
 "src": "『十一面観世音神呪経』、東大寺・聖林寺・向源寺の情報。",
 "prompt": "Classical Japanese Buddhist sculpture-inspired painting, warm wood and gold, elegant and watchful.\nJuichimen Kannon (Eleven-faced Avalokiteshvara), slender standing bodhisattva holding a vase with a lotus, crown of eleven small heads with gentle, stern, fanged and laughing expressions, a small buddha face at the top, long flowing scarves.\nBackground: violet dusk sky with soft circular halo.\nViolet, gold and soft wood-brown palette, no text, no modern elements, no anime style.\n--ar 3:4"
 }

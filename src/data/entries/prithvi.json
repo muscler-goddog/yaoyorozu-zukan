@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "「広いもの」という名をもつ大地の母神で、天の父ディヤウスと対になって「天と地」と呼ばれました。プラーナ文献では、ヴィシュヌの化身ヴァラーハ（猪）が海に沈んだ大地を牙で持ち上げて救う話でも知られます。",
 "secs": [],
-"rel": [["ゆかりの存在",[["地天","仏教での姿","chiten"],["ヴァラーハ","大地を救った化身","varaha"],["ディヤウス","夫","dyaus"]]]],
+"rel": [["ゆかりの存在",[["地天","仏教での姿","chiten"],["ヴァラーハ","大地を救った化身","varaha"],["ディヤウス","夫","dyaus"],["ヴァスダーラー","菩薩","vasudhara"]]]],
 "src": "『リグ・ヴェーダ』、プラーナ文献（『バーガヴァタ・プラーナ』『ヴィシュヌ・プラーナ』ほか）",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Prithvi, a motherly Vedic earth goddess in green and ochre robes holding grain and flowers, fertile fields and mountains behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","守護"],[]],

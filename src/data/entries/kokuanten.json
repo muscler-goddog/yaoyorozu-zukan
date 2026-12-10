@@ -19,7 +19,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "『大般涅槃経』には、美しい女性が家を訪ね「私は功徳天。行くところに宝をもたらします」と言うので、主人は喜んで迎え入れますが、続いて醜い女性が現れ「私は黒闇。行くところに災いをもたらします。功徳天は私の姉で、私たちはいつも一緒です」と言います。主人が二人とも帰らせたというこの話は、よいことと悪いことは離れられないというたとえです。胎蔵界曼荼羅では焔摩天に従う女神として描かれます。",
 "secs": [],
-"rel": [["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["ゆかりの存在",[["吉祥天","姉","kichijoten"],["閻魔大王","密教で従う天（焔摩天）","enma"],["焔摩天妃","ともに焔摩天のそばに描かれる","enmatenhi"]]]],
+"rel": [["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["ゆかりの存在",[["吉祥天","姉","kichijoten"],["閻魔大王","密教で従う天（焔摩天）","enma"],["焔摩天妃","ともに焔摩天のそばに描かれる","enmatenhi"],["焔摩天","天部","enmaten"]]]],
 "src": "『大般涅槃経』聖行品、現図胎蔵曼荼羅（外金剛部院）の尊名。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist painting with gold leaf and mineral pigments, Kokuan-ten, a dark-skinned somber goddess in black robes standing in shadow beside her radiant sister, crescent of night sky, mysterious rather than frightening, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感","変化・再生"],["恐れ","悲しみ"]],

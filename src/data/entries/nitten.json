@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "インドの太陽神スーリヤが仏教に入ったもので、十二天の一つです。太陽を表す円盤を持ち、何頭もの馬が引く車に乗った姿で表されます。月天と対になって、昼と夜を照らす神とされます。",
 "secs": [["十二天","十二天は、八方位と天・地、そして日・月を守る十二の神々で、密教の儀式で道場を守るためにまつられます。"]],
-"rel": [["太陽のつながり",[["月天","対になる月の神","gatten"],["日光菩薩","太陽の光の菩薩","nikko"],["太陽","太陽","sun"]]],["十二天",{"$ref":"R12TEN"}]],
+"rel": [["太陽のつながり",[["月天","対になる月の神","gatten"],["日光菩薩","太陽の光の菩薩","nikko"],["太陽","太陽","sun"]]],["十二天",{"$ref":"R12TEN"}],["ゆかりの存在",[["二十四諸天","天部","nijushishoten"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Nitten, a radiant sun deity holding a golden sun disc riding a chariot pulled by horses across the sky, Buddhist painting, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

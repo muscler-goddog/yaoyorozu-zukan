@@ -18,7 +18,7 @@
 "shingon": [["梵天の真言","オン・ボラカンマネイ・ソワカ","「ボラカンマ」はブラフマー（梵天）のことです"]],
 "shnote": "",
 "secs": [["梵天勧請","悟りを開いたお釈迦さまは、その教えがあまりに深いため、人に説いても理解されないだろうと迷いました。そこへ梵天が現れ、三度にわたって教えを広めるようお願いし、お釈迦さまは説法を始めたと伝えられます。"],["ブラフマー・ヴィシュヌ・シヴァ","ヒンドゥー教では、創造のブラフマー、維持のヴィシュヌ、破壊のシヴァが三大神とされます。"]],
-"rel": [["ペアの神",[["帝釈天","神々の王","taishaku"]]],["教えを広めるようすすめた相手",[["釈迦如来","梵天勧請","shaka"]]],["悟りをじゃました魔王",[["マーラ","第六天魔王","mara"]]],["十二天",{"$ref":"R12TEN"}]],
+"rel": [["ペアの神",[["帝釈天","神々の王","taishaku"]]],["教えを広めるようすすめた相手",[["釈迦如来","梵天勧請","shaka"]]],["悟りをじゃました魔王",[["マーラ","第六天魔王","mara"]]],["十二天",{"$ref":"R12TEN"}],["ゆかりの存在",[["二十四諸天","天部","nijushishoten"]]]],
 "src": "仏典、東大寺・東寺の情報。",
 "prompt": "Classical Japanese Buddhist painting, mineral pigments and gold, Bonten (Brahma), serene four-faced deity in flowing Chinese robes, holding a lotus and a water vase, seated on a lotus above a white sacred goose, warm amber halo, saffron, amber and gold palette, no text, no modern elements, no anime style. --ar 3:4"
 }

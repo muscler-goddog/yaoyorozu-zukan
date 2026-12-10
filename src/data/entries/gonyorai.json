@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "お盆の時期などに行われる施餓鬼会（せがきえ）で、本尊としてまつられる五人の如来です。五如来の名をとなえると、餓鬼の罪が消えて福が生まれ、美しく大きな体を得て、苦しみの身から離れられると説かれます。",
 "secs": [["五如来幡","施餓鬼会では、「南無宝勝如来」のように五如来の名を書いた五色の幡を祭壇に立てます。色は上から青（緑）・黄・赤・白・黒（紫）の順にするのが習わしです。"],["宝勝如来と甘露王如来","五如来のうち宝勝如来は宝生如来と、甘露王如来は阿弥陀如来と同じ仏と考えられることがあるため、この図鑑ではそれぞれの別名としてまとめています。"]],
-"rel": [["五如来",[["五如来","グループ","gonyorai"],["宝勝如来","宝生如来の別名","hosho"],["妙色身如来","醜い姿を美しく","myoshikishin"],["甘露王如来","阿弥陀如来の別名","amida"],["広博身如来","のどを広げる","kobakushin"],["離怖畏如来","恐れを除く","rifui"]]],["ゆかりの仏",[["多宝如来","施餓鬼の幡に書かれることもある","taho"]]]],
+"rel": [["五如来",[["五如来","グループ","gonyorai"],["宝勝如来","宝生如来の別名","hosho"],["妙色身如来","醜い姿を美しく","myoshikishin"],["甘露王如来","阿弥陀如来の別名","amida"],["広博身如来","のどを広げる","kobakushin"],["離怖畏如来","恐れを除く","rifui"]]],["ゆかりの仏",[["多宝如来","施餓鬼の幡に書かれることもある","taho"],["餓鬼","六道の住人","gaki"]]]],
 "src": "不空訳『施諸餓鬼飲食及水法』（大正蔵 T1315）、『新纂浄土宗大辞典』「五如来」「五如来幡」、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, five Buddhas (tathagatas) together with ushnisha and curled hair, in simple robes, seated in a gentle row on lotus pedestals, five-colored banners (blue, yellow, red, white, purple) hanging beside them, compassionate light reaching down toward hungry spirits, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["癒やし","安らぎ"],["欲","執着"]],

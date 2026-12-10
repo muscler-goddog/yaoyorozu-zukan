@@ -20,7 +20,7 @@
 "shingon": [["毘沙門天の真言","オン・ベイシラマンダヤ・ソワカ","「ベイシラマンダ」は毘沙門天（ヴァイシュラヴァナ）の名前です"]],
 "shnote": "",
 "secs": [["四天王",{"$myth":[["持国天","東"],["増長天","南"],["広目天","西"],["多聞天（毘沙門天）","北。四天王のリーダー格"]]}],["武将たちの守り神","戦国武将・上杉謙信は毘沙門天を深く信仰し、軍旗に「毘」の一字を掲げたと伝わります。"],["寅の日","奈良の信貴山朝護孫子寺には、聖徳太子が寅の年・寅の日・寅の刻に毘沙門天を感得したという伝説があり、寅の日が縁日とされています。"],["七福神のこと",{"$ref":"SF7"}]],
-"rel": [["七福神",{"$ref":"R7"}],["家族",[["吉祥天","妻とされる","kichijoten"]]],["四天王",{"$ref":"R4"}],["十二天",{"$ref":"R12TEN"}]],
+"rel": [["七福神",{"$ref":"R7"}],["家族",[["吉祥天","妻とされる","kichijoten"]]],["四天王",{"$ref":"R4"}],["十二天",{"$ref":"R12TEN"}],["ゆかりの存在",[["二十四諸天","天部","nijushishoten"]]]],
 "src": "仏典、鞍馬寺・朝護孫子寺の情報、七福神信仰の資料。",
 "prompt": "Classical Japanese Buddhist painting, bold lines, gold and mineral pigments, heroic and protective.\nBishamonten (Vaishravana), guardian king of the North, in ornate Chinese-style armor with a flaming halo, holding a small golden pagoda high in the left hand and a long halberd in the right, standing on demons.\nBackground: dark teal sky with swirling clouds.\nTeal, gold and crimson palette, no text, no modern elements, no anime style.\n--ar 3:4"
 }
