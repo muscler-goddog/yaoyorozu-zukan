@@ -144,6 +144,8 @@ def hand_made(e):
                 found.append(p)
     for f in sorted(glob.glob(os.path.join(IMG_DIR, f"{glob.escape(e['id'])}_*"))):
         p = "img/" + os.path.basename(f)
+        if "_ref_" in p:  # img/<id>_ref_l.webp は API の参考画像で、手作りではない
+            continue
         if p not in found:
             found.append(p)
     return found

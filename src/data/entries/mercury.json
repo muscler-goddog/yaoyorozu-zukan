@@ -20,5 +20,6 @@
 "rel": [["名前の由来の神",[["ヘルメス","メルクリウス","hermes"]]]],
 "src": "天文学の資料、ギリシャ・ローマ神話、占星術の資料。",
 "prompt": "Beautiful astronomical illustration, the small gray cratered planet Mercury close to the blazing Sun, deep space background, no text. --ar 3:4",
-"sym": "翼のついたかかと、杖"
+"sym": "翼のついたかかと、杖",
+"refimg": {"file": "img/mercury_ref_l.webp", "title": "Mercury in color - Prockter07 centered", "author": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington.", "license": "Public domain", "license_url": null, "page_url": "https://commons.wikimedia.org/wiki/File:Mercury_in_color_-_Prockter07_centered.jpg", "source": "Wikimedia Commons"}
 }

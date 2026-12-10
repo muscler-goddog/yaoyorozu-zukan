@@ -13,6 +13,7 @@ src/（HTML・CSS・JS・データJSON）と img/ から、公開用のファイ
   img/<id>_card_l.webp / _card_s.webp
                     カード絵（img/<id>_card_l.webp を置くと、一覧カードと詳細ページ上部に出る）。
                     詳細ページ用 _l は 720x960・品質78、一覧カード用 _s は 240x320・品質72 に縮小
+  img/<id>_ref_l.webp 参考画像（API で見つけた写真・美術品。エントリーの refimg で指定し、詳細ページにクレジット付きで出す。手作りの画像ではない）
   img/ui/…          デザイン用画像（img/embedded/ をそのまま）
 
 ファイルの読み方は Reader で切り替える（手元のファイル／git のコミット）。
@@ -35,7 +36,7 @@ NOPFX = 'GBADYMKFUPCSNVWQZHE'
 # 詳細ページでだけ使う項目（起動時には読まない）
 DETAIL = ('gtitle', 'hook', 'gnote', 'lead', 'secs', 'rel', 'src', 'prompt',
           'shingon', 'shnote', 'shtitle', 'shhook', 'kyo', 'ktitle', 'sym', 'prof', 'shocho',
-          'msg', 'msgnote')
+          'msg', 'msgnote', 'refimg')
 IMG_SIZE, IMG_QUALITY = (480, 640), 80
 CARD_L, CARD_S = ((720, 960), 78), ((240, 320), 72)   # カード絵（img/<id>_card_l.webp）の詳細用・一覧用
 
