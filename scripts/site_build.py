@@ -10,6 +10,9 @@ src/（HTML・CSS・JS・データJSON）と img/ から、公開用のファイ
   data/d/<区分>.json 詳細ページ用の項目（開いたときに読む。図鑑番号200ごとに1ファイル）
   data/db.json      データベース画面（#data）用の出典と登録日（画面を開いたときに読む）
   img/<名前>_l.webp 図鑑の画像（img/*_l.webp を 480x640・WebP品質80 に縮小。従来と同じ処理）
+  img/<id>_card_l.webp / _card_s.webp
+                    カード絵（img/<id>_card_l.webp を置くと、一覧カードと詳細ページ上部に出る）。
+                    詳細ページ用 _l は 720x960・品質78、一覧カード用 _s は 240x320・品質72 に縮小
   img/ui/…          デザイン用画像（img/embedded/ をそのまま）
 
 ファイルの読み方は Reader で切り替える（手元のファイル／git のコミット）。
@@ -33,6 +36,7 @@ NOPFX = 'GBADYMKFUPCSNVWQZHE'
 DETAIL = ('gtitle', 'hook', 'gnote', 'lead', 'secs', 'rel', 'src', 'prompt',
           'shingon', 'shnote', 'shtitle', 'shhook', 'kyo', 'ktitle', 'sym', 'prof', 'shocho')
 IMG_SIZE, IMG_QUALITY = (480, 640), 80
+CARD_L, CARD_S = ((720, 960), 78), ((240, 320), 72)   # カード絵（img/<id>_card_l.webp）の詳細用・一覧用
 
 
 class LocalReader:
@@ -199,15 +203,17 @@ def read_entries(r):
     return entries
 
 
-def make_image(r, p, cache):
+def make_image(r, p, cache, size=IMG_SIZE, quality=IMG_QUALITY):
     from PIL import Image
     k = r.key(p)
+    if (size, quality) != (IMG_SIZE, IMG_QUALITY):
+        k = f'{k}:{size[0]}x{size[1]}q{quality}'
     if cache is not None and k in cache:
         return cache[k]
     with Image.open(io.BytesIO(r.bytes(p))) as im:
-        im.thumbnail(IMG_SIZE, Image.LANCZOS)
+        im.thumbnail(size, Image.LANCZOS)
         b = io.BytesIO()
-        im.save(b, 'WEBP', quality=IMG_QUALITY)
+        im.save(b, 'WEBP', quality=quality)
     if cache is not None:
         cache[k] = b.getvalue()
     return b.getvalue()
@@ -224,7 +230,13 @@ def build_site(r=None, img_cache=None):
     imgs = {}
     for p in r.list('img', '_l.webp'):
         name = Path(p).name
-        out['img/' + name] = make_image(r, p, img_cache)
+        if name.endswith('_card_l.webp'):
+            small = name.replace('_card_l.webp', '_card_s.webp')
+            out['img/' + small] = make_image(r, p, img_cache, *CARD_S)
+            imgs['img/' + small] = f'img/{small}?v={h(out["img/" + small])}'
+            out['img/' + name] = make_image(r, p, img_cache, *CARD_L)
+        else:
+            out['img/' + name] = make_image(r, p, img_cache)
         imgs['img/' + name] = f'img/{name}?v={h(out["img/" + name])}'
     for p in r.list('img/embedded'):
         out['img/ui/' + Path(p).name] = r.bytes(p)
