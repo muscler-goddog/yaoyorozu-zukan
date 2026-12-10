@@ -3052,6 +3052,18 @@ iiyorihiko:()=>kz("iiyorihiko","#0c0a08","#3a2c1c","#f8ecd8","飯"),
 oonutehime:()=>kz("oonutehime","#0c0a08","#3a2c1c","#f8ecd8","鐸"),
 amenohiritome:()=>kz("amenohiritome","#0c0a08","#3a2c1c","#f8ecd8","洲"),
 kushiyatama:()=>kz("kushiyatama","#0c0a08","#3a2c1c","#f8ecd8","鵜"),
-yametsuhime:()=>kz("yametsuhime","#0c0a08","#3a2c1c","#f8ecd8","八")
+yametsuhime:()=>kz("yametsuhime","#0c0a08","#3a2c1c","#f8ecd8","八"),
+shiomitsutama:()=>kz("shiomitsutama","#0c0a08","#3a2c1c","#f8ecd8","潮"),
+nyoihoju:()=>kz("nyoihoju","#0c0a08","#3a2c1c","#f8ecd8","珠"),
+heki:()=>kz("heki","#0c0a08","#3a2c1c","#f8ecd8","璧"),
+kashinoheki:()=>kz("kashinoheki","#0c0a08","#3a2c1c","#f8ecd8","完"),
+jet:()=>kz("jet","#0a0a0e","#2a2a3a","#f0f0ff","黒"),
+nephrite:()=>kz("nephrite","#0a0a0e","#2a2a3a","#f0f0ff","玉"),
+padparadscha:()=>kz("padparadscha","#0a0a0e","#2a2a3a","#f0f0ff","蓮"),
+kohinoor:()=>kz("kohinoor","#0a0a0e","#2a2a3a","#f0f0ff","光"),
+hopediamond:()=>kz("hopediamond","#0a0a0e","#2a2a3a","#f0f0ff","青"),
+blackprinceruby:()=>kz("blackprinceruby","#0a0a0e","#2a2a3a","#f0f0ff","紅"),
+toadstone:()=>kz("toadstone","#0a0a0e","#2a2a3a","#f0f0ff","蟇"),
+aetites:()=>kz("aetites","#0a0a0e","#2a2a3a","#f0f0ff","鷲")
 };
 

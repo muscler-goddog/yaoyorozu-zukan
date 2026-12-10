@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "邇邇芸命と木花之佐久夜毘売の子で、燃えさかる産屋の中で生まれた三柱の神の一柱です。海で魚をとるのが得意で海幸彦と呼ばれました。弟の火遠理命（山幸彦）と道具を取りかえたところ、弟が釣り針をなくしてしまい、兄は許さず元の針を返すよう求めました。",
 "secs": [["海幸山幸のその後","海神の宮から戻った弟は、海神から授かった潮満珠・潮干珠の力で兄を従わせました。火照命はこののち弟を守る役目を誓い、その子孫の隼人が宮中を守ったと語られます。"]],
-"rel": [["ゆかりの存在",[["火遠理命（山幸彦）","弟","hoori"],["木花之佐久夜毘売","母","konohana"],["豊玉毘売","海神の娘","toyotamahime"]]]],
+"rel": [["ゆかりの存在",[["火遠理命（山幸彦）","弟","hoori"],["木花之佐久夜毘売","母","konohana"],["豊玉毘売","海神の娘","toyotamahime"],["潮満珠・潮干珠","日本の神","shiomitsutama"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Hoderi, a strong fisherman deity of ancient Japan standing on a rocky shore with a fishing hook and net, waves and sea spray, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","豊かさ"],["怒り","執着"]],
