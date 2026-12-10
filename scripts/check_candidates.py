@@ -131,6 +131,7 @@ class Index:
     def __init__(self, rows):
         self.rows = rows
         self.strict, self.loose, self.bi, self.keys, self.mention = {}, {}, {}, [], {}
+        self.kinds = {r["kind"] for r in rows if r["kind"]}
         for i, r in enumerate(rows):
             for n in r["mentions"]:
                 k = norm(n)
@@ -201,9 +202,15 @@ def read_candidates(path):
     name_col = next((head.index(c) for c in NAME_COLS if c in head), None)
     if name_col is None:
         name_col = next((i for i, c in enumerate(head) if "名前" in c or "名称" in c), None)
-    if name_col is None:  # 見出しなし
-        head = ["名前"] + [f"列{i + 1}" for i in range(1, max(len(r) for r in rows))]
-        return head, rows, 0, []
+    if name_col is None:  # 見出しなし：番号や日付ではない最初の列を名前とみなす
+        width = max(len(r) for r in rows)
+        def is_name(i):
+            vals = [r[i].strip() for r in rows if i < len(r) and r[i].strip()]
+            return vals and sum(1 for v in vals if not re.fullmatch(r"[\d\s.\-/:]+", v)) >= len(vals) * 0.8
+        name_col = next((i for i in range(width) if is_name(i)), 0)
+        head = [f"列{i + 1}" for i in range(width)]
+        head[name_col] = "名前"
+        return head, rows, name_col, []
     extra = [i for i, c in enumerate(head) if i != name_col and EXTRA_COLS.search(c)]
     return head, rows[1:], name_col, extra
 
@@ -236,11 +243,19 @@ def candidate_names(cells):
     return t1, t2, t3
 
 
+# カテゴリの近いもの同士（神と仏と世界の神話、神獣と神使）は同じ扱いにする
+FAMILY = {"神": "神仏", "仏": "神仏", "世界の神話": "神仏", "神獣・霊獣": "神獣", "神獣": "神獣", "神使": "神獣"}
+
+
+def family(kind):
+    return FAMILY.get(kind, kind)
+
+
 def lookup(table, names, f=lambda k: k):
     hit = set()
     for n in names:
         k = norm(n)
-        if k:
+        if k and not (len(k) == 1 and re.match(r"[ぁ-ゖa-z0-9]", k)):  # かな・英数字1文字（「シー」→「し」など）は照合しない
             hit |= table.get(f(k), set())
     return hit
 
@@ -306,6 +321,13 @@ def run(path, idx, outdir=None):
         if r[name_col].strip() == head[name_col]:  # 途中に紛れた見出し行
             continue
         kind, hits, why = classify(idx, [r[name_col]] + [r[i] for i in extra])
+        # 候補の行にカテゴリ（妖怪・天使など）が書いてあり、一致した既存とカテゴリが違えば同名の別の存在かもしれない
+        if kind == "登録済み":
+            fams = {family(c.strip()) for c in r if c.strip() in idx.kinds}
+            hit = idx.rows[next(iter(hits))]
+            if fams and family(hit["kind"]) not in fams:
+                kind, why = "要確認", f'名前は一致するがカテゴリが違う（既存は{hit["kind"]}）。同名の別の存在かもしれない'
+
         k = norm(re.sub(r"[(（].*?[)）]", "", r[name_col]))
         if k in seen:
             why = (why + "／" if why else "") + f"候補リスト内で重複（{seen[k]}行目と同じ）"
