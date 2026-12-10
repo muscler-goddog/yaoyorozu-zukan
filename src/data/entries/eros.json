@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "愛と恋の神で、金の矢で射た相手を恋に落とし、鉛の矢で射た相手の恋をさめさせるといわれます。ヘシオドスの『神統記』では、世界のはじまりに生まれた古い神とされますが、のちにはアフロディテの息子で、翼のある少年の姿で描かれるようになりました。",
 "secs": [["エロスとプシュケ","エロスは人間の娘プシュケと恋に落ち、さまざまな試練をへて結ばれ、プシュケは神々の仲間になったという物語があります。"]],
-"rel": [["ゆかりの神",[["アフロディテ","母","aphrodite"],["魚座","魚になった神話","pisces"]]]],
+"rel": [["ゆかりの神",[["アフロディテ","母","aphrodite"],["魚座","魚になった神話","pisces"],["ダプネー","世界の神話","daphne"]]]],
 "src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
 "prompt": "Neoclassical oil painting style inspired by ancient Greek art, Eros, a winged youth drawing a golden arrow on a bow among roses and clouds, soft rosy light, original design not based on any film or game character, no text. --ar 3:4"
 }

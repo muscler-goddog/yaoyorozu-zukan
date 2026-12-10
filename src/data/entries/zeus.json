@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ギリシャ神話の最高神で、オリンポス山にすむ神々の王です。父クロノスを倒して世界の支配者となり、兄のポセイドンに海を、ハデスに冥界をまかせ、自分は天空を治めました。雷を武器にし、ワシを使いとします。",
 "secs": [["ティタノマキア","ゼウスは兄弟たちと力を合わせ、父クロノスが率いる巨神族ティタンとの10年にわたる戦い「ティタノマキア」に勝って、神々の王になりました。"],["木星の名前","ゼウスはローマ神話ではユピテル（英語でジュピター）と呼ばれ、太陽系最大の惑星・木星の英語名になっています。"]],
-"rel": [["ゆかりの存在",[["木星","ジュピター","jupiter"],["帝釈天","同じ雷の王インドラ","taishaku"],["雷神","日本の雷の神","raijin"],["テュポン","ギリシャ神話の怪物・巨神","typhon"],["クラトス","ギリシャ神話の神","kratos"],["ビア","ギリシャ神話の神","bia"],["ゼロス","ギリシャ神話の神","zelos"],["ホーライ","子","horae"],["パンドラ","ギリシャ神話の登場人物","pandora"],["ラミア","悪魔","lamia"],["ギガンテス","ギリシャ神話の巨人族","gigantes"],["タロス","ギリシャ神話の青銅の巨人","talos"],["ディヤウス","神","dyaus"]]]],
+"rel": [["ゆかりの存在",[["木星","ジュピター","jupiter"],["帝釈天","同じ雷の王インドラ","taishaku"],["雷神","日本の雷の神","raijin"],["テュポン","ギリシャ神話の怪物・巨神","typhon"],["クラトス","ギリシャ神話の神","kratos"],["ビア","ギリシャ神話の神","bia"],["ゼロス","ギリシャ神話の神","zelos"],["ホーライ","子","horae"],["パンドラ","ギリシャ神話の登場人物","pandora"],["ラミア","悪魔","lamia"],["ギガンテス","ギリシャ神話の巨人族","gigantes"],["タロス","ギリシャ神話の青銅の巨人","talos"],["ディヤウス","神","dyaus"],["ディオネ","世界の神話","dione"],["エウノミア","子","eunomia"],["ディケ","子","dike"],["エイレーネー","子","eirene"],["ドゥシャラ","世界の神話","dushara"]]]],
 "src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
 "prompt": "Neoclassical oil painting style inspired by ancient Greek art, Zeus, the king of the gods with a flowing white beard, holding a crackling thunderbolt on the summit of Mount Olympus, an eagle beside him, marble temple and golden light, original design, not based on any film, comic or game character, no text. --ar 3:4"
 }

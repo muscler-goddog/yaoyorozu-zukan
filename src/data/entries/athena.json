@@ -19,7 +19,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ゼウスの頭から、よろいを着た大人の姿で生まれたという知恵と戦略の女神です。乱暴な戦いの神アレスとは反対に、作戦と知恵で勝つ戦いを守ります。ギリシャの都市アテネの守り神で、パルテノン神殿はアテナにささげられた神殿です。",
 "secs": [["知恵のフクロウ","アテナのそばにいるフクロウは知恵のシンボルとされ、今でも学問や知恵の象徴として世界中で使われています。"],["英雄たちの味方","アテナはペルセウスやオデュッセウスなど、知恵と勇気をもつ英雄たちを助けたことで知られます。"]],
-"rel": [["知恵の仏",[["文殊菩薩","知恵の仏","monju"]]],["ゆかりの存在",[["ペガサス","黄金の手綱","pegasus"]]]],
+"rel": [["知恵の仏",[["文殊菩薩","知恵の仏","monju"]]],["ゆかりの存在",[["ペガサス","黄金の手綱","pegasus"],["エウリュアレー","世界の神話","euryale"],["アグラウロス","世界の神話","aglauros"],["ヘルセ","世界の神話","herse"],["パンドロソス","世界の神話","pandrosos"],["ペイレネ","世界の神話","peirene"]]]],
 "src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
 "prompt": "Neoclassical oil painting style inspired by ancient Greek art, Athena, the wise goddess in a crested bronze helmet holding a shield and spear, an owl on her shoulder, olive branches and the Parthenon, marble temple and golden light, original design, not based on any film, comic or game character, no text. --ar 3:4"
 }

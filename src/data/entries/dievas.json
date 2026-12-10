@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "バルトの人々が信仰した天空の神で、リトアニアではディエヴァス、ラトビアではディエフスと呼ばれます。民謡では、灰色の衣を着て馬に乗り、畑を見回る老人の姿で歌われています。名前はインドのディヤウスやギリシャのゼウスと同じ語源とされます。",
 "secs": [["バルトの神々","リトアニアやラトビアの神々は、民謡（ダイナ）や年代記を通して伝えられています。"]],
-"rel": [["ゆかりの存在",[["ペルクーナス","バルトの雷神","perkunas"],["ゼウス","同じ語源の神","zeus"]]]],
+"rel": [["ゆかりの存在",[["ペルクーナス","バルトの雷神","perkunas"],["ゼウス","同じ語源の神","zeus"],["メーデイネ","世界の神話","medeina"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ディエヴァス, Baltic pagan deity, amber and birch forests, 天空, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","知恵"],[]],

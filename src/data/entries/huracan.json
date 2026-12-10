@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "マヤのキチェ族の聖典『ポポル・ヴフ』に登場する、嵐と風、火をつかさどる神で、創造に関わり、大洪水を起こしたと語られます。カリブ海のタイノ族の嵐の神の名とともに、「ハリケーン」の語源になったとされます。",
 "secs": [["中南米の神々","マヤやアステカ、インカの神々は、碑文やスペイン人の記録などから知られています。"]],
-"rel": [["ゆかりの存在",[["イツァムナー","マヤの神","itzamna"]]]],
+"rel": [["ゆかりの存在",[["イツァムナー","マヤの神","itzamna"],["イシュムカネー","メソアメリカ","ixmucane"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, フラカン, Mesoamerican deity, 嵐, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","勇気"],["怒り"]],

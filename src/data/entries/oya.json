@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ヨルバの女神で、風と嵐、稲妻、そして大きな変化をつかさどります。ニジェール川の女神ともされ、雷神シャンゴの妻の一人です。死者の世界の入り口を守る女神ともいわれます。",
 "secs": [["西アフリカの神々","西アフリカの神々の信仰は、大西洋を渡ってブラジルやカリブ海の宗教にも受け継がれました。"]],
-"rel": [["ゆかりの存在",[["シャンゴ","夫","shango"],["オシュン","ヨルバの女神","oshun"]]]],
+"rel": [["ゆかりの存在",[["シャンゴ","夫","shango"],["オシュン","ヨルバの女神","oshun"],["オバ","世界の神話","oba_orisha"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, オヤ, West African deity, 風と稲妻, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","勇気"],["怒り"]],

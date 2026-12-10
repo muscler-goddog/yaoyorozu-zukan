@@ -17,7 +17,7 @@
 "gnote": "花の意味や花言葉は、神話・宗教・民間の言い伝えや、のちの時代に広まった解釈によるもので、地域や資料によって異なります。",
 "lead": "ギリシャ神話で、美少年ナルキッソスは泉に映る自分の姿に恋をして離れられなくなり、その場所に咲いたのが水仙だと語られます。「ナルシシズム（自己愛）」という言葉はこの物語に由来します。",
 "secs": [["雪中花","寒さの中で咲くことから、日本では「雪中花」とも呼ばれます。"]],
-"rel": [],
+"rel": [["ゆかりの存在",[["エコー","世界の神話","echo"]]]],
 "src": "各地の神話・伝承、仏典、民間の言い伝え。",
 "prompt": "symbolic sacred flower, elegant botanical painting with gold leaf, 水仙 flower, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁"],["執着","おごり"]],

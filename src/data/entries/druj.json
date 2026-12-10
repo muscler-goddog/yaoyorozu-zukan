@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "「うそ・虚偽」を意味し、ゾロアスター教では、世界の正しい秩序である「アシャ（真実）」と対立する原理です。悪魔たちをまとめてさす言葉としても使われ、女性の悪魔として語られることもあります。死体にとりつく悪魔ナスも「ドゥルジ・ナス」と呼ばれます。",
 "secs": [],
-"rel": [["ゆかりの存在",[["アシャ","対立する真実","asha"],["アーリマン","悪の主","ahriman"],["ナス","ドゥルジの一つ","nasu"]]]],
+"rel": [["ゆかりの存在",[["アシャ","対立する真実","asha"],["アーリマン","悪の主","ahriman"],["ナス","ドゥルジの一つ","nasu"],["アストー・ウィーザートゥ","悪魔","astovidatu"],["ジェー","悪魔","jahi"]]]],
 "src": "ゾロアスター教の聖典『アヴェスター』。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Persian miniature style, Druj, a deceptive veiled female demon offering a mirror that shows false images, dark smoke, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵"],["うそ","迷い"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "ヒンドゥー教の三神一体の一柱で、世界を守り維持する神です。悪がはびこって世界が乱れると、魚、亀、イノシシ、英雄ラーマ、牧童クリシュナなど、さまざまな姿の「化身（アヴァターラ）」となって地上に現れ、正しい秩序を取り戻すとされます。",
 "secs": [["10の化身","代表的な10の化身には、魚のマツヤ、亀のクールマ、イノシシのヴァラーハ、人獅子のナラシンハ、ラーマ、クリシュナなどがあり、お釈迦さまも化身の一つとされることがあります。"],["宇宙の海で眠る","ヴィシュヌは宇宙の海に浮かぶ大蛇シェーシャの上で眠り、そのへそから咲いた蓮の花からブラフマーが生まれたといわれます。"]],
-"rel": [["家族",[["ラクシュミー","妻","lakshmi"],["マツヤ","神","matsya"],["クールマ","神","kurma"],["ヴァラーハ","神","varaha"],["バララーマ","神","balarama"],["アイヤッパン","神","ayyappan"],["ジャガンナート","神","jagannath"]]]],
+"rel": [["家族",[["ラクシュミー","妻","lakshmi"],["マツヤ","神","matsya"],["クールマ","神","kurma"],["ヴァラーハ","神","varaha"],["バララーマ","神","balarama"],["アイヤッパン","神","ayyappan"],["ジャガンナート","神","jagannath"]]],["ゆかりの存在",[["トゥラシー","日本の神","tulasi"],["ラーダー","日本の神","radha"],["ナーラダ","リシ","narada"],["サン・ヒャン・ウィディ","世界の神話","sanghyangwidhi"]]]],
 "src": "ヴェーダ、プラーナ文献、『マハーバーラタ』『ラーマーヤナ』ほか。",
 "prompt": "Traditional Indian devotional painting style with rich colors and gold, Vishnu, a serene blue-skinned four-armed god holding a discus, conch, mace and lotus, reclining on a giant coiled serpent floating on a cosmic ocean, divine and serene, original composition, no text. --ar 3:4"
 }

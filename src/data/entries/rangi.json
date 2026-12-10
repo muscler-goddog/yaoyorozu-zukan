@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "マオリ神話で、天の父ランギと大地の母パパは、はじめ固く抱きあっていて、その間は暗闇でした。子の神々が光を求め、森の神タネが二人を押し分けると世界に光が満ちました。今も雨はランギの涙、霧はパパのため息だといわれます。",
 "secs": [["ポリネシアの神々","ポリネシアの神々の名前や役割は、ハワイ、ニュージーランドなど島ごとに少しずつ異なります。"]],
-"rel": [["ゆかりの存在",[["タネ","二人を引き離した子","tane"],["タンガロア","子","tangaroa"]]]],
+"rel": [["ゆかりの存在",[["タネ","二人を引き離した子","tane"],["タンガロア","子","tangaroa"],["パパハナウモク","世界の神話","papahanaumoku"],["ヒネ・アフ・オネ","世界の神話","hineahuone"],["タフィリマテア","子","tawhirimatea"],["ロンゴ","子","rongo"],["ハウミア・ティケティケ","子","haumiatiketike"],["ルアウモコ","子","ruaumoko"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ランギとパパ, Polynesian deity, 天と地, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","変化・再生"],["悲しみ"]],

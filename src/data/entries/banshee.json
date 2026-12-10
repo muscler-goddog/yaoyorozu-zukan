@@ -17,7 +17,7 @@
 "gnote": "ヨーロッパの伝承の姿や性格は、地域や時代、物語によって大きく異なります。",
 "lead": "アイルランドの伝承に登場する女の妖精で、名前はゲール語の「妖精の女」に由来します。古い家系の家にゆかりがあり、家族のだれかの死が近いとき、夜に悲しげな泣き声をあげて知らせるといわれます。こわい存在というより、家族といっしょに悲しむ存在として語られます。",
 "secs": [["泣き女","昔のアイルランドでは、葬式で死者のために泣く「泣き女」の習わしがあり、バンシーの伝説と関係があるといわれます。"]],
-"rel": [["知らせる存在",[["件","予言する妖怪","kudan"]]],["ゆかりの存在",[["ポンティアナック","マレーシアの伝承","pontianak"],["ラ・ヨローナ","メキシコの伝承","llorona"],["デュラハン","妖怪","dullahan"]]]],
+"rel": [["知らせる存在",[["件","予言する妖怪","kudan"]]],["ゆかりの存在",[["ポンティアナック","マレーシアの伝承","pontianak"],["ラ・ヨローナ","メキシコの伝承","llorona"],["デュラハン","妖怪","dullahan"],["アオス・シー","妖怪","aossi"],["グラシュティグ","妖怪","glaistig"]]]],
 "src": "ヨーロッパの民間伝承。",
 "prompt": "Victorian storybook illustration style, a pale sorrowful woman in a grey cloak with long silver hair keening on a misty Irish hillside at night, gentle and mournful, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["悲しみ"]],

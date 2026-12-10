@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "額に一つの目をもつ巨人で、ヘシオドスの『神統記』では、ゼウスに雷霆を、ポセイドンに三叉の槍を鍛えて与えた鍛冶の名手とされます。ホメロスの『オデュッセイア』では、羊を飼う乱暴な一つ目の巨人ポリュペモスとして登場します。",
 "secs": [["ギリシャ神話","ギリシャ神話は、ヘシオドス『神統記』やホメロスの叙事詩などで語られています。"]],
-"rel": [["ゆかりの存在",[["ゼウス","雷を鍛えた","zeus"],["ヘパイストス","鍛冶の神","hephaestus"],["ヘカトンケイル","兄弟","hecatoncheires"]]]],
+"rel": [["ゆかりの存在",[["ゼウス","雷を鍛えた","zeus"],["ヘパイストス","鍛冶の神","hephaestus"],["ヘカトンケイル","兄弟","hecatoncheires"],["リホ","精霊","likho"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, キュクロプス, ancient Greek mythological figure, 一つ目と金床, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","勇気"],[]],

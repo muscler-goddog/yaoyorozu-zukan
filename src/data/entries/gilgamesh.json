@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "古代メソポタミアの都市ウルクを治めたとされる王で、3分の2が神、3分の1が人間の英雄です。はじめは乱暴な王でしたが、神々が作った野生の男エンキドゥと戦って親友になり、ともに森の怪物フンババや天の牡牛を倒しました。",
 "secs": [["不老不死の草","親友エンキドゥの死に打ちのめされたギルガメシュは、死をおそれて不老不死を求める旅に出ます。大洪水を生き延びたウトナピシュティムから若返りの草のありかを聞き、海の底から取ってきますが、水浴びをしている間に蛇に食べられてしまいました。"],["世界最古級の文学","粘土板に楔形文字で記された『ギルガメシュ叙事詩』は、世界でもっとも古い文学作品の一つとされています。"]],
-"rel": [["ゆかりの神",[["イナンナ","求婚を断った女神","inanna"],["シャマシュ","旅を助けた神","shamash"]]],["英雄のなかま",[["ヤマトタケル","日本の英雄","yamatotakeru"],["フンババ","メソポタミア神話の怪物・森の番人","humbaba"]]]],
+"rel": [["ゆかりの神",[["イナンナ","求婚を断った女神","inanna"],["シャマシュ","旅を助けた神","shamash"],["シドゥリ","世界の神話","siduri"]]],["英雄のなかま",[["ヤマトタケル","日本の英雄","yamatotakeru"],["フンババ","メソポタミア神話の怪物・森の番人","humbaba"]]]],
 "src": "シュメール・アッカドの粘土板文書（『エヌマ・エリシュ』『ギルガメシュ叙事詩』『イナンナの冥界下り』など）。",
 "prompt": "Ancient Mesopotamian art style inspired by Assyrian and Babylonian reliefs and glazed brick, lapis lazuli blue and gold, Gilgamesh, a mighty bearded hero king with curled hair in an Assyrian relief style, holding a lion under one arm, the city walls of Uruk behind him, original composition, no readable text. --ar 3:4",
 "energy": [["勇気"],["恐れ"]],

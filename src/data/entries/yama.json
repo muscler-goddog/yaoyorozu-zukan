@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "インドの古い聖典『リグ・ヴェーダ』では、人間として初めて死に、死者の行く道を見つけて、その世界の王になったとされます。のちには、死者の行いを裁く恐ろしい神とされるようになりました。水牛に乗り、なわを持った姿で表されます。仏教に入って焔摩天、さらに中国で閻魔大王になりました。",
 "secs": [["双子の妹","ヤマには双子の妹ヤミーがいて、二人は最初の人間の兄妹だったという神話があります。"]],
-"rel": [["仏教での姿",[["閻魔大王","中国・日本での姿","enma"],["大威徳明王","ヤマを降す明王","daiitoku"]]]],
+"rel": [["仏教での姿",[["閻魔大王","中国・日本での姿","enma"],["大威徳明王","ヤマを降す明王","daiitoku"]]],["ゆかりの存在",[["サンジュニャー","親","saranyu"]]]],
 "src": "ヴェーダ、叙事詩、プラーナ文献。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Yama, a stern dark-skinned king of the dead riding a great water buffalo holding a noose and staff, solemn twilight, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [[],["恐れ"]],

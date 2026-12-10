@@ -19,7 +19,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "ヴィシュヌの妻で、富と幸運と美をつかさどる女神です。神々が乳の海をかきまぜたとき、蓮の花の上に乗って現れたといわれます。手から金貨がこぼれ落ち、両側で象が水をかける姿でよく描かれ、インドでは商売の神として家々やお店でまつられています。",
 "secs": [["ディーワーリー","秋の光の祭典ディーワーリーでは、家じゅうにランプをともしてラクシュミーを迎え、新しい年の繁栄を願います。"],["日本での姿","仏教に取り入れられて吉祥天になりました。"]],
-"rel": [["家族",[["ヴィシュヌ","夫","vishnu"]]],["日本での姿",[["吉祥天","仏教での姿","kichijoten"]]]],
+"rel": [["家族",[["ヴィシュヌ","夫","vishnu"]]],["日本での姿",[["吉祥天","仏教での姿","kichijoten"]]],["ゆかりの存在",[["トゥラシー","日本の神","tulasi"]]]],
 "src": "ヴェーダ、プラーナ文献、『マハーバーラタ』『ラーマーヤナ』ほか。",
 "prompt": "Traditional Indian devotional painting style with rich colors and gold, Lakshmi, a radiant goddess in a red and gold sari standing on a pink lotus, gold coins flowing from her hand, two white elephants pouring water, oil lamps glowing, divine and serene, original composition, no text. --ar 3:4"
 }

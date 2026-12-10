@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "猫の頭をもつ女神で、家庭や女性、出産を守り、音楽や喜びをつかさどりました。古代エジプトでは猫は穀物を荒らすネズミや毒ヘビを退治してくれる大切な動物で、バステトの聖獣として大事にされ、亡くなった猫はミイラにして手厚く葬られました。",
 "secs": [["ブバスティスの祭り","信仰の中心地ブバスティスでは、毎年大きな祭りが開かれ、多くの人が音楽と踊りで女神をたたえたと、ギリシャの歴史家ヘロドトスが記しています。"]],
-"rel": [["猫のなかま",[["猫又","日本の猫の妖怪","nekomata"],["フレイヤ","猫の車に乗る女神","freyja"]]]],
+"rel": [["猫のなかま",[["猫又","日本の猫の妖怪","nekomata"],["フレイヤ","猫の車に乗る女神","freyja"]]],["ゆかりの存在",[["パケト","世界の神話","pakhet"]]]],
 "src": "古代エジプトの神話と信仰（ピラミッド・テキスト、死者の書など）。",
 "prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, Bastet, a graceful cat-headed goddess in a white linen dress holding a sistrum, a basket of kittens at her feet, golden earrings, profile view, decorative borders without readable text, no text. --ar 3:4"
 }

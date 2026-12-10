@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "フィンランドの水の神で、海や湖、川の魚をつかさどります。漁師たちは、よい漁を願ってアハティに祈りました。",
 "secs": [["カレワラ","フィンランドの神話は、19世紀にエリアス・リョンロートが民間の詩を集めて編んだ叙事詩『カレワラ』などで知られています。"]],
-"rel": [["ゆかりの存在",[["タピオ","森の神","tapio"],["ヴェッラモ","妻","vellamo"]]]],
+"rel": [["ゆかりの存在",[["タピオ","森の神","tapio"],["ヴェッラモ","妻","vellamo"],["イク・トゥルソ","世界の神話","ikuturso"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, アハティ, Finnish Kalevala mythology figure, northern forests and lakes, 湖と魚, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ"],[]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "昔、十の太陽が同時に空に昇り、大地が焼けこげたとき、弓の名手の后羿が九つの太陽を射落として人々を救ったと語られます。妻の嫦娥が不老不死の薬を飲んで月へ昇ってしまう話でも知られています。",
 "secs": [["中秋節","嫦娥と后羿の物語は、中国の中秋節（お月見）の由来として語られます。"]],
-"rel": [["ゆかりの神",[["嫦娥","妻","joga"],["西王母","不老不死の薬を授けた","seioubo"]]]],
+"rel": [["ゆかりの神",[["嫦娥","妻","joga"],["西王母","不老不死の薬を授けた","seioubo"],["羲和","世界の神話","gika"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological oil painting with gold accents, dignified and luminous, Houyi, a heroic ancient Chinese archer drawing a great bow toward multiple suns in the sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],["孤独"]],

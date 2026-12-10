@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "ヒンドゥー教で、創造のブラフマー、維持のヴィシュヌとともに三神一体（トリムールティ）とされる神で、破壊と再生をつかさどります。額に第三の目をもち、首に蛇を巻き、三叉戟を持ちます。こわすことは、新しいものを生み出すための大切なはたらきとされています。",
 "secs": [["青い喉","神々が不老不死の薬を得るために海をかき混ぜたとき、世界をほろぼす猛毒が出てきました。シヴァがその毒を飲みほして世界を救ったため、喉が青く染まったといわれます。"],["宇宙の踊り","「ナタラージャ（踊りの王）」の姿では、炎の輪の中で宇宙の踊りを踊り、世界の破壊と創造をくり返すと表されます。"],["日本での姿","大黒天はシヴァの化身マハーカーラがもとになっています。"]],
-"rel": [["家族",[["パールヴァティー","妻","parvati"],["ガネーシャ","息子","ganesha"]]],["日本での姿",[["大黒天","マハーカーラから","daikoku"],["ルドラ","神","rudra"],["ナタラージャ","神","nataraja"],["バイラヴァ","神","bhairava"],["アイヤッパン","子","ayyappan"],["ミーナークシ","妻","meenakshi"]]]],
+"rel": [["家族",[["パールヴァティー","妻","parvati"],["ガネーシャ","息子","ganesha"]]],["日本での姿",[["大黒天","マハーカーラから","daikoku"],["ルドラ","神","rudra"],["ナタラージャ","神","nataraja"],["バイラヴァ","神","bhairava"],["アイヤッパン","子","ayyappan"],["ミーナークシ","妻","meenakshi"]]],["ゆかりの存在",[["マナサー","日本の神","manasa"],["サン・ヒャン・ウィディ","世界の神話","sanghyangwidhi"]]]],
 "src": "ヴェーダ、プラーナ文献、『マハーバーラタ』『ラーマーヤナ』ほか。",
 "prompt": "Traditional Indian devotional painting style with rich colors and gold, Shiva in meditation on a Himalayan peak, blue-throated with a third eye, crescent moon in matted hair, serpent around neck, trident beside him, river Ganges flowing from his hair, divine and serene, original composition, no text. --ar 3:4",
 "energy": [["変化・再生"],["怒り"]],

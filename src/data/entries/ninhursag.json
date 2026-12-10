@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "「聖なる山の女主人」という名をもつ大地の母神で、生きものの誕生と出産を見守ります。神話では、エンキが禁じられた植物を食べて病気になったとき、ニンフルサグが八柱の神を生んで、その病をいやしたと語られます。",
 "secs": [["楽園ディルムン","エンキとニンフルサグの神話の舞台は、病も老いもない楽園ディルムンで、現在のバーレーン付近とも考えられています。"],["母なる女神","メソポタミアの王たちは、ニンフルサグの乳で育てられたと称することがありました。"]],
-"rel": [["ゆかりの神",[["エンキ","いやした相手","enki"],["ガイア","ギリシャの大地の母","gaia"]]]],
+"rel": [["ゆかりの神",[["エンキ","いやした相手","enki"],["ガイア","ギリシャの大地の母","gaia"],["グラ","世界の神話","gula"]]]],
 "src": "シュメール・アッカドの粘土板文書、『ギルガメシュ叙事詩』『イナンナの冥界下り』。",
 "prompt": "Ancient Mesopotamian relief carving style with lapis and gold, Ninhursag, a motherly earth goddess with a horned crown seated on sacred mountains surrounded by animals and flowers, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "角の冠、山"

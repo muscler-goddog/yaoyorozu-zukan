@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "メキシコを中心とした古代メソアメリカで信仰された神で、ケツァールという鳥の美しい緑の羽をもつ蛇の姿で表されます。人々にトウモロコシや暦、技術を伝えた文化の神として敬われました。",
 "secs": [["ククルカンの降臨","マヤの遺跡チチェン・イッツァのピラミッドでは、春分と秋分の日に、階段に蛇の胴体のような影が現れ、羽毛の蛇ククルカンが降りてくるように見えます。"]],
-"rel": [["ゆかりの存在",[["テスカトリポカ","ライバルの神","tezcatlipoca"],["龍","東洋の聖なる蛇","ryu"]]]],
+"rel": [["ゆかりの存在",[["テスカトリポカ","ライバルの神","tezcatlipoca"],["龍","東洋の聖なる蛇","ryu"],["チャルチウィトリクエ","メソアメリカ","chalchiuhtlicue"],["マヤウェル","メソアメリカ","mayahuel"],["シワコアトル","メソアメリカ","cihuacoatl"]]]],
 "src": "アステカの写本、マヤの遺跡と伝承。",
 "prompt": "Mesoamerican codex-inspired illustration with bold colors, Quetzalcoatl, a magnificent feathered serpent with emerald quetzal plumes coiling around a stepped pyramid under a bright sky, respectful and original, no text. --ar 3:4",
 "sym": "羽毛の生えた蛇"

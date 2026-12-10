@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "天照大御神とスサノオが、誓約（うけい）という占いをしたとき、天照の勾玉から生まれた五柱の男神の長男です。地上の国を治めるよう命じられましたが、準備をしているうちに息子のニニギが生まれたため、ニニギに役目をゆずりました。正式な名前は「正勝吾勝勝速日天忍穂耳命」と、「勝」がいくつも入っています。",
 "secs": [["勝の字","名前に「正しく勝った、私が勝った、速く勝つ」という意味が込められていることから、勝運の神として信仰されています。"]],
-"rel": [["家族",[["天照大御神","母","amaterasu"],["邇邇芸命","子","ninigi"],["思兼神","妻の兄弟とも","omoikane"]]]],
+"rel": [["家族",[["天照大御神","母","amaterasu"],["邇邇芸命","子","ninigi"],["思兼神","妻の兄弟とも","omoikane"]]],["ゆかりの存在",[["万幡豊秋津師比売命","妻","yorozuhata"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Ame-no-Oshihomimi, a noble young god in white robes standing on a floating bridge of heaven with ripe golden rice ears, looking down at the earth, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "稲穂、勝"

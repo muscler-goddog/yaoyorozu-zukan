@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ヘシオドスの『神統記』で、世界のはじめに最初に生じたとされる存在です。何もない大きな空間や裂け目を意味し、そのあとに大地の女神ガイア、地の底のタルタロス、愛の神エロスが現れました。カオスからは闇のエレボスと夜の女神ニュクスが生まれたと語られます。",
 "secs": [["ことばの変化","英語の「chaos（カオス）」は、のちに「混沌・無秩序」という意味で使われるようになりましたが、もとのギリシャ語では「ぽっかりあいた空間」を表していました。"]],
-"rel": [["ゆかりの存在",[["ガイア","次に生まれた大地","gaia"],["ニュクス","カオスの娘","nyx"],["エロス","はじめの愛","eros"],["エレボス","カオスから生まれた闇","erebus"],["タルタロス","ギリシャ神話の原初の神・場所","tartarus"],["時の神クロノス","ギリシャ神話の神","chronos"]]]],
+"rel": [["ゆかりの存在",[["ガイア","次に生まれた大地","gaia"],["ニュクス","カオスの娘","nyx"],["エロス","はじめの愛","eros"],["エレボス","カオスから生まれた闇","erebus"],["タルタロス","ギリシャ神話の原初の神・場所","tartarus"],["時の神クロノス","ギリシャ神話の神","chronos"],["デモゴルゴン","悪魔","demogorgon"]]]],
 "src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
 "prompt": "Neoclassical oil painting style inspired by ancient Greek art, an abstract cosmic void, swirling dark mist and faint light opening like a vast chasm before the birth of the world, primordial and awe-inspiring, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","直感"],["迷い","恐れ"]],
