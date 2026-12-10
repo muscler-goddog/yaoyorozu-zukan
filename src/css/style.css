@@ -1769,3 +1769,5 @@ nav .navr{display:flex;align-items:center;gap:14px}
 .hero.has-art.below{padding-top:calc(var(--ah) + 18px)}
 .hero.has-art.below .hero-artbg{inset:auto;top:-40px;left:-40px;width:calc(100% + 80px);height:calc(var(--ah) + 80px)}
 .hero.has-art.below .hero-art{top:14px;bottom:auto;right:auto;left:50%;translate:-50% 0;height:var(--ah);max-width:calc(100% - 28px);outline-offset:4px}
+/* 参考画像（詳細ページ。API で見つけた写真・美術品をクレジット付きで出す） */
+.refimg figure{margin:0;text-align:center}.refimg img{display:block;width:100%;max-width:420px;height:auto;margin:0 auto;border-radius:4px}.refimg figcaption{margin-top:8px;font-size:12px;line-height:1.6;color:var(--mut);overflow-wrap:anywhere}.refimg figcaption a{color:inherit}

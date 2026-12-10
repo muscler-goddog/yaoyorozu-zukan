@@ -20,5 +20,6 @@
 "rel": [["名前の由来の神",[["アフロディテ","ヴィーナス","aphrodite"]]],["明けの明星つながり",[["虚空蔵菩薩","明けの明星はその化身","kokuzo"],["ルシファー","明けの明星の名","lucifer"],["金星人","アダムスキーの体験談","venusian"]]]],
 "src": "天文学の資料、ギリシャ・ローマ神話、占星術の資料。",
 "prompt": "Beautiful astronomical illustration, the brilliant cloud-covered planet Venus glowing pale gold as the morning star above a dawn horizon, deep space background, no text. --ar 3:4",
-"sym": "明けの明星、手鏡"
+"sym": "明けの明星、手鏡",
+"refimg": {"file": "img/ref/venus_ref.webp", "title": "Venus - November 27 2018 - 50495187752", "author": "Kevin M. Gill", "license": "CC BY 2.0", "license_url": "https://creativecommons.org/licenses/by/2.0", "page_url": "https://commons.wikimedia.org/wiki/File:Venus_-_November_27_2018_-_50495187752.png", "source": "Wikimedia Commons"}
 }

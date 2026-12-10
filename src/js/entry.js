@@ -104,6 +104,9 @@ const motifMask=k=>`url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns="ht
 const hexMix=(c1,c2,t)=>{const h=c=>{c=String(c||"#c9a24a").replace("#","");if(c.length===3)c=[...c].map(x=>x+x).join("");return [0,2,4].map(i=>parseInt(c.slice(i,i+2),16)||0)};const A=h(c1),B=h(c2);return "#"+A.map((v,i)=>Math.round(v*(1-t)+B[i]*t).toString(16).padStart(2,"0")).join("")};
 const heroScene=e=>SC[e.id]();
 /* 詳細ページでは登録画像（ちび・リアル）を表示せず、仮イラストを出す（大日如来は専用の絵のまま） */
+/* 参考画像（API で見つけた写真・美術品。手作りの画像ではないので、出典とライセンスを必ず添える） */
+const refImgMarkup=e=>{const r=e.refimg;if(!r||!r.file)return"";const src=(typeof IMGS!=="undefined"&&IMGS[r.file])||r.file;const lic=r.license_url?`<a href="${esc(r.license_url)}" target="_blank" rel="noopener">${esc(r.license)}</a>`:esc(r.license||"");
+ return`<section class="refimg"><h2>参考画像</h2><figure><img src="${src}" alt="${esc(e.name)}の参考画像" loading="lazy" decoding="async"><figcaption>${r.author?`${esc(r.author)} / `:""}${lic} / <a href="${esc(r.page_url)}" target="_blank" rel="noopener">${esc(r.source||"出典")}</a>${/BY/.test(r.license||"")?"（縮小して掲載）":""}</figcaption></figure></section>`};
 const HERO_IMAGE_IDS=new Set(["dainichi"]);
 /* 存在からのメッセージ（エネルギーの上）。データの msg（段落の配列）がある項目だけ表示。msgnote は元にした伝承（「元にした伝承：…」の形で書く） */
 const msgMarkup=e=>Array.isArray(e.msg)&&e.msg.length?`<section class="emsg"><h2>${esc(e.name.replace(/（.*$/,""))}からのメッセージ</h2><blockquote>${e.msg.map((t,i)=>`<p${i>1?' class="more"':""}>${esc(t)}</p>`).join("")}</blockquote>${e.msg.length>2?`<button type="button" class="emsg-more" aria-expanded="false">続きを読む</button>`:""}${e.msgnote?`<details class="emsg-src"><summary>${esc((e.msgnote.match(/^元にした(伝承|教え)/)||["元にした伝承"])[0])}</summary><p class="note">${esc(e.msgnote.replace(/^元にした(伝承|教え)：/,""))}</p></details>`:""}</section>`:"";
@@ -116,6 +119,7 @@ const page=e=>{if(!HERO_IMAGE_IDS.has(e.id)&&(e.img||e.real||e.realbg))e={...e,i
 ${e.real&&!REALONLY&&!dainichiArt?`<div class="vtog" role="group" aria-label="絵のタイプ"><button data-v="chibi" aria-pressed="true">ちび</button><button data-v="real" aria-pressed="false">リアル</button></div>`:""}${vdFavButton(e)}<div class="title"><span class="stamp" style="--c:${e.col};--k:${(TICON[kd(e)]||["","#c9a24a"])[1]}">${heroStamp(e)}</span><div>${heroKicker(e)}<h1>${esc(e.name)}</h1><p class="yomi">${esc(e.yomi)}</p><div class="tags">${e.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div></div></div></header>
 <main class="band"><div class="wrap">
 <div>
+${refImgMarkup(e)}
 ${SHOWMORE?mzHTML(e):""}
 ${msgMarkup(e)}
 <section><h2>エネルギー</h2><p class="hook">${e.hook}</p>

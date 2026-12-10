@@ -21,5 +21,6 @@
 "src": "天文学の資料、各地の神話と伝承。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines, the blue planet Earth seen from space with swirling white clouds and the Moon nearby, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["安らぎ","豊かさ"],[]],
-"sym": "青い惑星"
+"sym": "青い惑星",
+"refimg": {"file": "img/ref/earth_ref.webp", "title": "The Blue Marble", "author": "NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans", "license": "Public domain", "license_url": null, "page_url": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble_(remastered).jpg", "source": "Wikimedia Commons"}
 }
