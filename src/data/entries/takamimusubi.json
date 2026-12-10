@@ -20,7 +20,7 @@
 "gnote": {"$ref":"KNOTE"},
 "lead": "天之御中主神の次に現れた造化三神の一柱です。名前の「むすひ（産巣日）」は、ものを生み出し、結びつける不思議な力を表します。神産巣日神と対になって、天の側の生成の力を担うとされます。",
 "secs": [["むすひの力","「むすひ」の「むす」は「苔むす」「息子（むすこ）」「娘（むすめ）」の「むす」と同じで、生まれる・育つことを表し、「ひ」は霊力を意味するといわれます。「縁結び」の「むすび」にもつながる言葉です。"],["天孫降臨の司令塔","古事記では、高御産巣日神は「高木神」とも呼ばれ、天照大御神とともに高天原の神々に指示を出します。孫のニニギノミコトを地上に送る「天孫降臨」も、この二柱の神の命令で行われました。娘の萬幡豊秋津師比売命はニニギの母です。"],["東京大神宮","「東京のお伊勢さま」と呼ばれる東京大神宮は、天照大御神とともに造化三神をまつっています。むすひの神をまつることから、縁結びのご利益で人気の神社です。"]],
-"rel": [["別天津神",{"$ref":"RKOTO"}],["ゆかりの神",[["天照大御神","ともに高天原を導く","amaterasu"],["万幡豊秋津師比売命","子","yorozuhata"]]]],
+"rel": [["別天津神",{"$ref":"RKOTO"}],["ゆかりの神",[["天照大御神","ともに高天原を導く","amaterasu"],["万幡豊秋津師比売命","子","yorozuhata"],["天忍日命","日本の神","amenooshihi"],["三穂津姫","子","mihotsuhime"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, the deity of creative binding force, a majestic elder kami in golden ancient robes beside a towering sacred tree, golden threads of life weaving outward from his hands, young sprouts emerging from cosmic clouds, sacred and serene, primordial cosmos, no text, no anime style. --ar 3:4",
 "sym": "高木（たかぎ）、ムスビの力"

@@ -19,7 +19,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "海の神ワタツミの娘で、海の宮を訪れた山幸彦と結婚しました。子を生むために地上へ来たとき、「出産のあいだは決して見ないで」と頼みましたが、山幸彦がのぞくと、大きなワニ（サメや龍とも）の姿になっていました。恥ずかしく思った豊玉毘売は、子を残して海へ帰ってしまいます。",
 "secs": [["歌のやりとり","海へ帰ったあとも夫を恋しく思い、妹の玉依毘売に子育てを託して、歌を送りあったと伝えられています。"]],
-"rel": [["家族",[["山幸彦","夫","hoori"],["ワタツミ","父","watatsumi"]]],["ゆかりの存在",[["龍神","竜宮の龍","ryujin"]]]],
+"rel": [["家族",[["山幸彦","夫","hoori"],["ワタツミ","父","watatsumi"]]],["ゆかりの存在",[["龍神","竜宮の龍","ryujin"],["宇都志日金拆命","日本の神","utsushihikanasaku"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Toyotama-hime, a beautiful sea princess in flowing blue-green robes with pearls, standing at a parturition hut on the shore, the shadow of a great dragon in the waves, sacred and dignified, no text, no anime style. --ar 3:4",
 "sym": "ワニ（サメ）、海の宮"

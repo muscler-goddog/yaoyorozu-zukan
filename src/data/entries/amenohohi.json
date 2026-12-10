@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "天照大御神の子の一柱で、地上の国を譲らせるために最初に送られた使者です。しかしオオクニヌシの人柄にほれこんでしまい、3年たっても天に報告をしませんでした。のちにオオクニヌシをまつる役目をになったとされ、出雲大社の宮司をつとめる出雲国造家の祖先とされています。",
 "secs": [["菅原道真の祖先","アメノホヒの子孫の土師氏から菅原氏が出たとされ、天神さま・菅原道真の祖先ともいわれます。"]],
-"rel": [["ゆかりの神",[["大国主命","心服した相手","okuninushi"],["天照大御神","母","amaterasu"],["菅原道真","子孫とされる","tenjin"],["天若日子","二番目の使者","amenowakahiko"]]]],
+"rel": [["ゆかりの神",[["大国主命","心服した相手","okuninushi"],["天照大御神","母","amaterasu"],["菅原道真","子孫とされる","tenjin"],["天若日子","二番目の使者","amenowakahiko"],["建比良鳥命","子","takehiratori"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Ame-no-Hohi, a gentle young god in white kneeling respectfully before a great shrine in Izumo, clouds and pine trees, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "稲穂、出雲"
