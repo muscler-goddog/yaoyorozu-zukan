@@ -34,7 +34,8 @@ SCRIPT_BLOCK = re.compile(r'<script>\n\{\n(.*?)\n\}\n</script>', re.S)
 NOPFX = 'GBADYMKFUPCSNVWQZHE'
 # 詳細ページでだけ使う項目（起動時には読まない）
 DETAIL = ('gtitle', 'hook', 'gnote', 'lead', 'secs', 'rel', 'src', 'prompt',
-          'shingon', 'shnote', 'shtitle', 'shhook', 'kyo', 'ktitle', 'sym', 'prof', 'shocho')
+          'shingon', 'shnote', 'shtitle', 'shhook', 'kyo', 'ktitle', 'sym', 'prof', 'shocho',
+          'msg', 'msgnote')
 IMG_SIZE, IMG_QUALITY = (480, 640), 80
 CARD_L, CARD_S = ((720, 960), 78), ((240, 320), 72)   # カード絵（img/<id>_card_l.webp）の詳細用・一覧用
 
