@@ -13,3 +13,6 @@ desktop.ini
 
 # 公開版（scripts/build.py が書き出す）
 dist/
+
+# Wikidata 候補収集の出力（scripts/wikidata_candidates.py）
+wikidata_候補_*/
