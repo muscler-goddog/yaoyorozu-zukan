@@ -1,0 +1,906 @@
+{
+ "_meta": {
+  "generated": "2026-12-10T13:18:04",
+  "script": "scripts/fetch_api_images.py",
+  "sources": [
+   "Wikipedia（日本語版）/ Wikimedia Commons",
+   "NASA Image and Video Library"
+  ],
+  "note": "参考画像の URL とライセンス情報のみ。画像ファイルは保存していない。hand_made がある項目は手作り画像を優先し、API の画像は参考扱い（role: reference）。attribution_required が true の画像は credit.text を表示すること。",
+  "count": 24
+ },
+ "entries": {
+  "metatron": {
+   "name": "メタトロン",
+   "kind": "天使",
+   "no": "A00010",
+   "hand_made": [],
+   "wikipedia": {
+    "title": "メタトロン",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%BF%E3%83%88%E3%83%AD%E3%83%B3",
+    "wikidata": "Q651204",
+    "en_title": "Metatron",
+    "matched_by": "名前"
+   },
+   "images": [],
+   "status": "no_image",
+   "fetched": "2026-12-10"
+  },
+  "seraphim": {
+   "name": "セラフィム（熾天使）",
+   "kind": "天使",
+   "no": "A00020",
+   "hand_made": [
+    "img/seraphim_real_l.webp"
+   ],
+   "wikipedia": {
+    "title": "熾天使",
+    "url": "https://ja.wikipedia.org/wiki/%E7%86%BE%E5%A4%A9%E4%BD%BF",
+    "wikidata": "Q194077",
+    "en_title": "Seraph",
+    "matched_by": "別名「熾天使」"
+   },
+   "images": [
+    {
+     "source": "wikimedia",
+     "role": "reference",
+     "title": "Stigmatization of St Francislabel QS:Len,\"Stigmatization of St Francis\"",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Giotto_-_Legend_of_St_Francis_-_-19-_-_Stigmatization_of_St_Francis.jpg",
+     "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Giotto_-_Legend_of_St_Francis_-_-19-_-_Stigmatization_of_St_Francis.jpg",
+     "thumb_width": 640,
+     "thumb_height": 724,
+     "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Giotto_-_Legend_of_St_Francis_-_-19-_-_Stigmatization_of_St_Francis.jpg",
+     "width": 658,
+     "height": 744,
+     "mime": "image/jpeg",
+     "license": {
+      "code": "PD",
+      "name": "Public domain",
+      "url": null,
+      "attribution_required": false,
+      "share_alike": false
+     },
+     "credit": {
+      "author": "ジョット・ディ・ボンドーネ",
+      "source": "Giotto di Bondone",
+      "text": "ジョット・ディ・ボンドーネ（Public domain）, Wikimedia Commons"
+     },
+     "needs_check": false,
+     "check_note": null
+    }
+   ],
+   "status": "ok",
+   "fetched": "2026-12-10"
+  },
+  "cherubim": {
+   "name": "ケルビム（智天使）",
+   "kind": "天使",
+   "no": "A00030",
+   "hand_made": [],
+   "wikipedia": {
+    "title": "智天使",
+    "url": "https://ja.wikipedia.org/wiki/%E6%99%BA%E5%A4%A9%E4%BD%BF",
+    "wikidata": "Q185569",
+    "en_title": "Cherub",
+    "matched_by": "別名「智天使」"
+   },
+   "images": [
+    {
+     "source": "wikimedia",
+     "role": "reference",
+     "title": "Cherub1",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Cherub1.jpg",
+     "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Cherub1.jpg",
+     "thumb_width": 640,
+     "thumb_height": 806,
+     "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Cherub1.jpg",
+     "width": 193,
+     "height": 243,
+     "mime": "image/jpeg",
+     "license": {
+      "code": "PD",
+      "name": "Public domain",
+      "url": null,
+      "attribution_required": false,
+      "share_alike": false
+     },
+     "credit": {
+      "author": "unknown monk, Floreffe monastry",
+      "source": "Floreffe Bibel von 1156 n.Chr.",
+      "text": "unknown monk, Floreffe monastry（Public domain）, Wikimedia Commons"
+     },
+     "needs_check": false,
+     "check_note": null
+    }
+   ],
+   "status": "ok",
+   "fetched": "2026-12-10"
+  },
+  "thrones": {
+   "name": "ソロネ（座天使）",
+   "kind": "天使",
+   "no": "A00040",
+   "hand_made": [],
+   "wikipedia": {
+    "title": "座天使",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%A7%E5%A4%A9%E4%BD%BF",
+    "wikidata": "Q3541421",
+    "en_title": "Throne (angel)",
+    "matched_by": "別名「ソロネ」"
+   },
+   "images": [
+    {
+     "source": "wikimedia",
+     "role": "reference",
+     "title": "Ezekiel's vision",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Ezekiel%27s_vision.jpg",
+     "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Ezekiel%27s_vision.jpg",
+     "thumb_width": 640,
+     "thumb_height": 496,
+     "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Ezekiel%27s_vision.jpg",
+     "width": 417,
+     "height": 323,
+     "mime": "image/jpeg",
+     "license": {
+      "code": "PD",
+      "name": "Public domain",
+      "url": null,
+      "attribution_required": false,
+      "share_alike": false
+     },
+     "credit": {
+      "author": "copy by unknown artist after illustration by Matthaeus (Matthäus) Merian the elder (1593-1650)",
+      "source": "http://www.biblical-art.com/artwork.asp?id_artwork=26660&showmode=Full From \"L'Histoire du Vieux et du Nouveau Testament\", Nicolas Fontaine (author). Call Number at Pitts Theology Library: 1670Font.",
+      "text": "copy by unknown artist after illustration by Matthaeus (Matthäus) Merian the elder (1593-1650)（Public domain）, Wikimedia Commons"
+     },
+     "needs_check": false,
+     "check_note": null
+    }
+   ],
+   "status": "ok",
+   "fetched": "2026-12-10"
+  },
+  "dominions": {
+   "name": "ドミニオン（主天使）",
+   "kind": "天使",
+   "no": "A00050",
+   "hand_made": [],
+   "wikipedia": {
+    "title": "主天使",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%BB%E5%A4%A9%E4%BD%BF",
+    "wikidata": "Q3034813",
+    "en_title": "Dominion (angel)",
+    "matched_by": "別名「主天使」"
+   },
+   "images": [
+    {
+     "source": "wikimedia",
+     "role": "reference",
+     "title": "Dominions, St Michael and All Angels', Somerton",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Dominions,_St_Michael_and_All_Angels%27,_Somerton.jpg",
+     "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Dominions%2C_St_Michael_and_All_Angels%27%2C_Somerton.jpg/960px-Dominions%2C_St_Michael_and_All_Angels%27%2C_Somerton.jpg",
+     "thumb_width": 640,
+     "thumb_height": 1400,
+     "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Dominions%2C_St_Michael_and_All_Angels%27%2C_Somerton.jpg",
+     "width": 988,
+     "height": 2162,
+     "mime": "image/jpeg",
+     "license": {
+      "code": "CC-BY-SA",
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution_required": true,
+      "share_alike": true
+     },
+     "credit": {
+      "author": "Andrewrabbott",
+      "source": "このファイルの派生元： West window, St Michael and All Angels' Church, Somerton.jpg",
+      "text": "Andrewrabbott / CC BY-SA 4.0 / Wikimedia Commons"
+     },
+     "needs_check": false,
+     "check_note": null
+    }
+   ],
+   "status": "ok",
+   "fetched": "2026-12-10"
+  },
+  "virtues": {
+   "name": "ヴァーチャー（力天使）",
+   "kind": "天使",
+   "no": "A00060",
+   "hand_made": [],
+   "wikipedia": {
+    "title": "力天使",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8A%9B%E5%A4%A9%E4%BD%BF",
+    "wikidata": "Q3556272",
+    "en_title": "Christian angelology#Virtues or Strongholds",
+    "matched_by": "別名「ヴァーチャー」"
+   },
+   "images": [
+    {
+     "source": "wikimedia",
+     "role": "reference",
+     "title": "Virtues, St Michael and All Angels', Somerton",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Virtues,_St_Michael_and_All_Angels%27,_Somerton.jpg",
+     "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Virtues%2C_St_Michael_and_All_Angels%27%2C_Somerton.jpg/960px-Virtues%2C_St_Michael_and_All_Angels%27%2C_Somerton.jpg",
+     "thumb_width": 640,
+     "thumb_height": 1474,
+     "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Virtues%2C_St_Michael_and_All_Angels%27%2C_Somerton.jpg",
+     "width": 1010,
+     "height": 2326,
+     "mime": "image/jpeg",
+     "license": {
+      "code": "CC-BY-SA",
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution_required": true,
+      "share_alike": true
+     },
+     "credit": {
+      "author": "Andrewrabbott",
+      "source": "このファイルの派生元： West window, St Michael and All Angels' Church, Somerton.jpg",
+      "text": "Andrewrabbott / CC BY-SA 4.0 / Wikimedia Commons"
+     },
+     "needs_check": false,
+     "check_note": null
+    }
+   ],
+   "status": "ok",
+   "fetched": "2026-12-10"
+  },
+  "powers": {
+   "name": "パワー（能天使）",
+   "kind": "天使",
+   "no": "A00070",
+   "hand_made": [],
+   "wikipedia": {
+    "title": "能天使",
+    "url": "https://ja.wikipedia.org/wiki/%E8%83%BD%E5%A4%A9%E4%BD%BF",
+    "wikidata": "Q26051996",
+    "en_title": null,
+    "matched_by": "別名「能天使」"
+   },
+   "images": [
+    {
+     "source": "wikimedia",
+     "role": "reference",
+     "title": "Powers, St Michael and All Angels', Somerton",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Powers,_St_Michael_and_All_Angels%27,_Somerton.jpg",
+     "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Powers%2C_St_Michael_and_All_Angels%27%2C_Somerton.jpg/960px-Powers%2C_St_Michael_and_All_Angels%27%2C_Somerton.jpg",
+     "thumb_width": 640,
+     "thumb_height": 1457,
+     "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Powers%2C_St_Michael_and_All_Angels%27%2C_Somerton.jpg",
+     "width": 1020,
+     "height": 2322,
+     "mime": "image/jpeg",
+     "license": {
+      "code": "CC-BY-SA",
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution_required": true,
+      "share_alike": true
+     },
+     "credit": {
+      "author": "Andrewrabbott",
+      "source": "このファイルの派生元： West window, St Michael and All Angels' Church, Somerton.jpg",
+      "text": "Andrewrabbott / CC BY-SA 4.0 / Wikimedia Commons"
+     },
+     "needs_check": false,
+     "check_note": null
+    }
+   ],
+   "status": "ok",
+   "fetched": "2026-12-10"
+  },
+  "principalities": {
+   "name": "プリンシパリティ（権天使）",
+   "kind": "天使",
+   "no": "A00080",
+   "hand_made": [],
+   "wikipedia": {
+    "title": "権天使",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A8%A9%E5%A4%A9%E4%BD%BF",
+    "wikidata": "Q3403565",
+    "en_title": null,
+    "matched_by": "別名「権天使」"
+   },
+   "images": [
+    {
+     "source": "wikimedia",
+     "role": "reference",
+     "title": "Principalities, St Michael and All Angels', Somerton",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Principalities,_St_Michael_and_All_Angels%27,_Somerton.jpg",
+     "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Principalities%2C_St_Michael_and_All_Angels%27%2C_Somerton.jpg/960px-Principalities%2C_St_Michael_and_All_Angels%27%2C_Somerton.jpg",
+     "thumb_width": 640,
+     "thumb_height": 1452,
+     "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Principalities%2C_St_Michael_and_All_Angels%27%2C_Somerton.jpg",
+     "width": 1036,
+     "height": 2350,
+     "mime": "image/jpeg",
+     "license": {
+      "code": "CC-BY-SA",
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution_required": true,
+      "share_alike": true
+     },
+     "credit": {
+      "author": "Andrewrabbott",
+      "source": "このファイルの派生元： West window, St Michael and All Angels' Church, Somerton.jpg",
+      "text": "Andrewrabbott / CC BY-SA 4.0 / Wikimedia Commons"
+     },
+     "needs_check": false,
+     "check_note": null
+    }
+   ],
+   "status": "ok",
+   "fetched": "2026-12-10"
+  },
+  "archangel": {
+   "name": "アークエンジェル（大天使）",
+   "kind": "天使",
+   "no": "A00090",
+   "hand_made": [],
+   "wikipedia": {
+    "title": "大天使",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%A4%A9%E4%BD%BF",
+    "wikidata": "Q178342",
+    "en_title": "Archangel",
+    "matched_by": "別名「大天使」"
+   },
+   "images": [
+    {
+     "source": "wikimedia",
+     "role": "reference",
+     "title": "St Michael La Martorana Palermo 2008-08-27",
+     "page_url": "https://commons.wikimedia.org/wiki/File:St_Michael_La_Martorana_Palermo_2008-08-27.jpg",
+     "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/St_Michael_La_Martorana_Palermo_2008-08-27.jpg/960px-St_Michael_La_Martorana_Palermo_2008-08-27.jpg",
+     "thumb_width": 640,
+     "thumb_height": 960,
+     "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/St_Michael_La_Martorana_Palermo_2008-08-27.jpg",
+     "width": 2100,
+     "height": 3150,
+     "mime": "image/jpeg",
+     "license": {
+      "code": "CC-BY",
+      "name": "CC BY 2.5",
+      "url": "https://creativecommons.org/licenses/by/2.5",
+      "attribution_required": true,
+      "share_alike": false
+     },
+     "credit": {
+      "author": "Jastrow",
+      "source": "投稿者自身による著作物",
+      "text": "Jastrow / CC BY 2.5 / Wikimedia Commons"
+     },
+     "needs_check": false,
+     "check_note": null
+    }
+   ],
+   "status": "ok",
+   "fetched": "2026-12-10"
+  },
+  "angel": {
+   "name": "エンジェル（天使）",
+   "kind": "天使",
+   "no": "A00100",
+   "hand_made": [],
+   "wikipedia": {
+    "title": "天使",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E4%BD%BF",
+    "wikidata": "Q235113",
+    "en_title": "Angel",
+    "matched_by": "別名「エンジェル」"
+   },
+   "images": [
+    {
+     "source": "wikimedia",
+     "role": "reference",
+     "title": "The Virgin of the angelslabel QS:Lfr,\"La Vierge aux anges\"label QS:Len,\"The Virgin of the angels\"label QS:Lfa,\"نقاشی آواز فرشتگان\"",
+     "page_url": "https://commons.wikimedia.org/wiki/File:William-Adolphe_Bouguereau_(1825-1905)_-_Song_of_the_Angels_(1881).jpg",
+     "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/William-Adolphe_Bouguereau_%281825-1905%29_-_Song_of_the_Angels_%281881%29.jpg/960px-William-Adolphe_Bouguereau_%281825-1905%29_-_Song_of_the_Angels_%281881%29.jpg",
+     "thumb_width": 640,
+     "thumb_height": 935,
+     "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/William-Adolphe_Bouguereau_%281825-1905%29_-_Song_of_the_Angels_%281881%29.jpg",
+     "width": 3508,
+     "height": 5126,
+     "mime": "image/jpeg",
+     "license": {
+      "code": "PD",
+      "name": "Public domain",
+      "url": null,
+      "attribution_required": false,
+      "share_alike": false
+     },
+     "credit": {
+      "author": "ウィリアム・アドルフ・ブグロー",
+      "source": "GettyCenter",
+      "text": "ウィリアム・アドルフ・ブグロー（Public domain）, Wikimedia Commons"
+     },
+     "needs_check": false,
+     "check_note": null
+    }
+   ],
+   "status": "ok",
+   "fetched": "2026-12-10"
+  },
+  "michael": {
+   "name": "ミカエル",
+   "kind": "天使",
+   "no": "A00110",
+   "hand_made": [
+    "img/michael_real_l.webp"
+   ],
+   "wikipedia": {
+    "title": "ミカエル",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%82%AB%E3%82%A8%E3%83%AB",
+    "wikidata": "Q45581",
+    "en_title": "Michael (archangel)",
+    "matched_by": "名前"
+   },
+   "images": [
+    {
+     "source": "wikimedia",
+     "role": "reference",
+     "title": "Simon Ushakov Archangel Mikhail and Devil",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Simon_Ushakov_Archangel_Mikhail_and_Devil.JPG",
+     "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Simon_Ushakov_Archangel_Mikhail_and_Devil.JPG/960px-Simon_Ushakov_Archangel_Mikhail_and_Devil.JPG",
+     "thumb_width": 640,
+     "thumb_height": 720,
+     "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Simon_Ushakov_Archangel_Mikhail_and_Devil.JPG",
+     "width": 1500,
+     "height": 1687,
+     "mime": "image/jpeg",
+     "license": {
+      "code": "PD",
+      "name": "Public domain",
+      "url": null,
+      "attribution_required": false,
+      "share_alike": false
+     },
+     "credit": {
+      "author": "シモン・ウシャコフ",
+      "source": "http://www.picture.art-catalog.ru/picture.php?id_picture=8771",
+      "text": "シモン・ウシャコフ（Public domain）, Wikimedia Commons"
+     },
+     "needs_check": false,
+     "check_note": null
+    }
+   ],
+   "status": "ok",
+   "fetched": "2026-12-10"
+  },
+  "gabriel": {
+   "name": "ガブリエル",
+   "kind": "天使",
+   "no": "A00120",
+   "hand_made": [
+    "img/gabriel_real_l.webp"
+   ],
+   "wikipedia": {
+    "title": "ガブリエル",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%AC%E3%83%96%E3%83%AA%E3%82%A8%E3%83%AB",
+    "wikidata": "Q81989",
+    "en_title": "Gabriel",
+    "matched_by": "名前"
+   },
+   "images": [
+    {
+     "source": "wikimedia",
+     "role": "reference",
+     "title": "Verkündigung an Maria, Detail: Verkündigungsengel",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_060.jpg",
+     "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Leonardo_da_Vinci_060.jpg/960px-Leonardo_da_Vinci_060.jpg",
+     "thumb_width": 640,
+     "thumb_height": 775,
+     "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Leonardo_da_Vinci_060.jpg",
+     "width": 2024,
+     "height": 2452,
+     "mime": "image/jpeg",
+     "license": {
+      "code": "PD",
+      "name": "Public domain",
+      "url": null,
+      "attribution_required": false,
+      "share_alike": false
+     },
+     "credit": {
+      "author": "レオナルド・ダ・ヴィンチ",
+      "source": "The Yorck Project (2002年) 10.000 Meisterwerke der Malerei (DVD-ROM)、distributed by DIRECTMEDIA Publishing GmbH. ISBN: 3936122202.",
+      "text": "レオナルド・ダ・ヴィンチ（Public domain）, Wikimedia Commons"
+     },
+     "needs_check": false,
+     "check_note": null
+    }
+   ],
+   "status": "ok",
+   "fetched": "2026-12-10"
+  },
+  "raphael": {
+   "name": "ラファエル",
+   "kind": "天使",
+   "no": "A00130",
+   "hand_made": [],
+   "wikipedia": {
+    "title": "ラファエル",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%95%E3%82%A1%E3%82%A8%E3%83%AB",
+    "wikidata": "Q56951",
+    "en_title": "Raphael (archangel)",
+    "matched_by": "名前"
+   },
+   "images": [
+    {
+     "source": "wikimedia",
+     "role": "reference",
+     "title": "Arcángel San Rafael (Bartolomé Román)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Arc%C3%A1ngel_San_Rafael_(Bartolom%C3%A9_Rom%C3%A1n).jpg",
+     "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Arc%C3%A1ngel_San_Rafael_%28Bartolom%C3%A9_Rom%C3%A1n%29.jpg",
+     "thumb_width": 640,
+     "thumb_height": 905,
+     "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Arc%C3%A1ngel_San_Rafael_%28Bartolom%C3%A9_Rom%C3%A1n%29.jpg",
+     "width": 290,
+     "height": 410,
+     "mime": "image/jpeg",
+     "license": {
+      "code": "PD",
+      "name": "Public domain",
+      "url": null,
+      "attribution_required": false,
+      "share_alike": false
+     },
+     "credit": {
+      "author": "バルトロメ・ロマン",
+      "source": "http://www.sanpedrodelima.org/img/pinacotecaangel3.jpg http://www.sanpedrodelima.org/historiacont.html#iglesiasanpedro",
+      "text": "バルトロメ・ロマン（Public domain）, Wikimedia Commons"
+     },
+     "needs_check": false,
+     "check_note": null
+    }
+   ],
+   "status": "ok",
+   "fetched": "2026-12-10"
+  },
+  "uriel": {
+   "name": "ウリエル",
+   "kind": "天使",
+   "no": "A00140",
+   "hand_made": [],
+   "wikipedia": {
+    "title": "ウリエル",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%AA%E3%82%A8%E3%83%AB",
+    "wikidata": "Q209378",
+    "en_title": "Uriel",
+    "matched_by": "名前"
+   },
+   "images": [
+    {
+     "source": "wikimedia",
+     "role": "reference",
+     "title": "Saint Uriel, St John's Church, Warminster, Wiltshire",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Saint_Uriel,_St_John%27s_Church,_Warminster,_Wiltshire.jpg",
+     "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Saint_Uriel%2C_St_John%27s_Church%2C_Warminster%2C_Wiltshire.jpg",
+     "thumb_width": 640,
+     "thumb_height": 905,
+     "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Saint_Uriel%2C_St_John%27s_Church%2C_Warminster%2C_Wiltshire.jpg",
+     "width": 740,
+     "height": 1046,
+     "mime": "image/jpeg",
+     "license": {
+      "code": "PD",
+      "name": "Public domain",
+      "url": null,
+      "attribution_required": false,
+      "share_alike": false
+     },
+     "credit": {
+      "author": "James Powell and Sons of the Whitefriars Foundry",
+      "source": "http://1.bp.blogspot.com/-3qtQaeBY3kQ/T1D8Joh2ZKI/AAAAAAAAAG0/Vj00f0yDlpQ/s1600/Arc+%C3%ADngel+San+Uriel+-+original..jpg",
+      "text": "James Powell and Sons of the Whitefriars Foundry（Public domain）, Wikimedia Commons"
+     },
+     "needs_check": false,
+     "check_note": null
+    }
+   ],
+   "status": "ok",
+   "fetched": "2026-12-10"
+  },
+  "sandalphon": {
+   "name": "サンダルフォン",
+   "kind": "天使",
+   "no": "A00150",
+   "hand_made": [],
+   "wikipedia": {
+    "title": "サンダルフォン",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%B3%E3%83%80%E3%83%AB%E3%83%95%E3%82%A9%E3%83%B3",
+    "wikidata": "Q2001159",
+    "en_title": "Sandalphon",
+    "matched_by": "名前"
+   },
+   "images": [
+    {
+     "source": "wikimedia",
+     "role": "reference",
+     "title": "Sandalphon by Florence Freeman - Longfellow National Historic Site - DSC04799",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Sandalphon_by_Florence_Freeman_-_Longfellow_National_Historic_Site_-_DSC04799.JPG",
+     "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Sandalphon_by_Florence_Freeman_-_Longfellow_National_Historic_Site_-_DSC04799.JPG/960px-Sandalphon_by_Florence_Freeman_-_Longfellow_National_Historic_Site_-_DSC04799.JPG",
+     "thumb_width": 640,
+     "thumb_height": 960,
+     "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Sandalphon_by_Florence_Freeman_-_Longfellow_National_Historic_Site_-_DSC04799.JPG",
+     "width": 3648,
+     "height": 5472,
+     "mime": "image/jpeg",
+     "license": {
+      "code": "PD",
+      "name": "Public domain",
+      "url": null,
+      "attribution_required": false,
+      "share_alike": false
+     },
+     "credit": {
+      "author": "Daderot",
+      "source": "投稿者自身による著作物",
+      "text": "Daderot（Public domain）, Wikimedia Commons"
+     },
+     "needs_check": false,
+     "check_note": null
+    }
+   ],
+   "status": "ok",
+   "fetched": "2026-12-10"
+  },
+  "raguel": {
+   "name": "ラグエル",
+   "kind": "天使",
+   "no": "A00160",
+   "hand_made": [],
+   "wikipedia": {
+    "title": "ラグエル",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%B0%E3%82%A8%E3%83%AB",
+    "wikidata": "Q1194685",
+    "en_title": "Raguel (angel)",
+    "matched_by": "名前"
+   },
+   "images": [],
+   "status": "no_image",
+   "fetched": "2026-12-10"
+  },
+  "sariel": {
+   "name": "サリエル",
+   "kind": "天使",
+   "no": "A00170",
+   "hand_made": [],
+   "wikipedia": {
+    "title": "サリエル",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%AA%E3%82%A8%E3%83%AB",
+    "wikidata": "Q1193956",
+    "en_title": "Sariel",
+    "matched_by": "名前"
+   },
+   "images": [],
+   "status": "no_image",
+   "fetched": "2026-12-10"
+  },
+  "remiel": {
+   "name": "レミエル",
+   "kind": "天使",
+   "no": "A00180",
+   "hand_made": [],
+   "wikipedia": {
+    "title": "ラミエル",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%9F%E3%82%A8%E3%83%AB",
+    "wikidata": "Q1069028",
+    "en_title": "Ramiel",
+    "matched_by": "名前"
+   },
+   "images": [],
+   "status": "no_image",
+   "fetched": "2026-12-10"
+  },
+  "azrael": {
+   "name": "アズラエル",
+   "kind": "天使",
+   "no": "A00190",
+   "hand_made": [],
+   "wikipedia": null,
+   "images": [],
+   "status": "not_found",
+   "fetched": "2026-12-10"
+  },
+  "jophiel": {
+   "name": "ジョフィエル",
+   "kind": "天使",
+   "no": "A00200",
+   "hand_made": [],
+   "wikipedia": null,
+   "images": [],
+   "status": "not_found",
+   "fetched": "2026-12-10"
+  },
+  "dainichi": {
+   "name": "大日如来",
+   "kind": "仏",
+   "no": "B00010",
+   "hand_made": [
+    "img/dainichi_real_l.webp",
+    "img/dainichi.webp"
+   ],
+   "wikipedia": {
+    "title": "大日如来",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%97%A5%E5%A6%82%E6%9D%A5",
+    "wikidata": "Q239847",
+    "en_title": "Vairocana",
+    "matched_by": "名前"
+   },
+   "images": [
+    {
+     "source": "wikimedia",
+     "role": "reference",
+     "title": "WLA haa Dainichi Nyorai Great Buddha of",
+     "page_url": "https://commons.wikimedia.org/wiki/File:WLA_haa_Dainichi_Nyorai_Great_Buddha_of.jpg",
+     "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/WLA_haa_Dainichi_Nyorai_Great_Buddha_of.jpg/960px-WLA_haa_Dainichi_Nyorai_Great_Buddha_of.jpg",
+     "thumb_width": 640,
+     "thumb_height": 1156,
+     "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/WLA_haa_Dainichi_Nyorai_Great_Buddha_of.jpg",
+     "width": 1520,
+     "height": 2745,
+     "mime": "image/jpeg",
+     "license": {
+      "code": "CC0",
+      "name": "CC0",
+      "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attribution_required": false,
+      "share_alike": false
+     },
+     "credit": {
+      "author": "HAA900",
+      "source": "投稿者自身による著作物",
+      "text": "HAA900（CC0）, Wikimedia Commons"
+     },
+     "needs_check": false,
+     "check_note": null
+    }
+   ],
+   "status": "ok",
+   "fetched": "2026-12-10"
+  },
+  "fudo": {
+   "name": "不動明王",
+   "kind": "仏",
+   "no": "B10010",
+   "hand_made": [
+    "img/fudo.webp",
+    "img/fudo_real_l.webp"
+   ],
+   "wikipedia": {
+    "title": "不動明王",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%8D%E5%8B%95%E6%98%8E%E7%8E%8B",
+    "wikidata": "Q337624",
+    "en_title": "Acala",
+    "matched_by": "名前"
+   },
+   "images": [
+    {
+     "source": "wikimedia",
+     "role": "reference",
+     "title": "『醍醐寺本五大尊像』label QS:Len,\"Five Great Wisdom Kings\"label QS:Lja,\"醍醐寺本五大尊像\"",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Fud%C5%8D_My%C5%8D%C5%8D.jpg",
+     "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Fud%C5%8D_My%C5%8D%C5%8D.jpg/960px-Fud%C5%8D_My%C5%8D%C5%8D.jpg",
+     "thumb_width": 640,
+     "thumb_height": 941,
+     "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Fud%C5%8D_My%C5%8D%C5%8D.jpg",
+     "width": 3433,
+     "height": 5046,
+     "mime": "image/jpeg",
+     "license": {
+      "code": "PD",
+      "name": "Public domain",
+      "url": null,
+      "attribution_required": false,
+      "share_alike": false
+     },
+     "credit": {
+      "author": "不明Unknown author",
+      "source": "『日本美術全集8』小学館、2015年。",
+      "text": "不明Unknown author（Public domain）, Wikimedia Commons"
+     },
+     "needs_check": false,
+     "check_note": null
+    }
+   ],
+   "status": "ok",
+   "fetched": "2026-12-10"
+  },
+  "amaterasu": {
+   "name": "天照大御神",
+   "kind": "神",
+   "no": "G00090",
+   "hand_made": [
+    "img/amaterasu_real_l.webp",
+    "img/amaterasu.webp",
+    "img/amaterasu_card_l.webp"
+   ],
+   "wikipedia": {
+    "title": "天照大神",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%85%A7%E5%A4%A7%E7%A5%9E",
+    "wikidata": "Q455602",
+    "en_title": "Amaterasu",
+    "matched_by": "名前"
+   },
+   "images": [
+    {
+     "source": "wikimedia",
+     "role": "reference",
+     "title": "Amaterasu cave crop",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Amaterasu_cave_crop.jpg",
+     "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Amaterasu_cave_crop.jpg",
+     "thumb_width": 640,
+     "thumb_height": 1228,
+     "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Amaterasu_cave_crop.jpg",
+     "width": 880,
+     "height": 1688,
+     "mime": "image/jpeg",
+     "license": {
+      "code": "PD",
+      "name": "Public domain",
+      "url": null,
+      "attribution_required": false,
+      "share_alike": false
+     },
+     "credit": {
+      "author": "Utagawa Kunisada (歌川国貞; b. 1786, d. 1865)",
+      "source": "[1]",
+      "text": "Utagawa Kunisada (歌川国貞; b. 1786, d. 1865)（Public domain）, Wikimedia Commons"
+     },
+     "needs_check": false,
+     "check_note": null
+    }
+   ],
+   "status": "ok",
+   "fetched": "2026-12-10"
+  },
+  "kappa": {
+   "name": "河童",
+   "kind": "妖怪",
+   "no": "Y00070",
+   "hand_made": [],
+   "wikipedia": {
+    "title": "河童",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E7%AB%A5",
+    "wikidata": "Q335140",
+    "en_title": "Kappa (folklore)",
+    "matched_by": "名前"
+   },
+   "images": [
+    {
+     "source": "wikimedia",
+     "role": "reference",
+     "title": "Kyoka Hyaku-Monogatari Kappa",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Kyoka_Hyaku-Monogatari_Kappa.jpg",
+     "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Kyoka_Hyaku-Monogatari_Kappa.jpg",
+     "thumb_width": 640,
+     "thumb_height": 530,
+     "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Kyoka_Hyaku-Monogatari_Kappa.jpg",
+     "width": 560,
+     "height": 464,
+     "mime": "image/jpeg",
+     "license": {
+      "code": "PD",
+      "name": "Public domain",
+      "url": null,
+      "attribution_required": false,
+      "share_alike": false
+     },
+     "credit": {
+      "author": "竜斎閑人正澄 (Japanese)",
+      "source": "scanned from ISBN 978-4-336-05055-7.",
+      "text": "竜斎閑人正澄 (Japanese)（Public domain）, Wikimedia Commons"
+     },
+     "needs_check": false,
+     "check_note": null
+    }
+   ],
+   "status": "ok",
+   "fetched": "2026-12-10"
+  }
+ }
+}
