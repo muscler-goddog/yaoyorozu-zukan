@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "ルビーと同じコランダムという鉱物で、赤以外の色のものをサファイアと呼びます。とくに深い青色のものが有名で、9月の誕生石です。ダイヤモンドに次ぐかたさをもちます。",
 "secs": [["ピンクや黄色も","サファイアには、ピンクや黄色、無色などさまざまな色があり、まとめて「ファンシーカラーサファイア」と呼ばれます。"]],
-"rel": [["コランダムのなかま",[["ルビー","同じコランダム","ruby"]]],["青い石",[["ラピスラズリ","瑠璃","lapis"]]]],
+"rel": [["コランダムのなかま",[["ルビー","同じコランダム","ruby"]]],["青い石",[["ラピスラズリ","瑠璃","lapis"]]],["ゆかりの存在",[["パパラチアサファイア","鉱物","padparadscha"],["ホープダイヤモンド","ブルーダイヤモンド","hopediamond"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, a deep cornflower-blue oval sapphire on a starry dark background, soft studio light, dark velvet background, no text. --ar 3:4",
 "sym": "深い青"

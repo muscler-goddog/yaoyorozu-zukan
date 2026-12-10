@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "コランダムという鉱物のうち、赤いものをルビーと呼びます（赤以外はサファイア）。ダイヤモンドに次ぐかたさをもち、7月の誕生石です。名前はラテン語の「赤」から来ています。",
 "secs": [["鳩の血","最高級のルビーの色は「ピジョン・ブラッド（鳩の血）」と呼ばれます。"]],
-"rel": [["コランダムのなかま",[["サファイア","同じコランダム","sapphire"],["カーバンクル","伝説の生き物","carbuncle"],["アレキサンドライト","パワーストーン","alexandrite"]]]],
+"rel": [["コランダムのなかま",[["サファイア","同じコランダム","sapphire"],["カーバンクル","伝説の生き物","carbuncle"],["アレキサンドライト","パワーストーン","alexandrite"]]],["ゆかりの存在",[["パパラチアサファイア","鉱物","padparadscha"],["黒太子のルビー","レッドスピネル","blackprinceruby"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, a glowing blood-red cushion-cut ruby with inner fire, soft studio light, dark velvet background, no text. --ar 3:4",
 "sym": "鮮やかな赤"
