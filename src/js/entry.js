@@ -130,19 +130,17 @@ ${SHOWMORE?e.secs.map(([h,b])=>`<section><h2>${h}</h2><div>${b}</div></section>`
 ${SHOWMORE?`<section><h2>つながり</h2>${e.rel.map(([h,a])=>`<h3 class="sub2">${h}</h3><div class="rel">${a.map(relItem).join("")}</div>`).join("")}</section>
 <section><h2>出典</h2><p style="font-size:15px">${e.src}</p></section>`:""}
 </div></div></main>
-<section class="dev band" style="margin:0"><div class="wrap"><div class="box"><h3><span>画像生成プロンプト</span><button id="copy">コピー</button></h3><pre id="prompt"></pre></div><div class="box" style="margin-top:16px"><h3><span>リアル用プロンプト（ChatGPT向け）</span><button id="copy2">コピー</button></h3><pre id="prompt2"></pre></div></div></section>`;
+<section class="dev band" style="margin:0"><div class="wrap"><div class="box"><h3><span>画像生成プロンプト</span><button id="copy">コピー</button></h3><pre id="prompt"></pre></div></div></section>`;
  document.querySelector(".facts.prof").addEventListener("click",ev=>{const aa=ev.target.closest("a[data-goa]");if(aa){ev.preventDefault();setA([aa.dataset.goa]);setG([]);grp="すべて";tab="すべて";sub="";q="";save();location.hash="";setTimeout(()=>{const t=document.querySelector(".tabbar");t&&t.scrollIntoView()},60);return}
  const a=ev.target.closest("a[data-go]");if(!a)return;ev.preventDefault();setA([]);setG([a.dataset.go]);grp="すべて";tab="すべて";sub="";q="";save();location.hash="";setTimeout(()=>{const t=document.querySelector(".tabbar");t&&t.scrollIntoView()},60)});
  {const mb=document.querySelector(".emsg-more");mb&&mb.addEventListener("click",()=>{const o=mb.closest(".emsg").classList.toggle("open");mb.setAttribute("aria-expanded",o);mb.textContent=o?"閉じる":"続きを読む"})}
  $("prompt").textContent=e.prompt;
- $("prompt2").textContent=realPrompt(e);
  if(SHOWMORE)try{mzBind(e)}catch(_){}
  if(e.real&&!REALONLY&&!dainichiArt){const tg=document.querySelector(".vtog"),im=document.querySelector(".simg");const set=v=>{let st=null;try{localStorage.setItem("kz-v",v)}catch(_){}
   tg.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===v));
   im.setAttribute("href",v==="real"?U(e.real):im.dataset.chibi);document.querySelector(".hero").classList.toggle("real",v==="real");im.dataset.ar=v==="real"?(e.rar||.75):im.dataset.car;typeof placeTitle==="function"&&placeTitle()};
   tg.addEventListener("click",ev=>{const b=ev.target.closest("button");if(b)set(b.dataset.v)});
   let v="chibi";try{v=localStorage.getItem("kz-v")||"chibi"}catch(_){}if(v==="real")set("real")}
- $("copy2").addEventListener("click",()=>{const b=$("copy2");navigator.clipboard.writeText(realPrompt(e)).then(()=>{b.textContent="コピーしました";setTimeout(()=>b.textContent="コピー",1500)}).catch(()=>{b.textContent="コピーできません"})});
  $("copy").addEventListener("click",()=>{const b=$("copy");navigator.clipboard.writeText(e.prompt).then(()=>{b.textContent="コピーしました";setTimeout(()=>b.textContent="コピー",1500)}).catch(()=>{b.textContent="コピーできません"})});};
 
 const placeTitle=()=>{const h=document.querySelector(".hero");if(!h)return;const t=h.querySelector(".title"),n=t.querySelector("h1");
