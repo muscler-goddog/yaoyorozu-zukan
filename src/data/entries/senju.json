@@ -20,7 +20,7 @@
 "shingon": [["千手観音の真言","オン・バザラ・タラマ・キリク","「キリク」は千手観音を表す音（種子）です"]],
 "shnote": "禅宗でよく唱えられる「大悲心陀羅尼」も、千手観音の徳をたたえる陀羅尼です。",
 "secs": [["本当に千本？","多くの像は、胸の前で合掌する2本と、そのほかの40本の手で表されます。1本の手が25の世界を救うので、40×25で「千」になる、という考え方です。奈良の唐招提寺や大阪の葛井寺には、実際に千本の手を持つ像があります。"],["三十三間堂","京都の三十三間堂には、中央の大きな千手観音坐像と、1000体の千手観音立像が並び、全部で1001体の千手観音がまつられています。"],["干支の守り本尊",{"$ref":"MAMORI"}],["六観音",{"$ref":"ROKU"}]],
-"rel": [["六観音",{"$ref":"R6"}],["干支の守り本尊",{"$ref":"R8"}],["従者",[["風神","風の神","fujin"],["雷神","雷の神","raijin"]]],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["関係するお経",[["観音経","法華経の第25章","kannongyo"],["一百八臂金剛蔵王菩薩","仏","hyakuhachihi"]]],["ゆかりの存在",[["伊豆山権現","本地仏とされる王","izusan"],["千光王静住如来","如来","senkooonyorai"],["六観音","菩薩","rokukannon"]]]],
+"rel": [["六観音",{"$ref":"R6"}],["干支の守り本尊",{"$ref":"R8"}],["従者",[["風神","風の神","fujin"],["雷神","雷の神","raijin"]]],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["関係するお経",[["観音経","法華経の第25章","kannongyo"],["一百八臂金剛蔵王菩薩","仏","hyakuhachihi"]]],["ゆかりの存在",[["伊豆山権現","本地仏とされる王","izusan"],["千光王静住如来","如来","senkooonyorai"],["六観音","菩薩","rokukannon"]]],["ゆかりの曼荼羅",[["熊野曼荼羅","垂迹曼荼羅","kumanomandara"]]]],
 "src": "『千手千眼観世音菩薩大悲心陀羅尼経』、三十三間堂・唐招提寺・葛井寺の情報。",
 "prompt": "Classical Japanese Buddhist painting, gold leaf, radiant and compassionate.\nSenju Kannon (Thousand-armed Avalokiteshvara), serene bodhisattva standing on a lotus, two hands pressed together in prayer and forty more arms fanning out in a perfect circle like a halo, each palm with a small eye, holding many sacred tools, eleven small faces on the crown.\nBackground: deep crimson and gold radiance.\nCrimson, gold and ivory palette, symmetrical, no text, no modern elements, no anime style.\n--ar 3:4"
 }

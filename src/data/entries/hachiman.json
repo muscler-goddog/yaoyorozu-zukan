@@ -16,7 +16,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "九州の宇佐（大分県）で信仰されていた神が、のちに応神天皇と同じ神と考えられるようになったものです。奈良時代には東大寺の大仏づくりを助けたとされ、仏教とも結びついて「八幡大菩薩」と呼ばれました。源氏が氏神としたことから、武士の守り神として全国に広まりました。",
 "secs": [["源氏と八幡","源頼義・義家の親子が厚く信仰し、源頼朝は鎌倉に鶴岡八幡宮を整えました。こうして八幡神は武家の守護神となり、全国に八幡宮が建てられました。"],["鳩は八幡さまの使い","鳩は八幡神の使いとされ、鶴岡八幡宮の扁額の「八」の字は二羽の鳩の形で書かれています。鎌倉名物の鳩サブレーも、ここにちなんでいます。"]],
-"rel": [["ゆかりの存在",[["8","八幡の「八」","n8"],["毘沙門天","武運の神","bishamon"],["比売大神","日本の神","himegami"]]]],
+"rel": [["ゆかりの存在",[["8","八幡の「八」","n8"],["毘沙門天","武運の神","bishamon"],["比売大神","日本の神","himegami"],["仁徳天皇","子","nintoku"]]],["ゆかりの曼荼羅",[["八幡曼荼羅","垂迹曼荼羅","hachimanmandara"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Hachiman, a noble warrior deity in ancient armor with a white war banner and bow, white doves flying around, a vermilion shrine gate and pine trees, dignified and protective, sacred and dignified, no text, no anime style. --ar 3:4",
 "sym": "弓矢、鳩"

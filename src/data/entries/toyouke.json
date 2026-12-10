@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "伊勢神宮の外宮（豊受大神宮）にまつられている、食べ物と産業の神です。伊勢神宮の伝えでは、天照大御神が「ひとりでは食事も安心してできないので、丹波国の豊受大神をそばに呼んでほしい」と雄略天皇の夢に告げたことから、伊勢に迎えられたとされます。",
 "secs": [["毎日のお食事","外宮では今も、毎日朝と夕に天照大御神へ食事をお供えする「日別朝夕大御饌祭」が、1500年近く続けられているといわれます。"],["外宮から内宮へ","伊勢神宮では、外宮を先にお参りしてから内宮へ向かうのが古くからのならわしとされます。"]],
-"rel": [["ゆかりの神",[["天照大御神","お食事を司る","amaterasu"],["お稲荷さん","同じ食べ物の神","ukanomitama"],["妙義権現","神仏習合の神","myogi"]]]],
+"rel": [["ゆかりの神",[["天照大御神","お食事を司る","amaterasu"],["お稲荷さん","同じ食べ物の神","ukanomitama"],["妙義権現","神仏習合の神","myogi"]]],["ゆかりの曼荼羅",[["伊勢曼荼羅","垂迹曼荼羅","isemandara"]]]],
 "src": "伊勢神宮の由緒、『止由気宮儀式帳』。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Toyouke-no-Omikami, a gentle and generous goddess of food in white ancient robes offering a tray of rice, fish, fruits and sake before a plain cypress-wood shrine in a deep cedar forest, morning light, sacred and dignified, no text, no anime style. --ar 3:4",
 "sym": "稲穂、食べもの"

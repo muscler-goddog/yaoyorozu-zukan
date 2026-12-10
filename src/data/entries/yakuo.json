@@ -19,7 +19,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "人々に良い薬をほどこして、心と体の病をいやす菩薩です。前世で、兄弟の薬上菩薩とともに、修行者たちに薬をささげた功徳によって菩薩になったといわれます。法華経では、前世で自らの身を灯明としてささげ、仏を供養するほどの深い信仰をもっていたと語られています。",
 "secs": [["薬王菩薩の功徳","法華経では、このお経の教えを聞くことは、病に苦しむ人にとっての良い薬のようなものだと説かれています。"]],
-"rel": [["ゆかりの仏",[["薬師如来","医療の如来","yakushi"],["二十五菩薩","メンバー","nijugobosatsu"]]],["ゆかりのお経",[["法華経","薬王菩薩本事品","hokekyo"]]],["法華経の仏",[["日月浄明徳仏","前世で供養した仏","nichigatsujomyotoku"],["雲雷音宿王華智仏","王子だったときの仏","unraionshukuoke"]]]],
+"rel": [["ゆかりの仏",[["薬師如来","医療の如来","yakushi"],["二十五菩薩","メンバー","nijugobosatsu"]]],["ゆかりのお経",[["法華経","薬王菩薩本事品","hokekyo"]]],["法華経の仏",[["日月浄明徳仏","前世で供養した仏","nichigatsujomyotoku"],["雲雷音宿王華智仏","王子だったときの仏","unraionshukuoke"]]],["ゆかりの曼荼羅",[["法華曼荼羅","別尊曼荼羅","hokkemandara"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Yakuo Bosatsu, a gentle bodhisattva offering a bowl of glowing medicinal herbs, healing light, two brothers, temple garden, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "薬"

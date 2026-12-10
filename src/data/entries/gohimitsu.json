@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "密教の金剛薩埵を中心に、欲金剛・触金剛・愛金剛・慢金剛の四人の菩薩が、一つの蓮華の上に寄りそう姿で表されます。『理趣経』の教えを表した仏で、人の欲や愛、ふれあい、誇りといった心のはたらきを、なくすべきものではなく、清らかにして大きな悟りの力に変えられると説いています。",
 "secs": [["理趣経","理趣経は真言宗で毎日読まれる大切なお経で、「欲もまた清らかである」という大胆な教えで知られます。"],["ひみつの仏","その教えは誤解されやすいため、五秘密菩薩は秘仏とされることが多く、めったに公開されません。"]],
-"rel": [["ゆかりの仏",[["金剛薩埵","中心の仏","kongosatta"],["愛染明王","愛欲を悟りに","aizen"],["理趣経","もとになるお経","rishukyo"]]]],
+"rel": [["ゆかりの仏",[["金剛薩埵","中心の仏","kongosatta"],["愛染明王","愛欲を悟りに","aizen"],["理趣経","もとになるお経","rishukyo"]]],["ゆかりの曼荼羅",[["愛染曼荼羅","別尊曼荼羅","aizenmandara"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, five esoteric bodhisattvas embracing together on a single great lotus, central Vajrasattva holding vajra and bell, soft rose light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","変化・再生"],["欲","執着"]],

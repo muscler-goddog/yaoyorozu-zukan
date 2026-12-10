@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "「比売神」は特定の名前ではなく、女神を敬って呼ぶ名で、主祭神とともにまつられる女神を指します。八幡宮の総本社・宇佐神宮では、八幡神（応神天皇）・神功皇后とともに八幡三神として、中央の二之御殿にまつられ、宗像三女神のこととされます。八幡神より古くから宇佐の地にまつられていた地主神とする説もあります。春日大社では天児屋根命の妃神とされ、神社によって指す女神が異なります。",
 "secs": [],
-"rel": [["ゆかりの存在",[["八幡神","ともにまつられる八幡三神","hachiman"],["神功皇后","ともにまつられる八幡三神","jingu"],["宗像三女神","宇佐神宮での比売大神","munakata"],["天児屋命","春日大社での夫神","amenokoyane"],["春日権現","春日四所明神の一柱","kasuga"]]]],
+"rel": [["ゆかりの存在",[["八幡神","ともにまつられる八幡三神","hachiman"],["神功皇后","ともにまつられる八幡三神","jingu"],["宗像三女神","宇佐神宮での比売大神","munakata"],["天児屋命","春日大社での夫神","amenokoyane"],["春日権現","春日四所明神の一柱","kasuga"]]],["ゆかりの曼荼羅",[["八幡曼荼羅","垂迹曼荼羅","hachimanmandara"],["春日曼荼羅","垂迹曼荼羅","kasugamandara"]]]],
 "src": "宇佐神宮・春日大社の由緒、『延喜式』神名帳。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Hime Okami, a gentle noble goddess in Heian-era layered robes standing beside the vermilion halls of Usa Jingu, soft light, quiet and protective, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","愛・ご縁"],[]],

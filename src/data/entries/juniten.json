@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "東西南北とその間の八つの方角に、天と地、太陽と月をあわせた十二の天部です。もとはインドの神々で、仏教に取り入れられて世界を守る神とされました。密教では、修法を行う道場のまわりに十二天をまつって守りを固め、灌頂などの儀式では十二天を描いた屏風が立てられました。",
 "secs": [],
-"rel": [["十二天",{"$ref":"R12TEN"}]],
+"rel": [["十二天",{"$ref":"R12TEN"}],["ゆかりの曼荼羅",[["愛染曼荼羅","別尊曼荼羅","aizenmandara"]]]],
 "src": "『大日経』、十二天供の儀軌、西大寺・東寺の十二天像・十二天屏風の資料。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist painting with gold leaf and mineral pigments, the twelve devas guarding the directions, heaven, earth, sun and moon, arranged in a circle around a sacred altar, each with distinct attributes, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],[]],

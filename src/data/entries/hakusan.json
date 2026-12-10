@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "白山（2702m）の神で、奈良時代に越前の僧・泰澄が山頂で祈ると、はじめに九頭龍が現れ、続いて十一面観音が姿をあらわしたと伝わります。神仏習合の時代には「白山妙理大権現」と呼ばれ、御前峰・大汝峰・別山の三つの峰にそれぞれ神と本地仏をあてた「白山三所権現」の信仰が広まりました。全国には数千社の白山神社があります。",
 "secs": [["白山三所権現","御前峰の白山妙理大権現（本地は十一面観音）、大汝峰の大己貴命（本地は阿弥陀如来）、別山の大行事（本地は聖観音）の三つをあわせて白山三所権現と呼びました。修験道の霊場として、山伏が修行した山でもあります。"]],
-"rel": [["ゆかりの存在",[["菊理媛神","白山比咩大神と同じ神とされる","kukurihime"],["十一面観音","本地仏","juichimen"],["九頭龍大神","泰澄の前に現れた龍","kuzuryu"],["熊野大神","同じく三所権現として信仰された","kumano"]]]],
+"rel": [["ゆかりの存在",[["菊理媛神","白山比咩大神と同じ神とされる","kukurihime"],["十一面観音","本地仏","juichimen"],["九頭龍大神","泰澄の前に現れた龍","kuzuryu"],["熊野大神","同じく三所権現として信仰された","kumano"]]],["ゆかりの曼荼羅",[["山王曼荼羅","垂迹曼荼羅","sannomandara"]]]],
 "src": "白山比咩神社の由緒、『泰澄和尚伝記』、白山信仰の資料。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Hakusan Gongen, the deity of the snow-white sacred Mount Haku, an eleven-headed Kannon manifesting above the summit clouds while a nine-headed dragon coils below, pure white and silver palette, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化","愛・ご縁"],[]],

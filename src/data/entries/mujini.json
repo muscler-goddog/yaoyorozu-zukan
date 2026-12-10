@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "観音経（『法華経』観世音菩薩普門品）のはじめに、座から立ち上がって、お釈迦さまに「観世音菩薩は、どうして観世音という名なのですか」とたずねた菩薩です。お釈迦さまはこれに答えて、観音の名をとなえる人を救うはたらきを説きました。",
 "secs": [["首飾りの供養","経典では、無尽意菩薩が首にかけていた宝の首飾り（瓔珞）を観音に捧げます。観音ははじめ受け取りませんでしたが、お釈迦さまにすすめられて受け取り、二つに分けて、お釈迦さまと多宝如来の塔に捧げたと説かれます。"],["賢劫十六尊","金剛界曼荼羅では、今の時代（賢劫）を代表する賢劫十六尊の一尊として描かれます。"]],
-"rel": [["ゆかりの存在",[["観音経","登場する経典","kannongyo"],["聖観音","首飾りを捧げた相手","shokannon"],["多宝如来","首飾りが捧げられた仏","taho"],["賢劫十六尊","グループ","kengo16"]]]],
+"rel": [["ゆかりの存在",[["観音経","登場する経典","kannongyo"],["聖観音","首飾りを捧げた相手","shokannon"],["多宝如来","首飾りが捧げられた仏","taho"],["賢劫十六尊","グループ","kengo16"]]],["ゆかりの曼荼羅",[["法華曼荼羅","別尊曼荼羅","hokkemandara"]]]],
 "src": "『妙法蓮華経』観世音菩薩普門品第二十五、金剛界曼荼羅、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Mujini Bosatsu, a respectful bodhisattva rising from his seat offering a jeweled necklace with both hands, soft light, Lotus Sutra assembly, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","安らぎ"],[]],

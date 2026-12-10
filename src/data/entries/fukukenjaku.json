@@ -19,7 +19,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "「不空」は「むなしくない（空振りしない）」、「羂索」は狩りで獲物を捕らえる縄のことで、その縄で迷う人々をひとりも残さず救いあげることを表します。額に三つ目の目をもち、肩に鹿の皮をかけた姿で表されることが多いです。奈良時代にとくに信仰され、天台宗では六観音の一つに数えられます。",
 "secs": [["東大寺の三月堂","東大寺法華堂の不空羂索観音立像は、宝石で飾られた豪華な宝冠をかぶった奈良時代の像で、国宝です。"],["藤原氏と鹿","興福寺南円堂の本尊でもあり、藤原氏の信仰を集めました。鹿の皮をまとう姿が、春日大社の鹿と結びつけて語られることもあります。"]],
-"rel": [["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["六観音",[["准胝観音","真言の六観音","juntei"],["聖観音","六観音","shokannon"],["十一面観音","六観音","juichimen"]]],["ゆかりの存在",[["四摂菩薩","金剛索","shisho"],["不空鉤観音","菩薩","fukukokannon"],["六観音","菩薩","rokukannon"]]]],
+"rel": [["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["六観音",[["准胝観音","真言の六観音","juntei"],["聖観音","六観音","shokannon"],["十一面観音","六観音","juichimen"]]],["ゆかりの存在",[["四摂菩薩","金剛索","shisho"],["不空鉤観音","菩薩","fukukokannon"],["六観音","菩薩","rokukannon"]]],["ゆかりの曼荼羅",[["春日曼荼羅","垂迹曼荼羅","kasugamandara"]]]],
 "src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, Fukukenjaku Kannon, a majestic three-eyed bodhisattva with eight arms holding a lasso, a deerskin over the shoulder, jeweled crown, Nara-period temple, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }
