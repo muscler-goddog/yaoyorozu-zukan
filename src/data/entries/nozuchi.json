@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "目も鼻もない、口だけの太く短い蛇のような妖怪で、山道の坂を転がってきて人に噛みつくといわれます。名前は草の女神・野椎神に由来するとされ、神が妖怪として語られるようになった例です。「ツチノコ」のもとになったともいわれます。",
 "secs": [["伝承について","妖怪の話は、地域や時代によって内容が大きく異なります。鳥山石燕の妖怪画には、石燕の創作とされるものも含まれます。"]],
-"rel": [["ゆかりの存在",[["鹿屋野比売神","名前のもとの女神","kayanohime"]]]],
+"rel": [["ゆかりの存在",[["鹿屋野比売神","名前のもとの女神","kayanohime"],["ツチノコ","未確認生物","tsuchinoko"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, 野槌, Japanese yokai, eerie but not gory, 口だけの蛇, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],["恐れ"]],

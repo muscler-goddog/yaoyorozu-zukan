@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "牛から生まれる、人の顔をした妖怪です。生まれてすぐに豊作や疫病、戦争などの予言をして、数日のうちに死んでしまうといわれ、その予言は必ず当たると信じられていました。アマビエと同じ「予言獣」の仲間で、件の絵を貼ると災いを避けられるともいわれました。",
 "secs": [["「よって件の如し」","昔の証文の結びの言葉「よって件（くだん）の如し」は、「件の予言のように間違いない」という意味だ、という俗説がありますが、本当の語源は「前に述べたとおり」という意味の「件」です。"]],
-"rel": [["予言獣のなかま",[["アマビエ","疫病除けの予言獣","amabie"],["牛女","妖怪","ushionna"]]]],
+"rel": [["予言獣のなかま",[["アマビエ","疫病除けの予言獣","amabie"],["牛女","妖怪","ushionna"]]],["ゆかりの存在",[["虎狼狸","妖怪","korori"]]]],
 "src": "各地の民間伝承、妖怪画。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a calf with a solemn human face lying in a straw barn, villagers gathering to hear its prophecy, lantern light, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
 "energy": [[],["恐れ"]]

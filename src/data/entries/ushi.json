@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "雨をつかさどる中国の神で、風伯とともに古くから国家の祭祀でまつられました。日照りのときには雨を求めて祈られ、作物の実りを左右する大切な神とされました。",
 "secs": [["道教と民間信仰","中国の神々は、道教や民間信仰の中でまつられ、地域や時代によって位置づけが異なります。"]],
-"rel": [["ゆかりの存在",[["風伯","仲間","fuhaku"],["龍神","雨をもたらす龍","ryujin"]]]],
+"rel": [["ゆかりの存在",[["風伯","仲間","fuhaku"],["龍神","雨をもたらす龍","ryujin"],["雨降小僧","妖怪","amefurikozo"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, 雨師, Chinese Taoist deity in gongbi painting, 雨, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","浄化"],[]],

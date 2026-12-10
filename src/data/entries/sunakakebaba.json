@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "奈良県や兵庫県などに伝わる妖怪で、さびしい神社の森などを通ると、上から砂がぱらぱらと降ってくるといわれます。姿を見た人はいないともされ、狸や狐のしわざとする地域もあります。",
 "secs": [["伝承について","妖怪や妖精の話は、地域や時代によって内容が大きく異なります。"]],
-"rel": [["ゆかりの妖怪",[["子泣き爺","同じく有名になった妖怪","konakijiji"],["小豆洗い","音の妖怪","azukiarai"]]]],
+"rel": [["ゆかりの妖怪",[["子泣き爺","同じく有名になった妖怪","konakijiji"],["小豆洗い","音の妖怪","azukiarai"]]],["ゆかりの存在",[["甘酒婆","妖怪","amazakebaba"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, 砂かけ婆, a Japanese yokai, 降ってくる砂, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],["迷い"]],

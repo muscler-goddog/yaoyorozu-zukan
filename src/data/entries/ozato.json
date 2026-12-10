@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "鳥山石燕が『今昔百鬼拾遺』に描いた妖怪で、雨や風の強い夜に、ぼろぼろの着物と高下駄の大きな座頭（盲目の琵琶法師などの姿）が歩いているとされます。",
 "secs": [["嵐の夜","嵐の夜の出歩きを戒める話とも考えられます。"]],
-"rel": [["ゆかりの存在",[["青坊主","坊主の妖怪","aobozu"]]]],
+"rel": [["ゆかりの存在",[["青坊主","坊主の妖怪","aobozu"],["海座頭","妖怪","umizato"]]]],
 "src": "鳥山石燕『今昔百鬼拾遺』。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a giant blind traveler in tattered robes and tall wooden clogs walking through a stormy night, wind and rain, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["恐れ"]],
