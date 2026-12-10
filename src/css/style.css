@@ -670,7 +670,7 @@ nav .navr{display:flex;align-items:center;gap:14px}
 
 /* TOPは全分類で既存の神社写真を共用 */
 .thero{
- background:linear-gradient(90deg,#080b08a8,transparent 69%),url("@embed(img/embedded/top-shrine.webp)") 72% center/cover no-repeat;
+ background:linear-gradient(90deg,#080b08a8,transparent 69%);
 }
 .thero :is(.hbg,.show){visibility:hidden}
 .thero::before{opacity:0}
@@ -1769,3 +1769,46 @@ nav .navr{display:flex;align-items:center;gap:14px}
 .hero.has-art.below{padding-top:calc(var(--ah) + 18px)}
 .hero.has-art.below .hero-artbg{inset:auto;top:-40px;left:-40px;width:calc(100% + 80px);height:calc(var(--ah) + 80px)}
 .hero.has-art.below .hero-art{top:14px;bottom:auto;right:auto;left:50%;translate:-50% 0;height:var(--ah);max-width:calc(100% - 28px);outline-offset:4px}
+
+/* ===== 2026-12-11 トップ上部の画像をなくし、検索窓をヘッダーに（PC）。詳細検索の「今の状態・お悩み」を1段にまとめ、条件リセットをその右に ===== */
+.thero{display:none!important}
+.nsearch{display:none}
+@media(min-width:768px){
+ .spsearch{display:none!important}
+ .listtop{padding-top:20px!important}
+ nav{flex-wrap:nowrap;gap:16px}
+ nav a.logo{flex:none}
+ nav .navr{flex:none}
+ .nsearch{display:flex;flex:1 1 auto;justify-content:center;gap:8px;min-width:0;max-width:640px}
+ .nsearch .spq{height:42px;padding:0 14px;gap:10px;border-radius:21px;box-shadow:none}
+ .nsearch .spq:focus-within{box-shadow:0 0 0 3px rgba(201,162,74,.18)}
+ .nsearch .spq svg{width:18px;height:18px}
+ .nsearch .spq input{font-size:15px}
+ .nsearch .spgo{height:42px;padding:0 20px;font-size:14px;box-shadow:none}
+ .nsearch .spcond{height:42px;padding:0 16px;font-size:14px;letter-spacing:.04em;box-shadow:none}
+ [data-theme="light"] .nsearch :is(.spq,.spcond,.spgo){box-shadow:none}
+ .smodal.inline{padding-top:20px}
+ .smodal.inline .sqrow{display:none}
+ .smodal.inline .sny{display:flex;align-items:center;gap:12px 16px;margin:0 0 2px;padding:2px 0 10px;border-bottom:1px solid rgba(201,162,74,.2)}
+ .smodal.inline .sny .shd{flex:none;flex-direction:row;gap:8px;margin:0;padding:0;border:0;text-align:left}
+ .smodal.inline .sny .shd svg{width:22px;height:22px}
+ .smodal.inline .sny .shd h3{margin:0;font-size:15px;white-space:nowrap}
+ .smodal.inline .sny .shd p{display:none}
+ .smodal.inline .sny .snyg{flex:1;min-width:0;margin:0;gap:2px 4px}
+ .smodal.inline .sny .snyg button{min-height:30px}
+ .smodal.inline .sny .sreset{flex:none;align-self:center;width:auto;min-height:36px;padding:0 16px;border:1px solid rgba(201,162,74,.35);border-radius:2px;text-decoration:none;white-space:nowrap}
+ .smodal.inline .sbody{padding-top:14px}
+ .smodal.inline .scols{margin-top:14px}
+}
+@media(min-width:768px) and (max-width:1099px){
+ nav #fav-open span{display:none}
+ nav{gap:10px}
+ .nsearch .spgo{padding:0 14px}
+ .nsearch .spcond{padding:0 12px}
+}
+@media(min-width:768px) and (max-width:999px){
+ .smodal.inline .sny{flex-wrap:wrap;gap:6px 12px}
+ .smodal.inline .sny .shd{flex:1}
+ .smodal.inline .sny .sreset{order:1}
+ .smodal.inline .sny .snyg{order:2;flex:1 1 100%}
+}
