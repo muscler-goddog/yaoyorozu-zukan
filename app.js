@@ -3833,7 +3833,7 @@ const heroScene=e=>SC[e.id]();
 /* 詳細ページでは登録画像（ちび・リアル）を表示せず、仮イラストを出す（大日如来は専用の絵のまま） */
 const HERO_IMAGE_IDS=new Set(["dainichi"]);
 /* 存在からのメッセージ（エネルギーの上）。データの msg（段落の配列）がある項目だけ表示。msgnote はもとにした伝承 */
-const msgMarkup=e=>Array.isArray(e.msg)&&e.msg.length?`<section class="emsg"><h2>${esc(e.name.replace(/（.*$/,""))}からのメッセージ</h2><blockquote>${e.msg.map(t=>`<p>${esc(t)}</p>`).join("")}</blockquote><p class="note">伝承をもとに、この存在からの言葉として書いたものです。${e.msgnote?esc(e.msgnote):""}</p></section>`:"";
+const msgMarkup=e=>Array.isArray(e.msg)&&e.msg.length?`<section class="emsg"><h2>${esc(e.name.replace(/（.*$/,""))}からのメッセージ</h2><blockquote>${e.msg.map((t,i)=>`<p${i>1?' class="more"':""}>${esc(t)}</p>`).join("")}</blockquote>${e.msg.length>2?`<button type="button" class="emsg-more" aria-expanded="false">続きを読む</button>`:""}${e.msgnote?`<details class="emsg-src"><summary>伝承をもとに、この存在からの言葉として書いたものです</summary><p class="note">${esc(e.msgnote)}</p></details>`:`<p class="note">伝承をもとに、この存在からの言葉として書いたものです。</p>`}</section>`:"";
 const page=e=>{if(!HERO_IMAGE_IDS.has(e.id)&&(e.img||e.real||e.realbg))e={...e,img:null,real:null,realbg:null};
  /* カード絵（img/<id>_card_l.webp）がある項目は、上部にその絵を出す（PCは右、スマートフォンは名前の上） */
  const art=e.id==="dainichi"?null:cardArt(e);seed=11;document.body&&document.body.dataset&&(document.body.dataset.cat=CAT[kd(e)]||"all");
@@ -3860,6 +3860,7 @@ ${SHOWMORE?`<section><h2>つながり</h2>${e.rel.map(([h,a])=>`<h3 class="sub2"
 <section class="dev band" style="margin:0"><div class="wrap"><div class="box"><h3><span>画像生成プロンプト</span><button id="copy">コピー</button></h3><pre id="prompt"></pre></div><div class="box" style="margin-top:16px"><h3><span>リアル用プロンプト（ChatGPT向け）</span><button id="copy2">コピー</button></h3><pre id="prompt2"></pre></div></div></section>`;
  document.querySelector(".facts.prof").addEventListener("click",ev=>{const aa=ev.target.closest("a[data-goa]");if(aa){ev.preventDefault();setA([aa.dataset.goa]);setG([]);grp="すべて";tab="すべて";sub="";q="";save();location.hash="";setTimeout(()=>{const t=document.querySelector(".tabbar");t&&t.scrollIntoView()},60);return}
  const a=ev.target.closest("a[data-go]");if(!a)return;ev.preventDefault();setA([]);setG([a.dataset.go]);grp="すべて";tab="すべて";sub="";q="";save();location.hash="";setTimeout(()=>{const t=document.querySelector(".tabbar");t&&t.scrollIntoView()},60)});
+ {const mb=document.querySelector(".emsg-more");mb&&mb.addEventListener("click",()=>{const o=mb.closest(".emsg").classList.toggle("open");mb.setAttribute("aria-expanded",o);mb.textContent=o?"閉じる":"続きを読む"})}
  $("prompt").textContent=e.prompt;
  $("prompt2").textContent=realPrompt(e);
  if(SHOWMORE)try{mzBind(e)}catch(_){}
