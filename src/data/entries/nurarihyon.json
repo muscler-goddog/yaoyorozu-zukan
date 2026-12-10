@@ -19,7 +19,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "後ろに長くのびた大きな頭をもつ、上品な身なりのおじいさんの姿で描かれる妖怪です。家の人が忙しくしている夕暮れどきに、いつの間にか上がりこんで、お茶を飲んだりたばこを吸ったりと、まるでその家の主人のようにふるまうといわれます。",
 "secs": [["名前の意味","「ぬらり」はぬるぬるとつかみどころのない様子、「ひょん」は思いがけない、ふしぎな様子を表すといわれます。のらりくらりとつかまえられない性格をうまく表した名前です。"],["江戸の妖怪画","ぬらりひょんは、江戸時代中期の佐脇嵩之『百怪図巻』や、鳥山石燕の『画図百鬼夜行』に描かれています。ただし絵には短い名前があるだけで、どんな妖怪なのかの説明はほとんどありません。"],["妖怪の総大将？","「勝手に家に上がりこむ」「妖怪の総大将」といった今よく知られるイメージは、主に昭和以降の妖怪本などで広まったものと考えられています。上等な着物を着た堂々とした姿から、大物らしいイメージが生まれたのかもしれません。"],["海のぬらりひょん","岡山県の瀬戸内海には、人の頭ほどの玉のようなものが海に浮かんでいて、つかもうとするとぬらりと沈み、またひょんと浮かんでくる、という別のぬらりひょんの言い伝えもあります。"]],
-"rel": [],
+"rel": [["ゆかりの存在",[["朱の盆","妖怪","shunobon"],["山本五郎左衛門","魔王","sanmotogorozaemon"]]]],
 "src": "佐脇嵩之『百怪図巻』、鳥山石燕『画図百鬼夜行』、岡山県の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, an elderly yokai gentleman with a very large elongated bald head wearing an elegant dark haori kimono, calmly sipping tea and holding a long kiseru pipe in a tatami room at dusk while the household bustles unaware, paper lantern glow, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
 "energy": [["遊び心","知恵"],["怠け"]]

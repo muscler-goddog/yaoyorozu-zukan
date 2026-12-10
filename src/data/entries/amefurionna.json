@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "鳥山石燕が『今昔百鬼拾遺』に描いた妖怪です。石燕は、中国の伝説で朝は雲に、夕方は雨になったという巫山の神女の話を引いて、この雨女もそのようなものだろうと書いています。",
 "secs": [["雨を呼ぶ存在","雨を降らせる神は農業にとって大切な存在で、雨女も本来は雨をもたらす神に近いものだったという見方もあります。"]],
-"rel": [["ゆかりの存在",[["濡れ女","水の妖怪","nureonna"]]]],
+"rel": [["ゆかりの存在",[["濡れ女","水の妖怪","nureonna"],["雨降小僧","妖怪","amefurikozo"]]]],
 "src": "鳥山石燕『今昔百鬼拾遺』。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a mysterious woman standing in the rain under dark clouds, licking rain from her hand, misty Edo street, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化","豊かさ"],["悲しみ"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "『絵本百物語』によると、鎌倉時代、三人の悪党が酒の席でけんかになり、ついには互いの首を切り合いました。海に落ちた三つの首は、そののちも炎を吐きながら空に舞い、ののしり合って争いつづけているといわれます。",
 "secs": [["争いのむなしさ","争いをやめられない心の怖さを伝える話です。"]],
-"rel": [["ゆかりの存在",[["ろくろ首","首の妖怪","rokurokubi"]]]],
+"rel": [["ゆかりの存在",[["ろくろ首","首の妖怪","rokurokubi"],["大首","妖怪","okubi"]]]],
 "src": "竹原春泉『絵本百物語』、各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, three floating severed samurai heads breathing fire and quarreling above dark stormy waves, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵"],["怒り","執着"]],

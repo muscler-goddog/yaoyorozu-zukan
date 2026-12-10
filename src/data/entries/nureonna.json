@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "髪の濡れた女の顔に、長い蛇の体をもつ妖怪で、海辺や川辺に現れて人を襲うとされます。牛鬼と組んで現れ、濡れ女が赤子を抱かせて人を動けなくし、牛鬼が襲いかかるという話も伝わります。",
 "secs": [["伝承について","妖怪や妖精の話は、地域や時代によって内容が大きく異なります。"]],
-"rel": [["ゆかりの妖怪",[["牛鬼","組んで現れる","ushioni"],["磯女","海辺の女の妖怪","isoonna"]]]],
+"rel": [["ゆかりの妖怪",[["牛鬼","組んで現れる","ushioni"],["磯女","海辺の女の妖怪","isoonna"]]],["ゆかりの存在",[["針女","妖怪","harionago"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, 濡れ女, a Japanese yokai, 濡れた長い髪, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["恐れ"]],

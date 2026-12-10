@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "海で亡くなった人の霊が、船の前に現れて「ひしゃくを貸せ」と言い、借りたひしゃくで海水を船に入れて沈めようとするといわれます。そのため漁師たちは、あらかじめ底を抜いたひしゃくを用意しておき、それを渡したといわれます。",
 "secs": [["お盆の海","お盆の時期に漁に出ると船幽霊に会うといわれ、その日は漁を休む地方もありました。"]],
-"rel": [["海の妖怪",[["海坊主","海の巨人","umibozu"],["磯女","海辺の妖怪","isoonna"]]]],
+"rel": [["海の妖怪",[["海坊主","海の巨人","umibozu"],["磯女","海辺の妖怪","isoonna"]]],["ゆかりの存在",[["化鯨","妖怪","bakekujira"],["イクチ","妖怪","ikuchi"],["石投げんじょ","妖怪","ishinagenjo"]]]],
 "src": "各地の民間伝承、妖怪画。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, ghostly pale hands rising from a misty night sea holding wooden ladles toward a small fishing boat, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
 "energy": [[],["悲しみ","執着"]],

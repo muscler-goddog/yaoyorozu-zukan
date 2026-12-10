@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "飛鳥時代、推古天皇のもとで政治を行い、十七条憲法を定め、法隆寺や四天王寺を建てたと伝わります。亡くなったあと、救世観音の化身とされ、「太子信仰」として広くあがめられました。寺院建築にかかわったことから、大工や職人の守り神ともされています。",
 "secs": [["和をもって貴しとなす","十七条憲法の第一条の言葉として知られています。"]],
-"rel": [["ゆかりの存在",[["救世観音","化身とされた","guze"],["夢違観音","法隆寺の観音","yumechigai"],["17","数字","n17"],["親鸞","祖師・高僧","shinran"]]]],
+"rel": [["ゆかりの存在",[["救世観音","化身とされた","guze"],["夢違観音","法隆寺の観音","yumechigai"],["17","数字","n17"],["親鸞","祖師・高僧","shinran"],["面霊気","道具の妖怪","menreiki"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Prince Shotoku, a noble Asuka-period prince in court robes holding a ritual scepter, temple pagoda behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","安らぎ"],[]],
