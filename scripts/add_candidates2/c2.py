@@ -1,4 +1,4 @@
-from con import *
+from conlib import *
 def nc(lat,abbr,name,yomi,ch,col,season,org,short,hook,lead,secs,card1,rel,prompt,sym,en,th,keys,star=""):
     con(lat,abbr,name,yomi,ch,col,season,star,org,short,hook,lead,secs,card1,rel,prompt,sym,en,th,keys)
 NV="日本からは見えない（南半球の星座）"
