@@ -1737,3 +1737,32 @@ nav .navr{display:flex;align-items:center;gap:14px}
  .nyb{display:grid;grid-template-columns:repeat(auto-fill,minmax(236px,max-content));gap:2px 6px}
  .nyb button{justify-content:flex-start}
 }
+
+/* ===== 2026-12-10 カード絵（img/<id>_card_l.webp がある項目）：絵をカードいっぱいに、名前は下、シンボルは右上に小さく ===== */
+.card.vc.has-art{overflow:hidden;isolation:isolate}
+.card.vc.has-art .cart{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 16%;z-index:0;transition:transform .5s ease}
+.card.vc.has-art:hover .cart,.card.vc.has-art:focus-visible .cart{transform:scale(1.05)}
+.card.vc.has-art .thumb{display:none}
+.card.vc.has-art::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(0deg,rgba(8,6,4,.94),rgba(8,6,4,.6) 30%,transparent 58%)}
+.card.vc.has-art>.frame{z-index:2;opacity:.6}
+.card.vc.em.has-art b{position:relative;z-index:2;color:#fff8e8;text-shadow:0 1px 2px #000,0 0 10px rgba(0,0,0,.85)}
+.card.vc.has-art .bonji{z-index:2}
+@media(min-width:768px){
+ .card.vc.has-art .esym{z-index:2;top:7px;right:7px;left:auto;translate:none;width:18px;height:18px;padding:4px;border-radius:50%;background:rgba(8,6,4,.66);box-shadow:0 0 0 1px color-mix(in srgb,var(--ec) 45%,transparent);color:color-mix(in srgb,var(--ec) 45%,#fff)}
+ .card.vc.has-art .esym.seal{top:5px;right:5px;width:22px;height:22px}
+}
+[data-theme="light"] .card.vc.em.has-art b,[data-theme="light"] .card.vc.em.has-art:hover b{color:#fff8e8!important;text-shadow:0 1px 2px #000,0 0 10px rgba(0,0,0,.85)}
+[data-theme="light"] .card.vc.has-art .esym{color:color-mix(in srgb,var(--ec) 45%,#fff)}
+/* スマートフォンの一覧行：丸の中に絵の顔まわり */
+.ri-sym.has-art{position:relative;overflow:hidden;padding:0}
+.ri-sym.has-art img{position:absolute;left:0;top:0;width:100%;height:auto;transform-origin:50% 5%;transform:scale(2.6)}
+.ri-sym.has-art::after{content:"";position:absolute;inset:0;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--rc),inset 0 0 0 3px rgba(11,9,7,.85),inset 0 0 0 4px color-mix(in srgb,var(--rc) 45%,transparent)}
+
+/* 詳細ページ上部：PCは右に額装した絵（背景はその絵をぼかしたもの）、スマートフォンは名前の上に絵 */
+.hero.has-art>svg{display:none}
+.hero.has-art{background:#0b0907}
+.hero.has-art .hero-artbg{position:absolute;inset:-40px;width:calc(100% + 80px);height:calc(100% + 80px);object-fit:cover;object-position:50% 30%;filter:blur(26px) brightness(.42) saturate(1.15);z-index:0;pointer-events:none}
+.hero.has-art .hero-art{position:absolute;z-index:2;top:26px;bottom:26px;right:max(7%,40px);height:calc(100% - 52px);width:auto;aspect-ratio:3/4;object-fit:cover;box-sizing:border-box;border:1px solid color-mix(in srgb,var(--acc) 70%,transparent);outline:1px solid color-mix(in srgb,var(--acc) 30%,transparent);outline-offset:5px;box-shadow:0 18px 40px rgba(0,0,0,.6),0 0 60px color-mix(in srgb,var(--acc) 22%,transparent);filter:none}
+.hero.has-art.below{padding-top:calc(var(--ah) + 18px)}
+.hero.has-art.below .hero-artbg{inset:auto;top:-40px;left:-40px;width:calc(100% + 80px);height:calc(var(--ah) + 80px)}
+.hero.has-art.below .hero-art{top:14px;bottom:auto;right:auto;left:50%;translate:-50% 0;height:var(--ah);max-width:calc(100% - 28px);outline-offset:4px}
