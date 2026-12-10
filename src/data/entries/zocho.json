@@ -18,7 +18,7 @@
 "shingon": [["増長天の真言","オン・ビロダキャ・ヤキシャ・ヂハタエイ・ソワカ","増長天（ヴィルーダカ）の真言です"]],
 "shnote": "",
 "secs": [["四天王",{"$ref":"SHITEN"}]],
-"rel": [["四天王",{"$ref":"R4"}],["四天王を従える",[["帝釈天","神々の王","taishaku"]]]],
+"rel": [["四天王",{"$ref":"R4"}],["四天王を従える",[["帝釈天","神々の王","taishaku"]]],["ゆかりの存在",[["二十四諸天","天部","nijushishoten"]]]],
 "src": "仏典、東大寺・興福寺などの情報。",
 "prompt": "Classical Japanese Buddhist painting, mineral pigments and gold, Zochoten (Virudhaka), Guardian King of the South in fierce Chinese armor, holding a halberd, glaring expression, standing on a small demon, crimson and gold palette, flaming halo ring, no text, no modern elements, no anime style. --ar 3:4"
 }

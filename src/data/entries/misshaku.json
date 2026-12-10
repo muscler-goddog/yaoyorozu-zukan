@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "金剛杵を手に、仏のそばで秘密の教えを守る力士です。寺の門に立つ仁王（金剛力士）の一尊として、那羅延堅固とともにまつられることもあります。",
 "secs": [["二十八部衆","千手観音とその信者を守る二十八の尊で、京都・三十三間堂の像がよく知られています。"]],
-"rel": [["ゆかりの仏",[["那羅延天","対の力士","naraenten"],["二十八部衆","グループ","nijuhachibushu"]]]],
+"rel": [["ゆかりの仏",[["那羅延天","対の力士","naraenten"],["二十八部衆","グループ","nijuhachibushu"],["二十四諸天","天部","nijushishoten"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, 密迹金剛, a guardian deity of Buddhism, dignified and powerful, classical Japanese temple sculpture style rendered as painting, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],["恐れ"]],

@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "インドで天の音楽家とされたキンナラが仏教に入ったもので、八部衆の一人です。とても美しい声で歌い、楽器を奏でて仏をたたえるといわれます。姿は、上半身が人で下半身が鳥、あるいは頭が馬など、伝承によってさまざまです。興福寺の像では、額に一本の角と三つ目の目をもつ姿で表されています。",
 "secs": [["乾闥婆と緊那羅","乾闥婆とともに、帝釈天に仕える天の音楽家とされます。"]],
-"rel": [["八部衆",[["八部衆","グループ","hachibushu"],["阿修羅","戦いの神","ashura"],["迦楼羅","金色の鳥","karura"],["緊那羅","歌の神","kinnara"],["乾闥婆","香りの音楽神","kendatsuba"],["夜叉","鬼神","yasha"],["八大龍王","龍","hachidairyuo"]]],["音楽のなかま",[["弁財天","音楽の女神","benzaiten"],["八供養菩薩","歌と舞","hachikuyo"]]]],
+"rel": [["八部衆",[["八部衆","グループ","hachibushu"],["阿修羅","戦いの神","ashura"],["迦楼羅","金色の鳥","karura"],["緊那羅","歌の神","kinnara"],["乾闥婆","香りの音楽神","kendatsuba"],["夜叉","鬼神","yasha"],["八大龍王","龍","hachidairyuo"]]],["音楽のなかま",[["弁財天","音楽の女神","benzaiten"],["八供養菩薩","歌と舞","hachikuyo"]]],["ゆかりの存在",[["二十四諸天","天部","nijushishoten"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Kinnara, a celestial musician with a human upper body and bird-like lower body singing and playing a stringed instrument among clouds, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

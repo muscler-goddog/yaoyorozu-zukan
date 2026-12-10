@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "雷をつかさどる中国の神で、鳥のようなくちばしと翼をもち、太鼓を槌で打ち鳴らして雷を起こすとされます。悪い行いをした人に雷を落とすとも信じられ、稲妻の女神・電母とともに描かれます。日本の雷神のもとになったとも考えられています。",
 "secs": [["道教と民間信仰","中国の神々は、道教や民間信仰の中でまつられ、地域や時代によって位置づけが異なります。"]],
-"rel": [["ゆかりの存在",[["電母","相棒","denbo"],["雷神","日本の雷の神","raijin"],["風伯","気象の神","fuhaku"]]]],
+"rel": [["ゆかりの存在",[["電母","相棒","denbo"],["雷神","日本の雷の神","raijin"],["風伯","気象の神","fuhaku"],["二十四諸天","天部","nijushishoten"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, 雷公, Chinese Taoist deity in gongbi painting, 太鼓と槌, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","浄化"],["うそ"]],

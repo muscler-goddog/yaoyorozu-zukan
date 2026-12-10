@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "インドラの宮殿で踊る天女たちで、名前は「水の中を動く者」と解釈されます。修行者の心を試すために遣わされる話が多く伝わります。カンボジアのアンコール・ワットの壁にも、数多くのアプサラスが彫られています。",
 "secs": [],
-"rel": [["ゆかりの存在",[["ガンダルヴァ","伴侶の楽師","gandharva"],["インドラ","仕える神","indra"]]]],
+"rel": [["ゆかりの存在",[["ガンダルヴァ","伴侶の楽師","gandharva"],["インドラ","仕える神","indra"],["天人","六道の住人","tennin"]]]],
 "src": "『リグ・ヴェーダ』、『マハーバーラタ』、プラーナ文献（『バーガヴァタ・プラーナ』『ヴィシュヌ・プラーナ』ほか）、仏典。、アンコール・ワットの浮彫。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, a beautiful celestial apsara dancer of Indian mythology in mid-dance among clouds and lotus ponds, jeweled ornaments, flowing veils, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心","愛・ご縁"],["欲"]],

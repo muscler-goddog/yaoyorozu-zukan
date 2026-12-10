@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "インドで信仰された七人の母神「サプタ・マートリカー」に由来する女神たちです。インドでは梵天、シヴァ、インドラなどの神々の力が女神の姿になったものとされ、恐ろしい力と、子を守る母の力の両方をもつと考えられました。仏教では焔摩天に従う眷属とされ、胎蔵界曼荼羅では焔摩天のそばに描かれます。",
 "secs": [],
-"rel": [["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["ゆかりの存在",[["インドラーニー","七母神の一人","indrani"],["閻魔大王","従う天（焔摩天）","enma"],["焔摩天妃","ともに描かれる眷属","enmatenhi"]]]],
+"rel": [["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["ゆかりの存在",[["インドラーニー","七母神の一人","indrani"],["閻魔大王","従う天（焔摩天）","enma"],["焔摩天妃","ともに描かれる眷属","enmatenhi"],["焔摩天","天部","enmaten"]]]],
 "src": "『大日経』具縁品、現図胎蔵曼荼羅（外金剛部院）の尊名、インドのマートリカー信仰の資料。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist painting with gold leaf and mineral pigments, the Seven Mothers (Sapta Matrika), seven goddesses each riding a different animal mount, in a row, fierce yet protective, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","勇気"],["恐れ"]],

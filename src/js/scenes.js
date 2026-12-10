@@ -3088,6 +3088,17 @@ mokugyodaruma:()=>kz("mokugyodaruma","#060a0a","#1a2a2a","#e0ece8","木"),
 sorobanbozu:()=>kz("sorobanbozu","#060a0a","#1a2a2a","#e0ece8","算"),
 sansei:()=>kz("sansei","#060a0a","#1a2a2a","#e0ece8","山"),
 kokibi:()=>kz("kokibi","#060a0a","#1a2a2a","#e0ece8","雉"),
-kinkakuginkaku:()=>kz("kinkakuginkaku","#060a0a","#1a2a2a","#e0ece8","角")
+kinkakuginkaku:()=>kz("kinkakuginkaku","#060a0a","#1a2a2a","#e0ece8","角"),
+gochinyorai:()=>kz("gochinyorai","#0c0a06","#3a2a18","#f8ecd0","智"),
+taizogobutsu:()=>kz("taizogobutsu","#0c0a06","#3a2a18","#f8ecd0","蓮"),
+jikongobutsu:()=>kz("jikongobutsu","#0c0a06","#3a2a18","#f8ecd0","持"),
+vasudhara:()=>kz("vasudhara","#0c0a06","#3a2a18","#f8ecd0","財"),
+enmaten:()=>kz("enmaten","#0c0a06","#3a2a18","#f8ecd0","焔"),
+shichimentennyo:()=>kz("shichimentennyo","#0c0a06","#3a2a18","#f8ecd0","面"),
+nijushishoten:()=>kz("nijushishoten","#0c0a06","#3a2a18","#f8ecd0","護"),
+tennin:()=>kz("tennin","#0c0a06","#3a2a18","#f8ecd0","天"),
+gaki:()=>kz("gaki","#0c0a06","#3a2a18","#f8ecd0","餓"),
+uhodoji:()=>kz("uhodoji","#0c0a08","#3a2c1c","#f8ecd8","雨"),
+suzukagozen:()=>kz("suzukagozen","#0c0a08","#3a2c1c","#f8ecd8","鈴")
 };
 

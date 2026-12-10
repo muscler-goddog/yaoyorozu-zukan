@@ -20,7 +20,7 @@
 "shingon": [["宝生如来の真言","オン・アラタンノウ・サンバンバ・タラク","「アラタンノウ・サンバンバ」は宝生如来の名前（ラトナサンバヴァ）です"]],
 "shnote": "",
 "secs": [["五智如来と五つの智慧",{"$ref":"GOCHI"}],["与願印","右手を下げて手のひらを前に向けるしぐさで、「願いをかなえましょう」という意味です。宝生如来はこの印を結んでいます。"],["会える場所","京都・東寺の講堂や五重塔、高野山の金剛三昧院など、五智如来をそろえて祀るお寺で出会えます。"]],
-"rel": [["金剛界五仏",{"$ref":"R5"}],["金剛界曼荼羅のほとけ",{"$ref":"RKONGO"}]],
+"rel": [["金剛界五仏",{"$ref":"R5"}],["金剛界曼荼羅のほとけ",{"$ref":"RKONGO"}],["ゆかりの存在",[["五智如来","如来","gochinyorai"]]]],
 "src": "『金剛頂経』、東寺の情報。",
 "prompt": "Japanese esoteric Buddhist mandala painting, gold leaf, radiant and generous.\nHosho Nyorai (Ratnasambhava), Buddha of the South, seated in full lotus, right hand lowered in the wish-granting mudra, a flaming wish-fulfilling jewel glowing beside him, golden halo.\nBackground: mandala circle filled with jewels, warm southern light.\nGold, amber and white palette, symmetrical, no text, no modern elements, no anime style.\n--ar 3:4"
 }

@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "胎蔵界曼荼羅の中央、八枚の蓮の花びらの東に座る如来です。「幢」は旗のことで、さとりを求める心（菩提心）を旗のようにかかげて、あらゆる迷いに打ち勝つことを表します。胎蔵界の四仏は、発心・修行・菩提・涅槃という、さとりへの四つの段階を表しているとされます。",
 "secs": [["四つの段階","東の宝幢如来（発心）→南の開敷華王如来（修行）→西の無量寿如来（菩提）→北の天鼓雷音如来（涅槃）と、さとりへの道のりを順に表すと説明されます。"]],
-"rel": [["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["胎蔵界の四仏",[["開敷華王如来","南","kaifuke"],["阿弥陀如来","西（無量寿）","amida"],["天鼓雷音如来","北","tenkurai"]]]],
+"rel": [["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["胎蔵界の四仏",[["開敷華王如来","南","kaifuke"],["阿弥陀如来","西（無量寿）","amida"],["天鼓雷音如来","北","tenkurai"]]],["ゆかりの存在",[["胎蔵界五仏","如来","taizogobutsu"]]]],
 "src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, Hodo Nyorai, a seated Buddha on a red lotus petal with a victory banner rising behind, eastern dawn light, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

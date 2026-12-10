@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "胎蔵界曼荼羅の中央、蓮の花びらの南に座る如来です。名前は「花が開く王」という意味で、さとりを求めて積み重ねた修行が、つぼみが花開くように実を結ぶことを表しています。黄金色の体で表されます。",
 "secs": [["さとりへの四段階","四仏のうち二番目、「修行」の段階を表します。"]],
-"rel": [["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["胎蔵界の四仏",[["宝幢如来","東","hodo"],["阿弥陀如来","西（無量寿）","amida"],["天鼓雷音如来","北","tenkurai"]]]],
+"rel": [["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["胎蔵界の四仏",[["宝幢如来","東","hodo"],["阿弥陀如来","西（無量寿）","amida"],["天鼓雷音如来","北","tenkurai"]]],["ゆかりの存在",[["胎蔵界五仏","如来","taizogobutsu"]]]],
 "src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, Kaifuke-o Nyorai, a golden seated Buddha amid blooming lotus flowers opening in warm southern sunlight, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

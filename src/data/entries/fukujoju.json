@@ -20,7 +20,7 @@
 "shingon": [["不空成就如来の真言","オン・アボキャシッデイ・アク","「アボキャシッデイ」は不空成就如来の名前（アモーガシッディ）です"]],
 "shnote": "",
 "secs": [["五智如来と五つの智慧",{"$ref":"GOCHI"}],["施無畏印","右手を上げて手のひらを前に向けるしぐさで、「恐れなくてよい」という意味です。"],["会える場所","京都・東寺の講堂や五重塔など、五智如来をそろえて祀るお寺で出会えます。"]],
-"rel": [["金剛界五仏",{"$ref":"R5"}],["金剛界曼荼羅のほとけ",{"$ref":"RKONGO"}]],
+"rel": [["金剛界五仏",{"$ref":"R5"}],["金剛界曼荼羅のほとけ",{"$ref":"RKONGO"}],["ゆかりの存在",[["五智如来","如来","gochinyorai"]]]],
 "src": "『金剛頂経』、東寺の情報。",
 "prompt": "Japanese esoteric Buddhist mandala painting, gold line work, emerald green, focused and calm.\nFukujoju Nyorai (Amoghasiddhi), Buddha of the North, seated in full lotus with the right hand raised palm-forward in the fearless mudra, a crossed double vajra glowing above, green radiant halo.\nBackground: mandala circle, northern night sky turning to dawn.\nEmerald, gold and white palette, symmetrical, no text, no modern elements, no anime style.\n--ar 3:4"
 }

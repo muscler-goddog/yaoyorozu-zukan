@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HGNOTE"},
 "lead": "仏教で霊験を表す宝の珠で、サンスクリット語のチンターマニ（「思考」の珠）から「意のままに願いをかなえる宝」と訳されます。仏や仏の教えの象徴とされ、地蔵菩薩・虚空蔵菩薩・如意輪観音などが手に持つ姿で表されます。橋の欄干の擬宝珠（ぎぼし）は、この宝珠をまねたものとする説があります。",
 "secs": [["神道の中の宝珠","『日本書紀』には、神功皇后が海の中から如意珠を得たという話があります。平安時代には稲荷の神・宇迦之御魂神が宝珠を持つ姿で描かれるようになり、宝珠の図がらは稲荷社や熊野の御朱印・お札にも使われています。"]],
-"rel": [["ゆかり",[["如意輪観音","名前に如意宝珠をもつ観音","nyoirin"],["地蔵菩薩","宝珠を持つ仏","jizo"],["虚空蔵菩薩","宝珠を持つ仏","kokuzo"],["吉祥天","宝珠を持つ天女","kichijoten"],["宇迦之御魂神","平安時代から宝珠を持つ姿で描かれた","ukanomitama"]]]],
+"rel": [["ゆかり",[["如意輪観音","名前に如意宝珠をもつ観音","nyoirin"],["地蔵菩薩","宝珠を持つ仏","jizo"],["虚空蔵菩薩","宝珠を持つ仏","kokuzo"],["吉祥天","宝珠を持つ天女","kichijoten"],["宇迦之御魂神","平安時代から宝珠を持つ姿で描かれた","ukanomitama"]]],["ゆかりの存在",[["雨宝童子","神仏習合の神","uhodoji"]]]],
 "src": "仏教の経典・仏教美術の資料、『日本書紀』（720年）。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, gold leaf accents, soft light, a luminous wish-fulfilling jewel with a pointed top, wrapped in sacred flames, resting on a lotus pedestal, golden Buddhist glow, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["幸運","豊かさ"],["欲"]],
