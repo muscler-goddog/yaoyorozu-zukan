@@ -13,7 +13,7 @@ src/（HTML・CSS・JS・データJSON）と img/ から、公開用のファイ
   img/<id>_card_l.webp / _card_s.webp
                     カード絵（img/<id>_card_l.webp を置くと、一覧カードと詳細ページ上部に出る）。
                     詳細ページ用 _l は 720x960・品質78、一覧カード用 _s は 240x320・品質72 に縮小
-  img/ref/…         参考画像（img/ref/*.webp をそのまま。エントリーの refimg で指定し、詳細ページにクレジット付きで出す）
+  img/<id>_ref_l.webp 参考画像（API で見つけた写真・美術品。エントリーの refimg で指定し、詳細ページにクレジット付きで出す。手作りの画像ではない）
   img/ui/…          デザイン用画像（img/embedded/ をそのまま）
 
 ファイルの読み方は Reader で切り替える（手元のファイル／git のコミット）。
@@ -240,10 +240,6 @@ def build_site(r=None, img_cache=None):
         else:
             out['img/' + name] = make_image(r, p, img_cache)
         imgs['img/' + name] = f'img/{name}?v={h(out["img/" + name])}'
-    # 参考画像（img/ref/。API で見つけた写真・美術品。手作りの画像とは分けて置く。縮小済みをそのまま使う）
-    for p in r.list('img/ref', '.webp'):
-        out[p] = r.bytes(p)
-        imgs[p] = f'{p}?v={h(out[p])}'
     for p in r.list('img/embedded'):
         out['img/ui/' + Path(p).name] = r.bytes(p)
     ui = lambda m: f'img/ui/{m.group(1)}?v={h(out["img/ui/" + m.group(1)])}'

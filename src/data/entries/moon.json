@@ -21,5 +21,5 @@
 "src": "天文学の資料、ギリシャ・ローマ神話、占星術の資料。",
 "prompt": "Beautiful astronomical illustration, the full Moon with detailed craters glowing silver above calm night clouds, deep space background, no text. --ar 3:4",
 "sym": "三日月、満月、うさぎ",
-"refimg": {"file": "img/ref/moon_ref.webp", "title": "Full Moon Luc Viatour", "author": "Luc Viatour", "license": "CC BY-SA 3.0", "license_url": "http://creativecommons.org/licenses/by-sa/3.0/", "page_url": "https://commons.wikimedia.org/wiki/File:Full_Moon_Luc_Viatour.jpg", "source": "Wikimedia Commons"}
+"refimg": {"file": "img/moon_ref_l.webp", "title": "Full Moon Luc Viatour", "author": "Luc Viatour", "license": "CC BY-SA 3.0", "license_url": "http://creativecommons.org/licenses/by-sa/3.0/", "page_url": "https://commons.wikimedia.org/wiki/File:Full_Moon_Luc_Viatour.jpg", "source": "Wikimedia Commons"}
 }

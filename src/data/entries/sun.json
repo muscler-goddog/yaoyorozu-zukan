@@ -21,5 +21,5 @@
 "src": "天文学の資料、ギリシャ・ローマ神話、占星術の資料。",
 "prompt": "Beautiful astronomical illustration, the blazing Sun with swirling golden plasma, solar flares and corona, deep space background, no text. --ar 3:4",
 "sym": "太陽の円、光線",
-"refimg": {"file": "img/ref/sun_ref.webp", "title": "The Sun in white light", "author": "Matúš Motlo", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0", "page_url": "https://commons.wikimedia.org/wiki/File:The_Sun_in_white_light.jpg", "source": "Wikimedia Commons"}
+"refimg": {"file": "img/sun_ref_l.webp", "title": "The Sun in white light", "author": "Matúš Motlo", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0", "page_url": "https://commons.wikimedia.org/wiki/File:The_Sun_in_white_light.jpg", "source": "Wikimedia Commons"}
 }
