@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ヨルバ神話の雷と火、正義の神で、両刃の斧を持つ姿で表されます。もとはオヨ王国の勇ましい王だったとも語られます。キューバやブラジルの信仰にも受け継がれ、赤と白を象徴の色としています。",
 "secs": [["ヨルバの神々","ヨルバの神々（オリシャ）の信仰は、ブラジルやキューバなどにも伝わりました。"]],
-"rel": [["ゆかりの存在",[["オシュン","妻の一人","oshun"],["オグン","ライバル","ogun"]]]],
+"rel": [["ゆかりの存在",[["オシュン","妻の一人","oshun"],["オグン","ライバル","ogun"],["オバ","妻","oba_orisha"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, シャンゴ, Yoruba orisha, 両刃の斧, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","変化・再生"],["怒り"]],

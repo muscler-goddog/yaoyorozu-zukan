@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "中国の伝説で最初の帝王の一人とされ、女媧とともに蛇の体をもつ姿で描かれます。天と地の様子をよく観察して、世界の成り立ちを表す八つの記号「八卦」を作ったといわれ、これが占いの『易経』のもとになりました。",
 "secs": [["八卦","☰（天）☷（地）など、三本の線の組み合わせでできた八つの記号で、風水や占いに今も使われています。"]],
-"rel": [["ゆかりの存在",[["女媧","妹・妻","joka"],["8","八卦","n8"]]]],
+"rel": [["ゆかりの存在",[["女媧","妹・妻","joka"],["8","八卦","n8"],["洛神","世界の神話","rakushin"]]]],
 "src": "中国の古典（『山海経』『淮南子』『三国志演義』『西遊記』など）、各地の廟の由緒。",
 "prompt": "Traditional Chinese gongbi painting style with fine lines and mineral colors, Fuxi, a wise ancient sage with a serpent tail holding a carpenter's square, the eight trigrams glowing around him in a circle, original design not based on any manga, anime or game, no text. --ar 3:4"
 }

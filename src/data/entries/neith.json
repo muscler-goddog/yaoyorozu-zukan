@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "古代エジプトでもっとも古くから信仰された女神の一人で、戦いや狩り、そして機織りをつかさどります。ホルスとセトが争ったとき、神々はネイトに手紙で相談し、その知恵に従ったといわれます。ミイラを包む布を織る女神ともされました。",
 "secs": [["サイス","ナイル川河口近くの町サイスがネイト信仰の中心で、ギリシャ人はネイトをアテナと同じ女神と考えました。"],["世界を織る","ネイトが世界を機織りのように織りあげた、という神話もあります。"]],
-"rel": [["ゆかりの神",[["アテナ","同一視された","athena"],["ホルス","相談を受けた争い","horus"]]]],
+"rel": [["ゆかりの神",[["アテナ","同一視された","athena"],["ホルス","相談を受けた争い","horus"],["タイト","世界の神話","tayt"]]]],
 "src": "古代エジプトの神話と信仰。",
 "prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, Neith, a regal goddess holding crossed arrows and a shield beside a loom weaving linen, Saite temple, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

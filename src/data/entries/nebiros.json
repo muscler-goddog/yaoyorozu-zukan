@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "『大奥義書』に登場する悪魔で、地獄の軍の監察官とされます。好きなところに災いを起こせるといわれ、鉱物や植物、動物のよい性質と悪い性質を教えるとも書かれています。ソロモン72柱のナベリウスと同じ悪魔とされることもあります。",
 "secs": [["死者を呼ぶ","ネビロスは、死者を呼び出す術にかかわる悪魔とされることもあります。"],["ケルベロスとの関係","ナベリウスは、ギリシャ神話の番犬ケルベロスがもとになったという説もあります。"]],
-"rel": [["ゆかりの存在",[["ルシファー","地獄の皇帝","lucifer"],["ベルゼブブ","地獄の君主","beelzebub"],["アスタロト","地獄の大公","astaroth"]]]],
+"rel": [["ゆかりの存在",[["ルシファー","地獄の皇帝","lucifer"],["ベルゼブブ","地獄の君主","beelzebub"],["アスタロト","地獄の大公","astaroth"],["フリモスト","悪魔","frimost"]]]],
 "src": "『大奥義書（グラン・グリモワール）』（18〜19世紀）、『真正奥義書（グリモリウム・ウェルム）』など。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Nebiros, a gaunt inspector demon with a staff surveying minerals, plants and shadowy armies, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵"],["恐れ"]],

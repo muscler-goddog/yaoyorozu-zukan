@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "少年セタンタは、鍛冶屋クランの番犬を誤って殺してしまい、代わりに番犬になると申し出たことから「クランの猟犬」クー・フーリンと呼ばれました。影の国で女戦士スカアハに武術を学び、『クアルンゲの牛捕り』ではたった一人でアルスターを守りました。戦いの興奮で姿が恐ろしく変わる「ねじれの発作」でも知られます。",
 "secs": [],
-"rel": [["ゆかりの存在",[["ルー","父とされる神","lugh"],["モリガン","かかわった戦いの女神","morrigan"],["ダグザ","ケルトの神","dagda"]]]],
+"rel": [["ゆかりの存在",[["ルー","父とされる神","lugh"],["モリガン","かかわった戦いの女神","morrigan"],["ダグザ","ケルトの神","dagda"],["メイヴ","世界の神話","medb"],["スカアハ","世界の神話","scathach"],["オイフェ","世界の神話","aoife"],["デアドラ","世界の神話","deirdre"]]]],
 "src": "『クアルンゲの牛捕り』（アルスター物語群、中世アイルランドの写本）。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Cu Chulainn, a young Irish hero warrior with a barbed spear in a war chariot, Celtic Revival art style, misty green hills, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["怒り","孤独"]],

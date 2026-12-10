@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "わし座の一等星で、ベガ、デネブとともに夏の大三角をつくります。日本や中国の七夕伝説では、牛飼いの青年・彦星（牽牛）の星とされ、天の川をはさんで織姫星のベガと向かい合っています。",
 "secs": [["七夕の物語","働き者だった織姫と彦星は、結婚してから遊んでばかりいたため、天帝に天の川の両岸に引き離され、年に一度、七月七日の夜だけ会うことを許されたといわれます。"]],
-"rel": [["七夕",[["ベガ（織姫星）","天の川の向こう","vega"]]]],
+"rel": [["七夕",[["ベガ（織姫星）","天の川の向こう","vega"]]],["ゆかりの存在",[["織女","世界の神話","shokujo"]]]],
 "src": "天文学の資料、各地の神話と伝承。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the star Altair glowing in Aquila across the Milky Way from Vega, a celestial cowherd motif, summer night, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "牛飼い、天の川"

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ゼウスの妻で、神々の女王です。結婚と家庭、女性の守り神とされます。浮気の多いゼウスに対して激しく嫉妬する話がたくさん残されていますが、それも結婚を大切にする女神ならではといえます。",
 "secs": [["ジューン・ブライド","ローマ神話ではユノ（英語でジュノー）と呼ばれ、6月（June）の名前の由来になったといわれます。6月の花嫁は幸せになる「ジューン・ブライド」の言い伝えもここから来ています。"],["クジャクの羽","百の目をもつ巨人アルゴスが倒されたとき、ヘラはその目をクジャクの羽に飾ったと伝えられます。"]],
-"rel": [["ゆかりの神",[["ゼウス","夫","zeus"],["ラドン","ギリシャ神話の竜","ladon"],["ラミア","悪魔","lamia"]]]],
+"rel": [["ゆかりの神",[["ゼウス","夫","zeus"],["ラドン","ギリシャ神話の竜","ladon"],["ラミア","悪魔","lamia"],["エコー","世界の神話","echo"]]]],
 "src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
 "prompt": "Neoclassical oil painting style inspired by ancient Greek art, Hera, the regal queen of the gods wearing a golden diadem, a peacock with fanned tail feathers beside her throne, marble temple and golden light, original design, not based on any film, comic or game character, no text. --ar 3:4",
 "energy": [[],["嫉妬"]]

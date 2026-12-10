@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "インカの月の女神で、太陽神インティの妻であり姉妹とされます。暦をつかさどり、結婚した女性を守る女神とされました。月食は、動物が月を襲っているためだと考えられていました。",
 "secs": [["中南米の神々","マヤやアステカ、インカの神々は、碑文やスペイン人の記録などから知られています。"]],
-"rel": [["ゆかりの存在",[["インティ","夫","inti"],["パチャママ","大地の母","pachamama"]]]],
+"rel": [["ゆかりの存在",[["インティ","夫","inti"],["パチャママ","大地の母","pachamama"],["ママ・オクリョ","子","mamaocllo"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ママ・キリャ, Mesoamerican deity, 銀の月, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","安らぎ"],[]],

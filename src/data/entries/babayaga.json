@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ロシアなどスラヴの民話に登場する森の老女の魔女です。鶏の足の上に立つ小屋にすみ、臼に乗って杵でこぎながら空を飛ぶとされます。人を食べる恐ろしい存在として語られる一方、主人公に試練を与え、知恵や助けを授けることもあります。",
 "secs": [["試練を与える者","『うるわしのワシリーサ』では、ワシリーサはバーバ・ヤーガの家で難しい仕事をやりとげ、火を手に入れて帰ります。"]],
-"rel": [["ゆかりの存在",[["コシチェイ","スラヴ民話の存在","koschei"],["マルザンナ","冬の女神","marzanna"]]]],
+"rel": [["ゆかりの存在",[["コシチェイ","スラヴ民話の存在","koschei"],["マルザンナ","冬の女神","marzanna"],["リホ","精霊","likho"],["ズメイ","神獣・霊獣","zmey"]]]],
 "src": "アファナーシエフ『ロシア民話集』ほか。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Baba Yaga, an old forest witch flying in a mortar with a pestle near her hut on chicken legs, Russian folk illustration style, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","勇気"],["試練","恐れ"]],

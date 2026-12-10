@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "北米の多くの先住民の物語に登場するコヨーテで、ずるがしこく、失敗もたくさんしながら、火や季節を人々にもたらすなど世界を形づくっていくトリックスターです。",
 "secs": [["北米の伝承","北米先住民の伝承は、民族ごとに異なり、宗教的に大切な内容も多く含まれます。ここでは広く紹介されている内容にとどめます。"]],
-"rel": [["ゆかりの存在",[["アナンシ","トリックスター","anansi"],["ロキ","トリックスター","loki"],["ナナボゾ","北米の文化英雄","nanabozho"]]]],
+"rel": [["ゆかりの存在",[["アナンシ","トリックスター","anansi"],["ロキ","トリックスター","loki"],["ナナボゾ","北米の文化英雄","nanabozho"],["イクトミ","世界の神話","iktomi"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, コヨーテ, Native North American spiritual figure, respectful, コヨーテ, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心","知恵"],["うそ"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"COSNOTE"},
 "lead": "享和3年（1803年）、常陸国（今の茨城県）の海岸に、円盤のような乗り物が流れ着き、中から見慣れない服装の美女が箱を抱えて現れたという伝説です。言葉は通じず、舟の中には謎の文字が書かれていたといいます。曲亭馬琴の『兎園小説』などいくつもの文書に、絵とともに記録されています。",
 "secs": [["いくつも残る記録","この話は曲亭馬琴が1825年にまとめた『兎園小説』の「虚舟の蛮女」が有名で、ほかにも複数の文書が見つかっています。どの文書にも、丸い舟と女性の絵が描かれているのが特徴です。"],["UFOか、伝承か","一部では「江戸時代のUFO事件」「日本のロズウェル事件」とも呼ばれますが、民俗学者の柳田国男や研究者の田中嘉津夫氏は、海の向こうから舟でやってきた高貴な女性を先祖とする「うつろ舟」型の民間伝承の一つとして研究しています。"],["この図鑑の立場",{"$ref":"STANCE"}]],
-"rel": [],
+"rel": [["ゆかりの存在",[["金色姫","日本の神","konjikihime"]]]],
 "src": "曲亭馬琴『兎園小説』、田中嘉津夫氏の研究、柳田国男の研究。",
 "prompt": "Ethereal cosmic digital painting, deep space, soft glow, Edo-period Japanese woodblock print style, a round iron vessel with glass windows like a flying saucer washed up on a sandy beach, a beautiful woman in strange foreign clothes holding a box, curious villagers, ocean waves, indigo, rust and cream palette, no text, no anime style. --ar 3:4",
 "sym": "お椀型の舟、箱を抱く女"

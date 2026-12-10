@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "上半身が人、下半身が魚の姿をした海の妖怪です。日本では古くから記録があり、人魚が現れるのは何かの前ぶれだと考えられました。また、人魚の肉を食べると年をとらなくなるという言い伝えがあります。",
 "secs": [["八百比丘尼","若狭（福井）などに伝わる話で、知らずに人魚の肉を食べた娘が、何百年たっても若いままで、尼となって各地を巡り、800歳で亡くなったといわれます。"]],
-"rel": [["海のなかま",[["アマビエ","海から現れた予言獣","amabie"],["海坊主","海の妖怪","umibozu"]]],["ゆかりの存在",[["イアーラ","ブラジルの伝承","iara"],["セルキー","妖怪","selkie"],["メリュジーヌ","精霊","melusine"],["ルサールカ","精霊","rusalka"]]]],
+"rel": [["海のなかま",[["アマビエ","海から現れた予言獣","amabie"],["海坊主","海の妖怪","umibozu"]]],["ゆかりの存在",[["イアーラ","ブラジルの伝承","iara"],["セルキー","妖怪","selkie"],["メリュジーヌ","精霊","melusine"],["ルサールカ","精霊","rusalka"],["メロウ","妖怪","merrow"]]]],
 "src": "各地の民間伝承、妖怪画。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a Japanese mermaid with long black hair resting on a sea rock at dusk, gentle waves, a fishing village in the distance, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
 "energy": [["直感"],["欲"]]

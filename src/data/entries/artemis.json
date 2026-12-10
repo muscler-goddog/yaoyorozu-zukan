@@ -19,7 +19,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "アポロンの双子のきょうだいで、狩りと森の女神です。銀の弓矢を持ち、鹿を連れて野山をかけめぐります。のちに月の女神セレネと重ねられ、月の女神としても知られるようになりました。",
 "secs": [["狩人オリオン","狩人オリオンはアルテミスの狩りの仲間でしたが、サソリに刺されて死んでしまい、星座になったと伝えられます。オリオン座とさそり座が同じ空に見えないのは、オリオンがサソリから逃げているからだといわれます。"],["アルテミス計画","アメリカが進める、ふたたび人を月に送る計画は「アルテミス計画」と名づけられました。アポロのきょうだいにちなんだ名前です。"]],
-"rel": [["ゆかりの存在",[["アポロン","双子のきょうだい","apollo"],["月","月の女神","moon"],["オリオン","狩りの仲間","orion"],["レト","母","leto"]]]],
+"rel": [["ゆかりの存在",[["アポロン","双子のきょうだい","apollo"],["月","月の女神","moon"],["オリオン","狩りの仲間","orion"],["レト","母","leto"],["アレトゥーサ","世界の神話","arethusa"],["パケト","世界の神話","pakhet"]]]],
 "src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
 "prompt": "Neoclassical oil painting style inspired by ancient Greek art, Artemis, the huntress goddess with a silver bow under a crescent moon in a moonlit forest, a white deer beside her, marble temple and golden light, original design, not based on any film, comic or game character, no text. --ar 3:4"
 }

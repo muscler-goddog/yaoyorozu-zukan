@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "バルトの太陽の女神で、毎日、車に乗って空をわたり、夜は海の向こうへ沈むと歌われます。月の神メーネスの妻とされ、夏至祭は今もリトアニアやラトビアで盛大に祝われています。",
 "secs": [["バルトの神々","リトアニアやラトビアの神々は、民謡（ダイナ）や年代記を通して伝えられています。"]],
-"rel": [["ゆかりの存在",[["メーネス","夫","menuo"],["アマテラス","太陽の女神","amaterasu"]]]],
+"rel": [["ゆかりの存在",[["メーネス","夫","menuo"],["アマテラス","太陽の女神","amaterasu"],["メーデイネ","世界の神話","medeina"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, サウレ, Baltic pagan deity, amber and birch forests, 太陽の車, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["幸運","癒やし"],[]],

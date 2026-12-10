@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "夜空で最も明るい星シリウスの神で、雨をもたらす神とされます。白い馬の姿となり、黒い馬の姿をした日照りの悪魔アパオシャと戦って打ち勝ち、大地に雨を降らせると語られます。",
 "secs": [["ゾロアスター教","古代ペルシャの神々は、ゾロアスター教の聖典『アヴェスター』などで語られています。"]],
-"rel": [["ゆかりの存在",[["アフラ・マズダー","最高神","ahuramazda"],["シリウス","対応する星","sirius"]]]],
+"rel": [["ゆかりの存在",[["アフラ・マズダー","最高神","ahuramazda"],["シリウス","対応する星","sirius"],["アパオシャ","悪魔","apaosha"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ティシュトリヤ, ancient Persian deity, 白い馬とシリウス, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","豊かさ"],[]],

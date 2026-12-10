@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "沖縄や奄美で、海のかなたにあると信じられてきた神々の国です。豊かな実りや火はここからもたらされ、神々は祭りのときに訪れて人々に幸せを授け、また帰っていくとされます。亡くなった人の魂が行く場所とも考えられてきました。地域によりニルヤカナヤ、ニライなどとも呼ばれます。",
 "secs": [],
-"rel": [["ゆかりの存在",[["アマミキヨ","琉球の始祖神","amamikiyo"],["シネリキヨ","琉球の始祖神","shinerikiyo"],["キジムナー","沖縄の精霊","kijimuna"]]]],
+"rel": [["ゆかりの存在",[["アマミキヨ","琉球の始祖神","amamikiyo"],["シネリキヨ","琉球の始祖神","shinerikiyo"],["キジムナー","沖縄の精霊","kijimuna"],["ヒヌカン","日本の神","hinukan"],["ミルク神","日本の神","miruku"],["アカマタ・クロマタ","日本の神","akamata"],["マユンガナシ","日本の神","mayunganashi"],["アンガマ","日本の神","angama"]]]],
 "src": "『琉球神道記』（袋中、1605年）、『中山世鑑』（1650年）、『おもろさうし』。柳田國男『海上の道』。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Nirai Kanai, a luminous paradise far beyond the eastern sea, golden light on the horizon over endless turquoise waves, a sense of gods arriving from afar, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["幸運","安らぎ","豊かさ"],[]],

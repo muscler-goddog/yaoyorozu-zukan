@@ -16,7 +16,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "『日本書紀』によると、高い台に登って国を見渡した天皇は、家々のかまどから煙が上がっていないのを見て民の貧しさを知り、三年のあいだ税と労役を免じました。そのあいだ宮殿の屋根が破れても直さず、やがてかまどの煙が満ちると「民が豊かなのは自分が豊かなのと同じ」と言ったといいます。この「民のかまど」の話から聖帝とたたえられ、難波の堀江を開くなどの治水にも力を尽くしました。八幡神とされる応神天皇の子であることから、若宮としてまつられています。",
 "secs": [],
-"rel": [["ゆかりの存在",[["八幡神（八幡さま）","父（応神天皇）","hachiman"],["神功皇后","祖母","jingu"],["武内宿禰","仕えた重臣","takenouchi"],["八幡曼荼羅","若宮として描かれる","hachimanmandara"]]]],
+"rel": [["ゆかりの存在",[["八幡神（八幡さま）","父（応神天皇）","hachiman"],["神功皇后","祖母","jingu"],["武内宿禰","仕えた重臣","takenouchi"],["八幡曼荼羅","若宮として描かれる","hachimanmandara"],["飯豊青皇女","日本の神","iitoyo"]]]],
 "src": "『古事記』下巻、『日本書紀』巻十一、高津宮・宇佐神宮の由緒、文化遺産オンライン「絹本著色八幡曼荼羅図」。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, an ancient Japanese emperor in Kofun-period robes with a calm benevolent face, standing on a high hill looking over a village where cooking smoke rises from every home, warm brown and gold, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","守護"],[]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "西アフリカのアシャンティの人々の民話に登場する蜘蛛で、体は小さいのに知恵と機転で強い相手を出し抜きます。天の神ニャメから、世界じゅうの物語を手に入れたと語られ、物語そのものの守り手ともされます。カリブ海の民話にも受け継がれました。",
 "secs": [["トリックスター","アナンシは、ずるさと知恵で秩序をかき乱しながら新しいものを生み出す「トリックスター」の代表例です。"]],
-"rel": [["ゆかりの神",[["ロキ","トリックスター","loki"]]]],
+"rel": [["ゆかりの神",[["ロキ","トリックスター","loki"],["イクトミ","世界の神話","iktomi"],["アサセ・ヤ","世界の神話","asaseya"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological oil painting with gold accents, dignified and luminous, Anansi, a clever West African spider trickster god with a mischievous smile weaving a web of stories, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","遊び心"],["うそ"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "マヤのキチェ族の物語『ポポル・ヴフ』で、冥界シバルバーを治める二人の王のうちの一人です。双子の英雄の父たちを倒しましたが、のちに双子の英雄たちの知恵にだまされて倒されました。",
 "secs": [],
-"rel": [["ゆかりの存在",[["ブクブ・カメー","ともに治める王","vucubkame"],["ククルカン","マヤの神","kukulkan"]]]],
+"rel": [["ゆかりの存在",[["ブクブ・カメー","ともに治める王","vucubkame"],["ククルカン","マヤの神","kukulkan"],["イシュキック","メソアメリカ","ixquic"]]]],
 "src": "『ポポル・ヴフ』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Hun-Came, a Maya lord of the underworld Xibalba seated on a dark throne, in the style of Maya painted ceramics, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵"],["おごり"]],

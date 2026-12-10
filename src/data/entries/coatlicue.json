@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "アステカの大地の母神で、蛇を編んだスカートをはいた姿で表されます。命を生み出し、またすべてを大地へ還す、生と死の両方を表す女神です。メキシコの国立人類学博物館にある巨大な石像は迫力ある姿で知られます。",
 "secs": [["中南米の神々","マヤやアステカ、インカの神々は、碑文やスペイン人の記録などから知られています。"]],
-"rel": [["ゆかりの存在",[["ウィツィロポチトリ","子","huitzilopochtli"],["パチャママ","大地の母","pachamama"]]]],
+"rel": [["ゆかりの存在",[["ウィツィロポチトリ","子","huitzilopochtli"],["パチャママ","大地の母","pachamama"],["コヨルシャウキ","子","coyolxauhqui"],["シワコアトル","メソアメリカ","cihuacoatl"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, コアトリクエ, Mesoamerican deity, 蛇のスカート, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","守護"],[]],

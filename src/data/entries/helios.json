@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ティタン神族の太陽神で、毎朝東から黄金の戦車に乗って天をかけ、夕方に西の海へ沈むといわれます。すべてを見渡すことから、誓いの証人ともされました。のちにアポロンと同一視されるようになります。",
 "secs": [["誓いの証人","すべてを見渡すことから、古代ギリシャでは誓いを立てるとき「ヘリオスが見ている」として証人に呼びかけました。"],["パエトンの墜落","息子パエトンが父の戦車を借りて暴走させ、大地が焼けそうになったため、ゼウスが雷で撃ち落としたという話があります。"]],
-"rel": [["太陽のなかま",[["アポロン","同一視された","apollo"],["スーリヤ","インドの太陽神","surya"],["太陽","太陽","sun"]]]],
+"rel": [["太陽のなかま",[["アポロン","同一視された","apollo"],["スーリヤ","インドの太陽神","surya"],["太陽","太陽","sun"]]],["ゆかりの存在",[["キルケー","子","circe"]]]],
 "src": "ヘシオドス『神統記』、ホメロス、ギリシャ神話の伝承。",
 "prompt": "Classical Greek red-figure and Neoclassical painting style, Helios, a radiant god with a crown of sun rays driving a golden chariot of four horses across the sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "太陽の冠、黄金の戦車"

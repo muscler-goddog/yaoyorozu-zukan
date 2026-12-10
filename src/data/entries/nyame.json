@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ガーナのアシャンティなどアカンの人々が信仰する天空の最高神です。民話では、蜘蛛のアナンシが知恵を使って難題を解き、ニャメから世界じゅうの物語を手に入れたと語られます。",
 "secs": [["西アフリカの神々","西アフリカの神々の信仰は、大西洋を渡ってブラジルやカリブ海の宗教にも受け継がれました。"]],
-"rel": [["ゆかりの存在",[["アナンシ","物語を与えた相手","anansi"],["オロルン","天の最高神","olorun"]]]],
+"rel": [["ゆかりの存在",[["アナンシ","物語を与えた相手","anansi"],["オロルン","天の最高神","olorun"],["アサセ・ヤ","世界の神話","asaseya"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ニャメ, West African deity, 空, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","知恵"],[]],

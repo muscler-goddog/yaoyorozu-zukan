@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "かつて多くの命をうばった疱瘡（天然痘）を広めるとされた神です。人々は疱瘡神を追いはらうだけでなく、ていねいにまつってもてなし、病を軽くしてもらってから村の外へ送り出しました。赤い色を好む（あるいは嫌う）とされ、病人のまわりを赤いもので飾る風習が生まれました。",
 "secs": [["赤もの","赤べこや赤いだるま、赤い絵の「疱瘡絵」は、疱瘡よけのお守りとして親しまれたものです。"],["病気を神にする","恐ろしい病を神としてまつり、なだめて帰ってもらうという考え方は、牛頭天王など日本の疫病の神に共通しています。"]],
-"rel": [["ゆかりの神",[["牛頭天王","疫病の神","gozutenno"],["道祖神","村の境の神","dosojin"]]]],
+"rel": [["ゆかりの神",[["牛頭天王","疫病の神","gozutenno"],["道祖神","村の境の神","dosojin"],["パヨカカムイ","カムイ","payokakamuy"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, a red-robed spirit of illness being respectfully sent away on a straw boat by villagers with red paper offerings and red cow toys, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","癒やし"],["恐れ"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "北米大平原のラコタの人々の言葉で、宇宙のすべてに満ちている聖なる力、「偉大な神秘」を表します。一人の人格神ではなく、多くの聖なる存在や力をまとめてあらわす言葉と説明されます。",
 "secs": [["北米の伝承","北米先住民の伝承は、民族ごとに異なり、宗教的に大切な内容も多く含まれます。ここでは広く紹介されている内容にとどめます。"]],
-"rel": [["ゆかりの存在",[["ホワイト・バッファロー・カーフ・ウーマン","聖なるパイプを伝えた存在","whitebuffalo"]]]],
+"rel": [["ゆかりの存在",[["ホワイト・バッファロー・カーフ・ウーマン","聖なるパイプを伝えた存在","whitebuffalo"],["ギッチ・マニトゥ","世界の神話","gitchemanitou"],["イクトミ","世界の神話","iktomi"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ワカン・タンカ, Native North American spiritual figure, respectful, 大空, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","安らぎ"],[]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "インド北部を流れる聖なるヤムナー川の女神で、太陽神スーリヤの娘、死の神ヤマの妹とされます。クリシュナが少年時代を過ごした川としても知られ、亀に乗った姿で表されます。",
 "secs": [["ヒンドゥー教","ヒンドゥー教の神々の物語は、聖典や地域によってさまざまに語られます。"]],
-"rel": [["ゆかりの存在",[["ヤマ","兄","yama"],["スーリヤ","父","surya"],["クリシュナ","ゆかりの神","krishna"]]]],
+"rel": [["ゆかりの存在",[["ヤマ","兄","yama"],["スーリヤ","父","surya"],["クリシュナ","ゆかりの神","krishna"],["サンジュニャー","親","saranyu"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ヤムナー, Hindu deity in classical Indian painting style, 亀, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化","愛・ご縁"],[]],

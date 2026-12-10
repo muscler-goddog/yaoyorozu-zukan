@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "アステカの重要な神の一柱で、名前は「煙を吐く鏡」という意味です。黒曜石の鏡で世界のすべてを見通し、人々の運命を左右するといわれました。ケツァルコアトルのライバルとして語られ、二柱の争いで世界が何度も作り直されたという神話があります。",
 "secs": [["黒曜石","メソアメリカでは黒曜石が鏡や刃物に使われ、テスカトリポカは片足の代わりに黒曜石の鏡をつけた姿で描かれることがあります。"]],
-"rel": [["ゆかりの存在",[["ケツァルコアトル","ライバル","quetzalcoatl"],["黒曜石","鏡の素材","obsidian"]]]],
+"rel": [["ゆかりの存在",[["ケツァルコアトル","ライバル","quetzalcoatl"],["黒曜石","鏡の素材","obsidian"],["トラソルテオトル","メソアメリカ","tlazolteotl"]]]],
 "src": "アステカの写本と伝承。",
 "prompt": "Mesoamerican codex-inspired illustration with bold colors, Tezcatlipoca, a mysterious night god with a smoking black obsidian mirror, jaguar pelt and stripes across his face, starry night, respectful and original, no text. --ar 3:4"
 }

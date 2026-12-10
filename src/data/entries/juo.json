@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "中国で道教の冥界の考えと仏教が結びついて生まれた信仰で、亡くなった人は初七日から三回忌まで、十人の王の前で順に裁きを受けるとされます。日本では各王に本来の姿（本地仏）があてられ、追善供養の日に十三の仏をまつる「十三仏」の信仰へと広がりました。",
 "secs": [],
-"rel": [["ゆかりの存在",[["閻魔大王","五番目の王","enma"],["奪衣婆","三途の川の老婆","datsueba"],["十三仏","供養の仏たち","jusanbutsu"],["地蔵菩薩","閻魔王の本地仏","jizo"],["司命・司録","天部","shimyoshiroku"]]]],
+"rel": [["ゆかりの存在",[["閻魔大王","五番目の王","enma"],["奪衣婆","三途の川の老婆","datsueba"],["十三仏","供養の仏たち","jusanbutsu"],["地蔵菩薩","閻魔王の本地仏","jizo"],["司命・司録","天部","shimyoshiroku"],["倶生神","天部","kushojin"],["孟婆","世界の神話","mouba"]]]],
 "src": "『地蔵菩薩発心因縁十王経』、十三仏信仰の資料、各寺院の十王図。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, ten solemn kings of the underworld in Chinese official robes and caps seated at judgment desks, scrolls and brushes, dignified rather than frightening, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","浄化"],["恐れ"]],

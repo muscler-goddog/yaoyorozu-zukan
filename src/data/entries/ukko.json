@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "フィンランド神話の最高神で、空と雷、天候をつかさどります。雷の斧を手にし、雨を降らせて作物を育てると信じられ、『カレワラ』でも祈りの相手として何度も登場します。",
 "secs": [["カレワラ","フィンランドの神話は、19世紀にエリアス・リョンロートが民間の詩を集めて編んだ叙事詩『カレワラ』などで知られています。"]],
-"rel": [["ゆかりの存在",[["ワイナミョイネン","カレワラの主人公","vainamoinen"],["トール","雷の神","thor"],["ペルクーナス","バルトの雷神","perkunas"]]]],
+"rel": [["ゆかりの存在",[["ワイナミョイネン","カレワラの主人公","vainamoinen"],["トール","雷の神","thor"],["ペルクーナス","バルトの雷神","perkunas"],["イルマタル","世界の神話","ilmatar"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ウッコ, Finnish Kalevala mythology figure, northern forests and lakes, 雷の斧, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],[]],

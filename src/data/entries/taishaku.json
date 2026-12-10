@@ -18,7 +18,7 @@
 "shingon": [["帝釈天の真言","オン・インダラヤ・ソワカ","「インダラ」はインドラ（帝釈天）のことです"]],
 "shnote": "",
 "secs": [["阿修羅との戦い","インド神話では、インドラ（帝釈天）は阿修羅と激しい戦いを繰り返したとされます。仏教でも、阿修羅は帝釈天と戦い続ける存在として語られます。"],["梵天と帝釈天","お釈迦さまが悟りを開いたとき、教えを広めるようすすめたのが梵天だとされ、帝釈天とともに仏教を守る二大神として、仏の左右に並んでまつられます。"]],
-"rel": [["ペアの神",[["梵天","創造の神","bonten"]]],["従える四天王",{"$ref":"R4"}],["戦った相手",[["阿修羅","戦いの神","ashura"]]],["十二天",{"$ref":"R12TEN"}]],
+"rel": [["ペアの神",[["梵天","創造の神","bonten"]]],["従える四天王",{"$ref":"R4"}],["戦った相手",[["阿修羅","戦いの神","ashura"]]],["十二天",{"$ref":"R12TEN"}],["ゆかりの存在",[["摩耶夫人","仏伝の人物","mayabunin"],["三十七ナッ","世界の神話","thirtysevennat"]]]],
 "src": "仏典、題経寺・東寺の情報。",
 "prompt": "Classical Japanese Buddhist painting, mineral pigments and gold, Taishakuten (Indra), noble king of the gods in Chinese-style armor and robes, holding a vajra, riding a white elephant, lightning flickering in the clouds behind, royal blue and gold palette, no text, no modern elements, no anime style. --ar 3:4"
 }

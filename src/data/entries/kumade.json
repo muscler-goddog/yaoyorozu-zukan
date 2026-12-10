@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ENGNOTE"},
 "lead": "熊手は、落ち葉などをかき集める道具の形から、福やお金をかき集める縁起物とされます。毎年11月の酉の日に、鷲（おおとり）神社や大鳥神社で開かれる酉の市で、おかめや小判、米俵などで飾られた熊手が売られます。",
 "secs": [["酉の市","酉の市は江戸時代から続く行事で、東京・浅草の鷲神社がとくに有名です。鷲神社には天日鷲命と日本武尊がまつられています。"],["買いかえの習わし","熊手は毎年、前の年より少しずつ大きなものに買いかえていくと、商売がどんどん大きくなるといわれます。買うと、売り手が威勢よく手締めをしてくれます。"]],
-"rel": [["熊手のつながり",[["日本武尊","鷲神社の祭神","yamatotakeru"]]]],
+"rel": [["熊手のつながり",[["日本武尊","鷲神社の祭神","yamatotakeru"]]],["ゆかりの存在",[["お多福","日本","okame"]]]],
 "src": "鷲神社の資料、民俗資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, an ornate bamboo kumade rake decorated with an okame mask, gold koban coins, rice bales, pine and plum, glowing under lanterns at a night shrine market, gold leaf accents, soft light, transparent background, no text. --ar 3:4",
 "energy": [["豊かさ","幸運"],["欲"]],

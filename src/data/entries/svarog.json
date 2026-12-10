@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "スラヴ神話の天空と火、鍛冶の神で、太陽神ダジボーグの父とされます。年代記では、人々に鍛冶の技術と結婚の決まりを教えた神として語られています。",
 "secs": [["スラヴの神々","スラヴの神々は、記録が少なく、年代記やのちの民間伝承から知られています。"]],
-"rel": [["ゆかりの存在",[["ヘパイストス","鍛冶の神","hephaestus"],["ペルーン","スラヴの神","perun"]]]],
+"rel": [["ゆかりの存在",[["ヘパイストス","鍛冶の神","hephaestus"],["ペルーン","スラヴの神","perun"],["ラデガスト","世界の神話","radegast"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, スヴァローグ, Slavic deity, 炎と金槌, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","勇気"],[]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "西の果ての崑崙山にすむ女神で、すべての女の仙人の長とされます。古い書物『山海経』では、ヒョウの尾と虎の歯をもつ恐ろしい姿で描かれていましたが、のちに気品ある美しい女神の姿で語られるようになりました。",
 "secs": [["蟠桃会","西王母の桃の園には、3000年に一度実る不老不死の桃があり、その桃をふるまう宴「蟠桃会」が開かれます。『西遊記』では、孫悟空がこの桃を盗み食いして大騒ぎになります。"]],
-"rel": [["ゆかりの存在",[["孫悟空","桃を盗み食いした","songoku"],["玉皇大帝","天界の皇帝","gyokkotei"]]]],
+"rel": [["ゆかりの存在",[["孫悟空","桃を盗み食いした","songoku"],["玉皇大帝","天界の皇帝","gyokkotei"],["麻姑","世界の神話","mako"],["織女","世界の神話","shokujo"]]]],
 "src": "中国の古典（『山海経』『淮南子』『三国志演義』『西遊記』など）、各地の廟の由緒。",
 "prompt": "Traditional Chinese gongbi painting style with fine lines and mineral colors, Xiwangmu, the Queen Mother of the West, an elegant celestial queen in flowing robes in a garden of immortal peaches atop Mount Kunlun, cranes and clouds, original design not based on any manga, anime or game, no text. --ar 3:4"
 }

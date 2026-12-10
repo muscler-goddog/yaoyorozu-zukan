@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "中国や台湾、東南アジアの華人社会で広く信仰される土地の守り神で、村や町、家や田畑ごとに小さな祠でまつられます。白いひげのにこやかな老人の姿で表され、商売繁盛や家内安全の神として親しまれています。",
 "secs": [["身近な神","土地公は神々の中では位は高くないものの、人々の暮らしにもっとも近い神とされます。"]],
-"rel": [["ゆかりの神",[["竈神","家の神","kamadogami"],["産土神","日本の土地の神","ubusuna"]]]],
+"rel": [["ゆかりの神",[["竈神","家の神","kamadogami"],["産土神","日本の土地の神","ubusuna"],["プラ・プーム","世界の神話","phraphum"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological oil painting with gold accents, dignified and luminous, Tudigong, a kindly smiling old earth god with a white beard holding a gold ingot at a small roadside shrine, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","守護"],[]],

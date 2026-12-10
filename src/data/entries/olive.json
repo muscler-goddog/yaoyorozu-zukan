@@ -17,7 +17,7 @@
 "gnote": "花の意味や花言葉は、神話・宗教・民間の言い伝えや、のちの時代に広まった解釈によるもので、地域や資料によって異なります。",
 "lead": "地中海沿岸で古くから育てられてきた木で、実からオリーブオイルがとれます。旧約聖書では、大洪水のあとノアの方舟から放たれた鳩がオリーブの葉をくわえて戻り、水が引いたことを知らせました。このことから平和の象徴とされています。",
 "secs": [["アテナの贈り物","ギリシャ神話では、女神アテナがオリーブの木を贈り物としてアテナイの人々に与え、街の守護神に選ばれたと語られます。"]],
-"rel": [["ゆかりの存在",[["アテナ","オリーブを贈った女神","athena"]]]],
+"rel": [["ゆかりの存在",[["アテナ","オリーブを贈った女神","athena"],["パンドロソス","世界の神話","pandrosos"]]]],
 "src": "各地の神話・伝承、仏典、民間の言い伝え。",
 "prompt": "symbolic sacred flower, elegant botanical painting with gold leaf, a silver-green olive branch with a white dove in soft Mediterranean light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["安らぎ","知恵"],[]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "マヤのキチェ族の物語『ポポル・ヴフ』で、フン・カメーとともに冥界シバルバーを治める王です。双子の英雄たちに、命をかけた球技や試練の館の試練を与えましたが、最後には倒されました。",
 "secs": [],
-"rel": [["ゆかりの存在",[["フン・カメー","ともに治める王","hunkame"],["フラカン","マヤの神","huracan"]]]],
+"rel": [["ゆかりの存在",[["フン・カメー","ともに治める王","hunkame"],["フラカン","マヤの神","huracan"],["イシュキック","メソアメリカ","ixquic"]]]],
 "src": "『ポポル・ヴフ』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Vucub-Came, a Maya underworld lord presiding over a ball court in shadowy Xibalba, in the style of Maya painted ceramics, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["おごり"]],

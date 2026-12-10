@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "マオリ神話で、ぴったりくっついていた天の父ランギと地の母パパを、逆立ちして足で押し分け、世界に光をもたらした神です。森と鳥の神とされ、ハワイではカネと呼ばれる命の神にあたります。",
 "secs": [["ポリネシアの神々","ポリネシアの神々の名前や役割は、ハワイ、ニュージーランドなど島ごとに少しずつ異なります。"]],
-"rel": [["ゆかりの存在",[["タンガロア","兄弟","tangaroa"],["盤古","天地を分けた巨人","pangu"]]]],
+"rel": [["ゆかりの存在",[["タンガロア","兄弟","tangaroa"],["盤古","天地を分けた巨人","pangu"],["ヒネ・アフ・オネ","世界の神話","hineahuone"],["タフィリマテア","世界の神話","tawhirimatea"],["ティキ","世界の神話","tiki"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, タネ, Polynesian deity, 森と鳥, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","変化・再生"],[]],

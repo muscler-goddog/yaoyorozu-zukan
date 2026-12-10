@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "ゴエティアの第29位で、40の軍団を率いる地獄の大公爵です。竜に乗り、右手に毒蛇を持った天使の姿で現れ、過去と未来の出来事を語り、学問を教えるとされます。",
 "secs": [["女神から悪魔へ","アスタロトの名前は、古代フェニキアで信仰された愛と豊穣の女神アスタルテ（旧約聖書ではアシュトレト）に由来すると考えられています。異教の女神が、キリスト教の悪魔学の中で男性の悪魔へと姿を変えました。"]],
-"rel": [["同じソロモン72柱",[["バエル","第1位の王","bael"],["アスモデウス","第32位の王アスモダイ","asmodeus"]]]],
+"rel": [["同じソロモン72柱",[["バエル","第1位の王","bael"],["アスモデウス","第32位の王アスモダイ","asmodeus"]]],["ゆかりの存在",[["マゴット","悪魔","magoth"]]]],
 "src": "『レメゲトン』、悪魔学の文献。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, Astaroth as a pale angelic demon duke riding a dark dragon through a stormy sky, holding a viper in his right hand, tattered wings, serene unsettling expression, jade, black and silver palette, not gory, no text, no modern elements, no anime style. --ar 3:4",
 "energy": [["知恵"],["おごり"]]

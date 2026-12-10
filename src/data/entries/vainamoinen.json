@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "『カレワラ』の主人公で、生まれたときから年老いた賢者だったと語られます。歌（呪文の歌）の力で物事を動かし、カワカマスの骨からつくった弦楽器カンテレをかなでて、森の動物たちまで聴き入らせたといわれます。",
 "secs": [["カレワラ","フィンランドの神話は、19世紀にエリアス・リョンロートが民間の詩を集めて編んだ叙事詩『カレワラ』などで知られています。"]],
-"rel": [["ゆかりの存在",[["イルマリネン","仲間","ilmarinen"],["ロウヒ","敵対した女主人","louhi"]]]],
+"rel": [["ゆかりの存在",[["イルマリネン","仲間","ilmarinen"],["ロウヒ","敵対した女主人","louhi"],["イルマタル","親","ilmatar"],["トゥオニ","世界の神話","tuoni"],["ロヴィアタル","世界の神話","loviatar"],["イク・トゥルソ","世界の神話","ikuturso"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ワイナミョイネン, Finnish Kalevala mythology figure, northern forests and lakes, カンテレ, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","遊び心"],[]],

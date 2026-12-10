@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "北米南西部のホピやナバホの人々の伝承で、創造を助け、人々を導いた知恵ある存在です。ナバホでは、人々に機織りを教えたとされ、ナバホの織物の伝統と深く結びついています。",
 "secs": [["北米の伝承","北米先住民の伝承は、民族ごとに異なり、宗教的に大切な内容も多く含まれます。ここでは広く紹介されている内容にとどめます。"]],
-"rel": [["ゆかりの存在",[["アナンシ","蜘蛛の神","anansi"],["モコシュ","糸紡ぎの女神","mokosh"]]]],
+"rel": [["ゆかりの存在",[["アナンシ","蜘蛛の神","anansi"],["モコシュ","糸紡ぎの女神","mokosh"],["チェンジング・ウーマン","世界の神話","changingwoman"],["ココペリ","世界の神話","kokopelli"],["ソトゥクナン","世界の神話","sotuknang"],["モンスター・スレイヤー","世界の神話","monsterslayer"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, スパイダー・ウーマン, Native North American spiritual figure, respectful, 蜘蛛の糸, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","守護"],[]],

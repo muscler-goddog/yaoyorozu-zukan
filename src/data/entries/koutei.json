@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "司馬遷の『史記』で、伝説上の五人の帝王「五帝」の最初に挙げられる存在です。涿鹿の戦いで蚩尤を破って天下を治め、文字や暦、衣服、医学など多くの文化を生んだと伝えられます。中国では民族の祖先としてあがめられています。",
 "secs": [["医学と道教","中国最古の医学書とされる『黄帝内経』は、黄帝と臣下の問答の形で書かれています。道教でも、老子とともに重んじられました。"]],
-"rel": [["ゆかりの存在",[["蚩尤","戦った相手","shiyu"],["応龍","黄帝に仕えた龍","oryu"],["九天玄女","兵法を授けた女神","kyutengennyo"]]]],
+"rel": [["ゆかりの存在",[["蚩尤","戦った相手","shiyu"],["応龍","黄帝に仕えた龍","oryu"],["九天玄女","兵法を授けた女神","kyutengennyo"],["湘君と湘夫人","世界の神話","shokun"],["嫘祖","妻","reiso"]]]],
 "src": "中国の古典（『山海経』『淮南子』『史記』など）、各地の廟の由緒。",
 "prompt": "Traditional Chinese gongbi painting style with fine lines and mineral colors, the Yellow Emperor, a dignified ancient Chinese sovereign in yellow robes and crown, holding scrolls, dragons in clouds behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","守護"],["おごり"]],

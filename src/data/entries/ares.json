@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ゼウスとヘラの息子で、荒々しい戦いの神です。ギリシャでは乱暴な神として描かれることが多いのですが、ローマ神話のマルスとしてはローマを守る重要な神とされ、大切に信仰されました。",
 "secs": [["火星と衛星","火星（マーズ）の名前はマルスに由来し、2つの衛星フォボスとダイモスは、アレスの息子たちの名前です。"],["3月の名前","英語の3月（March）は、ローマ神話のマルスに由来するといわれます。"]],
-"rel": [["ゆかりの存在",[["火星","マーズ","mars"],["アテナ","知恵の戦いの女神","athena"],["ハルモニア","子","harmonia"]]]],
+"rel": [["ゆかりの存在",[["火星","マーズ","mars"],["アテナ","知恵の戦いの女神","athena"],["ハルモニア","子","harmonia"],["ベローナ","世界の神話","bellona"]]]],
 "src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
 "prompt": "Neoclassical oil painting style inspired by ancient Greek art, Ares, the fierce war god in a crested bronze helmet with spear and round shield, red cloak billowing, dramatic battlefield sky, marble temple and golden light, original design, not based on any film, comic or game character, no text. --ar 3:4",
 "energy": [[],["怒り"]]

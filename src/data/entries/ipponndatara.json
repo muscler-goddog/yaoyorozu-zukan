@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "熊野などの山中に伝わる、一つ目で一本足の妖怪です。12月20日の「果ての二十日」には山に現れるため、その日は山に入ってはいけないといわれました。雪の上に、直径30センチほどの一本足の足あとを残すともいわれます。",
 "secs": [["鍛冶との関係","「たたら」は製鉄のふいごのことで、片目と片足が不自由になりやすかった鍛冶職人や、一つ目の鍛冶の神・天目一箇神との関係が指摘されています。"]],
-"rel": [["一つ目のなかま",[["一つ目小僧","一つ目","hitotsume"]]]],
+"rel": [["一つ目のなかま",[["一つ目小僧","一つ目","hitotsume"]]],["ゆかりの存在",[["ファハン","妖怪","fachan"]]]],
 "src": "各地の民間伝承、妖怪画。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, aged washi paper texture, a one-eyed one-legged mountain yokai hopping across snowy Kumano forest leaving single footprints, misty dawn, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["孤独"]]

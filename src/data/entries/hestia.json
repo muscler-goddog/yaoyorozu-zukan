@@ -19,7 +19,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ゼウスたちの長姉で、家のかまどの火と家庭を守る女神です。神々の争いには加わらず、いつもオリンポスの炉のそばにいたといわれます。家々では食事のたびに、まずヘスティアに最初のひと口を供えました。",
 "secs": [["ローマのウェスタ","ローマ神話ではウェスタと呼ばれ、神殿では聖なる火を絶やさず守る巫女たちが仕えていました。"]],
-"rel": [["ゆかりの神",[["ゼウス","弟","zeus"],["カグツチ","日本の火の神","kagutsuchi"]]]],
+"rel": [["ゆかりの神",[["ゼウス","弟","zeus"],["カグツチ","日本の火の神","kagutsuchi"],["オド・エジェン","世界の神話","odeejen"]]]],
 "src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
 "prompt": "Neoclassical oil painting style inspired by ancient Greek art, Hestia, a gentle veiled goddess tending a sacred hearth fire in a marble hall, warm golden glow, original design not based on any film or game character, no text. --ar 3:4",
 "sym": "かまどの火"
