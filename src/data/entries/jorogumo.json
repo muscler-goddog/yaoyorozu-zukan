@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "鳥山石燕『画図百鬼夜行』に描かれた蜘蛛の妖怪です。淵や滝で休んでいた人の足に知らぬ間に糸を巻きつけ、水の中へ引きこもうとしたが、糸を切り株に移しておいたので助かった、という話が各地に伝わります。",
 "secs": [],
-"rel": [["ゆかりの存在",[["土蜘蛛","蜘蛛の妖怪","tsuchigumo"],["二口女","女の姿の妖怪","futakuchionna"]]]],
+"rel": [["ゆかりの存在",[["土蜘蛛","蜘蛛の妖怪","tsuchigumo"],["二口女","女の姿の妖怪","futakuchionna"],["大蜘蛛","妖怪","ogumo"]]]],
 "src": "鳥山石燕の妖怪画集（『画図百鬼夜行』シリーズ、18世紀）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Jorogumo, an elegant woman in an Edo-period kimono whose shadow is a giant spider, silk threads glinting by a misty waterfall, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["執着","うそ"]],

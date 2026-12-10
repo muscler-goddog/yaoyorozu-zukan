@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "平安時代の武将・源頼光と、その家来の四天王に退治されたという巨大な蜘蛛の妖怪です。病で寝こんでいた頼光の枕元に怪しい僧が現れて糸を投げかけ、頼光が名刀で切りつけると逃げ去り、血のあとをたどると巨大な土蜘蛛がいた、と語られます。",
 "secs": [["能『土蜘蛛』","能の『土蜘蛛』では、土蜘蛛が白い糸を何度も投げ広げる場面が見どころで、舞台いっぱいに糸が広がります。"],["古代の土蜘蛛","古事記や風土記では「土蜘蛛」は、朝廷に従わなかった各地の人々を指す呼び名として使われていました。"]],
-"rel": [["頼光のつながり",[["鬼","酒呑童子も頼光が退治","oni"],["絡新婦","妖怪","jorogumo"]]],["ゆかりの存在",[["鬼童丸","鬼","kidomaru"]]]],
+"rel": [["頼光のつながり",[["鬼","酒呑童子も頼光が退治","oni"],["絡新婦","妖怪","jorogumo"]]],["ゆかりの存在",[["鬼童丸","鬼","kidomaru"],["大蜘蛛","妖怪","ogumo"]]]],
 "src": "『土蜘蛛草紙』、能『土蜘蛛』、風土記。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a gigantic earth spider yokai with glowing eyes in a dark cave, a samurai with a famous sword facing it as white silk threads stream through the air, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
 "energy": [["守護"],["怒り","孤独"]]

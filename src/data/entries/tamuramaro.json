@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "平安時代の初めに征夷大将軍として東北へ遠征した武将で、京都の清水寺の創建にかかわったと伝わります。東北や各地に田村麻呂ゆかりの伝説や神社が多く残り、毘沙門天の化身とも語られました。",
 "secs": [["清水の舞台","清水寺の縁起では、僧・延鎮と田村麻呂の出会いから寺が建てられたと語られます。"]],
-"rel": [["ゆかりの存在",[["毘沙門天","化身と語られる","bishamon"],["千手観音","清水寺の本尊","senju"]]]],
+"rel": [["ゆかりの存在",[["毘沙門天","化身と語られる","bishamon"],["千手観音","清水寺の本尊","senju"],["悪路王","妖怪","akuroo"],["魏石鬼八面大王","妖怪","hachimendaio"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Sakanoue no Tamuramaro deified as a heroic Heian general with bow and sword, Kiyomizu temple behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],["試練"]],

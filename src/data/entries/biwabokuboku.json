@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "鳥山石燕が道具の妖怪を集めた『百器徒然袋』に描いた妖怪で、琵琶の頭に僧の体という姿をしています。大切に使われた道具が長い年月を経て魂をもつ「付喪神」の一つで、琴の付喪神「琴古主」と並んで描かれています。",
 "secs": [],
-"rel": [["ゆかりの存在",[["付喪神","道具の妖怪","tsukumogami"],["琴古主","琴の付喪神","kotofurunushi"],["海座頭","妖怪","umizato"]]]],
+"rel": [["ゆかりの存在",[["付喪神","道具の妖怪","tsukumogami"],["琴古主","琴の付喪神","kotofurunushi"],["海座頭","妖怪","umizato"],["三味長老","妖怪","shamichoro"]]]],
 "src": "鳥山石燕『百器徒然袋』（1784年）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Biwa-bokuboku, a yokai with the head of an old biwa lute and the robes of a blind wandering monk, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],["執着"]],

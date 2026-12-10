@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "奈良時代、禁じられていた民衆への布教を行いながら、橋や池、道などを人々とともにつくりました。のちに東大寺の大仏づくりに協力し、日本で最初の大僧正となりました。人々から「行基菩薩」とあがめられ、各地に行基ゆかりの寺や温泉の伝説が残っています。",
 "secs": [["温泉の開祖","有馬温泉や山中温泉など、行基が開いたと伝わる温泉が全国にあります。"]],
-"rel": [["ゆかりの存在",[["盧舎那仏","東大寺の大仏","rushana"]]]],
+"rel": [["ゆかりの存在",[["盧舎那仏","東大寺の大仏","rushana"],["波小僧","妖怪","namikozo"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Gyoki, a compassionate monk working with villagers to build a wooden bridge over a river, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["癒やし","豊かさ"],[]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "明代の小説『西遊記』の主人公で、石から生まれた猿の王です。仙術を学んで72の変化の術を身につけ、天界で大暴れしたため、お釈迦さまに五行山の下に封じこめられました。その後、三蔵法師に救われ、弟子として天竺（インド）への長い旅を守り抜きました。",
 "secs": [["神としての孫悟空","台湾や中国南部などでは「斉天大聖」として実際に廟にまつられ、信仰されています。"],["ハヌマーンとの関係","インドの猿の神ハヌマーンの物語の影響を受けたという説もあります。"]],
-"rel": [["ゆかりの存在",[["ハヌマーン","インドの猿の英雄","hanuman"],["釈迦如来","五行山に封じた","shaka"],["西王母","桃を盗み食い","seioubo"],["闘戦勝仏","如来","tosenshobutsu"]]]],
+"rel": [["ゆかりの存在",[["ハヌマーン","インドの猿の英雄","hanuman"],["釈迦如来","五行山に封じた","shaka"],["西王母","桃を盗み食い","seioubo"],["闘戦勝仏","如来","tosenshobutsu"],["金角・銀角","中国","kinkakuginkaku"]]]],
 "src": "中国の古典（『山海経』『淮南子』『三国志演義』『西遊記』など）、各地の廟の由緒。",
 "prompt": "Traditional Chinese gongbi painting style with fine lines and mineral colors, Sun Wukong the Monkey King from the classic novel, riding a golden cloud and wielding an extending staff, traditional Peking opera inspired costume, original design, original design not based on any manga, anime or game, no text. --ar 3:4"
 }
