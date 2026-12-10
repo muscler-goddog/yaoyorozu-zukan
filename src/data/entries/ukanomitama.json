@@ -16,7 +16,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "名前の「ウカ」は穀物・食べ物を意味し、稲の霊を神格化した神です。古事記ではスサノオの子とされます。京都の伏見稲荷大社を総本宮とする全国の稲荷神社でまつられ、農業の神から、やがて商売繁盛や家内安全の神として広く信仰されるようになりました。",
 "secs": [["千本鳥居","伏見稲荷大社には、願いが「通った」お礼として奉納された朱色の鳥居がずらりと並ぶ「千本鳥居」があり、多くの参拝者が訪れます。"],["狐は神さまの使い","稲荷神社の狐は神さまの使い（眷属）で、口に稲穂や鍵、宝珠をくわえた姿で置かれています。狐の好物とされた油揚げをお供えすることから、油揚げを使ったお寿司を「いなり寿司」と呼ぶようになりました。"],["初午","2月最初の午の日は「初午」と呼ばれ、伏見稲荷大社に神さまが降りた日とされて、全国の稲荷神社でお祭りが行われます。"]],
-"rel": [["ゆかりの存在",[["スサノオ","父","susanoo"],["九尾の狐","狐の妖怪","kyubi"],["大物忌神","日本の神","omonoimi"],["出羽神","日本の神","idewa"],["如意宝珠","日本の神","nyoihoju"]]]],
+"rel": [["ゆかりの存在",[["スサノオ","父","susanoo"],["九尾の狐","狐の妖怪","kyubi"],["大物忌神","日本の神","omonoimi"],["出羽神","日本の神","idewa"],["如意宝珠","日本の神","nyoihoju"],["空狐","妖狐","kuko"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Ukanomitama, a gentle harvest deity holding golden rice sheaves, white fox messengers with scrolls at her side, endless rows of vermilion torii gates behind, autumn golden fields, sacred and dignified, no text, no anime style. --ar 3:4",
 "sym": "稲穂、宝珠"

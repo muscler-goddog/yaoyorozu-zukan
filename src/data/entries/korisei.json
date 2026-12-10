@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "年を経て霊力を得た狐が、人に化けたものです。中国では、狐は五十年で女に、百年で美女に化けるなどと言われ、美しい姿で人を惑わす話が多く語られました。いっぽう清の『聊斎志異』には、人と恋をしたり恩を返したりする情の深い狐の精も多く登場します。",
 "secs": [],
-"rel": [["ゆかりの存在",[["九尾の狐","狐の霊獣・妖怪","kyubi"],["九尾狐","朝鮮半島の狐の妖怪","gumiho"]]]],
+"rel": [["ゆかりの存在",[["九尾の狐","狐の霊獣・妖怪","kyubi"],["九尾狐","朝鮮半島の狐の妖怪","gumiho"],["胡喜媚","中国","kokibi"]]]],
 "src": "晋の郭璞『玄中記』、蒲松齢『聊斎志異』（17世紀）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Huli jing, a graceful fox spirit in flowing Chinese robes with a fox shadow and tail, moonlit courtyard with lanterns, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","変化・再生"],["うそ"]],
