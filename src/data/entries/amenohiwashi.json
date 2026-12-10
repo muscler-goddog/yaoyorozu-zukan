@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "天照大御神が天岩戸にこもったとき、弦楽器を奏でると、その先に鷲がとまったことから、縁起のよい鳥として「鷲」の名がついたといわれます。阿波（徳島）の忌部氏の祖神で、麻や穀を植えて布を織る技術を広めた神とされます。",
 "secs": [["酉の市","11月の酉の日に東京・浅草の鷲神社などで開かれる「酉の市」では、福をかきこむ縁起熊手が売られ、商売繁盛を願う人でにぎわいます。"]],
-"rel": [["天岩戸の神々",[["布刀玉命","ともに働いた","futodama"],["天宇受売命","踊った","amenouzume"]]],["鳥のなかま",[["八咫烏","導きの鳥","yatagarasu"]]]],
+"rel": [["天岩戸の神々",[["布刀玉命","ともに働いた","futodama"],["天宇受売命","踊った","amenouzume"]]],["鳥のなかま",[["八咫烏","導きの鳥","yatagarasu"]]],["ゆかりの存在",[["天富命","日本の神","amenotomi"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Ame-no-Hiwashi, a cheerful god playing a stringed instrument while a great eagle perches on its tip, festive bamboo rakes and lanterns, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "鷲、熊手"

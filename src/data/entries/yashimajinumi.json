@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "須佐之男命がヤマタノオロチを退治し、櫛名田比売と出雲の須賀の宮で結ばれたのちに生まれた子です。この神から代を重ねて、六代のちに国づくりの神・大国主命が生まれました。物語にはほとんど登場しませんが、英雄と国づくりの神をつなぐ、大切な位置にいる神です。",
 "secs": [["八雲立つ","父の須佐之男命は、須賀の宮で「八雲立つ出雲八重垣…」という日本最初の和歌を詠んだといわれます。"],["名前の意味","「八島」は多くの島、つまり日本の国土を表すとされ、国土の主となる願いがこめられた名前と考えられています。"]],
-"rel": [["ゆかりの神",[["須佐之男命","父","susanoo"],["櫛名田比売","母","kushinada"],["大国主命","子孫","okuninushi"]]]],
+"rel": [["ゆかりの神",[["須佐之男命","父","susanoo"],["櫛名田比売","母","kushinada"],["大国主命","子孫","okuninushi"],["木花知流比売","妻","konohanachiru"],["布波能母遅久奴須奴神","子","fuhanomojikunusunu"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, a young god born under eight-layered clouds of Izumo, held between a heroic father and a gentle mother, palace of Suga, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","変化・再生"],["孤独"]],

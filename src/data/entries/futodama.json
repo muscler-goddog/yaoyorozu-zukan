@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "天照大御神が天岩戸にこもったとき、アメノコヤネとともに鹿の骨を焼く占い（太占）をし、勾玉や鏡、布をかけた榊を捧げ持った神です。天照が外に出ると、岩戸の前にしめ縄を張って、二度と中に入らないようにしたといわれます。朝廷の祭りを担当した忌部氏の祖神です。",
 "secs": [["しめ縄のはじまり","天照が戻らないように岩戸に張った縄が、しめ縄のはじまりともいわれます。"]],
-"rel": [["天岩戸の神々",[["天児屋命","ともに祭った","amenokoyane"],["思兼神","作戦を考えた","omoikane"],["天照大御神","岩戸から出た","amaterasu"],["天日鷲命","ともに働いた","amenohiwashi"]]]],
+"rel": [["天岩戸の神々",[["天児屋命","ともに祭った","amenokoyane"],["思兼神","作戦を考えた","omoikane"],["天照大御神","岩戸から出た","amaterasu"],["天日鷲命","ともに働いた","amenohiwashi"]]],["ゆかりの存在",[["長白羽神","日本の神","nagashiraha"],["彦狭知命","日本の神","hikosachi"],["天富命","日本の神","amenotomi"],["天比理刀咩命","妻","amenohiritome"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Futodama, a priestly god holding a sacred sakaki branch hung with a mirror, jewels and cloth before a rock cave, flickering torches, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "榊、御幣"

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "オオクニヌシの息子です。天の神々から国を譲るよう求められたとき、美保の岬で釣りをしていたコトシロヌシは、父に代わって「この国を差し上げましょう」と答えたといわれます。名前は神のお告げ（言）を伝えることを表すとされます。",
 "secs": [["えびす様","釣りをしていた姿から、えびす様と同じ神とされるようになりました。島根の美保神社は、全国のえびす社の総本宮といわれます。"]],
-"rel": [["ゆかりの神",[["大国主命","父","okuninushi"],["恵比寿","同一視される","ebisu"],["建御名方神","弟","takeminakata"],["建御雷神","国譲りの使者","takemikazuchi"]]]],
+"rel": [["ゆかりの神",[["大国主命","父","okuninushi"],["恵比寿","同一視される","ebisu"],["建御名方神","弟","takeminakata"],["建御雷神","国譲りの使者","takemikazuchi"],["賀夜奈流美命","日本の神","kayanarumi"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Kotoshironushi, a cheerful deity fishing with a rod on a rocky cape by the sea at dawn, a sea bream on the line, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],[]],

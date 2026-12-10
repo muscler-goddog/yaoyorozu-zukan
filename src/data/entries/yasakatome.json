@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "長野の諏訪大社の下社にまつられる女神で、上社の建御名方神の妻とされます。古事記や日本書紀には登場しませんが、諏訪の地で古くから信仰されてきました。湖の女神とも、養蚕や機織りの女神ともいわれます。",
 "secs": [["御神渡り","真冬に諏訪湖が全面凍結すると、氷が盛り上がって湖を横切る筋ができることがあります。これは上社の男神が、下社の女神のもとへ通った跡だといわれ、「御神渡り（おみわたり）」と呼ばれます。"],["御柱祭","諏訪大社では、7年に一度（数えで）、巨木を山から引き出して社殿の四隅に立てる「御柱祭」が行われます。"]],
-"rel": [["ゆかりの神",[["建御名方神","夫","takeminakata"]]]],
+"rel": [["ゆかりの神",[["建御名方神","夫","takeminakata"],["片倉辺命","子","katakurabe"],["守達神","子","morita"],["出早雄命","子","izuhayao"],["建御名方彦神別命","子","takeminakatahikokamiwake"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Yasakatome, a graceful lake goddess walking across a frozen lake on a ridge of upheaved ice under winter moonlight, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "諏訪湖、御神渡り"
