@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ナイジェリアを流れるオシュン川の女神で、愛と美、豊かさ、子宝をつかさどります。オショグボにある聖なる森は世界遺産となっており、毎年盛大な祭りが行われます。黄色や金色、蜂蜜を象徴とします。",
 "secs": [["ヨルバの神々","ヨルバの神々（オリシャ）の信仰は、ブラジルやキューバなどにも伝わりました。"]],
-"rel": [["ゆかりの存在",[["シャンゴ","夫とされる","shango"],["イェマヤ","海の母","yemaya"]]]],
+"rel": [["ゆかりの存在",[["シャンゴ","夫とされる","shango"],["イェマヤ","海の母","yemaya"],["オバ","世界の神話","oba_orisha"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, オシュン, Yoruba orisha, 川と蜂蜜, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","豊かさ"],[]],

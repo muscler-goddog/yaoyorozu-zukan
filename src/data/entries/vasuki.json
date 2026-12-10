@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "神々とアスラが不死の霊薬を得るために海をかき回した「乳海攪拌」で、山に巻きつけられる綱の役目を果たした蛇の王です。シヴァ神の首に巻きつく蛇としても描かれます。仏教では八大龍王の一尊・和修吉龍王となりました。",
 "secs": [["ヒンドゥー教","ヒンドゥー教の神々の物語は、聖典や地域によってさまざまに語られます。"]],
-"rel": [["ゆかりの存在",[["シヴァ","首に巻く神","shiva"],["シェーシャ","蛇の王","shesha"],["八大龍王","仏教での姿","hachidairyuo"],["ナーガ","神","naga"]]]],
+"rel": [["ゆかりの存在",[["シヴァ","首に巻く神","shiva"],["シェーシャ","蛇の王","shesha"],["八大龍王","仏教での姿","hachidairyuo"],["ナーガ","神","naga"],["マナサー","日本の神","manasa"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ヴァースキ, Hindu deity in classical Indian painting style, 大きな蛇, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","変化・再生"],[]],

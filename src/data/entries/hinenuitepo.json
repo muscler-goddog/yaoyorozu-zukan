@@ -19,7 +19,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ニュージーランドのマオリ神話で、夜と死をつかさどる女神です。もとは夜明けの乙女ヒネ・ティタマでしたが、夫タネが自分の父でもあると知って地下の世界へ去り、死者をむかえる女神になったと語られます。",
 "secs": [["マウイの最期","英雄マウイは人間を不死にしようと、眠っているヒネ・ヌイ・テ・ポの体に入りこもうとしましたが、女神が目を覚まして命を落としたといわれます。"]],
-"rel": [["ゆかりの存在",[["タネ","父であり夫","tane"],["マウイ","不死を求めた英雄","maui"]]]],
+"rel": [["ゆかりの存在",[["タネ","父であり夫","tane"],["マウイ","不死を求めた英雄","maui"],["ヒネ・アフ・オネ","親","hineahuone"]]]],
 "src": "マオリの伝承（ジョージ・グレイ『ポリネシア神話』ほか）。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Hine-nui-te-po, a Maori goddess of night and death with flowing dark hair beneath a starry sky, dignified and calm, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["安らぎ","変化・再生"],["恐れ"]],

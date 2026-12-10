@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "各地の山奥にすむと伝わる大男で、柳田国男の『遠野物語』にも、背が高く目の色が恐ろしい山男に出会った話が収められています。里の人をさらう恐ろしい存在として語られる一方、山で働く人に食べ物をもらう代わりに仕事を手伝ったという話もあります。",
 "secs": [["山の人々","山男や山女の話は、山という里とは違う世界への畏れから生まれたと考えられています。"]],
-"rel": [["ゆかりの存在",[["山女","山の女","yamaonna"],["山童","山の妖怪","yamawaro"]]]],
+"rel": [["ゆかりの存在",[["山女","山の女","yamaonna"],["山童","山の妖怪","yamawaro"],["経立","妖怪","futtachi"],["マヨイガ","妖怪","mayoiga"]]]],
 "src": "柳田国男『遠野物語』、各地の伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a tall wild mountain man with glowing eyes standing among giant cedar trees in the misty mountains of Tohoku, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["恐れ","孤独"]],

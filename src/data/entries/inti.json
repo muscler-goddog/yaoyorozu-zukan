@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "インカ帝国で最も重要な神の一柱とされた太陽神で、皇帝（サパ・インカ）はインティの子孫と考えられていました。首都クスコには金で飾られた太陽の神殿コリカンチャが建てられていました。",
 "secs": [["インティ・ライミ","南半球の冬至（6月）に太陽の復活を祝う祭りで、現在もクスコで再現されています。"]],
-"rel": [["ゆかりの神",[["パチャママ","大地の母","pachamama"],["ヴィラコチャ","創造神","viracocha"],["ラー","太陽神","ra"]]]],
+"rel": [["ゆかりの神",[["パチャママ","大地の母","pachamama"],["ヴィラコチャ","創造神","viracocha"],["ラー","太陽神","ra"],["ママ・オクリョ","子","mamaocllo"],["ママ・コチャ","世界の神話","mamacocha"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological oil painting with gold accents, dignified and luminous, Inti, an Inca sun god as a radiant golden sun disc with a human face, Andean mountains, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","幸運"],[]],

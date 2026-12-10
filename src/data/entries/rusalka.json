@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "スラヴの伝承に出てくる水辺の精で、水で亡くなった若い女の霊とされます。長い髪の美しい娘の姿で、初夏のころ水から上がって木の枝にゆられたり、野で踊ったりし、通りかかった人を誘って水へ引きこむと言われます。ドヴォルザークのオペラ『ルサルカ』では、人間に恋をした水の精として描かれました。",
 "secs": [],
-"rel": [["ゆかりの存在",[["ウンディーネ","水の精霊","undine"],["ヴォジャノーイ","スラヴの水の主","vodyanoy"],["人魚","水の女","ningyo"]]]],
+"rel": [["ゆかりの存在",[["ウンディーネ","水の精霊","undine"],["ヴォジャノーイ","スラヴの水の主","vodyanoy"],["人魚","水の女","ningyo"],["ポルーニツァ","精霊","poludnitsa"]]]],
 "src": "スラヴの民間伝承、ドヴォルザーク『ルサルカ』（1901年）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Rusalka, a pale water maiden with long flowing hair sitting on a willow branch over a moonlit Slavic river, melancholic and enchanting, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","癒やし"],["悲しみ"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "地下にある真水の海「アプスー」に住む知恵の神です。肩から魚の泳ぐ二本の川（チグリス川とユーフラテス川）が流れ出る姿で描かれます。神々の仕事を代わりにさせるために、粘土から人間を作ったとされ、いつも人間の味方として描かれます。",
 "secs": [["大洪水を知らせる","エンリルが大洪水を起こそうとしたとき、エンキは人間アトラハシス（ウトナピシュティム）に壁ごしに語りかけて知らせ、舟を作って生き延びさせました。"],["メーの神","文明の技術や制度を表す「メー」を管理していましたが、酔っているときに女神イナンナにたくさんのメーを渡してしまったという、ユーモラスな話も残っています。"]],
-"rel": [["ゆかりの神",[["マルドゥク","息子","marduk"],["イナンナ","メーを渡した","inanna"],["スクナビコナ","日本の医薬の神","sukunabikona"]]]],
+"rel": [["ゆかりの神",[["マルドゥク","息子","marduk"],["イナンナ","メーを渡した","inanna"],["スクナビコナ","日本の医薬の神","sukunabikona"],["ニンシュブル","世界の神話","ninshubur"],["ナンシェ","子","nanshe"]]]],
 "src": "シュメール・アッカドの粘土板文書（『エヌマ・エリシュ』『ギルガメシュ叙事詩』『イナンナの冥界下り』など）。",
 "prompt": "Ancient Mesopotamian art style inspired by Assyrian and Babylonian reliefs and glazed brick, lapis lazuli blue and gold, Enki, a wise bearded god seated in a watery shrine with two rivers full of fish flowing from his shoulders, a goat-fish creature beside him, original composition, no readable text. --ar 3:4"
 }

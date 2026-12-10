@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "年をとった飼い猫の尾が二つに分かれて、人に化けたり、人の言葉を話したりするようになったものが猫又です。また、山奥には人を襲う大きな獣の猫又がいるとも語られていました。",
 "secs": [["徒然草の猫又","『徒然草』89段には、「奥山に猫またといふものありて人を食ふ」と人々がうわさするのを聞いた法師が、夜道で飼い犬に飛びつかれ、猫又だと思いこんで川に転げ落ちる、というおかしな話が書かれています。"],["手ぬぐいで踊る猫","猫が夜な夜な手ぬぐいを頭にかぶって踊っていた、という話も各地に伝わっています。"]],
-"rel": [],
+"rel": [["ゆかりの存在",[["経立","妖怪","futtachi"],["ケット・シー","妖怪","caitsith"]]]],
 "src": "『徒然草』、各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, an elegant old cat yokai with a forked double tail, standing on hind legs and dancing with a tenugui towel on its head under the moon on a tiled roof, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
 "energy": [["遊び心","変化・再生"],["執着"]]

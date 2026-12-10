@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "ギリシャ神話の英雄ペルセウスが、倒した怪物メドゥーサの首をかかげている姿とされる星座です。ペルセウスはその帰り道に、海の怪物の生けにえにされかけていた王女アンドロメダを救いました。古代ギリシャのプトレマイオスがまとめた48星座の一つです。",
 "secs": [["悪魔の星アルゴル","メドゥーサの目にあたるアルゴルは、約2.9日ごとに暗くなる食変光星で、アラビア語で「悪魔の頭」という意味です。"],["ペルセウス座流星群","毎年8月中ごろには、この星座の方向から流れ星が飛び出すように見えるペルセウス座流星群が見られます。"]],
-"rel": [["ゆかりの存在",[["メドゥーサ","倒した怪物","medusa"],["アンドロメダ座","救った王女","andromeda_con"],["ペガスス座","生まれた天馬","pegasus_con"],["くじら座","倒した海の怪物","cetus_con"],["グライアイ","ギリシャ神話の女神たち","graeae"]]]],
+"rel": [["ゆかりの存在",[["メドゥーサ","倒した怪物","medusa"],["アンドロメダ座","救った王女","andromeda_con"],["ペガスス座","生まれた天馬","pegasus_con"],["くじら座","倒した海の怪物","cetus_con"],["グライアイ","ギリシャ神話の女神たち","graeae"],["ステンノー","世界の神話","stheno"]]]],
 "src": "国立天文台「星座名・星座略符一覧」、国際天文学連合（IAU）の88星座、ギリシャ神話（エラトステネス『星座物語』、ヒュギヌス『天文詩』ほか）。",
 "prompt": "Elegant celestial illustration in the style of an antique star atlas with gold lines on deep blue, the hero Perseus holding aloft the head of Medusa in the autumn Milky Way, winged sandals, outlined by stars, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": ["勇気","恐れ"],

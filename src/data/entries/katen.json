@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "インドの火の神アグニが仏教に入ったもので、十二天の一つとして南東の方角を守ります。インドでは、火に供え物を投げ入れると、火の神アグニが天の神々に届けてくれると考えられていました。密教の護摩も、この考えをもとにしています。",
 "secs": [["護摩と火天","護摩をたくときには、はじめに火天をまつって炎に供養をささげます。"]],
-"rel": [["十二天",{"$ref":"R12TEN"}],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["火の神",[["カグツチ","日本の火の神","kagutsuchi"],["不動明王","護摩の本尊","fudo"]]]],
+"rel": [["十二天",{"$ref":"R12TEN"}],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["火の神",[["カグツチ","日本の火の神","kagutsuchi"],["不動明王","護摩の本尊","fudo"]]],["ゆかりの存在",[["スヴァーハー","日本の神","svaha"]]]],
 "src": "『大日経』『金剛頂経』、両界曼荼羅（現図曼荼羅）、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, solemn and respectful, Katen, an ascetic-looking fire deity with flames as a halo holding a flask, riding a blue ram amid sacred goma fire, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "炎、青い羊"

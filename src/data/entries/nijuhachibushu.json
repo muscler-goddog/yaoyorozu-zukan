@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "千手観音を信じる人々を守る二十八の神々で、千手観音の眷属（家来）とされます。インドの神々や鬼神、仙人、女神などさまざまな存在がいて、阿修羅や迦楼羅など八部衆と重なるメンバーもいます。京都の三十三間堂には、1001体の千手観音とともに、二十八部衆の像がずらりとならんでいます。",
 "secs": [["三十三間堂","三十三間堂の二十八部衆像は鎌倉時代につくられ、風神・雷神像とあわせて国宝に指定されています。"],["婆藪仙人","やせこけた老人の婆藪仙人など、ほかの仏像にはない、人間らしい姿の像も見どころです。"]],
-"rel": [["ゆかりの存在",[["千手観音","主人","senju"],["風神","いっしょにまつられる","fujin"],["雷神","いっしょにまつられる","raijin"],["八部衆","重なる神々","hachibushu"]]]],
+"rel": [["ゆかりの存在",[["千手観音","主人","senju"],["風神","いっしょにまつられる","fujin"],["雷神","いっしょにまつられる","raijin"],["八部衆","重なる神々","hachibushu"],["畢婆伽羅王","天部","bihagara"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, twenty-eight diverse guardian deities lined up before a hall of a thousand golden Kannon statues, warriors, sages and goddesses, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "二十八の守り神"

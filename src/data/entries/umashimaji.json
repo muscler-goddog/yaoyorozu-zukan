@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "神武天皇が大和に入ったとき、長髄彦に仕えていましたが、天皇に従って長髄彦を討ち、帰順したと伝えられます。物部氏の祖とされ、『先代旧事本紀』では、鎮魂の儀式を始めた神ともされます。",
 "secs": [],
-"rel": [["ゆかりの存在",[["饒速日命","父","nigihayahi"],["神武天皇","仕えた天皇","jimmu"]]]],
+"rel": [["ゆかりの存在",[["饒速日命","父","nigihayahi"],["神武天皇","仕えた天皇","jimmu"],["登美夜毘売","親","tomiyabime"]]]],
 "src": "『古事記』中巻、『日本書紀』神武天皇紀、『先代旧事本紀』、物部神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Umashimaji, an ancient Japanese warrior deity in armor kneeling in loyalty, holding a sacred sword, misty mountains of Yamato, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","勇気"],[]],

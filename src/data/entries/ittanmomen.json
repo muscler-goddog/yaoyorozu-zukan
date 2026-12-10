@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "鹿児島県の肝付町に伝わる妖怪で、夕暮れどきになると、一反（約10.6メートル）ほどの長さの白い木綿の布が空をひらひらと飛び、人の首に巻きついたり顔をおおったりするといわれます。子どもたちが夕方遅くまで遊ばないよう戒める話でもあったと考えられています。",
 "secs": [["名前の由来","「一反」は着物一着分の布の長さの単位で、「木綿」は綿の布のことです。"],["刀で切ると","ある男が首に巻きつかれ、脇差しで切りつけると布は消え、手には血がついていた、という話も伝わっています。"]],
-"rel": [],
+"rel": [["ゆかりの存在",[["首切れ馬","妖怪","kubikireuma"],["野衾","妖怪","nobusuma"]]]],
 "src": "各地の民間伝承、妖怪画。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a long white cotton cloth spirit fluttering through the twilight sky over a rural village path, wrapping around a startled traveler, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
 "energy": [["遊び心"],["恐れ"]]

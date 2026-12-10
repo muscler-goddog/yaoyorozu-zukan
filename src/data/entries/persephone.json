@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "豊穣の女神デメテルの娘で、花を摘んでいたところを冥界の王ハデスに連れ去られ、冥界の女王となりました。冥界でザクロを食べたため、一年のうち数か月は冥界で過ごし、その間は地上が冬になり、地上へ戻ると春になるといわれます。",
 "secs": [["二つの顔","春の乙女コレーとしての明るい顔と、冥界の女王としての厳かな顔の両方をもつ女神です。"]],
-"rel": [["家族",[["デメテル","母","demeter"],["ハデス","夫","hades"]]]],
+"rel": [["家族",[["デメテル","母","demeter"],["ハデス","夫","hades"]]],["ゆかりの存在",[["フローラ","世界の神話","flora"]]]],
 "src": "ホメロス、ヘシオドス『神統記』、ギリシャ神話。",
 "prompt": "Neoclassical oil painting style inspired by ancient Greek art, Persephone, a young goddess holding a pomegranate standing between a spring meadow of flowers and the dark gate of the underworld, original design not based on any film or game character, no text. --ar 3:4"
 }

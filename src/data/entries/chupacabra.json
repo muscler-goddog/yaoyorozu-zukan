@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "1995年にプエルトリコで、ヤギなどの家畜が血を吸われて死んでいたといううわさから広まった未確認生物です。名前はスペイン語で「ヤギを吸う者」を意味します。その後メキシコやアメリカ南部にもうわさが広がりましたが、見つかった死がいの多くは、皮ふ病で毛のぬけたコヨーテなどだったとされています。",
 "secs": [],
-"rel": [["ゆかりの存在",[["ジャージー・デビル","アメリカの怪物伝説","jerseydevil"],["ヴァンパイア","血を吸う魔物","vampire"]]]],
+"rel": [["ゆかりの存在",[["ジャージー・デビル","アメリカの怪物伝説","jerseydevil"],["ヴァンパイア","血を吸う魔物","vampire"],["ネッシー","都市伝説","nessie"],["オルゴイ・コルコイ","都市伝説","olgoikhorkhoi"]]]],
 "src": "1990年代の新聞・テレビ報道。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Chupacabra, a spiny-backed lean creature with glowing eyes lurking near a goat pen on a Puerto Rican farm at night, cryptid mood, not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["恐れ"]],

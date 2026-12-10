@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "『カレワラ』に登場する陽気で向こう見ずな若き英雄です。冥界の川で命を落としますが、母が熊手で体を拾い集めてつなぎ合わせ、よみがえらせたと語られます。",
 "secs": [["カレワラ","フィンランドの神話は、19世紀にエリアス・リョンロートが民間の詩を集めて編んだ叙事詩『カレワラ』などで知られています。"]],
-"rel": [["ゆかりの存在",[["ワイナミョイネン","仲間","vainamoinen"]]]],
+"rel": [["ゆかりの存在",[["ワイナミョイネン","仲間","vainamoinen"],["トゥオニ","世界の神話","tuoni"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, レンミンカイネン, Finnish Kalevala mythology figure, northern forests and lakes, 母の熊手, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","変化・再生"],["おごり"]],

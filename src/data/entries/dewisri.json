@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "インドネシアのジャワ島やバリ島で信仰される稲と豊穣の女神です。神話では、亡くなった女神の体から稲などの作物が生まれたと語られます。バリ島では田んぼの祠でまつられ、稲穂でつくった人形などでその姿が表されます。",
 "secs": [["東南アジアの神々","東南アジアでは、土着の信仰にヒンドゥー教や仏教が重なり合い、地域ごとに独自の神々が生まれました。"]],
-"rel": [["ゆかりの存在",[["メー・ポーソップ","タイの稲の女神","maeposop"],["豊受大御神","食物の神","toyouke"]]]],
+"rel": [["ゆかりの存在",[["メー・ポーソップ","タイの稲の女神","maeposop"],["豊受大御神","食物の神","toyouke"],["サン・ヒャン・ウィディ","世界の神話","sanghyangwidhi"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, デウィ・スリ, Southeast Asian deity, 稲穂, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","癒やし"],[]],

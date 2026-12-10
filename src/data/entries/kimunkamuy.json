@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "山にいる神という意味の名をもち、ヒグマの姿で人間の世界を訪れるカムイです。肉や毛皮を土産として人間に与えてくれる存在とされ、その魂をていねいに神の世界へ送り返す儀礼（イオマンテ）が行われてきました。",
 "secs": [["カムイ","アイヌの人々は、自然の力や動植物、道具など、人間の役に立つ力や人間にはできない力をもつものを「カムイ」として敬ってきました。伝承は口承文芸（ユカラ、カムイユカラなど）で受け継がれています。"]],
-"rel": [["ゆかりの存在",[["コタンコロカムイ","村のカムイ","kotankorkamuy"],["レプンカムイ","沖のカムイ","repunkamuy"]]]],
+"rel": [["ゆかりの存在",[["コタンコロカムイ","村のカムイ","kotankorkamuy"],["レプンカムイ","沖のカムイ","repunkamuy"],["ヌサコロカムイ","カムイ","nusakorkamuy"],["ハシナウウクカムイ","カムイ","hasinawukkamuy"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, キムンカムイ, Ainu kamuy spirit, respectful depiction with Ainu patterns, ヒグマ, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","豊かさ"],[]],

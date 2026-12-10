@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "大きな翼と鋭い爪をもち、口から火を吐く西洋の竜です。洞窟で財宝を守ったり、人々をおそったりする怪物として語られることが多く、それを退治する英雄の物語がたくさんあります。東洋の龍がめでたい神獣なのとは対照的です。",
 "secs": [["聖ゲオルギウス","竜を退治していけにえの王女を救ったという聖ゲオルギウス（聖ジョージ）の伝説は、ヨーロッパで広く知られ、イングランドの守護聖人にもなっています。"],["ウェールズの赤い竜","イギリスのウェールズの旗には、赤い竜が描かれています。"]],
-"rel": [["竜のなかま",[["龍","東洋の龍","ryu"],["ティアマト","原初の竜","tiamat"],["ブネ","竜の悪魔","bune"],["ジャージー・デビル","妖怪","jerseydevil"]]]],
+"rel": [["竜のなかま",[["龍","東洋の龍","ryu"],["ティアマト","原初の竜","tiamat"],["ブネ","竜の悪魔","bune"],["ジャージー・デビル","妖怪","jerseydevil"]]],["ゆかりの存在",[["ズメイ","神獣・霊獣","zmey"]]]],
 "src": "ギリシャ神話、中世の動物寓意譚、ヨーロッパの伝承。",
 "prompt": "Medieval bestiary illumination style with gold leaf, a mighty red winged dragon breathing fire atop a mountain of gold in a dark cave, a knight in silhouette, original design not based on any film or game, no text. --ar 3:4"
 }

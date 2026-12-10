@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "マヤ神話の最高神の一柱で、歯のない老人の姿で描かれます。人々に文字や暦、医術を教えた知恵の神とされ、天と昼と夜を治めるとも考えられました。",
 "secs": [["中南米の神々","マヤやアステカ、インカの神々は、碑文やスペイン人の記録などから知られています。"]],
-"rel": [["ゆかりの存在",[["チャク","雨の神","chaac"],["ククルカン","羽毛の蛇","kukulkan"]]]],
+"rel": [["ゆかりの存在",[["チャク","雨の神","chaac"],["ククルカン","羽毛の蛇","kukulkan"],["イシュ・チェル","メソアメリカ","ixchel"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, イツァムナー, Mesoamerican deity, 暦, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","癒やし"],[]],

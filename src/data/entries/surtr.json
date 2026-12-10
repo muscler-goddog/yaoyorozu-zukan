@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "炎の国ムスペルヘイムを守る巨人で、炎の剣を持っています。世界の終わりの戦い「ラグナロク」では、炎の巨人たちを率いて神々と戦い、豊穣の神フレイを倒し、最後には世界全体を炎で焼きつくすといわれます。",
 "secs": [["ムスペルヘイム","炎の国ムスペルヘイムの熱が、氷の国ニヴルヘイムの氷とまじわって、世界のはじまりの生命が生まれたといわれます。"],["その後","焼けた世界からは、やがて新しい緑の大地が現れると語られています。"]],
-"rel": [["ゆかりの存在",[["フレイ","戦う相手","freyr"],["火之迦具土神","日本の火の神","kagutsuchi"]]]],
+"rel": [["ゆかりの存在",[["フレイ","戦う相手","freyr"],["火之迦具土神","日本の火の神","kagutsuchi"],["マグニ","世界の神話","magni"],["モージ","世界の神話","modi"]]]],
 "src": "『詩のエッダ』、スノッリ『散文のエッダ』。",
 "prompt": "Epic Nordic illustration inspired by Viking-age carvings, Surtr, a towering fire giant wielding a blazing sword over a burning world at Ragnarok, original design not based on any manga, anime, film or game, no text. --ar 3:4"
 }

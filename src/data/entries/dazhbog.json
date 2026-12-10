@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "スラヴ神話の太陽神で、名前は「与える神」を意味し、富や恵みをもたらすとされます。キエフ・ルーシの年代記に、ペルーンなどとともに像が建てられた神の一柱として名前が残っています。",
 "secs": [["スラヴの神々","スラヴの神々は、記録が少なく、年代記やのちの民間伝承から知られています。"]],
-"rel": [["ゆかりの存在",[["スヴァローグ","父とされる","svarog"],["ペルーン","スラヴの神","perun"]]]],
+"rel": [["ゆかりの存在",[["スヴァローグ","父とされる","svarog"],["ペルーン","スラヴの神","perun"],["ゾーリャ","世界の神話","zorya"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ダジボーグ, Slavic deity, 太陽, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","幸運"],[]],

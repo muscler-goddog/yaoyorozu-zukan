@@ -17,7 +17,7 @@
 "gnote": "花の意味や花言葉は、神話・宗教・民間の言い伝えや、のちの時代に広まった解釈によるもので、地域や資料によって異なります。",
 "lead": "地中海沿岸原産の木で、葉は香辛料のローリエとして料理に使われます。ギリシャ神話では、アポロンに追われたニンフのダフネが月桂樹に姿を変え、アポロンはその枝で冠を作って身につけました。",
 "secs": [["月桂冠","古代ギリシャでは、アポロンにささげる競技の勝者に月桂樹の冠が贈られました。すぐれた詩人などを表す英語の laureate も、月桂樹に由来することばです。"]],
-"rel": [["ゆかりの存在",[["アポロン","月桂樹を愛した神","apollo"]]]],
+"rel": [["ゆかりの存在",[["アポロン","月桂樹を愛した神","apollo"],["ダプネー","世界の神話","daphne"]]]],
 "src": "各地の神話・伝承、仏典、民間の言い伝え。",
 "prompt": "symbolic sacred flower, elegant botanical painting with gold leaf, a golden laurel wreath crown and bay laurel branches on a marble pedestal, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","知恵"],["おごり"]],

@@ -19,7 +19,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "古代エジプトでもっとも人気のあった女神の一柱です。弟セトに殺されて体をばらばらにされた夫オシリスの体を探し集め、魔術でよみがえらせました。その後、息子ホルスを生み、セトから隠して育てたことから、母と子の守り神としてあつく信仰されました。",
 "secs": [["ナイルの洪水","イシスが夫オシリスを思って流した涙が、ナイル川の毎年の洪水になったという言い伝えもあります。"],["世界へ広がった信仰","イシス信仰はエジプトを越えてギリシャやローマ帝国にも広がり、ヨーロッパ各地に神殿が建てられました。"]],
-"rel": [["ゆかりの神",[["ホルス","息子","horus"],["イザナミ","日本の母神","izanami"],["ホルスの四人の息子","エジプト神話の神々","sonsofhorus"],["ヘカ","エジプト神話の神","heka"]]]],
+"rel": [["ゆかりの神",[["ホルス","息子","horus"],["イザナミ","日本の母神","izanami"],["ホルスの四人の息子","エジプト神話の神々","sonsofhorus"],["ヘカ","エジプト神話の神","heka"],["ウェレト・ヘカウ","世界の神話","werethekau"]]]],
 "src": "古代エジプトの神話と信仰（ピラミッド・テキスト、死者の書など）。",
 "prompt": "Ancient Egyptian tomb painting style with gold leaf and lapis blue, Isis, a graceful goddess with outstretched rainbow-feathered wings and a throne-shaped crown, protecting a child, lotus flowers and the Nile at dusk, profile view, hieroglyph-like decorative borders without readable text, no text. --ar 3:4"
 }

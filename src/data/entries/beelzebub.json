@@ -19,7 +19,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "旧約聖書の列王記下に登場するペリシテ人の町エクロンの神「バアル・ゼブブ（蠅の主）」がもとになった悪魔です。新約聖書では「悪霊のかしら」と呼ばれ、中世以降はサタンに次ぐ地獄の大物とされました。",
 "secs": [["神から悪魔へ","「バアル・ゼブル（高い館の主）」という神の名を、イスラエルの人々がわざと「バアル・ゼブブ（蠅の主）」と呼び替えてあざけった、という説があります。"],["七つの大罪と悪魔",{"$ref":"SINS"}]],
-"rel": [["七つの大罪の悪魔",{"$ref":"R7S"}],["同じバアルの系譜",[["バエル","ソロモン72柱の1番目","bael"],["バルベリト","悪魔","balberith"],["エウリノーム","悪魔","eurynomus"]]],["ゆかりの存在",[["ウコバク","悪魔","ukobach"]]]],
+"rel": [["七つの大罪の悪魔",{"$ref":"R7S"}],["同じバアルの系譜",[["バエル","ソロモン72柱の1番目","bael"],["バルベリト","悪魔","balberith"],["エウリノーム","悪魔","eurynomus"]]],["ゆかりの存在",[["ウコバク","悪魔","ukobach"],["マゴット","悪魔","magoth"]]]],
 "src": "列王記下、マタイによる福音書、悪魔学の文献。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, Beelzebub as an enormous ornate fly-shaped demon lord on a dark throne, iridescent wings, crown, swarms of tiny shadows around him, olive, black and tarnished gold palette, not gory, no text, no modern elements, no anime style. --ar 3:4",
 "energy": [["豊かさ"],["欲","執着"]],

@@ -19,7 +19,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "シュメールでイナンナ、アッカドでイシュタルと呼ばれた、愛と美、そして戦いの女神です。金星の女神でもあり、八つの光をもつ星や、ライオンがシンボルです。のちのギリシャのアフロディテなど、各地の愛の女神に影響を与えたと考えられています。",
 "secs": [["冥界下り","イナンナは姉の治める冥界へ下り、七つの門を通るたびに装身具を一つずつ取り上げられ、最後には命を落としました。しかしエンキの助けでよみがえり、地上へ戻ったと語られます。"],["イシュタル門","古代バビロンの青い彩釉レンガで飾られた「イシュタル門」は、今はベルリンの博物館で復元展示されています。"]],
-"rel": [["金星のつながり",[["金星","明けの明星・宵の明星","venus"],["アフロディテ","ギリシャの愛の女神","aphrodite"],["8","八芒星","n8"]]]],
+"rel": [["金星のつながり",[["金星","明けの明星・宵の明星","venus"],["アフロディテ","ギリシャの愛の女神","aphrodite"],["8","八芒星","n8"]]],["ゆかりの存在",[["ニンシュブル","世界の神話","ninshubur"],["ゲシュティンアンナ","世界の神話","geshtinanna"]]]],
 "src": "シュメール・アッカドの粘土板文書（『エヌマ・エリシュ』『ギルガメシュ叙事詩』『イナンナの冥界下り』など）。",
 "prompt": "Ancient Mesopotamian art style inspired by Assyrian and Babylonian reliefs and glazed brick, lapis lazuli blue and gold, Inanna, a radiant goddess of love and war wearing a horned crown and an eight-pointed star, standing on two lions before a blue glazed-brick gate, original composition, no readable text. --ar 3:4"
 }

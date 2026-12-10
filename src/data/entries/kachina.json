@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "アメリカ南西部のホピの人々が信仰する精霊たちで、雨や作物の実りをもたらすとされます。一年のある時期に村を訪れるとされ、仮面をつけた踊り手によって表されます。子どもたちに贈られるカチナ人形でも知られています。",
 "secs": [["北米の伝承","北米先住民の伝承は、民族ごとに異なり、宗教的に大切な内容も多く含まれます。ここでは広く紹介されている内容にとどめます。"]],
-"rel": [["ゆかりの存在",[["スパイダー・ウーマン","南西部の伝承","spiderwoman"]]]],
+"rel": [["ゆかりの存在",[["スパイダー・ウーマン","南西部の伝承","spiderwoman"],["ココペリ","世界の神話","kokopelli"],["タワ","世界の神話","tawa"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, カチナ, Native North American spiritual figure, respectful, 仮面, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","遊び心"],[]],

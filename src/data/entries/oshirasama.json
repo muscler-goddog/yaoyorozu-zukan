@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "東北地方の旧家でまつられてきた家の神で、桑の木でつくった一対の棒に、顔を描いたり彫ったりして、たくさんの布を着せた姿をしています。娘と馬が夫婦になったことに怒った父親が馬を殺すと、娘は馬の首に乗って天へ昇り、のちに蚕となって両親に恵みをもたらしたという伝説が伝わります。",
 "secs": [["オシラ遊ばせ","年に一度、イタコなどが像を両手に持って祭文を唱え、おしら様を「遊ばせる」行事が行われます。"],["遠野物語","柳田國男の『遠野物語』で紹介され、全国に知られるようになりました。"]],
-"rel": [["ゆかりの神",[["保食神","蚕を生んだ神","ukemochi"],["竈神","家の神","kamadogami"]]]],
+"rel": [["ゆかりの神",[["保食神","蚕を生んだ神","ukemochi"],["竈神","家の神","kamadogami"],["金色姫","日本の神","konjikihime"],["オクナイサマ","日本の神","okunaisama"],["嫘祖","世界の神話","reiso"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, two wooden mulberry stick deities dressed in many layers of colorful cloth, one with a horse head and one with a maiden face, silkworms and mulberry leaves, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","豊かさ"],["悲しみ","執着"]],

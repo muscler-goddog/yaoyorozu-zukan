@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "スラヴの愛と美、結婚の女神として語られる存在で、民謡の囃子ことばに名前が残るとされます。ただし古い時代の確かな資料は少なく、後世の学者によってつくられた女神ではないかと考える研究者もいます。",
 "secs": [["スラヴの神々","スラヴの神々は、記録が少なく、年代記やのちの民間伝承から知られています。"]],
-"rel": [["ゆかりの存在",[["ヤリーロ","スラヴの春の神","yarilo"],["アフロディテ","愛と美の女神","aphrodite"]]]],
+"rel": [["ゆかりの存在",[["ヤリーロ","スラヴの春の神","yarilo"],["アフロディテ","愛と美の女神","aphrodite"],["ヴェスナ","世界の神話","vesna"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ラーダ, Slavic deity, 花, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁"],[]],

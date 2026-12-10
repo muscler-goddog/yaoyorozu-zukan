@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ベナンのフォン族の神話で、月の女神マウと太陽の神リサが一対となった創造神です。夜と昼、冷たさと熱さ、やさしさと力など、相反するものの調和を表します。",
 "secs": [["西アフリカの神々","西アフリカの神々の信仰は、大西洋を渡ってブラジルやカリブ海の宗教にも受け継がれました。"]],
-"rel": [["ゆかりの存在",[["マリナとアニンガン","太陽と月の伝承","malina"]]]],
+"rel": [["ゆかりの存在",[["マリナとアニンガン","太陽と月の伝承","malina"],["ナナ・ブルク","親","nanabuluku"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, マウ＝リサ, West African deity, 月と太陽, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["安らぎ","愛・ご縁"],[]],

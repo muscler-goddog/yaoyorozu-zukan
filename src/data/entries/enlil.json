@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "「風の主」を意味する名をもつ大気の神で、天のアヌと地の間の世界を治める、事実上の神々の王でした。世界の運命を記した「天命の書板」をあずかっていたとされます。都市ニップルのエクル神殿がその信仰の中心でした。",
 "secs": [["大洪水","人間がふえて騒がしくなり眠れなくなったエンリルは、大洪水を起こして人間を滅ぼそうとしました。知恵の神エンキがひそかに人間に知らせ、舟を作らせて救ったという話が伝わっています。旧約聖書のノアの箱舟とよく似た物語として知られます。"]],
-"rel": [["ゆかりの神",[["アヌ","父","anu"],["エンキ","兄弟","enki"],["アンズー","メソポタミア神話の霊鳥","anzu"],["フンババ","メソポタミア神話の怪物・森の番人","humbaba"]]]],
+"rel": [["ゆかりの神",[["アヌ","父","anu"],["エンキ","兄弟","enki"],["アンズー","メソポタミア神話の霊鳥","anzu"],["フンババ","メソポタミア神話の怪物・森の番人","humbaba"],["ニサバ","世界の神話","nisaba"]]]],
 "src": "シュメール・アッカドの粘土板文書（『エヌマ・エリシュ』『ギルガメシュ叙事詩』『イナンナの冥界下り』など）。",
 "prompt": "Ancient Mesopotamian art style inspired by Assyrian and Babylonian reliefs and glazed brick, lapis lazuli blue and gold, Enlil, a powerful bearded god of wind and storm in a horned crown holding the Tablet of Destinies, storm clouds swirling above a ziggurat, original composition, no readable text. --ar 3:4"
 }

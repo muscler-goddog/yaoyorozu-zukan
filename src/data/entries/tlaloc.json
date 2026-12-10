@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "アステカで雨と稲妻をつかさどる神で、作物を育てる雨をもたらす一方、嵐や洪水も起こすと恐れられました。丸いゴーグルのような目と牙のある顔で描かれます。首都テノチティトランの大神殿（テンプロ・マヨール）の頂上には、トラロックとウィツィロポチトリの二つの神殿が並んでいました。",
 "secs": [["トラロカン","雨や水にかかわって亡くなった人は、トラロックの楽園「トラロカン」へ行くと考えられていました。"]],
-"rel": [["ゆかりの存在",[["ケツァルコアトル","アステカの神","quetzalcoatl"],["テスカトリポカ","アステカの神","tezcatlipoca"]]]],
+"rel": [["ゆかりの存在",[["ケツァルコアトル","アステカの神","quetzalcoatl"],["テスカトリポカ","アステカの神","tezcatlipoca"],["チャルチウィトリクエ","メソアメリカ","chalchiuhtlicue"],["チコメコアトル","メソアメリカ","chicomecoatl"]]]],
 "src": "アステカの写本と伝承。",
 "prompt": "Mesoamerican codex-inspired illustration with bold colors, Tlaloc, an Aztec rain god with round goggle eyes and fangs, holding a lightning serpent staff amid rain clouds over maize fields, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","浄化"],["恐れ"]],

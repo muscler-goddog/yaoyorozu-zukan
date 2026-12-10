@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "もとはインドのガンジス川にすむワニを神格化したクンビーラという神で、仏教では薬師如来を守る十二神将の一人・宮毘羅大将になりました。香川県の象頭山にまつられ、江戸時代には海の守り神として全国の船乗りや商人の信仰を集めました。明治の神仏分離で、金刀比羅宮は大物主神をまつる神社になりました。",
 "secs": [["こんぴら参り","江戸時代には「こんぴら参り」が大流行し、自分で行けない人が犬に代わりにお参りさせる「こんぴら狗」の話も残っています。本宮までは785段の石段があります。"],["流し樽","船乗りが海に流したお神酒やお賽銭の樽を、拾った人が代わりに納める「流し樽」の風習があります。"]],
-"rel": [["ゆかりの存在",[["十二神将","宮毘羅大将","juunishinsho"],["大物主神","明治以降の祭神","omononushi"],["薬師如来","守る仏","yakushi"]]]],
+"rel": [["ゆかりの存在",[["十二神将","宮毘羅大将","juunishinsho"],["大物主神","明治以降の祭神","omononushi"],["薬師如来","守る仏","yakushi"],["船玉神","日本の神","funadama"]]]],
 "src": "各地の寺社の縁起、民間信仰。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Konpira, a guardian deity with a crocodile motif standing on the prow of an Edo-period ship, a mountain shrine with long stone steps behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "ワニ、船"

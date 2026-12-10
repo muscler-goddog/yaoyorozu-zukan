@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "スコットランド北方の島々などに伝わる、アザラシの姿をした海の民です。浜辺でアザラシの皮を脱ぐと美しい人の姿になり、男に皮を隠されたセルキーの女はその妻となって暮らします。けれども、いつか皮を見つけると、家族を残して海へ帰ってしまうと語られます。",
 "secs": [],
-"rel": [["ゆかりの存在",[["人魚","海の女","ningyo"]]]],
+"rel": [["ゆかりの存在",[["人魚","海の女","ningyo"],["メロウ","妖怪","merrow"]]]],
 "src": "スコットランド・アイルランドの民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Selkie, a gentle woman stepping out of a sealskin on a rocky Orkney shore at dusk, seals in the waves, wistful mood, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","変化・再生"],["悲しみ"]],

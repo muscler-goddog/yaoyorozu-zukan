@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "『カレワラ』に登場する北の国ポホヨラの女主人で、強い魔力をもちます。娘の結婚と引きかえにサンポを手に入れますが、のちにワイナミョイネンたちにサンポを奪い返され、激しく争いました。",
 "secs": [["カレワラ","フィンランドの神話は、19世紀にエリアス・リョンロートが民間の詩を集めて編んだ叙事詩『カレワラ』などで知られています。"]],
-"rel": [["ゆかりの存在",[["イルマリネン","サンポを鍛えた","ilmarinen"],["ワイナミョイネン","争った相手","vainamoinen"]]]],
+"rel": [["ゆかりの存在",[["イルマリネン","サンポを鍛えた","ilmarinen"],["ワイナミョイネン","争った相手","vainamoinen"],["ロヴィアタル","世界の神話","loviatar"],["イク・トゥルソ","世界の神話","ikuturso"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ロウヒ, Finnish Kalevala mythology figure, northern forests and lakes, 北の国, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","知恵"],["執着"]],

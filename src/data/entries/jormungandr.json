@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ロキの子で、オーディンによって海に投げこまれ、そこで成長して人間の世界ミズガルズをぐるりと囲み、自分の尾をくわえるほど巨大になったといわれます。雷神トールの宿敵で、釣りの場面では、トールに釣り上げられかけたこともあります。",
 "secs": [["相討ち","ラグナロクでは、トールがヨルムンガンドを倒しますが、その毒を浴びて九歩あゆんだところで倒れると予言されています。"]],
-"rel": [["ゆかりの存在",[["トール","宿敵","thor"],["ロキ","父","loki"],["レヴィアタン","聖書の海の怪物","leviathan"],["ヒュミル","北欧神話の巨人","hymir"],["ウートガルザ・ロキ","北欧神話の存在","utgardaloki"]]]],
+"rel": [["ゆかりの存在",[["トール","宿敵","thor"],["ロキ","父","loki"],["レヴィアタン","聖書の海の怪物","leviathan"],["ヒュミル","北欧神話の巨人","hymir"],["ウートガルザ・ロキ","北欧神話の存在","utgardaloki"],["シーサーペント","神獣・霊獣","seaserpent"]]]],
 "src": "『詩のエッダ』、スノッリ『散文のエッダ』（13世紀）。",
 "prompt": "Epic Nordic illustration inspired by Viking-age carvings and Romantic painting, Jormungandr, a world-encircling sea serpent biting its own tail beneath stormy waves, a tiny boat with a hammer-wielding god, original design not based on any film or comic character, no text. --ar 3:4",
 "sym": "自分の尾をくわえた大蛇"

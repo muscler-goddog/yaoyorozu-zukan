@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "地下の冥界を治める女王で、天の女王イナンナの姉です。神話『イナンナの冥界下り』では、冥界へやってきた妹イナンナを、七つの門で身につけたものを一つずつはぎとらせたうえで死なせてしまいます。のちにイナンナは神々の助けで地上へ戻りました。",
 "secs": [["七つの門","冥界には七つの門があり、イナンナは門を通るたびに冠や首かざりなどを一つずつ取られ、最後には何も身につけずに姉の前に立ったと語られます。"],["冥界の女王","死者の国の支配者が女神であるのは、メソポタミア神話の特徴の一つです。"]],
-"rel": [["家族",[["イナンナ","妹","inanna"],["ネルガル","夫","nergal"]]]],
+"rel": [["家族",[["イナンナ","妹","inanna"],["ネルガル","夫","nergal"]]],["ゆかりの存在",[["ニンシュブル","世界の神話","ninshubur"],["ゲシュティンアンナ","世界の神話","geshtinanna"]]]],
 "src": "シュメール・アッカドの粘土板文書、『ギルガメシュ叙事詩』『イナンナの冥界下り』。",
 "prompt": "Ancient Mesopotamian relief carving style with lapis and gold, Ereshkigal, a dark solemn queen of the underworld seated on a throne in a vast shadowy hall with seven gates, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [[],["孤独","怒り"]],

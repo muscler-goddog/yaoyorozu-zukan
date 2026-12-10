@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "もとはアラム語で「富」を意味することばです。イエスが「あなたがたは神と富（マモン）の両方に仕えることはできない」と語ったことから、中世には富と強欲を象徴する悪魔として人の姿で描かれるようになりました。",
 "secs": [["神と富","新約聖書マタイによる福音書6章24節で、イエスは「だれも二人の主人に仕えることはできない。あなたがたは神と富に仕えることはできない」と教えます。ここでの「富」がマモンです。"],["失楽園のマモン","17世紀のミルトンの叙事詩『失楽園』では、天にいたときから足元の黄金の舗道ばかり見ていた堕天使として描かれ、地獄に宮殿を建てるため金を掘り出します。"],["七つの大罪と悪魔",{"$ref":"SINS"}]],
-"rel": [["七つの大罪の悪魔",{"$ref":"R7S"}],["ゆかりの存在",[["メルコム","悪魔","melchom"]]]],
+"rel": [["七つの大罪の悪魔",{"$ref":"R7S"}],["ゆかりの存在",[["メルコム","悪魔","melchom"],["クラウネヒ","悪魔","clauneck"]]]],
 "src": "マタイによる福音書、ルカによる福音書、ミルトン『失楽園』。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, Mammon as a hunched demon lord hoarding mountains of gold coins in a dark vault, greedy gleaming eyes, chains of gold, candlelight glinting, gold, umber and black palette, not gory, no text, no modern elements, no anime style. --ar 3:4",
 "energy": [["豊かさ"],["欲","執着"]],
