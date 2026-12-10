@@ -17,7 +17,7 @@
 "gnote": "お経の意味や功徳は、宗派や解釈によってさまざまに説かれています。現代語訳は、わかりやすさを優先した意訳です。",
 "lead": "真言宗のお寺で毎日読まれるお経で、ふつうのお経と違い、漢字を「漢音」という読み方で読むのが特徴です。大日如来が金剛薩埵に向けて、人間がもつ欲や感情も、とらわれを離れて見れば本来は清らかなものであり、それを大きな思いやりへと向けかえることが仏の道である、と説きます。",
 "secs": [["十七清浄句","はじめの部分では、人のさまざまな心のはたらきや感覚について「これも清らかな菩薩の境地である」とくり返す十七の句（十七清浄句）が説かれます。欲を捨てるのではなく、より大きな「人を思う心」へと育てていく、という密教らしい考え方を表しています。"],["注意点","表現が誤解されやすいことから、昔から正しい師のもとで学ぶべきお経とされてきました。"]],
-"rel": [["関係するほとけ",[["金剛薩埵","聞き手","kongosatta"],["大日如来","説き手","dainichi"],["愛染明王","愛欲を悟りに変える明王","aizen"]]],["ゆかりのお経",[["金剛頂経","同じ系統","kongochokyo"]]]],
+"rel": [["関係するほとけ",[["金剛薩埵","聞き手","kongosatta"],["大日如来","説き手","dainichi"],["愛染明王","愛欲を悟りに変える明王","aizen"]]],["ゆかりのお経",[["金剛頂経","同じ系統","kongochokyo"]]],["ゆかりの曼荼羅",[["愛染曼荼羅","別尊曼荼羅","aizenmandara"]]]],
 "src": "漢訳仏典（大正新脩大蔵経など）。現代語訳は本図鑑による意訳。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Vajrasattva holding vajra and bell seated on a moon disc above a lotus, a soft rosy glow of compassion, Shingon temple morning service, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [[],["欲"]],

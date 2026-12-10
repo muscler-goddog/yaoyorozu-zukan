@@ -18,7 +18,7 @@
 "shingon": [["勢至菩薩の真言","オン・サンザンザンサク・ソワカ","「サク」は勢至菩薩を表す音（種子）です"]],
 "shnote": "",
 "secs": [["観音との見分け方",{"$myth":[["勢至菩薩","頭の宝冠に水瓶をのせ、両手を合わせている。"],["観音菩薩","頭の宝冠に小さな仏（化仏）をのせ、蓮台を持っていることが多い。"]]}],["法然と勢至菩薩","浄土宗を開いた法然の幼い名前は「勢至丸」でした。そのため法然は、勢至菩薩の生まれ変わりだともいわれました。"],["干支の守り本尊",{"$ref":"MAMORI"}]],
-"rel": [["阿弥陀三尊",[["阿弥陀如来","中尊","amida"],["聖観音","左の脇侍","shokannon"]]],["干支の守り本尊",{"$ref":"R8"}],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["関係するお経",[["観無量寿経","王妃の悲劇から始まり、極楽と","kanmuryojukyo"],["都市王","本地仏とされる王","toshio"]]],["ゆかりの存在",[["阿弥陀三尊","如来","amidasanzon"]]]],
+"rel": [["阿弥陀三尊",[["阿弥陀如来","中尊","amida"],["聖観音","左の脇侍","shokannon"]]],["干支の守り本尊",{"$ref":"R8"}],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["関係するお経",[["観無量寿経","王妃の悲劇から始まり、極楽と","kanmuryojukyo"],["都市王","本地仏とされる王","toshio"]]],["ゆかりの存在",[["阿弥陀三尊","如来","amidasanzon"]]],["ゆかりの曼荼羅",[["観経曼荼羅","浄土曼荼羅","kangyomandara"]]]],
 "src": "『観無量寿経』、浄土宗の資料。",
 "prompt": "Heian-period Japanese Buddhist painting, soft greens and gold, calm and luminous.\nSeishi Bosatsu (Mahasthamaprapta), bodhisattva standing on a lotus with hands joined in prayer, a small water vase on the front of the jeweled crown, gentle radiant light emanating from the body, flowing scarves.\nBackground: sage green sky with clouds and soft rays.\nSage green, gold and ivory palette, no text, no modern elements, no anime style.\n--ar 3:4"
 }

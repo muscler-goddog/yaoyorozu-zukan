@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "和歌山の熊野本宮大社・熊野速玉大社・熊野那智大社の三社（熊野三山）にまつられる神々です。神仏習合の時代には、それぞれ阿弥陀如来・薬師如来・千手観音が姿を変えて現れた「熊野三所権現」として信仰され、上皇から庶民まで、列をなして熊野へお参りしたことから「蟻の熊野詣」と呼ばれました。",
 "secs": [["熊野牛王符","八咫烏を組み合わせた文字で書かれた「熊野牛王符」は、誓いを立てるときの誓約書の用紙としても使われました。"],["熊野古道","熊野へ向かう参詣道「熊野古道」は、世界遺産「紀伊山地の霊場と参詣道」の一部です。"]],
-"rel": [["ゆかりの存在",[["須佐之男命","本宮の神とされる","susanoo"],["伊邪那岐命","速玉の神とされる","izanagi"],["伊邪那美命","那智の神とされる","izanami"],["八咫烏","お使い","yatagarasu"],["阿弥陀如来","本地仏","amida"],["白山権現","神仏習合の神","hakusan"],["一遍","祖師・高僧","ippen"]]]],
+"rel": [["ゆかりの存在",[["須佐之男命","本宮の神とされる","susanoo"],["伊邪那岐命","速玉の神とされる","izanagi"],["伊邪那美命","那智の神とされる","izanami"],["八咫烏","お使い","yatagarasu"],["阿弥陀如来","本地仏","amida"],["白山権現","神仏習合の神","hakusan"],["一遍","祖師・高僧","ippen"],["若一王子","神道・神仏習合","nyakuichioji"]]],["ゆかりの曼荼羅",[["熊野曼荼羅","垂迹曼荼羅","kumanomandara"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, three dignified deities above the misty Kumano mountains with a great waterfall and a three-legged crow, ancient pilgrimage path, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "八咫烏、熊野牛王符"

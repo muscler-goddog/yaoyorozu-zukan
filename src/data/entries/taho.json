@@ -19,7 +19,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "はるか昔に亡くなった仏で、「法華経が説かれるところには、どこへでも私の塔が現れて、その教えが真実であることを証明しよう」と誓ったといわれます。法華経の「見宝塔品」では、お釈迦さまが法華経を説いていると、地面から巨大な宝の塔が現れ、中から多宝如来が「すばらしい、その教えは真実だ」と声をあげ、自分の席を半分ゆずって、お釈迦さまと並んで座りました。",
 "secs": [["多宝塔","お寺にある、一階が四角く二階が丸い「多宝塔」という形の塔は、この宝塔に由来する名前です。"],["二仏並座","お釈迦さまと多宝如来が並んで座る「二仏並座」の像は、日蓮宗などのお寺でよく見られます。"]],
-"rel": [["ゆかりの仏",[["釈迦如来","並んで座る","shaka"]]],["ゆかりのお経",[["法華経","見宝塔品","hokekyo"]]]],
+"rel": [["ゆかりの仏",[["釈迦如来","並んで座る","shaka"]]],["ゆかりのお経",[["法華経","見宝塔品","hokekyo"]]],["ゆかりの曼荼羅",[["法華曼荼羅","別尊曼荼羅","hokkemandara"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Taho Nyorai seated beside Shakyamuni inside a towering jeweled stupa that rises from the earth into the sky, countless listeners below, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "宝塔"

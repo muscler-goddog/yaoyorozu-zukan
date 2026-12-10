@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "中央に一字金輪仏頂などを置き、そのまわりに北斗七星、九曜、黄道十二宮、二十八宿などの星々を神の姿で描いた曼荼羅です。人の運命は生まれた日の星に左右されるという考えから、災いを除き寿命をのばす「北斗法」の本尊とされました。平安時代から鎌倉時代にかけて作られた作例が各地の寺に残っています。",
 "secs": [],
-"rel": [["ゆかりの存在",[["一字金輪仏頂","中央の尊","ichijikinrin"],["北斗七星","描かれる星","hokuto"],["九曜","描かれる星","kuyo"],["二十八宿","描かれる星","nijuhasshuku"],["妙見菩薩","北極星・北斗七星の菩薩","myoken"]]]],
+"rel": [["ゆかりの存在",[["一字金輪仏頂","中央の尊","ichijikinrin"],["北斗七星","描かれる星","hokuto"],["九曜","描かれる星","kuyo"],["二十八宿","描かれる星","nijuhasshuku"],["妙見菩薩","北極星・北斗七星の菩薩","myoken"]]],["ゆかりの曼荼羅",[["如意輪曼荼羅","別尊曼荼羅","nyoirinmandara"]]]],
 "src": "『宿曜経』（不空訳『文殊師利菩薩及諸仙所説吉凶時日善悪宿曜経』）、密教の星供の資料。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist painting with gold leaf and mineral pigments, Hoshi Mandara, a circular star mandala with a central Buddha surrounded by concentric rings of the Big Dipper, nine luminaries, twelve zodiac signs and twenty-eight lunar mansions personified as deities, deep indigo and gold, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["幸運","直感"],[]],

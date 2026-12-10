@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "神武天皇が熊野の山中で道に迷ったとき、天から遣わされて大和まで道案内をした霊鳥です。三本の足をもつ姿で描かれ、熊野三山では神の使いとして大切にされています。日本サッカー協会のシンボルマークにも使われています。",
 "secs": [["三本足の意味","三本足が何を表すかははっきりしていませんが、熊野本宮大社では「天・地・人」を表すなどと説明されています。中国の太陽にすむ三本足のカラス（金烏）との関係を指摘する説もあります。"]],
-"rel": [["ゆかりの存在",[["神武天皇","導いた","jimmu"],["3","三本足","n3"],["金鵄","霊鳥","kinshi"],["椎根津彦","神","shiinetsuhiko"]]]],
+"rel": [["ゆかりの存在",[["神武天皇","導いた","jimmu"],["3","三本足","n3"],["金鵄","霊鳥","kinshi"],["椎根津彦","神","shiinetsuhiko"]]],["ゆかりの曼荼羅",[["熊野曼荼羅","垂迹曼荼羅","kumanomandara"]]]],
 "src": "『古事記』『日本書紀』、熊野三山の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Yatagarasu, a sacred three-legged black crow with golden sun disk behind it flying over misty Kumano mountain forests at dawn, sacred and dignified, no text, no anime style. --ar 3:4"
 }

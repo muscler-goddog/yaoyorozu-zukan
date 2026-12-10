@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "『法華経』妙音菩薩品に登場する菩薩で、はるか東の浄光荘厳国から、お釈迦さまが法華経を説く霊鷲山へやって来たとされます。梵天や帝釈天、王や長者、僧や子どもなど、三十四の姿に身を変えて、それぞれの相手に合わせて法華経を説くと説かれます。",
 "secs": [["三十四の姿","妙音菩薩は相手に合わせて三十四の姿に変わるとされ、三十三の姿に変わる観音菩薩とよく並べて語られます。"],["前世の供養","経典では、妙音菩薩は前世で雲雷音王仏に十万種の伎楽（音楽）と八万四千の七宝の鉢を供養したと説かれます。"],["妙音天とのちがい","日本では弁才天も「妙音天」と呼ばれるため混同されることがありますが、法華経の妙音菩薩とは別の存在です。"]],
-"rel": [["ゆかりの存在",[["法華経","登場する経典","hokekyo"],["釈迦如来","法華経を説いた仏","shaka"],["文殊菩薩","妙音のことをたずねた菩薩","monju"],["聖観音","三十三の姿を示す菩薩","shokannon"]]],["名前が似ている存在",[["弁財天","妙音天とも呼ばれる（別の存在）","benzaiten"]]],["法華経の仏",[["浄華宿王智仏","住んでいる世界の仏","jokeshukuochi"]]]],
+"rel": [["ゆかりの存在",[["法華経","登場する経典","hokekyo"],["釈迦如来","法華経を説いた仏","shaka"],["文殊菩薩","妙音のことをたずねた菩薩","monju"],["聖観音","三十三の姿を示す菩薩","shokannon"]]],["名前が似ている存在",[["弁財天","妙音天とも呼ばれる（別の存在）","benzaiten"]]],["法華経の仏",[["浄華宿王智仏","住んでいる世界の仏","jokeshukuochi"]]],["ゆかりの曼荼羅",[["法華曼荼羅","別尊曼荼羅","hokkemandara"]]]],
 "src": "『妙法蓮華経』妙音菩薩品第二十四、胎蔵界曼荼羅、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Myoon Bosatsu, a radiant bodhisattva arriving from the eastern pure land on a lotus, surrounded by celestial music and flowers, graceful and serene, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","変化・再生"],[]],

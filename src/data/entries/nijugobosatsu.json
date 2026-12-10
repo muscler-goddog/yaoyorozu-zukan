@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "人が亡くなるとき、阿弥陀如来が雲に乗ってお迎えに来るという「来迎」の場面で、阿弥陀如来に従ってやってくる二十五人の菩薩です。琵琶や笛、太鼓などの楽器を奏でたり、舞ったりしながら、にぎやかに雲に乗って降りてくる姿が「来迎図」に描かれています。",
 "secs": [["練供養","奈良の當麻寺では毎年、二十五菩薩の面と衣装をつけた人々が、極楽に見立てたお堂から現世に見立てたお堂へ、長い橋を渡って練り歩く「練供養」が行われます。"]],
-"rel": [["ゆかりの仏",[["阿弥陀如来","中心","amida"],["聖観音","メンバー","shokannon"],["勢至菩薩","メンバー","seishi"],["薬王菩薩","メンバー","yakuo"]]],["ゆかりのお経",[["阿弥陀経","極楽のお経","amidakyo"]]]],
+"rel": [["ゆかりの仏",[["阿弥陀如来","中心","amida"],["聖観音","メンバー","shokannon"],["勢至菩薩","メンバー","seishi"],["薬王菩薩","メンバー","yakuo"]]],["ゆかりのお経",[["阿弥陀経","極楽のお経","amidakyo"]]],["ゆかりの曼荼羅",[["当麻曼荼羅","浄土曼荼羅","taimamandara"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Amida Buddha descending on clouds with twenty-five bodhisattvas playing lutes, flutes and drums and dancing, over mountains at sunset, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "楽器、雲"
