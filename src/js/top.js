@@ -241,7 +241,7 @@ const renderCardBatches=(entries,min=0)=>{
 let listPos=null,listMinNext=0;
 const listSig=()=>JSON.stringify([grp,tab,sub,sub2,q,gs,ga,gn,vdFavMode]);
 const list=()=>{const min=listMinNext;listMinNext=0;
- {const sq=$("spq");if(sq&&document.activeElement!==sq&&sq.value!==q)sq.value=q;const sc=$("spcond");if(sc){const n=gs.length+ga.length+(gn?1:0);sc.querySelector("small").textContent=n?String(n):"";sc.classList.toggle("on",!!n)}}
+ {const sq=$("spq");if(sq&&document.activeElement!==sq&&sq.value!==q)sq.value=q;const nq=$("nq");if(nq&&document.activeElement!==nq&&nq.value!==q)nq.value=q;const n=gs.length+ga.length+(gn?1:0);[$("spcond"),$("ncond")].forEach(sc=>{if(sc){sc.querySelector("small").textContent=n?String(n):"";sc.classList.toggle("on",!!n)}})}
  const r=vdFavMode?E.filter(e=>vdFavorites.has(e.id)):selected();
  $("active").innerHTML=!vdFavMode&&(q.trim()||gs.length||ga.length||gn)?`<div class="actb">${gn?`<button data-rmn>${esc(gn)}<b>×</b></button>`:""}${q.trim()?`<button data-rm="q">「${esc(q.trim())}」<b>×</b></button>`:""}${ga.map(g=>`<button data-rma="${esc(g)}">属性：${esc(g)}<b>×</b></button>`).join("")}${gs.map(g=>`<button data-rm="${esc(g)}">${esc(g)}<b>×</b></button>`).join("")}<button class="actm" data-open-s>条件を変える</button></div>`:"";
  $("count").textContent=vdFavMode?`お気に入り（${r.length}）`:`${gn?gn+"／":""}${good?good+"／":""}${selLabel()}（${r.length}）`;

@@ -12,14 +12,17 @@ if(document.addEventListener&&$("smodal")&&$("smodal").addEventListener){let tq=
 <section class="scol">${shd("attr","属性","惹かれるエネルギー")}<div class="sgrid attr">${ATTR.map(atile).join("")}</div></section>
 <section class="scol">${shd("theme","テーマ","今の自分と向き合う")}<div class="sgrid">${[...NE,...NT].map(tile).join("")}</div></section></div><p class="shint">属性・テーマは複数えらべます。属性はどれかに当てはまるもの、テーマはえらんだものすべてに当てはまるものを表示します。今の状態・お悩みは1つえらべます。${esc(DATA_SHARED.NAYAMI_NOTE||"")}</p>`;
   ssel();
-  if(SWIDE()){const q0=$("sq"),row=document.createElement("div");row.className="sqrow";q0.before(row);row.append(q0,$("sgo"),$("sreset"))}
+  /* PCのトップ（その場で開く詳細検索）：条件リセットは「今の状態・お悩み」の右側に置く */
+  if($("smodal").classList.contains("inline"))$("sbody").querySelector(".sny").append($("sreset"));
+  else if(SWIDE()){const q0=$("sq"),row=document.createElement("div");row.className="sqrow";q0.before(row);row.append(q0,$("sgo"),$("sreset"))}
   $("sq").addEventListener("input",e=>{tq=e.target.value})};
  /* PCのトップページでは、検索窓のすぐ下にその場で開く（重ねて表示しない） */
  const inlineOK=()=>window.matchMedia&&matchMedia("(min-width:768px)").matches&&$("spsearch")&&!location.hash.slice(1);
+ const setExp=v=>["spcond","ncond"].forEach(i=>{const b=$(i);b&&b.setAttribute("aria-expanded",String(v))});
  const open=()=>{const m=$("smodal");if(!m.hidden&&m.classList.contains("inline")){close();return}tat=[...ga];tq=q;tt=tab;tg=[...gs];tn=gn;
-  if(inlineOK()){$("spsearch").after(m);m.classList.add("inline");$("spcond").setAttribute("aria-expanded","true")}else{document.body.append(m);m.classList.remove("inline");document.documentElement.style.overflow="hidden"}
-  draw();m.hidden=false;setTimeout(()=>m.classList.add("show"),10);if(m.classList.contains("inline")){const r=m.getBoundingClientRect();if(r.top<70||r.top>innerHeight*.6)window.scrollTo({top:scrollY+$("spsearch").getBoundingClientRect().top-80,behavior:"smooth"})}};
- const close=()=>{const m=$("smodal");m.classList.remove("show");document.documentElement.style.overflow="";$("spcond")&&$("spcond").setAttribute("aria-expanded","false");if(m.classList.contains("inline")){m.hidden=true;return}setTimeout(()=>m.hidden=true,220)};
+  if(inlineOK()){$("spsearch").after(m);m.classList.add("inline");setExp(true)}else{document.body.append(m);m.classList.remove("inline");document.documentElement.style.overflow="hidden"}
+  draw();m.hidden=false;setTimeout(()=>m.classList.add("show"),10);if(m.classList.contains("inline")){const r=m.getBoundingClientRect();if(r.top<70||r.top>innerHeight*.6)window.scrollTo({top:scrollY+r.top-96,behavior:"smooth"})}};
+ const close=()=>{const m=$("smodal");m.classList.remove("show");document.documentElement.style.overflow="";setExp(false);if(m.classList.contains("inline")){m.hidden=true;return}setTimeout(()=>m.hidden=true,220)};
  document.addEventListener("click",e=>{if(e.target.closest("[data-open-s]")){e.preventDefault();open();return}
   const rma=e.target.closest("[data-rma]");if(rma){setA(ga.filter(x=>x!==rma.dataset.rma));list();return}
   if(e.target.closest("[data-rmn]")){gn="";renderTabs();list();return}
@@ -33,7 +36,12 @@ if(document.addEventListener&&$("smodal")&&$("smodal").addEventListener){let tq=
  $("sgo").addEventListener("click",()=>{vdLeaveFav();setA(tat);q=tq;setG(tg);gn=tn;if(tab!==tt){tab=tt;sub="";sub2="";grp=tt==="すべて"?"すべて":grpOf(tt)}save();close();
   const go=()=>{renderTabs();list();const t=window.matchMedia&&matchMedia("(min-width:768px)").matches?$("count"):document.querySelector(".tabbar");t&&t.scrollIntoView({behavior:"smooth",block:"start"})};
   if(location.hash.slice(1)){location.hash="";setTimeout(go,60)}else go()});
- document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("smodal").hidden)close()});}
+ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("smodal").hidden)close()});
+ /* ヘッダーの検索窓（PC）：トップの検索と同じ動きにする。ほかのページではトップに戻ってから探す */
+ const nf=$("nsearch"),nq=$("nq");
+ if(nf&&nq){const toTop=f=>{if($("spsearch")&&!location.hash.slice(1))f();else{location.hash="";setTimeout(()=>$("spsearch")&&f(),60)}};
+  nq.addEventListener("input",()=>{const sq=$("spq");if(sq&&!location.hash.slice(1)){sq.value=nq.value;sq.dispatchEvent(new Event("input"))}});
+  nf.addEventListener("submit",ev=>{ev.preventDefault();const v=nq.value;nq.blur();toTop(()=>{const sq=$("spq");sq.value=v;$("spsearch").requestSubmit()})})}}
 document.addEventListener("click",ev=>{
  const button=ev.target.closest("[data-vd-fav]");
  if(button){
