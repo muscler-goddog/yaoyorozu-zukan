@@ -18,7 +18,7 @@
 "shingon": [["普賢菩薩の真言","オン・サンマヤ・サトバン","「サンマヤ」は誓い、「サトバン」は菩薩の心を表すといわれます"]],
 "shnote": "",
 "secs": [["白い象","普賢菩薩が乗る白い象には、6本の牙があります。白い象はインドで聖なる動物とされ、6本の牙は六つの修行（六波羅蜜）を表すといわれます。"],["法華経と女性","『法華経』の最後には、普賢菩薩が法華経を信じる人を守ると誓う場面があります。法華経が女性の成仏を説くことから、平安時代には貴族の女性たちに広く信仰され、優美な姿の普賢菩薩像がたくさん描かれました。"],["干支の守り本尊",{"$ref":"MAMORI"}]],
-"rel": [["釈迦三尊",[["釈迦如来","中尊","shaka"],["文殊菩薩","獅子に乗る","monju"]]],["干支の守り本尊",{"$ref":"R8"}],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["関係するお経",[["法華経","「だれもが仏になれる」と説く","hokekyo"],["華厳経","宇宙全体が光の仏の姿だと説く","kegonkyo"],["五官王","本地仏とされる王","gokano"]]],["ゆかりの存在",[["普賢王如来","如来","fugenonyorai"]]]],
+"rel": [["釈迦三尊",[["釈迦如来","中尊","shaka"],["文殊菩薩","獅子に乗る","monju"]]],["干支の守り本尊",{"$ref":"R8"}],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["関係するお経",[["法華経","「だれもが仏になれる」と説く","hokekyo"],["華厳経","宇宙全体が光の仏の姿だと説く","kegonkyo"],["五官王","本地仏とされる王","gokano"]]],["ゆかりの存在",[["普賢王如来","如来","fugenonyorai"]]],["ゆかりの曼荼羅",[["法華曼荼羅","別尊曼荼羅","hokkemandara"]]]],
 "src": "『法華経』普賢菩薩勧発品、『華厳経』。",
 "prompt": "Heian-period Japanese Buddhist painting, delicate cut-gold patterns and soft pastel colors, elegant and serene.\nFugen Bosatsu (Samantabhadra), graceful bodhisattva seated on a lotus atop a white elephant with six tusks, hands joined in prayer, flowing scarves, jeweled crown.\nBackground: pale blue-gray sky with drifting flower petals and soft halo.\nPale blue, white, rose and gold palette, no text, no modern elements, no anime style.\n--ar 3:4"
 }

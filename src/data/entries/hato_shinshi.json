@@ -17,7 +17,7 @@
 "gnote": "神使は、神さまの使いとして大切にされてきた動物です。どの動物がどの神の使いかは、神社ごとの由緒や言い伝えによります。",
 "lead": "八幡神の使いとされる鳥で、石清水八幡宮では八幡神が都へ移るとき金色の鳩が道案内をしたと伝わります。鶴岡八幡宮の扁額の「八」の字は、二羽の鳩の形で描かれています。",
 "secs": [["鳩みくじ","八幡宮では、鳩をかたどったおみくじやお守りが授けられることがあります。"]],
-"rel": [["ゆかりの存在",[["八幡神","仕える神","hachiman"]]]],
+"rel": [["ゆかりの存在",[["八幡神","仕える神","hachiman"]]],["ゆかりの曼荼羅",[["八幡曼荼羅","垂迹曼荼羅","hachimanmandara"]]]],
 "src": "各神社の由緒、民間の言い伝え。",
 "prompt": "sacred messenger animal of a Japanese shrine, gold leaf nihonga painting, dignified, 鳩, 二羽の鳩, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","安らぎ"],[]],

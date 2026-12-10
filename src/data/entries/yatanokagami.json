@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HGNOTE"},
 "lead": "八咫鏡は、草薙剣、八尺瓊勾玉とならぶ三種の神器の一つです。「咫（あた）」は古い長さの単位で、八咫は大きいことを表すとされます。",
 "secs": [["天岩戸の神話","天照大御神が天岩戸に隠れて世界が闇に包まれたとき、神々は伊斯許理度売命に鏡を作らせ、勾玉とともに榊にかけて祭りを行いました。岩戸を少し開けた天照大御神は、鏡に映った自分の姿を見て、外に出てきたと語られます。"],["わたしと思ってまつれ","『日本書紀』では、天孫降臨のとき、天照大御神がニニギにこの鏡を授け、「この鏡をわたしと思ってまつりなさい」と告げたと記されています。"],["伊勢神宮","八咫鏡は伊勢神宮内宮の御神体とされ、皇居の賢所にはその形代（分身）がまつられています。実物はだれも見ることができません。"]],
-"rel": [["八咫鏡のつながり",[["天照大御神","鏡に宿る神","amaterasu"],["伊斯許理度売命","鏡を作った神","ishikoridome"],["邇邇芸命","鏡を授かった神","ninigi"]]]],
+"rel": [["八咫鏡のつながり",[["天照大御神","鏡に宿る神","amaterasu"],["伊斯許理度売命","鏡を作った神","ishikoridome"],["邇邇芸命","鏡を授かった神","ninigi"]]],["ゆかりの曼荼羅",[["伊勢曼荼羅","垂迹曼荼羅","isemandara"]]]],
 "src": "『古事記』、『日本書紀』、伊勢神宮の資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, a large ancient round bronze mirror with ornate rim hanging on a sacred sakaki branch, radiant golden sunlight pouring from its surface, shide paper streamers, gold leaf accents, soft light, transparent background, no text. --ar 3:4",
 "energy": [["守護","浄化"],["うそ"]],

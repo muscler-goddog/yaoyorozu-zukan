@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "十大弟子の一人で、智慧で第一とされた弟子です。親友の目連とともに別の師のもとで学んでいましたが、お釈迦さまの弟子のことばを聞いて感動し、二人そろって弟子になりました。般若心経で観音さまが「舎利子よ」と語りかける相手は、この舎利弗です。",
 "secs": [["お釈迦さまより先に","舎利弗はお釈迦さまより先に、故郷で母に教えを説いたあと亡くなったと伝えられています。"],["阿弥陀経でも","阿弥陀経でも、お釈迦さまは舎利弗に向かって極楽のことを語っています。"]],
-"rel": [["羅漢",{"$ref":"RRAKAN"}],["ゆかりの仏",[["釈迦如来","師","shaka"],["十大弟子","弟子たち","juudaideshi"]]],["羅漢のなかま",[["目連","親友","mokuren"]]],["ゆかりのお経",[["般若心経","舎利子","hannyashingyo"],["阿弥陀経","聞き手","amidakyo"]]],["未来の仏",[["華光如来","法華経で予言された未来の姿","kekonyorai"]]]],
+"rel": [["羅漢",{"$ref":"RRAKAN"}],["ゆかりの仏",[["釈迦如来","師","shaka"],["十大弟子","弟子たち","juudaideshi"]]],["羅漢のなかま",[["目連","親友","mokuren"]]],["ゆかりのお経",[["般若心経","舎利子","hannyashingyo"],["阿弥陀経","聞き手","amidakyo"]]],["未来の仏",[["華光如来","法華経で予言された未来の姿","kekonyorai"]]],["ゆかりの曼荼羅",[["法華曼荼羅","別尊曼荼羅","hokkemandara"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf, solemn and respectful, Shariputra, a wise serene monk listening with deep understanding, scrolls of wisdom glowing around him, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "智慧"
