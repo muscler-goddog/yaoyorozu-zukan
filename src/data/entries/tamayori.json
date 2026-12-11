@@ -1,7 +1,7 @@
 {
 "no": "G00510",
 "id": "tamayori",
-"name": "玉依毘売（タマヨリビメ）",
+"name": "玉依毘売",
 "yomi": "たまよりびめ",
 "kind": "神",
 "ch": "依",
@@ -19,7 +19,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "海の神・綿津見神の娘で、豊玉毘売の妹です。姉が海の国に帰ったあと、姉の子ウガヤフキアエズを育て、のちにその妻となって、神武天皇を生みました。名前の「タマヨリ」は、神霊（たま）が依りつく女性、つまり巫女を表すともいわれます。",
 "secs": [["同じ名前の女神","「玉依姫」という名前は、京都の下鴨神社の祭神など、ほかの神話にもたびたび登場します。"]],
-"rel": [["家族",[["豊玉毘売","姉","toyotamahime"],["鵜葺草葺不合命","夫","ugaya"],["神武天皇","子","jimmu"],["綿津見神","父","watatsumi"]]]],
+"rel": [["家族",[["豊玉毘売","姉","toyotamahime"],["鵜葺草葺不合命","夫","ugaya"],["神武天皇","子","jimmu"],["綿津見神","父","watatsumi"]]],["ゆかりの存在",[["宇都志日金拆命","日本の神","utsushihikanasaku"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Tamayori-hime, a gentle sea princess holding a sleeping baby on a beach at dusk, pearl ornaments, soft blue and gold, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "海、母"

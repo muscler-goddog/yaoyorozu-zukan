@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "山奥の谷間に生え、人の顔のような花を咲かせる木です。花は言葉を話さないものの、人が話しかけるとにこにこと笑い、あまり笑いすぎると散ってしまうといいます。鳥山石燕は、中国の書物『三才図会』の話をもとに描いています。",
 "secs": [["遠い国の木","中国の書物には、遠い国に人の顔の実をつける木があるという話が見られます。"]],
-"rel": [["ゆかりの存在",[["木霊（こだま）","木の精","kodama"]]]],
+"rel": [["ゆかりの存在",[["木霊（こだま）","木の精","kodama"],["樹木子","妖怪","jubokko"]]]],
 "src": "鳥山石燕の妖怪画集、各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a strange tree in a deep mountain valley bearing blossoms shaped like smiling human faces, soft mist, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心","癒やし"],[]],

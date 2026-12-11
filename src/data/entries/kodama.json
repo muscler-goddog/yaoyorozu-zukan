@@ -1,7 +1,7 @@
 {
 "no": "Y20010",
 "id": "kodama",
-"name": "木霊（こだま）",
+"name": "木霊",
 "yomi": "こだま",
 "kind": "妖怪",
 "ch": "樹",
@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "長い年月を生きた木に宿るとされる精霊です。木霊が宿る木を切ると、たたりがあると恐れられました。山で声を出すと声が返ってくる「こだま」も、木霊が答えているのだと考えられていました。",
 "secs": [["ご神木","神社の大きなご神木にしめ縄が巻かれているのは、木に神や精霊が宿ると考えられてきたからです。"]],
-"rel": [["山と森のなかま",[["山彦","声を返す妖怪","yamabiko"],["ケルヌンノス","ケルトの森の神","cernunnos"]]],["ゆかりの存在",[["彭侯","中国","hoko"]]]],
+"rel": [["山と森のなかま",[["山彦","声を返す妖怪","yamabiko"],["ケルヌンノス","ケルトの森の神","cernunnos"]]],["ゆかりの存在",[["彭侯","中国","hoko"],["樹木子","妖怪","jubokko"]]]],
 "src": "各地の民間伝承、妖怪画。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, tiny pale tree spirits peeking from the roots of an ancient giant cedar in a misty sacred forest, shimenawa rope around the trunk, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
 "energy": [[],["孤独"]],

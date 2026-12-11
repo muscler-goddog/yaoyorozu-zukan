@@ -1,7 +1,7 @@
 {
 "no": "Y02070",
 "id": "nobusuma",
-"name": "野衾（のぶすま）",
+"name": "野衾",
 "yomi": "のぶすま",
 "kind": "妖怪",
 "ch": "衾",
@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "夜道を歩く人の顔に、大きな布のように飛びかかって覆いかぶさる妖怪です。鳥山石燕はムササビの姿で描き、江戸ではムササビやコウモリが年をとって野衾になると考えられていました。高知県では、道の前に壁のように立ちはだかる「野襖（のぶすま）」の話も伝わり、腰をおろしてたばこを吸うと消えるといいます。",
 "secs": [],
-"rel": [["ゆかりの存在",[["ぬりかべ","道をふさぐ怪","nurikabe"],["一反木綿","布のように飛ぶ怪","ittanmomen"]]]],
+"rel": [["ゆかりの存在",[["ぬりかべ","道をふさぐ怪","nurikabe"],["一反木綿","布のように飛ぶ怪","ittanmomen"],["百々爺","妖怪","momonjii"],["野鉄砲","妖怪","nodeppo"]]]],
 "src": "鳥山石燕『今昔画図続百鬼』、各地の民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Ukiyo-e inspired yokai painting with muted colors, eerie but not gory, Nobusuma, a giant flying squirrel-like creature gliding over a dark Edo road toward a lantern carrier, eerie not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],["恐れ"]],

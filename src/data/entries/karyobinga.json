@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "サンスクリット語の「カラヴィンカ」を音で写した名前で、仏典では極楽浄土にすみ、比べるもののない美しい声で鳴く鳥とされます。『阿弥陀経』には、極楽の鳥たちが仏の教えをさえずると説かれ、その一つに迦陵頻伽が挙げられています。日本や中国の仏教美術では、上半身が人、下半身が鳥の姿で描かれます。",
 "secs": [["舞楽「迦陵頻」","雅楽には、鳥の翼をつけた子どもたちが舞う「迦陵頻」という舞楽が伝わっています。"],["美しい声のたとえ","美しい声のたとえとして「迦陵頻伽の声」という言い方があります。"]],
-"rel": [["ゆかりの存在",[["阿弥陀如来","極楽浄土の仏","amida"],["阿弥陀経","登場する経典","amidakyo"],["鳳凰","聖なる鳥","houou"]]]],
+"rel": [["ゆかりの存在",[["阿弥陀如来","極楽浄土の仏","amida"],["阿弥陀経","登場する経典","amidakyo"],["鳳凰","聖なる鳥","houou"],["天人","六道の住人","tennin"]]]],
 "src": "『阿弥陀経』ほか仏典、雅楽。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, Kalavinka, a celestial bird with a serene human upper body and colorful bird wings and tail, singing among lotus flowers in a pure land, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["安らぎ","癒やし"],[]],

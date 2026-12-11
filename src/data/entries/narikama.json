@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "岡山の吉備津神社では、釜で湯を沸かし、その鳴る音の大きさで吉凶を占う「鳴釜神事」が今も行われています。釜の下には吉備津彦命に退治された鬼・温羅の首が埋められ、その声が釜を鳴らすと伝わります。上田秋成の『雨月物語』「吉備津の釜」の題材にもなりました。",
 "secs": [["伝承について","妖怪の話は、地域や時代によって内容が大きく異なります。鳥山石燕の妖怪画には、石燕の創作とされるものも含まれます。"]],
-"rel": [["ゆかりの存在",[["鬼","温羅","oni"],["吉備津彦命","日本の神","kibitsuhiko"]]]],
+"rel": [["ゆかりの存在",[["鬼","温羅","oni"],["吉備津彦命","日本の神","kibitsuhiko"],["温羅","妖怪","ura"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, 鳴釜, Japanese yokai, eerie but not gory, 鳴る釜, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["迷い"]],

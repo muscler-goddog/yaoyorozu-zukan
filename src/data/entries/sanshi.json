@@ -1,7 +1,7 @@
 {
 "no": "B15780",
 "id": "sanshi",
-"name": "散脂大将（さんしたいしょう）",
+"name": "散脂大将",
 "yomi": "さんしたいしょう",
 "kind": "仏",
 "ch": "散",
@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "インドで財宝を守る夜叉の大将パーンチカのことで、毘沙門天に仕える八大夜叉大将の一人です。子どもを守る女神・鬼子母神の夫とされ、ガンダーラの彫刻には、二人が仲よく並んだ姿が多く残っています。千手観音を守る二十八部衆にも数えられ、仏法を守る力強い武将として描かれます。",
 "secs": [["夫婦の神","インドでは、財宝の神パーンチカと子育ての女神ハーリーティーの夫婦像が、豊かさと子宝の神として広く信仰されました。"],["金光明経","『金光明経』では、散脂大将がお経を聞く人を守ると誓う場面があります。"]],
-"rel": [["ゆかりの仏",[["鬼子母神","妻","kishimojin"],["毘沙門天","仕える仏","bishamon"],["千手観音","二十八部衆として守る","senju"]]]],
+"rel": [["ゆかりの仏",[["鬼子母神","妻","kishimojin"],["毘沙門天","仕える仏","bishamon"],["千手観音","二十八部衆として守る","senju"],["二十四諸天","天部","nijushishoten"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Pancika, a sturdy yaksha general in armor holding a spear and a money bag, standing beside his gentle wife with children, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","愛・ご縁"],["欲"]],

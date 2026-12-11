@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "狐と並ぶ化け上手で、頭に葉っぱをのせて人や物に化け、人をだましたり、からかったりするといわれます。狐の化かしがこわいものとして語られるのに対し、狸はどこかまぬけで愛嬌のある存在として描かれることが多いのが特徴です。",
 "secs": [["分福茶釜","群馬県館林の茂林寺に伝わる話で、茶釜に化けた狸が、見世物になって恩人を豊かにしたとされます。"],["四国の狸たち","四国には狸の話が特に多く、阿波（徳島）の狸合戦や、屋島の太三郎狸などが有名です。"],["信楽焼の狸","「他を抜く（たぬき）」の語呂合わせから、商売繁盛の縁起物としてお店の前に置かれます。"]],
-"rel": [["化けるなかま",[["のっぺらぼう","狢の化け姿","nopperabo"],["九尾の狐","狐の大妖怪","kyubi"]]]],
+"rel": [["化けるなかま",[["のっぺらぼう","狢の化け姿","nopperabo"],["九尾の狐","狐の大妖怪","kyubi"]]],["ゆかりの存在",[["足まがり","妖怪","ashimagari"],["豆狸","妖怪","mamedanuki"],["ムジナ","妖怪","mujina"]]]],
 "src": "各地の民間伝承、昔話。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a cheerful shape-shifting tanuki with a leaf on its head, drumming on its round belly under the full moon, half-transformed into a tea kettle, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
 "energy": [["遊び心","変化・再生"],["うそ"]],

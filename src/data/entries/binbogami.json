@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "家に住みついて、その家を貧しくしてしまうという神です。やせて青白い老人の姿で語られることが多く、怠け者の家を好むともいわれます。一方で、追い出すのではなく大切にもてなしたところ、福の神に変わったという昔話も各地に残っています。",
 "secs": [["貧乏神をまつる神社","東京都文京区の牛天神北野神社の境内にある太田神社は、貧乏神（黒闇天女）をまつり、貧乏を去らせてくれる神として信仰されています。"]],
-"rel": [["ゆかりの存在",[["座敷童子","福をもたらす妖怪","zashiki"],["疫病神","災いの神","yakubyogami"],["大黒天","福の神","daikoku"]]]],
+"rel": [["ゆかりの存在",[["座敷童子","福をもたらす妖怪","zashiki"],["疫病神","災いの神","yakubyogami"],["大黒天","福の神","daikoku"],["後神","妖怪","ushirogami"],["狐者異","妖怪","kowai"]]]],
 "src": "各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, a thin pale old man god in shabby robes sitting in the corner of a poor Edo house holding a tattered fan, warm lamplight, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生"],["怠け","欲"]],

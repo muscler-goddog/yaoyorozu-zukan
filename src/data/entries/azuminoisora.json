@@ -1,7 +1,7 @@
 {
 "no": "G01820",
 "id": "azuminoisora",
-"name": "安曇磯良（アヅミノイソラ）",
+"name": "安曇磯良",
 "yomi": "あづみのいそら",
 "kind": "神",
 "ch": "磯",
@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "博多湾の志賀島を本拠とした海人族・安曇氏の祖神とされます。中世の『八幡愚童訓』や『太平記』には、神功皇后が新羅へ渡るとき、海の底に住む磯良を呼び出そうとしたものの、顔にカキやアワビがついて醜いことを恥じて出てこなかったため、舞を舞うとようやく姿をあらわし、潮を満ち引きさせる干珠・満珠を竜宮から借りてきた、という話が語られます。",
 "secs": [],
-"rel": [["ゆかりの存在",[["綿津見神","安曇氏がまつる海の神","watatsumi"],["神功皇后","干珠・満珠を授けた","jingu"],["高良玉垂命","同じ神とする説がある","kora"]]]],
+"rel": [["ゆかりの存在",[["綿津見神","安曇氏がまつる海の神","watatsumi"],["神功皇后","干珠・満珠を授けた","jingu"],["高良玉垂命","同じ神とする説がある","kora"],["宇都志日金拆命","日本の神","utsushihikanasaku"]]]],
 "src": "志賀海神社の由緒、『八幡愚童訓』、『太平記』、海人族の伝承。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Azumi-no-Isora, a shy sea deity rising from the ocean floor with barnacles and seaweed on his face partly hidden by a veil, holding two luminous tide jewels, deep blue sea and coral, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感","豊かさ"],["孤独"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "伊予の松山に伝わる狸の総大将で、八百八匹の狸をひきいて松山城を守っていたといわれます。江戸時代の松山藩のお家騒動では、悪人の側について騒ぎを起こしたため、稲生武太夫という武士によって山の洞窟に封じ込められたと語られます。",
 "secs": [["今もまつられる","松山市の山口霊神は、封じ込められた刑部狸と八百八狸をまつるといわれています。"]],
-"rel": [["ゆかりの存在",[["化け狸","狸の妖怪","bakedanuki"],["芝右衛門狸","三名狸","shibaemon"],["団三郎狸","三名狸","danzaburo"]]]],
+"rel": [["ゆかりの存在",[["化け狸","狸の妖怪","bakedanuki"],["芝右衛門狸","三名狸","shibaemon"],["団三郎狸","三名狸","danzaburo"],["屋島の禿狸","妖怪","yashimanohageda"]]]],
 "src": "各地の民間伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, Gyobu-danuki, a dignified tanuki chief in samurai attire leading a large army of tanuki under a full moon near Matsuyama castle, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","遊び心"],["おごり"]],

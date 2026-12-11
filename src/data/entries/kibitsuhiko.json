@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "孝霊天皇の皇子で、『日本書紀』では崇神天皇が各地に送った四道将軍の一人として、西の吉備の国へ向かったとされます。岡山に伝わる話では、吉備の地で人々を苦しめた鬼・温羅を退治し、その首は吉備津神社の釜殿の下に埋められたといいます。この話は昔話「桃太郎」のもとになったともいわれ、吉備津神社では、釜の鳴る音で吉凶を占う鳴釜神事が今も行われています。",
 "secs": [],
-"rel": [["ゆかりの存在",[["鳴釜","吉備津神社の神事","narikama"],["鬼","退治した鬼","oni"]]]],
+"rel": [["ゆかりの存在",[["鳴釜","吉備津神社の神事","narikama"],["鬼","退治した鬼","oni"],["温羅","妖怪","ura"]]]],
 "src": "『古事記』『日本書紀』（四道将軍）、吉備津神社の由緒、『吉備津宮縁起』。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Kibitsuhiko, a valiant ancient prince with a great bow drawing two arrows at once against a demon, peach blossoms, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],["怒り"]],

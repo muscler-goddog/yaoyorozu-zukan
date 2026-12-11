@@ -4,12 +4,14 @@
   http://127.0.0.1:8000/main      GitHub main の最新版
   http://127.0.0.1:8000/chatgpt   GitHub chatgpt の最新版
   http://127.0.0.1:8000/local     手元の作業中ファイル（src/ 一式）
+  http://127.0.0.1:8000/claude-…  Claude の作業ブランチ（claude/…、main に未取り込みのもの）。一覧から開くと組み立てる
 
 公開用ファイルの組み立ては build.py と同じ処理（scripts/site_build.py）。ファイルは書き出さない（dist/ は変更しない）。
 データ分離前の版（src/data/entries/ が無いコミット）は、従来どおり1ファイルに組み立てて表示する（assemble.py）。
 変更を検知すると自動で再ビルドし、開いているページを自動リロードする。
   local         : src/・img/ の保存を2秒ごとに確認
   main/chatgpt  : 60秒ごとに git fetch して更新を確認
+  claude-…      : 一度開いたブランチは、main/chatgpt と同じく更新を確認
 """
 import argparse
 import base64
@@ -35,6 +37,7 @@ RELOAD = ('<script>(()=>{let v=null;setInterval(async()=>{try{const r=await fetc
           'const t=await r.text();if(v!==null&&t!==v)location.reload();v=t}catch(_){}},2000)})();</script>')
 
 state = {}  # name -> {'files': {パス: bytes}, 'ver': str, 'commit': str, 'error': str}
+branches = {}  # 'claude-…' -> {'ref': 'origin/claude/…', 'date': 'YYYY-MM-DD', 'title': 最新コミットの件名}
 TYPES = {'.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8',
          '.json': 'application/json', '.webp': 'image/webp', '.png': 'image/png', '.jpg': 'image/jpeg'}
 lock = threading.Lock()
@@ -101,23 +104,54 @@ def build(name, reader, make_src, ver, commit):
     print(f'[{time.strftime("%H:%M:%S")}] {name} を更新 {commit} {err}')
 
 
+def list_branches():
+    """main にまだ取り込まれていない claude/… ブランチ（新しい順）"""
+    out = {}
+    for line in git('for-each-ref', '--sort=-committerdate', '--format=%(refname:short)\t%(committerdate:short)\t%(subject)',
+                    'refs/remotes/origin/claude/', raw=True).splitlines():
+        ref, date, title = (line.split('\t') + ['', ''])[:3]
+        if not ref:
+            continue
+        merged = subprocess.run(['git', 'merge-base', '--is-ancestor', ref, 'origin/main'], cwd=ROOT,
+                                capture_output=True).returncode == 0
+        if not merged:
+            out['claude-' + ref[len('origin/claude/'):].replace('/', '-')] = {'ref': ref, 'date': date, 'title': title}
+    return out
+
+
+def build_ref(name, ref):
+    sha = git('rev-parse', '--short', ref)
+    if sha and state.get(name, {}).get('ver') != sha:
+        build(name, GitReader(sha), lambda: assemble_at(sha), sha, sha)
+
+
 def watch(fetch):
     last_fetch = 0
     while True:
         try:
             if fetch and time.time() - last_fetch > 60:
-                git('fetch', '-q', 'origin')
+                git('fetch', '-q', '--prune', 'origin')
                 last_fetch = time.time()
+                found = list_branches()
+                with lock:
+                    branches.clear()
+                    branches.update(found)
+                    for n in [n for n in state if n.startswith('claude-') and n not in found]:
+                        del state[n]  # 取り込み済み・削除されたブランチは消す
             for name, ref in REFS.items():
-                sha = git('rev-parse', '--short', ref)
-                if sha and state.get(name, {}).get('ver') != sha:
-                    build(name, GitReader(sha), lambda: assemble_at(sha), sha, sha)
+                build_ref(name, ref)
+            for name in [n for n in state if n in branches]:  # 一度開いたブランチだけ更新を確認
+                build_ref(name, branches[name]['ref'])
             mt = local_sig()
             if state.get('local', {}).get('ver') != mt:
                 build('local', LocalReader(), assemble, mt, '作業中（' + git('rev-parse', '--abbrev-ref', 'HEAD') + '）')
         except Exception as e:
             print('監視エラー：', e)
         time.sleep(2)
+
+
+def html_esc(t):
+    return t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
 
 
 class H(BaseHTTPRequestHandler):
@@ -132,6 +166,9 @@ class H(BaseHTTPRequestHandler):
 
     def do_GET(self):
         p = self.path.split('?')[0].strip('/')
+        name = p.partition('/')[0]
+        if name in branches and name not in state:  # 初めて開いたブランチはここで組み立てる
+            build_ref(name, branches[name]['ref'])
         with lock:
             if p.startswith('__v/'):
                 return self.send(state.get(p[4:], {}).get('ver', ''), 'text/plain')
@@ -146,9 +183,13 @@ class H(BaseHTTPRequestHandler):
                 if f is not None:
                     return self.send(f, TYPES.get(Path(rest or 'index.html').suffix, 'application/octet-stream'))
             if p == '':
-                rows = ''.join(f'<li><a href="/{n}/">{n}</a> … {s["commit"]} {s["error"]}</li>' for n, s in state.items())
+                rows = ''.join(f'<li><a href="/{n}/">{n}</a> … {s["commit"]} {s["error"]}</li>'
+                               for n, s in state.items() if not n.startswith('claude-'))
+                brs = ''.join(f'<li><a href="/{n}/">{n}</a> … {b["date"]} {html_esc(b["title"])}'
+                              f'{"" if n in state else "（開くと組み立てます。少し待ちます）"}</li>' for n, b in branches.items())
+                brs = f'<h2>Claude の作業ブランチ（main に未取り込み）</h2><ul>{brs}</ul>' if brs else ''
                 return self.send('<meta charset="utf-8"><title>八百万図鑑 プレビュー</title><h1>八百万図鑑 ローカルプレビュー</h1>'
-                                 f'<ul>{rows}</ul><p>変更は自動で反映されます。</p>' + RELOAD % '')
+                                 f'<ul>{rows}</ul>{brs}<p>変更は自動で反映されます。</p>' + RELOAD % '')
         self.send_response(404)
         self.end_headers()
 

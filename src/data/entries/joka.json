@@ -19,7 +19,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "中国神話の創造の女神で、上半身は人、下半身は蛇の姿で描かれます。世界に人間がいなかったころ、黄色い土をこねて人間を作ったといわれます。また、天を支える柱が折れて世界がくずれたとき、五色の石を溶かして天のほころびを修理しました。",
 "secs": [["伏羲とのペア","兄（夫とも）の伏羲と、蛇の尾をからませた姿で描かれることが多く、人間の祖先の夫婦神とされます。"]],
-"rel": [["ゆかりの存在",[["伏羲","兄・夫","fukki"],["イザナミ","日本の国生みの女神","izanami"]]]],
+"rel": [["ゆかりの存在",[["伏羲","兄・夫","fukki"],["イザナミ","日本の国生みの女神","izanami"],["胡喜媚","中国","kokibi"]]]],
 "src": "中国の古典（『山海経』『淮南子』『三国志演義』『西遊記』など）、各地の廟の由緒。",
 "prompt": "Traditional Chinese gongbi painting style with fine lines and mineral colors, Nuwa, a serene creator goddess with a human upper body and serpent tail, molding human figures from yellow clay and mending a cracked sky with five-colored stones, original design not based on any manga, anime or game, no text. --ar 3:4"
 }

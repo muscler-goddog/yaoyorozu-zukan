@@ -1,7 +1,7 @@
 {
 "no": "G00360",
 "id": "amenokoyane",
-"name": "天児屋命（アメノコヤネ）",
+"name": "天児屋命",
 "yomi": "あめのこやねのみこと",
 "kind": "神",
 "ch": "祝",
@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "天照大御神が天岩戸にこもったとき、岩戸の前で祝詞（のりと）を唱えた神です。天孫降臨にもお供しました。神事をつかさどった中臣氏、のちの藤原氏の祖先の神とされ、奈良の春日大社にまつられています。",
 "secs": [["春日大社の四柱","春日大社には、天児屋命のほか、タケミカヅチ・経津主神・比売神の四柱がまつられています。"]],
-"rel": [["ゆかりの神",[["タケミカヅチ","春日大社でともにまつられる","takemikazuchi"],["天照大御神","天岩戸","amaterasu"],["春日権現","神仏習合の神","kasuga"],["比売大神","日本の神","himegami"],["天種子命","日本の神","amenotaneko"]]],["ゆかりの曼荼羅",[["春日曼荼羅","垂迹曼荼羅","kasugamandara"]]],["ゆかりの存在",[["天押雲根命","子","amenooshikumone"]]]],
+"rel": [["ゆかりの神",[["タケミカヅチ","春日大社でともにまつられる","takemikazuchi"],["天照大御神","天岩戸","amaterasu"],["春日権現","神仏習合の神","kasuga"],["比売大神","日本の神","himegami"],["天種子命","日本の神","amenotaneko"],["櫛真智命","日本の神","kushimachi"]]],["ゆかりの曼荼羅",[["春日曼荼羅","垂迹曼荼羅","kasugamandara"]]],["ゆかりの存在",[["天押雲根命","子","amenooshikumone"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Ame-no-Koyane, a calm priestly deity in white Shinto robes reciting a sacred prayer scroll before a rock cave, sakaki branches and mirrors, soft dawn light, sacred and dignified, no text, no anime style. --ar 3:4",
 "sym": "祝詞、鹿"

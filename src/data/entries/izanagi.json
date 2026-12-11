@@ -1,7 +1,7 @@
 {
 "no": "G00070",
 "id": "izanagi",
-"name": "伊邪那岐命（イザナギ）",
+"name": "伊邪那岐命",
 "yomi": "いざなぎのみこと",
 "kind": "神",
 "ch": "岐",
@@ -18,7 +18,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "神世七代の最後に、妻のイザナミとともに現れた神です。二柱は天の沼矛で海をかきまぜて最初の島をつくり、そこで結婚して日本の島々と多くの神々を生みました。",
 "secs": [["国生み","天の浮橋に立った二柱が、天の沼矛で海をかきまぜて引き上げると、矛の先からしたたった塩が固まって「淤能碁呂島（おのごろじま）」ができました。二柱はこの島に降りて結婚し、淡路島をはじめとする日本の島々を生んだと古事記は伝えています。"],["黄泉の国と禊","火の神を生んだことで亡くなった妻イザナミを追って、イザナギは死者の国・黄泉の国へ向かいますが、変わり果てた妻の姿を見て逃げ帰ります。けがれを清めるため川で禊をしたとき、左目から天照大御神、右目から月読命、鼻から須佐之男命が生まれました。これが神社のお祓いのもとになったといわれます。"],["お多賀さん","滋賀県の多賀大社は「お伊勢参らばお多賀へ参れ、お伊勢お多賀の子でござる」とうたわれ、伊勢神宮の天照大御神の親神をまつる社として、延命長寿の信仰を集めてきました。"]],
-"rel": [["ゆかりの神",[["天照大御神","禊で生まれた娘","amaterasu"],["瀬織津姫","祓いの女神","seoritsu"],["底筒男命","神","sokotsutsunoo"],["中筒男命","神","nakatsutsunoo"],["表筒男命","神","uwatsutsunoo"],["伊豆能売","神","izunome"],["伊豆山権現","神仏習合の神","izusan"],["立山権現","神仏習合の神","tateyama"],["志那都比売神","日本の神","shinatsuhime"],["伊佐須美大神","日本の神","isasumi"]]]],
+"rel": [["ゆかりの神",[["天照大御神","禊で生まれた娘","amaterasu"],["瀬織津姫","祓いの女神","seoritsu"],["底筒男命","神","sokotsutsunoo"],["中筒男命","神","nakatsutsunoo"],["表筒男命","神","uwatsutsunoo"],["伊豆能売","神","izunome"],["伊豆山権現","神仏習合の神","izusan"],["立山権現","神仏習合の神","tateyama"],["志那都比売神","日本の神","shinatsuhime"],["伊佐須美大神","日本の神","isasumi"],["黄泉醜女","日本神話の鬼女","yomotsushikome"],["甕速日神","日本の神","mikahayahi"],["豊日別","日本の神","toyohiwake"],["飯依比古","日本の神","iiyorihiko"],["大野手比売","子","oonutehime"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Izanagi, the father deity in ancient Kofun-period white robes standing on a floating rainbow bridge, stirring the primordial sea with a jeweled spear, drops falling and forming an island, golden clouds, sacred and dignified, no text, no anime style. --ar 3:4",
 "energy": [["浄化"],["悲しみ"]],

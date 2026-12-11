@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "『道徳経（老子）』を書いたとされる古代の思想家・老子が神としてあがめられた姿で、道教の最高神「三清」の一人に数えられます。天界で八卦炉を使い、不老不死の薬「仙丹」を練っているといわれます。",
 "secs": [["孫悟空の目","『西遊記』では、天界で暴れた孫悟空が太上老君の八卦炉に49日間閉じこめられましたが、焼けるどころか煙で目が赤くなり、なんでも見通す「火眼金睛」を得たとされます。"]],
-"rel": [["ゆかりの存在",[["孫悟空","八卦炉に入れた","songoku"],["伏羲","八卦の神","fukki"]]]],
+"rel": [["ゆかりの存在",[["孫悟空","八卦炉に入れた","songoku"],["伏羲","八卦の神","fukki"],["金角・銀角","中国","kinkakuginkaku"]]]],
 "src": "中国の古典（『西遊記』など）、道教の伝承。",
 "prompt": "Traditional Chinese gongbi painting style with fine lines and mineral colors, Taishang Laojun, a serene white-bearded sage riding a green ox among clouds, an alchemical eight-trigram furnace glowing nearby, original design not based on any manga, anime or game, no text. --ar 3:4"
 }

@@ -1,7 +1,7 @@
 {
 "no": "G00390",
 "id": "kagutsuchi",
-"name": "火之迦具土神（カグツチ）",
+"name": "火之迦具土神",
 "yomi": "ひのかぐつちのかみ",
 "kind": "神",
 "ch": "火",
@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "イザナギとイザナミの子で、火そのものを神格化した神です。生まれるときに母イザナミがひどいやけどを負い、それがもとで亡くなってしまいました。悲しみ怒ったイザナギに斬られ、その血や体から、タケミカヅチをはじめ多くの神々が生まれたと伝えられます。",
 "secs": [["火伏せの神","火の神をしずめれば火事を防げると考えられ、秋葉神社や愛宕神社の「火迺要慎（ひのようじん）」のお札は、台所などに貼る防火のお守りとして親しまれています。"]],
-"rel": [["家族",[["イザナミ","母","izanami"],["イザナギ","父","izanagi"],["タケミカヅチ","血から生まれた神","takemikazuchi"]]],["ゆかりの存在",[["愛宕権現","神仏習合の神","atago"],["伊豆山権現","神仏習合の神","izusan"]]]],
+"rel": [["家族",[["イザナミ","母","izanami"],["イザナギ","父","izanagi"],["タケミカヅチ","血から生まれた神","takemikazuchi"]]],["ゆかりの存在",[["愛宕権現","神仏習合の神","atago"],["伊豆山権現","神仏習合の神","izusan"],["甕速日神","日本の神","mikahayahi"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Kagutsuchi, a fierce young fire god wreathed in roaring flames, born amid fire in an ancient landscape, embers and sparks rising, sacred and dignified, no text, no anime style. --ar 3:4",
 "energy": [["変化・再生"],["怒り"]],

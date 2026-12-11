@@ -20,7 +20,7 @@
 "shingon": [["阿閦如来の真言","オン・アキシュビヤ・ウン","「アキシュビヤ」は阿閦如来の名前（アクショービヤ）です"]],
 "shnote": "",
 "secs": [["五智如来と五つの智慧","金剛界曼荼羅の中心には、5つの智慧を表す5人の如来がいます。<div class=\"myth\"><div><h3>大日如来（中央）</h3><p>法界体性智：すべての智慧のおおもと</p></div><div><h3>阿閦如来（東）</h3><p>大円鏡智：鏡のようにありのままを映す</p></div><div><h3>宝生如来（南）</h3><p>平等性智：すべてを分けへだてなく見る</p></div><div><h3>阿弥陀如来（西）</h3><p>妙観察智：一人ひとりの違いを見きわめる</p></div><div><h3>不空成就如来（北）</h3><p>成所作智：なすべきことをやりとげる</p></div></div>"],["鏡のような智慧","阿閦如来の「大円鏡智」は、くもりのない大きな丸い鏡のように、すべてをありのままに映す智慧です。"],["会える場所","京都・東寺の講堂（立体曼荼羅）や五重塔の内部に、五智如来の一尊として祀られています。京都・安祥寺の五智如来像（平安時代）も知られています。"]],
-"rel": [["金剛界五仏",{"$ref":"R5"}],["金剛界曼荼羅のほとけ",{"$ref":"RKONGO"}]],
+"rel": [["金剛界五仏",{"$ref":"R5"}],["金剛界曼荼羅のほとけ",{"$ref":"RKONGO"}],["ゆかりの存在",[["五智如来","如来","gochinyorai"]]]],
 "src": "『金剛頂経』、東寺の情報。",
 "prompt": "Japanese esoteric Buddhist mandala painting, gold line work, deep blue, still and powerful.\nAshuku Nyorai (Akshobhya), Buddha of the East, seated in full lotus with the right hand touching the earth, calm unshakable expression, blue radiant halo, small elephants beneath the throne.\nBackground: mandala circle, eastern dawn light, vajra motifs.\nBlue, gold and white palette, symmetrical, no text, no modern elements, no anime style.\n--ar 3:4"
 }

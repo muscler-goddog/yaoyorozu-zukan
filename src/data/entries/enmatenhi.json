@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "死者の世界をつかさどる焔摩天の妃で、胎蔵界曼荼羅では、南方の焔摩天のそばに描かれます。焔摩天のまわりには、黒闇天、七母天、泰山府君などの眷属も並び、冥界の一族を形づくっています。単独でまつられることは少なく、くわしい伝承は多くありません。",
 "secs": [],
-"rel": [["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["ゆかりの存在",[["閻魔大王","夫（焔摩天）","enma"],["黒闇天","ともに描かれる眷属","kokuanten"],["七母天","ともに描かれる眷属","shichimoten"],["泰山府君","ともに描かれる眷属","taizanfukun"]]]],
+"rel": [["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}],["ゆかりの存在",[["閻魔大王","夫（焔摩天）","enma"],["黒闇天","ともに描かれる眷属","kokuanten"],["七母天","ともに描かれる眷属","shichimoten"],["泰山府君","ともに描かれる眷属","taizanfukun"],["焔摩天","夫","enmaten"]]]],
 "src": "『大日経』具縁品、現図胎蔵曼荼羅（外金剛部院）の尊名。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist painting with gold leaf and mineral pigments, Enma-ten-hi, a solemn dignified goddess consort beside the lord of the underworld riding a water buffalo, mandala border, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["恐れ"]],

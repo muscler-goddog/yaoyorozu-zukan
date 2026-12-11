@@ -1,7 +1,7 @@
 {
 "no": "G00860",
 "id": "ajisuki",
-"name": "阿遅鉏高日子根神（アジスキタカヒコネ）",
+"name": "阿遅鉏高日子根神",
 "yomi": "あぢすきたかひこねのかみ",
 "kind": "神",
 "ch": "鉏",
@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "オオクニヌシと宗像の多紀理毘売命の子です。友人の天若日子の葬儀に出かけると、顔がそっくりだったため、家族に「生きていた」と抱きつかれました。死者とまちがえられたことに怒り、剣で喪屋を切り倒して飛び去ったといわれます。名前の「鉏（すき）」は農具を表し、農耕の神、雷の神とも考えられています。",
 "secs": [["夷振","このとき、妹の下照比売が兄の名を人々に知らせるためにうたった歌が「夷振（ひなぶり）」です。"],["高鴨神社","奈良の高鴨神社は、全国の鴨（加茂）社の総本社ともいわれる古い神社です。"]],
-"rel": [["家族",[["大国主命","父","okuninushi"],["下照比売","妹","shitateru"],["田心姫神","母とされる","tagorihime"]]],["ゆかりの神",[["天若日子","そっくりだった","amenowakahiko"]]]],
+"rel": [["家族",[["大国主命","父","okuninushi"],["下照比売","妹","shitateru"],["田心姫神","母とされる","tagorihime"]]],["ゆかりの神",[["天若日子","そっくりだった","amenowakahiko"],["賀夜奈流美命","日本の神","kayanarumi"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Ajisuki-takahikone, a fierce young thunder god swinging a sword and cutting down a mourning hut, lightning flashing, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "鉏（すき）、雷"

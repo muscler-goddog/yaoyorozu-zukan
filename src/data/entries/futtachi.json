@@ -1,7 +1,7 @@
 {
 "no": "Y02010",
 "id": "futtachi",
-"name": "経立（ふったち）",
+"name": "経立",
 "yomi": "ふったち",
 "kind": "妖怪",
 "ch": "経",
@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "東北で、長く生きて年を経た動物を経立と呼びました。『遠野物語』によると、猿の経立は人によく似ていて女性を好み、松脂を毛に塗って砂をつけているので体は鎧のように固く、鉄砲の弾も通らないといいます。御犬（狼）の経立も恐れられ、子どもが泣くと「猿の経立が来る」とおどかすこともあったそうです。",
 "secs": [],
-"rel": [["ゆかりの存在",[["山男","遠野物語の山の怪","yamaotoko"],["猫又","年を経て化ける動物","nekomata"]]]],
+"rel": [["ゆかりの存在",[["山男","遠野物語の山の怪","yamaotoko"],["猫又","年を経て化ける動物","nekomata"],["鬼熊","妖怪","onikuma"]]]],
 "src": "柳田国男『遠野物語』（1910年）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Ukiyo-e inspired yokai painting with muted colors, eerie but not gory, Futtachi, an ancient monkey with fur hardened by pine resin and sand standing on a snowy Tohoku mountain ridge, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],["恐れ"]],

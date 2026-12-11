@@ -19,7 +19,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "陽炎（かげろう）を神格化した女神です。陽炎は目に見えても捕まえることができず、傷つけることもできないことから、敵に姿を見られず、災いから身を守ってくれる守護神として、戦国時代の武士たちにあつく信仰されました。イノシシに乗った姿で表されることが多い神さまです。",
 "secs": [["イノシシの神さま","イノシシに乗ることから、亥年の人の守り神や、イノシシ（猪）にちなんだお守りが授けられるお寺もあります。"]],
-"rel": [["勝負の守り",[["毘沙門天","戦いの守り","bishamon"],["八幡神","武運の神","hachiman"]]]],
+"rel": [["勝負の守り",[["毘沙門天","戦いの守り","bishamon"],["八幡神","武運の神","hachiman"]]],["ゆかりの存在",[["二十四諸天","天部","nijushishoten"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting, gold leaf and mineral pigments, Marishiten, a shimmering goddess of heat haze with multiple arms holding a fan and weapons, riding a wild boar through a mirage of golden light, solemn and respectful, no text, no anime style. --ar 3:4",
 "sym": "陽炎、猪"

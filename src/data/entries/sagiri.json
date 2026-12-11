@@ -1,7 +1,7 @@
 {
 "no": "G01200",
 "id": "sagiri",
-"name": "天之狭霧神・国之狭霧神（サギリ）",
+"name": "天之狭霧神・国之狭霧神",
 "yomi": "あめのさぎりのかみ・くにのさぎりのかみ",
 "kind": "神",
 "ch": "霧",
@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "大山津見神と鹿屋野比売神から生まれた八柱の神のうち、霧をつかさどる一対の神です。「さ」は境目、「ぎり」は霧を表すとされ、山と野の境に立ちこめる霧の神と考えられています。霧は見通しを悪くする一方で、大切なものを隠して守るはたらきもあります。",
 "secs": [["霧と迷い","同じとき生まれた大戸惑子神・大戸惑女神は「迷う」ことの神で、霧の神とあわせて、山で道に迷う怖さを伝えているともいわれます。"],["霧の島","日本は古く「霧の立つ国」とも詠まれ、霧は神の気配そのものと感じられてきました。"]],
-"rel": [["ゆかりの神",[["大山津見神","父","oyamatsumi"],["鹿屋野比売神","母","kayanohime"],["天之狭土神・国之狭土神","兄弟","sazuchi"]]]],
+"rel": [["ゆかりの神",[["大山津見神","父","oyamatsumi"],["鹿屋野比売神","母","kayanohime"],["天之狭土神・国之狭土神","兄弟","sazuchi"],["遠津山岬多良斯神","日本の神","tootsuyamasakitarashi"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, two serene deities veiled in drifting silver mist between mountain ridges and meadows, soft dawn glow, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["安らぎ","直感"],["迷い","恐れ"]],

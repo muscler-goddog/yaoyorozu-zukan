@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "橋のたもとにまつられ、外から悪いものが入ってこないよう守る女神です。京都・宇治橋の橋姫が特に有名です。一方で、『平家物語』の剣巻などでは、夫の心変わりを恨んで宇治川にひたり、生きながら鬼になった女として語られています。",
 "secs": [["縁切り","嫉妬深い女神という言い伝えから、宇治の橋姫神社は縁切りにご利益があるともいわれます。"]],
-"rel": [["ゆかりの存在",[["鬼","鬼になった女","oni"],["瀬織津姫","橋姫と同一視されることも","seoritsu"]]]],
+"rel": [["ゆかりの存在",[["鬼","鬼になった女","oni"],["瀬織津姫","橋姫と同一視されることも","seoritsu"],["鬼女","妖怪","kijo"]]]],
 "src": "各地の民間伝承、妖怪画。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, Hashihime, an elegant Heian court lady standing by an old wooden bridge over a misty river at night, a faint demonic aura, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
 "energy": [[],["嫉妬","執着"]],

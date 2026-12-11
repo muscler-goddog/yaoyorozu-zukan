@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "中国・山東省の泰山は、死者の魂が帰る山と考えられ、その神は人の寿命や生死を記した帳簿をもつと信じられました。仏教とともに日本に伝わると、密教では焔摩天に従う神とされ、陰陽道では最も重要な神の一つとして、寿命をのばす「泰山府君祭」が行われました。安倍晴明がこの祭りで、師の身代わりになろうとした弟子の命を救った話が『今昔物語集』に伝わります。京都・赤山禅院の赤山明神は泰山府君と同じ神とされ、十王の泰山王もこの神に由来します。",
 "secs": [],
-"rel": [["ゆかりの存在",[["赤山明神","同じ神とされる","sekizanmyojin"],["泰山王","十王の一人として","taizano"],["閻魔大王","密教で従う天","enma"],["安倍晴明","泰山府君祭を行った","seimei"],["碧霞元君","泰山の女神","hekikagenkun"],["司命・司録","仕える冥界の役人","shimyoshiroku"]]]],
+"rel": [["ゆかりの存在",[["赤山明神","同じ神とされる","sekizanmyojin"],["泰山王","十王の一人として","taizano"],["閻魔大王","密教で従う天","enma"],["安倍晴明","泰山府君祭を行った","seimei"],["碧霞元君","泰山の女神","hekikagenkun"],["司命・司録","仕える冥界の役人","shimyoshiroku"],["焔摩天","天部","enmaten"]]]],
 "src": "陰陽道の祭文、『今昔物語集』、密教の焔摩天供の資料、赤山禅院の資料。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Taizan Fukun, the majestic Chinese god of Mount Tai in imperial robes and crown, holding a register of human lifespans, misty sacred mountain peaks behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","変化・再生"],["恐れ"]],

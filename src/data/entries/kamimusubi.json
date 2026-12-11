@@ -18,7 +18,7 @@
 "gnote": {"$ref":"KNOTE"},
 "lead": "造化三神の一柱で、高御産巣日神と対になって、地の側の生成の力を担うとされます。古事記では、とくに出雲の神々を助ける場面で活躍し、命を生み育て、よみがえらせる母のような神として描かれています。",
 "secs": [["大国主神をよみがえらせる","兄弟の神々にだまされ、焼けた大岩で命を落とした大国主神（オオナムヂ）のために、母神の願いを聞いた神産巣日神は、赤貝の女神と蛤の女神を送りました。二柱の女神が貝の粉と汁で手当てをすると、大国主神は元通りの立派な若者によみがえりました。"],["五穀の種","スサノオに殺された食べ物の女神・大気都比売神の体から、稲・粟・小豆・麦・大豆などが生まれました。神産巣日神はこれを種として取らせたと古事記は伝えています。"],["少名毘古那神の親","大国主神とともに国づくりをした小さな神・少名毘古那神は、神産巣日神の子とされます。"]],
-"rel": [["別天津神",{"$ref":"RKOTO"}],["ゆかりの神",[["大黒天","大国主神と同一視される","daikoku"]]]],
+"rel": [["別天津神",{"$ref":"RKOTO"}],["ゆかりの神",[["大黒天","大国主神と同一視される","daikoku"],["天道根命","日本の神","amenomichine"],["伎比佐加美高日子命","日本の神","kihisakamitakahiko"],["多久頭魂神","日本の神","takuzudama"],["真玉著玉之邑日女命","子","matamatsukutamanomurahime"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, the motherly deity of life and regeneration, a gentle radiant goddess in green and white ancient robes, holding glowing seeds of five grains, shells of red clam and hamaguri clam glowing beside her, healing light flowing over a young god, sacred and serene, primordial cosmos, no text, no anime style. --ar 3:4",
 "sym": "生成の力、貝の女神を遣わす"

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "長生きした猫が不思議な力を得て化けるとされた妖怪で、人の姿に化けたり、夜中に行灯の油をなめたりするといわれます。佐賀の「鍋島の化け猫騒動」は歌舞伎や講談で広く知られました。しっぽが二つに分かれた猫又と重ねられることもあります。",
 "secs": [["伝承について","妖怪や妖精の話は、地域や時代によって内容が大きく異なります。"]],
-"rel": [["ゆかりの妖怪",[["猫又","しっぽの分かれた猫","nekomata"],["大蝦蟇","妖怪","ogama"]]]],
+"rel": [["ゆかりの妖怪",[["猫又","しっぽの分かれた猫","nekomata"],["大蝦蟇","妖怪","ogama"]]],["ゆかりの存在",[["旧鼠","妖怪","kyuso"]]]],
 "src": "鳥山石燕『画図百鬼夜行』ほか江戸時代の妖怪画、各地の民間伝承。",
 "prompt": "Edo-period yokai scroll painting style, eerie but not gory, 化け猫, a Japanese yokai, 行灯, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","直感"],["執着"]],

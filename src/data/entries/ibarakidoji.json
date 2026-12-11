@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "大江山の酒呑童子に仕えた鬼の中でいちばん強いとされます。京の一条戻橋（または羅生門）で渡辺綱と戦い、片腕を切り落とされました。綱が腕を箱に入れて物忌みをしていると、綱の伯母（養母とも）に化けて訪ね、腕を見せてもらったすきに取り返して空へ逃げたと伝わります。",
 "secs": [["能や歌舞伎に","この話は能『羅生門』や歌舞伎『茨木』の題材になり、広く知られています。"]],
-"rel": [["ゆかりの存在",[["酒呑童子","主","shutendoji"],["鬼","日本の鬼","oni"]]]],
+"rel": [["ゆかりの存在",[["酒呑童子","主","shutendoji"],["鬼","日本の鬼","oni"],["鬼童丸","鬼","kidomaru"],["羅城門の鬼","妖怪","rajomonnooni"]]]],
 "src": "御伽草子、謡曲『羅生門』、各地の伝承。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, eerie but not gory, Ibaraki-doji, a fierce female-faced oni flying away into storm clouds clutching a severed arm, a samurai on a bridge below, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["執着","怒り"]],

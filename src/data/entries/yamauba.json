@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "山奥にすむ老婆の妖怪で、山に迷いこんだ人を家に招き入れて食べようとする、こわい話が各地に伝わっています。一方で、足柄山で金太郎を育てた母とされるなど、山の神の面影をもつやさしい存在としても語られてきました。",
 "secs": [["三枚のお札","山姥に追いかけられた小僧さんが、和尚さんにもらった三枚のお札を一枚ずつ投げて、川や山を出して逃げきる昔話です。"],["金太郎のお母さん","浄瑠璃や歌舞伎では、足柄山の山姥が怪力の子・金太郎を育て、金太郎はのちに源頼光の四天王・坂田金時になったと語られます。"]],
-"rel": [["山の仲間",[["天狗","山の神","tengu"],["鬼","山の怪物","oni"]]]],
+"rel": [["山の仲間",[["天狗","山の神","tengu"],["鬼","山の怪物","oni"]]],["ゆかりの存在",[["鬼熊","妖怪","onikuma"],["七尋女房","妖怪","nanatsuhiro"],["鬼女","妖怪","kijo"]]]],
 "src": "各地の昔話、浄瑠璃『嫗山姥』。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, a wild-haired mountain crone yokai with long white hair standing at the door of a lonely hut deep in a misty mountain forest, a small boy in a red bib in the distance, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
 "energy": [["豊かさ","守護"],["孤独","怒り"]]

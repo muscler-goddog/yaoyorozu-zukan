@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "平安時代、京都の大江山を根城にして、都から人をさらったといわれる鬼の頭領です。源頼光と四天王たちは山伏に変装して酒呑童子の館にもぐりこみ、神からもらった毒の酒「神便鬼毒酒」で酔わせて退治したと伝えられます。",
 "secs": [["首塚大明神","京都の老ノ坂には、酒呑童子の首を埋めたという首塚大明神があり、首から上の病気にご利益があるといわれています。"]],
-"rel": [["鬼のなかま",[["鬼","鬼","oni"],["土蜘蛛","頼光が退治","tsuchigumo"]]],["ゆかりの存在",[["伊吹大明神","日本の神","ibuki"]]]],
+"rel": [["鬼のなかま",[["鬼","鬼","oni"],["土蜘蛛","頼光が退治","tsuchigumo"]]],["ゆかりの存在",[["伊吹大明神","日本の神","ibuki"],["鬼童丸","鬼","kidomaru"],["羅城門の鬼","妖怪","rajomonnooni"]]]],
 "src": "『大江山絵詞』、御伽草子『酒呑童子』。",
 "prompt": "Edo-period ukiyo-e woodblock print style inspired by Toriyama Sekien, Shuten-doji, a mighty red oni chieftain feasting with sake cups in a mountain fortress at night, samurai disguised as mountain monks entering, aged washi paper texture, original design not based on any manga or anime, no text. --ar 3:4",
 "energy": [["勇気"],["欲","おごり"]],

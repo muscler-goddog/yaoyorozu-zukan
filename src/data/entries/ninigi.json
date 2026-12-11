@@ -1,7 +1,7 @@
 {
 "no": "G00130",
 "id": "ninigi",
-"name": "邇邇芸命（ニニギ）",
+"name": "邇邇芸命",
 "yomi": "ににぎのみこと",
 "kind": "神",
 "ch": "穂",
@@ -17,7 +17,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "天照大御神の孫で、祖母から三種の神器を授けられ、多くの神々を従えて高天原から日向の高千穂の峰に降りた神です。これを「天孫降臨」といいます。名前には稲穂がにぎにぎしく実るという意味があるとされます。",
 "secs": [["天孫降臨","道案内に猿田彦が現れ、アメノウズメらの神々がお供をしました。天照大御神は「この鏡を私だと思ってまつりなさい」と八咫鏡を授けたと伝えられます。"],["サクヤヒメとの結婚","地上でコノハナサクヤヒメと出会って結婚しました。その子孫が初代の神武天皇へとつながっていくと神話は語ります。"]],
-"rel": [["ゆかりの存在",[["天照大御神","祖母","amaterasu"],["コノハナサクヤヒメ","妻","konohana"],["猿田彦","道案内","sarutahiko"],["3","三種の神器","n3"],["箱根権現","神仏習合の神","hakone"],["若一王子","神道・神仏習合","nyakuichioji"],["万幡豊秋津師比売命","親","yorozuhata"]]]],
+"rel": [["ゆかりの存在",[["天照大御神","祖母","amaterasu"],["コノハナサクヤヒメ","妻","konohana"],["猿田彦","道案内","sarutahiko"],["3","三種の神器","n3"],["箱根権現","神仏習合の神","hakone"],["若一王子","神道・神仏習合","nyakuichioji"],["万幡豊秋津師比売命","親","yorozuhata"],["天忍日命","日本の神","amenooshihi"],["天津久米命","日本の神","amatsukume"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Ninigi, a young noble deity descending from heaven on clouds onto a mountain peak, holding a bundle of golden rice ears, the sacred mirror, sword and jewel floating beside him, gods following in procession, sacred and dignified, no text, no anime style. --ar 3:4",
 "sym": "稲穂、三種の神器"
