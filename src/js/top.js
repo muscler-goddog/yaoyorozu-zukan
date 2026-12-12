@@ -273,7 +273,7 @@ const spNavSync=()=>{const n=$("spnav");if(!n)return;const fav=vdFavMode&&!locat
  n.querySelector("[data-spnav=fav]").setAttribute("aria-pressed",String(fav))};
 const vdSyncFav=()=>{$("fav-open").setAttribute("aria-pressed",String(vdFavMode));spNavSync();document.querySelectorAll("[data-vd-fav]").forEach(b=>{const yes=vdFavorites.has(b.dataset.vdFav),label=yes?"お気に入り解除":"お気に入り登録";b.setAttribute("aria-pressed",String(yes));b.setAttribute("aria-label",label);b.title=label});document.querySelectorAll(".vd-storage").forEach(b=>b.hidden=vdStorageOK)};
 const vdLeaveFav=()=>{vdFavMode=false;vdSyncFav()};
-const vdScrollFav=()=>$("count")?.scrollIntoView({block:"start"});
+const vdScrollFav=()=>window.scrollTo(0,0);
 const CARD_BATCH_SIZE=36;
 let cardObserver=null;
 const stopCardObserver=()=>{cardObserver?.disconnect();cardObserver=null};
@@ -448,9 +448,7 @@ const top=(showKinship=false)=>{
 </div></div>
 <div id="nyrow" aria-label="気持ちや願いから探す" role="group">${needPicker("top",gn)}<div id="mood-story" aria-live="polite"></div></div>
 <section id="collection" hidden aria-label="お気に入り">
- <div class="art-heading"><h2>お気に入り</h2><div role="group" aria-label="画風">
- <button type="button" data-style="normal">通常</button><button type="button" data-style="modern">現代アート</button>
- </div></div>
+ <div class="art-heading"><h2>お気に入り</h2><button type="button" data-spnav="zukan">図鑑に戻る →</button></div>
  <div class="art-row"></div>
 </section>
 <div class="catalog-title"><h2>図鑑一覧</h2><button type="button" data-open-s>詳細検索　→</button></div>

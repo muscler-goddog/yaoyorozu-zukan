@@ -2086,12 +2086,16 @@ body.vd-fav .morning,body.vd-fav #app .catalog-title{display:none}
 #collection{width:90%;max-width:1140px;margin:0 auto 28px;border-top:1px solid var(--line);font-family:var(--book-font)}
 .art-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:21px 0}
 .art-heading h2{margin:0;font:21px var(--book-font);letter-spacing:.1em}
-.art-heading [role=group]{display:flex;border:1px solid var(--line);border-radius:24px;padding:3px}
-.art-heading button{font:14px var(--book-font);background:none;border:none;border-radius:22px;padding:8px 18px;color:var(--ink);min-height:38px}
-.art-heading button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.art-heading button{display:none;background:none;color:var(--gold);border:0;min-height:44px;font:14px var(--book-font)}
+body.vd-fav #app :is(.tabbar,.listtop,#nyrow,.catalog-title,.morning){display:none!important}
+body.vd-fav .art-heading button{display:block}
+body.vd-fav #collection{border:0;padding-bottom:80px}
+body.vd-fav .art-row{flex-wrap:wrap;justify-content:center}
+body.vd-fav .art-row a{flex-basis:min(100%,clamp(270px,32vw,380px))}
+body.vd-fav .art-row b{font-size:21px}
 .art-row{display:flex;justify-content:safe center;gap:clamp(14px,2vw,26px);overflow-x:auto;scroll-snap-type:x proximity;padding:4px 2px 14px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
-.art-row a{flex:0 0 clamp(138px,16vw,202px);min-width:0;text-align:center;scroll-snap-align:start;text-decoration:none;color:var(--ink);overflow-wrap:anywhere}
-.art-row b{display:block;margin-top:12px;letter-spacing:.08em;font-weight:500}
+.art-row a{flex:0 0 clamp(222px,26vw,310px);min-width:0;text-align:center;scroll-snap-align:start;text-decoration:none;color:var(--ink);overflow-wrap:anywhere}
+.art-row b{display:block;margin-top:12px;font-size:18px;letter-spacing:.08em;font-weight:500}
 .art-print{position:relative;aspect-ratio:3/4;border:1px solid var(--line);display:grid;place-items:center;background:var(--panel);outline:1px solid var(--line);outline-offset:-6px}
 .art-print .esym{display:grid;place-items:center;position:static;width:36%;height:auto;color:var(--gold);transform:none}
 .art-print svg{width:100%;height:auto}
