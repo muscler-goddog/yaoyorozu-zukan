@@ -1,20 +1,43 @@
 /* ---------- top page ---------- */
+/* 悩みは一覧と検索ダイアログで同じ開閉部品を使用する。 */
+const needPicker=(prefix,selected)=>{
+ const groups=[["光（陽）","エネルギーを求める",NAYAMI.slice(0,12)],["影（陰）","感情と向き合う",NAYAMI.slice(12)]];
+ return '<div class="need-picker"><div class="need-switch">'+groups.map(([title,desc,items],i)=>
+  `<button type="button" aria-expanded="${items.some(t=>t.name===selected)}" aria-controls="${prefix}-needs-${i}" data-need="${i}"><strong>${title}</strong><span>${desc}</span></button>`).join("")+'</div>'+
+ groups.map(([title,,items],i)=>`<div id="${prefix}-needs-${i}" class="${prefix==="top"?"nyb":"snyg"}" role="group" aria-label="${title}" ${items.some(t=>t.name===selected)?"":"hidden"}>${items.map(t=>`<button type="button" data-ny="${esc(t.name)}" aria-pressed="${t.name===selected}" style="--nc:${t.col}">${esc(t.name)}</button>`).join("")}</div>`).join("")+'</div>';
+};
+const toggleNeed=ev=>{
+ const b=ev.target.closest("button[data-need]");
+ if(!b)return false;
+ const expand=b.getAttribute("aria-expanded")!=="true";
+ for(const item of b.closest(".need-switch").children){
+  const open=item===b&&expand;
+  item.setAttribute("aria-expanded",String(open));
+  $(item.getAttribute("aria-controls")).hidden=!open;
+ }
+ return true;
+};
 const kd=e=>e.kind==="世界の神話"?"神":e.kind;
 const has=(e,t)=>e.tags.some(x=>x.includes(t));
 const cls=(e,t)=>!!e.facts[0]&&e.facts[0][1].includes(t);
 const shinto=e=>e.facts[0]&&e.facts[0][1].includes("神道");
+const splitOther=(eligible,groups)=>{
+ const byName=new Map(Object.entries(groups).flatMap(([group,names])=>names.map(name=>[name,group])));
+ return [...Object.keys(groups),"そのほか"].map(group=>[group,e=>eligible(e)&&(byName.get(e.name)||"そのほか")===group]);
+};
+const extraKinds={"感情":["感情"],"時間・運命":["存在の流れ"],"心・意識":["意識の働き"],"人生・価値":["価値・原理"],"人生・運命":["存在の流れ"],"哲学":["東洋哲学","西洋哲学","深層心理・象徴"],"哲学者":["古代ギリシャ・西洋","近代・現代西洋","東洋思想","神秘思想・錬金術"],"文字":["梵字（種子）","神代文字","ヘブライ文字","オガム文字"],"ルーン文字":["フレイのアエッティル","ヘイムダルのアエッティル","テュールのアエッティル"]};
 const TABS=[
  ["すべて",e=>true,[]],
  ["神",e=>e.kind==="神"||e.kind==="世界の神話",[["日本神話",e=>e.kind==="神"&&(shinto(e)||cls(e,"神仏習合")||e.id==="ebisu")],["ギリシャ神話",e=>e.tags.includes("ギリシャ神話")],["北欧神話",e=>e.tags.includes("北欧神話")],["エジプト神話",e=>e.tags.includes("エジプト神話")],["ケルト神話",e=>e.tags.includes("ケルト神話")],["インド神話",e=>cls(e,"ヒンドゥー")||e.tags.includes("インド神話")],["メソポタミア神話",e=>e.tags.includes("メソポタミア神話")],["中国神話",e=>e.tags.includes("中国神話")||["fukurokuju","jurojin"].includes(e.id)],["朝鮮・チベット",e=>e.tags.includes("朝鮮神話")||e.tags.includes("チベット")],["中央アジア・シベリア",e=>e.tags.includes("中央アジア・シベリア神話")],["アイヌ",e=>e.tags.includes("アイヌ神話")],["東南アジア",e=>e.tags.includes("東南アジア神話")],["オセアニア",e=>e.tags.some(t=>/ハワイ|ポリネシア|マオリ|アボリジニ|メラネシア/.test(t))],["南北アメリカ",e=>(e.tags.includes("中南米・太平洋")&&!e.tags.some(t=>/ハワイ|ポリネシア|マオリ|アボリジニ|メラネシア/.test(t)))||e.tags.includes("北米先住民")||e.tags.includes("イヌイット神話")],["アフリカ",e=>e.tags.includes("アフリカ神話")],["中東・西アジア",e=>["ペルシャ神話","カナン神話","ヒッタイト神話","フェニキア神話","アルメニア神話","アラビア神話"].some(t=>e.tags.includes(t))],["ヨーロッパ各地",e=>["スラヴ神話","バルト神話","フィンランド神話","ローマ神話","エトルリア神話"].some(t=>e.tags.includes(t))],["人神",e=>e.tags.includes("人神")]]],
  ["仏",e=>e.kind==="仏",[["如来",e=>cls(e,"如来")],["菩薩",e=>cls(e,"菩薩")],["明王",e=>cls(e,"明王")],["天部",e=>cls(e,"天部")],["羅漢",e=>cls(e,"羅漢")||cls(e,"仏弟子")],["祖師・高僧",e=>cls(e,"祖師")],["曼荼羅",e=>cls(e,"仏（曼荼羅")],["お経",e=>cls(e,"お経")]]],
- ["天使",e=>kd(e)==="天使",[["聖書の三大天使",e=>["michael","gabriel","raphael"].includes(e.id)],["エノク書",e=>has(e,"エノク書")],["天使の九階級",e=>has(e,"天使の九階級")],["そのほか",e=>!["michael","gabriel","raphael"].includes(e.id)&&!has(e,"エノク書")&&!has(e,"天使の九階級")]]],
+ ["天使",e=>kd(e)==="天使",[["聖書の三大天使",e=>["michael","gabriel","raphael"].includes(e.id)],["エノク書",e=>has(e,"エノク書")],["天使の九階級",e=>has(e,"天使の九階級")],...splitOther(e=>!["michael","gabriel","raphael"].includes(e.id)&&!has(e,"エノク書")&&!has(e,"天使の九階級"),{"大天使・七大天使":["メタトロン","サンダルフォン","ジョフィエル","チャミュエル","ザドキエル","ハニエル","ラジエル","アリエル","バラキエル","イェフディエル","ザフキエル（ツァフキエル）"],"イスラムの天使":["アズラエル","イスラーフィール","マーリク","ハールートとマールート","ムンカルとナキール"],"カバラの72天使":["ヴェフヤー","イェリエル","シタエル","エレミヤー","マハシア","レラエル","アカイヤー","カヘテル","ハジエル","アラディア","ラウヴィヤー","ハハイヤー","イェザレル","メバヘル","ハリエル","ハカミヤー","ラヴィヤー","カリエル","レウヴィヤー","パハリヤー","ネラカエル","イェイアイエル","メラヘル","ハフイヤー","ニターイヤー","ハーイヤー","イェラテル","セエヒヤー","レイイエル","オマエル","レカベル","ヴァサリアー","イェフヤー","レハヒヤー","カヴァキヤー","メナデル","アニエル","ハアミヤー","レハエル","イェイアゼル","ハハヘル","ミカエル（72の守護天使）","ヴェウリアー","イェラヒヤー","セアリヤー","アリエル（72の守護天使）","アサリアー","ミハエル","ヴェフエル","ダニエル（72の守護天使）","ハハシヤー","イマミヤー","ナナエル","ニタエル","メバヒヤー","ポイエル","ネマミヤー","イェイアレル","ハラヘル","ミツラエル","ウマベル","イアハヘル","アナウエル","メヒエル","ダマビヤー","マナケル","エイアエル","ハブイヤー","ロシェル","ジャバミヤー","ハイアイエル","ムミヤー"]})]],
  ["悪魔",e=>kd(e)==="悪魔",[["ソロモン72柱",e=>has(e,"ソロモン72柱")],["キリスト教悪魔",e=>e.tags.includes("キリスト教")],["グリモワール系",e=>e.tags.includes("グリモワール")],["堕天使",e=>e.tags.includes("堕天使")],["世界の悪魔",e=>e.tags.includes("世界の悪魔")]]],
  ["宇宙的存在",e=>kd(e)==="宇宙的存在",[["星の存在",e=>has(e,"宇宙的存在（スピリチュアル）")],["UFO・伝説",e=>!has(e,"宇宙的存在（スピリチュアル）")]]],
  ["妖怪",e=>e.kind==="妖怪",[["日本妖怪",e=>!["西洋の妖精","中国妖怪","世界の妖怪","都市伝説","精霊"].some(t=>e.tags.includes(t))],["中国妖怪",e=>e.tags.includes("中国妖怪")],["世界の妖怪",e=>e.tags.includes("世界の妖怪")],["欧州妖精",e=>e.tags.includes("西洋の妖精")&&!e.tags.includes("精霊")],["都市伝説",e=>e.tags.includes("都市伝説")],["精霊",e=>e.tags.includes("精霊")]]],
  ["神獣・霊獣",e=>e.kind==="神獣・霊獣",[["四神",e=>e.tags.includes("四神")],["東洋",e=>e.tags.includes("東洋")&&!e.tags.includes("四神")],["西洋",e=>e.tags.includes("西洋")]]],
  ["神使",e=>e.kind==="神使",[["獣",e=>e.tags.includes("獣")],["鳥",e=>e.tags.includes("鳥")],["水辺・その他",e=>e.tags.includes("水辺・その他")]]],
  ["花",e=>e.kind==="花",[["日本の花",e=>e.tags.includes("日本の花")],["仏教の花",e=>e.tags.includes("仏教の花")],["世界の花",e=>e.tags.includes("世界の花")]]],
- ["パワーストーン",e=>e.kind==="パワーストーン",[["誕生石",e=>e.tags.some(t=>t.endsWith("月の誕生石"))],["そのほか",e=>!e.tags.some(t=>t.endsWith("月の誕生石"))]]],
+ ["パワーストーン",e=>e.kind==="パワーストーン",[["誕生石",e=>e.tags.some(t=>t.endsWith("月の誕生石"))],...splitOther(e=>!e.tags.some(t=>t.endsWith("月の誕生石")),{"水晶・クォーツ・瑪瑙系":["水晶","ローズクォーツ","タイガーアイ","カーネリアン","オニキス","ルチルクォーツ","アベンチュリン","ブラッドストーン","天眼石","ブルーレースアゲート","モスアゲート","ジャスパー","スモーキークォーツ","アメトリン","モリオン","スーパーセブン"],"隕石・天然ガラス系":["黒曜石","モルダバイト","ギベオン","リビアングラス"],"鉱物・宝石系":["ラブラドライト","マラカイト","インカローズ","フローライト","アイオライト","セレナイト","アズライト","クリソコラ","ラリマー","スギライト","チャロアイト","ヘマタイト","パイライト","アマゾナイト","アパタイト","カイヤナイト","プレナイト","ソーダライト","タンザナイト","スピネル","ジルコン","ロードナイト","レピドライト","アポフィライト","シュンガイト","ユナカイト","ルビーインゾイサイト","アレキサンドライト","クンツァイト","モルガナイト","サンストーン","アラゴナイト","サーペンティン","エンジェライト","セレスタイト","ハウライト","ネフライト（軟玉）","パパラチアサファイア"],"有機・化石系":["琥珀","アンモライト","マザーオブパール","ジェット（黒玉）"],"伝説の宝石・護符石":["コ・イ・ヌール","ホープダイヤモンド","黒太子のルビー","トードストーン（蟇石）","鷲石（アエティテス）"]})]],
  ["惑星",e=>e.kind==="惑星",[["太陽系",e=>!e.tags.includes("恒星")],["星",e=>e.tags.includes("恒星")]]],
  ["星座",e=>e.kind==="星座",[["火",e=>e.tags.includes("火のサイン")],["地",e=>e.tags.includes("地のサイン")],["風",e=>e.tags.includes("風のサイン")],["水",e=>e.tags.includes("水のサイン")],["88星座",e=>e.tags.includes("88星座")]]],
  ["数字",e=>e.kind==="数字",[["一けたの数",e=>/^n[0-9]$/.test(e.id)],["縁起の良い数",e=>["n1","n3","n5","n7","n8"].includes(e.id)],["忌み数",e=>["n4","n9","n13","n666"].includes(e.id)],["宗教・スピリチュアル",e=>["n108","n666","angelnum","n11","n12","n22","n33"].includes(e.id)]]],
@@ -24,6 +47,7 @@ const TABS=[
  ["図形",e=>e.kind==="図形",[["神聖幾何学",e=>e.tags.includes("神聖幾何学")],["聖なるしるし",e=>e.tags.includes("聖なるしるし")]]],
  ["神具・法具",e=>e.kind==="神具・法具",[["神道の神具",e=>e.tags.includes("神具")],["仏教の法具",e=>e.tags.includes("法具")]]],
  ["縁起物",e=>e.kind==="縁起物",[["日本の縁起物",e=>e.tags.includes("日本の縁起物")],["世界のお守り",e=>e.tags.includes("世界のお守り")]]],
+ ...Object.entries(extraKinds).map(([k,subs])=>[k,e=>kd(e)===k,subs.map(n=>[n,e=>e.tags.includes(n)||e.sub===n])]),
  ...FORTUNE_SOURCES.map(src=>[src.cat,e=>!!e.fortune&&e.fortune.src===src,src.subs.map(n=>[n,e=>!!e.fortune&&e.fortune.src===src&&e.fsub===n])])
 ];
 const ENI={"開運":["開","#e0a020"],"願いごと":["願","#c98a1a"],"守り本尊":["尊","#a8762a"],"厄除け":["守","#5a5a6a"],"勝運":["勝","#d23a1c"],"商売繁盛":["商","#c99a00"],"学業":["学","#2f6fd6"],"縁結び":["縁","#d6489a"],"健康":["健","#3f9b3a"],"心の安らぎ":["安","#3f9b8a"],"未来":["未","#8e3fa8"]};
@@ -45,7 +69,7 @@ const fitName=(t,max=9)=>{t=t.replace(/（.+?）/,"");const n=vlen(t);if(n<=max)
  const l1=ch.slice(0,best).join("").replace(/[ 　]$/,""),l2=ch.slice(best).join("").replace(/^[ 　]/,"");
  return `<span class="fit two" style="--n:${Math.max(vlen(l1),vlen(l2),4).toFixed(2)}">${esc(l1)}<br>${esc(l2)}</span>`};
 const cardDesign=(()=>{
-const T={"すべて":["#d4b77e","#211910","diamond"],"神":["#dabc7d","#211910","sun"],"仏":["#d7b36a","#41212c","lotus"],"神獣・霊獣":["#89c1a7","#10251f","cloud"],"神使":["#e0d3b3","#222222","gate"],"天使":["#c4d9ef","#192332","wing"],"悪魔":["#bd667a","#260c17","gothic"],"妖怪":["#aaa7c7","#171a28","moon"],"宇宙的存在":["#b1a0e7","#1b1731","galaxy"],"惑星":["#8baedb","#111d30","orbit"],"花":["#d5a9b7","#271922","flower"],"パワーストーン":["#b4a1d5","#22192c","gem"],"星座":["#a3b7eb","#151d32","star"],"数字":["#d4b687","#251e18","kazu"],"音・周波数":["#9fd2d4","#0f2224","orbit"],"チャクラ":["#d6a2c4","#2a1626","lotus"],"気・オーラ":["#a8d8c0","#0f2420","cloud"],"図形":["#c8b0ec","#1c1530","geometry"],"神具・法具":["#e0cc98","#221a10","gate"],"縁起物":["#eab0a0","#2a1414","flower"],"神秘":["#c8b0ec","#1c1530","geometry"],"元素":["#a8c4ec","#101a2c","geometry"],"神・仏":["#e6ca8b","#211910","lotus"],"神獣・神使":["#89c5ac","#10251f","cloud"],"霊":["#bea2d8","#21172a","moon"],"宇宙":["#91b7e8","#111d30","orbit"],"自然":["#a8c88e","#1c2817","flower"],"エネルギー":["#9fd2d4","#0f2224","orbit"],"科学":["#a8c4ec","#101a2c","geometry"],"占い":["#d8acd9","#2b192d","geometry"]};const theme=k=>T[k]||T['すべて'];const style=k=>`--c:${theme(k)[0]};--b:${theme(k)[1]}`;
+const T={"文字":["#c9a66f","#221810","geometry"],"ルーン文字":["#91b7c5","#10202b","diamond"],"哲学者":["#93b8ad","#12211f","cloud"],"哲学":["#95b9cb","#112331","geometry"],"感情":["#d89b9e","#321920","lotus"],"時間・運命":["#cba16c","#241d11","sun"],"人生・運命":["#b29ccf","#211832","diamond"],"人生・価値":["#d5b776","#231d10","sun"],"心・意識":["#af9ace","#1d1732","lotus"],"すべて":["#d4b77e","#211910","diamond"],"神":["#dabc7d","#211910","sun"],"仏":["#d7b36a","#41212c","lotus"],"神獣・霊獣":["#89c1a7","#10251f","cloud"],"神使":["#e0d3b3","#222222","gate"],"天使":["#c4d9ef","#192332","wing"],"悪魔":["#bd667a","#260c17","gothic"],"妖怪":["#aaa7c7","#171a28","moon"],"宇宙的存在":["#b1a0e7","#1b1731","galaxy"],"惑星":["#8baedb","#111d30","orbit"],"花":["#d5a9b7","#271922","flower"],"パワーストーン":["#b4a1d5","#22192c","gem"],"星座":["#a3b7eb","#151d32","star"],"数字":["#d4b687","#251e18","kazu"],"音・周波数":["#9fd2d4","#0f2224","orbit"],"チャクラ":["#d6a2c4","#2a1626","lotus"],"気・オーラ":["#a8d8c0","#0f2420","cloud"],"図形":["#c8b0ec","#1c1530","geometry"],"神具・法具":["#e0cc98","#221a10","gate"],"縁起物":["#eab0a0","#2a1414","flower"],"神秘":["#c8b0ec","#1c1530","geometry"],"元素":["#a8c4ec","#101a2c","geometry"],"神・仏":["#e6ca8b","#211910","lotus"],"神獣・神使":["#89c5ac","#10251f","cloud"],"霊":["#bea2d8","#21172a","moon"],"宇宙":["#91b7e8","#111d30","orbit"],"自然":["#a8c88e","#1c2817","flower"],"エネルギー":["#9fd2d4","#0f2224","orbit"],"科学":["#a8c4ec","#101a2c","geometry"],"占い":["#d8acd9","#2b192d","geometry"]};const theme=k=>T[k]||T['すべて'];const style=k=>`--c:${theme(k)[0]};--b:${theme(k)[1]}`;
 const cpaths={"sun": "M0 24V0H24 M3 10A7 7 0 0 0 10 3 M11.9 4.3L21.8 5.6 M11.3 6.4L16.0 8.2 M10.3 8.3L18.4 14.2 M8.8 9.9L12.0 13.7 M6.9 11.1L11.3 20.1 M4.9 11.8L5.9 16.7", "lotus": "M0 25V0H25 M3 3Q17 4 16 16Q4 17 3 3Z M3 3L12 12 M8 3Q20 2 22 10 M3 8Q2 20 10 22", "cloud": "M0 24V0H24 M4 11Q4 4 11 4Q16 4 16 9Q16 13 12 13Q9 13 9 10.5Q9 8.5 11 8.5 M16 9Q21 9 22 4 M4 11Q4 17 9 21", "gate": "M0 24V0H24 M4 4H21 M7 4V19 M4 9H17 M12 9V21", "wing": "M0 26V0H26 M3 3Q9 15 23 8 M3 3Q15 9 8 23 M6 6Q13 11 18 10 M6 6Q11 13 10 18", "gothic": "M0 25V0H25 M4 22V12Q4 4 12 4H22 M9 22V14Q9 9 14 9H22 M14.5 14.5L18.5 18.5 M18.5 14.5L14.5 18.5", "moon": "M0 24V0H24 M10.78 5.11A7 7 0 1 0 18.89 13.22A5.6 5.6 0 0 1 10.78 5.11Z M20 17.6L20.6 19.4L22.4 20L20.6 20.6L20 22.4L19.4 20.6L17.6 20L19.4 19.4Z", "galaxy": "M0 22V0H22 M3 13A10 10 0 0 0 13 3 M3 19A16 16 0 0 0 19 3 M9 5.6L9.85 8.15L12.4 9L9.85 9.85L9 12.4L8.15 9.85L5.6 9L8.15 8.15Z", "orbit": "M0 24V0H24 M3 13A10 10 0 0 0 13 3 M3 20A17 17 0 0 0 20 3 M13 11a2 2 0 1 0 0.01 0 M7.5 17.5a1.5 1.5 0 1 0 0.01 0", "flower": "M0 25V0H25 M11 11Q12.63 6.27 15.57 4.93L15.53 6.47L17.07 6.43Q15.73 9.37 11 11M11 11Q16.0 11.09 18.19 13.47L16.7 13.91L17.23 15.36Q14.01 14.99 11 11M11 11Q12.46 15.78 10.87 18.6L10.0 17.32L8.78 18.27Q8.13 15.1 11 11M11 11Q6.9 13.87 3.73 13.22L4.68 12.0L3.4 11.13Q6.22 9.54 11 11M11 11Q7.01 7.99 6.64 4.77L8.09 5.3L8.53 3.81Q10.91 6.0 11 11", "gem": "M0 25V0H25 M3 3L13 7L17 17L7 13Z M3 3L17 17 M13 7L7 13", "star": "M0 25V0H25 M11 5L12.5 9.5L17 11L12.5 12.5L11 17L9.5 12.5L5 11L9.5 9.5Z M20 2L20.5 3.5L22 4L20.5 4.5L20 6L19.5 4.5L18 4L19.5 3.5Z M4 18L4.5 19.5L6 20L4.5 20.5L4 22L3.5 20.5L2 20L3.5 19.5Z", "geometry": "M0 25V0H25 M3 18A15 15 0 0 0 18 3 M3 11A8 8 0 0 0 11 3 M13 15a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", "diamond": "M0 24V0H24 M3 3L15 7L15 15L7 15Z M3 3L15 15", "kazu": "M0 24V0H24 M4 4H20 M4 8.5H15 M4 13H10 M4 4V20 M8.5 4V15 M13 4V10"};
 function frame(k,plate=false){const motif=theme(k)[2], w=plate?400:120,h=plate?185:190,scale=plate?1.5:1;return `<svg class="frame" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" fill="none" stroke="currentColor" aria-hidden="true"><path d="M12 4H${w-12}L${w-4} 12V${h-12}L${w-12} ${h-4}H12L4 ${h-12}V12Z" stroke-width="${plate?1.5:.8}" vector-effect="non-scaling-stroke"/><path d="M15 8H${w-15}L${w-8} 15V${h-15}L${w-15} ${h-8}H15L8 ${h-15}V15Z" stroke-width=".5" opacity=".65" vector-effect="non-scaling-stroke"/>${[[9,9,0],[w-9,9,90],[w-9,h-9,180],[9,h-9,270]].map(([x,y,r])=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(${scale})" stroke-width=".8" opacity=".8"><path d="${cpaths[motif]||cpaths.diamond}"/></g>`).join('')}<path d="M${w/2-5} ${h-7}L${w/2} ${h-12}L${w/2+5} ${h-7}L${w/2} ${h-2}Z" fill="currentColor" opacity=".85"/></svg>`}
 /* 一覧カードの紋章用：カテゴリ紋様（角飾りから外側のL字を除いたもの） */
@@ -98,6 +122,9 @@ const cardRing=e=>{
  return `<svg class="emb-ring" viewBox="-100 -100 200 200" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle r="95" stroke-width=".9" opacity=".6"/><circle r="91" stroke-width=".5" opacity=".35"/><g stroke-width="1.6" opacity=".8">${o}</g><circle r="71" style="stroke:var(--c)" stroke-width="1.2" opacity=".75"/><circle r="75" style="stroke:var(--c)" stroke-width=".5" opacity=".5"/></svg>`};
 /* テーマのシンボル（24×24・線画）。色は vocab.js の NE の色を使う */
 const THEME_ICON={
+ "感謝":'<path d="M12 19 4 11a4.5 4.5 0 0 1 8-5 4.5 4.5 0 0 1 8 5Z"/>',
+ "希望":'<path d="m12 2 2.5 7L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-3Z"/>',
+ "安らぎ":'<path d="M3 11q4-5 9 0t9 0M3 16q4-5 9 0t9 0"/>',
  "愛":'<path d="M12 20C5 15 3 11.5 4.5 8.5 6 5.5 10 5.5 12 9c2-3.5 6-3.5 7.5-.5C21 11.5 19 15 12 20Z"/>',
  "慈悲":'<path d="M12 19C8 16 7 12 12 5c5 7 4 11 0 14Z"/><path d="M12 19C6 19 3 15 3 11c4 0 7 3 9 8Zm0 0c6 0 9-4 9-8-4 0-7 3-9 8Z"/>',
  "癒やし":'<path d="M5 19C5 10 10 5 19 5c0 9-5 14-14 14Z"/><path d="M5 19 14 10"/>',
@@ -137,9 +164,9 @@ const themeSvg=(n,cls="")=>`<svg${cls?` class="${cls}"`:""} viewBox="0 0 24 24" 
 const themeIcons=e=>{const t=(e.en||[]).filter(n=>THEME_ICON[n]).slice(0,4);return t.length?`<span class="thm" aria-label="テーマ：${t.join("・")}">${t.map(n=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="--tc:${THEME_COL[n]}"><title>${n}</title>${THEME_ICON[n]}</svg>`).join("")}</span>`:`<span class="thm" aria-hidden="true"></span>`};
 const card=e=>{
  const seal=Object.hasOwn(sevenBuddhaSeals,e.id)?sevenBuddhaSeals[e.id]:null;
- const stamp=seal?`<svg viewBox="22 16 176 176" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g stroke-width="1.65">${seal.art}</g></svg>`:e.id==="satan"?`<span class="stamp-satan-glyph">${e.ch}</span>`:e.ch;
+ const stamp=letterArt(e)|| (seal?`<svg viewBox="22 16 176 176" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g stroke-width="1.65">${seal.art}</g></svg>`:e.id==="satan"?`<span class="stamp-satan-glyph">${e.ch}</span>`:esc(e.ch));
  const yomi=String(e.yomi||"").split("／")[0].trim(),art=cardArt(e);
- return `<a class="card vc em${seal?" seven-buddha-card":""}${art?" has-art":""}" data-kind="${esc(kd(e))}" href="#${e.id}" title="${esc(e.name)}${yomi?`（${esc(yomi)}）`:""}${(e.en||[]).length?`\nテーマ：${esc(e.en.join("・"))}`:""}" style="--c:${seal?seal.wash.slice(0,7):e.col};--k:${(TICON[kd(e)]||["","#c9a24a"])[1]};--frame-color:${cardDesign.theme(kd(e))[0]}${seal?`;--seal-ink:${seal.ink};--seal-wash:${seal.wash}`:""}">${cardDesign.frame(kd(e))}${art?`<img class="cart" src="${art.s}" alt="" width="240" height="320" loading="lazy" decoding="async">`:""}<span class="thumb emb" aria-hidden="true">${cardRing(e)}<span class="stamp" style="--c:${seal?seal.wash.slice(0,7):e.col}">${stamp}</span>${yomi?`<span class="emb-yomi${[...yomi].length>11?" long":""}">${esc(yomi)}</span>`:""}</span><small class="no">${e.no}</small>${bonji(e)}${entSym(e)}<b>${fitName(e.name)}</b></a>`;
+ return `<a class="card vc em${e.scriptType?" letter-card":""}${seal?" seven-buddha-card":""}${art?" has-art":""}" data-kind="${esc(kd(e))}" data-script="${esc(e.scriptType||"")}" href="#${e.id}" title="${esc(e.name)}${yomi?`（${esc(yomi)}）`:""}${(e.en||[]).length?`\nテーマ：${esc(e.en.join("・"))}`:""}" style="--c:${seal?seal.wash.slice(0,7):e.col};--k:${(TICON[kd(e)]||["","#c9a24a"])[1]};--frame-color:${cardDesign.theme(kd(e))[0]}${seal?`;--seal-ink:${seal.ink};--seal-wash:${seal.wash}`:""}">${cardDesign.frame(kd(e))}${art?`<img class="cart" src="${art.s}" alt="" width="240" height="320" loading="lazy" decoding="async">`:""}<span class="thumb emb" aria-hidden="true">${cardRing(e)}<span class="stamp" style="--c:${seal?seal.wash.slice(0,7):e.col}">${stamp}</span>${yomi?`<span class="emb-yomi${[...yomi].length>11?" long":""}">${esc(yomi)}</span>`:""}</span><small class="no">${e.no}</small>${bonji(e)}${entSym(e)}<b>${fitName(e.name)}</b></a>`;
 };
 /* スマートフォン版の一覧行：シンボル・読み・名前・分類／中分類・矢印（カード絵がある項目だけ小さな画像を遅延読み込み） */
 const rowCls=new Map();
@@ -152,7 +179,7 @@ const row=e=>{
  if(e.fortune){const x=e.fortune.item,c=x.color||"#d8acd9";
   return `<a class="ri" href="#${esc(e.id)}" data-kind="${esc(e.kind)}" style="--rc:${c};--sc:${c}"><span class="ri-sym" aria-hidden="true">${esc(x.symbol||"札")}</span><span class="ri-txt"><b class="ri-name">${esc(e.name)}</b><small class="ri-cat">${esc(rowClass(e))}</small></span>${ROW_ARROW}</a>`}
  const k=kd(e),seal=Object.hasOwn(sevenBuddhaSeals,e.id)?sevenBuddhaSeals[e.id]:null;
- const sym=seal?`<svg viewBox="22 16 176 176" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="2.4">${seal.art}</g></svg>`:esc(e.ch||"");
+ const sym=letterArt(e)||(seal?`<svg viewBox="22 16 176 176" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="2.4">${seal.art}</g></svg>`:esc(e.ch||""));
  const yomi=String(e.yomi||"").split("／")[0].trim(),art=cardArt(e);
  return `<a class="ri" href="#${esc(e.id)}" data-kind="${esc(k)}" style="--rc:${cardDesign.theme(k)[0]};--sc:${seal?seal.wash.slice(0,7):e.col}${seal?`;--si:${seal.ink}`:""}"><span class="ri-sym${seal?" seal":""}${art?" has-art":""}" aria-hidden="true">${art?`<img src="${art.s}" alt="" width="240" height="320" loading="lazy" decoding="async">`:sym}</span><span class="ri-txt">${yomi?`<small class="ri-yomi">${esc(yomi)}</small>`:""}<b class="ri-name">${esc(e.name)}</b><small class="ri-cat">${esc(rowClass(e))}</small></span>${ROW_ARROW}</a>`;
 };
@@ -162,7 +189,7 @@ const CAT={"すべて":"all","神":"kami","天使":"kami","仏":"hotoke","悪魔
 const GCAT={"神・仏":"kami","神獣・神使":"shinju","霊":"yokai","宇宙":"cosmos","自然":"all","占い":"kazu","エネルギー":"cosmos","神秘":"kazu","科学":"cosmos"};
 let sub2="";
 const inGroup=(e,g)=>g==="すべて"||GROUPS.find(x=>x[0]===g)[1].includes(kindOf(e));
-const textOf=e=>e.fortune?e.text:[e.name,e.yomi,e.short,...e.tags,...e.keys,...e.en,...e.sh,...e.cards.map(c=>c[1])].join(" ");
+const textOf=e=>e.fortune?e.text:[e.name,e.yomi,e.ch,e.short,...e.tags,...e.keys,...e.en,...e.sh,...e.cards.map(c=>c[1])].join(" ");
 /* 現在の条件（大分類・中分類・下位分類・内訳・テーマ/属性・フリーワード）に当てはまる項目 */
 const selected=()=>{const t=q.trim(),T=curTab(),S=T[2].find(x=>x[0]===sub),S2=S?fortuneSub2(tab,sub).find(x=>x[0]===sub2):null;
  return allEntries().filter(e=>inGroup(e,grp)&&T[1](e)&&(!S||S[1](e))&&(!S2||S2[1](e))&&gmatch(e)&&(!t||textOf(e).includes(t)))};
@@ -227,13 +254,18 @@ const renderCardBatches=(entries,min=0)=>{
   }
  };
  cards.innerHTML="";
+ more.classList.remove("auto-load");
  more.onclick=append;
  append();
  if(!more.hidden&&typeof IntersectionObserver==="function"){
   const observer=new IntersectionObserver(([entry])=>{
-   if(cardObserver===observer&&entry.isIntersecting)append();
+   if(cardObserver!==observer||!entry.isIntersecting)return;
+   observer.unobserve(more);
+   append();
+   if(!more.hidden)observer.observe(more);
   },{rootMargin:sp?"0px 0px 1200px":"0px 240px 480px"});
   cardObserver=observer;
+  more.classList.add("auto-load");
   observer.observe(more);
  }
 };
@@ -259,7 +291,10 @@ const list=()=>{const min=listMinNext;listMinNext=0;
  if(vdFavMode&&!r.length)$("cards").innerHTML='<p class="empty">お気に入りはまだありません。</p>';
  for(const b of $("goods").children)b.setAttribute("aria-pressed",b.dataset.g===good);
  {const ts=$("thstrip");if(ts){ts.hidden=vdFavMode;for(const b of ts.querySelectorAll("button[data-th]"))b.setAttribute("aria-pressed",gs.includes(b.dataset.th))}}
- {const ny=$("nyrow");if(ny){ny.hidden=vdFavMode;for(const b of ny.querySelectorAll("button[data-ny]"))b.setAttribute("aria-pressed",b.dataset.ny===gn);keepSel()}}};
+ {const ny=$("nyrow");if(ny){ny.hidden=vdFavMode;
+  if(gn&&ny.dataset.selection!==gn)ny.querySelector(".need-picker").outerHTML=needPicker("top",gn);
+  ny.dataset.selection=gn;
+  for(const b of ny.querySelectorAll("button[data-ny]"))b.setAttribute("aria-pressed",b.dataset.ny===gn);keepSel()}}};
 const heroBg=()=>{let st="";const R=(a,b)=>a+Math.random()*(b-a);for(let i=0;i<90;i++)st+=`<circle cx="${R(0,1200).toFixed(0)}" cy="${R(0,600).toFixed(0)}" r="${R(.6,2.2).toFixed(1)}" fill="#fff" opacity="${R(.35,1).toFixed(2)}"${i%6?"":` class="tw" style="animation-delay:${R(0,4).toFixed(1)}s"`}/>`;
  let rays="";for(let i=0;i<28;i++){const a=i*Math.PI*2/28,w=.05;rays+=`<path d="M0 0L${(Math.cos(a-w)*1400).toFixed(0)} ${(Math.sin(a-w)*1400).toFixed(0)}L${(Math.cos(a+w)*1400).toFixed(0)} ${(Math.sin(a+w)*1400).toFixed(0)}Z"/>`}
  const cl=(x,y,k,o)=>`<g opacity="${o}" transform="translate(${x} ${y}) scale(${k})"><ellipse cx="0" cy="0" rx="120" ry="34"/><ellipse cx="-60" cy="-18" rx="60" ry="34"/><ellipse cx="40" cy="-26" rx="70" ry="42"/><ellipse cx="100" cy="-6" rx="50" ry="26"/></g>`;
@@ -375,7 +410,7 @@ const top=(showKinship=false)=>{
 <aside class="side" id="side" aria-label="カテゴリ"></aside><div class="lmain">
 <div class="chips subtabs" id="subtabs"></div>
 <details class="gfilter" open hidden><summary>ご利益でしぼりこむ</summary><div class="chips" id="goods" style="margin-top:10px">${GOOD.map(g=>`<button data-g="${g}">${g}</button>`).join("")}</div></details>
-<div class="nyrow" id="nyrow" role="group" aria-labelledby="nyrow-h"><p class="nyl" id="nyrow-h">今の状態・お悩みから探す</p><div class="nyb">${NAYAMI.map(T=>`<button type="button" data-ny="${esc(T.name)}" aria-pressed="${T.name===gn}" style="--nc:${T.col}">${esc(T.name)}</button>`).join("")}</div></div>
+<div class="nyrow" id="nyrow" role="group" aria-labelledby="nyrow-h"><p class="nyl" id="nyrow-h">今の状態・お悩みから探す</p>${needPicker("top",gn)}</div>
 <div id="mzban"></div><div class="thstrip" id="thstrip" role="group" aria-label="テーマで探す"><span class="thl">テーマで探す</span>${NE.filter(([n])=>THEME_ICON[n]).map(([n])=>`<button type="button" data-th="${n}" aria-pressed="false" style="--tc:${THEME_COL[n]}" title="${n}" aria-label="${n}">${themeSvg(n)}<span>${n}</span></button>`).join("")}</div><div id="active"></div><section id="tarot-draw" aria-labelledby="tarot-draw-heading" hidden></section><h2 id="count" style="margin-top:8px"></h2>
 <div id="tarot-list-filters"></div>
 <div class="cards" id="cards"></div>
@@ -393,9 +428,7 @@ const top=(showKinship=false)=>{
  {let t=0;const sq=$("spq");const run=()=>{clearTimeout(t);if(q===sq.value)return;vdLeaveFav();q=sq.value;list()};
   sq.addEventListener("input",()=>{clearTimeout(t);t=setTimeout(run,250)});
   $("spsearch").addEventListener("submit",ev=>{ev.preventDefault();
-   /* PC：詳細検索が開いていればその条件で、閉じていれば全カテゴリから探す */
-   if(window.matchMedia&&matchMedia("(min-width:768px)").matches){const m=$("smodal");
-    if(m&&!m.hidden&&m.classList.contains("inline")){const iq=$("sq");iq.value=sq.value;iq.dispatchEvent(new Event("input"));$("sgo").click();sq.blur();return}
+   if(window.matchMedia&&matchMedia("(min-width:768px)").matches){
     vdLeaveFav();q=sq.value;grp="すべて";tab="すべて";sub="";sub2="";gn="";setA([]);setG([]);save();renderTabs();list();sq.blur();const c=$("count");c&&c.scrollIntoView({behavior:"smooth",block:"start"});return}
    run();sq.blur()})}
  $("subtabs").addEventListener("change",e=>{const s=e.target.closest("select[data-sp]");if(!s)return;vdLeaveFav();if(s.dataset.sp==="c"){tab=s.value;sub=""}else sub=s.value;sub2="";save();renderTabs();list()});
@@ -417,7 +450,7 @@ const top=(showKinship=false)=>{
   $("tarot-list-filters").querySelector('[aria-pressed="true"]')?.focus({preventScroll:true});
  });
  $("thstrip").addEventListener("click",e=>{const b=e.target.closest("button[data-th]");if(!b)return;const n=b.dataset.th;setG(gs.includes(n)?gs.filter(x=>x!==n):[...gs,n]);list()});
- $("nyrow").addEventListener("click",e=>{const b=e.target.closest("button[data-ny]");if(!b)return;vdLeaveFav();gn=gn===b.dataset.ny?"":b.dataset.ny;renderTabs();list()});
+ $("nyrow").addEventListener("click",e=>{if(toggleNeed(e))return;const b=e.target.closest("button[data-ny]");if(!b)return;vdLeaveFav();gn=gn===b.dataset.ny?"":b.dataset.ny;renderTabs();list()});
  $("cards").addEventListener("click",e=>{if(!e.target.closest("[data-empty-reset]"))return;q="";sub="";gn="";setG([]);setA([]);grp=tab="すべて";renderTabs();list()});
  $("goods").addEventListener("click",e=>{const b=e.target.closest("button");if(b){good=good===b.dataset.g?"":b.dataset.g;list()}});
  if(good)$("goods").parentElement.open=true;

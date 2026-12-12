@@ -5,38 +5,47 @@ if(document.addEventListener&&$("smodal")&&$("smodal").addEventListener){let tq=
  const SIC={cat:'<path d="M6 9h28M9 13h22M12 13v22M28 13v22M10 22h20"/><path d="M4 7q16-4 32 0"/>',attr:'<circle cx="20" cy="20" r="15"/><path d="M20 7l11.3 19.5H8.7zM20 33L8.7 13.5h22.6z"/><circle cx="20" cy="20" r="4"/>',ny:'<circle cx="20" cy="20" r="14"/><path d="M10 21c3.3-4 6.7-4 10 0s6.7 4 10 0"/><path d="M14 14.5c2-2.2 4-2.2 6 0s4 2.2 6 0" opacity=".6"/>',theme:'<path d="M20 34C8 25 4 18 7 12c3-5 10-5 13 1 3-6 10-6 13-1 3 6-1 13-13 22z"/><path d="M20 13l3 8-3 6-3-6z"/>'};
  const shd=(k,t,s)=>`<div class="shd"><svg viewBox="0 0 40 40" aria-hidden="true">${SIC[k]}</svg><h3><span class="dia"></span>${t}</h3><p>${s}</p></div>`;
  const ssel=()=>{const o=[...(tn?[tn]:[]),...(tt!=="すべて"?[tt]:[]),...tat,...tg];const el=$("ssel");if(el)el.textContent="選択中："+(o.length?o.join("・"):"なし")};
- const SWIDE=()=>window.matchMedia&&matchMedia("(min-width:1000px)").matches;
- const draw=()=>{const ft=document.querySelector(".sbox footer");if(ft)ft.append($("sgo"),$("sreset"));$("sbody").innerHTML=`<h3 class="sqh"><span class="dia"></span>フリーワード</h3><input id="sq" type="search" placeholder="名前やキーワードでさがす" value="${esc(tq)}">
-<section class="sny">${shd("ny","今の状態・お悩み","今の気持ちから、カテゴリを横断して探す")}<div class="snyg">${NAYAMI.map(T=>`<button type="button" data-ny="${esc(T.name)}" aria-pressed="${T.name===tn}" style="--nc:${T.col}">${esc(T.name)}</button>`).join("")}</div></section>
+ const draw=()=>{$("sbody").innerHTML=`<h3 class="sqh"><span class="dia"></span>フリーワード</h3><input id="sq" type="search" placeholder="名前やキーワードでさがす" value="${esc(tq)}">
+<section class="sny">${shd("ny","今の状態・お悩み","今の気持ちから、カテゴリを横断して探す")}${needPicker("modal",tn)}</section>
 <div class="scols"><section class="scol">${shd("cat","カテゴリ","どの世界から探すか")}<div class="scat">${TABS.map(([n])=>`<button data-c="${n}" aria-pressed="${n===tt}">${n}</button>`).join("")}</div></section>
 <section class="scol">${shd("attr","属性","惹かれるエネルギー")}<div class="sgrid attr">${ATTR.map(atile).join("")}</div></section>
 <section class="scol">${shd("theme","テーマ","今の自分と向き合う")}<div class="sgrid">${[...NE,...NT].map(tile).join("")}</div></section></div><p class="shint">属性・テーマは複数えらべます。属性はどれかに当てはまるもの、テーマはえらんだものすべてに当てはまるものを表示します。今の状態・お悩みは1つえらべます。${esc(DATA_SHARED.NAYAMI_NOTE||"")}</p>`;
   ssel();
-  /* PCのトップ（その場で開く詳細検索）：条件リセットは「今の状態・お悩み」の右側に置く */
-  if($("smodal").classList.contains("inline"))$("sbody").querySelector(".sny").append($("sreset"));
-  else if(SWIDE()){const q0=$("sq"),row=document.createElement("div");row.className="sqrow";q0.before(row);row.append(q0,$("sgo"),$("sreset"))}
+  $("sq").addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.isComposing)$("sgo").click()});
   $("sq").addEventListener("input",e=>{tq=e.target.value})};
- /* PCのトップページでは、検索窓のすぐ下にその場で開く（重ねて表示しない） */
- const inlineOK=()=>window.matchMedia&&matchMedia("(min-width:768px)").matches&&$("spsearch")&&!location.hash.slice(1);
  const setExp=v=>["spcond","ncond"].forEach(i=>{const b=$(i);b&&b.setAttribute("aria-expanded",String(v))});
- const open=()=>{const m=$("smodal");if(!m.hidden&&m.classList.contains("inline")){close();return}tat=[...ga];tq=q;tt=tab;tg=[...gs];tn=gn;
-  if(inlineOK()){$("spsearch").after(m);m.classList.add("inline");setExp(true)}else{document.body.append(m);m.classList.remove("inline");document.documentElement.style.overflow="hidden"}
-  draw();m.hidden=false;setTimeout(()=>m.classList.add("show"),10);if(m.classList.contains("inline")){const r=m.getBoundingClientRect();if(r.top<70||r.top>innerHeight*.6)window.scrollTo({top:scrollY+r.top-96,behavior:"smooth"})}};
- const close=()=>{const m=$("smodal");m.classList.remove("show");document.documentElement.style.overflow="";setExp(false);if(m.classList.contains("inline")){m.hidden=true;return}setTimeout(()=>m.hidden=true,220)};
+ const modal=$("smodal");
+ let previousOverflow="";
+ const open=()=>{
+  if(modal.open)return;
+  tat=[...ga];tq=q;tt=tab;tg=[...gs];tn=gn;
+  draw();previousOverflow=document.documentElement.style.overflow;
+  modal.showModal();modal.classList.add("show");setExp(true);
+  document.documentElement.style.overflow="hidden";
+  $("sbody").scrollTop=0;
+ };
+ const close=()=>{
+  if(!modal.open)return;
+  modal.classList.remove("show");modal.close();setExp(false);
+  document.documentElement.style.overflow=previousOverflow;
+ };
+ modal.addEventListener("cancel",ev=>{ev.preventDefault();close()});
+ window.addEventListener("hashchange",close);
  document.addEventListener("click",e=>{if(e.target.closest("[data-open-s]")){e.preventDefault();open();return}
   const rma=e.target.closest("[data-rma]");if(rma){setA(ga.filter(x=>x!==rma.dataset.rma));list();return}
   if(e.target.closest("[data-rmn]")){gn="";renderTabs();list();return}
   const rm=e.target.closest("[data-rm]");if(rm){const v=rm.dataset.rm;if(v==="q")q="";else setG(gs.filter(x=>x!==v));list();return}});
  $("smodal").addEventListener("click",e=>{if(e.target===e.currentTarget||e.target.closest("[data-close-s]")){close();return}
+  if(toggleNeed(e))return;
   const bn=e.target.closest(".snyg button[data-ny]");if(bn){tn=tn===bn.dataset.ny?"":bn.dataset.ny;$("sbody").querySelectorAll(".snyg button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.ny===tn));ssel();return}
   const ba=e.target.closest(".st.sa");if(ba){const g=ba.dataset.a;tat=tat.includes(g)?tat.filter(x=>x!==g):[...tat,g];ba.classList.toggle("on");ba.setAttribute("aria-pressed",tat.includes(g));ssel();return}
   const b=e.target.closest(".st");if(b){const g=b.dataset.g;tg=tg.includes(g)?tg.filter(x=>x!==g):[...tg,g];b.classList.toggle("on");b.setAttribute("aria-pressed",tg.includes(g));ssel();return}
   const c=e.target.closest(".scat button");if(c){tt=c.dataset.c;$("sbody").querySelectorAll(".scat button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.c===tt));ssel()}});
  $("sreset").addEventListener("click",()=>{tat=[];tq="";tt="すべて";tg=[];tn="";draw()});
- $("sgo").addEventListener("click",()=>{vdLeaveFav();setA(tat);q=tq;setG(tg);gn=tn;if(tab!==tt){tab=tt;sub="";sub2="";grp=tt==="すべて"?"すべて":grpOf(tt)}save();close();
+ $("sgo").addEventListener("click",()=>{vdLeaveFav();setA(tat);q=tq;setG(tg);gn=tn;if(tab!==tt||tt==="すべて"){tab=tt;sub="";sub2="";grp=tt==="すべて"?"すべて":grpOf(tt)}save();close();
   const go=()=>{renderTabs();list();const t=window.matchMedia&&matchMedia("(min-width:768px)").matches?$("count"):document.querySelector(".tabbar");t&&t.scrollIntoView({behavior:"smooth",block:"start"})};
   if(location.hash.slice(1)){location.hash="";setTimeout(go,60)}else go()});
- document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("smodal").hidden)close()});
+
  /* ヘッダーの検索窓（PC）：トップの検索と同じ動きにする。ほかのページではトップに戻ってから探す */
  const nf=$("nsearch"),nq=$("nq");
  if(nf&&nq){const toTop=f=>{if($("spsearch")&&!location.hash.slice(1))f();else{location.hash="";setTimeout(()=>$("spsearch")&&f(),60)}};

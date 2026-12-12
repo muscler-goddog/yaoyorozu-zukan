@@ -18,7 +18,7 @@ const relList=e=>{const g=e.rel||[];const use=g.length>1&&Array.isArray(g[0][1])
 let PSHOWN=new Set(); /* 基本情報に表示した facts の値（詳細情報での重複表示を避ける） */
 const profile=e=>{const src=PROF[e.id]||e.facts;const k=kd(e);PSHOWN=new Set();const pick=(re,n=2)=>{const o=[];for(const [a,v] of src)if(re.test(a)&&v&&v!=="@keys"&&!o.includes(v))o.push(v);const r=o.slice(0,n);r.forEach(v=>PSHOWN.add(v));return r.join("／")};
  const T=TABS.find(t=>t[0]!=="すべて"&&t[1](e)),S=T&&T[2].find(x=>x[1](e));const cl=T?(T[0]+(S?"／"+S[0]:"")):e.kind;
- const al=[];for(const [a,v] of src)if(/^(別名|呼び名|別の書き方|ローマでの名|アッカド語名|シュメール名|漢訳名|梵名|正式名|中国語|英語名|略称|和名)$/.test(a)&&v&&!al.includes(v)){al.push(v);PSHOWN.add(v)}const m=e.name.match(/（(.+?)）/);if(m&&!al.some(a=>a.includes(m[1])))al.unshift(m[1]);
+ const al=[];for(const [a,v] of src)if(/^(別名|呼び名|別の書き方|ローマでの名|アッカド語名|シュメール名|漢訳名|梵名|正式名|中国語|英語名|略称|和名)$/.test(a)&&v&&!al.includes(v)){al.push(v);PSHOWN.add(v)}const m=e.name.match(/（(.+?)）/);if(m&&!e.scriptType&&!["正義（概念）","ゼノン（ストア派）","空（くう）"].includes(e.name)&&!al.some(a=>a.includes(m[1])))al.unshift(m[1]);
  const symRe=k==="仏"?/^(シンボル|姿|姿・持ち物|武器|印)$/:/^(シンボル|姿|姿・持ち物|持ち物|武器|印)$/;let sym=pick(symRe);if(!sym&&SYM[e.id])sym=SYM[e.id];const ride=pick(/(乗りもの|乗り物|使い|神使|聖獣|お供)/);if(ride)sym=(sym?sym+"／":"")+"使い・乗り物："+ride;
  const chip=(a,cls)=>a.map(x=>`<a class="pk${cls}" href="#" data-go="${esc(x)}">${esc(x)}</a>`).join("");
  const X=[];const add=(l,v)=>{if(v)X.push([l,esc(v)])};
@@ -41,19 +41,23 @@ const profile=e=>{const src=PROF[e.id]||e.facts;const k=kd(e);PSHOWN=new Set();c
  else if(k==="神具・法具"){add("ゆかりの神仏",pick(/^ゆかりの神仏$/,1));add("使われる場面",pick(/^使われる場面$/,1))}
  else if(k==="縁起物"){add("ご利益（言い伝え）",pick(/^ご利益（言い伝え）$/,1));add("ゆかりの行事・場所",pick(/^ゆかりの行事・場所$/,1))}
  else if(k==="宇宙的存在"){add("実際の天体",pick(/^(本物の天体|実際の金星)$/,1));add("語られている説",pick(/^(説の内容|スピリチュアル)$/,1))}
- const rows=[["名称",`<span class="nmw">${fitName(e.name,13)}</span>`],["読み方",esc(e.yomi)],["別名・異称",esc(al.join("、"))],["分類",esc(cl)],["系統・文化圏",esc(culture(e))],["属性",e.at.map(a=>`<a class="pk at" href="#" data-goa="${esc(a)}">${esc(a)}</a>`).join("")],["象徴",esc(e.shocho||"")],["概要",esc(e.short)],["シンボル・持ち物",esc(sym)],...X,
+ if(!X.length&&k==="悪魔")for(const label of ["名前の意味","由来","役割","特徴","登場","伝承"])add(label,pick(new RegExp("^"+label+"$"),1));
+ if(e.scriptType&&e.scriptType!=="kana")add("文字名・転写",pick(/^文字名・転写$/,1));
+ if(e.scriptType==="kana")add("カードの表記","読みの仮名");
+ const region=entryRegion(e);
+ const rows=[["名称",`<span class="nmw">${fitName(e.name,13)}</span>`],["読み方",esc(e.yomi)],["別名・異称",esc(al.join("、"))],["分類",esc(cl)],["系統・文化圏",esc(culture(e))],["国・地域",esc(region)],["属性",e.at.map(a=>`<a class="pk at" href="#" data-goa="${esc(a)}">${esc(a)}</a>`).join("")],["象徴",esc(e.shocho||"")],["概要",esc(e.short)],["シンボル・持ち物",esc(sym)],...X,
   ["テーマ",chip(e.en,"")+chip(e.sh," shd")],["関連項目",relList(e)]];
  return rows.filter(r=>r[1])};
 
 const profileMarkup=e=>{
- const common=["分類","系統・文化圏","別名・異称","属性","象徴","概要","シンボル・持ち物"];
+ const common=["分類","国・地域","系統・文化圏","別名・異称","属性","象徴","概要","シンボル・持ち物"];
  const other=["テーマ","関連項目"];
  const rows=profile(e);
  const commonRows=common.map(label=>rows.find(([key])=>key===label)).filter(Boolean);
  const otherRows=rows.filter(([key])=>other.includes(key));
  const specificRows=rows.filter(([key])=>!common.includes(key)&&!other.includes(key)&&key!=="名称"&&key!=="読み方");
  const group=(title,items,extraClass="")=>`<section class="prof-group${extraClass}"><h3>${esc(title)}</h3>${items.length?`<dl>${items.map(([key,value])=>`<dt>${esc(key)}</dt><dd>${value}</dd>`).join("")}</dl>`:"<p>表示できる固有情報はありません。</p>"}</section>`;
- return `<section class="facts prof"><h2 class="ptitle">基本情報</h2><div class="prof-groups">${group("共通プロフィール",commonRows)}${group(kd(e)+"の固有プロフィール",specificRows)}${otherRows.length?group("その他の情報",otherRows," prof-group--other"):""}</div><p class="pnote">※属性・象徴・テーマは、伝承や象徴をもとにした図鑑独自の解釈です。</p></section>`;
+ return `<section class="facts prof"><h2 class="ptitle">基本情報</h2><div class="prof-groups">${group("共通プロフィール",commonRows)}${specificRows.length?group(kd(e)+"の固有プロフィール",specificRows):""}${otherRows.length?group("その他の情報",otherRows," prof-group--other"):""}</div><p class="pnote">※属性・象徴・テーマは、伝承や象徴をもとにした図鑑独自の解釈です。</p></section>`;
 };
 
 /* 詳細情報：既存データを DETAIL_SETS の項目へ振り分けて、開いた状態で表示（データのない項目は出さない） */
@@ -99,10 +103,10 @@ const relItem=([n,s,id])=>id&&byId[id]?`<a href="#${id}">${esc(n)} →<small>${e
 /* 詳細ページ上部のタイトル：カテゴリ名の行、印（図形はシンボル）。図鑑番号は表示しない */
 const heroKicker=e=>{const k=kd(e),g=(typeof GROUPS!=="undefined"&&GROUPS.find(x=>x[1].includes(kindOf(e))))||null;
  return `<p class="kicker"><span class="kc">${esc(g?g[0]:k)}</span><span class="ks">${esc(k===e.kind?k:e.kind)}</span></p>`};
-const heroStamp=e=>Object.hasOwn(symArt,e.id)?`<svg viewBox="30 24 160 160" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${symArt[e.id]()}</svg>`:e.ch;
+const heroStamp=e=>letterArt(e)|| (Object.hasOwn(symArt,e.id)?`<svg viewBox="30 24 160 160" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${symArt[e.id]()}</svg>`:esc(e.ch));
 const motifMask=k=>`url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 28 28" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${cardDesign.glyph(k)}"/></svg>`)}")`;
 const hexMix=(c1,c2,t)=>{const h=c=>{c=String(c||"#c9a24a").replace("#","");if(c.length===3)c=[...c].map(x=>x+x).join("");return [0,2,4].map(i=>parseInt(c.slice(i,i+2),16)||0)};const A=h(c1),B=h(c2);return "#"+A.map((v,i)=>Math.round(v*(1-t)+B[i]*t).toString(16).padStart(2,"0")).join("")};
-const heroScene=e=>SC[e.id]();
+const heroScene=e=>e.scriptType&&Object.hasOwn(letterOutlines,e.ch)?letterScene(e):typeof SC[e.id]==="function"?SC[e.id]():kz(e.id,"#100e12","#302533","#e7cb91",esc(e.ch||e.name[0]));
 /* 詳細ページでは登録画像（ちび・リアル）を表示せず、仮イラストを出す（大日如来は専用の絵のまま） */
 const HERO_IMAGE_IDS=new Set(["dainichi"]);
 /* 存在からのメッセージ（エネルギーの上）。データの msg（段落の配列）がある項目だけ表示。msgnote は元にした伝承（「元にした伝承：…」の形で書く） */
@@ -219,7 +223,18 @@ const dbSym=(e,s)=>{const re=kd(e)==="仏"?/^(シンボル|姿|姿・持ち物|�
  const pick=r=>{const o=[];for(const [a,v] of e.facts||[])if(r.test(a)&&v&&v!=="@keys"&&!o.includes(v))o.push(v);return o.slice(0,2).join("／")};
  let y=pick(re)||s;const ride=pick(/(乗りもの|乗り物|使い|神使|聖獣|お供)/);if(ride)y=(y?y+"／":"")+"使い・乗り物："+ride;return y};
 /* 国・地域：基本情報の「地域」「伝わる地域」「原産」「主な産地」→ 地域名そのものの小分類（日本神話・中国妖怪など）の順に使う */
-const DB_REGION_FACTS=["地域","伝わる地域","原産","主な産地"];
+const formatRegion=value=>{
+ const v=String(value||"").trim().replace(/^日本[／/]\s*/,"日本/");
+ if(/^日本\//.test(v))return v;
+ const local=v.replace(/^日本[・、：: ]*/,"");
+ return /^(北海道|東京都|大阪府|京都府|[一-龥々ヶ]{2,3}県)/.test(local)?"日本/"+local:v;
+};
+const DB_REGION_FACTS=["所在地","出現地域","地域","伝わる地域","原産","主な産地","ゆかりの地"];
+const entryRegion=e=>{
+ const F=new Map(e.facts||[]);
+ const values=DB_REGION_FACTS.map(k=>F.get(k)).filter(Boolean).map(formatRegion);
+ return values.find(v=>v.startsWith("日本/"))||values[0]||"";
+};
 const DB_REGION_SUB={"神":{"日本神話":"日本","ギリシャ神話":"ギリシャ","北欧神話":"北欧","エジプト神話":"エジプト","ケルト神話":"ケルト","インド神話":"インド","メソポタミア神話":"メソポタミア","中国神話":"中国","朝鮮・チベット":"朝鮮・チベット","アイヌ":"日本（アイヌ）","東南アジア":"東南アジア","オセアニア":"オセアニア","南北アメリカ":"南北アメリカ","アフリカ":"アフリカ","中東・西アジア":"中東・西アジア","ヨーロッパ各地":"ヨーロッパ"},
  "妖怪":{"日本妖怪":"日本","中国妖怪":"中国","欧州妖精":"ヨーロッパ"},"神獣・霊獣":{"東洋":"東洋","西洋":"西洋"},"花":{"日本の花":"日本"},"神具・法具":{"神道の神具":"日本"},"縁起物":{"日本の縁起物":"日本"}};
 let DB_META=null,DB_ROWS=null;
@@ -229,7 +244,7 @@ const dbRowsBuild=()=>{const M=DB_META||{s:{},r:{},f:{}};
  return allEntries().map((e,i)=>{let grp,kind,sub,region="",src="",date="",sho="",sym="";
   if(e.fortune){grp=e.fortune.src.group;kind=e.fortune.src.cat;sub=e.fsub||"";date=(M.f||{})[e.fsub]||"";sho=e.fortune.item.theme||"";sym=e.fortune.item.motif||""}
   else{kind=kd(e);grp=grpOf(kind);const T=TABS.find(t=>t[0]===kind),S=T&&T[2].find(x=>x[1](e));sub=S?S[0]:"";
-   const F=new Map(e.facts);region=DB_REGION_FACTS.map(k=>F.get(k)).find(Boolean)||((DB_REGION_SUB[kind]||{})[sub])||"";
+   region=entryRegion(e)||((DB_REGION_SUB[kind]||{})[sub])||"";
    src=M.s[e.id]||"";date=M.r[e.id]||"";sho=(M.y||{})[e.id]||"";sym=dbSym(e,(M.m||{})[e.id]||"")}
   const alias=e.fortune?"":((e.facts.find(f=>f[0]==="別名")||[])[1]||"");
   const r={e,no:i+1,name:e.name,yomi:e.yomi||"",grp:grp||DB_NA,kind:kind||DB_NA,sub:sub||DB_NA,region:region||DB_NA,src:src.replace(/<[^>]*>/g,"").trim()||DB_NA,sho:sho||DB_NA,sym:sym||DB_NA,date:date||DB_NA};
