@@ -110,7 +110,7 @@ const heroScene=e=>e.scriptType&&Object.hasOwn(letterOutlines,e.ch)?letterScene(
 /* 詳細ページでは登録画像（ちび・リアル）を表示せず、仮イラストを出す（大日如来は専用の絵のまま） */
 const HERO_IMAGE_IDS=new Set(["dainichi"]);
 /* 存在からのメッセージ（エネルギーの上）。データの msg（段落の配列）がある項目だけ表示。msgnote は元にした伝承（「元にした伝承：…」の形で書く） */
-const msgMarkup=e=>Array.isArray(e.msg)&&e.msg.length?`<section class="emsg"><h2>${esc(e.name.replace(/（.*$/,""))}からのメッセージ</h2><blockquote>${e.msg.map((t,i)=>`<p${i>1?' class="more"':""}>${esc(t)}</p>`).join("")}</blockquote>${e.msg.length>2?`<button type="button" class="emsg-more" aria-expanded="false">続きを読む</button>`:""}${e.msgnote?`<details class="emsg-src"><summary>${esc((e.msgnote.match(/^元にした(伝承|教え)/)||["元にした伝承"])[0])}</summary><p class="note">${esc(e.msgnote.replace(/^元にした(伝承|教え)：/,""))}</p></details>`:""}</section>`:"";
+const msgMarkup=e=>Array.isArray(e.msg)&&e.msg.length?`<section class="emsg"><blockquote>${e.msg.map((t,i)=>`<p${i>1?' class="more"':""}>${esc(t)}</p>`).join("")}</blockquote>${e.msg.length>2?`<button type="button" class="emsg-more" aria-expanded="false">続きを読む</button>`:""}${e.msgnote?`<details class="emsg-src"><summary>${esc((e.msgnote.match(/^元にした(伝承|教え)/)||["元にした伝承"])[0])}</summary><p class="note">${esc(e.msgnote.replace(/^元にした(伝承|教え)：/,""))}</p></details>`:""}</section>`:"";
 const page=e=>{if(!HERO_IMAGE_IDS.has(e.id)&&(e.img||e.real||e.realbg))e={...e,img:null,real:null,realbg:null};
  /* カード絵（img/<id>_card_l.webp）がある項目は、上部にその絵を出す（PCは右、スマートフォンは名前の上） */
  const art=e.id==="dainichi"?null:cardArt(e);seed=11;document.body&&document.body.dataset&&(document.body.dataset.cat=CAT[kd(e)]||"all");

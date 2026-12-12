@@ -1,7 +1,7 @@
 // 一覧を離れるときに、未描画分も含めてその時点の表示順を固定する。
 let listEntries = [], galleryTarget = "", readingOrder = [], readingFavorites = false;
 function startReading() {
-  const gallery = galleryTarget === location.hash || (vdFavorites.size > 0 && $("mood-story")?.querySelector("a")?.hash === location.hash);
+  const gallery = galleryTarget === location.hash;
   galleryTarget = "";
   readingFavorites = gallery || vdFavMode;
   readingOrder = gallery ? favoriteEntries() : listEntries;

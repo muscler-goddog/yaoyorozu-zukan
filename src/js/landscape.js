@@ -178,7 +178,7 @@ function currentStory() {
 function moodStory() {
   const [id, why] = currentStory();
   if (!id || !byId[id]) return "";
-  if (vdFavMode || vdFavorites.size) {
+  if (vdFavMode) {
     if (!vdFavorites.has(id)) return "";
   }
   if (!vdFavMode && (q.trim() || grp !== "すべて" || tab !== "すべて" || gs.length || ga.length)) return "";
@@ -311,7 +311,7 @@ function favoriteEntries() {
 function renderCollection() {
   const area = $("collection");
   const entries = favoriteEntries();
-  area.hidden = (!vdFavMode && !vdFavorites.size) || isKinshipRoute();
+  area.hidden = !vdFavMode || isKinshipRoute();
   if (area.hidden) return;
   const row = area.querySelector(".art-row");
   if (!entries.length) {
