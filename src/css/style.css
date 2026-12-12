@@ -2124,7 +2124,7 @@ body.vd-fav .art-row b{font-size:21px}
  .entry-steps .step-count{padding-inline:9px}
 }
 
-/* 分類ごとの色を線画と名前に共通で使用 */
+/* 各項目の固有色、未設定時は分類色を線画と名前に使用 */
 #tabs button{--tone:var(--c)}
 #tabs button[data-g="すべて"]{--tone:#ad8039}
 #app #tabs .category-mark,#app #cards .leaf-card>span,#collection .art-print .esym{

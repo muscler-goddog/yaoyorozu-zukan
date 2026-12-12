@@ -216,6 +216,7 @@ function moodPicker(selected) {
 }
 
 function categoryColor(e) {
+  if (/^#[0-9a-f]{6}$/i.test(e.col)) return e.col;
   return GROUPS.find(([, kinds]) => kinds.includes(kd(e)))?.[3] || "#a37636";
 }
 function catalogCard(e) {
