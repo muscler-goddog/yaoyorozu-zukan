@@ -242,18 +242,10 @@ function moodPicker(selected) {
 }
 
 function catalogCard(e) {
-  const index =
-    e.id === "amaterasu"
-      ? 0
-      : /観音/.test(e.name)
-        ? 1
-        : /月読|月夜見/.test(e.name)
-          ? 2
-          : e.id === "benzaiten"
-            ? 3
-            : 4 + (cardHash(e.id) % 7);
-  const symbol = e.scriptType ? letterArt(e) : "";
-  return `<a class="leaf-card" href="#${esc(e.id)}"><span aria-hidden="true">${symbol || sunCrest(index)}</span><b>${esc(e.name)}</b><small>${esc(e.yomi || e.fsub || "")}</small></a>`;
+  // 絵は詳細でのみ表示。一覧には従来の線画・文字・札の印を使う。
+  const glyph = e.fortune ? esc(e.fortune.item.symbol || "札") : letterArt(e);
+  const symbol = glyph ? `<span aria-hidden="true">${glyph}</span>` : entSym(e);
+  return `<a class="leaf-card" href="#${esc(e.id)}">${symbol}<b>${esc(e.name)}</b><small>${esc(e.yomi || e.fsub || "")}</small></a>`;
 }
 
 // 既存の詳細情報をそのまま移動し、リンク・イベント・出典を保持する。

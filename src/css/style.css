@@ -2037,3 +2037,6 @@ body.vd-fav .morning,body.vd-fav #app .catalog-title{display:none}
 #app #subtabs button[hidden]{display:none}
 #app #subtabs .more-types{border-color:transparent;color:var(--gold);background:none;padding-inline:8px}
 #app #subtabs .more-types:hover{text-decoration:underline}
+#cards .leaf-card > span{display:grid;place-items:center;font-size:30px;line-height:1}
+#cards .leaf-card .letter-art{fill:currentColor}
+#cards .leaf-card > .esym:not(.seal) svg{width:84%;height:84%}
