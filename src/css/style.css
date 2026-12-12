@@ -1886,7 +1886,8 @@ dialog.smodal .ssel{max-height:3.2em;overflow:auto}
 :root[data-theme=light] body{
  --bg:#faf8f1;--panel:#fffef9;--ink:#203735;--mut:#536660;--line:#cccabe;--gold:#946534;--gold2:#805526
 }
-body:has(#mountains)::before,body:has(#portrait)::before{display:none}
+body:has(#tabs)::after{background:var(--bg)}
+body:has(#tabs)::before,body:has(#portrait)::before{display:none}
 body>nav,.catalog-title,.morning,#nyrow,#cards,#portrait,.chapter-menu{font-family:var(--book-font)}
 body>nav{background:var(--bg)!important;border-bottom:1px solid var(--line)}
 nav .visit-link{font-size:14px;white-space:nowrap;color:var(--ink);padding:5px}
@@ -1917,11 +1918,14 @@ body:has(#mountains) #nsearch{display:none}
 #app .catalog-title{display:flex;align-items:center;justify-content:space-between;padding:24px 0 14px;border-top:1px solid var(--line)}
 #app .catalog-title h2{font:23px var(--book-font);letter-spacing:.13em;margin:0}
 .catalog-title button{color:var(--mut);background:none;border:none}
-#app .tabbar{position:static;display:block;background:var(--bg);padding:0;box-shadow:none;border:none}
-#app #tabs{display:flex;flex-wrap:wrap;padding:0;gap:4px;justify-content:space-between;border-bottom:1px solid var(--line)}
-#app #tabs button{background:none;color:var(--ink);box-shadow:none;border:0;border-radius:0;border-bottom:2px solid transparent;padding:10px 5px;font:15px var(--book-font);min-width:0;height:auto}
+#app .tabbar{container-type:inline-size;position:static;display:block;background:var(--bg);padding:0;box-shadow:none;border:none}
+#app #tabs{display:flex;mask-image:none;flex-wrap:wrap;padding:0;gap:4px;justify-content:space-between;border-bottom:1px solid var(--line)}
+#app #tabs button{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:6px;white-space:nowrap;background:none;color:var(--ink);box-shadow:none;border:0;border-radius:0;border-bottom:2px solid transparent;padding:10px 5px;font:15px var(--book-font);min-width:0;height:auto}
 #app #tabs button[aria-selected=true]{border-color:var(--gold);color:var(--gold)}
-#tabs button :is(i,small,.sn){display:none!important}
+#app #tabs button::before,#app #tabs button::after{display:none}
+#tabs .category-mark{width:19px;height:19px;flex:none;color:var(--gold)}
+#app #tabs button:hover{color:var(--gold)}
+#tabs button :is(small,.sn){display:none!important}
 #tabs button .ln{display:inline!important}
 #app .listtop .lgrid{display:block}
 #app #cards:not(.ptab-on){display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:21px;background:none;border:0;box-shadow:none;padding:0}
@@ -1953,8 +1957,6 @@ body:has(#mountains) #nsearch{display:none}
  #nyrow .nyb:not([hidden]),#app #cards:not(.ptab-on){grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
  #nyrow .nyb button{font-size:13px;gap:6px}
  #nyrow .need-switch button{font-size:15px;padding:8px}
- #app #tabs{display:grid;grid-template-columns:repeat(4,1fr)}
- #app #tabs button{font-size:13px;padding:9px 0}
  #app #cards .leaf-card{min-height:148px;padding:14px 5px}
  #cards .leaf-card b{font-size:15px}
  #cards .leaf-card small{font-size:12px}
@@ -2067,3 +2069,15 @@ body.vd-fav .morning,body.vd-fav #app .catalog-title{display:none}
 @media(max-width:700px){
  :root[data-theme=light] #app .dainichi-hero::after{background:linear-gradient(0deg,#fcf8ee,transparent 24%);height:calc(100vw * 12 / 13)}
 }
+
+@container(max-width:1120px){
+ #app #tabs{display:grid;grid-template-columns:repeat(6,1fr)}
+ #app #tabs button{font-size:14px;padding:9px 0}
+}
+@container(max-width:740px){#app #tabs{grid-template-columns:repeat(4,1fr)}}
+@container(max-width:500px){
+ #app #tabs{grid-template-columns:repeat(3,1fr)}
+ #app #tabs button{font-size:13px;gap:4px}
+ #tabs .category-mark{width:17px;height:17px}
+}
+@container(max-width:295px){#app #tabs{grid-template-columns:repeat(2,1fr)}}

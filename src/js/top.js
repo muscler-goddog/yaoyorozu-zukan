@@ -196,8 +196,24 @@ const textOf=e=>e.fortune?e.text:[e.name,e.yomi,e.ch,e.short,...e.tags,...e.keys
 const selected=()=>{const t=q.trim(),T=curTab(),S=T[2].find(x=>x[0]===sub),S2=S?fortuneSub2(tab,sub).find(x=>x[0]===sub2):null;
  return allEntries().filter(e=>inGroup(e,grp)&&T[1](e)&&(!S||S[1](e))&&(!S2||S2[1](e))&&gmatch(e)&&(!t||foldKana(textOf(e)).includes(foldKana(t))))};
 const selLabel=()=>[grp,tab,sub,sub2].filter(v=>v&&v!=="すべて").join("　›　")||"すべて";
+const categoryMarks={
+ "すべて":'<path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/>',
+ "神・仏":THEME_ICON["慈悲"],
+ "神獣・神使":'<ellipse cx="9" cy="5" rx="1.7" ry="2.6"/><ellipse cx="15" cy="5" rx="1.7" ry="2.6"/><ellipse cx="4" cy="10" rx="1.7" ry="2.5"/><ellipse cx="20" cy="10" rx="1.7" ry="2.5"/><path d="M5 18c0-3 4-8 7-8s7 5 7 8c0 5-5 2-7 2s-7 3-7-2Z"/>',
+ "霊":THEME_ICON["直感"],
+ "宇宙":'<circle cx="12" cy="12" r="7.5"/><ellipse cx="12" cy="12" rx="11.5" ry="3.2" transform="rotate(-32 12 12)"/>',
+ "自然":THEME_ICON["癒やし"],
+ "神秘":THEME_ICON["智慧"],
+ "概念":'<circle cx="8.5" cy="12" r="6.5"/><circle cx="15.5" cy="12" r="6.5"/>',
+ "哲学":'<path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/>',
+ "エネルギー":'<path d="M2 12h4l3-9 5 18 3-9h5"/>',
+ "科学":'<path d="M8 3h8M10 3v7L4 20h16l-6-10V3M8 14h8"/>',
+ "占い":THEME_ICON["希望"],
+ "家系図":'<path d="M9 2h6v6H9zM2 16h6v6H2zM16 16h6v6h-6zM12 8v4M5 16v-4h14v4"/>'
+};
+const categoryMark=n=>`<svg class="category-mark" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round">${categoryMarks[n]||categoryMarks["すべて"]}</svg>`;
 const renderTabs=()=>{document.body&&document.body.dataset&&(document.body.dataset.cat=(tab!=="すべて"&&CAT[tab])||GCAT[grp]||"all");
- $("tabs").innerHTML=[["すべて",null,"全","#c9361b"],...GROUPS].map(([n,cats,ic,col])=>{const c=nyPool().filter(e=>inGroup(e,n)).length;return `<button role="tab" data-g="${n}" aria-selected="${!isKinshipRoute()&&n===grp}" style="--c:${col}"><i aria-hidden="true">${ic}</i><span class="ln">${n}</span><span class="sn" aria-hidden="true">${n}</span><small>${c}</small></button>`}).join("")+(KINSHIP_ENABLED?`<button type="button" role="tab" data-kinship aria-selected="${isKinshipRoute()}" style="--c:#c5a675"><i aria-hidden="true">系</i><span class="ln">家系図</span><span class="sn" aria-hidden="true">家系図</span></button>`:"");
+ $("tabs").innerHTML=[["すべて",null,"全","#c9361b"],...GROUPS].map(([n,cats,ic,col])=>{const c=nyPool().filter(e=>inGroup(e,n)).length;return `<button role="tab" data-g="${n}" aria-selected="${!isKinshipRoute()&&n===grp}" style="--c:${col}">${categoryMark(n)}<span class="ln">${n}</span><span class="sn" aria-hidden="true">${n}</span><small>${c}</small></button>`}).join("")+(KINSHIP_ENABLED?`<button type="button" role="tab" data-kinship aria-selected="${isKinshipRoute()}" style="--c:#c5a675">${categoryMark("家系図")}<span class="ln">家系図</span><span class="sn" aria-hidden="true">家系図</span></button>`:"");
  // 大分類を選ぶまで下位の選択肢を出さない。
  const group=GROUPS.find(g=>g[0]===grp);
  const filters=$("subtabs");
