@@ -1667,6 +1667,20 @@ nav .navr{display:flex;align-items:center;gap:14px}
 /* ===== 2026-12-09 PC：サイドバーのカテゴリを線のシンボルに／テーマ帯をシンボルだけの1行に／ライトの属性と記号の色 ===== */
 @media(min-width:768px){
  .side .sym{--mot:none;flex:none;display:block;width:24px;height:24px;background:var(--mot) center/contain no-repeat;opacity:.95}
+ /* 大分類・中分類のラベルだけを明朝体にする。件数はボタンの書体を継承。 */
+ .side :is(.sg,.sc)>span{font-family:"Shippori Mincho B1","Yu Mincho","Hiragino Mincho ProN","Noto Serif CJK JP",serif;font-weight:600}
+ .side .sg>span{font-weight:800}
+ .side .sg[data-sg="概念"]>.sym{--mot:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none' stroke='%23e2b874' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 5 33 13V27L20 35 7 27V13ZM7 13 20 21 33 13M20 21V35M14 9 27 17V25'/%3E%3C/svg%3E")}
+ .side .sg[data-sg="哲学"]>.sym{--mot:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none' stroke='%238fcadd' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 10Q13 7 20 13Q27 7 35 10V30Q27 27 20 33Q13 27 5 30ZM20 13V33M9 15 16 17M24 17 31 15M9 21 16 23M24 23 31 21'/%3E%3C/svg%3E")}
+ .side .sc[data-sc="感情"]>.sym{--mot:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none' stroke='%23e9a0ae' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 34 6 20C-3 8 13 0 20 12 27 0 43 8 34 20Z'/%3E%3C/svg%3E")}
+ .side .sc[data-sc="時間・運命"]>.sym{--mot:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none' stroke='%23e0bb76' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 4H32M8 36H32M11 4C11 16 18 16 20 20 22 16 29 16 29 4M11 36C11 24 18 24 20 20 22 24 29 24 29 36M14 31H26M14 10H26'/%3E%3C/svg%3E")}
+ .side .sc[data-sc="心・意識"]>.sym{--mot:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none' stroke='%23c3a5ee' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 20Q20 -4 38 20Q20 44 2 20ZM26 20A6 6 0 1 1 14 20A6 6 0 1 1 26 20Z'/%3E%3C/svg%3E")}
+ .side .sc[data-sc="人生・価値"]>.sym{--mot:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none' stroke='%23e6c27d' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 15 11 6H29L37 15 20 35ZM3 15H37M11 6 15 15 20 35 25 15 29 6M15 15 20 6 25 15'/%3E%3C/svg%3E")}
+ .side .sc[data-sc="人生・運命"]>.sym{--mot:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none' stroke='%23cbaaeb' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 36V24Q20 15 7 7M20 24Q20 15 33 7M6 15V6H15M25 6H34V15'/%3E%3C/svg%3E")}
+ .side .sc[data-sc="哲学"]>.sym{--mot:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none' stroke='%2392cbe0' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 14 20 4 36 14ZM6 34H34M10 18V30M17 18V30M23 18V30M30 18V30'/%3E%3C/svg%3E")}
+ .side .sc[data-sc="哲学者"]>.sym{--mot:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none' stroke='%2398d6bf' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 35 28 12M10 30Q7 8 36 4 35 16 29 22L22 23 25 26Q20 31 10 30Z'/%3E%3C/svg%3E")}
+ .side .sc[data-sc="文字"]>.sym{--mot:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none' stroke='%23edc589' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 10H36M20 4V10M9 16H29L20 23V33Q20 37 14 34M5 26H35'/%3E%3C/svg%3E")}
+ .side .sc[data-sc="ルーン文字"]>.sym{--mot:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none' stroke='%23a3d9ec' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 36V4L29 13 12 23M12 15 29 27 12 36'/%3E%3C/svg%3E")}
  .side .sc .sym{width:17px;height:17px;opacity:.9}
  .side .sc{padding-left:8px}
  .side .sc::before{content:none}
