@@ -171,20 +171,17 @@ const moodStories = {
   ついていない: ["ganesha", "障害を取り除くと伝えられるガネーシャ。気持ちを切り替えたいときに。"],
   気力が湧かない: ["jizo", "身近な道ばたで人々を見守るお地蔵さま。少し休みたいときに。"],
 };
-function moodStory() {
+function currentStory() {
   const label = moodLabels[NAYAMI.findIndex((t) => t.name === gn)];
-  const [id, why] = moodStories[label] || [];
-  if (
-    !id ||
-    !byId[id] ||
-    vdFavMode ||
-    q.trim() ||
-    grp !== "すべて" ||
-    tab !== "すべて" ||
-    gs.length ||
-    ga.length
-  )
-    return "";
+  return moodStories[label] || [];
+}
+function moodStory() {
+  const [id, why] = currentStory();
+  if (!id || !byId[id]) return "";
+  if (vdFavMode || vdFavorites.size) {
+    if (!vdFavorites.has(id)) return "";
+  }
+  if (!vdFavMode && (q.trim() || grp !== "すべて" || tab !== "すべて" || gs.length || ga.length)) return "";
   return `<a class="mood-story" href="#${id}"><b>${esc(byId[id].name)}　→</b><span>${esc(why)}</span></a>`;
 }
 
@@ -218,11 +215,14 @@ function moodPicker(selected) {
   );
 }
 
+function categoryColor(e) {
+  return GROUPS.find(([, kinds]) => kinds.includes(kd(e)))?.[3] || "#a37636";
+}
 function catalogCard(e) {
   // 絵は詳細でのみ表示。一覧には従来の線画・文字・札の印を使う。
   const glyph = e.fortune ? esc(e.fortune.item.symbol || "札") : letterArt(e);
   const symbol = glyph ? `<span aria-hidden="true">${glyph}</span>` : entSym(e);
-  return `<a class="leaf-card" href="#${esc(e.id)}">${symbol}<b>${esc(e.name)}</b><small>${esc(e.yomi || e.fsub || "")}</small></a>`;
+  return `<a class="leaf-card" style="--tone:${categoryColor(e)}" href="#${esc(e.id)}">${symbol}<b>${esc(e.name)}</b><small>${esc(e.yomi || e.fsub || "")}</small></a>`;
 }
 
 // 既存の詳細情報をそのまま移動し、リンク・イベント・出典を保持する。
@@ -303,25 +303,29 @@ function arrangeEntry(e) {
 }
 
 // お気に入りの画廊。図鑑本体のカードと詳細画の指定には影響させない。
-const favoriteEntries = () => E.filter(e => vdFavorites.has(e.id));
+function favoriteEntries() {
+  const [storyId] = currentStory();
+  return E.filter(e => vdFavorites.has(e.id) && (!gn || e.id === storyId || nyOf(e).includes(gn)));
+}
 function renderCollection() {
   const area = $("collection");
   const entries = favoriteEntries();
-  area.hidden = (!vdFavMode && !entries.length) || isKinshipRoute();
+  area.hidden = (!vdFavMode && !vdFavorites.size) || isKinshipRoute();
   if (area.hidden) return;
   const row = area.querySelector(".art-row");
   if (!entries.length) {
-    row.innerHTML = '<p>お気に入りはまだありません。</p>';
+    row.innerHTML = vdFavorites.size ? '<p>この条件に合うお気に入りはありません。</p>' : '<p>お気に入りはまだありません。</p>';
     return;
   }
-  if (row.querySelector("a")) return;
+  if (row.dataset.need === gn && row.querySelector("a")) return;
+  row.dataset.need = gn;
   row.innerHTML = entries.map(e => {
     const url = cardArt(e)?.l;
-    return `<a href="#${esc(e.id)}"><div class="art-print">${entSym(e)}
+    return `<a style="--tone:${categoryColor(e)}" href="#${esc(e.id)}"><div class="art-print">${entSym(e)}
       ${url ? `<img loading="lazy" src="${esc(url)}" alt="">` : ""}
       </div><b>${esc(e.name)}</b></a>`;
   }).join("");
-  row.addEventListener("error", ev => {
+  if (!row.onclick) row.addEventListener("error", ev => {
     if (ev.target.matches("img")) ev.target.remove();
   }, true);
   row.onclick = ev => {

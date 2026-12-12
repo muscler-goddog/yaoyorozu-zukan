@@ -2087,7 +2087,7 @@ body.vd-fav .morning,body.vd-fav #app .catalog-title{display:none}
 .art-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:21px 0}
 .art-heading h2{margin:0;font:21px var(--book-font);letter-spacing:.1em}
 .art-heading button{display:none;background:none;color:var(--gold);border:0;min-height:44px;font:14px var(--book-font)}
-body.vd-fav #app :is(.tabbar,.listtop,#nyrow,.catalog-title,.morning){display:none!important}
+body.vd-fav #app :is(.tabbar,.listtop,.catalog-title,.morning){display:none!important}
 body.vd-fav .art-heading button{display:block}
 body.vd-fav #collection{border:0;padding-bottom:80px}
 body.vd-fav .art-row{flex-wrap:wrap;justify-content:center}
@@ -2123,3 +2123,15 @@ body.vd-fav .art-row b{font-size:21px}
  .entry-steps svg{width:16px}
  .entry-steps .step-count{padding-inline:9px}
 }
+
+/* 分類ごとの色を線画と名前に共通で使用 */
+#tabs button{--tone:var(--c)}
+#tabs button[data-g="すべて"]{--tone:#ad8039}
+#app #tabs .category-mark,#app #cards .leaf-card>span,#collection .art-print .esym{
+ color:color-mix(in srgb,var(--tone) 71%,var(--ink))
+}
+#app #cards .leaf-card b,#collection .art-row b,#app #tabs button[aria-selected=true]{
+ color:color-mix(in srgb,var(--tone) 49%,var(--ink))
+}
+#app #tabs button[aria-selected=true]{border-color:currentColor}
+body.vd-fav #nyrow{padding-top:14px}
