@@ -315,7 +315,9 @@ const listSig=()=>JSON.stringify([grp,tab,sub,sub2,q,gs,ga,gn,vdFavMode]);
 const list=()=>{const min=listMinNext;listMinNext=0;
  {const sq=$("spq");if(sq&&document.activeElement!==sq&&sq.value!==q)sq.value=q;const nq=$("nq");if(nq&&document.activeElement!==nq&&nq.value!==q)nq.value=q;const n=gs.length+ga.length+(gn?1:0);[$("spcond"),$("ncond")].forEach(sc=>{if(sc){sc.querySelector("small").textContent=n?String(n):"";sc.classList.toggle("on",!!n)}})}
  $("mood-story").innerHTML=moodStory();
- const r=vdFavMode?E.filter(e=>vdFavorites.has(e.id)):selected();
+ const r=vdFavMode?favoriteEntries():selected();
+ listEntries=r;
+ renderCollection();
  $("active").innerHTML=!vdFavMode&&(q.trim()||gs.length||ga.length||gn)?`<div class="actb">${gn?`<button data-rmn>${esc(gn)}<b>×</b></button>`:""}${q.trim()?`<button data-rm="q">「${esc(q.trim())}」<b>×</b></button>`:""}${ga.map(g=>`<button data-rma="${esc(g)}">属性：${esc(g)}<b>×</b></button>`).join("")}${gs.map(g=>`<button data-rm="${esc(g)}">${esc(g)}<b>×</b></button>`).join("")}<button class="actm" data-open-s>条件を変える</button></div>`:"";
  $("count").textContent=vdFavMode?`お気に入り（${r.length}）`:`${gn?gn+"／":""}${good?good+"／":""}${selLabel()}（${r.length}）`;
  document.querySelectorAll(".egrid button").forEach(x=>x.classList.toggle("on",x.dataset.eg===good));
@@ -445,6 +447,12 @@ const top=(showKinship=false)=>{
 <form class="spsearch" id="spsearch" role="search" action="#"><div class="wrap"><label class="spq"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input id="spq" type="search" enterkeyhint="search" autocomplete="off" placeholder="名前・よみ・キーワード" aria-label="名前・よみ・キーワードで探す" value="${esc(q)}"></label><button type="submit" class="spgo" id="spgo">検索</button><button type="button" class="spcond" id="spcond" data-open-s aria-label="カテゴリ・属性・テーマで絞り込む"><span class="spc-sp">絞り込み</span><span class="spc-pc">詳細検索</span><small></small></button></div></form>
 </div></div>
 <div id="nyrow" aria-label="気持ちや願いから探す" role="group">${needPicker("top",gn)}<div id="mood-story" aria-live="polite"></div></div>
+<section id="collection" hidden aria-label="お気に入り">
+ <div class="art-heading"><h2>お気に入り</h2><div role="group" aria-label="画風">
+ <button type="button" data-style="normal">通常</button><button type="button" data-style="modern">現代アート</button>
+ </div></div>
+ <div class="art-row"></div>
+</section>
 <div class="catalog-title"><h2>図鑑一覧</h2><button type="button" data-open-s>詳細検索　→</button></div>
 
 <div class="tabbar"><div class="wrap"><div class="tabs" id="tabs" role="tablist" aria-label="種類"></div></div></div>

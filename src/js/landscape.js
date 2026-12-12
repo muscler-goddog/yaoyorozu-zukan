@@ -229,7 +229,7 @@ function catalogCard(e) {
 function arrangeEntry(e) {
   const app = $("app"),
     hero = app.querySelector(".hero"),
-    art = cardArt(e);
+    art = detailArt(e);
   // 主題ごとの背景、朱印、題字は page() のものを使い、絵だけ拡大可能にする。
   hero.dataset.entry = e.id;
   const image = hero.querySelector(".hero-art");
@@ -300,4 +300,52 @@ function arrangeEntry(e) {
   }
   book.prepend(menu);
   menu.firstElementChild.click();
+}
+
+// お気に入りの画廊。図鑑本体のカードと詳細画の指定には影響させない。
+const favoriteEntries = () => E.filter(e => vdFavorites.has(e.id));
+const artPreference = "yaoyorozu-art-style";
+let artStyle = "normal";
+try {
+  if (localStorage.getItem(artPreference) === "modern") artStyle = "modern";
+} catch {}
+function collectionArt(e) {
+  const art = cardArt({id: e.id + "_" + artStyle});
+  return art || (artStyle === "modern" ? cardArt(e) : null);
+}
+function detailArt(e) {
+  return (readingFavorites && collectionArt(e)) || cardArt(e);
+
+}
+function renderCollection() {
+  const area = $("collection");
+  area.hidden = vdFavMode || !vdFavorites.size || isKinshipRoute();
+  if (area.hidden || area.querySelector("a")) return;
+  const entries = favoriteEntries();
+  if (!entries.length) { area.hidden = true; return; }
+  const row = area.querySelector(".art-row");
+  const paint = () => {
+    area.querySelectorAll("[data-style]").forEach(b =>
+      b.setAttribute("aria-pressed", String(b.dataset.style === artStyle)));
+    row.innerHTML = entries.map(e => {
+      const url = collectionArt(e)?.s;
+      return `<a href="#${esc(e.id)}"><div class="art-print">${entSym(e)}
+        ${url ? `<img loading="lazy" src="${esc(url)}" alt="">` : ""}
+        </div><b>${esc(e.name)}</b></a>`;
+    }).join("");
+  };
+  row.addEventListener("error", ev => {
+    if (ev.target.matches("img")) ev.target.remove();
+  }, true);
+  area.onclick = ev => {
+    const button = ev.target.closest("[data-style]");
+    if (button) {
+      artStyle = button.dataset.style;
+      try { localStorage.setItem(artPreference, artStyle); } catch {}
+      paint();
+    }
+    const link = ev.target.closest("a");
+    if (link && !ev.metaKey && !ev.ctrlKey && !ev.shiftKey) galleryTarget = link.hash;
+  };
+  paint();
 }
