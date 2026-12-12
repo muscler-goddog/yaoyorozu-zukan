@@ -100,7 +100,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 .title .tags{height:calc(var(--s)*64px);overflow:hidden;align-content:flex-start;gap:calc(var(--s)*6px)}
 .title .tags span{font-size:calc(var(--s)*12.5px);padding:calc(var(--s)*2px) calc(var(--s)*9px)}
 .hero.below{min-height:0!important;padding-top:var(--ah);background:var(--bg);overflow:visible}
-.hero.below svg{height:var(--ah)!important;bottom:auto}
+.hero.below>svg{height:var(--ah)!important;bottom:auto}
 .hero.below .title{position:relative;left:auto;right:auto;bottom:auto;margin:-18px auto 8px}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
 .tags span{font-size:13px;padding:2px 10px;border-radius:12px;background:var(--panel);border:1px solid var(--line)}
@@ -1933,18 +1933,6 @@ body:has(#mountains) #nsearch{display:none}
 #app #cards .leaf-card:hover{color:var(--gold);border-color:var(--gold);background:var(--panel)}
 #cards .empty{grid-column:1/-1}
 #app #count{font:16px var(--book-font);color:var(--mut);scroll-margin-top:95px}
-#portrait{position:relative;display:grid;align-items:center;grid-template-columns:1.12fr 1fr;gap:7%;padding:48px max(6%,(100% - 1080px)/2);background:radial-gradient(ellipse at 77% 48%,#e8b85832,transparent 58%);border-bottom:1px solid var(--line)}
-#portrait .portrait-kind{display:flex;align-items:center;gap:16px;color:var(--gold);letter-spacing:.1em}
-#portrait svg{width:48px}
-#portrait h1{font:500 clamp(40px,4.6vw,67px)/1.5 var(--book-font);letter-spacing:.11em;margin:18px 0 6px}
-#portrait p{letter-spacing:.1em;color:var(--mut)}
-#portrait p.intro{margin:28px 0;font-size:17px;line-height:2;color:var(--ink)}
-#portrait dl{display:grid;grid-template-columns:6em auto;border-top:1px solid var(--line);padding:16px 0;line-height:2.2}
-#portrait dt{color:var(--gold)}
-#portrait dd{margin:0}
-#portrait .framed{position:relative;width:min(100%,394px);justify-self:center;padding:7px;border:1px solid var(--gold);background:var(--bg);box-shadow:0 15px 45px #54340926;cursor:zoom-in}
-.framed img{width:100%;height:auto;display:block}
-.framed span,#portrait dialog button{position:absolute;bottom:15px;right:15px;color:white;background:#16110bcc;padding:8px}
 #portrait dialog{margin:auto;padding:0;background:transparent;border:none}
 #portrait dialog::backdrop{background:#080809ec}
 #portrait dialog img{display:block;max-height:90dvh;max-width:94vw}
@@ -1971,12 +1959,7 @@ body:has(#mountains) #nsearch{display:none}
  #cards .leaf-card b{font-size:15px}
  #cards .leaf-card small{font-size:12px}
  #cards .leaf-card span{width:44px;height:44px}
- #portrait{grid-template-columns:1fr;padding:25px 5%;gap:20px}
- #portrait .framed{grid-row:1;width:min(76%,30vh)}
  #portrait .portrait-kind,#portrait h1,#portrait p:not(.intro){text-align:center;justify-content:center}
- #portrait h1{font-size:34px}
- #portrait p.intro{margin:14px 0}
- #portrait dl{font-size:14px}
  #app .chapter-menu{gap:0 10px}
  #app .chapter-menu button{font-size:14px}
  nav .visit-link{font-size:12px}
@@ -1984,13 +1967,10 @@ body:has(#mountains) #nsearch{display:none}
 body:not(.vd-fav) #app .morning #spsearch{display:block!important}
 #app #spgo{display:inline-flex;align-items:center;justify-content:center;padding:0}
 #nyrow .need-switch button{display:block;flex:none}
-#portrait .vd-detail-fav{position:absolute;right:12px;top:8px;width:38px;height:38px;padding:6px}
-#portrait .vd-detail-fav svg{width:19px}
 body.vd-fav .morning,body.vd-fav #app .catalog-title{display:none}
 #nyrow .mood-story{display:grid;gap:8px;text-align:left;max-width:660px;margin:24px auto 0;padding:18px 8px;border-top:1px solid var(--line);text-decoration:none}
 .mood-story b{color:var(--gold);font-size:20px}
 .mood-story span{font-size:15px;line-height:1.9;color:var(--ink)}
-#portrait .portrait-copy{min-width:0}
 #app .chapter-menu{scroll-margin-top:90px}
 
 /* 開く前は気持ちの言葉を出さず、操作できることだけを示す */
@@ -2040,3 +2020,50 @@ body.vd-fav .morning,body.vd-fav #app .catalog-title{display:none}
 #cards .leaf-card > span{display:grid;place-items:center;font-size:30px;line-height:1}
 #cards .leaf-card .letter-art{fill:currentColor}
 #cards .leaf-card > .esym:not(.seal) svg{width:84%;height:84%}
+
+
+/* 詳細画の額装。背景の鏡・光芒と題字は絵の外にも残す。 */
+#portrait .framed{position:absolute;z-index:2;inset:30px max(7%,78px) auto auto;height:calc(100% - 60px);max-height:32vw;aspect-ratio:3/4;padding:0;border:0;background:none;cursor:zoom-in}
+#portrait .framed .hero-art{display:block;position:static;width:100%;height:100%;max-width:none;translate:none;object-fit:contain}
+#portrait .framed:focus-visible{outline:3px solid var(--gold);outline-offset:9px}
+#portrait:not(.below) .framed{top:50%;translate:0 -50%}
+#portrait.below .framed{inset:22px auto auto 50%;translate:-50% 0;height:calc(var(--ah) - 20px);max-height:none}
+#portrait dialog button{position:absolute;top:12px;right:12px;background:#241807da;color:white;padding:10px 14px}
+#app .hero .title h1{font-family:var(--book-font);font-weight:800}
+#app .hero .title .tags{height:auto;max-height:calc(var(--s)*84px)}
+#app .hero:not(.below):not(.dainichi-hero) .title{left:7%;bottom:50%;translate:0 50%}
+#app .hero:not(.below):not(.dainichi-hero){height:clamp(390px,36vw,594px);min-height:0}
+#app #portrait:not(.below)>svg>g{transform:translate(-166px,0)}
+#app #portrait:not(.below) .scn{filter:brightness(.64) saturate(.83)}
+#app #portrait:not(.below)::after{background:linear-gradient(90deg,#0c0906ed,#150e07aa 30%,transparent 53%,#150e0744 70%,#0f0b08 96%),linear-gradient(0deg,#100b05af,transparent 42%)}
+#app .hero.below{padding-bottom:20px}
+#app .hero.below .title{margin:0 auto;bottom:auto;left:auto;right:auto}
+/* 朝の光。元の絵柄の色を保ちながら、題字と地色に和紙色を重ねる。 */
+:root[data-theme=light] #app .hero{background:#fcf8ee;--acc:#986327!important}
+:root[data-theme=light] #app .hero:not(.dainichi-hero)>.title{background:none;color:#25362f;box-shadow:none;border:0}
+:root[data-theme=light] #app .hero .title h1{color:#203832;background:linear-gradient(175deg,#142f2a 30%,#526055);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;filter:none}
+:root[data-theme=light] #app .hero .title .kicker{color:#895620}
+:root[data-theme=light] #app .hero .title .yomi{color:#414b43}
+:root[data-theme=light] #app .hero .title::after{background:#fff9e8}
+:root[data-theme=light] #app .hero .title .tags span{color:#544128;background:#fffdf4ba;border-color:#a373354d}
+:root[data-theme=light] #app .hero::before{border-color:#aa7f41a6}
+:root[data-theme=light] #app .hero:not(.real) .scn{filter:saturate(.78) brightness(1.15);opacity:.64}
+:root[data-theme=light] #app .hero::after{background:linear-gradient(90deg,#fffcf4 0%,#fffaf0ed 28%,#fff9e991 48%,transparent 69%),linear-gradient(0deg,#faf8f1,transparent 30%),linear-gradient(180deg,#fff9ea66,transparent 60%)}
+:root[data-theme=light] #app .hero[data-entry=takamimusubi] #k2 stop:first-child{stop-color:#f8ecd2}
+:root[data-theme=light] #app .hero[data-entry=takamimusubi] #k2 stop:last-child{stop-color:#c6d6c4}
+:root[data-theme=light] #app .hero[data-entry=takamimusubi] .scn ellipse{fill:#497659}
+:root[data-theme=light] #app .hero[data-entry=takamimusubi] .scn g[stroke]{stroke:#a77832}
+:root[data-theme=light] #app #portrait .hero-art{box-shadow:0 14px 34px #75440738,0 0 0 5px #fffcf5;outline-color:#b88740aa}
+:root[data-theme=light] #app #portrait .scn{opacity:.66;filter:saturate(.77)}
+:root[data-theme=light] #app #portrait::after{background:linear-gradient(90deg,#fffdf6 0%,#fffaf0f2 28%,#fff9ed77 45%,transparent 56%,#fff5d988 72%,#fffaf1 95%),linear-gradient(0deg,#faf8f1,transparent 32%)}
+:root[data-theme=light] #app .hero.below::after{background:linear-gradient(0deg,#fcf8ee,transparent 40%);height:var(--ah)}
+:root[data-theme=light] #app .hero.below .title{background:#fcf8ee}
+@media(max-width:759px){
+ :root[data-theme=light] #app #portrait.below::after{background:linear-gradient(0deg,#fcf8ee,transparent 32%);height:var(--ah)}
+ #app #portrait.below>svg{width:100%;transform:none;left:0}
+ #app .hero.below .title{border:0;box-shadow:none;padding-right:0}
+ #app .hero.below .title .tags span{font-size:12px}
+}
+@media(max-width:700px){
+ :root[data-theme=light] #app .dainichi-hero::after{background:linear-gradient(0deg,#fcf8ee,transparent 24%);height:calc(100vw * 12 / 13)}
+}

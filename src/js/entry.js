@@ -147,7 +147,7 @@ ${SHOWMORE?`<section><h2>つながり</h2>${e.rel.map(([h,a])=>`<h3 class="sub2"
   let v="chibi";try{v=localStorage.getItem("kz-v")||"chibi"}catch(_){}if(v==="real")set("real")}
  $("copy").addEventListener("click",()=>{const b=$("copy");navigator.clipboard.writeText(e.prompt).then(()=>{b.textContent="コピーしました";setTimeout(()=>b.textContent="コピー",1500)}).catch(()=>{b.textContent="コピーできません"})});};
 
-const placeTitle=()=>{if($("portrait"))return;const h=document.querySelector(".hero");if(!h)return;const t=h.querySelector(".title"),n=t.querySelector("h1");
+const placeTitle=()=>{const h=document.querySelector(".hero");if(!h)return;const t=h.querySelector(".title"),n=t.querySelector("h1");
  h.classList.remove("below");h.style.removeProperty("--ah");
  const W=h.clientWidth,H=h.clientHeight,k=Math.max(W/1200,H/560),offX=(W-1200*k)/2,L=Math.max(W*.05,16);
  const im=h.querySelector(".simg"),hr=h.getBoundingClientRect();let charLeft=offX+(820-(h.querySelector(".ha")?212:142.5))*k;
@@ -155,7 +155,8 @@ const placeTitle=()=>{if($("portrait"))return;const h=document.querySelector(".h
  const avail=charLeft-L-20;
  let tw;
  if(h.classList.contains("dainichi-hero")){tw=Math.min(440,W<=700?W-32:W*.42)}
- else if(avail>=250){tw=Math.min(440,avail)}else{h.classList.add("below");h.style.setProperty("--ah",(h.classList.contains("has-art")?Math.round(Math.min(W*1.2,560)):h.classList.contains("has-img")?Math.round(Math.min(W*.95,440)):Math.round(Math.min(W*.7,320)))+"px");tw=Math.min(440,W-32)}
+ else if(h.classList.contains("has-art")&&W>=760){tw=Math.min(490,W*.415)}
+ else if(!h.classList.contains("has-art")&&avail>=250){tw=Math.min(440,avail)}else{h.classList.add("below");h.style.setProperty("--ah",(h.classList.contains("has-art")?Math.round(Math.min(W*.94,420)):h.classList.contains("has-img")?Math.round(Math.min(W*.95,440)):Math.round(Math.min(W*.7,320)))+"px");tw=Math.min(440,W-32)}
  const sc=tw/440;t.style.setProperty("--s",sc.toFixed(3));
  let fs=46*sc;n.style.fontSize=fs+"px";while(n.scrollWidth>n.clientWidth+1&&fs>12){fs-=1;n.style.fontSize=fs+"px"}};
 window.addEventListener("resize",placeTitle);

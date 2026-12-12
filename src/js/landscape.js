@@ -100,29 +100,6 @@ function paintLandscape() {
     c.fillRect(r() * w, r() * h, 1.7, 1.7);
   }
 }
-function sunCrest(i) {
-  let body = "",
-    repeat = (n, s) =>
-      Array.from({ length: n }, (_, k) => '<g transform="rotate(' + (360 * k) / n + ')">' + s + "</g>").join(
-        "",
-      );
-  if (i === 0) body = '<circle r="11" fill="currentColor"/>' + repeat(24, '<path d="M0 -14V-23"/>');
-  if (i === 1)
-    body =
-      '<path d="M0 17Q-19 4 0-20Q19 4 0 17M0 17Q-19 20-22-6Q-7-5 0 17Q7-5 22-6Q19 20 0 17M0 17Q-16 10-14-14L-5-8M0 17Q16 10 14-14L5-8"/>';
-  if (i === 2)
-    body =
-      '<path fill="currentColor" d="M8 -20A21 21 0 1 0 20 7A18 18 0 0 1 8 -20"/><path d="M9-12v12M3-6h12"/>';
-  if (i === 3) body = [-8, 0, 8].map((y) => '<path d="M-20 ' + y + 'q10-9 20 0t20 0"/>').join("");
-  if (i > 3 || i < 0)
-    body = repeat(i < 0 ? 12 : 6 + ((i - 4) % 7), '<path d="M0 0 Q-11 -13 0 -23 Q11 -13 0 0Z"/>');
-  return (
-    '<svg viewBox="-30 -30 60 60" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle r="28"/>' +
-    body +
-    "</svg>"
-  );
-}
-
 let landscapeFrame;
 function refreshLandscape() {
   cancelAnimationFrame(landscapeFrame);
@@ -253,22 +230,21 @@ function arrangeEntry(e) {
   const app = $("app"),
     hero = app.querySelector(".hero"),
     art = cardArt(e);
-  if (art) {
-    const portrait = document.createElement("div");
-    portrait.id = "portrait";
-    portrait.innerHTML = `<div class="portrait-copy">
-   <div class="portrait-kind">${sunCrest(e.id === "amaterasu" ? 0 : 4)} ${esc(kd(e))}　／　${esc(e.tags.slice(0, 2).join("・"))}</div>
-   <h1>${esc(e.name)}</h1><p>${esc(e.yomi)}</p><p class="intro">${esc(e.short)}</p>
-   <dl>${e.facts
-     .filter(([label]) => ["シンボル", "別名", "主な神社"].includes(label))
-     .map(([label, value]) => `<dt>${esc(label)}</dt><dd>${esc(value)}</dd>`)
-     .join("")}</dl>
-   </div><button class="framed" aria-label="絵を拡大"><img src="${esc(art.l)}" alt="${esc(e.name)}の絵" width="720" height="960"><span>＋</span></button>
-   <dialog><button>閉じる ×</button><img src="${esc(art.l)}" alt="${esc(e.name)}の絵"></dialog>`;
-    portrait.append(hero.querySelector(".vd-detail-fav"));
-    hero.replaceWith(portrait);
-    const modal = portrait.querySelector("dialog");
-    portrait.querySelector(".framed").onclick = () => modal.showModal();
+  // 主題ごとの背景、朱印、題字は page() のものを使い、絵だけ拡大可能にする。
+  hero.dataset.entry = e.id;
+  const image = hero.querySelector(".hero-art");
+  if (art && image) {
+    hero.id = "portrait";
+    const frame = document.createElement("button");
+    frame.type = "button";
+    frame.className = "framed";
+    frame.setAttribute("aria-label", e.name + "の絵を拡大");
+    image.replaceWith(frame);
+    frame.append(image);
+    const modal = document.createElement("dialog");
+    modal.innerHTML = `<button>閉じる ×</button><img src="${esc(art.l)}" alt="${esc(e.name)}の絵">`;
+    hero.append(modal);
+    frame.onclick = () => modal.showModal();
     modal.onclick = () => modal.close();
   }
   const profile = app.querySelector(".facts.prof"),
