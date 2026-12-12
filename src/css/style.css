@@ -1902,7 +1902,7 @@ body:has(#mountains) #nsearch{display:none}
 #app #spsearch .spq,#app #spq{flex:1;min-width:0;border:none;background:none;color:var(--ink);box-shadow:none}
 #app #spq{font-size:16px}
 #app #spgo{background:var(--ink);color:var(--bg);font:16px var(--book-font);height:48px;width:88px;border:0;border-radius:3px}
-#app #spcond,#app #side,#app #subtabs .crow,#app #subtabs .srow{display:none}
+#app #spcond,#app #side{display:none}
 #app #nyrow{margin:18px auto 28px;width:min(860px,94%);padding:0}
 #nyrow .need-switch{display:flex;justify-content:center;gap:22px;margin:0 auto 18px}
 #nyrow .need-switch button,#nyrow .nyb button{background:none;box-shadow:none;color:var(--ink);font:15px var(--book-font);border:1px solid var(--line);border-radius:30px;min-height:44px;padding:6px 4px;width:auto;white-space:normal}
@@ -1924,9 +1924,6 @@ body:has(#mountains) #nsearch{display:none}
 #tabs button :is(i,small,.sn){display:none!important}
 #tabs button .ln{display:inline!important}
 #app .listtop .lgrid{display:block}
-#app #subtabs .spsel{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
-#subtabs .spsel label{max-width:100%;min-width:0}
-#subtabs .spsel select{background:var(--panel);color:var(--ink);border:1px solid var(--line);max-width:100%;padding:7px}
 #app #cards:not(.ptab-on){display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:21px;background:none;border:0;box-shadow:none;padding:0}
 #app #cards .leaf-card{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:188px;padding:21px 8px;color:var(--ink);border:1px solid var(--line);overflow-wrap:anywhere;text-decoration:none;gap:6px}
 #cards .leaf-card span{width:56px;height:56px;color:var(--gold);margin-bottom:10px}
@@ -1995,3 +1992,48 @@ body.vd-fav .morning,body.vd-fav #app .catalog-title{display:none}
 .mood-story span{font-size:15px;line-height:1.9;color:var(--ink)}
 #portrait .portrait-copy{min-width:0}
 #app .chapter-menu{scroll-margin-top:90px}
+
+/* 開く前は気持ちの言葉を出さず、操作できることだけを示す */
+#app #nyrow .need-switch{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:560px;margin:24px auto 18px}
+#app #nyrow .need-switch button{
+ display:flex;align-items:center;justify-content:center;gap:20px;
+ min-height:52px;padding:8px 12px;border:1px solid var(--line);
+ border-radius:5px;color:var(--ink);letter-spacing:.08em
+}
+#app #nyrow .need-switch button::after{
+ content:"";display:block;position:static;width:7px;height:7px;
+ border:solid var(--gold);border-width:0 1.5px 1.5px 0;
+ transform:translateY(-2px) rotate(45deg);background:none
+}
+#app #nyrow .need-switch button[aria-expanded=true]::after{transform:translateY(2px) rotate(225deg)}
+#app #nyrow .need-switch button:is(:hover,[aria-expanded=true]){
+ color:var(--gold);border-color:var(--gold);background:var(--panel)
+}
+#app #tabs button{min-height:44px}
+#app #subtabs[hidden]{display:none!important}
+#app #subtabs:not([hidden]){
+ display:grid;gap:14px;margin:16px 0 22px;padding:18px 22px;
+ background:color-mix(in srgb,var(--gold) 5%,var(--bg));border-radius:6px
+}
+#subtabs [role=group]{display:grid;grid-template-columns:10em 1fr;align-items:start;gap:12px}
+#subtabs [role=group]+[role=group]{border-top:1px solid var(--line);padding-top:14px}
+#subtabs [role=group]>span{color:var(--mut);font:15px/1.6 var(--book-font);padding:10px 0}
+#subtabs [role=group]>div{display:flex;flex-wrap:wrap;gap:8px}
+#app #subtabs button{
+ background:var(--panel);border:1px solid var(--line);color:var(--ink);
+ min-height:44px;padding:8px 18px;border-radius:24px;font:15px/1.4 var(--book-font)
+}
+#app #subtabs button:hover{border-color:var(--gold)}
+#app #subtabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#app #count{margin:20px 0 18px!important}
+@media(max-width:767px){
+ #app #nyrow .need-switch{gap:10px;margin:16px auto}
+ #app #nyrow .need-switch button{gap:12px;padding:6px;min-height:46px;letter-spacing:.03em}
+ #app #subtabs:not([hidden]){padding:14px}
+ #subtabs [role=group]{grid-template-columns:1fr;gap:9px}
+ #subtabs [role=group]>span{padding:0;font-size:14px}
+ #app #subtabs button{padding:6px 13px;font-size:14px}
+}
+#app #subtabs button[hidden]{display:none}
+#app #subtabs .more-types{border-color:transparent;color:var(--gold);background:none;padding-inline:8px}
+#app #subtabs .more-types:hover{text-decoration:underline}

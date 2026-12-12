@@ -217,23 +217,19 @@ function moodPicker(selected) {
     ["今の気持ち", options.slice(12)],
     ["叶えたい願い", options.slice(0, 12)],
   ];
-  const active = Math.max(
-    0,
-    groups.findIndex(([, a]) => a.some((t) => t.name === selected)),
-  );
   return (
     '<div class="need-picker"><div class="need-switch">' +
     groups
       .map(
         ([name], i) =>
-          `<button type="button" aria-expanded="${i === active}" aria-controls="top-needs-${i}" data-need="${i}">${name}</button>`,
+          `<button type="button" aria-expanded="false" aria-controls="top-needs-${i}" data-need="${i}">${name}</button>`,
       )
       .join("") +
     "</div>" +
     groups
       .map(
         ([name, a], i) =>
-          `<div class="nyb" role="group" aria-label="${name}" id="top-needs-${i}" ${i === active ? "" : "hidden"}>${a
+          `<div class="nyb" role="group" aria-label="${name}" id="top-needs-${i}" hidden>${a
             .map(
               (t) =>
                 `<button type="button" title="${esc(t.name)}" data-ny="${esc(t.name)}" aria-pressed="${t.name === selected}" style="--nc:${esc(t.col)}">${esc(t.label)}</button>`,
