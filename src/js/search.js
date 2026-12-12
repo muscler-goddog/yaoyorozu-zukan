@@ -86,7 +86,7 @@ const colorThemeToggle=$("color-theme-toggle");
 if(colorThemeToggle&&!colorThemeToggle.hidden){
  const themeRoot=document.documentElement;
  try{
-  if(localStorage.getItem("yaoyorozu-color-theme")==="light")themeRoot.dataset.theme="light";
+  if((localStorage.getItem("yaoyorozu-color-theme") || (matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light"))==="light")themeRoot.dataset.theme="light";
  }catch(_){}
  const updateThemeButton=()=>{
   const isLight=themeRoot.dataset.theme==="light";

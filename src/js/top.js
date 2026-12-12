@@ -1,6 +1,7 @@
 /* ---------- top page ---------- */
 /* 悩みは一覧と検索ダイアログで同じ開閉部品を使用する。 */
 const needPicker=(prefix,selected)=>{
+ if(prefix==="top")return moodPicker(selected);
  const groups=[["光（陽）","エネルギーを求める",NAYAMI.slice(0,12)],["影（陰）","感情と向き合う",NAYAMI.slice(12)]];
  return '<div class="need-picker"><div class="need-switch">'+groups.map(([title,desc,items],i)=>
   `<button type="button" aria-expanded="${items.some(t=>t.name===selected)}" aria-controls="${prefix}-needs-${i}" data-need="${i}"><strong>${title}</strong><span>${desc}</span></button>`).join("")+'</div>'+
@@ -9,7 +10,7 @@ const needPicker=(prefix,selected)=>{
 const toggleNeed=ev=>{
  const b=ev.target.closest("button[data-need]");
  if(!b)return false;
- const expand=b.getAttribute("aria-expanded")!=="true";
+ const expand=!!b.closest("#nyrow")||b.getAttribute("aria-expanded")!=="true";
  for(const item of b.closest(".need-switch").children){
   const open=item===b&&expand;
   item.setAttribute("aria-expanded",String(open));
@@ -189,10 +190,11 @@ const CAT={"すべて":"all","神":"kami","天使":"kami","仏":"hotoke","悪魔
 const GCAT={"神・仏":"kami","神獣・神使":"shinju","霊":"yokai","宇宙":"cosmos","自然":"all","占い":"kazu","エネルギー":"cosmos","神秘":"kazu","科学":"cosmos"};
 let sub2="";
 const inGroup=(e,g)=>g==="すべて"||GROUPS.find(x=>x[0]===g)[1].includes(kindOf(e));
+const foldKana=s=>s.normalize("NFKC").toLowerCase().replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96));
 const textOf=e=>e.fortune?e.text:[e.name,e.yomi,e.ch,e.short,...e.tags,...e.keys,...e.en,...e.sh,...e.cards.map(c=>c[1])].join(" ");
 /* 現在の条件（大分類・中分類・下位分類・内訳・テーマ/属性・フリーワード）に当てはまる項目 */
 const selected=()=>{const t=q.trim(),T=curTab(),S=T[2].find(x=>x[0]===sub),S2=S?fortuneSub2(tab,sub).find(x=>x[0]===sub2):null;
- return allEntries().filter(e=>inGroup(e,grp)&&T[1](e)&&(!S||S[1](e))&&(!S2||S2[1](e))&&gmatch(e)&&(!t||textOf(e).includes(t)))};
+ return allEntries().filter(e=>inGroup(e,grp)&&T[1](e)&&(!S||S[1](e))&&(!S2||S2[1](e))&&gmatch(e)&&(!t||foldKana(textOf(e)).includes(foldKana(t))))};
 const selLabel=()=>sub?(sub2?sub+"／"+sub2:sub):(tab!=="すべて"?tab:grp);
 const renderTabs=()=>{document.body&&document.body.dataset&&(document.body.dataset.cat=(tab!=="すべて"&&CAT[tab])||GCAT[grp]||"all");
  const gF=e=>grp==="すべて"||GROUPS.find(g=>g[0]===grp)[1].includes(kindOf(e));
@@ -245,7 +247,7 @@ const renderCardBatches=(entries,min=0)=>{
  let shown=0;
  const append=()=>{
   const next=entries.slice(shown,Math.max(shown+size,min));min=0;
-  cards.insertAdjacentHTML("beforeend",next.map(entry=>sp?row(entry):entry.fortune?entry.fortune.src.card(entry.fortune.item):card(entry)).join(""));
+  cards.insertAdjacentHTML("beforeend",next.map(catalogCard).join(""));
   shown+=next.length;cardsShown=shown;
   more.hidden=shown>=entries.length;
   if(more.hidden){
@@ -274,6 +276,7 @@ let listPos=null,listMinNext=0;
 const listSig=()=>JSON.stringify([grp,tab,sub,sub2,q,gs,ga,gn,vdFavMode]);
 const list=()=>{const min=listMinNext;listMinNext=0;
  {const sq=$("spq");if(sq&&document.activeElement!==sq&&sq.value!==q)sq.value=q;const nq=$("nq");if(nq&&document.activeElement!==nq&&nq.value!==q)nq.value=q;const n=gs.length+ga.length+(gn?1:0);[$("spcond"),$("ncond")].forEach(sc=>{if(sc){sc.querySelector("small").textContent=n?String(n):"";sc.classList.toggle("on",!!n)}})}
+ $("mood-story").innerHTML=moodStory();
  const r=vdFavMode?E.filter(e=>vdFavorites.has(e.id)):selected();
  $("active").innerHTML=!vdFavMode&&(q.trim()||gs.length||ga.length||gn)?`<div class="actb">${gn?`<button data-rmn>${esc(gn)}<b>×</b></button>`:""}${q.trim()?`<button data-rm="q">「${esc(q.trim())}」<b>×</b></button>`:""}${ga.map(g=>`<button data-rma="${esc(g)}">属性：${esc(g)}<b>×</b></button>`).join("")}${gs.map(g=>`<button data-rm="${esc(g)}">${esc(g)}<b>×</b></button>`).join("")}<button class="actm" data-open-s>条件を変える</button></div>`:"";
  $("count").textContent=vdFavMode?`お気に入り（${r.length}）`:`${gn?gn+"／":""}${good?good+"／":""}${selLabel()}（${r.length}）`;
@@ -398,26 +401,29 @@ const bindKinshipZoom=()=>{
 };
 const top=(showKinship=false)=>{
  const d=new Date(),td=E[(d.getFullYear()*372+d.getMonth()*31+d.getDate())%E.length];
- $("app").innerHTML=`<header class="thero band" data-yy="">${heroBg()}<div class="wrap tgrid">
-<div><div class="tlogo"><span class="seal" aria-hidden="true">八百万</span><h1 class="big">八百万図鑑</h1></div><p class="kick" id="kick"></p><p class="sub" id="tsub" style="margin-top:10px"></p>
-<div class="tchips"><span>収録 <b>${allEntries().length}</b> 項目</span></div>
-</div>
-<div class="show" id="show" aria-live="polite"></div>
-</div></header>
-<form class="spsearch" id="spsearch" role="search" action="#"><div class="wrap"><label class="spq"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input id="spq" type="search" enterkeyhint="search" autocomplete="off" placeholder="名前・キーワード" aria-label="名前・キーワードで探す" value="${esc(q)}"></label><button type="submit" class="spgo" id="spgo">検索</button><button type="button" class="spcond" id="spcond" data-open-s aria-label="カテゴリ・属性・テーマで絞り込む"><span class="spc-sp">絞り込み</span><span class="spc-pc">詳細検索</span><small></small></button></div></form>
+ $("app").innerHTML=`<div class="morning">
+<canvas id="mountains" aria-hidden="true"></canvas>
+<div class="morning-copy">
+<small>YAOYOROZU　/　ENCYCLOPEDIA</small>
+<h1>八百万図鑑</h1>
+<p>日本と世界の神々、仏さま、伝承の物語。</p>
+<form class="spsearch" id="spsearch" role="search" action="#"><div class="wrap"><label class="spq"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input id="spq" type="search" enterkeyhint="search" autocomplete="off" placeholder="名前・よみ・キーワード" aria-label="名前・よみ・キーワードで探す" value="${esc(q)}"></label><button type="submit" class="spgo" id="spgo">検索</button><button type="button" class="spcond" id="spcond" data-open-s aria-label="カテゴリ・属性・テーマで絞り込む"><span class="spc-sp">絞り込み</span><span class="spc-pc">詳細検索</span><small></small></button></div></form>
+</div></div>
+<div id="nyrow" aria-label="気持ちや願いから探す" role="group">${needPicker("top",gn)}<div id="mood-story" aria-live="polite"></div></div>
+<div class="catalog-title"><h2>図鑑一覧</h2><button type="button" data-open-s>詳細検索　→</button></div>
+
 <div class="tabbar"><div class="wrap"><div class="tabs" id="tabs" role="tablist" aria-label="種類"></div></div></div>
 <div class="band listtop" style="padding-top:0" ${showKinship?"hidden":""}><div class="wrap fl lgrid">
 <aside class="side" id="side" aria-label="カテゴリ"></aside><div class="lmain">
 <div class="chips subtabs" id="subtabs"></div>
 <details class="gfilter" open hidden><summary>ご利益でしぼりこむ</summary><div class="chips" id="goods" style="margin-top:10px">${GOOD.map(g=>`<button data-g="${g}">${g}</button>`).join("")}</div></details>
-<div class="nyrow" id="nyrow" role="group" aria-labelledby="nyrow-h"><p class="nyl" id="nyrow-h">今の状態・お悩みから探す</p>${needPicker("top",gn)}</div>
 <div id="mzban"></div><div class="thstrip" id="thstrip" role="group" aria-label="テーマで探す"><span class="thl">テーマで探す</span>${NE.filter(([n])=>THEME_ICON[n]).map(([n])=>`<button type="button" data-th="${n}" aria-pressed="false" style="--tc:${THEME_COL[n]}" title="${n}" aria-label="${n}">${themeSvg(n)}<span>${n}</span></button>`).join("")}</div><div id="active"></div><section id="tarot-draw" aria-labelledby="tarot-draw-heading" hidden></section><h2 id="count" style="margin-top:8px"></h2>
 <div id="tarot-list-filters"></div>
 <div class="cards" id="cards"></div>
 <button type="button" id="cards-more" aria-controls="cards" hidden>さらに表示</button>
 </div></div></div>${showKinship?kinshipMarkup():""}`;
  renderTabs();
- document.querySelector(".tchips").addEventListener("click",e=>{const b=e.target.closest("button[data-jt]");if(!b)return;tab=b.dataset.jt;sub="";sub2="";save();renderTabs();list();document.querySelector(".tabbar").scrollIntoView({behavior:"smooth"})});
+ paintLandscape();
  $("side").addEventListener("click",e=>{let b=e.target.closest("button");if(!b)return;
   /* 選択中の分類をもう一度押したら、その枝を開閉する */
   let tg=b.dataset.tg!==undefined?b:null;
@@ -428,7 +434,7 @@ const top=(showKinship=false)=>{
  {let t=0;const sq=$("spq");const run=()=>{clearTimeout(t);if(q===sq.value)return;vdLeaveFav();q=sq.value;list()};
   sq.addEventListener("input",()=>{clearTimeout(t);t=setTimeout(run,250)});
   $("spsearch").addEventListener("submit",ev=>{ev.preventDefault();
-   if(window.matchMedia&&matchMedia("(min-width:768px)").matches){
+   if($("mountains")){
     vdLeaveFav();q=sq.value;grp="すべて";tab="すべて";sub="";sub2="";gn="";setA([]);setG([]);save();renderTabs();list();sq.blur();const c=$("count");c&&c.scrollIntoView({behavior:"smooth",block:"start"});return}
    run();sq.blur()})}
  $("subtabs").addEventListener("change",e=>{const s=e.target.closest("select[data-sp]");if(!s)return;vdLeaveFav();if(s.dataset.sp==="c"){tab=s.value;sub=""}else sub=s.value;sub2="";save();renderTabs();list()});
@@ -450,7 +456,7 @@ const top=(showKinship=false)=>{
   $("tarot-list-filters").querySelector('[aria-pressed="true"]')?.focus({preventScroll:true});
  });
  $("thstrip").addEventListener("click",e=>{const b=e.target.closest("button[data-th]");if(!b)return;const n=b.dataset.th;setG(gs.includes(n)?gs.filter(x=>x!==n):[...gs,n]);list()});
- $("nyrow").addEventListener("click",e=>{if(toggleNeed(e))return;const b=e.target.closest("button[data-ny]");if(!b)return;vdLeaveFav();gn=gn===b.dataset.ny?"":b.dataset.ny;renderTabs();list()});
+ $("nyrow").addEventListener("click",e=>{if(toggleNeed(e))return;const b=e.target.closest("button[data-ny]");if(!b)return;vdLeaveFav();gn=gn===b.dataset.ny?"":b.dataset.ny;renderTabs();list();if(gn)($("mood-story").firstElementChild||$("count")).scrollIntoView({block:"center"})});
  $("cards").addEventListener("click",e=>{if(!e.target.closest("[data-empty-reset]"))return;q="";sub="";gn="";setG([]);setA([]);grp=tab="すべて";renderTabs();list()});
  $("goods").addEventListener("click",e=>{const b=e.target.closest("button");if(b){good=good===b.dataset.g?"":b.dataset.g;list()}});
  if(good)$("goods").parentElement.open=true;

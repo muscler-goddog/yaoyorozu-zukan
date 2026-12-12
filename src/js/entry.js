@@ -147,7 +147,7 @@ ${SHOWMORE?`<section><h2>つながり</h2>${e.rel.map(([h,a])=>`<h3 class="sub2"
   let v="chibi";try{v=localStorage.getItem("kz-v")||"chibi"}catch(_){}if(v==="real")set("real")}
  $("copy").addEventListener("click",()=>{const b=$("copy");navigator.clipboard.writeText(e.prompt).then(()=>{b.textContent="コピーしました";setTimeout(()=>b.textContent="コピー",1500)}).catch(()=>{b.textContent="コピーできません"})});};
 
-const placeTitle=()=>{const h=document.querySelector(".hero");if(!h)return;const t=h.querySelector(".title"),n=t.querySelector("h1");
+const placeTitle=()=>{if($("portrait"))return;const h=document.querySelector(".hero");if(!h)return;const t=h.querySelector(".title"),n=t.querySelector("h1");
  h.classList.remove("below");h.style.removeProperty("--ah");
  const W=h.clientWidth,H=h.clientHeight,k=Math.max(W/1200,H/560),offX=(W-1200*k)/2,L=Math.max(W*.05,16);
  const im=h.querySelector(".simg"),hr=h.getBoundingClientRect();let charLeft=offX+(820-(h.querySelector(".ha")?212:142.5))*k;
@@ -179,7 +179,7 @@ const TH={"すべて":["#f0b43c",""],
 "神具・法具":["#e0b860","八咫鏡、勾玉、金剛杵、錫杖。<br>神と仏の祭りに使われてきた道具。"],
 "縁起物":["#f08a6a","招き猫、だるま、熊手、四つ葉のクローバー。<br>福を招くと言い伝えられてきたもの。"],
 "チャクラ":["#e07ab8","ムーラダーラからサハスラーラまで。<br>ヨーガの伝統と、近代に加わった考え。"]};
-const paintTop=()=>{const sh=$("show");const T=TABS.find(t=>t[0]===tab)||TABS[0],S=T[2].find(x=>x[0]===sub);
+const paintTop=()=>{if($("mountains"))return;const sh=$("show");const T=TABS.find(t=>t[0]===tab)||TABS[0],S=T[2].find(x=>x[0]===sub);
  const list=E.filter(e=>T[1](e)&&(!S||S[1](e))&&gmatch(e));const th=TH[tab]||TH["すべて"];
  const hero=document.querySelector(".thero");hero.hidden=!(grp==="すべて"&&tab==="すべて");hero.style.setProperty("--tc",th[0]);const tb=document.querySelector(".tabbar");tb&&tb.style.setProperty("--tc",th[0]);
  $("kick").innerHTML=tab==="すべて"?"":`<span style="--c:${th[0]}">${esc(tab)}${S?" ／ "+esc(sub):""}${S&&sub2?" ／ "+esc(sub2):""}</span><b>${selected().length}</b> 項目`;

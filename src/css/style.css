@@ -1876,3 +1876,122 @@ dialog.smodal .ssel{max-height:3.2em;overflow:auto}
 }
 .card.vc.em.letter-card .stamp>.letter-art{position:static;transform:none;translate:none;width:67%;height:67%}
 .card.vc.em:where([data-kind="哲学者"],[data-kind="思想・智慧"],[data-kind="感情"],[data-kind="時間・運命"],[data-kind="人生・運命"],[data-kind="人生・価値"],[data-kind="心・意識"]){--subcategory-edge-color:var(--frame-color)}
+
+/* 八百万図鑑：山水の表紙・紋章一覧・詳細の章 */
+:root body{
+ --bg:#101c2b;--panel:#192939;--ink:#fbf3dd;--mut:#bdc9cd;--line:#3a4b59;--gold:#e1be80;--gold2:#f0dbab;
+ --book-font:"Shippori Mincho B1","Yu Mincho","Noto Serif CJK JP",serif;
+ background:var(--bg);color:var(--ink)
+}
+:root[data-theme=light] body{
+ --bg:#faf8f1;--panel:#fffef9;--ink:#203735;--mut:#536660;--line:#cccabe;--gold:#946534;--gold2:#805526
+}
+body:has(#mountains)::before,body:has(#portrait)::before{display:none}
+body>nav,.catalog-title,.morning,#nyrow,#cards,#portrait,.chapter-menu{font-family:var(--book-font)}
+body>nav{background:var(--bg)!important;border-bottom:1px solid var(--line)}
+nav .visit-link{font-size:14px;white-space:nowrap;color:var(--ink);padding:5px}
+body:has(#mountains) #nsearch{display:none}
+#app .morning{height:clamp(510px,57vh,640px);position:relative;display:grid;place-items:center;text-align:center;isolation:isolate}
+#mountains{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.morning-copy{width:min(620px,90%);margin-top:-105px}
+.morning-copy>small{color:var(--gold);font:12px Georgia,serif;letter-spacing:.26em}
+#app .morning h1{font:500 clamp(42px,5vw,65px)/1.45 var(--book-font);letter-spacing:.21em;padding-left:.21em;margin:14px 0;color:var(--ink)}
+#app .morning p{color:var(--mut);letter-spacing:.08em;font-size:16px}
+#app .morning #spsearch{display:block;position:static;margin:30px auto 0;padding:5px 5px 5px 15px;border:1px solid var(--line);background:var(--panel);border-radius:5px;box-shadow:0 6px 28px #07192812}
+#spsearch .wrap{display:flex!important;width:100%;margin:0;padding:0;gap:8px}
+#app #spsearch .spq,#app #spq{flex:1;min-width:0;border:none;background:none;color:var(--ink);box-shadow:none}
+#app #spq{font-size:16px}
+#app #spgo{background:var(--ink);color:var(--bg);font:16px var(--book-font);height:48px;width:88px;border:0;border-radius:3px}
+#app #spcond,#app #side,#app #subtabs .crow,#app #subtabs .srow{display:none}
+#app #nyrow{margin:18px auto 28px;width:min(860px,94%);padding:0}
+#nyrow .need-switch{display:flex;justify-content:center;gap:22px;margin:0 auto 18px}
+#nyrow .need-switch button,#nyrow .nyb button{background:none;box-shadow:none;color:var(--ink);font:15px var(--book-font);border:1px solid var(--line);border-radius:30px;min-height:44px;padding:6px 4px;width:auto;white-space:normal}
+#nyrow .need-switch button{padding:8px 18px;border-radius:0;border:0;border-bottom:2px solid transparent;font-size:17px}
+#nyrow .need-switch button::after,#nyrow .need-switch button::before{display:none}
+#nyrow .nyb:not([hidden]){display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:0;margin:0;max-height:none}
+#nyrow .nyb[hidden],#app .reading-room [hidden]{display:none!important}
+#nyrow .nyb button{display:flex;align-items:center;justify-content:center;gap:9px}
+#nyrow .nyb button::before{content:"";display:block;height:8px;width:8px;flex:none;background:var(--nc);border-radius:50%;margin:0}
+#nyrow .need-switch button[aria-expanded=true],#nyrow .nyb button:is(:hover,[aria-pressed=true]){border-color:var(--gold);color:var(--gold)}
+#app .catalog-title,#app .listtop .lgrid,#app .tabbar .wrap{max-width:1140px;width:90%;padding:0;margin:auto}
+#app .catalog-title{display:flex;align-items:center;justify-content:space-between;padding:24px 0 14px;border-top:1px solid var(--line)}
+#app .catalog-title h2{font:23px var(--book-font);letter-spacing:.13em;margin:0}
+.catalog-title button{color:var(--mut);background:none;border:none}
+#app .tabbar{position:static;display:block;background:var(--bg);padding:0;box-shadow:none;border:none}
+#app #tabs{display:flex;flex-wrap:wrap;padding:0;gap:4px;justify-content:space-between;border-bottom:1px solid var(--line)}
+#app #tabs button{background:none;color:var(--ink);box-shadow:none;border:0;border-radius:0;border-bottom:2px solid transparent;padding:10px 5px;font:15px var(--book-font);min-width:0;height:auto}
+#app #tabs button[aria-selected=true]{border-color:var(--gold);color:var(--gold)}
+#tabs button :is(i,small,.sn){display:none!important}
+#tabs button .ln{display:inline!important}
+#app .listtop .lgrid{display:block}
+#app #subtabs .spsel{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+#subtabs .spsel label{max-width:100%;min-width:0}
+#subtabs .spsel select{background:var(--panel);color:var(--ink);border:1px solid var(--line);max-width:100%;padding:7px}
+#app #cards:not(.ptab-on){display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:21px;background:none;border:0;box-shadow:none;padding:0}
+#app #cards .leaf-card{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:188px;padding:21px 8px;color:var(--ink);border:1px solid var(--line);overflow-wrap:anywhere;text-decoration:none;gap:6px}
+#cards .leaf-card span{width:56px;height:56px;color:var(--gold);margin-bottom:10px}
+#cards .leaf-card svg{width:100%;height:100%}
+#cards .leaf-card b{font-size:19px;font-weight:500;letter-spacing:.07em}
+#cards .leaf-card small{font-size:13px;color:var(--mut)}
+#app #cards .leaf-card:hover{color:var(--gold);border-color:var(--gold);background:var(--panel)}
+#cards .empty{grid-column:1/-1}
+#app #count{font:16px var(--book-font);color:var(--mut);scroll-margin-top:95px}
+#portrait{position:relative;display:grid;align-items:center;grid-template-columns:1.12fr 1fr;gap:7%;padding:48px max(6%,(100% - 1080px)/2);background:radial-gradient(ellipse at 77% 48%,#e8b85832,transparent 58%);border-bottom:1px solid var(--line)}
+#portrait .portrait-kind{display:flex;align-items:center;gap:16px;color:var(--gold);letter-spacing:.1em}
+#portrait svg{width:48px}
+#portrait h1{font:500 clamp(40px,4.6vw,67px)/1.5 var(--book-font);letter-spacing:.11em;margin:18px 0 6px}
+#portrait p{letter-spacing:.1em;color:var(--mut)}
+#portrait p.intro{margin:28px 0;font-size:17px;line-height:2;color:var(--ink)}
+#portrait dl{display:grid;grid-template-columns:6em auto;border-top:1px solid var(--line);padding:16px 0;line-height:2.2}
+#portrait dt{color:var(--gold)}
+#portrait dd{margin:0}
+#portrait .framed{position:relative;width:min(100%,394px);justify-self:center;padding:7px;border:1px solid var(--gold);background:var(--bg);box-shadow:0 15px 45px #54340926;cursor:zoom-in}
+.framed img{width:100%;height:auto;display:block}
+.framed span,#portrait dialog button{position:absolute;bottom:15px;right:15px;color:white;background:#16110bcc;padding:8px}
+#portrait dialog{margin:auto;padding:0;background:transparent;border:none}
+#portrait dialog::backdrop{background:#080809ec}
+#portrait dialog img{display:block;max-height:90dvh;max-width:94vw}
+#app .reading-room{width:min(970px,100%);margin:auto}
+#app .chapter-menu{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 3vw;border-bottom:1px solid var(--line);margin-bottom:30px}
+#app .chapter-menu button{padding:15px 4px;background:none;color:var(--ink);border:none;border-bottom:2px solid transparent;font:16px var(--book-font)}
+#app .chapter-menu button[aria-pressed=true]{color:var(--gold);border-color:currentColor}
+#app .reading-room section.emsg{background:none;box-shadow:none;border:0;padding:0}
+#app .emsg .creation-note{font:13px/1.8 sans-serif;color:var(--mut);margin-top:16px}
+@media(max-width:767px){
+ #app .morning{height:clamp(375px,51svh,460px)}
+ .morning-copy{margin-top:-76px}
+ .morning-copy>small{font-size:10px}
+ #app .morning h1{font-size:36px;margin:10px 0}
+ #app .morning p{font-size:14px;letter-spacing:0}
+ #app .morning #spsearch{margin-top:15px;padding-left:6px}
+ #app #spgo{width:60px;height:40px}
+ #nyrow .nyb:not([hidden]),#app #cards:not(.ptab-on){grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ #nyrow .nyb button{font-size:13px;gap:6px}
+ #nyrow .need-switch button{font-size:15px;padding:8px}
+ #app #tabs{display:grid;grid-template-columns:repeat(4,1fr)}
+ #app #tabs button{font-size:13px;padding:9px 0}
+ #app #cards .leaf-card{min-height:148px;padding:14px 5px}
+ #cards .leaf-card b{font-size:15px}
+ #cards .leaf-card small{font-size:12px}
+ #cards .leaf-card span{width:44px;height:44px}
+ #portrait{grid-template-columns:1fr;padding:25px 5%;gap:20px}
+ #portrait .framed{grid-row:1;width:min(76%,30vh)}
+ #portrait .portrait-kind,#portrait h1,#portrait p:not(.intro){text-align:center;justify-content:center}
+ #portrait h1{font-size:34px}
+ #portrait p.intro{margin:14px 0}
+ #portrait dl{font-size:14px}
+ #app .chapter-menu{gap:0 10px}
+ #app .chapter-menu button{font-size:14px}
+ nav .visit-link{font-size:12px}
+}
+body:not(.vd-fav) #app .morning #spsearch{display:block!important}
+#app #spgo{display:inline-flex;align-items:center;justify-content:center;padding:0}
+#nyrow .need-switch button{display:block;flex:none}
+#portrait .vd-detail-fav{position:absolute;right:12px;top:8px;width:38px;height:38px;padding:6px}
+#portrait .vd-detail-fav svg{width:19px}
+body.vd-fav .morning,body.vd-fav #app .catalog-title{display:none}
+#nyrow .mood-story{display:grid;gap:8px;text-align:left;max-width:660px;margin:24px auto 0;padding:18px 8px;border-top:1px solid var(--line);text-decoration:none}
+.mood-story b{color:var(--gold);font-size:20px}
+.mood-story span{font-size:15px;line-height:1.9;color:var(--ink)}
+#portrait .portrait-copy{min-width:0}
+#app .chapter-menu{scroll-margin-top:90px}

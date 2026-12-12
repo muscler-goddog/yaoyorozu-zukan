@@ -7,6 +7,6 @@ const route=()=>{{const m=$("smodal");if(m&&m.parentNode!==document.body){m.hidd
  if(id==="data"){$("back").hidden=false;const y=dataPage();document.title="データベース｜八百万図鑑";window.scrollTo(0,y||0);return}
  $("back").hidden=!e;
  let lp=null;
- if(e){page(e);placeTitle();document.fonts&&document.fonts.ready.then(placeTitle);document.title="八百万図鑑 "+e.name}else{lp=listPos&&listPos.sig===listSig()?listPos:null;listPos=null;listMinNext=lp?lp.n:0;top();paintTop();document.title="八百万図鑑"}
+ if(e){page(e);arrangeEntry(e);placeTitle();document.fonts&&document.fonts.ready.then(placeTitle);document.title="八百万図鑑 "+e.name}else{lp=listPos&&listPos.sig===listSig()?listPos:null;listPos=null;listMinNext=lp?lp.n:0;top();paintTop();document.title="八百万図鑑"}
  if(!id&&vdFavMode&&!lp)requestAnimationFrame(vdScrollFav);else window.scrollTo(0,lp?lp.y:0);};
 
