@@ -177,24 +177,97 @@ const drawTarotSlot=index=>{
 };
 const tarotOrientation=draw=>draw.reversed?"逆位置":"正位置";
 const tarotMeaning=draw=>draw.reversed?draw.card.reversed:draw.card.upright;
+const tarotQuestions=[
+ "最初の一歩に何を用意する？","二つの選択肢を何で比べる？","誰と何を分かち合いたい？","今の自分が落ち着ける場所は？",
+ "困ったときに頼れる人は？","受け取ったものをどう返したい？","今、力を注ぐものを一つ選ぶなら？","何を続け、何を手放す？",
+ "ここまでの自分をどう労いたい？","どこまでできたら一区切り？","初めてのつもりで何を学びたい？","動く前に何を確かめる？",
+ "自分をいたわる時間をどう作る？","引き受ける責任の範囲は？"
+];
+const tarotQuestion=card=>card.prompt||tarotQuestions[Number(card.id.split("-")[1])-1];
+function tarotPreview(card){
+ const art=tarotArtPaths[card.id]?tarotArtwork(card):`<span class="deck-mark">${esc(card.symbol)}</span>`;
+ return `<article class="leaf-card deck-preview" tabindex="0" style="--tone:${card.color}">
+  <div class="deck-front">${art}<b>${card.name}</b><small>${card.arcana}</small></div>
+  <dl><dt>正位置</dt><dd>${card.upright}</dd><dt>逆位置</dt><dd>${card.reversed}</dd><dt>自分への問い</dt><dd>${tarotQuestion(card)}</dd></dl>
+ </article>`;
+}
+// 各札を正位置・逆位置の順に、行動・内省・関係・基盤・転換の視点に割り当てる。
+// 逆位置で解放や回復を表す札もあるため、向きだけで吉凶を判定しない。
+const tarotLenses={
+ major:"行基 行省 省省 縁縁 基基 基転 縁縁 行基 縁省 省縁 転基 省省 省行 転省 基基 省転 転基 行省 省転 縁省 転縁 基行",
+ wands:"行省 省行 行基 縁縁 行縁 縁省 基基 行縁 基省 基転 行省 行基 縁省 行縁",
+ cups:"縁省 縁基 縁省 省行 転縁 縁省 省行 転省 省縁 縁縁 省省 縁省 縁基 省縁",
+ swords:"省省 省基 省転 省基 省縁 転省 行省 省行 省縁 転転 省省 行基 縁縁 基縁",
+ pentacles:"行基 基基 縁縁 基転 縁転 縁基 省省 行省 基基 基縁 行基 基転 縁基 基省"
+};
+function tarotLens({card,reversed}){
+ const [suit,num]=card.id.split("-");
+ return tarotLenses[suit].split(" ")[Number(num)-(suit==="major"?0:1)][Number(reversed)];
+}
+const tarotBridges={
+ 行行:"一度試したことで、次に試したいことが見えてきます。前回と一つだけ条件を変えると、何が効いたのかを確かめられます。",
+ 行省:"動いてみて初めてわかったことに目を向けましょう。予想と違った点に、迷いを解く手がかりがあります。",
+ 行縁:"自分から起こした動きが、誰かの気持ちに触れる場面です。相手がどう受け取ったか、短い言葉で尋ねてみましょう。",
+ 行基:"勢いで始めたことを続けるには、時間の確保が鍵です。忙しい日にもできる最小の手順を決めておきましょう。",
+ 行転:"試したからこそ、当初の目的と今の望みの差が見えます。次にも持っていきたい経験を一つ選んでください。",
+ 省行:"考え続けてきた問いを、小さな実験に変える流れです。やり直しの利く範囲で一度だけ試すと、次の判断材料が得られます。",
+ 省省:"同じ問いに何度も戻るときは、紙を二つに分け、実際に起きたことと想像したことを書き分けてみましょう。",
+ 省縁:"一人で考えていたことに、誰かの視点を迎える余地があります。まだ答えが出ていない部分から話してみてください。",
+ 省基:"考えを形にするには、使える時間や費用が判断の軸になります。無理なく守れる上限を先に決めましょう。",
+ 省転:"見つめ直すうちに、以前の答えが今の自分に合わなくなることもあります。もう守らなくてよい前提はありますか。",
+ 縁行:"やり取りの中で芽生えた望みを、自分で実行できる形にしてみましょう。相手に頼む部分と自分で始める部分を分けると動きやすくなります。",
+ 縁省:"相手の期待に耳を傾けたあと、自分の声も聞く時間です。返事をする前に、本当に望んでいることを一行書いてみてください。",
+ 縁縁:"二人の間で同じ言葉が違う意味を持っているかもしれません。最近の具体的な場面を一つ挙げて、受け止め方を確かめてみましょう。",
+ 縁基:"気遣いを続けるには、役割の偏りに気づくことが大切です。誰が何をいつまで引き受けるか、言葉にしておきましょう。",
+ 縁転:"関わり方を変える余地があります。大切にしたい部分を残しつつ、会う頻度や連絡の仕方を一つ調整してみましょう。",
+ 基行:"これまで整えてきたものの中に、すぐ使える道具がありそうです。手元にあるものだけで、どこまで試せるでしょうか。",
+ 基省:"慣れた手順ほど目的を忘れやすいものです。いつもの作業のうち、今も役に立っている部分を確かめてみてください。",
+ 基縁:"暮らしや仕事の土台を支えている人に目を向ける流れです。助かったことを具体的に伝えると、次の相談もしやすくなります。",
+ 基基:"日々の積み重ねが焦点です。一週間の予定に余白を一つ作り、負担がどう変わるか観察してみましょう。",
+ 基転:"守ってきたものと変えたいものを分ける時期です。変化の最中にも続けられる習慣を一つ残しておきましょう。",
+ 転行:"区切りが生んだ余白を、新しい経験に使う機会です。前と同じ予定で埋める前に、気になることを少し試してみてください。",
+ 転省:"変化を受け止める速さは人それぞれです。変わってほっとしたことと、まだ惜しいことの両方に名前をつけてみましょう。",
+ 転縁:"変化のあとには周囲との距離も変わります。今の自分に必要な支えを、信頼できる人に一つ伝えてみましょう。",
+ 転基:"状況が動いたあと、安心して戻れる日課が助けになります。明日の朝に無理なくできることから整えてみましょう。",
+ 転転:"変化が重なると、一度に結論を出したくなります。今日決める必要があることと、様子を見られることを分けましょう。"
+};
+function spreadReading(draws){
+ const [past,now,future]=draws;
+ const lens=draws.map(tarotLens);
+ const focus={行:"まず試すこと",省:"自分の考え",縁:"人との関わり",基:"生活の土台",転:"変化の受け止め方"};
+ const repeated=lens.find((v,i)=>lens.indexOf(v)!==i);
+ const thread=lens.every(v=>v===lens[0])?`三枚を通して「${focus[lens[0]]}」がテーマです。過去と未来を比べて、今どこで流れを変えられるか考えてみましょう。`:repeated?`二枚に共通するのは「${focus[repeated]}」です。${lens[0]===lens[2]&&lens[1]!==lens[0]?`以前の課題に、今度は「${focus[lens[1]]}」を意識して向き合えそうです。`:""}`:`「${focus[lens[0]]}」から「${focus[lens[1]]}」へ。これからは「${focus[lens[2]]}」にも目を向けてみましょう。`;
+ const suits=draws.map(d=>d.card.id.split("-")[0]);
+ const suit=suits.find((s,i)=>suits.indexOf(s)!==i);
+ const echoes={
+  major:"大アルカナが重なりました。いま考えている選択が、半年後にどんな自分でいたいかと結びつくか、少し長い目で眺めてみましょう。",
+  wands:"ワンドが重なり、熱意の使いどころが問われています。始めたいことを一つ選んだら、代わりに休むことも一つ決めてみましょう。",
+  cups:"カップが重なりました。自分が感じたことと、相手もそう感じていると思ったことを分けてみると、次に聞きたいことが見えてきます。",
+  swords:"ソードが重なり、言葉の選び方が鍵になります。心に残る一言を、自分にも相手にも伝わる表現に書き換えてみてください。",
+  pentacles:"ペンタクルが重なりました。一週間の時間やお金の使い道を振り返ると、大切にしたいことと実際の配分の差が見えてきます。"
+ };
+ return `<div class="tarot-spread-reading" role="status"><h3>3枚から読む流れ</h3><p>${thread}</p>
+ <h4>過去から現在へ　${past.card.name} → ${now.card.name}</h4>
+ <p>「${tarotMeaning(past)}」という過去の経験を、今の「${tarotMeaning(now)}」に重ねてみましょう。${tarotBridges[lens[0]+lens[1]]}</p>
+ <h4>現在から未来へ　${now.card.name} → ${future.card.name}</h4>
+ <p>未来の${future.card.name}（${tarotOrientation(future)}）が示す可能性は「${tarotMeaning(future)}」。${tarotBridges[lens[1]+lens[2]]===tarotBridges[lens[0]+lens[1]]?`今の「${now.card.motif}」から、未来の「${future.card.motif}」へ。二つの絵を思い浮かべたとき、どんな変化を望みますか。`:tarotBridges[lens[1]+lens[2]]}</p>
+ ${suit?`<p>${echoes[suit]}</p>`:""}<h4>今日の問い</h4><p>${tarotQuestion(now.card)}</p></div>`;
+}
 const tarotDrawMarkup=()=>{
  const ready=tarotSpread.every(Boolean);
  return `<h2 id="tarot-draw-heading">3枚引き</h2>
  <div class="cards tarot-spread">${tarotPositions.map((label,index)=>{
   const draw=tarotSpread[index];
-  if(!draw)return `<div class="tarot-drawn"><button type="button" class="tarot-draw-back" data-tarot-draw-slot="${index}" aria-label="${label}のカードを引く"></button><small>${label}</small></div>`;
+  if(!draw)return `<div class="tarot-drawn"><button type="button" class="tarot-draw-back" data-tarot-draw-slot="${index}" aria-label="${label}のカードを引く"><span aria-hidden="true">✧</span>引く</button><small>${label}</small></div>`;
   const {card,reversed}=draw,related=byId[card.relatedId];
   return `<article class="tarot-drawn" tabindex="-1" data-tarot-result-slot="${index}" style="--tarot-accent:${card.color}">
-   ${tarotFace(card,reversed)}
+   ${tarotFace(card,reversed)}${tarotArtPaths[card.id]?`<b>${card.name}</b>`:""}
    <strong>${label}</strong><small>${tarotOrientation(draw)}</small>
    <p>${tarotMeaning(draw)}</p>
    ${related?`<a href="#${esc(related.id)}">${esc(related.name.replace(/（.*$/,""))}</a>`:""}
   </article>`;
  }).join("")}</div>
- ${ready?`<div class="tarot-spread-reading" role="status"><h3>3枚から読む流れ</h3>
-  <p>過去の「${tarotMeaning(tarotSpread[0])}」を手がかりに、今は「${tarotMeaning(tarotSpread[1])}」という視点から状況を見直してみましょう。</p>
-  <p>これから意識するテーマは「${tarotMeaning(tarotSpread[2])}」です。${tarotSpread[2].card.prompt||"このテーマに対して、小さくできることは何でしょうか？"}</p>
- </div>`:""}
+ ${ready?spreadReading(tarotSpread):""}
  ${tarotSpread.some(Boolean)?'<button type="button" data-tarot-reset>引き直す</button>':""}`;
 };
 const tarotMarkup=()=>`<section class="band tarot-page"><div class="wrap">
@@ -206,7 +279,7 @@ const tarotMarkup=()=>`<section class="band tarot-page"><div class="wrap">
  </div>
  ${tarotDeckGroups.map(({id,label,cards},index)=>`<section id="tarot-${id}" aria-labelledby="tarot-heading-${id}" ${index?"hidden":""}>
   <h2 id="tarot-heading-${id}">${index?"小アルカナ · ":""}${label}（${cards.length}枚）</h2>
-  <div class="tarot-grid">${cards.map(tarotCardMarkup).join("")}</div>
+  <div class="tarot-grid">${cards.map(tarotPreview).join("")}</div>
  </section>`).join("")}
  <p>図鑑へのリンクは、八百万図鑑が絵柄やテーマから選んだ関連項目です。</p>
  <p>絵柄とカード構成の参考文献 <a href="https://www.willemwitteveen.com/wp-content/uploads/2018/12/The-Pictorial-Key-to-the-Tarot.pdf">A. E. ウェイト『タロット図解』</a></p>

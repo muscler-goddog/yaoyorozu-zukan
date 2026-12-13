@@ -2135,3 +2135,33 @@ body.vd-fav .art-row b{font-size:21px}
 }
 #app #tabs button[aria-selected=true]{border-color:currentColor}
 body.vd-fav #nyrow{padding-top:14px}
+
+/* タロット図鑑。札から別画面に遷移しない */
+#app #cards .deck-preview,.deck-preview{position:relative;display:grid;place-items:center;padding:14px 10px;isolation:isolate;cursor:default;min-height:275px;border:1px solid var(--line);text-align:center}
+.deck-preview .deck-front{grid-area:1/1;display:grid;justify-items:center;gap:6px}
+.deck-preview img{width:min(148px,100%);height:auto;aspect-ratio:2/3;object-fit:contain}
+#cards .deck-preview .deck-mark,.deck-mark{font:36px var(--book-font);height:auto;color:var(--gold)}
+.deck-preview dl{grid-area:1/1;visibility:hidden;text-align:left;align-self:center;justify-self:stretch;margin:0;padding:0 6px;font:15px/1.55 var(--book-font)}
+.deck-preview dt{font-size:13px;color:var(--mut)}
+.deck-preview dd{margin:2px 0 12px;color:var(--ink)}
+.deck-preview dd:last-child{margin-bottom:0}
+.deck-preview:is(:hover,:focus-visible) .deck-front{visibility:hidden}
+.deck-preview:is(:hover,:focus-visible) dl{visibility:visible}
+#app #tarot-draw .tarot-spread{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(6px,2vw,24px);max-width:660px;margin:20px auto}
+#tarot-draw .tarot-draw-back{align-content:center;gap:10px;outline:1px solid #c9ad76;outline-offset:-7px;color:#f9e5b8;background:radial-gradient(ellipse,#294c4a,#102630);border:1px solid var(--gold)}
+.tarot-draw-back span{font-size:clamp(26px,5vw,52px)}
+#tarot-draw .tarot-draw-back:hover{outline-offset:-11px}
+.tarot-spread-reading{margin:22px auto;padding:clamp(16px,3vw,32px);line-height:1.95;font-family:var(--book-font)}
+.tarot-spread-reading h4{margin:18px 0 4px;color:var(--gold);border-top:1px solid var(--line);padding-top:12px}
+.tarot-spread-reading h3{margin:0}
+#tarot-draw [data-tarot-reset]{display:block;margin:auto}
+@media(hover:none),(pointer:coarse){
+ #app #cards .deck-preview,.deck-preview{align-content:start;gap:12px}
+ .deck-preview .deck-front,.deck-preview dl{grid-area:auto;visibility:visible!important}
+ .deck-preview dl{border-top:1px solid var(--line);padding:10px 0 0;font-size:14px}
+}
+@media(max-width:600px){
+ #app #cards .deck-preview{padding:10px 7px}
+ .tarot-drawn .tarot-face-placeholder{padding:6px;gap:3px}
+ .tarot-drawn .tarot-face-name{font-size:12px}
+}

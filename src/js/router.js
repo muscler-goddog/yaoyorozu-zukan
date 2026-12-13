@@ -4,7 +4,7 @@ function startReading() {
   const gallery = galleryTarget === location.hash;
   galleryTarget = "";
   readingFavorites = gallery || vdFavMode;
-  readingOrder = gallery ? favoriteEntries() : listEntries;
+  readingOrder = gallery ? favoriteEntries() : listEntries.filter(e => !e.fortune);
 }
 function entrySteps(id) {
   const results = readingOrder.length ? readingOrder : selected();

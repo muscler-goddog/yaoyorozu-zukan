@@ -220,6 +220,7 @@ function categoryColor(e) {
   return GROUPS.find(([, kinds]) => kinds.includes(kd(e)))?.[3] || "#a37636";
 }
 function catalogCard(e) {
+  if (e.id.startsWith("tarot/")) return tarotPreview(e.fortune.item);
   // 絵は詳細でのみ表示。一覧には従来の線画・文字・札の印を使う。
   const glyph = e.fortune ? esc(e.fortune.item.symbol || "札") : letterArt(e);
   const symbol = glyph ? `<span aria-hidden="true">${glyph}</span>` : entSym(e);
