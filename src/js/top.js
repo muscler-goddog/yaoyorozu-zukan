@@ -294,7 +294,7 @@ const renderCardBatches=(entries,min=0)=>{
  let shown=0;
  const append=()=>{
   const next=entries.slice(shown,Math.max(shown+size,min));min=0;
-  cards.insertAdjacentHTML("beforeend",next.map(catalogCard).join(""));
+  cards.insertAdjacentHTML("beforeend",next.map(e=>catalogCard(e)).join(""));
   shown+=next.length;cardsShown=shown;
   more.hidden=shown>=entries.length;
   if(more.hidden){

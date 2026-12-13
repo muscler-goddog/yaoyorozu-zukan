@@ -223,9 +223,19 @@ function catalogSymbol(e) {
   const glyph = e.fortune ? esc(e.fortune.item.symbol || "札") : letterArt(e);
   return glyph ? `<span aria-hidden="true">${glyph}</span>` : entSym(e);
 }
-function catalogCard(e) {
+const catalogIntroductions = {
+  amaterasu: "天の岩戸から、世界に光を取り戻した太陽の神",
+  dainichi: "宇宙そのものを表す、密教の中心仏",
+  taho: "宝塔から、法華経の教えを証明した仏",
+  tsukuyomi: "夜の国を託された、月の神"
+};
+function catalogIntroduction(e) {
+  const intro = catalogIntroductions[e.id] || e.short || e.fortune?.item.theme || e.fsub;
+  return (intro || "").trim().split(/[。\n]/, 1)[0];
+}
+function catalogCard(e, {favorites=false}={}) {
   if (e.id.startsWith("tarot/")) return tarotPreview(e.fortune.item);
-  return `<a class="leaf-card" style="--tone:${categoryColor(e)};--name-length:${Math.max(1,[...e.name].length)}" href="#${esc(e.id)}">${catalogSymbol(e)}<b>${esc(e.name)}</b><small>${esc(e.yomi || e.fsub || "")}</small></a>`;
+  return `<a class="leaf-card" style="--tone:${categoryColor(e)};--name-length:${Math.max(1,[...e.name].length)}" href="#${esc(e.id)}">${catalogSymbol(e)}<b>${esc(e.name)}</b><small>${esc(favorites ? e.yomi || e.fsub || "" : catalogIntroduction(e))}</small></a>`;
 }
 
 // 既存の詳細情報をそのまま移動し、リンク・イベント・出典を保持する。
@@ -303,7 +313,7 @@ function renderCollection() {
   }
   if (row.dataset.need === gn && row.querySelector("a")) return;
   row.dataset.need = gn;
-  row.innerHTML = entries.map(catalogCard).join("");
+  row.innerHTML = entries.map(e => catalogCard(e, {favorites:true})).join("");
   row.onclick = ev => {
     const link = ev.target.closest("a");
     if (link && !ev.metaKey && !ev.ctrlKey && !ev.shiftKey) galleryTarget = link.hash;

@@ -2213,7 +2213,7 @@ body.vd-fav #nyrow{padding-top:14px}
 .entry-heading{position:relative;isolation:isolate;overflow:hidden;background:#181510;color:#e8d9b7;border-color:#746241}
 .entry-heading h1{color:#e8cb8b}
 .entry-heading p{color:#dfd2b9}
-.entry-heading>span,.entry-heading .kicker,.entry-heading .vd-detail-fav{color:#e8cb8b}
+.entry-heading .kicker,.entry-heading .vd-detail-fav{color:#e8cb8b}
 .entry-heading .tags span{color:#eadabb;background:#17120de6;border-color:#8d754944}
 .entry-heading.has-scene{min-height:clamp(168px,19vw,265px)}
 .entry-heading .entry-scene{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;opacity:.86}
@@ -2277,3 +2277,5 @@ body.header-search-visible #nsearch{display:flex;align-items:center;gap:8px}
 /* 図鑑カードの下端を次の区切り線に揃える。 */
 #app #cards:not(.ptab-on):not(:has(>.deck-preview)),
 #app #collection .art-row{row-gap:0}
+
+#app #cards .leaf-card:not(.deck-preview)>small{line-height:1.55;letter-spacing:0}
