@@ -2273,3 +2273,7 @@ body.header-search-visible #nsearch{display:flex;align-items:center;gap:8px}
  background-clip:text;-webkit-text-fill-color:transparent
 }
 #app :is(#cards,#collection) .leaf-card>b,#app .deck-front b{color:var(--gold)}
+
+/* 図鑑カードの下端を次の区切り線に揃える。 */
+#app #cards:not(.ptab-on):not(:has(>.deck-preview)),
+#app #collection .art-row{row-gap:0}

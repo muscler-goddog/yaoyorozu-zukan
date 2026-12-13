@@ -118,8 +118,8 @@ const page=e=>{if(!HERO_IMAGE_IDS.has(e.id)&&(e.img||e.real||e.realbg))e={...e,i
  seed=11;
  const scene=Object.hasOwn(SC,e.id)?SC[e.id]():"";
  const customScene=scene && !scene.startsWith('<g data-generic-scene=');
- const sceneCanvas=customScene&&(scene.match(/<rect\b[^>]*>/g)||[]).find(rect=>
-  /\bwidth="1200"/.test(rect)&&/\bheight="560"/.test(rect)&&!/\bopacity=/.test(rect));
+ const sceneCanvas=customScene ? (scene.match(/<rect\b[^>]*>/g)||[]).find(rect=>
+  /\bwidth="1200"/.test(rect)&&/\bheight="560"/.test(rect)&&!/\bopacity=/.test(rect)) : undefined;
  const sceneFill=sceneCanvas?.match(/\bfill="([^"]+)"/)?.[1]||"#181510";
  $("app").innerHTML=`<header class="entry-heading${customScene?" has-scene":""}" data-entry="${esc(e.id)}" style="--tone:${categoryColor(e)}">
  ${customScene?`<svg class="entry-scene" aria-hidden="true"><rect width="100%" height="100%" fill="${esc(sceneFill)}"/><svg class="entry-scene-art" x="30%" width="70%" height="100%" overflow="visible" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid meet">${scene}</svg></svg>`:""}
