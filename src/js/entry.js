@@ -101,8 +101,7 @@ const realPrompt=e=>{const strip=x=>String(x).replace(/<[^>]+>/g,"");
 
 const relItem=([n,s,id])=>id&&byId[id]?`<a href="#${id}">${esc(n)} →<small>${esc(s)}</small></a>`:`<span>${esc(n)}<small>${esc(s)}</small></span>`;
 /* 詳細ページ上部のタイトル：カテゴリ名の行、印（図形はシンボル）。図鑑番号は表示しない */
-const heroKicker=e=>{const k=kd(e),g=(typeof GROUPS!=="undefined"&&GROUPS.find(x=>x[1].includes(kindOf(e))))||null;
- return `<p class="kicker"><span class="kc">${esc(g?g[0]:k)}</span><span class="ks">${esc(k===e.kind?k:e.kind)}</span></p>`};
+const heroKicker=e=>`<p class="kicker"><span class="ks">${esc(e.kind)}</span></p>`;
 const heroStamp=e=>letterArt(e)|| (Object.hasOwn(symArt,e.id)?`<svg viewBox="30 24 160 160" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${symArt[e.id]()}</svg>`:esc(e.ch));
 const motifMask=k=>`url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 28 28" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${cardDesign.glyph(k)}"/></svg>`)}")`;
 const hexMix=(c1,c2,t)=>{const h=c=>{c=String(c||"#c9a24a").replace("#","");if(c.length===3)c=[...c].map(x=>x+x).join("");return [0,2,4].map(i=>parseInt(c.slice(i,i+2),16)||0)};const A=h(c1),B=h(c2);return "#"+A.map((v,i)=>Math.round(v*(1-t)+B[i]*t).toString(16).padStart(2,"0")).join("")};
@@ -120,7 +119,7 @@ const page=e=>{if(!HERO_IMAGE_IDS.has(e.id)&&(e.img||e.real||e.realbg))e={...e,i
  const scene=Object.hasOwn(SC,e.id)?SC[e.id]():"";
  const customScene=scene && !scene.startsWith('<g data-generic-scene=');
  $("app").innerHTML=`<header class="entry-heading${customScene?" has-scene":""}" data-entry="${esc(e.id)}" style="--tone:${categoryColor(e)}">
- ${customScene?`<svg class="entry-scene" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${scene}</svg>`:""}
+ ${customScene?`<svg class="entry-scene" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid meet" aria-hidden="true">${scene}</svg>`:""}
  ${catalogSymbol(e)}
  <div class="entry-heading-copy">${heroKicker(e)}<h1>${esc(e.name)}</h1><p>${esc(e.yomi)}</p>
  <div class="tags">${e.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div></div>
@@ -149,18 +148,18 @@ ${SHOWMORE?`<section><h2>つながり</h2>${e.rel.map(([h,a])=>`<h3 class="sub2"
  if(SHOWMORE)try{mzBind(e)}catch(_){}
  $("copy").addEventListener("click",()=>{const b=$("copy");navigator.clipboard.writeText(e.prompt).then(()=>{b.textContent="コピーしました";setTimeout(()=>b.textContent="コピー",1500)}).catch(()=>{b.textContent="コピーできません"})});};
 
-const placeTitle=()=>{const h=document.querySelector(".hero");if(!h)return;const t=h.querySelector(".title"),n=t.querySelector("h1");
- h.classList.remove("below");h.style.removeProperty("--ah");
- const W=h.clientWidth,H=h.clientHeight,k=Math.max(W/1200,H/560),offX=(W-1200*k)/2,L=Math.max(W*.05,16);
- const im=h.querySelector(".simg"),hr=h.getBoundingClientRect();let charLeft=offX+(820-(h.querySelector(".ha")?212:142.5))*k;
- if(im){const r=im.getBoundingClientRect();charLeft=r.left-hr.left+r.width/2-Math.min(r.width,r.height*(+im.dataset.ar||.75))/2}
- const avail=charLeft-L-20;
- let tw;
- if(h.classList.contains("dainichi-hero")){tw=Math.min(440,W<=700?W-32:W*.42)}
- else if(h.classList.contains("has-art")&&W>=760){tw=Math.min(490,W*.415)}
- else if(!h.classList.contains("has-art")&&avail>=250){tw=Math.min(440,avail)}else{h.classList.add("below");h.style.setProperty("--ah",(h.classList.contains("has-art")?Math.round(Math.min(W*.94,420)):h.classList.contains("has-img")?Math.round(Math.min(W*.95,440)):Math.round(Math.min(W*.7,320)))+"px");tw=Math.min(440,W-32)}
- const sc=tw/440;t.style.setProperty("--s",sc.toFixed(3));
- let fs=46*sc;n.style.fontSize=fs+"px";while(n.scrollWidth>n.clientWidth+1&&fs>12){fs-=1;n.style.fontSize=fs+"px"}};
+const placeTitle=()=>{
+ const title=document.querySelector(".entry-heading h1");
+ if(!title)return;
+ title.style.fontSize="";
+ title.style.whiteSpace="nowrap";
+ const width=title.scrollWidth;
+ if(width>title.clientWidth){
+  const size=Math.floor(parseFloat(getComputedStyle(title).fontSize)*title.clientWidth/width);
+  title.style.fontSize=`${Math.max(size,16)}px`;
+ }
+ title.style.whiteSpace="";
+};
 window.addEventListener("resize",placeTitle);
 window.addEventListener("resize",()=>{clearTimeout(window._rz);window._rz=setTimeout(()=>{if(!location.hash.slice(1)&&tab==="すべて")paintTop()},200)});
 const TH={"すべて":["#f0b43c",""],

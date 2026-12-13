@@ -193,8 +193,17 @@ const inGroup=(e,g)=>g==="すべて"||GROUPS.find(x=>x[0]===g)[1].includes(kindO
 const foldKana=s=>s.normalize("NFKC").toLowerCase().replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96));
 const textOf=e=>e.fortune?e.text:[e.name,e.yomi,e.ch,e.short,...e.tags,...e.keys,...e.en,...e.sh,...e.cards.map(c=>c[1])].join(" ");
 /* 現在の条件（大分類・中分類・下位分類・内訳・テーマ/属性・フリーワード）に当てはまる項目 */
-const selected=()=>{const t=q.trim(),T=curTab(),S=T[2].find(x=>x[0]===sub),S2=S?fortuneSub2(tab,sub).find(x=>x[0]===sub2):null;
- return allEntries().filter(e=>inGroup(e,grp)&&T[1](e)&&(!S||S[1](e))&&(!S2||S2[1](e))&&gmatch(e)&&(!t||foldKana(textOf(e)).includes(foldKana(t))))};
+const selected=({query=q,group=grp,category=tab,subcategory=sub,detail=sub2,
+ themes=gs,attributes=ga,need=gn}={})=>{
+ const keyword=foldKana(query.trim());
+ const [,matchesCategory,children]=TABS.find(([name])=>name===category)||TABS[0];
+ const child=children.find(([name])=>name===subcategory);
+ const inner=child&&fortuneSub2(category,subcategory).find(([name])=>name===detail);
+ return allEntries().filter(e=>inGroup(e,group)&&matchesCategory(e)&&(!child||child[1](e))&&(!inner||inner[1](e))&&
+  themes.every(g=>e.en.includes(g)||e.sh.includes(g))&&
+  (!attributes.length||attributes.some(a=>e.at.includes(a)))&&
+  (!need||nyOf(e).includes(need))&&(!keyword||foldKana(textOf(e)).includes(keyword)));
+};
 const selLabel=()=>[grp,tab,sub,sub2].filter(v=>v&&v!=="すべて").join("　›　")||"すべて";
 const categoryMarks={
  "すべて":'<path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/>',
@@ -224,7 +233,7 @@ const renderTabs=()=>{document.body&&document.body.dataset&&(document.body.datas
    const line=document.createElement("div");
    line.setAttribute("role","group");
    line.setAttribute("aria-label",title);
-   line.innerHTML=`<span>${esc(title)}</span><div>`+names.map(name=>
+   line.innerHTML=`<span${attr==="c"?' class="category-type-label"':""}>${esc(title)}</span><div>`+names.map(name=>
     `<button type="button" data-${attr}="${esc(name)}" aria-pressed="${name===value}">${esc(name||"すべて")}</button>`
    ).join("")+"</div>";
    if(names.length>6){
@@ -245,7 +254,7 @@ const renderTabs=()=>{document.body&&document.body.dataset&&(document.body.datas
    }
    filters.append(line);
   };
-  row(grp+"の種類",["すべて",...group[1]],"c",tab);
+  row(grp,["すべて",...group[1]],"c",tab);
   const children=curTab()[2];
   if(tab!=="すべて"&&children.length)row(tab+"の分類",["",...children.map(x=>x[0])],"s",sub);
  }

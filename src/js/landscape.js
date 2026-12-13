@@ -225,7 +225,7 @@ function catalogSymbol(e) {
 }
 function catalogCard(e) {
   if (e.id.startsWith("tarot/")) return tarotPreview(e.fortune.item);
-  return `<a class="leaf-card" style="--tone:${categoryColor(e)}" href="#${esc(e.id)}">${catalogSymbol(e)}<b>${esc(e.name)}</b><small>${esc(e.yomi || e.fsub || "")}</small></a>`;
+  return `<a class="leaf-card" style="--tone:${categoryColor(e)};--name-length:${Math.max(1,[...e.name].length)}" href="#${esc(e.id)}">${catalogSymbol(e)}<b>${esc(e.name)}</b><small>${esc(e.yomi || e.fsub || "")}</small></a>`;
 }
 
 // 既存の詳細情報をそのまま移動し、リンク・イベント・出典を保持する。

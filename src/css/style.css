@@ -2237,3 +2237,21 @@ body.vd-fav #nyrow{padding-top:14px}
 .catalog-loading [role=status]{color:var(--mut);font-size:14px}
 body:has(.catalog-loading)::before,body:has(.catalog-loading)::after,
 body:has(.catalog-loading)>footer{display:none}
+
+/* 絵は切らず、名前の右に収める。詳細の高さと文字色は共通。 */
+.entry-heading,.entry-heading.has-scene{height:clamp(200px,19vw,265px);min-height:0;grid-template-rows:minmax(0,1fr)}
+.entry-heading-copy{max-height:100%;overflow:auto}
+.entry-heading .entry-scene{inset:0 0 0 auto;width:70%;height:100%;object-fit:contain;pointer-events:none}
+#app .category-type-label{display:none}
+#app #subtabs [role=group]:has(>.category-type-label){grid-template-columns:minmax(0,1fr)}
+#search-hit-count{color:var(--ink);white-space:nowrap;font-size:clamp(13px,2vw,17px);font-variant-numeric:tabular-nums}
+#app :is(#cards,#collection) .leaf-card:not(.deck-preview){container-type:inline-size;border-bottom:1px solid transparent}
+#app :is(#cards,#collection) .leaf-card:not(.deck-preview)>b{
+ font-size:clamp(12px,calc((100cqi - clamp(30px,6.1vw,65px))/var(--name-length) - 1px),19px);
+ line-height:1.4;letter-spacing:.03em
+}
+#app :is(#cards,#collection) .leaf-card:not(.deck-preview):is(:hover,:focus-visible){
+ background:color-mix(in srgb,var(--tone) 12%,var(--panel));
+ border-color:color-mix(in srgb,var(--tone) 64%,var(--line));
+ box-shadow:inset 0 -2px color-mix(in srgb,var(--tone) 55%,transparent)
+}
