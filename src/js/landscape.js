@@ -219,36 +219,18 @@ function categoryColor(e) {
   if (/^#[0-9a-f]{6}$/i.test(e.col)) return e.col;
   return GROUPS.find(([, kinds]) => kinds.includes(kd(e)))?.[3] || "#a37636";
 }
+function catalogSymbol(e) {
+  const glyph = e.fortune ? esc(e.fortune.item.symbol || "札") : letterArt(e);
+  return glyph ? `<span aria-hidden="true">${glyph}</span>` : entSym(e);
+}
 function catalogCard(e) {
   if (e.id.startsWith("tarot/")) return tarotPreview(e.fortune.item);
-  // 絵は詳細でのみ表示。一覧には従来の線画・文字・札の印を使う。
-  const glyph = e.fortune ? esc(e.fortune.item.symbol || "札") : letterArt(e);
-  const symbol = glyph ? `<span aria-hidden="true">${glyph}</span>` : entSym(e);
-  return `<a class="leaf-card" style="--tone:${categoryColor(e)}" href="#${esc(e.id)}">${symbol}<b>${esc(e.name)}</b><small>${esc(e.yomi || e.fsub || "")}</small></a>`;
+  return `<a class="leaf-card" style="--tone:${categoryColor(e)}" href="#${esc(e.id)}">${catalogSymbol(e)}<b>${esc(e.name)}</b><small>${esc(e.yomi || e.fsub || "")}</small></a>`;
 }
 
 // 既存の詳細情報をそのまま移動し、リンク・イベント・出典を保持する。
 function arrangeEntry(e) {
-  const app = $("app"),
-    hero = app.querySelector(".hero"),
-    art = cardArt(e);
-  // 主題ごとの背景、朱印、題字は page() のものを使い、絵だけ拡大可能にする。
-  hero.dataset.entry = e.id;
-  const image = hero.querySelector(".hero-art");
-  if (art && image) {
-    hero.id = "portrait";
-    const frame = document.createElement("button");
-    frame.type = "button";
-    frame.className = "framed";
-    frame.setAttribute("aria-label", e.name + "の絵を拡大");
-    image.replaceWith(frame);
-    frame.append(image);
-    const modal = document.createElement("dialog");
-    modal.innerHTML = `<button>閉じる ×</button><img src="${esc(art.l)}" alt="${esc(e.name)}の絵">`;
-    hero.append(modal);
-    frame.onclick = () => modal.showModal();
-    modal.onclick = () => modal.close();
-  }
+  const app = $("app");
   const profile = app.querySelector(".facts.prof"),
     book = profile.parentElement;
   book.classList.add("reading-room");
@@ -321,15 +303,7 @@ function renderCollection() {
   }
   if (row.dataset.need === gn && row.querySelector("a")) return;
   row.dataset.need = gn;
-  row.innerHTML = entries.map(e => {
-    const url = cardArt(e)?.l;
-    return `<a style="--tone:${categoryColor(e)}" href="#${esc(e.id)}"><div class="art-print">${entSym(e)}
-      ${url ? `<img loading="lazy" src="${esc(url)}" alt="">` : ""}
-      </div><b>${esc(e.name)}</b></a>`;
-  }).join("");
-  if (!row.onclick) row.addEventListener("error", ev => {
-    if (ev.target.matches("img")) ev.target.remove();
-  }, true);
+  row.innerHTML = entries.map(catalogCard).join("");
   row.onclick = ev => {
     const link = ev.target.closest("a");
     if (link && !ev.metaKey && !ev.ctrlKey && !ev.shiftKey) galleryTarget = link.hash;

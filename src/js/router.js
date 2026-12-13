@@ -1,3 +1,9 @@
+const siteNavigation = document.querySelector("body > nav");
+if (siteNavigation && typeof ResizeObserver !== "undefined") {
+  new ResizeObserver(() => {
+    document.documentElement.style.setProperty("--entry-sticky-top", `${siteNavigation.offsetHeight}px`);
+  }).observe(siteNavigation);
+}
 // 一覧を離れるときに、未描画分も含めてその時点の表示順を固定する。
 let listEntries = [], galleryTarget = "", readingOrder = [], readingFavorites = false;
 function startReading() {
@@ -22,7 +28,7 @@ function entrySteps(id) {
   bar.innerHTML = `${step("prev","前へ",results[i-1])}
     <a class="step-count" href="#">${readingFavorites ? "お気に入り" : "一覧へ"}<small>${i+1} / ${results.length}</small></a>
     ${step("next","次へ",results[i+1])}`;
-  const hero = $("app").querySelector(".hero");
+  const hero = $("app").querySelector(".entry-heading");
   if (hero) hero.after(bar);
   else $("app").prepend(bar);
 }

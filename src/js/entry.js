@@ -112,12 +112,15 @@ const HERO_IMAGE_IDS=new Set(["dainichi"]);
 /* 存在からのメッセージ（エネルギーの上）。データの msg（段落の配列）がある項目だけ表示。msgnote は元にした伝承（「元にした伝承：…」の形で書く） */
 const msgMarkup=e=>Array.isArray(e.msg)&&e.msg.length?`<section class="emsg"><blockquote>${e.msg.map((t,i)=>`<p${i>1?' class="more"':""}>${esc(t)}</p>`).join("")}</blockquote>${e.msg.length>2?`<button type="button" class="emsg-more" aria-expanded="false">続きを読む</button>`:""}${e.msgnote?`<details class="emsg-src"><summary>${esc((e.msgnote.match(/^元にした(伝承|教え)/)||["元にした伝承"])[0])}</summary><p class="note">${esc(e.msgnote.replace(/^元にした(伝承|教え)：/,""))}</p></details>`:""}</section>`:"";
 const page=e=>{if(!HERO_IMAGE_IDS.has(e.id)&&(e.img||e.real||e.realbg))e={...e,img:null,real:null,realbg:null};
- /* カード絵（img/<id>_card_l.webp）がある項目は、上部にその絵を出す（PCは右、スマートフォンは名前の上） */
- const art=e.id==="dainichi"?null:cardArt(e);seed=11;document.body&&document.body.dataset&&(document.body.dataset.cat=CAT[kd(e)]||"all");
- const dainichiArt=e.id==="dainichi";
- const hk=kd(e),hth=cardDesign.theme(hk);document.body.dataset.motif=hth[2];document.body.style.setProperty("--motif",motifMask(hk));
- $("app").innerHTML=`<header data-motif="${hth[2]}" style="--acc:${hth[0]};--acc2:${(TICON[hk]||["","#c9a24a"])[1]}" class="hero${dainichiArt?" dainichi-hero":`${e.img?" has-img":""}${REALONLY&&e.real?" real":""}${art?" has-art":""}`}">${art?`<img class="hero-artbg" src="${art.l}" alt="" aria-hidden="true" decoding="async"><img class="simg hero-art" data-ar=".75" src="${art.l}" alt="${esc(e.name)}の絵" width="720" height="960" decoding="async" fetchpriority="high">`:""}${dainichiArt?`<img class="dainichi-art" src="@embed(img/embedded/dainichi-hero.webp)" width="1536" height="576" alt="金色の光背を背に蓮華座に座る大日如来">`:`<svg viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${e.real?`<defs><filter id="paint" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="10" result="d"/><feGaussianBlur in="d" stdDeviation="2.2" result="b"/><feColorMatrix in="b" type="saturate" values=".7" result="c"/><feComponentTransfer in="c"><feFuncR type="linear" slope=".82"/><feFuncG type="linear" slope=".8"/><feFuncB type="linear" slope=".78"/></feComponentTransfer></filter><radialGradient id="vig" cx="62%" cy="50%" r="75%"><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".65"/></radialGradient><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="1.6" numOctaves="1" seed="9"/><feColorMatrix values="0 0 0 0 .55  0 0 0 0 .45  0 0 0 0 .3  0 0 0 .22 0"/></filter></defs>`:""}<g transform="translate(820 278) scale(${e.zoom||(e.img?1.25:1)}) translate(-820 -278)"><g class="scn">${heroScene(e)}</g>${e.realbg?`<image class="rbg" href="${U(e.realbg)}" x="0" y="0" width="1200" height="560" preserveAspectRatio="xMidYMid slice"/>`:""}${e.real?`<rect class="rfx" width="1200" height="560" fill="url(#vig)"/><rect class="rfx" width="1200" height="560" filter="url(#grain)"/>`:""}${e.img?`<image class="simg" data-ar="${e.ar||.75}" data-chibi="${U(e.img.replace(".webp","_l.webp"))}" data-car="${e.ar||.75}" href="${U(e.img.replace(".webp","_l.webp"))}" x="630" y="88" width="380" height="380" preserveAspectRatio="xMidYMid meet"/>`:""}</g></svg>`}
-${e.real&&!REALONLY&&!dainichiArt?`<div class="vtog" role="group" aria-label="絵のタイプ"><button data-v="chibi" aria-pressed="true">ちび</button><button data-v="real" aria-pressed="false">リアル</button></div>`:""}${vdFavButton(e)}<div class="title"><span class="stamp" style="--c:${e.col};--k:${(TICON[kd(e)]||["","#c9a24a"])[1]}">${heroStamp(e)}</span><div>${heroKicker(e)}<h1>${esc(e.name)}</h1><p class="yomi">${esc(e.yomi)}</p><div class="tags">${e.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div></div></div></header>
+ const hk=kd(e), hth=cardDesign.theme(hk);
+ document.body.dataset.cat=CAT[hk]||"all";
+ document.body.dataset.motif=hth[2];
+ document.body.style.setProperty("--motif",motifMask(hk));
+ $("app").innerHTML=`<header class="entry-heading" data-entry="${esc(e.id)}" style="--tone:${categoryColor(e)}">
+ ${catalogSymbol(e)}
+ <div class="entry-heading-copy">${heroKicker(e)}<h1>${esc(e.name)}</h1><p>${esc(e.yomi)}</p>
+ <div class="tags">${e.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div></div>
+ ${vdFavButton(e)}</header>
 <main class="band"><div class="wrap">
 <div>
 ${SHOWMORE?mzHTML(e):""}
@@ -140,11 +143,6 @@ ${SHOWMORE?`<section><h2>つながり</h2>${e.rel.map(([h,a])=>`<h3 class="sub2"
  {const mb=document.querySelector(".emsg-more");mb&&mb.addEventListener("click",()=>{const o=mb.closest(".emsg").classList.toggle("open");mb.setAttribute("aria-expanded",o);mb.textContent=o?"閉じる":"続きを読む"})}
  $("prompt").textContent=e.prompt;
  if(SHOWMORE)try{mzBind(e)}catch(_){}
- if(e.real&&!REALONLY&&!dainichiArt){const tg=document.querySelector(".vtog"),im=document.querySelector(".simg");const set=v=>{let st=null;try{localStorage.setItem("kz-v",v)}catch(_){}
-  tg.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===v));
-  im.setAttribute("href",v==="real"?U(e.real):im.dataset.chibi);document.querySelector(".hero").classList.toggle("real",v==="real");im.dataset.ar=v==="real"?(e.rar||.75):im.dataset.car;typeof placeTitle==="function"&&placeTitle()};
-  tg.addEventListener("click",ev=>{const b=ev.target.closest("button");if(b)set(b.dataset.v)});
-  let v="chibi";try{v=localStorage.getItem("kz-v")||"chibi"}catch(_){}if(v==="real")set("real")}
  $("copy").addEventListener("click",()=>{const b=$("copy");navigator.clipboard.writeText(e.prompt).then(()=>{b.textContent="コピーしました";setTimeout(()=>b.textContent="コピー",1500)}).catch(()=>{b.textContent="コピーできません"})});};
 
 const placeTitle=()=>{const h=document.querySelector(".hero");if(!h)return;const t=h.querySelector(".title"),n=t.querySelector("h1");
