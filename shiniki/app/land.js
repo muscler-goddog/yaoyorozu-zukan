@@ -1,12 +1,13 @@
 import * as T from '../vendor/three.js';
 import {addMesh,Batches,Surface,terrain,walkingHeight,center,grade,rng,cos,sin,smooth,tau,abs,min,max,clamp} from './space.js';
 
+import {clearing} from './plan.js';
 function ground(scene,mat){
-  const s=new Surface(),n=240,m=288;
+  const s=new Surface(),n=240,m=398;
   // Denser lattice near the walkable area, skirts run into the foothills.
   const spread=(i,k)=>{const u=i/k*2-1;return .136*k*u+104*u**9;};
   for(let j=0;j<=m;j++)for(let i=0;i<=n;i++){
-    const x=spread(i,n),z=spread(j,m)-13,drift=.21*sin(2.1*x-.38*z)+.14*cos(z*3.4+x);
+    const x=spread(i,n),z=spread(j,m)-29,drift=.21*sin(2.1*x-.38*z)+.14*cos(z*3.4+x);
     const edge=smooth(1.72,3.0,abs(x-center(z))+drift);
     const v=s.v(x,terrain(x,z),z,x*.28,z*.28,[.91,1,.96-edge*(.77+drift*.53)]);
     if(i&&j)s.quad(v-n-2,v-1,v,v-n-1);
@@ -122,7 +123,7 @@ function scatter(scene,lib,cfg,solids,r){
   rock.setAttribute('color',new T.Float32BufferAttribute(new Float32Array(p.count*3).fill(1),3));
   for(let i=0;i<470;i++){
     const z=r(-54,25),x=r(-29,29),size=r(.22,1.45);
-    if(abs(x-center(z))<3.05+size||solids.some(o=>(o.x-x)**2+(o.z-z)**2<(size+1.03)**2))continue;
+    if(clearing(x,z)||abs(x-center(z))<3.05+size||solids.some(o=>(o.x-x)**2+(o.z-z)**2<(size+1.03)**2))continue;
     b.put(rock,lib.mats.rock,x,terrain(x,z)-.19*size,z,size,r(.47,1.14)*size,r(.58,.99)*size,r(0,tau),r(.62,1.22));
     lib.imprint(x,z,size*1.58,.87);
     solids.push({x,z,r:size*.965});

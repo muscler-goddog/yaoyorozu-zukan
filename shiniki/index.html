@@ -24,7 +24,8 @@
     <button id="enter"><svg viewBox="0 0 24 28"><rect x="4.5" y="2" width="15" height="23" rx="7.5"/><path d="M12 3v7"/></svg><span>クリックで探索を開始</span><svg class="arrow" viewBox="0 0 38 12"><path d="M1 10h35l-8-8"/></svg></button>
   </div>
   <div id="loading" role="status"><img src="crest.svg" alt=""><span>神域を読み込んでいます</span><i></i></div>
-  <div class="hint" hidden><kbd>W A S D</kbd> 移動 <kbd>マウス</kbd> 視点 <kbd>スペース</kbd> ジャンプ <kbd>Esc</kbd> 解除</div>
+  <div class="hint" hidden><kbd>W A S D</kbd> 移動 <kbd>Shift</kbd> 早歩き <kbd>マウス</kbd> 視点 <kbd>スペース</kbd> ジャンプ <kbd>Esc</kbd> 解除</div>
+  <div id="door" hidden></div>
   <div id="message" role="status" hidden></div>
   <output id="stats" hidden></output>
   <dialog id="panel" aria-labelledby="heading">
@@ -33,6 +34,8 @@
     <section id="help" hidden>
       <dl>
         <dt>前後左右に移動</dt><dd><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></dd>
+        <dt>速く移動</dt><dd><kbd>Shift</kbd> ＋ 移動</dd>
+        <dt>御扉の開閉</dt><dd>扉の近くで <kbd>E</kbd></dd>
         <dt>視点を変える</dt><dd>マウス</dd>
         <dt>ジャンプ</dt><dd><kbd>スペース</kbd></dd>
         <dt>マウス操作の解除</dt><dd><kbd>Esc</kbd></dd>
@@ -44,11 +47,21 @@
       <label for="quality">描画品質<select id="quality"><option value="auto">自動</option><option value="low">低</option><option value="medium">標準</option><option value="high">高</option><option value="ultra">最高</option></select></label>
       <label for="sense">マウス感度 <output id="senseValue">1.0 倍</output></label>
       <input id="sense" type="range" min="0.2" max="2.5" step="0.1" value="1">
+      <label for="pace">歩く速さ <output id="paceValue"></output></label>
+      <input id="pace" type="range" min="1.4" max="5.5" step="0.1" value="3.5">
+      <label>環境音と足音<input id="sound" type="checkbox" checked></label>
       <label>描画情報を表示<input id="meter" type="checkbox"></label>
+      <button id="visit">社殿の前に移動する</button>
       <button id="reset">鳥居の正面に戻る</button>
     </section>
     <button id="done">閉じる</button>
   </dialog>
-  <script type="module" src="app/main.js"></script>
+  <script>
+    if(location.protocol==='file:'){
+      document.querySelector('#loading span').textContent='Windows は start.cmd をダブルクリックしてください。Mac はこのフォルダーで python3 start.py を実行してください。';
+    }else{
+      const app=document.createElement('script');app.type='module';app.src='app/main.js';document.body.append(app);
+    }
+  </script>
 </body>
 </html>

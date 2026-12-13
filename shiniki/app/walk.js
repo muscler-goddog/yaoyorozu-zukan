@@ -17,7 +17,7 @@ export class Walker {
   }
   step(dt){
     const cfg=this.config, down=key=>Number(this.keys.has('Key'+key));
-    const side=down('D')-down('A'), fwd=down('W')-down('S'), speed=cfg.speed/max(1,hypot(side,fwd));
+    const side=down('D')-down('A'), fwd=down('W')-down('S'), speed=(this.keys.has("ShiftLeft")||this.keys.has("ShiftRight")?cfg.sprint:cfg.speed)/max(1,hypot(side,fwd));
     const mix=1-Math.exp(-16*dt);
     this.vx+=((side*cos(this.yaw)-fwd*sin(this.yaw))*speed-this.vx)*mix;
     this.vz+=((-fwd*cos(this.yaw)-side*sin(this.yaw))*speed-this.vz)*mix;
@@ -29,10 +29,11 @@ export class Walker {
       x=clamp(x,left,right);z=clamp(z,end,start);
       let touched=false;
       for(const s of this.solids){
+        if(s.disabled)continue;
         let dx=x-s.x,dz=z-s.z;
-        const r=.265+s.r,box=s.box||0;
-        if(abs(dx)>r+box||abs(dz)>r+box)continue;
-        dx-=clamp(dx,-box,box);dz-=clamp(dz,-box,box);
+        const r=.265+s.r,w=s.hx||s.box||0,h=s.hz||s.box||0;
+        if(abs(dx)>r+w||abs(dz)>r+h)continue;
+        dx-=clamp(dx,-w,w);dz-=clamp(dz,-h,h);
         const d=hypot(dx,dz);
         if(d<r&&d>.000001){x+=dx*(r/d-1);z+=dz*(r/d-1);touched=true;}
       }

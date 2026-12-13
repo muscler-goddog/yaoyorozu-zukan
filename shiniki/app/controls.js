@@ -1,11 +1,23 @@
+import {soundscape} from './sound.js';
+import {X,Z} from './plan.js';
 const $=s=>document.querySelector(s);
 const preferences={
   get(key,def){try{return localStorage.getItem('shiniki:'+key)??def;}catch{return def;}},
   set(key,value){try{localStorage.setItem('shiniki:'+key,value);}catch{/* Private browsing */}}
 };
-export function controls({player,light,canvas,renderer,cfg}){
+export function controls({player,light,canvas,renderer,cfg,temple}){
   const panel=$('#panel'),level=$('#quality'),sense=$('#sense'),meter=$('#meter'),stats=$('#stats'),hint=$('.hint');
   $('h1').textContent=cfg.title;
+  const pace=$('#pace'),audio=$('#sound'),acoustics=soundscape(),door=$('#door');
+  audio.checked=preferences.get('audio','on')==='on';
+  audio.onchange=()=>preferences.set('audio',audio.checked?'on':'off');
+  pace.value=preferences.get('pace',cfg.speed);
+  function setPace(){
+    cfg.speed=Number(pace.value);
+    $('#paceValue').value=cfg.speed.toFixed(1)+' m/s';
+  }
+  setPace();
+  pace.oninput=()=>{setPace();preferences.set('pace',pace.value);};
   const saved=preferences.get('quality','auto');
   if([...level.options].some(o=>o.value===saved))level.value=saved;
   let sensitivity=1,active=false,dragging=false,dragMode=false,first=true;
@@ -33,12 +45,13 @@ export function controls({player,light,canvas,renderer,cfg}){
     if(dragMode){hint.hidden=true;message('ドラッグで見回せます。Esc で操作を解除します。');}
   }
   function stop(){
-    player.stop();active=dragging=dragMode=false;delete document.body.dataset.walking;
+    acoustics.activate(false);door.hidden=true;player.stop();active=dragging=dragMode=false;delete document.body.dataset.walking;
     clearTimeout(timer);hint.hidden=true;$('#message').hidden=true;
     $('#enter span').textContent='クリックで探索を再開';
   }
   function start(){
     if(active||panel.open||!load)return;
+    acoustics.activate(audio.checked);
     if(!canvas.requestPointerLock){activate(false);return;}
     try{
       canvas.requestPointerLock()?.catch(()=>{if(!active)activate(false);});
@@ -59,10 +72,11 @@ export function controls({player,light,canvas,renderer,cfg}){
     if(e.code==='F3'){e.preventDefault();meter.checked=!meter.checked;meter.onchange();return;}
     if(e.code==='Escape'){escape();return;}
     if(!active||e.ctrlKey||e.metaKey)return;
+    if(e.code==='KeyE'&&!e.repeat)temple.door.toggle(player);
     if(e.code==='Space'){
       e.preventDefault();
       if(!e.repeat&&player.grounded)player.queued=true;
-    }else if(/^Key[WASD]$/.test(e.code))player.keys.add(e.code);
+    }else if(/^(Key[WASD]|ShiftLeft|ShiftRight)$/.test(e.code))player.keys.add(e.code);
   });
   window.addEventListener('keyup',e=>player.keys.delete(e.code));
   function show(help){
@@ -71,6 +85,7 @@ export function controls({player,light,canvas,renderer,cfg}){
   }
   $('#guide').onclick=()=>show(true);$('#settings').onclick=()=>show(false);
   $('#done').onclick=$('#close').onclick=()=>panel.close();
+  $('#visit').onclick=()=>{player.place(X+2.03,Z+24,Math.atan(2.03/18),.145);panel.close();};
   $('#reset').onclick=()=>{player.reset();panel.close();message('鳥居の正面に戻りました');};
   $('#full').onclick=async()=>{
     try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen();}
@@ -88,6 +103,14 @@ export function controls({player,light,canvas,renderer,cfg}){
       load=performance.now();prev=load;
       document.body.dataset.ready='yes';
     }
+    if(active){
+      if(audio.checked)acoustics.update(player);
+      const box=Math.abs(player.x-X)<1.01&&player.z-Z>6.45&&player.z-Z<7.77;
+      const prompt=box?"賽銭箱の左右から拝殿へ入れます":temple.door.prompt(player);
+      if(door.textContent!==prompt)door.textContent=prompt;
+      door.hidden=!prompt;
+      if(prompt)hint.hidden=true;
+    }
     if(++count>1&&now-prev>650){fps=1000*count/(now-prev);prev=now;count=0;}
     if(!stats.hidden){
       const {render,memory:gpu}=renderer.info;
@@ -99,5 +122,5 @@ export function controls({player,light,canvas,renderer,cfg}){
       ].join('\n');
     }
   }
-  return {walking:()=>active,update};
+  return {dispose:acoustics.dispose,walking:()=>active,update};
 }

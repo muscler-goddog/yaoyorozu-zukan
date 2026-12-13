@@ -95,10 +95,12 @@ function tuft(r,fern){
   }
   return s.geometry();
 }
+import {clearing} from './plan.js';
 export function forest(scene,lib,cfg,solids){
   const r=rng(cfg.seed+117),b=new Batches(scene,25),trunks=[],root=new Surface(), mats=lib.mats;
   const variants=[cedar(r,true),cedar(r,true),cedar(r,true),cedar(r,false),cedar(r,false)];
   const trees=(x,z,size,h,featured=false)=>{
+    if(clearing(x,z))return;
     const distance=abs(x-center(z)),near=abs(x)<14&&z>-49&&z<19;
     if(!featured){
       if(distance<3.55&&z<16&&z>-42)return;
@@ -117,7 +119,7 @@ export function forest(scene,lib,cfg,solids){
     const k=r(.82,1.37)*(gap?.47:1);
     b.put(crown,mats.needles,x,y,z,k,h,k,angle,new T.Color(r(.74,1.22),r(.94,1.25),r(.81,1.14)));
     if(near)roots(root,x,y,z,size,r);
-    if(abs(x)<24&&z>-48&&z<20)solids.push({x,z,r:size*.674});
+    if(abs(x)<24&&z>-80&&z<20)solids.push({x,z,r:size*.674});
     lib.imprint(x,z,size*1.74,.86);
   };
   for(const [x,z,k,h] of [[-5.5,3.6,1.46,1.23],[5.3,3.3,1.45,1.18],[-5,-2.7,1.22,.98],[4.76,-3.8,1.01,1.11],[-4.44,-8.7,.85,1.05],[5.9,-11,1.3,1.3],[-4.36,7.1,.88,.95],[4.88,7.4,.98,1.2]]){
@@ -129,6 +131,7 @@ export function forest(scene,lib,cfg,solids){
     if(x>6&&x<28&&abs(z+x*1.18)<1.86&&r()<.83)continue;
     trees(x,z,size,r(.64,1.19)+size*.064);
   }
+  for(let i=0;i<350;i++)trees(r(-38,38),r(-102,-68),r(.7,1.53),r(.73,1.29));
   mats.bark.side=T.DoubleSide;
   b.finish();
   const rootMesh=new T.Mesh(root.geometry(),mats.bark);rootMesh.receiveShadow=rootMesh.castShadow=true;scene.add(rootMesh);
@@ -136,6 +139,7 @@ export function forest(scene,lib,cfg,solids){
   const under=new Batches(scene,13);
   for(let i=0;i<4100;i++){
     const z=r(-51,22),x=(r()<.5?-1:1)*(2.03+22*r()**1.8)+center(z);
+    if(clearing(x,z))continue;
     const density=sin(1.6*x+z)*cos(.73*z-.4*x);
     if(r()+density*.62<.22)continue;
     const y=terrain(x,z),fern=r()<.265,size=(fern?r(.55,1.36):r(.18,.42))*min(1,.41+(abs(x-center(z))-2)*.74);

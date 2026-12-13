@@ -102,8 +102,12 @@ const fragmentShader=`
     }else if(range>62.){
       air=min(air,.74-(.16*smoothstep(64.,138.,range)));
     }
+    float inside=smoothstep(40.,44.,-pos.z)*(1.-smoothstep(68.,71.,-pos.z))*
+      (1.-smoothstep(4.,10.,abs(pos.x+2.56)))*(1.-smoothstep(9.,12.,pos.y));
+    float upper=smoothstep(13.,24.,pos.y);
+    air*=1.-.85*inside-.72*upper;shaft*=1.-.93*inside-.9*upper;
     color=mix(color,mist,air)+vec3(1.,.78,.43)*(shaft*(.32+scatter*1.88));
-    color+=vec3(.115,.061,.025)*pow(toward,24.);
+    color+=vec3(.115,.061,.025)*pow(toward,24.)*(1.-inside);
     color=film(color*.93);
     color=mix(vec3(dot(color,vec3(.26,.62,.12))),color,.965);
     color=color*vec3(1.01,.998,.95)+vec3(.003,.006,.009);
@@ -119,14 +123,15 @@ export function sunrise(renderer,scene,camera,cfg){
   const hemi=new T.HemisphereLight(0xdfedff,0x867459,1.38);
   const sun=new T.DirectionalLight(cfg.sun.color,cfg.sun.intensity);
   const direction=new T.Vector3(...cfg.sun.direction).normalize();
-  sun.target.position.set(0,3,-13);
+  sun.target.position.set(0,7,-33);
   sun.position.copy(sun.target.position).addScaledVector(direction,86);
-  Object.assign(sun.shadow.camera,{near:2,far:167,left:-45,right:45,top:35,bottom:-35});
+  Object.assign(sun.shadow.camera,{near:2,far:167,left:-56,right:56,top:38,bottom:-38});
   sun.shadow.camera.updateProjectionMatrix();
   sun.castShadow=true;sun.shadow.bias=-.00014;sun.shadow.normalBias=.037;sun.shadow.radius=1.14;
   const bounce=new T.DirectionalLight(0xffe4bd,1.2);
   bounce.position.set(6,4,3);
   scene.add(sun,sun.target,hemi,bounce);
+  for(const lamp of [hemi,bounce,sun])lamp.layers.enable(1);
   renderer.shadowMap.enabled=true;renderer.shadowMap.autoUpdate=false;
   renderer.shadowMap.type=T.PCFShadowMap;
   renderer.info.autoReset=false;

@@ -14,14 +14,14 @@ export function check(config,solids){
   p.place(0,config.path.from);
   let elapsed=0,top=0,air=0;
   while(p.z>config.path.to&&elapsed<48){
-    if(elapsed>=10&&elapsed<10+dt)p.queued=true;
+    if(elapsed>=2&&elapsed<2+dt)p.queued=true;
     aim(center(p.z-.6),p.z-.6);
     top=Math.max(top,p.y-walkingHeight(p.x,p.z,cfg.path));
     if(!p.grounded)air+=dt;
     elapsed+=dt;
   }
   assert.ok(p.z<=config.path.to);
-  assert.ok(elapsed>35&&elapsed<38);
+  assert.ok(elapsed>14&&elapsed<16);
   assert.ok(air>.54&&air<.8&&top>.42&&top<.62&&p.grounded);
   p.place(-cfg.torii.span/2,2.5);p.keys.add('KeyW');p.tick(3);assert.ok(p.z>=.99&&p.z<=1.02);
   const column=p.z;

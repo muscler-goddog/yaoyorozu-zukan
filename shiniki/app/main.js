@@ -1,3 +1,4 @@
+import {shrine} from './shrine.js';
 import * as T from '../vendor/three.js';
 import {library} from './materials.js';
 import {landscape} from './land.js';
@@ -15,8 +16,9 @@ async function boot(){
   const solids=[];
   landscape(scene,lib,cfg,solids);
   forest(scene,lib,cfg,solids);
+  const temple=shrine(scene,lib,cfg,solids);
   const player=new Walker(cfg,solids), light=sunrise(renderer,scene,camera,cfg);
-  const ui=controls({player,light,canvas,renderer,cfg});
+  const ui=controls({player,light,canvas,renderer,cfg,temple});
   let last=performance.now(),elapsed=0;
   const frame=now=>{
     const dt=Math.min(Math.max(0,(now-last)/1000),.12);last=now;
@@ -25,14 +27,14 @@ async function boot(){
       lib.clock.value=elapsed;
       if(ui.walking())player.tick(dt);
       player.apply(camera);
-      light.render();ui.update(now);
+      temple.update(player,dt,elapsed);light.render();ui.update(now);
     }
     requestAnimationFrame(frame);
   };
   requestAnimationFrame(frame);
   window.addEventListener('pagehide',e=>{
     if(e.persisted)return;
-    light.dispose();
+    ui.dispose();temple.dispose();light.dispose();
     const assets=new Set([...Object.values(lib.maps),lib.ao]);
     scene.traverse(m=>{if(m.geometry){assets.add(m.material);assets.add(m.geometry);if(m.isInstancedMesh)assets.add(m);}});
     for(const a of assets)a.dispose();
