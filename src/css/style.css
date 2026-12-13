@@ -2165,3 +2165,4 @@ body.vd-fav #nyrow{padding-top:14px}
  .tarot-drawn .tarot-face-placeholder{padding:6px;gap:3px}
  .tarot-drawn .tarot-face-name{font-size:12px}
 }
+.tarot-drawn > b{display:block;margin-top:.35rem}

@@ -142,6 +142,11 @@ const tarotArtPaths={
  "major-2":"img/tarot-high-priestess_l.webp",
  "major-3":"img/tarot-empress_l.webp"
 };
+// ビルド済みの絵がある札だけを登録し、未収録の札は文字で表示する。
+for (const [number,slug] of [[1,"magician"],[4,"emperor"],[5,"hierophant"],[6,"lovers"]]) {
+ const path=`img/tarot-${slug}_l.webp`;
+ if (typeof IMGS!=="undefined" && IMGS[path]) tarotArtPaths[`major-${number}`]=path;
+}
 // Older branch previews embed only the images from the local checkout.
 const tarotArtFallback={"img/tarot-fool_l.webp":"@embed(img/embedded/tarot-fool.webp)","img/tarot-high-priestess_l.webp":"@embed(img/embedded/tarot-high-priestess.webp)","img/tarot-empress_l.webp":"@embed(img/embedded/tarot-empress.webp)"};
 const tarotArtSource=path=>{
@@ -153,7 +158,7 @@ const tarotFace=(item,reversed=false)=>{
  if(tarotArtPaths[item.id]){
   return `<div class="tarot-face tarot-face-art">${tarotArtwork(item,reversed)}</div>`;
  }
- return `<div class="tarot-face tarot-face-placeholder" style="--tarot-accent:${item.color}">
+ return `<div class="tarot-face tarot-face-placeholder${reversed?" is-reversed":""}" style="--tarot-accent:${item.color}">
   <span class="tarot-face-number" aria-hidden="true">${esc(item.rank ?? item.number)}</span>
   <span class="tarot-face-symbol" aria-hidden="true">${esc(item.symbol)}</span>
   <strong class="tarot-face-name">${esc(item.name)}</strong>
@@ -250,7 +255,7 @@ function spreadReading(draws){
  <h4>過去から現在へ　${past.card.name} → ${now.card.name}</h4>
  <p>「${tarotMeaning(past)}」という過去の経験を、今の「${tarotMeaning(now)}」に重ねてみましょう。${tarotBridges[lens[0]+lens[1]]}</p>
  <h4>現在から未来へ　${now.card.name} → ${future.card.name}</h4>
- <p>未来の${future.card.name}（${tarotOrientation(future)}）が示す可能性は「${tarotMeaning(future)}」。${tarotBridges[lens[1]+lens[2]]===tarotBridges[lens[0]+lens[1]]?`今の「${now.card.motif}」から、未来の「${future.card.motif}」へ。二つの絵を思い浮かべたとき、どんな変化を望みますか。`:tarotBridges[lens[1]+lens[2]]}</p>
+ <p>未来の${future.card.name}が示す可能性は「${tarotMeaning(future)}」。${tarotBridges[lens[1]+lens[2]]===tarotBridges[lens[0]+lens[1]]?`今の「${now.card.motif}」から、未来の「${future.card.motif}」へ。二つの絵を思い浮かべたとき、どんな変化を望みますか。`:tarotBridges[lens[1]+lens[2]]}</p>
  ${suit?`<p>${echoes[suit]}</p>`:""}<h4>今日の問い</h4><p>${tarotQuestion(now.card)}</p></div>`;
 }
 const tarotDrawMarkup=()=>{
@@ -260,9 +265,9 @@ const tarotDrawMarkup=()=>{
   const draw=tarotSpread[index];
   if(!draw)return `<div class="tarot-drawn"><button type="button" class="tarot-draw-back" data-tarot-draw-slot="${index}" aria-label="${label}のカードを引く"><span aria-hidden="true">✧</span>引く</button><small>${label}</small></div>`;
   const {card,reversed}=draw,related=byId[card.relatedId];
-  return `<article class="tarot-drawn" tabindex="-1" data-tarot-result-slot="${index}" style="--tarot-accent:${card.color}">
-   ${tarotFace(card,reversed)}${tarotArtPaths[card.id]?`<b>${card.name}</b>`:""}
-   <strong>${label}</strong><small>${tarotOrientation(draw)}</small>
+  return `<article class="tarot-drawn" tabindex="-1" aria-label="${label}、${card.name}、${tarotOrientation(draw)}" data-tarot-result-slot="${index}" style="--tarot-accent:${card.color}">
+   ${tarotFace(card,reversed)}${tarotArtPaths[card.id]?`<b class="${reversed?"is-reversed":""}">${card.name}</b>`:""}
+   <strong>${label}</strong>
    <p>${tarotMeaning(draw)}</p>
    ${related?`<a href="#${esc(related.id)}">${esc(related.name.replace(/（.*$/,""))}</a>`:""}
   </article>`;
