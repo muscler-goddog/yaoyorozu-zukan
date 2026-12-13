@@ -332,7 +332,7 @@ function measureCardIntro(event) {
   const distance = intro.firstElementChild.getBoundingClientRect().width - intro.clientWidth;
   intro.classList.toggle("is-overflowing", distance > 1);
   intro.style.setProperty("--intro-travel", `${-distance}px`);
-  intro.style.setProperty("--intro-duration", `${Math.max(3, distance / 28 + 2)}s`);
+  intro.style.setProperty("--intro-duration", `${Math.max(.4, distance / 40)}s`);
 }
 document.addEventListener("pointerover", measureCardIntro);
 document.addEventListener("focusin", measureCardIntro);

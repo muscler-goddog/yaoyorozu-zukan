@@ -2286,10 +2286,17 @@ body.header-search-visible #nsearch{display:flex;align-items:center;gap:8px}
  #cards .leaf-card:is(:hover,:focus-visible) .card-intro.is-overflowing{text-overflow:clip}
  #cards .leaf-card:is(:hover,:focus-visible) .card-intro.is-overflowing>span{
   display:inline-block;
-  animation:card-intro-scroll var(--intro-duration) linear both
+  animation:card-intro-scroll var(--intro-duration) linear .2s both
  }
 }
 @keyframes card-intro-scroll{
- 0%,15%{transform:translateX(0)}
- 85%,100%{transform:translateX(var(--intro-travel))}
+ from{transform:translateX(0)}
+ to{transform:translateX(var(--intro-travel))}
+}
+
+#app #cards .deck-preview,#app #cards .deck-preview:is(:hover,:focus-visible),
+.deck-preview,.tarot-face-placeholder{
+ background:#101010;
+ --ink:#f2ead8;--mut:#c9c1b2;--gold:#e8cb8b;--line:#5c5241;
+ color:var(--ink);border-color:var(--line)
 }

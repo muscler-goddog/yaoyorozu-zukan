@@ -199,7 +199,7 @@ const selected=({query=q,group=grp,category=tab,subcategory=sub,detail=sub2,
  const [,matchesCategory,children]=TABS.find(([name])=>name===category)||TABS[0];
  const child=children.find(([name])=>name===subcategory);
  const inner=child&&fortuneSub2(category,subcategory).find(([name])=>name===detail);
- return allEntries().filter(e=>inGroup(e,group)&&matchesCategory(e)&&(!child||child[1](e))&&(!inner||inner[1](e))&&
+ return allEntries().filter(e=>(category==="タロットカード"||!e.id.startsWith("tarot/"))&&inGroup(e,group)&&matchesCategory(e)&&(!child||child[1](e))&&(!inner||inner[1](e))&&
   themes.every(g=>e.en.includes(g)||e.sh.includes(g))&&
   (!attributes.length||attributes.some(a=>e.at.includes(a)))&&
   (!need||nyOf(e).includes(need))&&(!keyword||foldKana(textOf(e)).includes(keyword)));
