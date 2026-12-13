@@ -1,3 +1,4 @@
+import {braid} from './ceremony.js';
 import * as T from '../vendor/three.js';
 import {Workshop,sides,half} from './joinery.js';
 import {block} from './halls.js';
@@ -45,9 +46,7 @@ function offeringBox(root,m,s){
   b.finish();block(s,0,5.94,1.86,.829);
 }
 function bell(root,m,lib){
-  const rope=new T.Group();rope.name='Shimenawa';rope.position.set(0,.718,8.184);rope.scale.set(.815,.958,1.42);
-  lib.gate.traverse(o=>{if(o.isMesh&&/^(rope[ABC]|washi)$/.test(o.material.name))rope.add(o.clone());});
-  root.add(rope);
+  braid(root,m);
   const b=new Workshop(root,'Suzu',0,4.92,6.135,0,'rotation.x',[-.48,.48]);
   b.cyl(m.urushi,0,-.206,0,.022,.44);
   b.ring(m.gilt,0,-.424,0,.105,.026);
@@ -90,13 +89,14 @@ export function doors(root,m,solids,cfg){
     for(const k of sides){
       b.box(m.beni,x,1.712,k*.084,w-.208,3.096,.032);
       b.box(m.urushi,x,1.712,k*.107,w-.263,3.044,.043);
-      b.box(m.mon,x,2.174,k*.148,.766,.766,.043);
+      for(let i=0;i<7;i++)b.box(m.sugi,x+(i-3)*.159,1.718,k*.135,.155,2.966,.027);
+      for(const height of [.58,2.899])b.box(m.urushi,x,height,k*.155,1.186,.125,.049);
       for(const u of [x-.564,x+.564])b.box(m.gilt,u,1.714,k*.133,.024,3.015,.023);
-      for(const y of [.221,1.018,3.202])b.box(m.gilt,x,y,k*.134,w-.342,.027,.016);
+      for(const y of [.221,3.202])b.box(m.gilt,x,y,k*.134,w-.342,.027,.016);
       for(const y of [.357,1.529,3.052]){
-        b.box(m.gilt,-t*.24,y,k*.161,.53,.153,.042);
-        b.cyl(m.gilt,-t*.473,y,k*.167,.121,.045,half);
-        for(const i of [1,2,3])b.cyl(m.urushi,-t*i*.116,y,k*.193,.023,.026,half);
+        b.relief(m.gilt,0,y,k*.179,[[0,.065],[-t*.19,.049],[-t*.24,.086],[-t*.389,0],[-t*.24,-.086],[-t*.19,-.049],[0,-.065]],.023);
+        b.cyl(m.gilt,-t*.251,y,k*.186,.05,.045,half);
+        for(const i of [1,2,3])b.cyl(m.urushi,-t*i*.078,y,k*.193,.012,.026,half);
       }
       b.cyl(m.gilt,x*1.64,1.395,k*.16,.123,.061,half);
       b.ring(m.gilt,x*1.64,1.301,k*.224,.102,.021);
@@ -134,17 +134,4 @@ export function doors(root,m,solids,cfg){
       q=clamp(q+Math.sign(goal-q)*dt*1.12);pose();
     }
   };
-}
-export function gohei(root,m,x,y,z,id){
-  const b=new Workshop(root,'Gohei_'+id,x,y,z,0,'rotation.z',[-.32,.32]);
-  b.box(m.hinoki,0,.691,0,.035,1.382,.044);
-  for(const t of sides){
-    for(let i=0;i<4;i++){
-      const u=t*(.094+.092*i),h=1.269-.194*i;
-      b.box(m.lime,u,h,.022*i,.139,.257,.015,.08*i,.21*t,.185*t);
-      b.box(m.lime,u+.05*t,h-.113,.022*i+.015,.16,.086,.022,0,.1*t,-.215*t);
-    }
-  }
-  b.lathe(m.hinoki,0,0,0,[[.131,0],[.134,.08],[.084,.129],[.036,.211],[0,.211]],8);
-  b.finish();
 }

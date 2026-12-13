@@ -1,7 +1,7 @@
 import * as T from '../vendor/three.js';
 import {Workshop,sides,half} from './joinery.js';
 import {shinkyo,mirrorStand,reflection} from './shinkyo.js';
-import {gohei} from './ritual.js';
+import {gohei} from './ceremony.js';
 import {carving} from './roof.js';
 import {block} from './halls.js';
 import {sin,cos,PI,rng} from './space.js';

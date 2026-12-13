@@ -21,12 +21,12 @@ function cedar(r,detail){
   const count=detail?63:26,low=r(5.1,10.9);
   for(let i=0;i<count;i++){
     const a=i*2.399+r(-.34,.34),f=i/count,h=low+(25.6-low)*f;
-    const L=(1-f**2.8)*r(1.62,3.72)+.35;
+    const L=(1-f**1.63)*r(1.62,3.72)+.35;
     const rise=r(-.81,.9)+1.3*f**4;
     const shade=r(.39,.95)*(.76+.3*f);
     const base=bend*h/26;
     const X=(l,k)=>base+cos(a)*l-sin(a)*k, Z=(l,k)=>sin(a)*l+cos(a)*k;
-    const wood=detail||i%3===0;
+    const wood=detail||i%2===0;
     if(wood){
       const root=[];
       for(let j=0;j<4;j++){
@@ -43,7 +43,7 @@ function cedar(r,detail){
         return canopy.v(X(t*L,s),h+height+rise*t+sin(angle)*k*half,Z(t*L,s),u+(k+1)*.248,t,
           [shade*.67,shade*.87,shade*.79].map(c=>c*(.49+.73*t)));
       });
-      const p=row(0,w*.62,-.06),q=row(.51,w,.12),v=row(1.13,w*.68,drop);
+      const p=row(0,w*.37,-.06),q=row(.51,w,.12),v=row(1.13,w*.31,drop);
       canopy.quad(...p,q[1],q[0]);canopy.quad(...q,v[1],v[0]);
     };
     spray(r(-.96,.96),max(.53,L*.42),r(-.38,.26));
@@ -97,7 +97,7 @@ function tuft(r,fern){
 }
 import {clearing} from './plan.js';
 export function forest(scene,lib,cfg,solids){
-  const r=rng(cfg.seed+117),b=new Batches(scene,25),trunks=[],root=new Surface(), mats=lib.mats;
+  const r=rng(cfg.seed+117),b=new Batches(scene,19),trunks=[],root=new Surface(), mats=lib.mats;
   const variants=[cedar(r,true),cedar(r,true),cedar(r,true),cedar(r,false),cedar(r,false)];
   const trees=(x,z,size,h,featured=false)=>{
     if(clearing(x,z))return;
@@ -149,6 +149,16 @@ export function forest(scene,lib,cfg,solids){
     under.put(fern?ferns[+(r()<.5)]:grass,fern?mats.fern:mats.grass,x,y-.018,z,size,size,size,rotation,
       new T.Color(tint*green,tint,tint*blue),fern);
     if(fern)lib.imprint(x,z,.62*size,.47);
+  }
+  const edges=rng(42987),pebble=new T.IcosahedronGeometry(1,1);
+  pebble.setAttribute('color',new T.Float32BufferAttribute(new Float32Array(pebble.attributes.position.count*3).fill(1),3));
+  for(let i=0;i<1850;i++){
+    const z=edges(-79,-36),x=edges(-22,20),a=abs(x+2.56);
+    const border=z<-70?2: z<-58?7:11;
+    if(z>-41||a<border&&z>=-70||edges()<.42&&z>-56)continue;
+    const size=edges(.028,.161),y=terrain(x,z);
+    if(edges()<.53)under.put(pebble,mats.rock,x,y,z,size,size*.52,size*.86,edges(0,tau),edges(.51,1.14),false);
+    else if(a>border+1||z<-71)under.put(ferns[i%2],mats.fern,x,y-.022,z,size*6,size*6,size*6,edges(0,tau),edges(.58,1.2),false);
   }
   under.finish();
 }

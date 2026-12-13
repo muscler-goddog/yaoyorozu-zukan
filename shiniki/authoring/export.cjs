@@ -37,11 +37,11 @@ const base=path.resolve(__dirname,'..');
       disc.material=new T.MeshStandardMaterial({name:'silver',color:0xe6e4da,metalness:1,roughness:.061});
       root.traverse(o=>{
         if(o.name==='LanternLight'||o.name==='LightDust'||o.isLight)o.visible=false;
-        if(o.material?.normalMap)o.material.normalMap=null;
+        if(o.material?.normalMap)o.material.normalScale.y=Math.abs(o.material.normalScale.y);
       });
       const stats=[];
       async function write(name,object){
-        const buffer=await new GLTFExporter().parseAsync(object,{binary:true,maxTextureSize:512});
+        const buffer=await new GLTFExporter().parseAsync(object,{binary:true,maxTextureSize:1024});
         const glb=await new T.GLTFLoader().parseAsync(buffer,'');
         if(glb.scene.getObjectByName('Shinkyo').userData.aperture.radius!==.59||
           !glb.scene.getObjectByName('Shinkyo_Surface'))throw Error('Mirror hierarchy');

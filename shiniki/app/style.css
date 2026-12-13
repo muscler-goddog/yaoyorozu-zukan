@@ -58,3 +58,4 @@ p{font:14px/1.85 system-ui;color:#d8d3c5;letter-spacing:.03em}
 #stats{left:16px;bottom:auto;top:108px;transform:none;font:13px/1.65 monospace;white-space:pre;text-align:left}
 @media(max-width:690px){.intro{flex-direction:column;align-items:flex-start;gap:18px}.brand{gap:7px;letter-spacing:.09em;font-size:16px}.brand img{width:32px}nav{gap:5px}nav button{width:35px;height:35px}button svg{width:17px}#enter{font-size:14px;gap:9px;padding-bottom:10px}.intro{bottom:30px}h1{margin-top:6px}.hint{font-size:13px}dialog{padding:30px 22px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+#place{position:fixed;top:10%;left:50%;transform:translateX(-50%);opacity:0;font-size:23px;letter-spacing:.32em;text-shadow:0 1px 6px #130e08,0 0 19px #15100b;pointer-events:none}body:not([data-walking]) #place{visibility:hidden}

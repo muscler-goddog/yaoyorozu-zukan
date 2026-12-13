@@ -2,14 +2,14 @@
 
 **Phase 2 の外観・内部の確認用です。**　明神鳥居から石畳を歩き、拝殿、幣殿、本殿を一続きで探索できます。
 
-[ブラウザ描画13枚をGitHubで見る](review/phase2/README.md)　／　[社殿の設計と動作検証](PHASE2.md)　／　[素材と出典](LICENSES.md)
+[改訂後のブラウザ描画23枚をGitHubで見る](review/phase2b/README.md)　／　[社殿の設計と動作検証](REFINEMENT.md)　／　[素材と出典](LICENSES.md)
 
 ## Windows ですぐ見る
 
 1. GitHub のブランチ表示を `chatgpt` にして、緑色の **Code → Download ZIP** から最新のデータを入手します。以前の展開フォルダーとは別の場所に全て展開してください。
-2. 写真だけなら `shiniki/review/phase2/index.html` をダブルクリックします。左右の矢印キーで拡大写真を切り替えられます。
+2. 写真だけなら `shiniki/review/phase2b/index.html` をダブルクリックします。左右の矢印キーで拡大写真を切り替えられます。
 3. 歩いて見るには Python 3 を入れた PC で **`shiniki/start.cmd`** をダブルクリックし、ターミナルを開いたままにします。
-4. 鳥居から歩くか、右上の歯車から「社殿の前に移動する」を選択します。画面をクリックして前進し、階段を上り、賽銭箱の横を通って中へ入ります。
+4. 鳥居から歩くか、右上の歯車から「社殿の前に移動する」を選択します。画面をクリックして前進し、階段を上ると、閉じた拝殿の戸が見えます。**E** で引き戸を開け、賽銭箱の左右を通って中に入ります。
 5. 畳を渡り、奥の階段で **E** を押して本殿の御扉を開きます。閉じるには開いた扉から少し離れてもう一度 **E** を押します。
 
 WebGL 2 とハードウェアアクセラレーションを有効にした PC 版 Chrome または Edge を推奨します。
@@ -39,7 +39,7 @@ HTML をダブルクリックして file:// で開くとモジュールと GLB �
 |画面または右下の案内をクリック|マウスを固定し、探索を開始・再開|
 |W / A / S / D|前 / 左 / 後 / 右。斜めでも同じ速度|
 |Shift ＋ 移動|毎秒 6 m で移動|
-|E|本殿の御扉を開閉|
+|E|近くにある拝殿の引き戸または本殿の御扉を開閉|
 |マウス|上下左右を見回す。固定が拒否された場合はドラッグ|
 |スペース|地面にいるときだけジャンプ|
 |Esc|ポインターを解放し、移動を停止。位置と視点は維持|
@@ -62,8 +62,8 @@ HTML をダブルクリックして file:// で開くとモジュールと GLB �
 |app/sunrise.js|太陽と間接光、静的な影、深度と影を使う薄霧の散乱、画面上の短距離の遮蔽、色調変換|
 |app/walk.js、controls.js|地形追従、衝突と滑り、ジャンプ、復帰、ポインター固定、設定、統計|
 |app/plan.js、joinery.js、halls.js、roof.js|社殿の平面・床高、部材生成、三棟の軸組と屋根|
-|app/finishes.js、ritual.js、sanctum.js、shinkyo.js|神紋・塗装・室内の陰影、独立した建具・祭具・反射面|
-|app/shrine.js、sound.js|社殿の組み立て、扉、埃、風音と足音|
+|app/finishes.js、entrance.js、ceremony.js、ritual.js、sanctum.js、shinkyo.js|神紋・塗装・室内の陰影、独立した建具・祭具・反射面|
+|app/shrine.js、sound.js|社殿の組み立て、扉、埃、屋内へ入ると弱まる風音|
 |assets/|実行用の鳥居・石灯籠の GLB と WebP。編集用の社殿、神鏡の GLB も同梱。GLB は形状・材質名・ベース色・UV を保持。詳細なテクスチャと着色は Web 側で割り当てるため Blender 単体では色味が異なる|
 |authoring/|再編集用 .blend、モデル生成、素材再取得と変換、テスト。一式を実行時に配信する必要はありません|
 
@@ -78,9 +78,9 @@ HTML をダブルクリックして file:// で開くとモジュールと GLB �
 * 依存モジュールは独立した制作用フォルダーで `npm install three@0.180.0 esbuild@0.25.12 @napi-rs/canvas@0.1.100`。同フォルダーの配下に shiniki を置き、shiniki 内から `npx esbuild authoring/vendor.js --format=esm --bundle --minify --outfile=vendor/three.js` で再生成できます。既存図鑑のビルドに組み込む必要はありません。
 * `node authoring/test.mjs` で参道と林内での歩行、柱・灯籠・岩・幹との衝突、ジャンプ、範囲制限、復帰を再検査できます。Node.js 24 で確認しています。
 
-* 社殿全体は [gongenzukuri.glb](assets/gongenzukuri.glb)、神鏡のみは [shinkyo.glb](assets/shinkyo.glb) を Blender にインポートできます。再生成手順と制約は [Phase 2 の記録](PHASE2.md) にあります。
+* 社殿全体は [gongenzukuri.glb](assets/gongenzukuri.glb)、神鏡のみは [shinkyo.glb](assets/shinkyo.glb) を Blender にインポートできます。再生成手順と制約は [Phase 2 の記録](REFINEMENT.md) にあります。
 * `node authoring/test-shrine.mjs` で両側の階段経路、施錠、開閉、縁側および背面までの回り込みを検査できます。
 
-[Phase 2 の検証結果と残課題](PHASE2.md)　／　[Phase 0・1 時点の記録](VERIFY.md)
+[Phase 2 の検証結果と残課題](REFINEMENT.md)　／　[Phase 0・1 時点の記録](VERIFY.md)
 
 ブラウザで撮影した16枚と検証結果は、起動したページの URL 末尾に `review/` を付けて確認できます。

@@ -1,4 +1,5 @@
 import {soundscape} from './sound.js';
+import {locationName} from './entrance.js';
 import {X,Z} from './plan.js';
 const $=s=>document.querySelector(s);
 const preferences={
@@ -98,15 +99,21 @@ export function controls({player,light,canvas,renderer,cfg,temple}){
   });
   let resize;
   window.addEventListener('resize',()=>{clearTimeout(resize);resize=setTimeout(()=>{light.resize();memory=light.estimate();},130);});
+  let current='';
   function update(now){
+    const place=locationName(player);
+    if(place!==current){
+      current=place;$('h1').textContent=place;
+      const tag=$('#place');tag.textContent=place;
+      if(active)tag.animate([{opacity:0},{opacity:1,offset:.24},{opacity:1,offset:.68},{opacity:0}],3100);
+    }
     if(!load){
       load=performance.now();prev=load;
       document.body.dataset.ready='yes';
     }
     if(active){
       if(audio.checked)acoustics.update(player);
-      const box=Math.abs(player.x-X)<1.01&&player.z-Z>6.45&&player.z-Z<7.77;
-      const prompt=box?"賽銭箱の左右から拝殿へ入れます":temple.door.prompt(player);
+      const prompt=temple.door.prompt(player);
       if(door.textContent!==prompt)door.textContent=prompt;
       door.hidden=!prompt;
       if(prompt)hint.hidden=true;

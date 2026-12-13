@@ -104,10 +104,10 @@ function tatami(root,m){
   for(let i=-3;i<3;i++)for(let j=-2;j<2;j++){
     const x=(i+.5)*1.8,z=(j+.5)*1.8;
     for(const t of sides){
-      const q=(i+j)%2===0;
+      const q=j%2===0;
       const u=x+(q?.45*t:0),v=z+(q?0:.45*t);
-      b.box(m.igusa,u,deck+.019,v,.889,.038,1.789,0,q?0:half);
-      for(const sign of sides)b.box(m.raden,u+(q?.425*sign:0),deck+.031,v+(q?0:.425*sign),.044,.019,1.786,0,q?0:half);
+      b.box(m.igusa,u,deck+.019,v,.896,.038,1.796,0,q?0:half);
+      for(const sign of sides)b.box(m.hem,u+(q?.438*sign:0),deck+.039,v+(q?0:.438*sign),.019,.006,1.794,0,q?0:half);
     }
   }
   b.finish();
@@ -135,7 +135,7 @@ function walls(parent,m,a,s){
     for(const t of sides)for(const k of sides){
       pillar(b,m,t*5.4,k*d/6,f,e,.205);block(s,t*5.4,k*d/6,.411,.411);
     }
-    for(const t of sides)b.box(m.beni,t*5.4,e-1.04,0,.276,.39,d);
+    for(const t of sides)b.box(m.sugi,t*5.4,e-1.04,0,.276,.39,d);
   }
   b.finish();
   for(const side of [false,true])for(const t of sides){
@@ -145,7 +145,7 @@ function walls(parent,m,a,s){
     const total=side?d:w,num=side?ny:n,span=total/num;
     const key=name+(side?'_Side_':'_Wall_')+t;
     const g=new Workshop(parent,key,x0,f,z0,angle);
-    g.box(m.shu,0,h+.12,0,total+.48,.217,.32);
+    g.box(m.sugi,0,h+.12,0,total+.48,.217,.32);
     g.box(m.gilt,0,h-.007,0,total+.32,.038,.349);
     g.box(m.beni,0,h+.877,0,total+.42,.296,.34);
     g.box(m.raden,0,h+.723,0,total+.26,.062,.353);
@@ -163,6 +163,9 @@ function walls(parent,m,a,s){
       const open=name==='Haiden'&&(side||t===1&&abs(u)<5)||name==='Heiden'&&i===1;
       const sill=open?.77:h;
       g.box(m.lime,u,sill/2,0,span,sill,.151);
+      const boards=Math.ceil(span/.248);
+      for(let j=0;j<boards;j++)g.box(m.sugi,u+((j+.5)/boards-.5)*span,.38,0,span/boards-.006,.63,.182);
+      g.box(m.sugi,u,.696,0,span,.079,.205);
       for(const y of [.122,sill-.074])g.box(m.shu,u,y,0,span,.151,.232);
       if(open){
         screen(parent,m,key+'_Koshido_'+i,x,f+sill,v,span-.32,h-sill,angle);
@@ -188,8 +191,8 @@ function stairs(root,m,s){
   for(const [z,f,rise,width,run,n] of [[9,0,1.2,5,2.5,7],[-10.45,1.2,.96,5.88,1.98,6]]){
     for(let j=0;j<n;j++){
       const y=rise*(j+1)/n,v=z-run*(j+.5)/n;
-      b.box(m.sugi,0,f+y/2,v,width,y,run/n);
-      b.box(m.hinoki,0,f+y-.035,v+.023,width+.03,.072,run/n+.048);
+      b.box(z>0&&j<2?m.ishi:m.sugi,0,f+y/2,v,width,y,run/n);
+      b.box(z>0&&j<2?m.ishi:m.hinoki,0,f+y-.035,v+.023,width+.03,.072,run/n+.048);
     }
     for(const k of sides){
       const x=(width/2-.09)*k;

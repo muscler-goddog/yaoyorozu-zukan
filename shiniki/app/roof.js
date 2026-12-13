@@ -24,20 +24,36 @@ export function carving(b,m,x,y,z,w,k=1){
     const a=r*t;
     b.relief(m.raden,x,y,z,[[0,.12*k],[.43*a,-.10*k],[.92*a,-.19*k],[a,-.24*k],
       [.54*a,-.24*k],[.33*a,-.2*k],[.18*a,-.06*k],[0,-.08*k]],.085);
-    b.vine(m.gilt,[[x,y+.12*k,z+.055],[x+.38*a,y-.085*k,z+.055],[x+.8*a,y-.14*k,z+.055],
+    b.vine(m.hinoki,[[x,y+.12*k,z+.055],[x+.38*a,y-.085*k,z+.055],[x+.8*a,y-.14*k,z+.055],
       [x+.94*a,y+.035*k,z+.055],[x+.78*a,y+.15*k,z+.055],[x+.61*a,y+.06*k,z+.055],
       [x+.7*a,y-.02*k,z+.055]],.022*k,16);
     b.vine(m.sugi,[[x+.16*a,y+.17*k,z],[x+.34*a,y+.015*k,z],[x+.52*a,y+.105*k,z],[x+.48*a,y+.19*k,z]],.051*k,9);
   }
-  b.box(m.gilt,x,y+.1*k,z,.34*k,.26*k,.158);
-  b.box(m.mon,x,y+.08*k,z+.094,.304*k,.304*k,.034);
+  b.box(m.sugi,x,y+.1*k,z,.34*k,.26*k,.158);
+  b.cyl(m.sugi,x,y+.08*k,z+.096,.158*k,.082,half);
+  for(let j=0;j<6;j++){
+    const a=j*PI/3;
+    b.cyl(m.hinoki,x+.089*k*sin(a),y+.08*k+.089*k*cos(a),z+.146,.049*k,.046,half);
+  }
 }
-function pendant(b,m,y,z,k){
-  const outline=[[0,-1.23],[.28,-.94],[.23,-.75],[.47,-.65],[.29,-.41],[.34,0],
-    [-.34,0],[-.29,-.41],[-.47,-.65],[-.23,-.75],[-.28,-.94]].map(p=>p.map(a=>a*k));
-  b.relief(m.urushi,0,y,z,outline,.11);
-  b.vine(m.gilt,[...outline,outline[0]].map(([x,h])=>[x,y+h,z+.071]),.02,40);
-  b.box(m.mon,0,y-.62*k,z+.09,.39*k,.39*k,.041);
+function pendant(b,m,y,z,k,principal){
+  // Carved wood wings, with a single raised metal boss on the front gable.
+  for(const t of sides){
+    const a=k*t;
+    b.relief(m.sugi,0,y,z,[[0,0],[.58*a,-.41*k],[.39*a,-.45*k],[.46*a,-.66*k],[.28*a,-.59*k],[.17*a,-.87*k],[0,-.99*k]],.136);
+    b.vine(m.hinoki,[[0,y-.1*k,z+.09],[.47*a,y-.373*k,z+.09],[.27*a,y-.448*k,z+.09],[.32*a,y-.567*k,z+.09],[.22*a,y-.538*k,z+.09],[0,y-.921*k,z+.09]],.023,21);
+  }
+  if(!principal)return;
+  const h=y-.53*k;
+  b.ring(m.gilt,0,h,z+.15,.338,.022);
+  b.cyl(m.gilt,0,h,z+.162,.075,.121,half);
+  for(let j=0;j<8;j++){
+    const a=j*PI/4;
+    b.strip(m.gilt,10,12,(u,v)=>{
+      const r=.069+v*.241,w=(2*u-1)*.064*sin(PI*v)**.69;
+      return [r*sin(a)+w*cos(a),h+r*cos(a)-w*sin(a),z+.131+.082*sin(PI*u)*sin(PI*v)];
+    });
+  }
 }
 // Layered bargeboard and a gilded edge follow the roof profile, including its return.
 function verge(b,m,r,y,z,depth){
@@ -57,7 +73,7 @@ function gable(b,m,r,y,z,base,k){
   b.box(m.gilt,0,base+.168,z-.27,r*1.66,.034,.35);
   carving(b,m,0,base+.49,z-.21,r*1.38,1.36);
   verge(b,m,r,y,z,.46);
-  pendant(b,m,y(0)-.04,z+.19,k);
+  pendant(b,m,y(0)-.04,z+.19,k,z===5.43);
 }
 function eave(b,m,w,d,y,tall){
   for(const [finish,h,drop,out] of [[m.sugi,.68,0,0],[m.beni,.33,-.47,.03],[m.lime,.087,-.407,.05],
@@ -75,7 +91,7 @@ function eave(b,m,w,d,y,tall){
       b.box(m.lime,x,h-.009,z+.054,.13,.162,.057,.162);
       b.box(m.gilt,x,h-.01,z+.09,.079,.096,.017,.162);
     }
-    if(i%5===2&&tall)b.box(m.mon,x,y(x)-.177,d+.097,.216,.216,.053);
+    if(i%17===4&&tall)b.box(m.gilt,x,y(x)-.177,d+.097,.098,.098,.032,0,0,PI/4);
   }
 }
 export function roof(parent,m,a){
@@ -90,11 +106,17 @@ export function roof(parent,m,a){
       return [x,top(x,t),D*(1-t)];
     };
     for(const [l,h] of [[0,cut],[cut,1]]){
-      b.strip(m.copper,44,16,(u,v)=>at(u,l+(h-l)*v),W*.68,D*(h-l)*.43);
+      b.strip(m.copper,52,18,(u,v)=>at(u,l+(h-l)*v),W*.94,D*(h-l)*.52);
     }
     for(let i=-Math.floor(W/.51);i<=Math.floor(W/.51);i++){
       const x=i*.51,last=abs(x)>ridge?(W-abs(x))/D:1;
       b.strip(m.seam,2,16,(u,v)=>[x+(u-1/2)*.047,top(x,v*last)+.041*(1-abs(2*u-1))+.006,D*(1-v*last)]);
+    }
+    if(sign===1&&a.name==='Haiden'){
+      for(let j=0;j<28;j++){
+        const x=(j%2?1:-1)*(3.71+b.r(0,.16)),t=b.r(.11,.21);
+        b.box(m.leaf,x,top(x,t)+.044,D*(1-t),.043,.009,.094,.53,b.r(-.75,.75));
+      }
     }
     eave(b,m,W,D,x=>top(x,0),true);
     for(const t of sides){
@@ -122,7 +144,7 @@ export function roof(parent,m,a){
     eave(g,m,D,W,x=>E+.73*(x/D)**6,false);
     gable(g,m,D*(1-cut),x=>top(ridge,1-abs(x)/D),ridge+.09,top(ridge,cut)-.12,1.25);
     g.box(m.seam,0,top(ridge,1)+.19,ridge-.04,.54,.6,.82);
-    g.box(m.mon,0,top(ridge,1)+.17,ridge+.399,.47,.47,.075);
+    g.box(m.sugi,0,top(ridge,1)+.17,ridge+.399,.47,.47,.075);
     g.finish();
   }
   const b=new Workshop(parent,a.name+'_Mune',0,0,a.z);
