@@ -116,7 +116,11 @@ const page=e=>{if(!HERO_IMAGE_IDS.has(e.id)&&(e.img||e.real||e.realbg))e={...e,i
  document.body.dataset.cat=CAT[hk]||"all";
  document.body.dataset.motif=hth[2];
  document.body.style.setProperty("--motif",motifMask(hk));
- $("app").innerHTML=`<header class="entry-heading" data-entry="${esc(e.id)}" style="--tone:${categoryColor(e)}">
+ seed=11;
+ const scene=Object.hasOwn(SC,e.id)?SC[e.id]():"";
+ const customScene=scene && !scene.startsWith('<g data-generic-scene=');
+ $("app").innerHTML=`<header class="entry-heading${customScene?" has-scene":""}" data-entry="${esc(e.id)}" style="--tone:${categoryColor(e)}">
+ ${customScene?`<svg class="entry-scene" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${scene}</svg>`:""}
  ${catalogSymbol(e)}
  <div class="entry-heading-copy">${heroKicker(e)}<h1>${esc(e.name)}</h1><p>${esc(e.yomi)}</p>
  <div class="tags">${e.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div></div>

@@ -2209,3 +2209,31 @@ body.vd-fav #nyrow{padding-top:14px}
 #app .chapter-menu{margin-bottom:14px}
 #app .chapter-menu button{padding-block:9px}
 @media(max-width:740px){#app #collection .art-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}}
+
+/* 個別の背景と題字の色を両テーマで揃える */
+.entry-heading{position:relative;isolation:isolate;overflow:hidden;background:#181510;color:#e8d9b7;border-color:#746241}
+.entry-heading h1{color:#e8cb8b}
+.entry-heading p{color:#dfd2b9}
+.entry-heading>span,.entry-heading .kicker,.entry-heading .vd-detail-fav{color:#e8cb8b}
+.entry-heading .tags span{color:#eadabb;background:#17120de6;border-color:#8d754944}
+.entry-heading.has-scene{min-height:clamp(168px,19vw,265px)}
+.entry-heading .entry-scene{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;opacity:.86}
+.entry-heading.has-scene::before{
+ content:"";position:absolute;inset:0;z-index:-1;
+ background:linear-gradient(90deg,#080705f5,#080705c9 36%,#08070520 76%,#08070557)
+}
+@media(max-width:600px){.entry-heading.has-scene::before{background:linear-gradient(90deg,#080705ee,#08070596)}}
+#app #tabs{gap:0}
+#app #tabs button{flex:1 1 auto;border-radius:0}
+#smodal .need-switch button,#smodal .need-switch :is(strong,span){color:#181818}
+#smodal .need-switch button{background:color-mix(in srgb,var(--shade) 18%,#fff)}
+#smodal .need-switch button:is(:hover,[aria-expanded=true]){background:color-mix(in srgb,var(--shade) 42%,#fff)}
+.catalog-loading{
+ min-height:clamp(420px,57vh,640px);display:grid;align-content:center;justify-items:center;
+ padding:24px;text-align:center;background:var(--bg);color:var(--ink);font-family:var(--book-font)
+}
+.catalog-loading h1{font-size:clamp(34px,6vw,64px);letter-spacing:.15em;margin:0 0 8px}
+.catalog-loading p{margin:6px 0}
+.catalog-loading [role=status]{color:var(--mut);font-size:14px}
+body:has(.catalog-loading)::before,body:has(.catalog-loading)::after,
+body:has(.catalog-loading)>footer{display:none}
