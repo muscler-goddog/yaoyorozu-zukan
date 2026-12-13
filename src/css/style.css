@@ -1916,7 +1916,6 @@ nav .visit-link{font-size:14px;white-space:nowrap;color:var(--ink);padding:5px}
 #app .catalog-title,#app .listtop .lgrid,#app .tabbar .wrap{max-width:1140px;width:90%;padding:0;margin:auto}
 #app .catalog-title{display:flex;align-items:center;justify-content:space-between;padding:24px 0 14px;border-top:1px solid var(--line)}
 #app .catalog-title h2{font:23px var(--book-font);letter-spacing:.13em;margin:0}
-.catalog-title button{color:var(--mut);background:none;border:none}
 #app .tabbar{container-type:inline-size;position:static;display:block;background:var(--bg);padding:0;box-shadow:none;border:none}
 #app #tabs{display:flex;mask-image:none;flex-wrap:wrap;padding:0;gap:4px;justify-content:space-between;border-bottom:1px solid var(--line)}
 #app #tabs button{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:6px;white-space:nowrap;background:none;color:var(--ink);box-shadow:none;border:0;border-radius:0;border-bottom:2px solid transparent;padding:10px 5px;font:15px var(--book-font);min-width:0;height:auto}
@@ -2190,7 +2189,6 @@ body.vd-fav #nyrow{padding-top:14px}
 #app #collection .art-row>p{grid-column:1/-1}
 #app #tabs button{background:color-mix(in srgb,var(--tone,#a37636) 9%,var(--bg));border-radius:4px 4px 0 0}
 #app #tabs button[aria-selected=true]{background:color-mix(in srgb,var(--tone,#a37636) 19%,var(--bg))}
-.catalog-title button{font:16px var(--book-font);min-height:44px}
 .entry-heading{
  width:90%;max-width:1140px;margin:20px auto 4px;padding:clamp(12px,2vw,23px);
  display:grid;grid-template-columns:clamp(36px,5vw,64px) minmax(0,1fr) auto;
@@ -2278,7 +2276,7 @@ body.header-search-visible #nsearch{display:flex;align-items:center;gap:8px}
 #app #cards:not(.ptab-on):not(:has(>.deck-preview)),
 #app #collection .art-row{row-gap:0}
 
-#app #cards .leaf-card:not(.deck-preview)>small{line-height:1.55;letter-spacing:0}
+#app #cards .leaf-card:not(.deck-preview)>small{line-height:1.55;letter-spacing:0;padding-bottom:1.55em}
 
 #cards .card-intro{display:block;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 #cards .card-intro>span{white-space:nowrap}
