@@ -1929,7 +1929,7 @@ nav .visit-link{font-size:14px;white-space:nowrap;color:var(--ink);padding:5px}
 #app .listtop .lgrid{display:block}
 #app #cards:not(.ptab-on){display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:21px;background:none;border:0;box-shadow:none;padding:0}
 #app #cards .leaf-card{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:188px;padding:21px 8px;color:var(--ink);border:1px solid var(--line);overflow-wrap:anywhere;text-decoration:none;gap:6px}
-#cards .leaf-card span{width:56px;height:56px;color:var(--gold);margin-bottom:10px}
+#cards .leaf-card>span{width:56px;height:56px;color:var(--gold);margin-bottom:10px}
 #cards .leaf-card svg{width:100%;height:100%}
 #cards .leaf-card b{font-size:19px;font-weight:500;letter-spacing:.07em}
 #cards .leaf-card small{font-size:13px;color:var(--mut)}
@@ -1959,7 +1959,7 @@ nav .visit-link{font-size:14px;white-space:nowrap;color:var(--ink);padding:5px}
  #app #cards .leaf-card{min-height:148px;padding:14px 5px}
  #cards .leaf-card b{font-size:15px}
  #cards .leaf-card small{font-size:12px}
- #cards .leaf-card span{width:44px;height:44px}
+ #cards .leaf-card>span{width:44px;height:44px}
  #portrait .portrait-kind,#portrait h1,#portrait p:not(.intro){text-align:center;justify-content:center}
  #app .chapter-menu{gap:0 10px}
  #app .chapter-menu button{font-size:14px}
@@ -2279,3 +2279,17 @@ body.header-search-visible #nsearch{display:flex;align-items:center;gap:8px}
 #app #collection .art-row{row-gap:0}
 
 #app #cards .leaf-card:not(.deck-preview)>small{line-height:1.55;letter-spacing:0}
+
+#cards .card-intro{display:block;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#cards .card-intro>span{white-space:nowrap}
+@media(prefers-reduced-motion:no-preference){
+ #cards .leaf-card:is(:hover,:focus-visible) .card-intro.is-overflowing{text-overflow:clip}
+ #cards .leaf-card:is(:hover,:focus-visible) .card-intro.is-overflowing>span{
+  display:inline-block;
+  animation:card-intro-scroll var(--intro-duration) linear both
+ }
+}
+@keyframes card-intro-scroll{
+ 0%,15%{transform:translateX(0)}
+ 85%,100%{transform:translateX(var(--intro-travel))}
+}

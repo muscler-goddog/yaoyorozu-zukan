@@ -235,7 +235,10 @@ function catalogIntroduction(e) {
 }
 function catalogCard(e, {favorites=false}={}) {
   if (e.id.startsWith("tarot/")) return tarotPreview(e.fortune.item);
-  return `<a class="leaf-card" style="--tone:${categoryColor(e)};--name-length:${Math.max(1,[...e.name].length)}" href="#${esc(e.id)}">${catalogSymbol(e)}<b>${esc(e.name)}</b><small>${esc(favorites ? e.yomi || e.fsub || "" : catalogIntroduction(e))}</small></a>`;
+  const subtitle = favorites
+    ? `<small>${esc(e.yomi || e.fsub || "")}</small>`
+    : `<small class="card-intro"><span>${esc(catalogIntroduction(e))}</span></small>`;
+  return `<a class="leaf-card" style="--tone:${categoryColor(e)};--name-length:${Math.max(1,[...e.name].length)}" href="#${esc(e.id)}">${catalogSymbol(e)}<b>${esc(e.name)}</b>${subtitle}</a>`;
 }
 
 // 既存の詳細情報をそのまま移動し、リンク・イベント・出典を保持する。
@@ -319,3 +322,17 @@ function renderCollection() {
     if (link && !ev.metaKey && !ev.ctrlKey && !ev.shiftKey) galleryTarget = link.hash;
   };
 }
+
+
+// 実際にはみ出す距離に合わせて、紹介文を一定の速さで流す。
+function measureCardIntro(event) {
+  const card = event.target.closest(".leaf-card");
+  const intro = card?.querySelector(".card-intro");
+  if (!intro || (event.type === "pointerover" && card.contains(event.relatedTarget))) return;
+  const distance = intro.firstElementChild.getBoundingClientRect().width - intro.clientWidth;
+  intro.classList.toggle("is-overflowing", distance > 1);
+  intro.style.setProperty("--intro-travel", `${-distance}px`);
+  intro.style.setProperty("--intro-duration", `${Math.max(3, distance / 28 + 2)}s`);
+}
+document.addEventListener("pointerover", measureCardIntro);
+document.addEventListener("focusin", measureCardIntro);
