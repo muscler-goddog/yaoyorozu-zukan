@@ -124,3 +124,21 @@ if(backToTop){
 }
 /* 画面幅がスマートフォン版とPC版の境目をまたいだら、一覧・詳細を描き直す */
 if(SP_MQ&&SP_MQ.addEventListener)SP_MQ.addEventListener("change",()=>{if($("cards")){renderTabs();list();paintTop()}else if(location.hash.slice(1))route()});
+
+// ページ上の検索窓がナビの下から外れたとき、ヘッダーから検索できるようにする。
+function syncHeaderSearch() {
+ const primarySearch=$("spsearch");
+ const logo=document.querySelector("body > nav .logo");
+ const headerSearch=$("nsearch");
+ if(!logo||!headerSearch)return;
+ const primaryVisible=primarySearch?.getClientRects().length &&
+  primarySearch.getBoundingClientRect().bottom > logo.getBoundingClientRect().bottom &&
+  primarySearch.getBoundingClientRect().top < window.innerHeight;
+ document.body.classList.toggle("header-search-visible",!primaryVisible||headerSearch.matches(":focus-within"));
+}
+window.addEventListener("scroll",syncHeaderSearch,{passive:true});
+window.addEventListener("resize",syncHeaderSearch);
+window.addEventListener("hashchange",()=>requestAnimationFrame(syncHeaderSearch));
+$("fav-open")?.addEventListener("click",()=>requestAnimationFrame(syncHeaderSearch));
+$("spnav")?.addEventListener("click",()=>requestAnimationFrame(syncHeaderSearch));
+$("nsearch")?.addEventListener("focusout",()=>requestAnimationFrame(syncHeaderSearch));
