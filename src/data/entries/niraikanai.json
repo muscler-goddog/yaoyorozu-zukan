@@ -16,7 +16,7 @@
 "cards": [["来","おとずれ","幸せは海から来る","#2a6ab0"],["開","開運","運をひらく","#c99a00"],["願","願いごと","願いをかなえる","#c99a00"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "沖縄や奄美で、海のかなたにあると信じられてきた神々の国です。豊かな実りや火はここからもたらされ、神々は祭りのときに訪れて人々に幸せを授け、また帰っていくとされます。亡くなった人の魂が行く場所とも考えられてきました。地域によりニルヤカナヤ、ニライなどとも呼ばれます。",
-"secs": [],
+"secs": [["久高島のイザイホー","沖縄本島の東にある久高島では、12年に一度、午年に島の女性が神女になる儀礼「イザイホー」が行われてきました。1978年を最後に、神女になる資格のある人がいなくなって行われていません。"],["神の来る方角","ニライカナイは東の海の彼方にあると考えられ、各地の神事で海に向かって拝む習慣があります。アマミキヨが最初に降り立ったとされる場所も、東の海辺に伝わっています。"]],
 "rel": [["ゆかりの存在",[["アマミキヨ","琉球の始祖神","amamikiyo"],["シネリキヨ","琉球の始祖神","shinerikiyo"],["キジムナー","沖縄の精霊","kijimuna"],["ヒヌカン","日本の神","hinukan"],["ミルク神","日本の神","miruku"],["アカマタ・クロマタ","日本の神","akamata"],["マユンガナシ","日本の神","mayunganashi"],["アンガマ","日本の神","angama"],["常世の国","理想郷・楽園","tokoyo"]]]],
 "src": "『琉球神道記』（袋中、1605年）、『中山世鑑』（1650年）、『おもろさうし』。柳田國男『海上の道』。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Nirai Kanai, a luminous paradise far beyond the eastern sea, golden light on the horizon over endless turquoise waves, a sense of gods arriving from afar, original design not based on any manga, anime, film or game, no text. --ar 3:4",

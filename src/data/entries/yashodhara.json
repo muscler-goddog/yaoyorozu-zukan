@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "出家する前の釈迦（シッダールタ太子）の妻で、息子・羅睺羅の母です。夫が城を出て修行の道に入ったあとも王宮で子を育て、のちに摩訶波闍波提とともに出家しました。『法華経』勧持品では、将来、具足千万光相如来という仏になると予言されています。",
-"secs": [],
+"secs": [["ラーフラを送り出す","悟りを開いた釈迦が故郷へ戻ったとき、耶輸陀羅は、息子ラーフラに「父上に、あなたの跡継ぎとして譲り物をいただきなさい」と言って送り出しました。釈迦はラーフラを出家させ、本当の宝である教えを与えたと伝えられます。"],["待ち続けた妻","夫が出家してから悟りを開くまでの長い歳月を、耶輸陀羅は王宮でひとりで子を育てて過ごしたと語られます。のちに摩訶波闍波提らとともに出家し、悟りに至ったと伝えられます。"]],
 "rel": [["ゆかりの存在",[["羅睺羅","子","ragora"],["釈迦如来","出家前の夫","shaka"],["具足千万光相如来","未来に仏となった姿","gusokusenmanko"],["摩訶波闍波提","ともに出家した養母","mahapajapati"]]]],
 "src": "『仏本行集経』、『法華経』勧持品第十三。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Yashodhara, a graceful princess holding the hand of her young son at the palace gate at dawn, later serene in nun's robes, patient and dignified, original design not based on any manga, anime, film or game, no text. --ar 3:4",

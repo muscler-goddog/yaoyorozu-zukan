@@ -16,7 +16,7 @@
 "cards": [["糸","見抜く力","甘い言葉に注意","#8a2a4a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "鳥山石燕『画図百鬼夜行』に描かれた蜘蛛の妖怪です。淵や滝で休んでいた人の足に知らぬ間に糸を巻きつけ、水の中へ引きこもうとしたが、糸を切り株に移しておいたので助かった、という話が各地に伝わります。",
-"secs": [],
+"secs": [["実在のジョロウグモ","名前は、実在するジョロウグモ（絡新婦蜘蛛）にちなむとされます。ジョロウグモは日本の野山で秋に大きな網をはる黄色と黒のしまの蜘蛛で、雌のほうが雄よりずっと大きくなります。"],["糸を巻きつける話","各地の伝説では、水辺で休む人の足に細い糸が巻きついており、気づいた人がその糸を近くの木の切り株などに巻き替えて難をのがれる、という筋が共通します。切り株は水の中へ引きずりこまれたと語られます。"]],
 "rel": [["ゆかりの存在",[["土蜘蛛","蜘蛛の妖怪","tsuchigumo"],["二口女","女の姿の妖怪","futakuchionna"],["大蜘蛛","妖怪","ogumo"]]]],
 "src": "鳥山石燕の妖怪画集（『画図百鬼夜行』シリーズ、18世紀）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Jorogumo, an elegant woman in an Edo-period kimono whose shadow is a giant spider, silk threads glinting by a misty waterfall, original design not based on any manga, anime, film or game, no text. --ar 3:4",

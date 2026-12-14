@@ -16,7 +16,7 @@
 "cards": [["迷","迷いを越える","やるべきことをやる","#3a6ab0"],["勝","勝運","勝負に強く","#d23a1c"],["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "従兄弟たちとの王位をめぐる大戦争の前、親族と戦うことに迷って弓を置いたアルジュナに、御者を務めたクリシュナが義務と心のあり方を説きました。この対話が『バガヴァッド・ギーター』で、ヒンドゥー教の大切な聖典になっています。",
-"secs": [],
+"secs": [["神の武器を授かる","『マハーバーラタ』の森の巻では、アルジュナが山で苦行をしていると、猟師の姿のシヴァと獲物をめぐって争いになり、相手が神だと知って礼をつくした結果、強力な武器パーシュパタを授かったと語られます。"],["隠れ住んだ一年","パーンダヴァ兄弟が追放の最後の一年を、正体を隠して過ごした場面では、アルジュナは歌と踊りを教える師ブリハンナラーとしてヴィラータ王の宮廷に仕えたと語られます。"]],
 "rel": [["ゆかりの存在",[["クリシュナ","導いた神","krishna"],["カルナ","宿命の好敵手","karna"],["インドラ","父","indra"]]]],
 "src": "『マハーバーラタ』、『バガヴァッド・ギーター』。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Arjuna, a noble archer prince in a war chariot on the battlefield of Kurukshetra, Krishna as his charioteer counseling him, original design not based on any manga, anime, film or game, no text. --ar 3:4",

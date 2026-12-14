@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "胴が太く短い、槌（つち）のような形の蛇とされる未確認生物です。地方ごとに野槌、バチヘビ、ツチンコなど多くの呼び名があり、江戸時代の『和漢三才図会』に描かれた野槌蛇と同じものと考えられることもあります。1970年代に小説や雑誌で取り上げられて全国的なブームになり、今も各地で捕獲に懸賞金がかけられています。",
-"secs": [],
+"secs": [["「槌の子」という名前","名前は、槌（つち）に似た太い胴の形に由来するとされます。西日本では「バチヘビ」「ツチンコ」、東北では「ノヅチ」など、地域ごとにいろいろな呼び名があります。"],["昭和のブーム","1970年代に作家の山本素石が、関西の山でのツチノコ探しの体験を本にまとめたことなどをきっかけに、全国で話題になりました。以後、各地の自治体や観光協会が懸賞金をかけた捜索を行っています。"]],
 "rel": [["ゆかりの存在",[["野槌","同じものとされることがある山の怪","nozuchi"]]]],
 "src": "寺島良安『和漢三才図会』（1712年）、各地の目撃談・民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Tsuchinoko, a stout short snake with a thick belly and small tail hiding in tall summer grass of a Japanese mountain path, original design not based on any manga, anime, film or game, no text. --ar 3:4",

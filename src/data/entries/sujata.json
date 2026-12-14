@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "六年の厳しい苦行で衰えきった釈迦が苦行をやめたとき、ブッダガヤ近くの村の娘スジャーターが乳粥をささげました。釈迦はそれを食べて体力を取りもどし、菩提樹の下で瞑想に入って悟りを開いたと伝わります。極端な苦行でも快楽でもない「中道」を象徴する出来事として語られています。",
-"secs": [],
+"secs": [["乳粥の一杯","スジャーターが差し出した乳粥は、苦行で衰えた釈迦の体を回復させ、悟りへの道を開いたと伝えられます。「おいしいものを食べてもよい」という中道の考えを、まず自分の体で確かめた場面です。"],["名前の広がり","菩提樹のそばには、スジャーターをしのぶ塔の跡が残っています。日本では、彼女の名にちなんだ名前が、乳製品などの商品名にも使われています。"]],
 "rel": [["ゆかりの存在",[["釈迦如来","乳粥をささげた相手","shaka"]]]],
 "src": "『仏本行集経』『方広大荘厳経』、仏伝図の資料。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Sujata, a kind village girl offering a golden bowl of milk rice to an emaciated ascetic beneath a tree by the Nairanjana river, morning light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

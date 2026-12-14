@@ -16,7 +16,7 @@
 "cards": [["祖","命の祖","多くの命の父","#8a7a5a"],["健","健康","心と体","#3f9b3a"],["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "七聖仙（サプタリシ）の一人に数えられる聖仙で、創造神ダクシャの娘たちを妻としました。アディティからは神々が、ディティからはダイティヤが、カドゥルーからはナーガが生まれたとされ、多くの生き物の祖先とされます。",
-"secs": [],
+"secs": [["たくさんの妻と子","『マハーバーラタ』やプラーナ文献では、カシュヤパの妻としてアディティ（太陽神アーディティヤたちの母）、ディティ（ダイティヤの母）、ダヌ（ダーナヴァの母）、カドルー（ナーガの母）、ヴィナター（神鳥ガルダの母）などが語られます。"],["七聖仙の一人","カシュヤパは、時代によって顔ぶれが変わるサプタリシ（七聖仙）の一人に数えられます。インド人の「ゴートラ（氏族）」の名には、カシュヤパをはじめとする聖仙の名が今も使われています。"]],
 "rel": [["ゆかりの存在",[["アディティ","妻","aditi"],["ディティ","妻","diti"],["ダイティヤ","子孫","daitya"],["ナーガ","子孫","naga"],["ヴァーマナ","アディティとのあいだの子","vamana"],["マナサー","日本の神","manasa"],["七聖仙","ヒンドゥー教","saptarishi"]]]],
 "src": "プラーナ文献（『バーガヴァタ・プラーナ』『ヴィシュヌ・プラーナ』ほか）",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Kashyapa, an ancient wise Indian sage with a long white beard and matted hair, seated in meditation in a forest hermitage, original design not based on any manga, anime, film or game, no text. --ar 3:4",

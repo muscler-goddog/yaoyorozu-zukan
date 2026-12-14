@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "下甑島に伝わる来訪神で、大晦日の夜、首のない馬に乗って天から降りてくると言われます。子どものいる家を訪れ、その子の一年の行いをほめたりしかったりして、よい子になると約束させてから、大きな年餅を背中にのせて帰っていきます。",
-"secs": [],
+"secs": [["ユネスコ無形文化遺産","トシドンは2018年に、ナマハゲやボゼ、パーントゥなどとともに、ユネスコ無形文化遺産「来訪神：仮面・仮装の神々」の一つとして登録されました。"],["年餅","トシドンが子どもに授ける大きな餅は、「年餅」と呼ばれ、食べるとその年にひとつ年をとるとされます。新しい一年の成長を祝う気持ちが込められています。"]],
 "rel": [["ゆかりの存在",[["なまはげ","同じく来訪神","namahage"],["ボゼ","同じく鹿児島の来訪神","boze"]]]],
 "src": "甑島のトシドンの伝承、文化庁の資料。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Toshidon, a long-nosed masked visiting deity in palm-leaf robes kneeling before a small child, placing a large round rice cake on the child's back, warm lantern light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

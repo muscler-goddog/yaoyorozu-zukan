@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "インド東部で古くから信仰される蛇の女神です。中世ベンガルの物語詩『マナサー・マンガル』では、シヴァだけを拝んでマナサーを敬わなかった商人チャンドが、息子を蛇にかまれて失い、その妻ベフラーが夫を生き返らせるため神々のもとへ旅をします。最後にチャンドもマナサーを拝み、女神の信仰が広まったと語られます。雨季には蛇の害を防ぐ祭りが行われます。",
-"secs": [],
+"secs": [["アースティカ","『マハーバーラタ』には、聖仙ジャラトカールとナーガの女の間に生まれたアースティカが、王ジャナメージャヤの蛇の祭りを止めて蛇たちを救った話があります。のちの伝承では、この母がマナサーと同一視されます。"],["蛇除けの祭り","マナサーをまつる祭りは雨季の蛇が増えるころに行われ、ベンガルやアッサムでは「ナーガ・パンチャミー」にあわせて蛇の像や壺に乳を供えて祈ります。"]],
 "rel": [["ゆかりの存在",[["ヴァースキ","兄とされる蛇の王","vasuki"],["シヴァ","父とされることもある神","shiva"],["カシュヤパ","父とする伝え","kashyapa"]]]],
 "src": "『マナサー・マンガル』、『ブラフマヴァイヴァルタ・プラーナ』。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Manasa, a serene goddess seated on a lotus under a canopy of seven cobra hoods, holding a snake, monsoon clouds, original design not based on any manga, anime, film or game, no text. --ar 3:4",

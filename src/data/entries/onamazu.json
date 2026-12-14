@@ -16,7 +16,7 @@
 "cards": [["鎮","しずめる","ゆれを鎮める","#4a5a6a"],["厄","厄除け","災いを遠ざける","#5a6a8a"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "江戸時代には、地の底の大鯰が暴れると地震が起こり、鹿島神宮の神が要石で頭を押さえているので揺れがおさまると信じられました。安政の大地震（1855年）のあとには大鯰を描いた「鯰絵」が大量に出回り、お守りとしても求められました。",
-"secs": [],
+"secs": [["鯰絵","安政2年（1855年）10月に江戸を襲った大地震の直後、地震を起こした大鯰を人々がこらしめたり、せっかんしたりする様子を描いた木版画が、数百種類もつくられました。"],["世直しの鯰","鯰絵の中には、地震で職人や大工が仕事を得て金が世の中をめぐることから、大鯰を「世直し大明神」として描いたものもあります。災害を笑いにかえた庶民の知恵が表れています。"]],
 "rel": [["ゆかりの存在",[["建御雷神","要石で押さえる神","takemikazuchi"],["鯰","鯰の神使","namazu_shinshi"]]]],
 "src": "江戸時代の鯰絵（1855年ごろ）、鹿島神宮の要石の伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, O-namazu, a gigantic catfish writhing beneath the earth held down by a sacred keystone, ukiyo-e namazu-e print style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

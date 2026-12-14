@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "『リグ・ヴェーダ』第7巻の賛歌の作者とされる聖仙です。どんな願いもかなえる牛をもち、それを奪おうとしたヴィシュヴァーミトラ王の軍勢を退けました。太陽王朝の師としてラーマを教え、妻アルンダティーとともに理想の夫婦とされます。インドの結婚式では、夫婦が北斗七星のそばのアルンダティー星を見て誓いを立てる習わしがあります。",
-"secs": [],
+"secs": [["賛歌と死を遠ざける祈り","『リグ・ヴェーダ』第7巻はヴァシシュタ一族の賛歌を集めたもので、ここには「死のくびきから解き放ちたまえ」と願う有名なトリャンバカ・マントラ（7.59.12）も含まれます。"],["十王の戦い","『リグ・ヴェーダ』には、王スダースが十の部族と戦って勝った「十王の戦い」を歌った賛歌があり、スダースに仕えて祈りをささげた祭官がヴァシシュタとされています。"]],
 "rel": [["ゆかりの存在",[["ヴィシュヴァーミトラ","ライバルの聖仙","vishvamitra"],["ラーマ","教えた王子","rama"],["七聖仙","数えられる仲間","saptarishi"]]]],
 "src": "『リグ・ヴェーダ』第7巻、『ラーマーヤナ』、『ヨーガ・ヴァーシシュタ』。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Vasishtha, a serene white-bearded sage with his wife Arundhati beside a wish-fulfilling cow in a peaceful hermitage at dusk, original design not based on any manga, anime, film or game, no text. --ar 3:4",

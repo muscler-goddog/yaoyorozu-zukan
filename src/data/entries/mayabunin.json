@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "釈迦族の王・浄飯王の妃で、白い象が体に入る夢を見て釈迦を身ごもりました。出産のために里へ帰る途中、ルンビニーの園で無憂樹の枝に手をのばしたとき、右の脇から釈迦が生まれたと伝わります。摩耶夫人は七日後に亡くなり忉利天に生まれ、のちに釈迦は忉利天に昇って母のために法を説いたとされます。安産や子育ての守りとしても信仰されました。",
-"secs": [],
+"secs": [["花まつり","毎年4月8日の「花まつり（灌仏会）」は、ルンビニーの花園で釈迦が生まれた日をお祝いする行事です。小さな釈迦の誕生仏に甘茶をかけて祝います。摩耶夫人が無憂樹の花に手をのばしたとき生まれた、という話にもとづきます。"],["母と子","出産から七日後に亡くなった摩耶夫人のため、成長した釈迦は忉利天に昇って三か月の間、母のために法を説いたと伝えられます。母を思う気持ちは、釈迦の生涯を貫く物語として語られてきました。"]],
 "rel": [["ゆかりの存在",[["釈迦如来","子","shaka"],["摩訶波闍波提","妹。釈迦の養母","mahapajapati"],["帝釈天","忉利天の主","taishaku"]]]],
 "src": "『仏本行集経』『過去現在因果経』『摩訶摩耶経』、仏伝図の資料。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Queen Maya standing beneath a flowering ashoka tree in the Lumbini garden, raising her right arm to a branch, a radiant newborn appearing from her side, a white elephant in a dream above, original design not based on any manga, anime, film or game, no text. --ar 3:4",

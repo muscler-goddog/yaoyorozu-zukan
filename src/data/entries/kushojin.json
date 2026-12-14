@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "人が生まれたときから、その両肩にいるとされる二人の神です。一人は善い行いを、もう一人は悪い行いをすべて記録し、人が死ぬと閻魔王に報告すると言われます。閻魔王の裁きはこの記録をもとに行われるとされ、地獄絵では閻魔王のかたわらで巻物を読み上げる姿で描かれます。",
-"secs": [],
+"secs": [["同名と同生","倶生神は、男の「同名」が左肩、女の「同生」が右肩にいて、生まれたときからその人を見守るとされます。『地蔵菩薩発心因縁十王経』では、二人の記録が閻魔王の裁きの根拠になると説かれます。"],["善悪の巻物","二神が書きとめる善悪の記録は、地獄絵では巻物の姿で描かれます。小さな善行も書きとめられるとされ、日々の行いを見つめ直すための教えとして、人々に語られてきました。"]],
 "rel": [["ゆかりの存在",[["閻魔大王","記録を報告する相手","enma"],["十王","冥界の裁判官たち","juo"]]]],
 "src": "『華厳経』、『地蔵菩薩本願経』、『十王経』。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Kushojin, two small celestial scribes with brush and scroll perched on a person's shoulders, recording deeds in golden script, underworld court in the background, original design not based on any manga, anime, film or game, no text. --ar 3:4",

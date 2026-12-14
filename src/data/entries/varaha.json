@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "魔神ヒラニヤークシャが大地（女神プリトヴィー）を宇宙の海の底に沈めたとき、ヴィシュヌは巨大な猪となって海にもぐり、魔神を倒して大地を牙の上に乗せて救い出したと語られます。",
-"secs": [],
+"secs": [["ウダヤギリの大きな浮彫","中央インドのウダヤギリ石窟群には、グプタ朝時代（5世紀ごろ）につくられた、ヴァラーハが大地の女神を牙に乗せて救い出す場面の大きな浮彫が残っています。"],["三番目の化身","ヴァラーハはヴィシュヌの十化身のうち三番目に数えられることが多く、魚・亀に続いて、大地を救うという宇宙規模の役割を担った化身として描かれます。"]],
 "rel": [["ゆかりの存在",[["ヴィシュヌ","化身のもと","vishnu"],["ヴィシュヌの十化身","十化身","dashavatara"],["プリトヴィー","救った大地の女神","prithvi"],["金剛面天","仏","kongomenten"]]]],
 "src": "プラーナ文献（『バーガヴァタ・プラーナ』『ヴィシュヌ・プラーナ』ほか）",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Varaha, the boar avatar of Vishnu, a mighty boar-headed hero lifting the earth goddess on his tusks out of the cosmic ocean, original design not based on any manga, anime, film or game, no text. --ar 3:4",

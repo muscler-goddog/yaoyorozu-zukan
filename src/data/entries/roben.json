@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"],["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "聖武天皇の信頼を受け、東大寺の大仏造立に力をつくし、東大寺の初代別当になりました。華厳経の講義を始めて華厳宗を広め、近江の石山寺も開いたと伝わります。幼いころ母のもとから鷲にさらわれ、今の東大寺二月堂の前の杉の木に置かれていたところを救われたという伝説があり、その杉は「良弁杉」と呼ばれています。",
-"secs": [],
+"secs": [["良弁忌","東大寺の開山堂にまつられる良弁僧正坐像は国宝で、毎年12月16日の開山忌（良弁忌）の日だけ公開されます。"],["東大寺のはじまり","良弁は、聖武天皇の大仏造立の願いを支え、東大寺の前身の寺を整えました。初代別当として、華厳の教えを講じ、人材を育てたと伝えられます。"]],
 "rel": [["ゆかりの存在",[["盧舎那仏","造立に力をつくした大仏","rushana"],["華厳経","広めたお経","kegonkyo"],["執金剛神","東大寺法華堂の秘仏","shukongoshin"],["鑑真","同じ時代の僧","ganjin"]]]],
 "src": "『東大寺要録』、東大寺・石山寺の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, portrait of the Buddhist monk Roben, a Nara-period Japanese monk in simple robes standing beneath a great cedar tree, an eagle soaring above, the roof of a great temple hall in the distance, original design not based on any manga, anime, film or game, no text. --ar 3:4",

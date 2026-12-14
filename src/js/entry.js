@@ -20,7 +20,7 @@ const profile=e=>{const src=PROF[e.id]||e.facts;const k=kd(e);PSHOWN=new Set();c
  const T=TABS.find(t=>t[0]!=="すべて"&&t[1](e)),S=T&&T[2].find(x=>x[1](e));const cl=T?(T[0]+(S?"／"+S[0]:"")):e.kind;
  const al=[];for(const [a,v] of src)if(/^(別名|呼び名|別の書き方|ローマでの名|アッカド語名|シュメール名|漢訳名|梵名|正式名|中国語|英語名|略称|和名)$/.test(a)&&v&&!al.includes(v)){al.push(v);PSHOWN.add(v)}const m=e.name.match(/（(.+?)）/);if(m&&!e.scriptType&&!["正義（概念）","ゼノン（ストア派）","空（くう）"].includes(e.name)&&!al.some(a=>a.includes(m[1])))al.unshift(m[1]);
  const symRe=k==="仏"?/^(シンボル|姿|姿・持ち物|武器|印)$/:/^(シンボル|姿|姿・持ち物|持ち物|武器|印)$/;let sym=pick(symRe);if(!sym&&SYM[e.id])sym=SYM[e.id];const ride=pick(/(乗りもの|乗り物|使い|神使|聖獣|お供)/);if(ride)sym=(sym?sym+"／":"")+"使い・乗り物："+ride;
- const chip=(a,cls)=>a.map(x=>`<a class="pk${cls}" href="#" data-go="${esc(x)}">${esc(x)}</a>`).join("");
+ const chip=(a,cls)=>a.map(x=>`<a class="pk th${cls}" href="#" data-go="${esc(x)}" style="--tc:${THEME_COL[x]||"#c99a00"}">${THEME_ICON[x]?themeSvg(x,"thi"):""}<span>${esc(x)}</span></a>`).join("");
  const X=[];const add=(l,v)=>{if(v)X.push([l,esc(v)])};
  if(k==="神"){add("神格",pick(/^(神格|司るもの|役割|表すもの|守るもの|正体)$/));if(e.kind==="神"){add("御神徳",e.keys.join("、"));add("主な神社",pick(/^(主な神社|信仰の中心|主な寺社)$/,1))}else add("信仰の中心",pick(/^(信仰の中心)$/,1))}
  else if(k==="仏"){add("尊格",(c=>{const m=c.match(/仏（(.+?)）/);return m?m[1]:""})((e.facts[0]&&e.facts[0][1])||""));add("功徳",e.keys.join("、"));if(e.shingon&&e.shingon[0])add("真言",e.shingon[0][1]);add("持物",pick(/^(持ち物|持物)$/,1))}
@@ -120,13 +120,17 @@ const page=e=>{if(!HERO_IMAGE_IDS.has(e.id)&&(e.img||e.real||e.realbg))e={...e,i
  document.body.dataset.motif=hth[2];
  document.body.style.setProperty("--motif",motifMask(hk));
  seed=11;
- const scene=Object.hasOwn(SC,e.id)?SC[e.id]():"";
- const customScene=scene && !scene.startsWith('<g data-generic-scene=');
+ const scene=heroScene(e);
+ const customScene=!!scene;
  const sceneCanvas=customScene ? (scene.match(/<rect\b[^>]*>/g)||[]).find(rect=>
   /\bwidth="1200"/.test(rect)&&/\bheight="560"/.test(rect)&&!/\bopacity=/.test(rect)) : undefined;
- const sceneFill=sceneCanvas?.match(/\bfill="([^"]+)"/)?.[1]||"#181510";
+ let sceneFill=sceneCanvas?.match(/\bfill="([^"]+)"/)?.[1]||"#181510";
+ let sceneDefs="";
+ if(/^url\(/.test(sceneFill)){const gid=sceneFill.match(/#([^)"']+)/)?.[1],gm=gid&&scene.match(new RegExp(`<(linear|radial)Gradient[^>]*id="${gid}"[^>]*>([\\s\\S]*?)</\\1Gradient>`)),st=gm?[...gm[2].matchAll(/stop-color="([^"]+)"/g)].map(m=>m[1]):[];
+  if(gm&&gm[1]==="linear"&&st.length>1){sceneDefs=`<defs><linearGradient id="esg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${st[0]}"/><stop offset="1" stop-color="${st[st.length-1]}"/></linearGradient></defs>`;sceneFill="url(#esg)"}
+  else sceneFill=st.length?st[st.length-1]:"#181510"}
  $("app").innerHTML=`<header class="entry-heading${customScene?" has-scene":""}" data-entry="${esc(e.id)}" style="--tone:${categoryColor(e)}">
- ${customScene?`<svg class="entry-scene" aria-hidden="true"><rect width="100%" height="100%" fill="${esc(sceneFill)}"/><svg class="entry-scene-art" x="30%" width="70%" height="100%" overflow="visible" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid meet">${scene}</svg></svg>`:""}
+ ${customScene?`<svg class="entry-scene" aria-hidden="true">${sceneDefs}<rect width="100%" height="100%" fill="${esc(sceneFill)}"/><svg class="entry-scene-art" x="30%" width="70%" height="100%" overflow="visible" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid meet">${scene}</svg></svg>`:""}
  ${catalogSymbol(e)}
  <div class="entry-heading-copy">${heroKicker(e)}<h1>${esc(e.name)}</h1><p>${esc(e.yomi)}</p>
  <div class="tags">${e.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div></div>

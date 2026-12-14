@@ -16,7 +16,7 @@
 "cards": [["舞","美しさ","天の舞","#e08ab0"],["縁","縁結び","よい出会い","#d6489a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "インドラの宮殿で踊る天女たちで、名前は「水の中を動く者」と解釈されます。修行者の心を試すために遣わされる話が多く伝わります。カンボジアのアンコール・ワットの壁にも、数多くのアプサラスが彫られています。",
-"secs": [],
+"secs": [["ウルヴァシーとプルーラヴァス","『リグ・ヴェーダ』には、天女ウルヴァシーと人間の王プルーラヴァスの問答の賛歌があります。のちに詩人カーリダーサがこの物語を戯曲『ヴィクラモールヴァシーヤ』にしました。"],["メーナカーとシャクンタラー","聖仙ヴィシュヴァーミトラの修行を妨げるためインドラが遣わした天女メーナカーは、聖仙との間に娘を生み、その子が『マハーバーラタ』のシャクンタラーになったと語られます。"]],
 "rel": [["ゆかりの存在",[["ガンダルヴァ","伴侶の楽師","gandharva"],["インドラ","仕える神","indra"],["天人","六道の住人","tennin"]]]],
 "src": "『リグ・ヴェーダ』、『マハーバーラタ』、プラーナ文献（『バーガヴァタ・プラーナ』『ヴィシュヌ・プラーナ』ほか）、仏典。、アンコール・ワットの浮彫。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, a beautiful celestial apsara dancer of Indian mythology in mid-dance among clouds and lotus ponds, jeweled ornaments, flowing veils, original design not based on any manga, anime, film or game, no text. --ar 3:4",

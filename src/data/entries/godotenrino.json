@@ -16,7 +16,7 @@
 "cards": [["五","三回忌","供養の日の守り","#7a2a2a"],["厄","厄除け","災いを遠ざける","#5a6a8a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "三回忌に最後の裁きを行い、生まれ変わる道を定める王。本地仏は阿弥陀如来とされ、三回忌の追善供養ではこの仏をまつります。",
-"secs": [],
+"secs": [["三回忌の王","五道転輪王は、亡くなって満二年めの三回忌に最後の裁きを行い、六道のどこへ生まれ変わるかを決めると説かれます。"],["阿弥陀如来のもとへ","本地仏の阿弥陀如来は、すべての人を極楽浄土へ迎えとろうと誓った仏です。十王の裁きの最後に、阿弥陀如来の救いがあるという考え方を表します。"]],
 "rel": [["ゆかりの存在",[["十王","十人の王","juo"],["阿弥陀如来","本地仏","amida"],["閻魔大王","十王の一人","enma"]]]],
 "src": "『地蔵菩薩発心因縁十王経』、十三仏信仰の資料、各寺院の十王図。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, 五道転輪王, one of the Ten Kings of the underworld, a stern dignified judge in Chinese official robes holding a tablet, ink painting colors, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "安房国（千葉）の漁村に生まれ、各地で学んだ末に、法華経こそが釈迦の教えの中心であると確信し、「南無妙法蓮華経」のお題目をとなえることを説きました。『立正安国論』を鎌倉幕府に差し出し、正しい教えに帰らなければ災いが続くと訴えたため、伊豆や佐渡へ流されるなど多くの迫害を受けました。晩年は身延山に住み、弟子たちによって教えが広まりました。",
-"secs": [],
+"secs": [["龍ノ口の法難","1271年、日蓮は鎌倉の龍ノ口で処刑されそうになりましたが、直前にとりやめになったと伝えられます。その後は佐渡へ流され、厳しい冬の中で『開目抄』などを書きました。"],["立正安国論","1260年に書かれた『立正安国論』は、地震や飢饉などの災いが続くのは人々が正しい教えを見失っているためだと説き、鎌倉幕府に差し出されました。「国の安らかさ」を、人々の心の在り方から問うた書です。"]],
 "rel": [["ゆかりの存在",[["法華経","よりどころとしたお経","hokekyo"],["上行菩薩","日蓮が重んじた菩薩","jogyo"],["三十番神","日蓮宗で信仰される神々","sanjubanjin"],["鬼子母神","日蓮宗で信仰される","kishimojin"],["七面天女","天部","shichimentennyo"]]]],
 "src": "『立正安国論』、日蓮の遺文、久遠寺・日蓮宗の資料。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, portrait of the Buddhist monk Nichiren, a resolute Kamakura-period Japanese monk with a strong face facing the sea at sunrise, holding a scroll of the Lotus Sutra, wind in his robes, original design not based on any manga, anime, film or game, no text. --ar 3:4",
