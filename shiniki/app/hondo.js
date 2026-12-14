@@ -6,7 +6,7 @@ import {appointments} from './dainichi.js';
 import {ceremony} from './goma.js';
 import {portico} from './portico.js';
 
-function finishes(lib){
+export function finishes(lib){
   const palette={wood:0x563324,red:0x9b3924,wall:0xe2dac5,gold:0xbf9149,tile:0x373940,
     bronze:0x906032,stone:0x8d887f,black:0x281914,straw:0xada274,edge:0x29382f};
   return Object.fromEntries(Object.entries(palette).map(([name,color])=>{

@@ -95,7 +95,7 @@ function tuft(r,fern){
   }
   return s.geometry();
 }
-import {hallClearing as clearing} from './daido-plan.js';
+import {hallEnabled,hallClearing as clearing} from './daido-plan.js';
 export function forest(scene,lib,cfg,solids){
   const r=rng(cfg.seed+117),b=new Batches(scene,19),trunks=[],root=new Surface(), mats=lib.mats;
   const variants=[cedar(r,true),cedar(r,true),cedar(r,true),cedar(r,false),cedar(r,false)];
@@ -124,7 +124,7 @@ export function forest(scene,lib,cfg,solids){
     const [trunk,crown]=variants[Math.floor(near?r(0,3):r(3,5))];
     const tint=r(.66,1.31);
     // Keep the original seed sequence outside the portico sightline.
-    if(z< -18&&z>=-36&&abs(x+2.56)<5+(-18-z)*.63){
+    if(hallEnabled&&z< -18&&z>=-36&&abs(x+2.56)<5+(-18-z)*.63){
       r();r();r();r();
       if(near)roots(new Surface(),x,y,z,size,r);
       return;

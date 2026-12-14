@@ -73,7 +73,7 @@ export function controls({player,light,canvas,renderer,cfg,temple}){
     if(e.code==='F3'){e.preventDefault();meter.checked=!meter.checked;meter.onchange();return;}
     if(e.code==='Escape'){escape();return;}
     if(!active||e.ctrlKey||e.metaKey)return;
-    if(e.code==='KeyE'&&!e.repeat)temple.door.toggle(player);
+    if(e.code==='KeyE'&&!e.repeat)temple?.door.toggle(player);
     if(e.code==='Space'){
       e.preventDefault();
       if(!e.repeat&&player.grounded)player.queued=true;
@@ -88,7 +88,7 @@ export function controls({player,light,canvas,renderer,cfg,temple}){
   $('#done').onclick=$('#close').onclick=()=>panel.close();
   $('#bridge').onclick=()=>{player.place(center(84),84,-Math.PI/2,-.24);panel.close();};
   $('#chumon').onclick=()=>{player.place(center(-14),2.6,0,.34);panel.close();};
-  $('#visit').onclick=()=>{player.place(X,Z+33,0,.25);panel.close();};
+  $('#visit').onclick=()=>{player.place(X,Z+33,0,0);panel.close();};
   $('#reset').onclick=()=>{player.reset();panel.close();message('鳥居の正面に戻りました');};
   $('#full').onclick=async()=>{
     try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen();}
@@ -115,7 +115,7 @@ export function controls({player,light,canvas,renderer,cfg,temple}){
     }
     if(active){
       if(audio.checked)acoustics.update(player);
-      const prompt=temple.door.prompt(player);
+      const prompt=temple?.door.prompt(player)??"";
       if(door.textContent!==prompt)door.textContent=prompt;
       door.hidden=!prompt;
       if(prompt)hint.hidden=true;

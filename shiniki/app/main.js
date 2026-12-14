@@ -1,6 +1,7 @@
 import {chumon} from './chumon.js';
 import {streamWater} from './water.js';
-import {buildHall} from './hondo.js';
+import {hallEnabled} from './daido-plan.js';
+import {buildHall,finishes} from './hondo.js';
 import {pilgrimage} from './pilgrimage.js';
 import * as T from '../vendor/three.js';
 import {library} from './materials.js';
@@ -20,8 +21,8 @@ async function boot(){
   landscape(scene,lib,cfg,solids);
   pilgrimage(scene,lib,solids);
   const updateTrees=forest(scene,lib,cfg,solids);
-  const temple=await buildHall(scene,lib,solids);
-  chumon(scene,lib,temple.finishes,solids);
+  const temple=hallEnabled?await buildHall(scene,lib,solids):null;
+  chumon(scene,lib,temple?.finishes??finishes(lib),solids);
   const water=streamWater(scene,lib);
   const player=new Walker(cfg,solids), light=sunrise(renderer,scene,camera,cfg);
   const ui=controls({player,light,canvas,renderer,cfg,temple});
@@ -35,8 +36,8 @@ async function boot(){
       player.apply(camera);
       updateTrees(camera);
       water.visible=Math.abs(camera.position.z-84)<48;
-      temple.root.visible=player.z<74;
-      const moved=temple.update(player,dt,elapsed);
+      if(temple)temple.root.visible=player.z<74;
+      const moved=temple?.update(player,dt,elapsed);
       if(moved)renderer.shadowMap.needsUpdate=true;
       light.render();ui.update(now);
     }
@@ -45,7 +46,7 @@ async function boot(){
   requestAnimationFrame(frame);
   window.addEventListener('pagehide',e=>{
     if(e.persisted)return;
-    ui.dispose();temple.dispose();light.dispose();
+    ui.dispose();temple?.dispose();light.dispose();
     water.dispose();
     const assets=new Set([...Object.values(lib.maps),lib.ao]);
     scene.traverse(m=>{if(m.geometry){assets.add(m.material);assets.add(m.geometry);if(m.isInstancedMesh)assets.add(m);}});

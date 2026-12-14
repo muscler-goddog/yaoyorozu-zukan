@@ -1,3 +1,4 @@
+import {hallEnabled} from './daido-plan.js';
 import * as T from '../vendor/three.js';
 
 const vertexShader=`
@@ -102,10 +103,10 @@ const fragmentShader=`
     }else if(range>62.){
       air=min(air,.74-(.16*smoothstep(64.,138.,range)));
     }
-    float inside=smoothstep(42.8,43.8,-pos.z)*(1.-smoothstep(72.,73.1,-pos.z))*
+    float inside=${hallEnabled?"1.":"0."}*smoothstep(42.8,43.8,-pos.z)*(1.-smoothstep(72.,73.1,-pos.z))*
       (1.-smoothstep(11.5,12.1,abs(pos.x+2.56)))*(1.-smoothstep(14.3,15.5,pos.y));
     float upper=smoothstep(13.,24.,pos.y);
-    float hall=(1.-smoothstep(16.,19.,abs(pos.x+2.56)))*
+    float hall=${hallEnabled?"1.":"0."}*(1.-smoothstep(16.,19.,abs(pos.x+2.56)))*
       (1.-smoothstep(22.,25.,abs(pos.z+58.)))*smoothstep(4.,6.,pos.y);
     float threshold=smoothstep(10.,19.,-pos.z)*(1.-hall);
     air*=1.-.24*threshold;

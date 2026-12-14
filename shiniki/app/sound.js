@@ -1,5 +1,5 @@
 import {rng,smooth,stream} from './space.js';
-import {X,Z,floorHeight as storey} from './daido-plan.js';
+import {X,Z,activeFloor as storey} from './daido-plan.js';
 
 // Filtered wind. No external audio assets.
 export function soundscape(){

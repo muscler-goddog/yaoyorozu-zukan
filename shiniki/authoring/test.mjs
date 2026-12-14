@@ -76,3 +76,7 @@ for(const [index,o] of solids.entries()){
 }
 assert(contacts>50&&trees>20);
 console.log('個別衝突確認',contacts,'うち樹木',trees);
+// The inactive hall must leave no raised floor or invisible stairs.
+assert(grade(-38)-grade(163)<1.6);
+for(let z=-74;z<=-39;z+=.25)assert(Math.abs(walkingHeight(-2.56,z,cfg.path)-.245)<.04);
+for(let x=-21;x<=19;x+=.25)assert(Math.abs(walkingHeight(x,-14,cfg.path)-.085)<.09);

@@ -1,5 +1,5 @@
 import * as T from '../vendor/three.js';
-import {floorHeight as storey,X} from './daido-plan.js';
+import {activeFloor as storey,hallEnabled,X} from './daido-plan.js';
 export const {sin,cos,abs,max,min,sqrt,PI,hypot}=Math;
 export const tau=PI*2,clamp=(x,a=0,b=1)=>max(a,min(x,b));
 export function smooth(a,b,x){ const t=clamp((x-a)/(b-a));return t*t*(3-2*t); }
@@ -14,9 +14,13 @@ export const stream=z=>Math.abs(z-84);
 export const channel=x=>84+smooth(3,12,abs(x+2))*(.83*sin(.4*x)+.31*sin(1.4*x));
 export const branch=(x,z)=>Math.abs(z-110-2*sin((x-center(110))*.32))<1.35&&x>center(110)-19&&x<center(110)+1;
 export function pathHeight(z){
-  return grade(z)+.48*Math.max(0,1-(stream(z)/5)**2);
+  return grade(z)+.22*Math.max(0,1-(stream(z)/5)**2);
 }
 export function grade(z){
+  if(!hallEnabled){
+    if(z>0)return -.006*z-.24*smooth(36,39,z);
+    return .16*smooth(0,10,-z)+.16*smooth(19,39,-z);
+  }
   if(z>0)return -.023*z-.96*smooth(36,39,z)+.21*sin(z*.096);
   const slope=-.026*z + 1.22*smooth(2,14,-z)+1.75*smooth(18,35,-z)+.32*smooth(35,48,-z);
   return slope+(1.584-slope)*smooth(6,2.6,abs(z+14));
@@ -26,13 +30,14 @@ export function terrain(x,z){
   const hill=1.44*sin(.16*x-.4)*cos(.18*z)+.82*sin(.31*x+.12*z)+.74*cos(.17*z-.34*x);
   const ripple=.097*sin(1.12*x+.3*z)*cos(1.4*z)+.06*sin(2.7*x-1.73*z)+.024*cos(4*z+2*x);
   const bank=smooth(2,9,d)*(.67+.2*sin(z*.34)+hill*.42)+smooth(6,28,d)*(1.8+hill*.62);
-  const end=smooth(39,58,-z)+smooth(164,188,z);
-  const natural=grade(z)-.075+bank+smooth(1.62,4.4,d)*ripple+end*(1.4+hill)+.033*smooth(1.58,1.93,d);
+  const end=(hallEnabled?smooth(39,58,-z):smooth(96,120,-z))+smooth(164,188,z);
+  const relief=hallEnabled?1:.075+.925*smooth(38,64,d);
+  const natural=grade(z)-.075+relief*(bank+smooth(1.62,4.4,d)*ripple+end*(1.4+hill))+.033*smooth(1.58,1.93,d);
   // Broad levelled ground beneath the new hall; approach and outer hills remain continuous.
-  const flat=smooth(36,39,-z)*smooth(100,86,-z)*smooth(53,39,abs(x-X));
+  const flat=Number(hallEnabled)*smooth(36,39,-z)*smooth(100,86,-z)*smooth(53,39,abs(x-X));
   const edge=abs(z-channel(x))+.17*sin(x*3.41+z)+.11*cos(x*1.8-z*.86);
   const brook=1-smooth(1.08,4.3,edge);
-  const court=smooth(6,2.6,abs(z+14))*smooth(14,8,d);
+  const court=smooth(6,2.6,abs(z+14))*smooth(28,22,d);
   const ground=natural*(1-court)+court*(grade(-14)-.075);
   return (ground*(1-brook)+(grade(84)-1.24)*brook)*(1-flat)+flat*4;
 }
