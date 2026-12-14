@@ -16,7 +16,7 @@
 "cards": [["初","二七日（14日目）","供養の日の守り","#7a2a2a"],["厄","厄除け","災いを遠ざける","#5a6a8a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "三途の川を渡ったところで、殺生の罪を調べる王。本地仏は釈迦如来とされ、二七日（14日目）の追善供養ではこの仏をまつります。",
-"secs": [],
+"secs": [["三途の川","初江王は二七日に、三途の川の渡し場で死者を迎える王です。「川を渡るのは、生前の行いによって、浅いところと深いところを分かれる」と語られ、日本の地獄絵にも描かれます。"],["釈迦如来の慈悲","初江王の本地仏は釈迦如来です。十王の厳しい裁きの背後には、仏の慈悲があるという考え方を表します。"]],
 "rel": [["ゆかりの存在",[["十王","十人の王","juo"],["釈迦如来","本地仏","shaka"],["閻魔大王","十王の一人","enma"]]]],
 "src": "『地蔵菩薩発心因縁十王経』、十三仏信仰の資料、各寺院の十王図。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, 初江王, one of the Ten Kings of the underworld, a stern dignified judge in Chinese official robes holding a tablet, ink painting colors, original design not based on any manga, anime, film or game, no text. --ar 3:4",

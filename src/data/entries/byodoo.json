@@ -16,7 +16,7 @@
 "cards": [["平","百か日","供養の日の守り","#7a2a2a"],["厄","厄除け","災いを遠ざける","#5a6a8a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "百か日に、公平に裁きを見直す王。本地仏は観音菩薩とされ、百か日の追善供養ではこの仏をまつります。",
-"secs": [],
+"secs": [["百か日","平等王の百か日は、四十九日のあと、泣き悲しむことを卒業する節目の日とされ、「卒哭忌」とも呼ばれます。"],["観音菩薩の救い","本地仏の観音菩薩は、人々の声に耳を傾ける慈悲の仏です。百か日までの長い日々を、悲しみとともに歩む遺族に寄り添う仏としてまつられます。"]],
 "rel": [["ゆかりの存在",[["十王","十人の王","juo"],["観音菩薩","本地仏","shokannon"],["閻魔大王","十王の一人","enma"]]]],
 "src": "『地蔵菩薩発心因縁十王経』、十三仏信仰の資料、各寺院の十王図。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, 平等王, one of the Ten Kings of the underworld, a stern dignified judge in Chinese official robes holding a tablet, ink painting colors, original design not based on any manga, anime, film or game, no text. --ar 3:4",
