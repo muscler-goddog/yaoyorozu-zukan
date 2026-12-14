@@ -20,7 +20,7 @@
 "shingon": [["光明真言（毘盧遮那仏の真言）","おん あぼきゃ べいろしゃのう まかぼだら まに はんどま じんばら はらばりたや うん","盧舎那仏と同じヴァイローチャナ（毘盧遮那仏）に祈る真言です"]],
 "shnote": "東大寺の華厳宗では、真言よりも経典の教えが中心です。",
 "secs": [["千の花びらの世界","『梵網経』では、盧舎那仏は千枚の花びらに囲まれた「蓮華蔵世界」にいて、花びらの一枚一枚がそれぞれ一つの世界で、そこにお釈迦さまがいるとされます。大仏の台座の花びらにも、この世界が刻まれています。"],["大仏ができるまで",{"$myth":[["発願","743年、聖武天皇が大仏を造る詔を出しました。最初は紫香楽（滋賀県）で造る計画でした。"],["金の発見","金が足りず困っていたところ、陸奥国で金が見つかり、天皇は大喜びしたといいます。"],["開眼","752年4月9日、1万人もの僧が参加する盛大な開眼供養が行われました。"]]}],["何度も復活","855年の大地震で頭が落ち、1180年には戦火で大仏殿ごと焼けるなど、大仏は何度も傷つきました。そのたびに人々の力で修理・再建され、今の姿になっています。"],["盧舎那と毘盧遮那","同じヴァイローチャナを、六十巻の華厳経では「盧舎那」、八十巻の華厳経では「毘盧遮那」と訳しました。密教の大日如来（摩訶毘盧遮那）とも同じルーツを持つ仏さまです。"]],
-"rel": [["同じルーツ",[["大日如来","密教の毘盧遮那仏","dainichi"]]],["蓮華蔵世界",[["釈迦如来","千の世界のお釈迦さま","shaka"]]],["関係するお経",[["華厳経","宇宙全体が光の仏の姿だと説く","kegonkyo"]]],["ゆかりの存在",[["鑑真","祖師・高僧","ganjin"],["良弁","祖師・高僧","roben"]]]],
+"rel": [["同じルーツ",[["大日如来","密教の毘盧遮那仏","dainichi"]]],["蓮華蔵世界",[["釈迦如来","千の世界のお釈迦さま","shaka"]]],["関係するお経",[["華厳経","宇宙全体が光の仏の姿だと説く","kegonkyo"]]],["ゆかりの存在",[["鑑真","祖師・高僧","ganjin"],["良弁","祖師・高僧","roben"],["自然金","大仏の金めっきに使われた陸奥の金","nativegold"]]]],
 "src": "『華厳経』『梵網経』、東大寺の情報。",
 "prompt": "Monumental Japanese Buddhist art inspired by the Great Buddha of Todai-ji, gilt bronze glowing gold, majestic and peaceful.\nRushana Buddha (Vairocana) seated on a giant lotus pedestal whose petals each hold tiny engraved worlds with small buddhas, right hand raised in reassurance, huge golden halo filled with small seated buddhas.\nBackground: vast cosmos of lotus worlds, warm light.\nBronze, gold and deep umber palette, no text, no modern elements, no anime style.\n--ar 3:4",
 "sym": "巨大な光の仏身、蓮華蔵世界"

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"SNOTE"},
 "lead": "緑色の美しい石で、2016年には日本鉱物科学会によって日本の「国石」に選ばれました。新潟県糸魚川市が世界的な産地で、5月の誕生石でもあります。宝石言葉は「繁栄」「幸福」「長寿」などとされます。",
 "secs": [["勾玉と縄文の大珠","日本では5000〜6000年前の縄文時代前期の遺跡から、ヒスイの飾り玉「大珠」が見つかっています。弥生時代からは勾玉にも使われ、古墳の副葬品にもなりました。"],["三種の神器","天皇家に伝わる三種の神器の一つ「八尺瓊勾玉」も勾玉です。"]],
-"rel": [["三種の神器",[["天照大御神","鏡と勾玉の神話","amaterasu"],["3","三種の神器","n3"]]],["ゆかりの存在",[["ネフライト","鉱物","nephrite"]]]],
+"rel": [["三種の神器",[["天照大御神","鏡と勾玉の神話","amaterasu"],["3","三種の神器","n3"]]],["ゆかりの存在",[["ネフライト","鉱物","nephrite"],["アマテラス石","ヒスイから見つかった新鉱物","amaterasuite"]]]],
 "src": "日本鉱物科学会、糸魚川ジオパーク、政府広報。",
 "prompt": "Elegant gemstone still life photography style, a glowing translucent green jadeite magatama comma-shaped bead next to rough jade stones on dark silk, soft studio light, dark velvet background, no text. --ar 3:4",
 "sym": "深い緑、勾玉"

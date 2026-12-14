@@ -19,7 +19,7 @@
 "gnote": {"$ref":"JNOTE"},
 "lead": "和歌山県の丹生都比売神社にまつられる女神で、「丹（に）」は朱の原料となる朱砂（水銀）を表すとされます。空海が真言密教の道場の地を探していたとき、子の狩場明神（高野御子大神）の導きで丹生都比売大神に出会い、高野山の土地を授けられたと伝わります。",
 "secs": [["高野山の守り","高野山では今も、丹生都比売大神と狩場明神を山の守り神としてまつっています。"]],
-"rel": [["ゆかりの神",[["狩場明神","子","kariba"],["空海（弘法大師）","土地を授けた","kukai"],["稚日女尊","日本の神","wakahirume"]]]],
+"rel": [["ゆかりの神",[["狩場明神","子","kariba"],["空海（弘法大師）","土地を授けた","kukai"],["稚日女尊","日本の神","wakahirume"]]],["ゆかりの石",[["辰砂","朱の原料","cinnabar"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、風土記、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Niutsuhime, a noble mountain goddess in vermilion robes standing among cedar forests of a sacred mountain, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","守護"],[]],

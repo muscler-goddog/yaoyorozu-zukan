@@ -17,10 +17,10 @@ let FE_CACHE=null,ALL_CACHE=null;
 const fortuneEntries=()=>FE_CACHE||(FE_CACHE=(()=>{const seen=new Set(E.map(e=>e.id)),out=[];
  for(const src of FORTUNE_SOURCES)for(const x of src.items()){const id=src.key(x);if(seen.has(id)){console.warn("重複のため除外:",id);continue}seen.add(id);
   out.push({id,kind:src.cat,name:x.name,yomi:"",short:"",tags:[],keys:[],en:[],sh:[],at:[],cards:[],fsub:src.sub(x),fortune:{src,item:x},text:src.text(x).filter(Boolean).join(" ")})}
- return out})());
+ out.forEach(applyTopics);return out})());
 const allEntries=()=>ALL_CACHE||(ALL_CACHE=[...E,...fortuneEntries()]);
 const fortuneSub2=(cat,s)=>{const src=FORTUNE_SOURCES.find(x=>x.cat===cat),f=src&&src.sub2&&src.sub2[s];return f?f().map(([n,p])=>[n,e=>!!e.fortune&&p(e.fortune.item)]):[]};
-const GROUPS=[["神・仏",["神","仏"],"神","#c98a1a"],["神獣・神使",["神獣・霊獣","神使"],"獣","#2f9a6a"],["霊",["天使","悪魔","妖怪"],"霊","#8a5ab0"],["宇宙",["宇宙的存在","惑星"],"宙","#3a6ad8"],["自然",["花","パワーストーン"],"然","#3f9b3a"],["占い",["星座","数字"],"占","#d07a1a"],["エネルギー",["音・周波数","チャクラ","気・オーラ"],"気","#2a9aa0"],["神秘",["図形","神具・法具","縁起物"],"秘","#9a6ad0"],["科学",[],"科","#4a8ad8"]].map(([n,cats,ic,col])=>[n,[...cats,...FORTUNE_SOURCES.filter(x=>x.group===n).map(x=>x.cat)],ic,col]).filter(g=>g[1].length);
+const GROUPS=[["神・仏",["神","仏"],"神","#c98a1a"],["神獣・神使",["神獣・霊獣","神使"],"獣","#2f9a6a"],["霊",["天使","悪魔","妖怪"],"霊","#8a5ab0"],["宇宙",["宇宙的存在","惑星"],"宙","#3a6ad8"],["自然",["花","パワーストーン"],"然","#3f9b3a"],["神秘",["図形","神具・法具","縁起物","文字"],"秘","#9a6ad0"],["概念",["感情","時間・運命","心・意識","人生・価値","人生・運命"],"概","#ae8957"],["哲学",["哲学","哲学者"],"哲","#558da3"],["エネルギー",["音・周波数","チャクラ","気・オーラ"],"気","#2a9aa0"],["科学",[],"科","#4a8ad8"],["占い",["星座","数字","ルーン文字"],"占","#d07a1a"]].map(([n,cats,ic,col])=>[n,[...cats,...FORTUNE_SOURCES.filter(x=>x.group===n).map(x=>x.cat)],ic,col]).filter(g=>g[1].length);
 const kindOf=e=>e.kind==="世界の神話"?"神":e.kind;
 const grpOf=c=>(GROUPS.find(g=>g[1].includes(c))||["すべて"])[0];
 /* 神・仏は強い順に混ぜる（番号は変えない）：日本の神と仏（如来・菩薩・明王・天部）を、グループのまとまりを保ったまま交互に */
