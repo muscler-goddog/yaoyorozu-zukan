@@ -1862,3 +1862,5 @@ dialog.smodal .ssel{max-height:3.2em;overflow:auto}
 }
 .card.vc.em.letter-card .stamp>.letter-art{position:static;transform:none;translate:none;width:67%;height:67%}
 .card.vc.em:where([data-kind="哲学者"],[data-kind="哲学"],[data-kind="感情"],[data-kind="時間・運命"],[data-kind="人生・運命"],[data-kind="人生・価値"],[data-kind="心・意識"]){--subcategory-edge-color:var(--frame-color)}
+/* 参考画像（詳細ページ。API で見つけた写真・美術品をクレジット付きで出す） */
+.refimg figure{margin:0;text-align:center}.refimg img{display:block;width:100%;max-width:420px;height:auto;margin:0 auto;border-radius:4px}.refimg figcaption{margin-top:8px;font-size:12px;line-height:1.6;color:var(--mut);overflow-wrap:anywhere}.refimg figcaption a{color:inherit}
