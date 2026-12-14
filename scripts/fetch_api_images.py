@@ -74,6 +74,8 @@ NASA_API = "https://images-api.nasa.gov/search"
 UA = "yaoyorozu-zukan-image-ref/1.0 (personal research script; Python urllib)"
 WAIT = 1.0
 THUMB_W = 640
+NASA_PARTS = {"NASA", "JPL", "JPL-CALTECH", "CALTECH", "GSFC", "SDO", "AIA", "HQ", "GRC", "JSC", "KSC",
+              "MSFC", "ARC", "LARC", "AFRC", "SSC", "WSTF", "NASA HQ"}  # NASA と NASA の施設・ミッション
 NASA_KINDS = {"惑星", "星座", "宇宙的存在"}
 
 
@@ -320,8 +322,10 @@ def nasa_images(query, limit):
         author = d.get("photographer") or d.get("secondary_creator") or None
         center = d.get("center")
         notes = []
-        if author and "nasa" not in author.lower() and "jpl" not in author.lower():
-            notes.append("NASA 以外の撮影者・制作者のクレジットあり。利用条件を確認")
+        others = [x.strip() for x in re.split(r"[/,;]", author or "")
+                  if x.strip() and x.strip().upper() not in NASA_PARTS]
+        if others:  # 例: 「ISRO/NASA/JPL-Caltech/Brown Univ.」→ ISRO・Brown Univ. は NASA 以外
+            notes.append("NASA 以外のクレジットあり（" + "、".join(others) + "）。利用条件を確認")
         if not author:
             notes.append("撮影者不明。説明ページで確認")
         text = "NASA" + (f"/{center}" if center else "") + (f" / {author}" if author else "")
