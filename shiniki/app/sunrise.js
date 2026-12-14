@@ -102,8 +102,8 @@ const fragmentShader=`
     }else if(range>62.){
       air=min(air,.74-(.16*smoothstep(64.,138.,range)));
     }
-    float inside=smoothstep(40.,44.,-pos.z)*(1.-smoothstep(68.,71.,-pos.z))*
-      (1.-smoothstep(4.,10.,abs(pos.x+2.56)))*(1.-smoothstep(9.,12.,pos.y));
+    float inside=smoothstep(42.8,43.8,-pos.z)*(1.-smoothstep(72.,73.1,-pos.z))*
+      (1.-smoothstep(11.5,12.1,abs(pos.x+2.56)))*(1.-smoothstep(14.3,15.5,pos.y));
     float upper=smoothstep(13.,24.,pos.y);
     air*=1.-.85*inside-.72*upper;shaft*=1.-.93*inside-.9*upper;
     color=mix(color,mist,air)+vec3(1.,.78,.43)*(shaft*(.32+scatter*1.88));

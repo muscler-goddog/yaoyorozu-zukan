@@ -49,3 +49,9 @@ JAANUS（Japanese Architecture and Art Net Users System）の [明神鳥居](htt
 - [大崎八幡宮公式サイト](https://www.oosaki-hachiman.or.jp/) の[正面写真](https://www.oosaki-hachiman.or.jp/common/img/top_main_img.jpg)で、上部破風と向拝の唐破風の重なり、懸魚の納まり、飾り金具と木部の比率を確認しました。前掲の JAANUS の各項目と併せて参照しています。
 - [真榊の構成と配置](https://ja.wikipedia.org/wiki/真榊) を参照し、神前の左右に五色絹と榊を配置しました。細部の持物は省略しています。写真、図版、本文は使用していません。
 - 新しい幕、真榊、太鼓、撥、紙垂、畳柄、引き戸、彫金と植生配置は独自の制作物です。外部購入素材や音源の追加はありません。Poly Haven の CC0 テクスチャは Web と UE5 での加工・利用が可能です。Three.js のコードを再配布する場合は同梱の MIT 表示を維持してください。鳥居には前掲のプロジェクト内部素材が残るため、プロジェクト外への再配布条件は別途確認が必要です。
+
+
+## Phase 3A 大本堂の追加素材・参考
+- `daido_honzon.webp`：プロジェクト添付の `R大日如来.png` から作成した仮の本尊画。原本は変更していない。
+- `daido_kongokai.jpg` / `daido_taizokai.jpg`：Art Gallery of South Australia 所蔵、17世紀初頭、作者不詳の版画。Wikimedia Commons の PD-Art / Public Domain Mark 表示を参照。取得は任意のローカル操作。詳細は DAIDO_PHASE3A.md。
+- 既存の木材・石材・畳等の素材は従来の出典とライセンスを継承。

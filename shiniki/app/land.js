@@ -1,7 +1,7 @@
 import * as T from '../vendor/three.js';
 import {addMesh,Batches,Surface,terrain,walkingHeight,center,grade,rng,cos,sin,smooth,tau,abs,min,max,clamp} from './space.js';
 
-import {clearing} from './plan.js';
+import {hallClearing as clearing} from './daido-plan.js';
 function ground(scene,mat){
   const s=new Surface(),n=240,m=398;
   // Denser lattice near the walkable area, skirts run into the foothills.

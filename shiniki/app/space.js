@@ -1,5 +1,5 @@
 import * as T from '../vendor/three.js';
-import {storey,X} from './plan.js';
+import {floorHeight as storey,X} from './daido-plan.js';
 export const {sin,cos,abs,max,min,sqrt,PI,hypot}=Math;
 export const tau=PI*2,clamp=(x,a=0,b=1)=>max(a,min(x,b));
 export function smooth(a,b,x){ const t=clamp((x-a)/(b-a));return t*t*(3-2*t); }
@@ -17,10 +17,9 @@ export function terrain(x,z){
   const bank=smooth(2,9,d)*(.67+.2*sin(z*.34)+hill*.42)+smooth(6,28,d)*(1.8+hill*.62);
   const end=smooth(39,58,-z)+smooth(15,42,z);
   const natural=grade(z)-.075+bank+smooth(1.62,4.4,d)*ripple+end*(1.4+hill)+.033*smooth(1.58,1.93,d);
-  const flat=smooth(29,38,-z)*smooth(83,72,-z)*smooth(21,12,abs(x-X));
-  const verge=smooth(1.65,3.02,d);
-  const level=grade(z)-.075+(3.97+.29*ripple-grade(z)+.075)*verge;
-  return natural*(1-flat)+flat*(z> -38?level:3.97+.29*ripple);
+  // Broad levelled ground beneath the new hall; approach and outer hills remain continuous.
+  const flat=smooth(36,39,-z)*smooth(85,78,-z)*smooth(19,14,abs(x-X));
+  return natural*(1-flat)+flat*4;
 }
 export function walkingHeight(x,z,path){
   return storey(x,z)??terrain(x,z)+.086*smooth(path.width*.5+.15,path.width*.5-.06,abs(x-center(z)))*

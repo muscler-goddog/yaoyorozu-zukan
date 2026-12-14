@@ -1,4 +1,4 @@
-import {shrine,batchStatic} from './shrine.js';
+import {shrine,batchStatic} from './daido.js';
 import * as T from '../vendor/three.js';
 import {library} from './materials.js';
 import {landscape} from './land.js';
@@ -16,7 +16,7 @@ async function boot(){
   const solids=[];
   landscape(scene,lib,cfg,solids);
   forest(scene,lib,cfg,solids);
-  const temple=shrine(scene,lib,cfg,solids);
+  const temple=await shrine(scene,lib,cfg,solids);
   const detail=batchStatic(temple.root);
   const player=new Walker(cfg,solids), light=sunrise(renderer,scene,camera,cfg);
   const ui=controls({player,light,canvas,renderer,cfg,temple});
@@ -28,8 +28,8 @@ async function boot(){
       lib.clock.value=elapsed;
       if(ui.walking())player.tick(dt);
       player.apply(camera);
-      temple.update(player,dt,elapsed);
-      if(detail(player))renderer.shadowMap.needsUpdate=true;
+      const moved=temple.update(player,dt,elapsed);
+      if(detail(player)||moved)renderer.shadowMap.needsUpdate=true;
       light.render();ui.update(now);
     }
     requestAnimationFrame(frame);

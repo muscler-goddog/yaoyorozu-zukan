@@ -84,3 +84,7 @@ HTML をダブルクリックして file:// で開くとモジュールと GLB �
 [Phase 2 の検証結果と残課題](REFINEMENT.md)　／　[Phase 0・1 時点の記録](VERIFY.md)
 
 ブラウザで撮影した16枚と検証結果は、起動したページの URL 末尾に `review/` を付けて確認できます。
+
+
+## Phase 3A 大本堂（試作）
+大本堂の仕様・既知の課題は [DAIDO_PHASE3A.md](DAIDO_PHASE3A.md)。旧権現造コードと旧GLB/Blender原本を保存したまま、起動時は新規大本堂を生成する。旧Phase 2専用の `test-shrine.mjs` と `export.cjs` は新大本堂向けに未移行。寸法検査は `node authoring/test-daido.mjs`。

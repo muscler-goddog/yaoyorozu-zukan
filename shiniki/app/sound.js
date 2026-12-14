@@ -1,5 +1,5 @@
 import {rng,smooth} from './space.js';
-import {X,Z,storey} from './plan.js';
+import {X,Z,floorHeight as storey} from './daido-plan.js';
 
 // Filtered wind. No external audio assets.
 export function soundscape(){
@@ -31,7 +31,7 @@ export function soundscape(){
   function update(p){
     if(!ctx||ctx.state!=='running')return;
     const z=p.z-Z,x=Math.abs(p.x-X),wood=storey(p.x,p.z)!==undefined;
-    const room=wood?smooth(6.25,2.1,z)*smooth(9.1,7.6,x):0;
+    const room=wood?smooth(16.5,13,z)*smooth(12.1,10.7,x)*smooth(-16.5,-13,z):0;
     const depth=room*(.5+.5*smooth(1,-12,z));
     wind.gain.setTargetAtTime(.058-.055*depth,ctx.currentTime,.36);
     filter.frequency.setTargetAtTime(785+89*Math.sin(ctx.currentTime*.57)-535*depth,ctx.currentTime,.4);

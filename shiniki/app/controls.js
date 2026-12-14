@@ -1,6 +1,5 @@
 import {soundscape} from './sound.js';
-import {locationName} from './entrance.js';
-import {X,Z} from './plan.js';
+import {placeName as locationName,X,Z} from './daido-plan.js';
 const $=s=>document.querySelector(s);
 const preferences={
   get(key,def){try{return localStorage.getItem('shiniki:'+key)??def;}catch{return def;}},

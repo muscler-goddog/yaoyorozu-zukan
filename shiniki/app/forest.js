@@ -95,7 +95,7 @@ function tuft(r,fern){
   }
   return s.geometry();
 }
-import {clearing} from './plan.js';
+import {hallClearing as clearing} from './daido-plan.js';
 export function forest(scene,lib,cfg,solids){
   const r=rng(cfg.seed+117),b=new Batches(scene,19),trunks=[],root=new Surface(), mats=lib.mats;
   const variants=[cedar(r,true),cedar(r,true),cedar(r,true),cedar(r,false),cedar(r,false)];
