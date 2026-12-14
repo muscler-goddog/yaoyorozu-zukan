@@ -16,7 +16,7 @@
 "cards": [["知","知らせ","前もって知らせる","#8a2a2a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "1966年から67年にかけて、アメリカ・ウェストバージニア州のポイント・プレザントで目撃が相次いだとされる未確認生物です。赤く光る目と大きな翼をもつ人のような姿で語られます。1967年12月に町の橋が崩れて多くの人が亡くなったことから、事故の前ぶれだったとする話が広まりました。",
-"secs": [],
+"secs": [["シルバー・ブリッジの崩落","1967年12月15日、ポイント・プレザントのオハイオ川にかかるシルバー・ブリッジが崩れ、46人が亡くなりました。この事故とモスマンを結びつける話が、のちに本や映画で語られました。"],["町のモスマン","ポイント・プレザントには、金属でつくられたモスマンの像が建ち、モスマン博物館もあります。毎年モスマンフェスティバルが開かれ、町の観光の目玉になっています。"]],
 "rel": [["ゆかりの存在",[["ジャージー・デビル","アメリカの翼の怪物","jerseydevil"],["ビッグフット","アメリカの未確認生物","bigfoot"]]]],
 "src": "1966〜67年の新聞報道、ジョン・キール『モスマンの黙示』（1975年）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Mothman, a tall dark winged humanoid with glowing red eyes perched on a steel bridge over a foggy river at night, 1960s small-town America, cryptid mood, original design not based on any manga, anime, film or game, no text. --ar 3:4",

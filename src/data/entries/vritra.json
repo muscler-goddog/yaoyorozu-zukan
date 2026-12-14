@@ -16,7 +16,7 @@
 "cards": [["流","流れを取り戻す","とどこおりをほどく","#3a4a5a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"DNOTE"},
 "lead": "名前は「さえぎるもの」を意味します。『リグ・ヴェーダ』では、水を閉じこめて世界を干上がらせたヴリトラを、インドラがソーマを飲んで力をつけ、ヴァジュラで打ち倒しました。解き放たれた水は牛のように海へ流れ出たと歌われ、インドラは「ヴリトラを殺した者」と呼ばれます。",
-"secs": [],
+"secs": [["「ヴリトラを殺す者」","『リグ・ヴェーダ』で、インドラはしばしば「ヴリトラハン（ヴリトラを殺す者）」と呼ばれます。水を閉じこめた蛇を倒して大地に雨をもたらした、英雄の姿がたたえられます。"],["イランの同じ名の神","「ヴリトラハン」にあたる言葉は、イランの古い神ウルスラグナ（ヴェレスラグナ）の名にも見られ、のちの勝利の神バフラームへとつながります。インドとイランで同じ英雄譚が語られていたことを示します。"]],
 "rel": [["ゆかりの存在",[["インドラ","倒した神","indra"],["トヴァシュトリ","生み出したとされる神","tvashtr"],["アスラ","属する神族","asura"]]]],
 "src": "『リグ・ヴェーダ』、『シャタパタ・ブラーフマナ』。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Vritra, a colossal serpent dragon coiled around mountains holding back the rivers, dark storm clouds, Indra's lightning approaching, original design not based on any manga, anime, film or game, no text. --ar 3:4",

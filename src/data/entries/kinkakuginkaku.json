@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "『西遊記』に登場する兄弟の魔王で、平頂山の蓮華洞にすんでいます。正体は太上老君の金炉と銀炉の番をする童子で、老君の5つの宝物を持ち出して下界で妖怪になっていました。銀角は山を動かす術で孫悟空を三つの山の下に封じ、呼びかけに返事をした相手を吸いこむひょうたんで苦しめますが、最後は悟空に宝を奪われ、自分たちが吸いこまれてしまいます。",
-"secs": [],
+"secs": [["『西遊記』第32〜35回","金角・銀角の話は、『西遊記』のおよそ第32回から第35回にあたります。三蔵法師を助けようとする孫悟空が、さまざまな術と宝で挑む二人の魔王を、知恵で打ち破る見せ場の一つです。"],["五つの宝","兄弟は、太上老君の宝である、返事をした者を吸いこむ「紫金紅葫蘆」、同じ原理の「羊脂玉浄瓶」、七星剣、芭蕉扇、幌金縄を持ち出していたと語られます。"]],
 "rel": [["ゆかりの存在",[["孫悟空","戦った相手","songoku"],["太上老君","仕える神","taijoroukun"]]]],
 "src": "呉承恩とされる『西遊記』（明代）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Golden Horn and Silver Horn, two demon kings with gleaming golden and silver horns holding a magical red gourd that draws in a monkey hero, mountain cave lair, original design not based on any manga, anime, film or game, no text. --ar 3:4",

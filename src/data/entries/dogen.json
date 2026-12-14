@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "京都の貴族の家に生まれ、比叡山、建仁寺で学んだのち、宋に渡って天童山の如浄のもとで修行しました。帰国後、ただひたすら坐禅すること（只管打坐）こそが仏の姿であると説き、越前（福井）に永平寺を開きました。『正法眼蔵』は、仏教の思想を日本語で深く記した書物として知られます。食事や掃除など日常のすべてを修行とする考えは、今も永平寺の修行に受けつがれています。",
-"secs": [],
+"secs": [["自分を忘れるということ","『正法眼蔵』「現成公案」に、「仏道をならうというは、自己をならうなり。自己をならうというは、自己をわするるなり」という有名な一節があります。自分にとらわれる心を手放したとき、はじめて世界のほうから自分に届いてくる、という意味に読まれます。"],["永平寺のはじまり","道元は1244年、越前に大仏寺（のちの永平寺）を開きました。寺の雲水たちは今も、食事、そうじ、洗顔のすべてを坐禅と同じ修行として、ていねいに行います。"]],
 "rel": [["ゆかりの存在",[["達磨大師","禅の祖","daruma"],["栄西","建仁寺を開いた僧","eisai"]]]],
 "src": "『正法眼蔵』、『建撕記』、永平寺・曹洞宗の資料。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, portrait of the Buddhist monk Dogen, a young Japanese Zen master in zazen meditation on a cushion in a quiet temple hall among tall cedar trees, focused and clear expression, original design not based on any manga, anime, film or game, no text. --ar 3:4",

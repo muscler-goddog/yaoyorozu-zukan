@@ -16,7 +16,7 @@
 "cards": [["仲","なかま","力を合わせる","#5a7ab0"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "『リグ・ヴェーダ』で、稲妻の槍と黄金の装飾を身につけ、雷鳴と雨をともなって山々を揺るがす若い戦士の神々です。ルドラの息子たちとされ、竜ヴリトラとの戦いではインドラの味方として戦いました。猿神ハヌマーンの父である風の神ヴァーユとも結びつけられます。",
-"secs": [],
+"secs": [["雲の母から生まれた者","『リグ・ヴェーダ』では、マルト神群は父ルドラと、雲を表す母プリシュニ（まだらの牛）から生まれた若い戦士たちとされます。まだらの馬が引く黄金の車で空を駆けるといわれます。"],["インドラとの掛け合い","『リグ・ヴェーダ』第1巻165は、インドラとマルト神群が問いと答えを交わす賛歌で、聖仙アガスティヤが詠んだとされます。神々が自分の力を語り合う、ヴェーダでも珍しい形の詩です。"]],
 "rel": [["ゆかりの存在",[["ルドラ","父","rudra"],["インドラ","ともに戦う神","indra"],["ヴァーユ","風の神","vayu"]]]],
 "src": "『リグ・ヴェーダ』、プラーナ文献。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, the Maruts, a band of young storm gods in golden armor with lightning spears racing through thunderclouds, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["忠","忠誠","兄を支える力","#c08a3a"],["勝","勝運","勝負に強く","#d23a1c"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "アヨーディヤーのダシャラタ王の子で、兄ラーマが14年間森へ追放されたとき、自ら望んで兄と義姉シーターに付きしたがいました。魔王ラーヴァナとの戦いでは、ラーヴァナの子インドラジットを倒すなど大きな働きをしました。ヴィシュヌが休む大蛇シェーシャの化身とされ、ラーマ、シーター、ハヌマーンとともに寺院でまつられています。",
-"secs": [],
+"secs": [["ラクシュマナの戦い","『ラーマーヤナ』の戦いでは、ラーヴァナの投げた槍に打たれたラクシュマナが倒れ、ハヌマーンがヒマラヤの山ごと薬草を運んで命を救ったと語られます。"],["兄への献身","ラクシュマナは母スミトラーの子で、双子の弟シャトルグナとともに生まれました。兄ラーマが森へ追放されたとき、王宮での暮らしを捨てて従い、14年の間ずっと兄と義姉を守り続けたとされます。"]],
 "rel": [["ゆかりの存在",[["ラーマ","兄","rama"],["シーター","兄の妻","sita"],["ハヌマーン","仲間","hanuman"],["シェーシャ","本来の姿とされる","shesha"]]]],
 "src": "ヴァールミーキ『ラーマーヤナ』、プラーナ文献。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Lakshmana, a loyal young Indian warrior prince with a bow and quiver, golden crown and ochre forest garments, alert protective stance, original design not based on any manga, anime, film or game, no text. --ar 3:4",

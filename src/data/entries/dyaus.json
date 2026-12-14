@@ -16,7 +16,7 @@
 "cards": [["父","天なる父","広い心で見守る","#4a8ad0"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "『リグ・ヴェーダ』で、大地の母プリトヴィーと対になって呼ばれる天空の父です。インドラやアグニなど多くの神の親とされますが、時代が下るとあまりまつられなくなりました。「天なる父」を意味する呼び名は、ギリシャのゼウス・パテルやローマのユピテルと同じ言葉から生まれたと考えられています。",
-"secs": [],
+"secs": [["同じ言葉から生まれた神々","「ディヤウス・ピター」は、ギリシャの「ゼウス・パテル」、ローマの「ユピテル（ユーピテル）」と、同じ言葉から生まれたと考えられています。インド・ヨーロッパ語族に共通する天空神の名の名残で、北欧のテュールもこの語に関係するとされます。"],["天と地のペア","『リグ・ヴェーダ』では、ディヤウスは単独でよりも、プリトヴィー（大地）と並べて「ディヤーヴァープリティヴィー（天と地）」と二つ一組で歌われることが多い神です。"]],
 "rel": [["ゆかりの存在",[["プリトヴィー","妻","prithvi"],["インドラ","子とされる神","indra"],["ゼウス","同じ語源の天空神","zeus"]]]],
 "src": "『リグ・ヴェーダ』。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Dyaus Pita, the ancient sky father, a vast luminous figure formed of bright daytime sky above the earth goddess, original design not based on any manga, anime, film or game, no text. --ar 3:4",

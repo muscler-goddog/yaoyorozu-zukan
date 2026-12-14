@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "ヴィシュヌの熱心な信者で、ヴィーナを手に三つの世界を自由に旅する聖仙です。神々や王たちのもとにうわさや知らせを運び、ときに争いのきっかけをつくりますが、それが最後にはよい結果につながる役回りとして多くの物語に登場します。音楽と信仰の歌の祖ともされ、『バーガヴァタ・プラーナ』ではバクティ（神への愛）を説く師として描かれます。",
-"secs": [],
+"secs": [["ラーマーヤナのはじまり","『ラーマーヤナ』の冒頭では、詩人ヴァールミーキが「いま世に完全な人はいるか」とたずねると、ナーラダが現れてラーマの物語を語り、これが大叙事詩のもとになったとされています。"],["少年ドルヴァへの教え","『バーガヴァタ・プラーナ』では、王位をめぐって悲しむ少年ドルヴァにナーラダが現れ、森でヴィシュヌを念じる修行を教えたと語られます。ドルヴァはのちに北極星になったとされます。"]],
 "rel": [["ゆかりの存在",[["ヴィシュヌ","名を唱え続ける神","vishnu"],["ブラフマー","父","brahma"]]]],
 "src": "『マハーバーラタ』、『バーガヴァタ・プラーナ』、『ナーラダ・バクティ・スートラ』。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Narada, a cheerful wandering sage with a veena walking on clouds between the worlds, chanting with eyes closed, original design not based on any manga, anime, film or game, no text. --ar 3:4",

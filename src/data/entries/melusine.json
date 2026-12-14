@@ -16,7 +16,7 @@
 "cards": [["約","約束","信じる心","#3a7a8a"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "フランスの伝承で、泉のほとりでレイモンダンと出会い結婚した妖精です。「土曜日には決して姿を見ない」という約束でしたが、夫がのぞいてしまい、下半身が蛇になった姿を見られたため、竜となって飛び去りました。リュジニャン家の祖とされ、多くの城を建てたと語られます。",
-"secs": [],
+"secs": [["二つの物語","メリュジーヌの物語は、1393年のジャン・ダラスの散文物語と、1401年ごろのクードレットの韻文物語の二つが伝わっています。どちらもフランスの名家リュジニャン家の由来を語るために書かれました。"],["リュジニャンの城","物語では、メリュジーヌは一夜で城や町をつくる力をもつとされます。フランス中西部ポワトゥー地方のリュジニャン城は、彼女が建てたと伝えられ、今も土地の人々に語り継がれています。"]],
 "rel": [["ゆかりの存在",[["人魚","水の女","ningyo"],["ウンディーネ","人と結ばれる水の精霊","undine"],["セルキー","正体を隠して人と暮らす海の民","selkie"]]]],
 "src": "ジャン・ダラス『メリュジーヌ物語』（1393年）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Mélusine, a beautiful woman with a serpent tail bathing in a spring inside a medieval French castle, dragon wings faintly forming, luminous, original design not based on any manga, anime, film or game, no text. --ar 3:4",

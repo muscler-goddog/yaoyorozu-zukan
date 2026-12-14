@@ -16,7 +16,7 @@
 "cards": [],
 "gnote": {"$ref":"DNOTE"},
 "lead": "天から人間を見守る役目の天使たちで、『エノク書』では、そのうち200人がシェムハザに率いられてヘルモン山に降り、人間の娘を妻にして巨人ネフィリムが生まれたと語られます。天使たちは人間に武器づくり、化粧、魔術、星占いなどを教え、地上に悪が広がったため、大洪水が起こされたとされます。",
-"secs": [],
+"secs": [["『エノク書』","『エノク書』は紀元前3世紀ごろから書かれた古い書物で、エチオピア正教会では聖書の一部として扱われています。死海文書の中にも断片が見つかりました。"],["新約聖書の引用","新約聖書の『ユダの手紙』14〜15節は、『エノク書』の一節を引用しています。見張りの天使の物語が、初期キリスト教の人々にも読まれていたことを示しています。"]],
 "rel": [["見張りの天使たち",[["シェムハザ","グリゴリの長","shemhazai"],["アザゼル","武器づくりを教えた","azazel"],["バラクエル","星占いを教えた","barakuel"],["タミエル","長の一人","tamiel"]]]],
 "src": "『エノク書（第一エノク書）』6〜8章、『ヨベル書』。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, the Watchers (Grigori), two hundred angels descending upon Mount Hermon at dusk, wings dimming as they near the earth, original design not based on any manga, anime, film or game, no text. --ar 3:4",

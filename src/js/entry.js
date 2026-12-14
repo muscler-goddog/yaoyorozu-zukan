@@ -10,7 +10,7 @@ const culture=e=>{const k=kd(e),c=(e.facts[0]&&e.facts[0][1])||"",t=e.tags,T=TAB
  if(k==="悪魔")return {"ソロモン72柱":"西洋魔術（ゴエティア）","キリスト教悪魔":"キリスト教","グリモワール系":"西洋魔術（魔導書）","堕天使":"ユダヤ教・キリスト教","世界の悪魔":"世界の伝承"}[sn]||"";
  if(k==="妖怪")return {"日本妖怪":"日本の民間伝承","中国妖怪":"中国の伝承","欧州妖精":"ヨーロッパの民間伝承","都市伝説":"現代の都市伝説","精霊":"西洋の伝承・錬金術"}[sn]||"";
  if(k==="神獣・霊獣")return sn==="西洋"?"西洋の神話・伝承":"東アジアの神話・伝承";
- if(k==="神使")return "日本の神社信仰";if(k==="花")return t.includes("仏教の花")?"仏教":t.includes("日本の花")?"日本の文化・信仰":"世界の神話・伝承";if(k==="惑星")return "天文学（太陽系）";if(k==="星座")return "西洋占星術";if(k==="パワーストーン")return "鉱物・石の文化";if(k==="宇宙的存在")return "天文学／スピリチュアル思想";if(k==="音・周波数")return t.includes("スピリチュアル")?"スピリチュアル思想（科学的な裏付けなし）":t.includes("宗教")?"物理学（音響）／宗教・文化":"物理学";if(k==="チャクラ")return "インドのヨーガ・タントラ／近代スピリチュアル思想";if(k==="気・オーラ"||k==="図形"){const v=(e.facts.find(f=>/^(伝わる文化|ゆかりの思想)$/.test(f[0]))||[])[1];return v||""}if(k==="神具・法具")return t.includes("法具")?"仏教（密教など）":"日本（神道）";if(k==="縁起物")return t.includes("日本の縁起物")?"日本の民間信仰":"世界の民間信仰";
+ if(k==="神使")return "日本の神社信仰";if(k==="花")return t.includes("仏教の花")?"仏教":t.includes("日本の花")?"日本の文化・信仰":"世界の神話・伝承";if(k==="惑星")return "天文学（太陽系）";if(k==="星座")return "西洋占星術";if(k==="パワーストーン")return "鉱物・石の文化";if(k==="宇宙的存在")return "天文学／スピリチュアル思想";if(k==="音・周波数")return t.includes("スピリチュアル")?"スピリチュアル思想（科学的な裏付けなし）":t.includes("宗教")?"物理学（音響）／宗教・文化":"物理学";if(k==="チャクラ")return "インドのヨーガ・タントラ／近代スピリチュアル思想";if(k==="気・オーラ"||k==="図形"){const v=(e.facts.find(f=>/^(伝わる文化|ゆかりの思想)$/.test(f[0]))||[])[1];return v||""}if(IKAI.includes(k))return t.find(x=>["日本・アイヌ","仏教・インド","北欧","ギリシャ・ローマ","中国","ケルト","一神教","エジプト・メソポタミア","中南米"].includes(x))||"";if(k==="神具・法具")return t.includes("法具")?"仏教（密教など）":"日本（神道）";if(k==="縁起物")return t.includes("日本の縁起物")?"日本の民間信仰":"世界の民間信仰";
  return ""};
 const relList=e=>{const g=e.rel||[];const use=g.length>1&&Array.isArray(g[0][1])&&g[0][1].length>8?g.slice(1):g;const o=[],seen=new Set([e.id]);
  for(const [,a] of use)for(const it of a||[]){const id=it[2];if(id&&byId[id]&&!seen.has(id)){seen.add(id);o.push(it)}}
@@ -20,7 +20,7 @@ const profile=e=>{const src=PROF[e.id]||e.facts;const k=kd(e);PSHOWN=new Set();c
  const T=TABS.find(t=>t[0]!=="すべて"&&t[1](e)),S=T&&T[2].find(x=>x[1](e));const cl=T?(T[0]+(S?"／"+S[0]:"")):e.kind;
  const al=[];for(const [a,v] of src)if(/^(別名|呼び名|別の書き方|ローマでの名|アッカド語名|シュメール名|漢訳名|梵名|正式名|中国語|英語名|略称|和名)$/.test(a)&&v&&!al.includes(v)){al.push(v);PSHOWN.add(v)}const m=e.name.match(/（(.+?)）/);if(m&&!e.scriptType&&!["正義（概念）","ゼノン（ストア派）","空（くう）"].includes(e.name)&&!al.some(a=>a.includes(m[1])))al.unshift(m[1]);
  const symRe=k==="仏"?/^(シンボル|姿|姿・持ち物|武器|印)$/:/^(シンボル|姿|姿・持ち物|持ち物|武器|印)$/;let sym=pick(symRe);if(!sym&&SYM[e.id])sym=SYM[e.id];const ride=pick(/(乗りもの|乗り物|使い|神使|聖獣|お供)/);if(ride)sym=(sym?sym+"／":"")+"使い・乗り物："+ride;
- const chip=(a,cls)=>a.map(x=>`<a class="pk${cls}" href="#" data-go="${esc(x)}">${esc(x)}</a>`).join("");
+ const chip=(a,cls)=>a.map(x=>`<a class="pk th${cls}" href="#" data-go="${esc(x)}" style="--tc:${THEME_COL[x]||"#c99a00"}">${THEME_ICON[x]?themeSvg(x,"thi"):""}<span>${esc(x)}</span></a>`).join("");
  const X=[];const add=(l,v)=>{if(v)X.push([l,esc(v)])};
  if(k==="神"){add("神格",pick(/^(神格|司るもの|役割|表すもの|守るもの|正体)$/));if(e.kind==="神"){add("御神徳",e.keys.join("、"));add("主な神社",pick(/^(主な神社|信仰の中心|主な寺社)$/,1))}else add("信仰の中心",pick(/^(信仰の中心)$/,1))}
  else if(k==="仏"){add("尊格",(c=>{const m=c.match(/仏（(.+?)）/);return m?m[1]:""})((e.facts[0]&&e.facts[0][1])||""));add("功徳",e.keys.join("、"));if(e.shingon&&e.shingon[0])add("真言",e.shingon[0][1]);add("持物",pick(/^(持ち物|持物)$/,1))}
@@ -39,6 +39,7 @@ const profile=e=>{const src=PROF[e.id]||e.facts;const k=kd(e);PSHOWN=new Set();c
  else if(k==="気・オーラ"){add("考え方",pick(/^考え方$/,1));add("スピリチュアルでの説",pick(/^スピリチュアルでの説$/,1))}
  else if(k==="図形"){add("形",pick(/^形$/,1));add("スピリチュアルでの説",pick(/^スピリチュアルでの説$/,1))}
  else if(k==="神具・法具"){add("ゆかりの神仏",pick(/^ゆかりの神仏$/,1));add("使われる場面",pick(/^使われる場面$/,1))}
+ else if(IKAI.includes(k)){add("場所",pick(/^場所$/,1));add("治める者",pick(/^(治める者|主)$/,1))}
  else if(k==="縁起物"){add("ご利益（言い伝え）",pick(/^ご利益（言い伝え）$/,1));add("ゆかりの行事・場所",pick(/^ゆかりの行事・場所$/,1))}
  else if(k==="宇宙的存在"){add("実際の天体",pick(/^(本物の天体|実際の金星)$/,1));add("語られている説",pick(/^(説の内容|スピリチュアル)$/,1))}
  if(!X.length&&k==="悪魔")for(const label of ["名前の意味","由来","役割","特徴","登場","伝承"])add(label,pick(new RegExp("^"+label+"$"),1));
@@ -107,6 +108,9 @@ const motifMask=k=>`url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns="ht
 const hexMix=(c1,c2,t)=>{const h=c=>{c=String(c||"#c9a24a").replace("#","");if(c.length===3)c=[...c].map(x=>x+x).join("");return [0,2,4].map(i=>parseInt(c.slice(i,i+2),16)||0)};const A=h(c1),B=h(c2);return "#"+A.map((v,i)=>Math.round(v*(1-t)+B[i]*t).toString(16).padStart(2,"0")).join("")};
 const heroScene=e=>e.scriptType&&Object.hasOwn(letterOutlines,e.ch)?letterScene(e):typeof SC[e.id]==="function"?SC[e.id]():kz(e.id,"#100e12","#302533","#e7cb91",esc(e.ch||e.name[0]));
 /* 詳細ページでは登録画像（ちび・リアル）を表示せず、仮イラストを出す（大日如来は専用の絵のまま） */
+/* 参考画像（API で見つけた写真・美術品。手作りの画像ではないので、出典とライセンスを必ず添える） */
+const refImgMarkup=e=>{const r=e.refimg;if(!r||!r.file)return"";const src=(typeof IMGS!=="undefined"&&IMGS[r.file])||r.file;const lic=r.license_url?`<a href="${esc(r.license_url)}" target="_blank" rel="noopener">${esc(r.license)}</a>`:esc(r.license||"");
+ return`<section class="refimg"><h2>参考画像</h2><figure><img src="${src}" alt="${esc(e.name)}の参考画像" loading="lazy" decoding="async"><figcaption>${r.author?`${esc(r.author)} / `:""}${lic} / <a href="${esc(r.page_url)}" target="_blank" rel="noopener">${esc(r.source||"出典")}</a>${/BY/.test(r.license||"")?"（縮小して掲載）":""}</figcaption></figure></section>`};
 const HERO_IMAGE_IDS=new Set(["dainichi"]);
 /* 存在からのメッセージ（エネルギーの上）。データの msg（段落の配列）がある項目だけ表示。msgnote は元にした伝承（「元にした伝承：…」の形で書く） */
 const msgMarkup=e=>Array.isArray(e.msg)&&e.msg.length?`<section class="emsg"><blockquote>${e.msg.map((t,i)=>`<p${i>1?' class="more"':""}>${esc(t)}</p>`).join("")}</blockquote>${e.msg.length>2?`<button type="button" class="emsg-more" aria-expanded="false">続きを読む</button>`:""}${e.msgnote?`<details class="emsg-src"><summary>${esc((e.msgnote.match(/^元にした(伝承|教え)/)||["元にした伝承"])[0])}</summary><p class="note">${esc(e.msgnote.replace(/^元にした(伝承|教え)：/,""))}</p></details>`:""}</section>`:"";
@@ -116,19 +120,24 @@ const page=e=>{if(!HERO_IMAGE_IDS.has(e.id)&&(e.img||e.real||e.realbg))e={...e,i
  document.body.dataset.motif=hth[2];
  document.body.style.setProperty("--motif",motifMask(hk));
  seed=11;
- const scene=Object.hasOwn(SC,e.id)?SC[e.id]():"";
- const customScene=scene && !scene.startsWith('<g data-generic-scene=');
+ const scene=heroScene(e);
+ const customScene=!!scene;
  const sceneCanvas=customScene ? (scene.match(/<rect\b[^>]*>/g)||[]).find(rect=>
   /\bwidth="1200"/.test(rect)&&/\bheight="560"/.test(rect)&&!/\bopacity=/.test(rect)) : undefined;
- const sceneFill=sceneCanvas?.match(/\bfill="([^"]+)"/)?.[1]||"#181510";
+ let sceneFill=sceneCanvas?.match(/\bfill="([^"]+)"/)?.[1]||"#181510";
+ let sceneDefs="";
+ if(/^url\(/.test(sceneFill)){const gid=sceneFill.match(/#([^)"']+)/)?.[1],gm=gid&&scene.match(new RegExp(`<(linear|radial)Gradient[^>]*id="${gid}"[^>]*>([\\s\\S]*?)</\\1Gradient>`)),st=gm?[...gm[2].matchAll(/stop-color="([^"]+)"/g)].map(m=>m[1]):[];
+  if(gm&&gm[1]==="linear"&&st.length>1){sceneDefs=`<defs><linearGradient id="esg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${st[0]}"/><stop offset="1" stop-color="${st[st.length-1]}"/></linearGradient></defs>`;sceneFill="url(#esg)"}
+  else sceneFill=st.length?st[st.length-1]:"#181510"}
  $("app").innerHTML=`<header class="entry-heading${customScene?" has-scene":""}" data-entry="${esc(e.id)}" style="--tone:${categoryColor(e)}">
- ${customScene?`<svg class="entry-scene" aria-hidden="true"><rect width="100%" height="100%" fill="${esc(sceneFill)}"/><svg class="entry-scene-art" x="30%" width="70%" height="100%" overflow="visible" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid meet">${scene}</svg></svg>`:""}
+ ${customScene?`<svg class="entry-scene" aria-hidden="true">${sceneDefs}<rect width="100%" height="100%" fill="${esc(sceneFill)}"/><svg class="entry-scene-art" x="30%" width="70%" height="100%" overflow="visible" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid meet">${scene}</svg></svg>`:""}
  ${catalogSymbol(e)}
  <div class="entry-heading-copy">${heroKicker(e)}<h1>${esc(e.name)}</h1><p>${esc(e.yomi)}</p>
  <div class="tags">${e.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div></div>
  ${vdFavButton(e)}</header>
 <main class="band"><div class="wrap">
 <div>
+${refImgMarkup(e)}
 ${SHOWMORE?mzHTML(e):""}
 ${msgMarkup(e)}
 <section><h2>エネルギー</h2><p class="hook">${e.hook}</p>
@@ -182,7 +191,7 @@ const TH={"すべて":["#f0b43c",""],
 "気・オーラ":["#5ac8a0","気、プラーナ、マナ、オーラ。<br>世界の文化で語られてきた、見えない力。"],
 "図形":["#b090f0","フラワーオブライフ、五芒星、生命の樹。<br>形にこめられてきた意味と、形のしくみ。"],
 "神具・法具":["#e0b860","八咫鏡、勾玉、金剛杵、錫杖。<br>神と仏の祭りに使われてきた道具。"],
-"縁起物":["#f08a6a","招き猫、だるま、熊手、四つ葉のクローバー。<br>福を招くと言い伝えられてきたもの。"],
+"天界・神域":["#e8d28a","高天原、アースガルズ、オリュンポス。<br>神々や超越者が治め、住む聖域。"],"浄土・仏国土":["#f0b8d0","極楽浄土、東方浄瑠璃世界、兜率天。<br>仏や菩薩が教え導く、清らかな世界。"],"冥界・死後世界":["#9a9ad0","黄泉の国、ハデスの冥界、ドゥアト。<br>死者の魂が赴く、世界の裏側。"],"地獄・刑罰世界":["#e07a68","八大地獄、ナラカ、ゲヘナ。<br>罪が裁かれ、罰を受けるとされる場。"],"理想郷・楽園":["#98d8a8","常世の国、ティル・ナ・ノーグ、蓬莱。<br>苦しみも老いもない、あこがれの国。"],"魔境・精霊界":["#88c0b8","根の国、ヨトゥンヘイム、隠れ里。<br>精霊・巨人・妖怪など、人ならぬ者の世界。"],"狭間・境界領域":["#c0b0e0","三途の川、黄泉比良坂、煉獄。<br>この世とあの世の境目。"],"宇宙・世界構造":["#90b0f0","須弥山世界、九つの世界、六道。<br>いくつもの世界を含む、世界のしくみ。"],"縁起物":["#f08a6a","招き猫、だるま、熊手、四つ葉のクローバー。<br>福を招くと言い伝えられてきたもの。"],
 "チャクラ":["#e07ab8","ムーラダーラからサハスラーラまで。<br>ヨーガの伝統と、近代に加わった考え。"]};
 const paintTop=()=>{if($("mountains"))return;const sh=$("show");const T=TABS.find(t=>t[0]===tab)||TABS[0],S=T[2].find(x=>x[0]===sub);
  const list=E.filter(e=>T[1](e)&&(!S||S[1](e))&&gmatch(e));const th=TH[tab]||TH["すべて"];

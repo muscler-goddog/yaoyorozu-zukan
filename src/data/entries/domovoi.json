@@ -16,7 +16,7 @@
 "cards": [["家","家の守り","家族を大切に","#8a5a3a"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "スラヴの人々に伝わる家の精で、名前は「家の者」を意味します。ひげのある小さな老人の姿でかまどの裏にすみ、家族と家畜を見守ると言われます。大切にすれば家を守りますが、粗末にすると物音を立てて騒ぎます。引っ越しのときには、古い家のかまどの炭を新しい家へ運んで、いっしょに連れていきました。",
-"secs": [],
+"secs": [["家の主人の姿","ドモヴォーイは家の主人に似ていると言われ、家族に危険が迫ると前もって知らせたり、夜中に台所でものを動かして音を立てたりすると語られます。パンや塩、粥を供えて機嫌をとる習慣がありました。"],["キキーモラとの関係","地方によっては、ドモヴォーイの妻がキキーモラだとされ、キキーモラは夜に家の中で糸を紡いだり掃除をしたりするものの、家の者が怠けるとその仕事を妨げると語られます。"]],
 "rel": [["ゆかりの存在",[["座敷童子","家にすむ日本の妖怪","zashiki"],["ブラウニー","家を手伝う妖精","brownie"],["キキーモラ","スラヴの家の精","kikimora"],["バーンニク","精霊","bannik"],["オヴィンニク","精霊","ovinnik"]]]],
 "src": "ロシア・東ヨーロッパの民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Domovoi, a small bearded old house spirit peeking from behind a warm Russian brick stove, cozy wooden cottage, kind and protective, original design not based on any manga, anime, film or game, no text. --ar 3:4",

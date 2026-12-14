@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "比叡山の地主神であった大山咋神と、天智天皇の時代に大和の三輪から迎えたと伝わる大己貴神をまつる日吉大社の神々を、神仏習合の時代に「山王権現」と呼びました。最澄が延暦寺を開くとその守り神とされ、天台宗の広がりとともに全国に分霊されました。江戸時代には天海が山王一実神道をとなえ、徳川家康を東照大権現としてまつることにも関わりました。",
-"secs": [],
+"secs": [["日吉大社と全国の日枝神社","滋賀県大津市の日吉大社は、全国に約3,800社あるといわれる日吉・日枝・山王神社の総本社です。神の使いは猿で、「神猿（まさる）」と呼ばれます。"],["江戸の山王祭","東京の日枝神社の山王祭は、神田祭と並ぶ江戸の二大祭りで、江戸城内に入ることが許されたため「天下祭」と呼ばれました。現在も2年に一度、盛大に行われます。"]],
 "rel": [["ゆかりの存在",[["大山咋神","東本宮の神","oyamakui"],["大国主命","大己貴神として西本宮にまつられる","okuninushi"],["猿","お使い","saru_shinshi"],["最澄","延暦寺を開いた僧","saicho"],["徳川家康","山王一実神道でまつられた","ieyasu"]]],["ゆかりの曼荼羅",[["山王曼荼羅","垂迹曼荼羅","sannomandara"]]]],
 "src": "日吉大社の由緒、『耀天記』、天台宗・比叡山の資料。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Sanno Gongen, guardian deities of Mount Hiei and Hiyoshi Taisha, a dignified kami in court robes with sacred monkeys at his feet, vermilion Sanno torii with a triangular gable above, original design not based on any manga, anime, film or game, no text. --ar 3:4",

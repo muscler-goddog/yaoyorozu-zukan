@@ -16,7 +16,7 @@
 "cards": [["知","知らせ","前もって知らせる","#3a3a4a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "アイルランドの伝承に出てくる首のない騎士で、自分の首を小脇に抱え、黒い馬に乗って夜道を駆けます。馬が止まったところで死ぬ人の名を呼ぶと言われ、死の前ぶれとして恐れられました。金をきらい、金の物を投げると退くとも伝わります。",
-"secs": [],
+"secs": [["棺の馬車","デュラハンは、棺の形をした馬車「コイステ・ボダル（音のない馬車）」を引く黒い馬とも結びつけられます。この馬車が家の前に止まると、その家の者が亡くなると語られます。"],["サウィンの夜","アイルランドでは、夏から冬に切り替わる祭りサウィン（10月末〜11月初め）は、この世とあの世の境が薄れる時とされ、デュラハンはこの夜に現れるとも言われます。"]],
 "rel": [["ゆかりの存在",[["バンシー","死を知らせるアイルランドの妖精","banshee"],["ブラック・ドッグ","死の前ぶれ","blackdog"]]]],
 "src": "アイルランドの民間伝承（T・C・クローカー『南アイルランドの妖精伝説』など）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Dullahan, a headless dark rider on a black horse holding his own glowing head aloft on a misty Irish road at night, original design not based on any manga, anime, film or game, no text. --ar 3:4",

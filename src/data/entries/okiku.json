@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "主人の大切な十枚組の皿の一枚を割った（あるいは隠された）罪で殺され、井戸に投げこまれた女中お菊の話です。夜になると井戸から「一枚、二枚……」と皿を数える声が聞こえ、九枚まで数えると泣き声に変わるといいます。播州（姫路）と江戸の番町をはじめ各地に伝わり、姫路城にはお菊井戸と呼ばれる井戸が残ります。",
-"secs": [],
+"secs": [["お菊虫","皿屋敷の話にはお菊虫の伝承があります。ジャコウアゲハの蛹（さなぎ）は、後ろ手にしばられた女のような形に見えるため、「お菊の化身」と呼ばれました。姫路ではこの蛹をお菊虫と呼んだと伝えられます。"],["全国の皿屋敷","皿を割って命を落とす女中の話は、姫路や江戸だけでなく、各地に似た話が残っており、「皿屋敷」とよばれる伝説は全国に数十か所あるといわれます。"]],
 "rel": [["ゆかりの存在",[["お岩","日本三大怪談の一つ","oiwa"],["累","同じく怨霊の怪談","kasane"]]]],
 "src": "浄瑠璃『播州皿屋敷』、岡本綺堂『番町皿屋敷』、各地の皿屋敷伝説。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Ukiyo-e inspired yokai painting with muted colors, eerie but not gory, Okiku, a pale ghost woman rising from an old stone well at night counting porcelain plates, moonlight, original design not based on any manga, anime, film or game, no text. --ar 3:4",

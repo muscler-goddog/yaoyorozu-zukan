@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "鶴屋南北の歌舞伎『東海道四谷怪談』の主人公で、夫の伊右衛門に裏切られ、毒を飲まされて顔がくずれ、恨みを残して亡くなります。死後は幽霊となって伊右衛門の前に現れ、彼を追いつめていきます。もとになった田宮家のお岩は信心深い女性だったとも伝わり、四谷の於岩稲荷田宮神社では今も、芝居や映画の関係者が上演前にお参りする習わしがあります。",
-"secs": [],
+"secs": [["『東海道四谷怪談』の初演","『東海道四谷怪談』は文政8年（1825年）に江戸の中村座で、忠臣蔵を扱う『仮名手本忠臣蔵』と合わせて上演されました。お岩の話は忠臣蔵の裏側の物語として作られています。"],["実在のお岩","もとになった話には、江戸の四谷に住んだ田宮家の「お岩」という女性が実在したとされます。お岩を祀る稲荷が、のちの於岩稲荷として信仰されてきたと伝えられています。"]],
 "rel": [["ゆかりの存在",[["お菊","日本三大怪談の一つ","okiku"],["累","同じく怨霊の怪談","kasane"]]]],
 "src": "鶴屋南北『東海道四谷怪談』、於岩稲荷田宮神社の由緒。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Ukiyo-e inspired yokai painting with muted colors, eerie but not gory, Oiwa, a sorrowful ghost woman with long disheveled hair appearing from a paper lantern in a dim Edo house, eerie not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",

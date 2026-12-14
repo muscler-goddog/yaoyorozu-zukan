@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "伊予（愛媛）の武士の家に生まれました。熊野本宮にこもって祈ったとき、熊野権現から「信不信をえらばず、浄不浄をきらわず、その札をくばるべし」とのお告げを受けたと伝わります。その後は家も財産も捨てて全国を歩き、「南無阿弥陀仏」と書いた札を配り、人々とともに踊り念仏を行いました。",
-"secs": [],
+"secs": [["すべてを捨てて","一遍は、臨終をむかえるにあたり、手もとの書物をすべて焼いたと伝えられます。「一代の聖教みなつきて、南無阿弥陀仏になりはてぬ」という言葉が残り、教えのすべてが念仏ひとつに尽きたことを示します。"],["『一遍聖絵』","一遍の旅の様子は、弟子の聖戒が1299年にまとめた絵巻『一遍聖絵』に描かれています。踊り念仏の場面、各地の風景、人々の姿が生き生きと描かれた、鎌倉時代の貴重な資料です。"]],
 "rel": [["ゆかりの存在",[["熊野大神","お告げを授けた神","kumano"],["阿弥陀如来","念仏でとなえる仏","amida"]]]],
 "src": "『一遍聖絵』（1299年）、清浄光寺（遊行寺）・時宗の資料。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, portrait of the Buddhist monk Ippen, a lean wandering Japanese monk in worn robes handing out paper amulets on a country road, joyful dancing pilgrims with small gongs around him, original design not based on any manga, anime, film or game, no text. --ar 3:4",

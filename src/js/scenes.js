@@ -12,7 +12,7 @@ const vaj=(L,c="#f2c14e",k="#b07a22")=>`<g><rect x="-16" y="-46" width="32" heig
 const lot=(x,y,s=1,c1="#f7b6cf",c2="#fdd7e6")=>`<g transform="translate(${x} ${y}) scale(${s})">${[-3,-2,-1,0,1,2,3].map(i=>`<path d="M0 0 Q-20 -36 0 -70 Q20 -36 0 0Z" transform="rotate(${i*20})" fill="${Math.abs(i)%2?c1:c2}" stroke="#fff" stroke-width="2"/>`).join("")}</g>`;
 
 const flm=(cx,cy,r0,cs)=>{let o="";cs.forEach((c,k)=>{const n=24,lmin=170-k*45,lmax=260-k*50,w=44-k*9;for(let i=0;i<n;i++){const a=i*360/n+k*5,L=lmin+rnd()*(lmax-lmin);o+=`<path d="M${-w} 0 Q${-w*.7} ${-L*.55} ${(rnd()*20-10)|0} ${-L} Q${w*.7} ${-L*.55} ${w} 0Z" transform="translate(${cx} ${cy}) rotate(${a.toFixed(1)}) translate(0 ${-r0})" fill="${c}"/>`}});return o};
-const myo=(bg,core,sym,cs=["#9e130b","#e0401a","#ff9a1f","#ffd36b"])=>`<rect width="1200" height="560" fill="${bg}"/>${flm(820,260,120,cs)}<circle cx="820" cy="260" r="122" fill="${core}"/><g transform="translate(820 260)">${sym}</g><path d="M560 560 L600 480 L700 465 L780 490 L880 470 L980 492 L1060 560Z" fill="#2a2222"/>`;
+const myo=(bg,core,sym,cs=["#9e130b","#e0401a","#ff9a1f","#ffd36b"])=>`<rect width="1200" height="560" fill="${bg}"/>${flm(820,260,120,cs)}${String(sym).trim()?`<circle cx="820" cy="260" r="122" fill="${core}"/>`:`<circle cx="820" cy="260" r="124" fill="${cs[2]}" opacity=".55"/>`}<g transform="translate(820 260)">${sym}</g><path d="M560 560 L600 480 L700 465 L780 490 L880 470 L980 492 L1060 560Z" fill="#2a2222"/>`;
 const bell=`<g transform="translate(0 -10)"><path d="M-46 60 Q-50 -10 0 -24 Q50 -10 46 60Z" fill="#f2c14e" stroke="#b07a22" stroke-width="4"/><rect x="-56" y="56" width="112" height="12" rx="6" fill="#b07a22"/><g transform="translate(0 -70) scale(.55)">${vaj(110)}</g></g>`;
 const fiveV=`<g>${vaj(110)}${[-1,1].map(s=>`<path d="M${s*16} -46 Q${s*56} -80 ${s*30} -112 M${s*16} 46 Q${s*56} 80 ${s*30} 112" stroke="#b07a22" stroke-width="7" fill="none"/>`).join("")}</g>`;
 const tenno=(bg1,bg2,c,sym)=>`${sky("tn"+c.slice(1),bg1,bg2)}${halo(c,.3)}<g transform="translate(820 260)">${sym}</g><path d="M600 560 Q700 470 820 490 Q940 470 1040 560Z" fill="#3a2a2a"/><g transform="translate(820 500)"><ellipse rx="90" ry="26" fill="#5a3a3a"/><circle cx="-60" cy="-10" r="22" fill="#5a3a3a"/><circle cx="-66" cy="-14" r="4" fill="#ffd36b"/></g>`;
@@ -48,7 +48,55 @@ const torii=(x,y,s,c="#d23a1c")=>`<g transform="translate(${x} ${y}) scale(${s})
 const celt=(id,a,b)=>`${sky(id,a,b)}<path d="M0 560 L0 420 Q200 360 420 400 Q700 450 900 380 Q1080 330 1200 380 L1200 560Z" fill="#2a4a2a"/><path d="M0 560 L0 470 Q300 430 600 460 Q900 490 1200 450 L1200 560Z" fill="#1a3a1a"/>${[560,640,720,1000,1080].map((x,i)=>`<rect x="${x}" y="${390-(i%2)*20}" width="26" height="${70+(i%2)*20}" fill="#6a6a6a"/>`).join("")}<g fill="#fff" opacity=".12"><ellipse cx="400" cy="300" rx="400" ry="40"/><ellipse cx="900" cy="240" rx="300" ry="30"/></g>`;
 const meso=(id,a,b)=>`${sky(id,a,b)}<rect y="470" width="1200" height="90" fill="#c8a060"/><g fill="#a8804a" opacity=".55"><rect x="560" y="400" width="520" height="70"/><rect x="620" y="340" width="400" height="60"/><rect x="680" y="290" width="280" height="50"/><rect x="740" y="250" width="160" height="40"/></g>`;
 const kz=(id,a,b,g,ch)=>`<g data-generic-scene="">${illus(id,a,b,g,ch)}</g>`;/* 絵は heroart.js の illus（カテゴリ・地域ごとの仮イラスト。図形はシンボルの紋章） */
-const zd=(id,ch)=>{let p="",l="";const n=6+(id.length%3);const pts=[];for(let i=0;i<n;i++)pts.push([560+i*(560/n)+((i*37)%50),140+((i*71+id.length*13)%220)]);pts.forEach(([x,y],i)=>{p+=star(x,y,6,"#fff6dc");if(i)l+=`<line x1="${pts[i-1][0]}" y1="${pts[i-1][1]}" x2="${x}" y2="${y}" stroke="#c9a85a" stroke-width="2" opacity=".7"/>`});return `<g class="ha">${cosmos("z"+id,"#020414","#141a3a",200)}<circle cx="820" cy="280" r="230" fill="none" stroke="#c9a85a" stroke-width="2" opacity=".5"/><circle cx="820" cy="280" r="250" fill="none" stroke="#c9a85a" stroke-width="1" opacity=".35" stroke-dasharray="2 10"/>${l}${p}<text x="820" y="340" text-anchor="middle" font-family="'Shippori Mincho B1',serif" font-weight="800" font-size="160" fill="#f2d98a" opacity=".16">${ch}</text></g>`};
+/* 星座の線画（主な星座だけ実際の星の並びを簡略化して描く。座標は 0〜100 の箱。ほかは星の並びを模した抽象図） */
+const CONLINES={
+ orion_con:{p:[[52,5],[30,15],[72,18],[42,50],[52,48],[62,46],[30,88],[78,85]],l:[[0,1],[0,2],[1,3],[2,5],[3,4],[4,5],[3,6],[5,7]]},
+ ursamajor_con:{p:[[78,30],[82,50],[58,58],[52,38],[32,35],[18,38],[4,52]],l:[[0,1],[1,2],[2,3],[3,0],[3,4],[4,5],[5,6]]},
+ ursaminor_con:{p:[[8,48],[25,42],[38,38],[48,45],[52,28],[78,24],[82,50]],l:[[0,1],[1,2],[2,3],[3,4],[4,5],[5,6],[6,3]]},
+ cassiopeia_con:{p:[[5,35],[25,72],[50,40],[75,76],[95,30]],l:[[0,1],[1,2],[2,3],[3,4]]},
+ crux_con:{p:[[50,8],[50,92],[14,46],[84,56]],l:[[0,1],[2,3]]},
+ cygnus_con:{p:[[50,6],[50,94],[50,46],[14,30],[86,34]],l:[[0,2],[2,1],[3,2],[2,4]]},
+ lyra_con:{p:[[50,8],[36,55],[64,50],[70,86],[40,90]],l:[[0,1],[0,2],[1,2],[2,3],[3,4],[4,1]]},
+ scorpio:{p:[[22,12],[30,28],[22,40],[45,46],[55,60],[60,72],[66,84],[78,92],[92,84],[97,72]],l:[[0,1],[1,2],[1,3],[3,4],[4,5],[5,6],[6,7],[7,8],[8,9]]},
+ pegasus_con:{p:[[28,30],[74,28],[78,72],[30,76],[6,12],[96,94]],l:[[0,1],[1,2],[2,3],[3,0],[0,4],[2,5]]},
+ gemini:{p:[[30,12],[48,16],[32,42],[35,66],[22,88],[54,42],[56,68],[66,90]],l:[[0,2],[2,3],[3,4],[1,5],[5,6],[6,7],[2,5]]},
+ coronaborealis_con:{p:[[8,72],[24,50],[44,36],[64,38],[80,52],[92,74]],l:[[0,1],[1,2],[2,3],[3,4],[4,5]]},
+ triangulum_con:{p:[[16,74],[56,8],[86,82]],l:[[0,1],[1,2],[2,0]]},
+ leo:{p:[[20,76],[22,58],[28,42],[24,26],[36,12],[48,10],[70,38],[74,56],[94,46]],l:[[0,1],[1,2],[2,3],[3,4],[4,5],[2,6],[6,8],[6,7],[7,0],[7,8]]},
+ aquila_con:{p:[[50,46],[44,30],[56,62],[18,14],[88,10],[34,92]],l:[[0,1],[0,2],[1,3],[2,4],[2,5]]},
+ libra:{p:[[18,52],[48,18],[82,46],[54,78]],l:[[0,1],[1,2],[2,3],[3,0]]},
+ sagitta_con:{p:[[8,50],[92,50],[78,34],[78,66]],l:[[0,1],[1,2],[1,3]]},
+ corvus_con:{p:[[18,18],[80,24],[74,78],[28,72]],l:[[0,1],[1,2],[2,3],[3,0],[0,2]]}
+};
+const BIGMOON=new Set(["io_moon","europa_moon","ganymede_moon","callisto_moon","titan_moon","enceladus_moon","mimas_moon","tethys_moon","dione_moon","rhea_moon","iapetus_moon","charon_moon","miranda_moon","ariel_moon","umbriel_moon","titania_moon","oberon_moon","ceres","eris","haumea","makemake"]);
+const MOONCOL={io_moon:["#f0d05a","#b0601a"],europa_moon:["#efe8dc","#b09a86"],titan_moon:["#e8a858","#8a5420"],enceladus_moon:["#f6faff","#a6b6cc"],ganymede_moon:["#a8988a","#5e5046"],callisto_moon:["#7a6a5a","#3a3028"],mimas_moon:["#c4c0bc","#6e6a66"],charon_moon:["#a8a4a8","#5a565c"],ceres:["#9a948c","#4c4640"],eris:["#e8e8ee","#9a9aa8"],makemake:["#c88a6a","#7a4630"],haumea:["#eef0f4","#a0a4b0"]};
+const PARENTCOL={"火星":["#a8806a","#5a3a2c"],"木星":["#b49a70","#5a4630"],"土星":["#c4b48c","#645a44"],"天王星":["#98c0c8","#46666e"],"海王星":["#8aa0d0","#3a4a78"],"冥王星":["#a8968a","#5a4a42"],"ハウメア":["#dcdee6","#8a8e9c"]};
+const zd=(id,ch)=>{
+ const e=(typeof byId!=="undefined"&&byId[id])||{tags:[]},T=e.tags||[],hs=[...id].reduce((h,c)=>(h*31+c.charCodeAt(0))>>>0,7);let sd=hs%2147483646+1;const Rn=()=>(sd=sd*16807%2147483647)/2147483647,fx=n=>+n.toFixed(1);
+ const wm=``;
+ /* 衛星・準惑星：球または不整形の天体 */
+ if(/_moon$/.test(id)||["ceres","eris","haumea","makemake"].includes(id)){
+  const par=(T.map(t=>t.match(/^(.+)の衛星$/)).find(Boolean)||[])[1]||"",pc=PARENTCOL[par]||["#8a8a98","#40404a"],mc=MOONCOL[id]||pc,big=BIGMOON.has(id),u="mb"+id.replace(/[^\w]/g,"");
+  let body;
+  if(big){const r=id==="haumea"?[170,110]:[142,142],ang=id==="haumea"?-18:0;
+   let cr="";for(let i=0;i<(id==="europa_moon"?0:14);i++){const a=Rn()*6.28,d=Math.sqrt(Rn())*r[0]*.82,cx=Math.cos(a)*d,cy=Math.sin(a)*d*(r[1]/r[0]),rr=(id==="mimas_moon"&&i===0)?44:Rn()*14+4;if(id==="mimas_moon"&&i===0){cr+=`<circle cx="-48" cy="-30" r="${rr}" fill="${mc[1]}" opacity=".5"/><circle cx="-48" cy="-30" r="${rr*.2}" fill="${mc[0]}" opacity=".7"/>`;continue}cr+=`<circle cx="${fx(cx)}" cy="${fx(cy)}" r="${fx(rr)}" fill="${mc[1]}" opacity="${fx(Rn()*.25+.2)}"/><circle cx="${fx(cx-rr*.2)}" cy="${fx(cy-rr*.2)}" r="${fx(rr*.8)}" fill="none" stroke="${mc[0]}" stroke-width="1.2" opacity=".4"/>`}
+   if(id==="europa_moon")for(let i=0;i<9;i++){const x1=Rn()*260-130,y1=Rn()*260-130;cr+=`<path d="M${fx(x1)} ${fx(y1)}Q${fx(x1+Rn()*90-45)} ${fx(y1+Rn()*90-45)} ${fx(x1+Rn()*160-80)} ${fx(y1+Rn()*160-80)}" stroke="#a05a3a" stroke-width="${fx(Rn()*2+1)}" fill="none" opacity=".55"/>`}
+   if(id==="io_moon")for(let i=0;i<7;i++)cr+=`<circle cx="${fx(Rn()*200-100)}" cy="${fx(Rn()*200-100)}" r="${fx(Rn()*10+5)}" fill="#3a2410" opacity=".7"/>`;
+   if(id==="titan_moon")cr=`<circle r="${r[0]+14}" fill="${mc[0]}" opacity=".22"/>`;
+   body=`<g transform="translate(820 272) rotate(${ang})"><clipPath id="${u}c"><ellipse rx="${r[0]}" ry="${r[1]}"/></clipPath><ellipse rx="${r[0]+26}" ry="${r[1]+26}" fill="${mc[0]}" opacity=".08"/><ellipse rx="${r[0]}" ry="${r[1]}" fill="url(#${u}g)"/><g clip-path="url(#${u}c)">${cr}<ellipse rx="${r[0]}" ry="${r[1]}" fill="url(#${u}s)"/></g></g>`}
+  else{const pts=[...Array(11)].map((_,i)=>{const a=i*Math.PI*2/11,rx=(98+Rn()*34)*(1.18),ry=(98+Rn()*34)*.88;return [fx(Math.cos(a)*rx),fx(Math.sin(a)*ry)]});
+   body=`<g transform="translate(820 272) rotate(${fx(Rn()*60-30)})"><clipPath id="${u}c"><path d="M${pts.map(p=>p.join(" ")).join("L")}Z" /></clipPath><path d="M${pts.map(p=>p.join(" ")).join("L")}Z" fill="url(#${u}g)" stroke="${mc[0]}" stroke-opacity=".3" stroke-width="2" stroke-linejoin="round"/><g clip-path="url(#${u}c)">${[...Array(10)].map(()=>`<circle cx="${fx(Rn()*220-110)}" cy="${fx(Rn()*160-80)}" r="${fx(Rn()*16+4)}" fill="${mc[1]}" opacity="${fx(Rn()*.3+.2)}"/>`).join("")}<rect x="-170" y="-130" width="340" height="260" fill="url(#${u}s)"/></g></g>`}
+  return `<g class="ha">${cosmos("z"+id,"#020414","#0c1230",170)}<defs><radialGradient id="${u}g" cx="38%" cy="34%" r="80%"><stop offset="0" stop-color="${mc[0]}"/><stop offset="1" stop-color="${mc[1]}"/></radialGradient><radialGradient id="${u}s" cx="30%" cy="28%" r="95%"><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".78"/></radialGradient></defs>${par&&par!=="ハウメア"?`<circle cx="1180" cy="640" r="300" fill="${pc[0]}" opacity=".28"/><circle cx="1180" cy="640" r="300" fill="none" stroke="${pc[0]}" stroke-width="2" opacity=".35"/>`:""}${wm}${body}</g>`}
+ /* 恒星：光の十字と光芒 */
+ if(["vega","altair","polaris"].includes(id)){const c={vega:"#cfe0ff",altair:"#f4f6ff",polaris:"#fff0c0"}[id],u="st"+id;
+  return `<g class="ha">${cosmos("z"+id,"#020414","#0c1230",190)}<defs><radialGradient id="${u}"><stop offset="0" stop-color="${c}" stop-opacity=".9"/><stop offset=".25" stop-color="${c}" stop-opacity=".25"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></radialGradient></defs>${wm}<circle cx="820" cy="272" r="260" fill="url(#${u})"/><path d="M820 12L832 262L820 532L808 262ZM540 272L820 260L1100 272L820 284Z" fill="${c}" opacity=".55"/><path d="M640 92L826 266L1000 452L814 278ZM1000 92L826 278L640 452L814 266Z" fill="${c}" opacity=".22"/><circle cx="820" cy="272" r="22" fill="#fff"/><circle cx="820" cy="272" r="40" fill="none" stroke="${c}" stroke-width="1.5" opacity=".5"/></g>`}
+ /* 星座 */
+ const cl=CONLINES[id];let p="",l="";
+ if(cl){const sx=360,sy=300,ox=640,oy=122,P=cl.p.map(([x,y])=>[fx(ox+x*sx/100),fx(oy+y*sy/100)]);
+  l=cl.l.map(([a,b])=>`<line x1="${P[a][0]}" y1="${P[a][1]}" x2="${P[b][0]}" y2="${P[b][1]}" stroke="#c9a85a" stroke-width="2" opacity=".75"/>`).join("");
+  p=P.map(([x,y],i)=>star(x,y,i%3?5:7,"#fff6dc")).join("")}
+ else{const n=6+(id.length%3),pts=[];for(let i=0;i<n;i++)pts.push([560+i*(560/n)+((i*37)%50),140+((i*71+id.length*13)%220)]);pts.forEach(([x,y],i)=>{p+=star(x,y,6,"#fff6dc");if(i)l+=`<line x1="${pts[i-1][0]}" y1="${pts[i-1][1]}" x2="${x}" y2="${y}" stroke="#c9a85a" stroke-width="2" opacity=".7"/>`})}
+ return `<g class="ha">${cosmos("z"+id,"#020414","#141a3a",200)}<circle cx="820" cy="280" r="230" fill="none" stroke="#c9a85a" stroke-width="2" opacity=".5"/><circle cx="820" cy="280" r="250" fill="none" stroke="#c9a85a" stroke-width="1" opacity=".35" stroke-dasharray="2 10"/>${l}${p}</g>`};
 const gm=(id,c1,c2,sh)=>`${velvet("gm"+id,c1)}<g transform="translate(820 280)">${sh==="cab"?cab(c1,c2,`<ellipse cx="20" cy="20" rx="110" ry="70" fill="${c2}" opacity=".25"/>`):`<polygon points="0,-150 110,-60 80,120 -80,120 -110,-60" fill="${c1}"/><polygon points="0,-150 110,-60 0,-20" fill="${c2}" opacity=".9"/><polygon points="0,-150 -110,-60 0,-20" fill="${c2}" opacity=".55"/><polygon points="-110,-60 0,-20 -80,120" fill="${c1}" opacity=".8"/><polygon points="110,-60 0,-20 80,120" fill="${c2}" opacity=".4"/><polygon points="0,-20 80,120 -80,120" fill="${c2}" opacity=".3"/><path d="M-40 -100 L-20 -70" stroke="#fff" stroke-width="8" opacity=".7" stroke-linecap="round"/>`}</g>`;
 const SC={bishaja:()=>kz("bishaja","#0c0a08","#3a2c1c","#f8ecd8","闍"),
 manzenshahatsu:()=>kz("manzenshahatsu","#0c0a08","#3a2c1c","#f8ecd8","満"),
@@ -3134,6 +3182,81 @@ dumortierite:()=>kz("dumortierite","#0a0a0e","#2a2a3a","#f0f0ff","意"),
 painite:()=>kz("painite","#0a0a0e","#2a2a3a","#f0f0ff","稀"),
 cinnabar:()=>kz("cinnabar","#0a0a0e","#2a2a3a","#f0f0ff","朱"),
 nativegold:()=>kz("nativegold","#0a0a0e","#2a2a3a","#f0f0ff","金"),
-amaterasuite:()=>kz("amaterasuite","#0a0a0e","#2a2a3a","#f0f0ff","照")
+amaterasuite:()=>kz("amaterasuite","#0a0a0e","#2a2a3a","#f0f0ff","照"),
+takamagahara:()=>kz("takamagahara","#0c0a08","#4a3c1c","#fff0c8","天"),
+asgard:()=>kz("asgard","#0c0a08","#4a3c1c","#fff0c8","宮"),
+olympus:()=>kz("olympus","#0c0a08","#4a3c1c","#fff0c8","山"),
+heaven_christ:()=>kz("heaven_christ","#0c0a08","#4a3c1c","#fff0c8","国"),
+valhalla:()=>kz("valhalla","#0c0a08","#4a3c1c","#fff0c8","盾"),
+vaikuntha:()=>kz("vaikuntha","#0c0a08","#4a3c1c","#fff0c8","蓮"),
+kailasa:()=>kz("kailasa","#0c0a08","#4a3c1c","#fff0c8","嶺"),
+tori_ten:()=>kz("tori_ten","#0c0a08","#4a3c1c","#fff0c8","三"),
+kunlun:()=>kz("kunlun","#0c0a08","#4a3c1c","#fff0c8","崙"),
+kamuimosir:()=>kz("kamuimosir","#0c0a08","#4a3c1c","#fff0c8","神"),
+gokuraku:()=>kz("gokuraku","#0c0608","#4a2438","#ffe0ee","楽"),
+joruri:()=>kz("joruri","#0c0608","#4a2438","#ffe0ee","瑠"),
+tosotsuten:()=>kz("tosotsuten","#0c0608","#4a2438","#ffe0ee","弥"),
+myoki:()=>kz("myoki","#0c0608","#4a2438","#ffe0ee","喜"),
+fudaraku:()=>kz("fudaraku","#0c0608","#4a2438","#ffe0ee","観"),
+ryozen:()=>kz("ryozen","#0c0608","#4a2438","#ffe0ee","鷲"),
+mitsugon:()=>kz("mitsugon","#0c0608","#4a2438","#ffe0ee","密"),
+rengezo:()=>kz("rengezo","#0c0608","#4a2438","#ffe0ee","華"),
+yomi:()=>kz("yomi","#05060c","#1c1c3a","#c8c8f0","泉"),
+hades_world:()=>kz("hades_world","#05060c","#1c1c3a","#c8c8f0","冥"),
+duat:()=>kz("duat","#05060c","#1c1c3a","#c8c8f0","夜"),
+niflheim:()=>kz("niflheim","#05060c","#1c1c3a","#c8c8f0","霧"),
+helheim:()=>kz("helheim","#05060c","#1c1c3a","#c8c8f0","棺"),
+sheol:()=>kz("sheol","#05060c","#1c1c3a","#c8c8f0","陰"),
+irkalla:()=>kz("irkalla","#05060c","#1c1c3a","#c8c8f0","門"),
+mictlan:()=>kz("mictlan","#05060c","#1c1c3a","#c8c8f0","骨"),
+xibalba:()=>kz("xibalba","#05060c","#1c1c3a","#c8c8f0","闇"),
+pokunamosir:()=>kz("pokunamosir","#05060c","#1c1c3a","#c8c8f0","地"),
+hachidai:()=>kz("hachidai","#0c0404","#4a1410","#ffb8a0","獄"),
+hakkan:()=>kz("hakkan","#0c0404","#4a1410","#ffb8a0","寒"),
+naraka:()=>kz("naraka","#0c0404","#4a1410","#ffb8a0","罰"),
+gehenna:()=>kz("gehenna","#0c0404","#4a1410","#ffb8a0","炎"),
+jahannam:()=>kz("jahannam","#0c0404","#4a1410","#ffb8a0","火"),
+tokoyo:()=>kz("tokoyo","#040c08","#1c4a2c","#d0f8d8","常"),
+tirnanog:()=>kz("tirnanog","#040c08","#1c4a2c","#d0f8d8","若"),
+avalon:()=>kz("avalon","#040c08","#1c4a2c","#d0f8d8","林"),
+horai:()=>kz("horai","#040c08","#1c4a2c","#d0f8d8","蓬"),
+eden:()=>kz("eden","#040c08","#1c4a2c","#d0f8d8","園"),
+elysium:()=>kz("elysium","#040c08","#1c4a2c","#d0f8d8","野"),
+jannah:()=>kz("jannah","#040c08","#1c4a2c","#d0f8d8","園"),
+aaru:()=>kz("aaru","#040c08","#1c4a2c","#d0f8d8","麦"),
+magmell:()=>kz("magmell","#040c08","#1c4a2c","#d0f8d8","野"),
+togenkyo:()=>kz("togenkyo","#040c08","#1c4a2c","#d0f8d8","桃"),
+shambhala:()=>kz("shambhala","#040c08","#1c4a2c","#d0f8d8","雪"),
+hesperides:()=>kz("hesperides","#040c08","#1c4a2c","#d0f8d8","林"),
+nenokuni:()=>kz("nenokuni","#04100e","#1a3c38","#c8f0e8","根"),
+jotunheim:()=>kz("jotunheim","#04100e","#1a3c38","#c8f0e8","巨"),
+alfheim:()=>kz("alfheim","#04100e","#1a3c38","#c8f0e8","光"),
+svartalfheim:()=>kz("svartalfheim","#04100e","#1a3c38","#c8f0e8","黒"),
+muspelheim:()=>kz("muspelheim","#04100e","#1a3c38","#c8f0e8","炎"),
+vanaheim:()=>kz("vanaheim","#04100e","#1a3c38","#c8f0e8","海"),
+kakurezato:()=>kz("kakurezato","#04100e","#1a3c38","#c8f0e8","隠"),
+annwn:()=>kz("annwn","#04100e","#1a3c38","#c8f0e8","釜"),
+ryugu:()=>kz("ryugu","#04100e","#1a3c38","#c8f0e8","宮"),
+sanzu:()=>kz("sanzu","#08060e","#2c2444","#e0d8f8","渡"),
+yomotsuhirasaka:()=>kz("yomotsuhirasaka","#08060e","#2c2444","#e0d8f8","坂"),
+saino:()=>kz("saino","#08060e","#2c2444","#e0d8f8","石"),
+purgatory:()=>kz("purgatory","#08060e","#2c2444","#e0d8f8","浄"),
+limbo:()=>kz("limbo","#08060e","#2c2444","#e0d8f8","縁"),
+styx_river:()=>kz("styx_river","#08060e","#2c2444","#e0d8f8","川"),
+acheron:()=>kz("acheron","#08060e","#2c2444","#e0d8f8","嘆"),
+lethe:()=>kz("lethe","#08060e","#2c2444","#e0d8f8","忘"),
+gjoll:()=>kz("gjoll","#08060e","#2c2444","#e0d8f8","橋"),
+bifrost:()=>kz("bifrost","#08060e","#2c2444","#e0d8f8","虹"),
+sirat:()=>kz("sirat","#08060e","#2c2444","#e0d8f8","橋"),
+chuu:()=>kz("chuu","#08060e","#2c2444","#e0d8f8","四"),
+shumisen:()=>kz("shumisen","#03040c","#1a2650","#d0e0ff","山"),
+sanzendaisen:()=>kz("sanzendaisen","#03040c","#1a2650","#d0e0ff","千"),
+sangai:()=>kz("sangai","#03040c","#1a2650","#d0e0ff","界"),
+rokudo:()=>kz("rokudo","#03040c","#1a2650","#d0e0ff","輪"),
+jikkai:()=>kz("jikkai","#03040c","#1a2650","#d0e0ff","十"),
+ninerealms:()=>kz("ninerealms","#03040c","#1a2650","#d0e0ff","九"),
+ginnungagap:()=>kz("ginnungagap","#03040c","#1a2650","#d0e0ff","虚"),
+ashiharanonakatsukuni:()=>kz("ashiharanonakatsukuni","#03040c","#1a2650","#d0e0ff","葦"),
+midgard:()=>kz("midgard","#03040c","#1a2650","#d0e0ff","環")
 };
 

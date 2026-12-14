@@ -16,7 +16,7 @@
 "cards": [["婚","結婚","祝福された縁","#3a8a5a"],["縁","縁結び","よい出会い","#d6489a"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "名前は「魚の目をもつ者」の意味で、魚のように美しい目をもつ女神です。パーンディヤ王家の姫として生まれ、各地を征服したのちシヴァと出会って結婚したと語られます。その結婚を祝う祭りが毎年盛大に行われます。",
-"secs": [],
+"secs": [["三つの乳房の伝説","タミルの伝承では、ミーナークシは三つの乳房をもって生まれましたが、未来の夫に会ったときにその一つが消えると予言され、シヴァと出会った瞬間にそのとおりになったと語られます。"],["ミーナークシの結婚式","南インドのマドゥライでは毎年4〜5月ごろ、ミーナークシとシヴァ（スンダレーシュヴァラ）の結婚を祝う「チッティライ祭」が開かれ、町中の人が集まります。"]],
 "rel": [["ゆかりの存在",[["パールヴァティー","本来の姿","parvati"],["シヴァ","夫","shiva"]]]],
 "src": "ミーナークシ寺院の伝承、タミル語の聖典。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Meenakshi, a graceful green-skinned Hindu queen goddess holding a parrot, adorned with jewels and fish-shaped eyes, colorful temple tower behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",

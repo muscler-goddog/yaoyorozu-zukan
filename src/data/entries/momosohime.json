@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『日本書紀』によると、崇神天皇の時代に神がかりして大物主神の言葉を伝え、また謀反を予言して国の危機を救った皇女です。のちに大物主神の妻となりますが、夜にしか来ない夫の姿を見たいと願い、櫛箱の中に小さな蛇を見て驚いたため、神は恥じて三輪山に帰ってしまいます。姫は悔いて箸でみずからを突いて亡くなり、その墓が箸墓と呼ばれたと伝わります。",
-"secs": [],
+"secs": [["箸墓古墳","奈良県桜井市の箸墓古墳は、全長約280メートルの古墳時代初期の巨大な前方後円墳で、宮内庁により倭迹迹日百襲姫命の墓に治定されています。邪馬台国の女王・卑弥呼の墓とする説もありますが、定説にはなっていません。"],["三輪山の神との関係","百襲姫の夫、大物主神は、奈良の三輪山の神で、大神神社にまつられています。この神が蛇の姿で現れる話は、神が姿を見せない夜にだけ通う、という昔話の型でも語られます。"]],
 "rel": [["ゆかりの存在",[["大物主神","夫","omononushi"]]]],
 "src": "『日本書紀』崇神天皇紀、大神神社の伝承。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Yamatototohimomosohime, a solemn shrine maiden princess in white robes receiving an oracle before sacred Mount Miwa, a small white snake on a comb box, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "ヴェーダの祭りで、火に供え物を投じるときに「スヴァーハー」と唱えます。プラーナ文献や『マハーバーラタ』では、この言葉が女神となり、火の神アグニの妻とされました。供え物は彼女を通して神々に届くと考えられました。この言葉は仏教の真言の終わりにも取り入れられ、日本では「ソワカ（娑婆訶）」と唱えられています。",
-"secs": [],
+"secs": [["スカンダの誕生","『マハーバーラタ』森の巻では、火神アグニを恋い慕ったスヴァーハーが、七聖仙の妻のうちアルンダティー以外の六人の姿になって火に近づき、その結果生まれたのが軍神スカンダだと語られます。"],["真言の結びの言葉","密教の真言は、多くが「ソワカ（娑婆訶）」で終わります。もとは火に供物を捧げるときのヴェーダの掛け声で、仏教では「成就あれ」といった意味で用いられます。"]],
 "rel": [["ゆかりの存在",[["アグニ","夫","agni"],["火天","仏教でのアグニ","katen"]]]],
 "src": "『マハーバーラタ』森林の巻、『ブラフマヴァイヴァルタ・プラーナ』、ヴェーダの祭式。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Svaha, a radiant goddess beside a sacred fire altar, offerings rising as golden flames toward the heavens, original design not based on any manga, anime, film or game, no text. --ar 3:4",

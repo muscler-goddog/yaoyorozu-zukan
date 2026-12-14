@@ -16,7 +16,7 @@
 "cards": [["蝕","変わり目","光が隠れる時","#3a3a6a"],["厄","厄除け","災いを遠ざける","#5a6a8a"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "乳海攪拌で神々が不死の霊薬アムリタを分けたとき、アスラのラーフは神に化けて飲みました。太陽と月に見破られ、ヴィシュヌに首を切られましたが、首だけは不死になりました。うらみからときどき太陽と月を飲みこむのが日食・月食だといわれます。",
-"secs": [],
+"secs": [["日食・月食とラーフ","インド占星術では、ラーフとケートゥは月の通り道と太陽の通り道が交わる二つの点を表し、実際の天体ではないのに惑星のように扱われます。この点の近くで新月や満月が起こると日食・月食になるため、古くから結びつけられてきました。"],["ラーフ・カーラ","南インドを中心に、毎日およそ1時間半ずつ、ラーフの支配する不吉な時間帯「ラーフ・カーラ」があるとされ、大切な行事や旅立ちをこの時間に避ける習慣があります。"]],
 "rel": [["ゆかりの存在",[["ケートゥ","切られた胴体","ketu"],["九曜","九つの星の神","kuyo"],["スーリヤ","太陽の神","surya"],["チャンドラ","月の神","chandra"]]]],
 "src": "プラーナ文献（『バーガヴァタ・プラーナ』『ヴィシュヌ・プラーナ』ほか）、インド占星術書。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Rahu, a dark celestial demon head of Indian astrology swallowing the sun among stars, dramatic eclipse light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

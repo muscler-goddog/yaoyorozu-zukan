@@ -24,7 +24,7 @@
 "shingon": [["略拝詞（りゃくはいし）","祓へ給へ 清め給へ 守り給へ 幸へ給へ","はらえたまえ、きよめたまえ、まもりたまえ、さきわえたまえ。神社でお参りするときの短いとなえ言葉です。"]],
 "shnote": "神様の名前をとなえて感謝する方法は、各神社や本によって作法が異なります。",
 "secs": [["古事記の最初の一文","古事記は「天地初めて発けし時、高天原に成れる神の名は、天之御中主神」という一文から始まります。生まれてすぐに「身を隠した（姿を現さなくなった）」とされ、その後の神話にはほとんど登場しません。"],["北極星と妙見さま","中世以降、天之御中主神は、夜空の中心で動かない北極星を神格化した「妙見菩薩」と同じ存在と考えられるようになり、各地の妙見社でまつられました。明治時代の神仏分離で、多くの妙見社が天之御中主神をまつる神社になっています。"],["水天宮","東京・日本橋の水天宮は天之御中主神を主祭神の一柱としてまつり、安産・子授けのお宮として、戌の日には多くの妊婦さんがお参りに訪れます。"],["近年の人気","名前をとなえて感謝を伝える開運法が本やSNSで紹介され、近年あらためて人気が高まっている神様でもあります。"]],
-"rel": [["別天津神",{"$ref":"RKOTO"}],["北極星のつながり",[["7","北斗七星","n7"],["宇宙的存在","星の存在たち","sirius"]]]],
+"rel": [["別天津神",{"$ref":"RKOTO"}],["北極星のつながり",[["7","北斗七星","n7"],["宇宙的存在","星の存在たち","sirius"]]],["ゆかりの存在",[["高天原","天界・神域","takamagahara"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, the supreme deity at the center of heaven, a luminous serene figure in white ancient Japanese robes floating at the still center of a swirling starry cosmos, the North Star shining above, constellations rotating around, sacred and serene, primordial cosmos, no text, no anime style. --ar 3:4",
 "sym": "北極星、宇宙の中心"

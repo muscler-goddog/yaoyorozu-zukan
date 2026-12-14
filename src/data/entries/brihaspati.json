@@ -16,7 +16,7 @@
 "cards": [["木","木星の力","木曜日の守り","#d0a020"],["開","開運","運をひらく","#c99a00"],["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "神々（デーヴァ）の師で、祈りのことばの主とされる聖仙・神です。『リグ・ヴェーダ』にもたたえられ、インド占星術では知恵と幸運をもたらす最も良い星とされます。アスラの師シュクラと対になります。",
-"secs": [],
+"secs": [["祈りのことばの主","『リグ・ヴェーダ』では、ブリハスパティは「ブラフマナスパティ」とも呼ばれ、祈りのことばそのものを神格化した存在として、神々に力を与える祭式の主とたたえられます。"],["木曜日とグル","インドでは木曜日を「グルヴァーラ（師の日）」と呼び、木星はグル（師）とされます。木星は約12年で空を一周し、一つの星座に約1年とどまると数えます。"]],
 "rel": [["ゆかりの存在",[["九曜","九つの星の神","kuyo"],["スーリヤ","九曜の中心の太陽","surya"]]]],
 "src": "プラーナ文献（『バーガヴァタ・プラーナ』『ヴィシュヌ・プラーナ』ほか）、インド占星術書。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, ブリハスパティ (Bṛhaspati), the Navagraha deity of the planet Jupiter, seated on a celestial vehicle among stars, symbolic colors of the planet, original design not based on any manga, anime, film or game, no text. --ar 3:4",

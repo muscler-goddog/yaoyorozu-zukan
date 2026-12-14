@@ -16,7 +16,7 @@
 "cards": [["灯","灯り","道を照らす","#e07a1a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "アイルランドの昔話で、悪魔をだました男ジャックが、死後に天国にも地獄にも入れず、くり抜いたカブに燃えさしを入れた灯りを手に、今もさまよっていると語られます。夜の湿地に見える鬼火の呼び名でもあります。移民とともにアメリカへ渡り、ハロウィンのカボチャの灯りになりました。",
-"secs": [],
+"secs": [["悪魔をだましたジャック","アイルランドの昔話では、けちなジャックが悪魔をだまして木に登らせ、木に十字を刻んで降りられなくし、二度と魂をとらないと約束させました。死後、天国にも地獄にも入れなかったジャックは、悪魔にもらった燃えさしをカブの灯りに入れて歩き続けたと語られます。"],["カブからカボチャへ","アイルランドではカブをくりぬいてつくった灯りを、10月末のサウィンの夜に飾りました。19世紀に移民とともにアメリカへ渡ってからは、手に入りやすく彫りやすいカボチャが使われるようになりました。"]],
 "rel": [["ゆかりの存在",[["ウィル・オ・ウィスプ","夜の湿地の光","wisp"],["ボイタタ","夜の野の光と結びつく火の蛇","boitata"]]]],
 "src": "アイルランドの民話、イギリスの民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Jack-o'-lantern, a wandering ghostly man holding a glowing carved turnip lantern across a misty Irish bog at night, orange glow, original design not based on any manga, anime, film or game, no text. --ar 3:4",
