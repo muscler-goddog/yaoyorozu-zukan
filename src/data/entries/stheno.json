@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ヘシオドスの『神統記』に語られるゴルゴン三姉妹の一人で、名前は「力強い女」を意味します。姉妹のうちメドゥーサだけが死すべき身で、ステンノーとエウリュアレーは不死でした。ペルセウスがメドゥーサの首を取ったとき、二人の姉は彼を追いかけましたが、隠れ帽子をかぶったペルセウスを見つけることはできませんでした。",
-"secs": [],
+"secs": [["ゴルゴンの姉","ステンノーは、ゴルゴン三姉妹の一人で、名は「力強い者」を意味します。三姉妹のうち、メドゥーサだけが不死ではなく、人間のように死ぬ運命にありました。"],["ペルセウスの追跡","ペルセウスがメドゥーサの首を取ったとき、姉のステンノーとエウリュアレーは追いかけましたが、ペルセウスは神々からもらった「隠れ兜」で姿を消して逃れたとされます。"]],
 "rel": [["ゆかりの存在",[["メドゥーサ","妹","medusa"],["エウリュアレー","妹","euryale"],["ポルキュス","父","phorcys"],["ケト","母","ceto"],["ペルセウス座","メドゥーサを討った英雄の星座","perseus_con"]]]],
 "src": "ヘシオドス『神統記』、アポロドロス『ビブリオテーケー』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Neoclassical oil painting inspired by ancient Greek art, Stheno, an immortal Gorgon sister with serpent hair and bronze wings standing on a dark sea cliff, fierce but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",

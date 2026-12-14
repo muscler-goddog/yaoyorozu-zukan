@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "竜舌蘭の女神で、その樹液からつくる白い酒プルケの母とされます。神話の一つでは、ケツァルコアトルがマヤウェルを天から連れ出して地上で一本の木になりますが、追ってきた恐ろしい祖母の神々に引き裂かれ、ケツァルコアトルがその骨を埋めたところから最初の竜舌蘭が生えたといいます。四百の乳房で子どもであるプルケの神々を育てたとされます。",
-"secs": [],
+"secs": [["竜舌蘭の女神","マヤウェルは、アステカの竜舌蘭（マゲイ）の女神で、竜舌蘭の樹液から、プルケという酒がつくられます。四百の乳房をもつとされ、それぞれが酒に酔いの神になりました。"],["四百のウサギ","酒の神々は「センツォン・トトチティン（四百のウサギ）」と呼ばれ、ウサギの姿で酔いを表しました。酒は祭りの飲み物であり、神々の恵みでもありました。"]],
 "rel": [["ゆかりの存在",[["ケツァルコアトル","彼女を地上に連れ出した神","quetzalcoatl"]]]],
 "src": "『ボルジア絵文書』、『テオゴニア』（『メキシコ人の歴史』）。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Mesoamerican codex painting style with vivid mineral colors, Mayahuel, an Aztec goddess seated on a flowering agave plant holding a cup of white pulque, blue sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["讃","讃歌","才能を伸ばす","#8a8ab0"],["学","学業","知恵と学び","#2f6fd6"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "記憶の女神ムネモシュネとゼウスの九人の娘ムーサの一人です。それぞれの受けもちはローマ時代以降に定まったもので、ポリュヒュムニアは讃歌をつかさどり、ヴェールと指を口にあてたしぐさをもつ姿で表されます。",
-"secs": [],
+"secs": [["賛歌を歌う者","ポリュヒュムニアは、神々をたたえる賛歌をつかさどるムーサで、名は「多くの賛歌」を意味します。多くの絵や彫刻で、ヴェールをまとい、物思いにふける静かな姿で表されます。"],["沈黙の美","ほかのムーサが楽器や仮面をもつのに対し、ポリュヒュムニアは何ももたずに考え込む姿が多く、言葉にならない祈りや沈黙の美しさを表すとも解釈されます。"]],
 "rel": [["ゆかりの存在",[["ムーサ（ミューズ）","九人のムーサ","muses"],["ムネモシュネ","母","mnemosyne"],["アポロン","ムーサを率いる神","apollo"]]]],
 "src": "ヘシオドス『神統記』、ローマ時代以降の図像。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Polyhymnia, the Muse of 讃歌, an elegant Greek goddess holding ヴェールと指を口にあてたしぐさ, laurel wreath, soft classical light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

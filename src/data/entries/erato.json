@@ -16,7 +16,7 @@
 "cards": [["恋","恋愛詩","才能を伸ばす","#e06a8a"],["学","学業","知恵と学び","#2f6fd6"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "記憶の女神ムネモシュネとゼウスの九人の娘ムーサの一人です。それぞれの受けもちはローマ時代以降に定まったもので、エラトは恋愛詩をつかさどり、小さな竪琴をもつ姿で表されます。",
-"secs": [],
+"secs": [["愛すべき者","エラトは恋愛詩をつかさどるムーサです。名は「愛すべき者」「愛らしい者」を意味するとされます。竪琴（リラ）を手に、バラや愛の神エロスのそばに描かれることがあります。"],["ヘシオドスの九人","ムーサが九人であることは『神統記』に書かれ、エラトの名もその中にあります。ヘリコン山のふもとで舞い、歌って、神々の世界を楽しませたと語られます。"]],
 "rel": [["ゆかりの存在",[["ムーサ（ミューズ）","九人のムーサ","muses"],["ムネモシュネ","母","mnemosyne"],["アポロン","ムーサを率いる神","apollo"]]]],
 "src": "ヘシオドス『神統記』、ローマ時代以降の図像。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Eratō, the Muse of 恋愛詩, an elegant Greek goddess holding 小さな竪琴, laurel wreath, soft classical light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

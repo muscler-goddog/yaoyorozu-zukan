@@ -16,7 +16,7 @@
 "cards": [["風","風を起こす","新しい流れ","#8aa0c0"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "『詩のエッダ』「ヴァフスルーズニルの歌」で、風はどこから来るのかという問いへの答えとして語られる巨人です。天の果てに鷲の姿で座り、その翼の羽ばたきから、人々の上を吹きわたるすべての風が生まれるとされます。",
-"secs": [],
+"secs": [["死体を食べるもの","フレースヴェルグは、世界の北の果てに座る巨大な鷲で、その名は「死体を呑み込む者」を意味します。『ヴァフスルーズニルの歌』には、この鷲が翼をはばたくとき、世界に風が吹くと歌われます。"],["世界樹の鷲との関係","世界樹ユグドラシルの頂上にとまる鷲とは別の存在という説もあり、同じ鷲とする説もあります。いずれも北欧神話の風の起源を語る存在です。"]],
 "rel": [["ゆかりの存在",[["ユグドラシル","世界樹","yggdrasil"],["オーディン","問答をした神","odin"],["ラタトスク","ユグドラシルのリス","ratatoskr"]]]],
 "src": "『詩のエッダ』「ヴァフスルーズニルの歌」、スノッリ『散文のエッダ』「ギュルヴィたぶらかし」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Epic Nordic mythological scene, Hraesvelgr, a giant in the form of an immense eagle at the northern edge of the sky, wingbeats sending winds over the world, original design not based on any manga, anime, film or game, no text. --ar 3:4",

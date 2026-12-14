@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["今","今を生きる","いまこの時","#4a8a6a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "運命の女神ノルンの一人です。名前は「なりつつあるもの」を意味し、現在をあらわすと考えられています。姉妹とともに、人々の運命を木に刻むとされます。",
-"secs": [],
+"secs": [["なりつつあるもの","ヴェルザンディは、運命の女神ノルンの一人で、名は「なりつつあるもの」、つまり現在を意味するとされます。過去を表すウルズ、未来を表すスクルドとともに、三人で運命を司ります。"],["三人のノルン","『巫女の予言』20節には、世界樹の根もとの泉のそばから三人の乙女が現れ、人間の運命を刻み、定めると歌われます。北欧の人々は、運命は生まれたときに織られると考えました。"]],
 "rel": [["ゆかりの存在",[["ノルン","運命の女神たち","norns"],["ウルズ","姉妹","urd"],["スクルド","姉妹","skuld"]]]],
 "src": "『古エッダ』（巫女の予言）、スノッリ『ギュルヴィたぶらかし』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Verdandi, a young woman of fate carving runes on a wooden staff beside the world tree, green light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

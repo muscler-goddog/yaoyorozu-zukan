@@ -16,7 +16,7 @@
 "cards": [["流","カモシカの角","古代エジプトの祈り","#5a9ab0"],["健","健康","心と体","#3f9b3a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "毎年のナイル川の氾濫を始めさせる女神とされ、南の国境の町エレファンティネで、クヌム、アヌケトとともに三柱でまつられました。弓矢を持つこともあり、国境を守る狩りの女神でもありました。",
-"secs": [],
+"secs": [["ナイルの増水","サテトは、ナイル川の第一急流にあるエレファンティネ島の女神で、ナイルの増水の始まりを司ります。弓を持つ女神として、エジプトの南の国境を守りました。"],["エレファンティネの三神","エレファンティネ島では、クヌム、サテト、アヌキスの三柱が一組としてまつられ、ナイルの水と、その恵みを守る神々とされました。"]],
 "rel": [["ゆかりの存在",[["クヌム","ともにまつられた神","khnum"],["アヌケト","ともにまつられた女神","anuket"],["ハピ","ナイルの洪水の神","hapi"]]]],
 "src": "古代エジプトの神殿碑文・『死者の書』、大英博物館・メトロポリタン美術館の収蔵品解説。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Egyptian art style painting with gold and lapis, Satet, an Egyptian goddess wearing the white crown with antelope horns pouring water at the Nile cataract, original design not based on any manga, anime, film or game, no text. --ar 3:4",

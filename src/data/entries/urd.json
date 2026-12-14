@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["知","知恵","過去から学ぶ","#7a6a4a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "運命の女神ノルンの一人です。名前は「起きたこと」を意味し、過去をあらわすと考えられています。世界樹ユグドラシルの根もとにあるウルズの泉のほとりにすみ、泉の水で世界樹をうるおすといわれます。",
-"secs": [],
+"secs": [["運命の泉","ウルズは、北欧神話の運命の女神ノルンの一人で、名は「過去」「運命」を意味するとされます。『巫女の予言』には、ウルズ、ヴェルザンディ、スクルドの三姉妹が、世界樹の根もとの泉のそばに住むと歌われます。"],["木に水をやる","ノルンたちは、毎日ウルズの泉の水と白い泥を世界樹ユグドラシルにかけて、枯れないように守っていると語られます。運命は、世界を支える営みと結びついています。"]],
 "rel": [["ゆかりの存在",[["ノルン","運命の女神たち","norns"],["ヴェルザンディ","姉妹","verdandi"],["スクルド","姉妹","skuld"]]]],
 "src": "『古エッダ』（巫女の予言）、スノッリ『ギュルヴィたぶらかし』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Urd, an old wise woman of fate pouring water from a sacred well onto the roots of the world tree, original design not based on any manga, anime, film or game, no text. --ar 3:4",

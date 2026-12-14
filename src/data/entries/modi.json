@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "雷神トールの息子で、名前は勇気や激しい気持ちを意味します。伝わる話は多くありませんが、『詩のエッダ』の「ヴァフスルーズニルの歌」では、ラグナロクで神々が戦ったあと、モージとマグニが新しい世界でミョルニルを手にすると語られています。",
-"secs": [],
+"secs": [["雷神の息子","モージは、雷神トールの息子で、名は「勇気」「怒り」を意味します。兄弟にマグニがいます。"],["ラグナロクのあとで","『ヴァフスルーズニルの歌』には、世界の終わりのあと、モージとマグニが、父トールの槌ミョルニルを受けつぐと歌われます。新しい世界を守る力が、次の世代に託されます。"]],
 "rel": [["ゆかりの存在",[["トール","父","thor"],["マグニ","兄弟","magni"],["ミョルニル","受け継ぐハンマー","mjolnir"],["スルト","ラグナロクで世界を焼く巨人","surtr"]]]],
 "src": "『詩のエッダ』「ヴァフスルーズニルの歌」、『スノッリのエッダ』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Romantic 19th-century Nordic saga illustration, Modi, a brave young god holding his father's hammer in a renewed green world after the end of days, dawn over the sea, original design not based on any manga, anime, film or game, no text. --ar 3:4",

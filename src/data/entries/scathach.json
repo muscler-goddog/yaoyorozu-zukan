@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アルスター物語群で、海の向こうの「影の国」に住む女戦士です。クー・フーリンは恐ろしい道や跳ね橋を越えて弟子入りし、あらゆる武術と、彼にだけ使える魔の槍ゲイ・ボルグを授けられました。スカアハは予言の力ももち、クー・フーリンの未来を語って聞かせたといいます。",
-"secs": [],
+"secs": [["影の国の女戦士","スカアハは、スコットランド西のスカイ島とされる「影の国」にすみ、若い戦士たちに武術を教えた女戦士です。クー・フーリンも、ここで最高の技を学んだとされます。"],["ゲイボルグ","クー・フーリンの武器として名高いゲイボルグは、スカアハから授けられたとされます。教えと武器が、師から弟子へ伝わる様子は、ケルトの物語の見どころの一つです。"]],
 "rel": [["ゆかりの存在",[["クー・フーリン","弟子","cuchulainn"],["オイフェ","宿敵の女戦士","aoife"]]]],
 "src": "『エメルへの求婚』（アルスター物語群）。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Celtic illuminated manuscript inspired painting with interlace borders, Scathach, a fierce warrior woman teacher on a misty island fortress, training a young hero with spear and shield, original design not based on any manga, anime, film or game, no text. --ar 3:4",

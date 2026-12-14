@@ -16,7 +16,7 @@
 "cards": [["穂","コブラと麦穂","古代エジプトの祈り","#8aa03a"],["健","健康","心と体","#3f9b3a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "畑や穀物倉を荒らすネズミを退治するコブラは、収穫の守り神と考えられました。収穫の季節にはレネヌテトに供え物がささげられ、子どもに乳を与えて育てる女神ともされました。",
-"secs": [],
+"secs": [["収穫の蛇","レネヌテトは、エジプトの収穫の女神で、コブラの姿または、コブラの頭をもつ女性として表されます。収穫のとき、農民は彼女に最初の実りをささげました。"],["名前を与える","レネヌテトは、生まれた子に名前を与える女神とされることもあります。エジプト人は、名前が魂の大切な一部だと信じていました。"]],
 "rel": [["ゆかりの存在",[["ハピ","ナイルの洪水の神","hapi"]]]],
 "src": "古代エジプトの神殿碑文・『死者の書』、大英博物館・メトロポリタン美術館の収蔵品解説。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Egyptian art style painting with gold and lapis, Renenutet, a cobra-headed Egyptian harvest goddess nursing a child among golden wheat fields, original design not based on any manga, anime, film or game, no text. --ar 3:4",

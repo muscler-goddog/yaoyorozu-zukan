@@ -16,7 +16,7 @@
 "cards": [["再","よみがえり","眠りから再び","#5a6a3a"],["厄","厄除け","災いを遠ざける","#5a6a8a"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "古王国時代からまつられた冥界と墓地の神で、サッカラの地名は彼の名に由来するといわれます。職人の神としての面もあり、メンフィスの守護神プタハや、死と再生の神オシリスと結びつきました。毎年、神をのせた舟を引いてまわる大きな祭りが行われました。",
-"secs": [],
+"secs": [["ネクロポリスの神","ソカルは、メンフィスの墓地（サッカラ）の守り神で、ハヤブサの頭をもつ姿で表されます。「サッカラ」の地名は、ソカルの名に由来すると考えられています。"],["ソカル祭","毎年の「ソカル祭」では、ソカルの聖舟が、ネクロポリスのまわりをめぐりました。のちにはプタハやオシリスと結びついて、「プタハ・ソカル・オシリス」として崇拝されました。"]],
 "rel": [["ゆかりの存在",[["プタハ","結びついた神","ptah"],["オシリス","結びついた神","osiris"],["ホルス","同じ隼の神","horus"]]]],
 "src": "ピラミッド・テキスト、新王国時代の神殿浮き彫り（メディネト・ハブなど）。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Egyptian tomb painting style with gold leaf and lapis blue, Sokar, a falcon-headed god of the necropolis in a sacred barque, dark green and gold, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["笛","抒情詩・音楽","才能を伸ばす","#6ab06a"],["学","学業","知恵と学び","#2f6fd6"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "記憶の女神ムネモシュネとゼウスの九人の娘ムーサの一人です。それぞれの受けもちはローマ時代以降に定まったもので、エウテルペは抒情詩・音楽をつかさどり、二本の笛（アウロス）をもつ姿で表されます。",
-"secs": [],
+"secs": [["喜ばせる者","エウテルペは音楽、とくに笛（アウロス）をつかさどるムーサで、名は「よく喜ばせる者」を意味します。ローマ時代には、笛を手にした姿で表されるのが定番になりました。"],["音楽という贈り物","ムーサは、記憶の女神ムネモシュネとゼウスの娘です。古代ギリシャでは、詩や歌は記憶によって伝えられる大切な営みであり、ムーサの助けを求める言葉から、物語が始まりました。"]],
 "rel": [["ゆかりの存在",[["ムーサ（ミューズ）","九人のムーサ","muses"],["ムネモシュネ","母","mnemosyne"],["アポロン","ムーサを率いる神","apollo"]]]],
 "src": "ヘシオドス『神統記』、ローマ時代以降の図像。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Euterpē, the Muse of 抒情詩・音楽, an elegant Greek goddess holding 二本の笛（アウロス）, laurel wreath, soft classical light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

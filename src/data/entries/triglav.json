@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "12世紀のバンベルクの司教オットーの伝記に記された、シュチェチンなどでまつられた三つの頭の神です。三つの頭は天・地・冥界を治めることを表し、目隠しは人の罪を見ないためだったと説明されています。神殿には黒い馬が飼われ、占いに使われました。",
-"secs": [],
+"secs": [["三つの頭","トリグラフは、三つの頭をもつとされるスラヴの神で、名は「三つの頭」を意味します。天、地、地下の三つの世界を見渡す神と解釈されます。"],["シュチェチンの神殿","ポーランドのシュチェチンに、トリグラフをまつる神殿があったと、バンベルクの司教オットーの伝記に記されています。12世紀に、キリスト教の宣教で神殿は壊されました。"]],
 "rel": [["ゆかりの存在",[["スヴェントヴィト","西スラヴの多頭の神","svantevit"],["ヴェレス","スラヴの神","veles"]]]],
 "src": "エッボ・ヘルボルド『バンベルクのオットー伝』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Slavic folk art painting with rich embroidery colors, Triglav, a three-headed Slavic god with a silver blindfold, a black horse led between spears, misty pine forest, original design not based on any manga, anime, film or game, no text. --ar 3:4",

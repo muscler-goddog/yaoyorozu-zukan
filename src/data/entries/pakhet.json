@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "中エジプトの砂漠の谷に住むとされた雌ライオンの女神で、名前は「引き裂く者」を意味します。ハトシェプスト女王がベニ・ハサン近くに岩をくりぬいた神殿を建てて彼女をまつりました。ギリシャ人はこの神殿を「アルテミスの洞窟」と呼びました。夜の砂漠で狩りをする力は、悪いものから人を守る力とも考えられました。",
-"secs": [],
+"secs": [["引っかく者","パケトは、ライオネスの姿の女神で、名は「引き裂く者」を意味します。ナイル川の東岸、ベニ・ハサンの近くに、ハトシェプスト女王が彼女のために岩窟神殿（スペオス・アルテミドス）を築きました。"],["ギリシャのアルテミス","ギリシャ人は、この神殿の女神を狩猟の女神アルテミスと同一視し、「アルテミスの洞窟」と呼びました。名前の由来になった、遠い時代の信仰を伝えています。"]],
 "rel": [["ゆかりの存在",[["セクメト","同じ雌ライオンの女神","sekhmet"],["バステト","猫の姿の女神","bastet"],["アルテミス","同一視されたギリシャの女神","artemis"]]]],
 "src": "スペオス・アルテミドスの碑文（ハトシェプスト女王）、『コフィン・テキスト』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Egyptian tomb painting style with gold and lapis blue, Pakhet, a lioness-headed goddess hunting under stars in a desert wadi, a rock-cut temple in the cliffs, original design not based on any manga, anime, film or game, no text. --ar 3:4",
