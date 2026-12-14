@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"],["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "ハワイの伝承に登場する小さな人々で、夜のあいだに集まって石を手から手へ運び、養魚池や水路、神殿を一晩でつくり上げたと語られます。カウアイ島には「メネフネの養魚池（アレココ）」や「メネフネの水路」と呼ばれる古い遺跡が残ります。仕事のお礼にはエビや魚を好んだといいます。",
-"secs": [],
+"secs": [["メネフネの水路","カウアイ島ワイメア川のほとりには、きれいに切りそろえた石を積んだ古い水路の跡「キキアオラ（メネフネの水路）」が残っています。ハワイの人々は、これをメネフネの仕事として語り伝えてきました。"],["夜だけの働き者","伝承では、メネフネは夜のうちに仕事を終え、夜明けまでに完成できなければその仕事を放り出し、人に姿を見られることを嫌うと語られます。"]],
 "rel": [["ゆかりの存在",[["コロポックル","アイヌの伝承の小人","korpokkur"],["ドワーフ","西洋の小人","dwarf"]]]],
 "src": "ハワイの口承、T. G. スラム『ハワイの民話』。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Polynesian-inspired painting with tropical landscapes, Menehune, tiny industrious people passing stones hand to hand under moonlight to build a fishpond wall in Kauai, original design not based on any manga, anime, film or game, no text. --ar 3:4",

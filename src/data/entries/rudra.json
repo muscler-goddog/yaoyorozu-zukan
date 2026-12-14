@@ -16,7 +16,7 @@
 "cards": [["癒","病をいやす","最高の医者","#4a5a7a"],["健","健康","心と体","#3f9b3a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "『リグ・ヴェーダ』で、矢で病をもたらす恐ろしい神であると同時に、薬で病をいやす「最高の医者」とたたえられる神です。その恐ろしさとやさしさを合わせもつ性格は、のちに破壊と再生の神シヴァへと受けつがれました。",
-"secs": [],
+"secs": [["「吠える者」という名前","ルドラの名は「吠える者」「泣き叫ぶ者」などと解釈されます。嵐の神らしい恐ろしさを表した名で、『リグ・ヴェーダ』は彼の矢や怒りをおそれて、牛や人に害を向けないよう願っています。"],["シュリー・ルドラム","後のヤジュル・ヴェーダにはルドラをたたえる長い祈りの詩『シャタルドリーヤ』があり、「シュリー・ルドラム」としてシヴァをまつる儀式で今も唱えられています。"]],
 "rel": [["ゆかりの存在",[["シヴァ","のちの姿","shiva"],["伊舎那天","仏教の守護神","ishanaten"],["プーシャン","神","pushan"],["アシュヴィン双神","神","ashvins"],["マルト神群","子","maruts"]]]],
 "src": "『リグ・ヴェーダ』。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Rudra, a fierce Vedic storm god with a bow and arrows amid dark thunderclouds, wild hair, protective healing herbs at his belt, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["酒","尽きない恵み","まじめな人に福","#c83a2a"],["開","開運","運をひらく","#c99a00"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "中国の古い書物に登場する、人の言葉を理解する獣です。日本では赤い髪で酒を好む海の精とされ、能「猩々」では、親孝行な酒売りのもとに現れて酒を飲んで舞い、くんでも尽きない酒のかめを授けます。お酒の強い人を「猩々」と呼ぶのもここから来ています。",
-"secs": [],
+"secs": [["能「猩々」","能の「猩々」は、中国の揚子江のほとりに住む、親孝行の酒売り・高風が主人公です。酒の海に現れる猩々と酒を酌みかわすと、猩々は舞を舞い、くんでも尽きない酒の壺を高風に授けます。めでたい祝い事の曲として親しまれてきました。"],["猩々緋","猩々の赤い顔や髪にちなんで、鮮やかな深紅色は「猩々緋（しょうじょうひ）」と呼ばれます。戦国時代の武将が着た陣羽織などに、毛織物の猩々緋が用いられました。"]],
 "rel": [["ゆかりの存在",[["河童","水辺の妖怪","kappa"],["海坊主","海の妖怪","umibozu"]]]],
 "src": "『山海経』など中国の古書、能「猩々」。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Shojo, a joyful sea spirit with long flowing red hair dancing with a sake cup on the waves under the moon, Noh theatre inspired, original design not based on any manga, anime, film or game, no text. --ar 3:4",

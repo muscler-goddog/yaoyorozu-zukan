@@ -16,7 +16,7 @@
 "cards": [["土","土星の力","土曜日の守り","#3a3a5a"],["厄","厄除け","災いを遠ざける","#5a6a8a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "太陽神スーリヤと影の女神チャーヤーの子とされ、カラスや水牛に乗り、黒い衣をまとった姿で表されます。行いに応じて報いを与える公正な神とされ、インドでは土曜日に油を供えてその厳しさを和らげるよう祈ります。",
-"secs": [],
+"secs": [["シャニ・シングナープル","インドのマハーラーシュトラ州にあるシャニ・シングナープル村は、シャニの神像を野外にまつり、家々に鍵のかかる扉をつけない習わしで知られています。神が守るので盗みは起きないと信じられてきました。"],["サーデー・サーティ","土星は約29年半で空を一周します。インド占星術では、土星が自分の月の星座の前後を通る約7年半の期間を「サーデー・サーティ」と呼び、試練の多い時期と考えて、シャニへの祈りをささげます。"]],
 "rel": [["ゆかりの存在",[["九曜","九つの星の神","kuyo"],["スーリヤ","九曜の中心の太陽","surya"]]]],
 "src": "プラーナ文献（『バーガヴァタ・プラーナ』『ヴィシュヌ・プラーナ』ほか）、インド占星術書。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, シャニ (Śani), the Navagraha deity of the planet Saturn, seated on a celestial vehicle among stars, symbolic colors of the planet, original design not based on any manga, anime, film or game, no text. --ar 3:4",

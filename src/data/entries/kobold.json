@@ -16,7 +16,7 @@
 "cards": [["家","家の守り","日々を大切に","#7a6a5a"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "ドイツの伝承に出てくる精で、家にすんで台所の仕事などを手伝うものと、鉱山にすむものがいます。家のコボルトは大切にすれば家を助けますが、軽んじるといたずらをします。鉱山では、銀が取れそうで取れない厄介な鉱石を「コボルトのしわざ」と呼び、これが元素「コバルト」の名前の由来になりました。",
-"secs": [],
+"secs": [["家のコボルト、ヒンツェルマン","グリム兄弟の『ドイツ伝説集』には、ヒンツェルマンという名の家のコボルトの話があります。城に住みつき、数年にわたり主人一家のために働き、秘密を語ったと記されています。"],["金属の名前","コバルトの名はコボルトに由来します。ニッケルの名も、銅に似て銅が取れない鉱石「クプファーニッケル（銅の悪魔）」に由来するとされます。"]],
 "rel": [["ゆかりの存在",[["ブラウニー","家を手伝う妖精","brownie"],["ノッカー","鉱山の妖精","knocker"],["ドモヴォーイ","家の精","domovoi"]]]],
 "src": "ドイツの民間伝承、グリム兄弟『ドイツ伝説集』。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Kobold, a small earthy house and mine spirit with a lantern among glittering blue cobalt ore and a cozy German kitchen hearth, original design not based on any manga, anime, film or game, no text. --ar 3:4",

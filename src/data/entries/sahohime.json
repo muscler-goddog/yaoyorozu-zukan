@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "春をつかさどる女神で、秋の女神・竜田姫と対になります。もとは奈良の平城京の東にある佐保山の神霊で、五行説で春が東にあたることから、春の女神とされるようになりました。白くやわらかな春霞の衣をまとう若い女性の姿で思い描かれ、佐保山をつつむ春霞は佐保姫が織ったものと歌われてきました。",
-"secs": [],
+"secs": [["春と秋の対","佐保姫は春、竜田姫は秋の女神です。中国の五行思想では、春は東・青、秋は西・白とされるため、平城京の東の佐保山が春の神、西の竜田山が秋の神とされました。"],["佐保山","佐保山は奈良市北部の丘陵で、聖武天皇や光明皇后の陵がある地として知られます。『万葉集』にもたびたび詠まれ、霞や桜と結びついたイメージをもっていました。"]],
 "rel": [],
 "src": "『陽成院一宮姫君歌合』（948年）など平安時代以降の和歌、本居宣長『古事記伝』。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Sahohime, the young goddess of spring draped in a veil of white spring haze, weaving mist over soft green hills of Nara, cherry and willow, original design not based on any manga, anime, film or game, no text. --ar 3:4",

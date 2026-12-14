@@ -16,7 +16,7 @@
 "cards": [["水","水星の力","水曜日の守り","#4a9a5a"],["開","開運","運をひらく","#c99a00"],["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "月の神チャンドラの子とされ、緑の肌で表されることが多い神です。インド占星術では、知性・ことば・商売を表す星とされます。悟りを開いた仏陀（ブッダ）とは別の存在です。",
-"secs": [],
+"secs": [["月の子ブダ","プラーナ文献では、ブダは月の神チャンドラとブリハスパティの妻ターラーとの間に生まれた子とされ、のちにイラーと結ばれて、月の王統の祖プルーラヴァスをもうけたと語られます。"],["水曜日と水星","インドの水曜日は「ブダヴァーラ」で、水星のブダの日です。商売や学びごとに縁のある日とされています。"]],
 "rel": [["ゆかりの存在",[["九曜","九つの星の神","kuyo"],["スーリヤ","九曜の中心の太陽","surya"]]]],
 "src": "プラーナ文献（『バーガヴァタ・プラーナ』『ヴィシュヌ・プラーナ』ほか）、インド占星術書。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, ブダ (Budha), the Navagraha deity of the planet Mercury, seated on a celestial vehicle among stars, symbolic colors of the planet, original design not based on any manga, anime, film or game, no text. --ar 3:4",

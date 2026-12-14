@@ -16,7 +16,7 @@
 "cards": [["始","はじまり","島と人の祖","#2a8a9a"],["開","開運","運をひらく","#c99a00"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『中山世鑑』では、天の神の命を受けて天から降り、土や石、草木を運んで琉球の島々をつくったと語られます。『琉球神道記』では女神アマミキヨと男神シネリキヨが並んで登場し、その子どもたちが王、神女（ノロ）、民のはじまりになったと伝えられます。沖縄本島南部や久高島には、アマミキヨがはじめに降りた、住んだとされる聖地が残っています。",
-"secs": [],
+"secs": [["斎場御嶽","沖縄本島南部の斎場御嶽は、『琉球国由来記』で、アマミキヨがつくった御嶽の一つとされます。2000年に世界遺産「琉球王国のグスク及び関連遺産群」に登録されました。"],["ヤハラヅカサ","南城市の百名海岸には、アマミキヨが最初に上陸したと伝わる「ヤハラヅカサ」があり、沖合の久高島とともに、今も拝所として大切にされています。"]],
 "rel": [["ゆかりの存在",[["シネリキヨ","対になる神","shinerikiyo"],["ニライカナイ","神々の来るところ","niraikanai"],["キジムナー","沖縄の精霊","kijimuna"]]]],
 "src": "『琉球神道記』（袋中、1605年）、『中山世鑑』（1650年）、『おもろさうし』。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Amamikiyo, the creator goddess of the Ryukyu islands descending from the heavens over turquoise sea and coral islands, white ceremonial robes of an Okinawan priestess, original design not based on any manga, anime, film or game, no text. --ar 3:4",
