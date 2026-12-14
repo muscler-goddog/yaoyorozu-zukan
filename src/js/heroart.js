@@ -65,7 +65,7 @@ const heroArt=(id,a,b,g,ch)=>{
  const gl=cardDesign.glyph(k);
  const glyphRing=ring(16,d=>`<g transform="translate(${P(174,d)}) rotate(${d+90-135}) scale(.62) translate(-12 -12)"><path d="${gl}"/></g>`);
  const center=e.img?"":sym?`<g transform="translate(${X} ${Y}) scale(1.72) translate(-110 -104)" fill="none" stroke="url(#${u}t)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" filter="url(#${u}b)">${sym.replace(/fill="currentColor"/g,`fill="${g}"`)}</g>`
-  :`<text x="${X}" y="${Y+54}" text-anchor="middle" font-family="'Shippori Mincho B1',serif" font-weight="800" font-size="150" fill="url(#${u}t)" filter="url(#${u}b)">${ch}</text>`;
+  :"";
  return `<g class="ha" data-motif="${motif}"><defs>
   <radialGradient id="${u}bg" cx="${X}" cy="${Y}" r="760" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="${b}"/><stop offset=".45" stop-color="${a}"/><stop offset="1" stop-color="#040303"/></radialGradient>
   <radialGradient id="${u}h" cx="${X}" cy="${Y}" r="250" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="${g}" stop-opacity=".28"/><stop offset=".6" stop-color="${g}" stop-opacity=".08"/><stop offset="1" stop-color="${g}" stop-opacity="0"/></radialGradient>
@@ -84,8 +84,9 @@ const illus=(id,a,b,g,ch)=>{
  const e=byId[id]||{id,ch,kind:"",tags:[],facts:[],col:g},k=kd(e),T=e.tags||[],has2=t=>T.some(x=>x.includes(t)),f1=(e.facts&&e.facts[0]&&e.facts[0][1])||"";
  let s=cardHash(id)%2147483646+1;const R=()=>(s=s*16807%2147483647)/2147483647,f=n=>+n.toFixed(1);
  const col=e.col||g,mx=(c,t)=>hexMix(col,c,t),u="il"+id.replace(/[^\w]/g,"");
- const txt=(x,y,size,fill,op=1)=>`<text x="${x}" y="${f(y+size*.36)}" text-anchor="middle" font-family="'Shippori Mincho B1',serif" font-weight="800" font-size="${size}" fill="${fill}" opacity="${op}">${ch}</text>`;
- const medal=(x,y,r,bg,ink,ring)=>`<g><circle cx="${x}" cy="${y}" r="${r+18}" fill="${ring}" opacity=".16"/><circle cx="${x}" cy="${y}" r="${r}" fill="${bg}" stroke="${ring}" stroke-width="6"/><circle cx="${x}" cy="${y}" r="${r-12}" fill="none" stroke="${ring}" stroke-width="2" stroke-dasharray="4 7" opacity=".8"/>${txt(x,y,r*1.15,ink)}</g>`;
+ const keepCh=["文字","ルーン文字","数字"].includes(e.kind),gly=cardDesign.glyph(k);
+ const txt=(x,y,size,fill,op=1)=>keepCh?`<text x="${x}" y="${f(y+size*.36)}" text-anchor="middle" font-family="'Shippori Mincho B1',serif" font-weight="800" font-size="${size}" fill="${fill}" opacity="${op}">${ch}</text>`:"";
+ const medal=(x,y,r,bg,ink,ring)=>`<g><circle cx="${x}" cy="${y}" r="${r+18}" fill="${ring}" opacity=".16"/><circle cx="${x}" cy="${y}" r="${r}" fill="${bg}" fill-opacity="${keepCh?1:.3}" stroke="${ring}" stroke-width="6"/><circle cx="${x}" cy="${y}" r="${r-12}" fill="none" stroke="${ring}" stroke-width="2" stroke-dasharray="4 7" opacity=".8"/>${txt(x,y,r*1.15,ink)}</g>`;
  const mount=(c,y=430,o=1)=>`<path d="M0 560L0 ${y}L${f(120+R()*60)} ${y-70}L${f(260+R()*60)} ${y-20}L${f(400+R()*60)} ${y-110}L${f(560+R()*40)} ${y-30}L${f(700+R()*60)} ${y-90}L${f(880+R()*60)} ${y-10}L${f(1020+R()*60)} ${y-120}L1200 ${y-40}L1200 560Z" fill="${c}" opacity="${o}"/>`;
  const petals=(n,c)=>[...Array(n)].map(()=>{const x=f(R()*1200),y=f(R()*520),r=f(R()*10+8),rt=f(R()*360);return `<g transform="translate(${x} ${y}) rotate(${rt})"><path d="M0 0Q${-r*.6} ${-r*.8} 0 ${-r*1.6}Q${r*.6} ${-r*.8} 0 0Z" fill="${c}" opacity=".8"/></g>`}).join("");
  const flower5=(x,y,r,c1,c2)=>`<g transform="translate(${x} ${y})">${[0,1,2,3,4].map(i=>`<path d="M0 0Q${-r*.75} ${-r*.55} ${-r*.3} ${-r*1.1}Q0 ${-r*.9} 0 ${-r*.98}Q0 ${-r*.9} ${r*.3} ${-r*1.1}Q${r*.75} ${-r*.55} 0 0Z" transform="rotate(${i*72})" fill="${c1}" stroke="#fff" stroke-width="3"/>`).join("")}<circle r="${r*.38}" fill="${c2}"/></g>`;
