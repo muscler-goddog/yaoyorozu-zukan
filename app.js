@@ -1,7 +1,7 @@
 /* 八百万図鑑 app.js：scripts/build.py が src/ から作るファイル。直接編集しない */
 (()=>{
-const DATA_VER={"data/shared.json":"83b892771e","data/index.json":"59c2dd8f46","data/db.json":"126f1e1725","data/d/G000.json":"23b143e82f","data/d/G001.json":"15e4ed2c73","data/d/G002.json":"9c5ba4a86d","data/d/G003.json":"76be1d2060","data/d/G004.json":"c431b250ab","data/d/G005.json":"3ddc5864bd","data/d/G006.json":"f90addd8bc","data/d/G007.json":"4b09962161","data/d/G008.json":"1f9ba44c99","data/d/G009.json":"fea1935d1f","data/d/G010.json":"32c8cbd581","data/d/G025.json":"c1a941799a","data/d/G026.json":"d74b6f3eb6","data/d/G027.json":"fc92e74f27","data/d/G028.json":"c5d419d912","data/d/G029.json":"3951074599","data/d/G047.json":"a81b92eedd","data/d/G050.json":"e9c27fe4cb","data/d/G051.json":"4e614f2b26","data/d/G052.json":"2d84af9123","data/d/G053.json":"fb1cad3bed","data/d/G075.json":"85de0bd930","data/d/G076.json":"b62a8b23de","data/d/G077.json":"cbc7380f84","data/d/G078.json":"b59471fcd5","data/d/G100.json":"fb5bb78b5b","data/d/G101.json":"35f1bedbfa","data/d/G102.json":"e830e154e7","data/d/G103.json":"8c357c5034","data/d/G104.json":"4ddf907fce","data/d/G105.json":"418b912ee8","data/d/G125.json":"68d4c25252","data/d/G126.json":"6911335092","data/d/G150.json":"674850ffb9","data/d/G151.json":"828cd7ec76","data/d/G152.json":"267aee5a0a","data/d/G153.json":"6f8b9cb75c","data/d/G175.json":"4d7b651aac","data/d/G176.json":"d57504c584","data/d/G200.json":"d2fc97702d","data/d/G201.json":"efa0bf129a","data/d/G202.json":"ef63e59cec","data/d/G225.json":"4e41576888","data/d/G226.json":"578a90fc9f","data/d/G227.json":"73eff71b91","data/d/G228.json":"d47714a95b","data/d/G230.json":"72888ffa4f","data/d/G250.json":"66a333b23e","data/d/G255.json":"35c08f1c20","data/d/G275.json":"4872eaed2f","data/d/G300.json":"2c679b4c0f","data/d/G325.json":"914c071010","data/d/G326.json":"34f6067770","data/d/G327.json":"518202c4b3","data/d/G350.json":"62db8a364a","data/d/G351.json":"5416b5bd0b","data/d/G352.json":"67878ff725","data/d/G353.json":"8a5c9e640d","data/d/G375.json":"2555d6c029","data/d/G376.json":"06393ba252","data/d/G400.json":"9f3d510279","data/d/G401.json":"367e7bf11e","data/d/B000.json":"a31ac8567c","data/d/B001.json":"9188c7b81a","data/d/B002.json":"7d95b61202","data/d/B003.json":"329d606d33","data/d/B025.json":"22a8964874","data/d/B026.json":"61bce4532c","data/d/B027.json":"19612017f5","data/d/B028.json":"95d5dd9cf4","data/d/B029.json":"003f552bdf","data/d/B030.json":"022c8f3280","data/d/B031.json":"33a75b96ee","data/d/B032.json":"58118b91b2","data/d/B033.json":"01e1b1206c","data/d/B050.json":"90d4c5d8c0","data/d/B075.json":"f7d0c5882c","data/d/B076.json":"9fa2f34a98","data/d/B077.json":"676f2bfe13","data/d/B078.json":"924906220b","data/d/B079.json":"3191a2e7ff","data/d/B100.json":"94f817538d","data/d/B101.json":"166675895d","data/d/B125.json":"011f432c51","data/d/B126.json":"9b9f0ec6e5","data/d/B150.json":"32461b5855","data/d/B151.json":"0899305190","data/d/B152.json":"fa61cacaa2","data/d/B175.json":"068935fac8","data/d/A000.json":"8eb12ba167","data/d/A001.json":"04c77b2d14","data/d/A002.json":"e5030728ca","data/d/A003.json":"a9c2d2176a","data/d/A004.json":"8dbdd93696","data/d/A005.json":"d64704aa21","data/d/A006.json":"a5896f1673","data/d/A007.json":"affea68c95","data/d/D000.json":"2c746eaa7b","data/d/D001.json":"8a2d5589c8","data/d/D025.json":"9eeb74259e","data/d/D026.json":"2e5c08d0d6","data/d/D050.json":"7f9909df19","data/d/D051.json":"d90a8e2e21","data/d/D052.json":"a86768a363","data/d/D053.json":"18860c61a3","data/d/D075.json":"2910500284","data/d/D100.json":"504ead0762","data/d/D101.json":"4512c7b439","data/d/D102.json":"1529cbad31","data/d/D103.json":"ca6f498f89","data/d/D150.json":"57100c54b4","data/d/D151.json":"3fe49b9af6","data/d/Y000.json":"7ba561f50e","data/d/Y001.json":"f6e853f47a","data/d/Y002.json":"659c6d0564","data/d/Y003.json":"791a82b754","data/d/Y004.json":"55674a92c1","data/d/Y005.json":"662aa9319b","data/d/Y006.json":"b0fba07604","data/d/Y007.json":"a57d3a2de3","data/d/Y008.json":"f6ab87382f","data/d/Y009.json":"7b74a68155","data/d/Y010.json":"996a8e3839","data/d/Y025.json":"ffc41b4181","data/d/Y050.json":"ba25fdc237","data/d/Y051.json":"3685541a2c","data/d/Y075.json":"ed28bc8ae6","data/d/Y100.json":"5fc86b5623","data/d/Y101.json":"369c713ca2","data/d/Y125.json":"8e8096c6d0","data/d/Y126.json":"e4d07cf651","data/d/M000.json":"646f07bc04","data/d/M001.json":"d5a2078198","data/d/M002.json":"7d57fac4e1","data/d/M003.json":"e37a1f203c","data/d/M004.json":"14e6104859","data/d/K000.json":"2a7486f1f7","data/d/K001.json":"012899f802","data/d/F000.json":"26e2e893d6","data/d/F001.json":"d55c7ae610","data/d/F002.json":"fed024c73c","data/d/F003.json":"00428eabd1","data/d/F004.json":"14142c055c","data/d/U000.json":"3baca1f1bb","data/d/U025.json":"3235506023","data/d/P000.json":"61d658e61f","data/d/P001.json":"894e08d3f0","data/d/P005.json":"091289365e","data/d/P006.json":"3f8c603048","data/d/P007.json":"bc3f0ed84f","data/d/C000.json":"f5d2842d0e","data/d/C005.json":"2e45ee70c6","data/d/C006.json":"a64748b110","data/d/C007.json":"c8506160f5","data/d/C008.json":"6576512b6c","data/d/S000.json":"f7703521fe","data/d/S001.json":"67b8776566","data/d/S002.json":"b1fd978187","data/d/S003.json":"b71613718a","data/d/N000.json":"d0b62db63a","data/d/N001.json":"abd2923630","data/d/V000.json":"52c99d11bd","data/d/W000.json":"e80907cac6","data/d/Q000.json":"103c1a95f0","data/d/Z000.json":"aafe3c9277","data/d/H000.json":"8a6f151a18","data/d/E000.json":"ca97a26968","data/d/E001.json":"1eb6e0fc3e"};
-const IMGS={"img/amaterasu_card_s.webp":"img/amaterasu_card_s.webp?v=f3564ee0bd","img/amaterasu_card_l.webp":"img/amaterasu_card_l.webp?v=d8de554464","img/amaterasu_real_l.webp":"img/amaterasu_real_l.webp?v=5aba994e06","img/amenominakanushi_real_l.webp":"img/amenominakanushi_real_l.webp?v=73c3dd8550","img/amenotokotachi_real_l.webp":"img/amenotokotachi_real_l.webp?v=f6b2231637","img/amida_real_l.webp":"img/amida_real_l.webp?v=bd018e5b0b","img/arcturus_real_l.webp":"img/arcturus_real_l.webp?v=c4a657061f","img/ashuku_real_l.webp":"img/ashuku_real_l.webp?v=69cc99551b","img/batou_real_l.webp":"img/batou_real_l.webp?v=aadc9596e7","img/beelzebub_real_l.webp":"img/beelzebub_real_l.webp?v=c9154a668c","img/benzaiten_real_l.webp":"img/benzaiten_real_l.webp?v=77d3964bff","img/bishamon_real_l.webp":"img/bishamon_real_l.webp?v=2a2f1f5f7c","img/daigensui_real_l.webp":"img/daigensui_real_l.webp?v=88f4005123","img/daikoku_real_l.webp":"img/daikoku_real_l.webp?v=1be2707e3f","img/dainichi_real_l.webp":"img/dainichi_real_l.webp?v=8f2f1933fd","img/ebisu_real_l.webp":"img/ebisu_real_l.webp?v=4f394cfbe3","img/fudo_real_l.webp":"img/fudo_real_l.webp?v=474d50cdc8","img/fukujoju_real_l.webp":"img/fukujoju_real_l.webp?v=d8d19ffc1c","img/fukukenjaku_real_l.webp":"img/fukukenjaku_real_l.webp?v=b690c4bbce","img/fukurokuju_real_l.webp":"img/fukurokuju_real_l.webp?v=942bddda1c","img/gabriel_real_l.webp":"img/gabriel_real_l.webp?v=d6a910490a","img/ganesha_real_l.webp":"img/ganesha_real_l.webp?v=ea90b1f45a","img/gyoran_real_l.webp":"img/gyoran_real_l.webp?v=52e75b25c5","img/hodo_real_l.webp":"img/hodo_real_l.webp?v=9d86af9754","img/hosho_real_l.webp":"img/hosho_real_l.webp?v=70338a1b82","img/hotei_real_l.webp":"img/hotei_real_l.webp?v=20717bf20b","img/issaichiin_real_l.webp":"img/issaichiin_real_l.webp?v=077f86c430","img/iwanaga_real_l.webp":"img/iwanaga_real_l.webp?v=984a201c87","img/izanagi_real_l.webp":"img/izanagi_real_l.webp?v=2fdf0348af","img/izanami_real_l.webp":"img/izanami_real_l.webp?v=03ea6896e3","img/jofukyo_real_l.webp":"img/jofukyo_real_l.webp?v=5bb595cc56","img/juichimen_real_l.webp":"img/juichimen_real_l.webp?v=03d745cc9b","img/juntei_real_l.webp":"img/juntei_real_l.webp?v=40632d3342","img/jurojin_real_l.webp":"img/jurojin_real_l.webp?v=19c5485857","img/kaifuke_real_l.webp":"img/kaifuke_real_l.webp?v=f98b4bf51f","img/kamimusubi_real_l.webp":"img/kamimusubi_real_l.webp?v=e95ce232b5","img/kichijoten_real_l.webp":"img/kichijoten_real_l.webp?v=fb336afe64","img/konohana_real_l.webp":"img/konohana_real_l.webp?v=61ff57ff43","img/kuninotokotachi_real_l.webp":"img/kuninotokotachi_real_l.webp?v=8c47ab0edc","img/leviathan_real_l.webp":"img/leviathan_real_l.webp?v=abedcb0b7c","img/michael_real_l.webp":"img/michael_real_l.webp?v=d526171916","img/miroku_real_l.webp":"img/miroku_real_l.webp?v=aca861dc38","img/myoken_real_l.webp":"img/myoken_real_l.webp?v=5cf67142cc","img/nyoirin_real_l.webp":"img/nyoirin_real_l.webp?v=a0ac569c23","img/parvati_real_l.webp":"img/parvati_real_l.webp?v=38d31b4b8b","img/pleiades_real_l.webp":"img/pleiades_real_l.webp?v=84949af039","img/rushana_real_l.webp":"img/rushana_real_l.webp?v=4da5db60b9","img/ryujin_real_l.webp":"img/ryujin_real_l.webp?v=9dfcc40271","img/satan_real_l.webp":"img/satan_real_l.webp?v=d8d61fced3","img/sekhmet_real_l.webp":"img/sekhmet_real_l.webp?v=6e12127041","img/senju_real_l.webp":"img/senju_real_l.webp?v=c75677ebee","img/seoritsu_real_l.webp":"img/seoritsu_real_l.webp?v=0961c413bd","img/seraphim_real_l.webp":"img/seraphim_real_l.webp?v=264d4772e3","img/shaka_real_l.webp":"img/shaka_real_l.webp?v=1efb6ddf4d","img/shogunjizo_real_l.webp":"img/shogunjizo_real_l.webp?v=5792bd19e7","img/shokannon_real_l.webp":"img/shokannon_real_l.webp?v=5466149f72","img/sirius_real_l.webp":"img/sirius_real_l.webp?v=c03c2dd74a","img/suigetsu_real_l.webp":"img/suigetsu_real_l.webp?v=5be78c461c","img/taho_real_l.webp":"img/taho_real_l.webp?v=4047cd9989","img/takamimusubi_real_l.webp":"img/takamimusubi_real_l.webp?v=c8f1b2df4e","img/tamayori_real_l.webp":"img/tamayori_real_l.webp?v=5cf48e7a5a","img/tarot-empress_l.webp":"img/tarot-empress_l.webp?v=38ab0eabd5","img/tarot-fool_l.webp":"img/tarot-fool_l.webp?v=2fcdc10591","img/tarot-high-priestess_l.webp":"img/tarot-high-priestess_l.webp?v=b4dfdb0d68","img/tenkurai_real_l.webp":"img/tenkurai_real_l.webp?v=e910840ae7","img/toyotamahime_real_l.webp":"img/toyotamahime_real_l.webp?v=b741af437c","img/umashiashikabi_real_l.webp":"img/umashiashikabi_real_l.webp?v=26752f5e7a","img/utsurobune_real_l.webp":"img/utsurobune_real_l.webp?v=76b2faee79","img/watatsumi_real_l.webp":"img/watatsumi_real_l.webp?v=d1ed9fff55","img/yakuo_real_l.webp":"img/yakuo_real_l.webp?v=a240d86e95","img/yakushi_real_l.webp":"img/yakushi_real_l.webp?v=ee4537f358","img/yoryu_real_l.webp":"img/yoryu_real_l.webp?v=78192554fa"};
+const DATA_VER={"data/shared.json":"ad61cc683c","data/index.json":"635c4a62eb","data/db.json":"d1a4e59224","data/d/G000.json":"3badb1fade","data/d/G001.json":"bcc42d1c83","data/d/G002.json":"d845623f5b","data/d/G003.json":"76be1d2060","data/d/G004.json":"f665ba2101","data/d/G005.json":"3ddc5864bd","data/d/G006.json":"36fcda9462","data/d/G007.json":"e35e4adecf","data/d/G008.json":"ce0ac1092f","data/d/G009.json":"d93b1fcc89","data/d/G010.json":"3defdc9d93","data/d/G011.json":"a7267114c2","data/d/G012.json":"29f760f322","data/d/G013.json":"a3fa7ff551","data/d/G025.json":"dad6f9d150","data/d/G026.json":"b605f94218","data/d/G027.json":"fc92e74f27","data/d/G028.json":"962ab7a9ef","data/d/G029.json":"3951074599","data/d/G047.json":"8ba895b63d","data/d/G050.json":"b497251898","data/d/G051.json":"db5675f29f","data/d/G052.json":"12cc3df25e","data/d/G053.json":"c9b7bebf4f","data/d/G075.json":"433855bcb8","data/d/G076.json":"b62a8b23de","data/d/G077.json":"cbc7380f84","data/d/G078.json":"b59471fcd5","data/d/G100.json":"43bb4d69f5","data/d/G101.json":"35f1bedbfa","data/d/G102.json":"d9d72c692f","data/d/G103.json":"dc0ca24222","data/d/G104.json":"7dad56cf09","data/d/G105.json":"e9e3a01747","data/d/G125.json":"ba20625550","data/d/G126.json":"6911335092","data/d/G150.json":"3e1fc34efa","data/d/G151.json":"197f692a1b","data/d/G152.json":"305ae45452","data/d/G153.json":"6f8b9cb75c","data/d/G175.json":"7c8c5d9b51","data/d/G176.json":"d57504c584","data/d/G200.json":"d2fc97702d","data/d/G201.json":"efa0bf129a","data/d/G202.json":"ef63e59cec","data/d/G225.json":"4e41576888","data/d/G226.json":"578a90fc9f","data/d/G227.json":"73eff71b91","data/d/G228.json":"d47714a95b","data/d/G230.json":"72888ffa4f","data/d/G250.json":"66a333b23e","data/d/G255.json":"35c08f1c20","data/d/G275.json":"4872eaed2f","data/d/G300.json":"2c679b4c0f","data/d/G325.json":"914c071010","data/d/G326.json":"34f6067770","data/d/G327.json":"518202c4b3","data/d/G350.json":"62db8a364a","data/d/G351.json":"11ce1e8fcf","data/d/G352.json":"67878ff725","data/d/G353.json":"8a5c9e640d","data/d/G375.json":"2555d6c029","data/d/G376.json":"06393ba252","data/d/G400.json":"5b5f111e2b","data/d/G401.json":"3982f9bd45","data/d/B000.json":"d693aad2b7","data/d/B001.json":"fc594a2a3f","data/d/B002.json":"51f1cc3b96","data/d/B003.json":"58e9c7aef2","data/d/B025.json":"d72ed9c361","data/d/B026.json":"61bce4532c","data/d/B027.json":"19612017f5","data/d/B028.json":"95d5dd9cf4","data/d/B029.json":"003f552bdf","data/d/B030.json":"022c8f3280","data/d/B031.json":"33a75b96ee","data/d/B032.json":"58118b91b2","data/d/B033.json":"5953b3615b","data/d/B050.json":"54c952bb58","data/d/B075.json":"bf3919c83d","data/d/B076.json":"7a2b50a760","data/d/B077.json":"7779b3e77f","data/d/B078.json":"d2caafe5d6","data/d/B079.json":"e9892f3a65","data/d/B100.json":"1c74e43d6d","data/d/B101.json":"fcfbddfbb6","data/d/B125.json":"0d199ed746","data/d/B126.json":"ddcebdb1e9","data/d/B150.json":"5f78bd2d88","data/d/B151.json":"0899305190","data/d/B152.json":"fa61cacaa2","data/d/B175.json":"85e3c6f7c1","data/d/A000.json":"29f429d502","data/d/A001.json":"f453167722","data/d/A002.json":"e5030728ca","data/d/A003.json":"a9c2d2176a","data/d/A004.json":"8dbdd93696","data/d/A005.json":"d64704aa21","data/d/A006.json":"a5896f1673","data/d/A007.json":"affea68c95","data/d/D000.json":"1e7db8f854","data/d/D001.json":"be68869407","data/d/D025.json":"29dc2a99a9","data/d/D026.json":"06ce0a127c","data/d/D050.json":"7f9909df19","data/d/D051.json":"d90a8e2e21","data/d/D052.json":"a86768a363","data/d/D053.json":"18860c61a3","data/d/D075.json":"2910500284","data/d/D100.json":"ac646985cb","data/d/D101.json":"0ff19fe052","data/d/D102.json":"556f605709","data/d/D103.json":"d4447b4d03","data/d/D150.json":"57100c54b4","data/d/D151.json":"3fe49b9af6","data/d/Y000.json":"c66c740734","data/d/Y001.json":"211501110d","data/d/Y002.json":"69c3d31310","data/d/Y003.json":"7d75681938","data/d/Y004.json":"49b9d252b0","data/d/Y005.json":"69aaab7ff4","data/d/Y006.json":"2f7663273c","data/d/Y007.json":"03188cfd1c","data/d/Y008.json":"d0049bc469","data/d/Y009.json":"5b68782e60","data/d/Y010.json":"bed167c2cd","data/d/Y011.json":"3619fcb6fd","data/d/Y012.json":"b1871372c0","data/d/Y013.json":"98e32328fd","data/d/Y014.json":"91ca118b1b","data/d/Y025.json":"8b69b20ff3","data/d/Y050.json":"d3ef783ef4","data/d/Y051.json":"f9ccffdbfb","data/d/Y075.json":"8b4b56fc9d","data/d/Y100.json":"af98fa5efc","data/d/Y101.json":"16c9a66707","data/d/Y125.json":"cdb84b9e2b","data/d/Y126.json":"c2bcc5b333","data/d/M000.json":"417c64d3f4","data/d/M001.json":"0a6778aa77","data/d/M002.json":"1b5061d413","data/d/M003.json":"e37a1f203c","data/d/M004.json":"14e6104859","data/d/K000.json":"74b65a2632","data/d/K001.json":"012899f802","data/d/F000.json":"2f594f549f","data/d/F001.json":"4d125d574f","data/d/F002.json":"fed024c73c","data/d/F003.json":"00428eabd1","data/d/F004.json":"14142c055c","data/d/U000.json":"3baca1f1bb","data/d/U025.json":"3235506023","data/d/U050.json":"dbf1676bd4","data/d/U051.json":"56ef518d3f","data/d/U052.json":"f8c317996b","data/d/U053.json":"67af4bd69a","data/d/U054.json":"80e7a062b1","data/d/U055.json":"cafcf4c119","data/d/U056.json":"fd4a00d0a2","data/d/U057.json":"57eb054f6c","data/d/P000.json":"4f0e760759","data/d/P001.json":"894e08d3f0","data/d/P005.json":"091289365e","data/d/P006.json":"3f8c603048","data/d/P007.json":"bc3f0ed84f","data/d/C000.json":"f884b1d1af","data/d/C005.json":"8615150138","data/d/C006.json":"5ac112dc33","data/d/C007.json":"c8506160f5","data/d/C008.json":"6576512b6c","data/d/S000.json":"d3f4efe446","data/d/S001.json":"b218fe7a38","data/d/S002.json":"dfce835e8c","data/d/S003.json":"e8170a2f3f","data/d/S004.json":"72bb932864","data/d/S005.json":"353f46ff35","data/d/S006.json":"5b7982af13","data/d/S007.json":"d8178b6f7f","data/d/N000.json":"d0b62db63a","data/d/N001.json":"abd2923630","data/d/V000.json":"52c99d11bd","data/d/W000.json":"e80907cac6","data/d/Q000.json":"103c1a95f0","data/d/Z000.json":"aafe3c9277","data/d/H000.json":"954d8ab6cb","data/d/H001.json":"7225eb127a","data/d/E000.json":"16c3250312","data/d/E001.json":"a4e86c6e5a","data/d/L000.json":"8cd1a2825f","data/d/L001.json":"ba8310d9d4","data/d/L002.json":"ff86a7c12a","data/d/R000.json":"527dd191fa","data/d/R001.json":"e851d8d5aa","data/d/O000.json":"deba0b734f","data/d/O001.json":"a01667de7e","data/d/T000.json":"b365c1197d","data/d/T001.json":"4480c1c349","data/d/I000.json":"aa3bffa172","data/d/J000.json":"11ed4fad7f","data/d/J001.json":"7e4ce5502d","data/d/J002.json":"31751c4e10","data/d/X000.json":"5da867a4d3","data/d/X001.json":"6567d922b3"};
+const IMGS={"img/amaterasu_card_s.webp":"img/amaterasu_card_s.webp?v=f3564ee0bd","img/amaterasu_card_l.webp":"img/amaterasu_card_l.webp?v=d8de554464","img/amaterasu_normal_card_s.webp":"img/amaterasu_normal_card_s.webp?v=5f4b806b4b","img/amaterasu_normal_card_l.webp":"img/amaterasu_normal_card_l.webp?v=8059d5be11","img/amaterasu_real_l.webp":"img/amaterasu_real_l.webp?v=5aba994e06","img/amenominakanushi_real_l.webp":"img/amenominakanushi_real_l.webp?v=73c3dd8550","img/amenotokotachi_real_l.webp":"img/amenotokotachi_real_l.webp?v=f6b2231637","img/amida_real_l.webp":"img/amida_real_l.webp?v=bd018e5b0b","img/arcturus_real_l.webp":"img/arcturus_real_l.webp?v=c4a657061f","img/ashuku_real_l.webp":"img/ashuku_real_l.webp?v=69cc99551b","img/batou_real_l.webp":"img/batou_real_l.webp?v=aadc9596e7","img/beelzebub_real_l.webp":"img/beelzebub_real_l.webp?v=c9154a668c","img/benzaiten_real_l.webp":"img/benzaiten_real_l.webp?v=77d3964bff","img/bishamon_real_l.webp":"img/bishamon_real_l.webp?v=2a2f1f5f7c","img/daigensui_real_l.webp":"img/daigensui_real_l.webp?v=88f4005123","img/daikoku_real_l.webp":"img/daikoku_real_l.webp?v=1be2707e3f","img/dainichi_real_l.webp":"img/dainichi_real_l.webp?v=8f2f1933fd","img/ebisu_real_l.webp":"img/ebisu_real_l.webp?v=4f394cfbe3","img/fudo_real_l.webp":"img/fudo_real_l.webp?v=474d50cdc8","img/fukujoju_real_l.webp":"img/fukujoju_real_l.webp?v=d8d19ffc1c","img/fukukenjaku_real_l.webp":"img/fukukenjaku_real_l.webp?v=b690c4bbce","img/fukurokuju_real_l.webp":"img/fukurokuju_real_l.webp?v=942bddda1c","img/gabriel_real_l.webp":"img/gabriel_real_l.webp?v=d6a910490a","img/ganesha_real_l.webp":"img/ganesha_real_l.webp?v=ea90b1f45a","img/gyoran_real_l.webp":"img/gyoran_real_l.webp?v=52e75b25c5","img/hodo_real_l.webp":"img/hodo_real_l.webp?v=9d86af9754","img/hosho_real_l.webp":"img/hosho_real_l.webp?v=70338a1b82","img/hotei_real_l.webp":"img/hotei_real_l.webp?v=20717bf20b","img/issaichiin_real_l.webp":"img/issaichiin_real_l.webp?v=077f86c430","img/iwanaga_real_l.webp":"img/iwanaga_real_l.webp?v=984a201c87","img/izanagi_real_l.webp":"img/izanagi_real_l.webp?v=2fdf0348af","img/izanami_real_l.webp":"img/izanami_real_l.webp?v=03ea6896e3","img/jofukyo_real_l.webp":"img/jofukyo_real_l.webp?v=5bb595cc56","img/juichimen_real_l.webp":"img/juichimen_real_l.webp?v=03d745cc9b","img/juntei_real_l.webp":"img/juntei_real_l.webp?v=40632d3342","img/jurojin_real_l.webp":"img/jurojin_real_l.webp?v=19c5485857","img/kaifuke_real_l.webp":"img/kaifuke_real_l.webp?v=f98b4bf51f","img/kamimusubi_real_l.webp":"img/kamimusubi_real_l.webp?v=e95ce232b5","img/kichijoten_real_l.webp":"img/kichijoten_real_l.webp?v=fb336afe64","img/konohana_real_l.webp":"img/konohana_real_l.webp?v=61ff57ff43","img/kuninotokotachi_real_l.webp":"img/kuninotokotachi_real_l.webp?v=8c47ab0edc","img/leviathan_real_l.webp":"img/leviathan_real_l.webp?v=abedcb0b7c","img/michael_real_l.webp":"img/michael_real_l.webp?v=d526171916","img/miroku_real_l.webp":"img/miroku_real_l.webp?v=aca861dc38","img/myoken_real_l.webp":"img/myoken_real_l.webp?v=5cf67142cc","img/nyoirin_real_l.webp":"img/nyoirin_real_l.webp?v=a0ac569c23","img/parvati_real_l.webp":"img/parvati_real_l.webp?v=38d31b4b8b","img/pleiades_real_l.webp":"img/pleiades_real_l.webp?v=84949af039","img/rushana_real_l.webp":"img/rushana_real_l.webp?v=4da5db60b9","img/ryujin_real_l.webp":"img/ryujin_real_l.webp?v=9dfcc40271","img/satan_real_l.webp":"img/satan_real_l.webp?v=d8d61fced3","img/sekhmet_real_l.webp":"img/sekhmet_real_l.webp?v=6e12127041","img/senju_real_l.webp":"img/senju_real_l.webp?v=c75677ebee","img/seoritsu_real_l.webp":"img/seoritsu_real_l.webp?v=0961c413bd","img/seraphim_real_l.webp":"img/seraphim_real_l.webp?v=264d4772e3","img/shaka_real_l.webp":"img/shaka_real_l.webp?v=1efb6ddf4d","img/shogunjizo_real_l.webp":"img/shogunjizo_real_l.webp?v=5792bd19e7","img/shokannon_real_l.webp":"img/shokannon_real_l.webp?v=5466149f72","img/sirius_real_l.webp":"img/sirius_real_l.webp?v=c03c2dd74a","img/suigetsu_real_l.webp":"img/suigetsu_real_l.webp?v=5be78c461c","img/taho_real_l.webp":"img/taho_real_l.webp?v=4047cd9989","img/takamimusubi_real_l.webp":"img/takamimusubi_real_l.webp?v=c8f1b2df4e","img/tamayori_real_l.webp":"img/tamayori_real_l.webp?v=5cf48e7a5a","img/tarot-emperor_l.webp":"img/tarot-emperor_l.webp?v=2c70d3e69d","img/tarot-empress_l.webp":"img/tarot-empress_l.webp?v=38ab0eabd5","img/tarot-fool_l.webp":"img/tarot-fool_l.webp?v=2fcdc10591","img/tarot-hierophant_l.webp":"img/tarot-hierophant_l.webp?v=7ebdbe055a","img/tarot-high-priestess_l.webp":"img/tarot-high-priestess_l.webp?v=b4dfdb0d68","img/tarot-lovers_l.webp":"img/tarot-lovers_l.webp?v=2f7c9a9f5f","img/tarot-magician_l.webp":"img/tarot-magician_l.webp?v=54465de1f3","img/tenkurai_real_l.webp":"img/tenkurai_real_l.webp?v=e910840ae7","img/toyotamahime_real_l.webp":"img/toyotamahime_real_l.webp?v=b741af437c","img/umashiashikabi_real_l.webp":"img/umashiashikabi_real_l.webp?v=26752f5e7a","img/utsurobune_real_l.webp":"img/utsurobune_real_l.webp?v=76b2faee79","img/watatsumi_real_l.webp":"img/watatsumi_real_l.webp?v=d1ed9fff55","img/yakuo_real_l.webp":"img/yakuo_real_l.webp?v=a240d86e95","img/yakushi_real_l.webp":"img/yakushi_real_l.webp?v=ee4537f358","img/yoryu_real_l.webp":"img/yoryu_real_l.webp?v=78192554fa"};
 const dataFetch=p=>fetch(p+(DATA_VER[p]?"?v="+DATA_VER[p]:""),{priority:"high"}).then(r=>{if(!r.ok)throw new Error(p+" "+r.status);return r.json()});
 Promise.all([dataFetch("data/shared.json"),dataFetch("data/index.json")]).then(([DATA_SHARED_RAW,DATA_INDEX])=>{
 {
@@ -25,12 +25,19 @@ const DATA_SHARED={};
 const dataRef=v=>Array.isArray(v)?v.map(dataRef):v&&typeof v==="object"?("$ref" in v?DATA_SHARED[v.$ref]:"$myth" in v?myth(v.$myth):Object.fromEntries(Object.entries(v).map(([k,x])=>[k,dataRef(x)]))):v;
 for(const k in DATA_SHARED_RAW)DATA_SHARED[k]=dataRef(DATA_SHARED_RAW[k]);
 const {LIGHT,SHADOW,KM}=DATA_SHARED;
+// 旧分類名と保存済みの選択を同じ表示名に揃える。
+const displayKind=k=>k==="哲学"?"思想・智慧":k;
 const E=DATA_INDEX.e.map(dataRef);
+for(const e of E)if(e.kind!==displayKind(e.kind)){
+ e.kind=displayKind(e.kind);
+ e.tags=e.tags.map(displayKind);
+ e.facts=e.facts.map(([key,value])=>[key,key==="分類"?value.replace(/^哲学（/,"思想・智慧（"):value]);
+}
 const SYM={},PROF={};
 /* 光・影のエネルギー（キーワードと個別指定 energy から） */
 {const X=DATA_INDEX.x;for(const e of E){const x=X[e.id]||[[],[]];const l=[...new Set([...e.keys.map(k=>KM[k]).filter(Boolean),...x[0]])];e.en=LIGHT.map(a=>a[0]).filter(n=>l.includes(n));e.sh=SHADOW.map(a=>a[0]).filter(n=>x[1].includes(n))}}
 /* 図鑑番号順（若い番号ほど格が高い） */
-const NOPFX="GBADYMKFUPCSNVWQZHE";
+const NOPFX="GBADYMKFUPCSNVWQZHELROTIJX";
 for(const e of E)e.no=e.no||"";
 E.sort((a,b)=>{const pa=a.no?NOPFX.indexOf(a.no[0]):99,pb=b.no?NOPFX.indexOf(b.no[0]):99;return pa-pb||(a.no<b.no?-1:a.no>b.no?1:0)});
 /* 詳細の読み込み */
@@ -59,6 +66,8 @@ const dataError=retry=>{$("app").innerHTML=`<main class="wrap"><p>データを�
 /* ---------- common energy / theme vocabulary ---------- */
 const NE=[["愛","愛","#d6489a"],["慈悲","慈","#c87ab0"],["癒やし","癒","#3f9b3a"],["勇気","勇","#d23a1c"],["守護","守","#6a7a9a"],["浄化","浄","#3a9ab0"],["豊かさ","豊","#c99a00"],["調和","和","#3f9b8a"],["智慧","智","#2f6fd6"],["自由","翔","#4aa8d0"],["変容","変","#8e3fa8"],["成長","育","#6aa83a"],["決断力","断","#c0402a"],["生命力","生","#e07a2a"],["直感","感","#6a5ad0"],["幸運","福","#e0a020"]];
 const NT=[["恐れ","恐","#4a4a7a"],["不安","憂","#4a5a7a"],["執着","執","#7a3a4a"],["孤独","孤","#4a5a6a"],["自己否定","否","#5a4a6a"],["自己受容","受","#5a7a5a"],["怒り","怒","#a8203a"],["嫉妬","嫉","#7a2a7a"],["欲望","欲","#8a5a1a"],["依存","依","#7a5a3a"],["傲慢","傲","#8a3a2a"],["怠惰","怠","#6a6a4a"],["人間関係","関","#8a4a6a"],["過去","昔","#6a5a3a"],["試練","試","#8a4a1a"],["迷い","迷","#5a5a6a"],["悲しみ","悲","#3a5a7a"]];
+NE.push(["感謝","謝","#cc7857"],["希望","望","#d7a533"],["安らぎ","安","#4a9c92"]);
+NT.push(["後悔","悔","#88608a"],["焦り","焦","#bc6546"],["無気力","休","#598292"]);
 const ENP={"愛":"大切な人とのつながりを深めたいとき","慈悲":"自分や誰かにやさしくなりたいとき","癒やし":"心や体を休めて回復したいとき","勇気":"一歩をふみ出す力がほしいとき","守護":"見守られている安心がほしいとき","浄化":"悪い流れを断ち、気持ちを切りかえたいとき","豊かさ":"仕事や暮らしの実りを願うとき","調和":"心や人との関係をおだやかにととのえたいとき","智慧":"物事の本質を見きわめたいとき","自由":"しがらみから離れて身軽になりたいとき","変容":"生まれ変わるような変化を迎えるとき","成長":"学びや技を伸ばしたいとき","決断力":"迷いを断ち切って決めたいとき","生命力":"元気と活力を取り戻したいとき","直感":"内なる声に耳を傾けたいとき","幸運":"新しいことを始め、運を呼びこみたいとき"};
 const THP={"恐れ":"恐れで身動きがとれないとき","不安":"先の見えない不安を抱えているとき","執着":"手放せない思いにとらわれているとき","孤独":"ひとりきりだと感じるとき","自己否定":"自分を責めてしまうとき","自己受容":"ありのままの自分を認めたいとき","怒り":"怒りに振りまわされそうなとき","嫉妬":"人と比べて苦しくなるとき","欲望":"欲に流されそうなとき","依存":"何かに頼りすぎていると感じるとき","傲慢":"おごりや慢心に気づきたいとき","怠惰":"怠け心に負けそうなとき","人間関係":"人との関係に悩んでいるとき","過去":"過去の出来事や別れと向き合いたいとき","試練":"大きな試練の中にいるとき","迷い":"どの道を選ぶべきか迷うとき","悲しみ":"悲しみの中にいるとき"};
 ;(()=>{const OE={"幸運":"幸運","豊かさ":"豊かさ","愛・ご縁":"愛","知恵":"智慧","勇気":"勇気","癒やし":"癒やし","守護":"守護","浄化":"浄化","変化・再生":"変容","直感":"直感","遊び心":"自由","安らぎ":"調和"};
@@ -115,17 +124,37 @@ for(const e of E)e.at=attrsOf(e);
  ・awe のカテゴリ（神獣・霊獣）は、ng の語や「戒め」の象徴（ngCards）をもつもの（凶兆・怪物の伝承）を対象外
  ・strict のカテゴリ（妖怪）は、畏怖・凶兆の語（ng）や影のテーマ（strictShadow）がなく、名前・説明・タグ・象徴の見出しに語句があるものだけ
  ・占い（fortune：タロットカード）は正位置の意味の語句で判定 */
-const NAYAMI=DATA_SHARED.NAYAMI||[],NYR=DATA_SHARED.NAYAMI_RULE||{};
+ATTR.push(["空","空","#bfc9dc"],["魂","魂","#cb7aba"],["音","音","#56a7b8"]);
+const topicNames={"感謝":["カーネーション","ミモザ","花水木","付喪神","荒神さま","奥津日子神・奥津比売命","分福茶釜","波小僧"],"希望":["星","パンドラ","レミエル","弥勒菩薩","アイリス","連翹","エメラルド","オパール","トパーズ","アマゾナイト"],"安らぎ":["月光菩薩","白衣観音","涅槃仏","無憂徳仏","ラベンダー","ラリマー","プレナイト","レピドライト","エンジェライト","ハウライト"],"後悔":["三十五仏","ファヌエル","ダクシャ","禍津日神","直毘神","瀬織津姫","油赤子","叢原火","百々目鬼"],"焦り":["ロノ","ロンゴ","節制","スモーキークォーツ","クリソコラ","ブルーレースアゲート","水月観音","能静観音","滝見観音"],"無気力":["宇摩志阿斯訶備比古遅神","カーネリアン","ブラッドストーン","アパタイト","ルビーインゾイサイト","トルマリン","ワンドのエース","太陽","スーリヤ","アポロン","天照大御神","太陽","ベルフェゴール"],"空":["大日如来","普賢王如来","虚空蔵菩薩","五大虚空蔵菩薩","法界虚空蔵菩薩","般若心経","金剛般若経","龍樹菩薩","須菩提","天之御中主神","カオス","ウラノス","アイテール","ディヤウス","アディティ","アヌ","テングリ","オロルン","ニャメ","ワカン・タンカ","モルダバイト","セレスタイト","ギベオン","リビアングラス","第7チャクラ","フラワーオブライフ","メタトロンキューブ"],"魂":["伊邪那美命","ハデス","プシュケ","タナトス","ヘル","オシリス","アヌビス","ヤマ","閻魔大王","十王","地蔵菩薩","六地蔵","ミクトランテクートリ","ミクテカシワトル","孟婆","フラワシ","アズラエル","守護天使","座敷童子","船幽霊","鬼火","ふらり火","遺念火","バンシー","デュラハン","気","プラーナ","マナ","オーラ","鬼灯","曼珠沙華","琥珀","アンモライト","ジェット","死神","審判"],"音":["音叉","倍音","シンギングボウル","鐘","ソルフェジオ周波数","シューマン共振","金剛鈴","第5チャクラ","弁財天","市杵島姫命","天宇受売命","一言主大神","天児屋命","妙音菩薩","天鼓雷音如来","妙音仏","最勝音仏","梵音仏","摩羅伽","緊那羅","乾闥婆","伎芸天","雲中供養菩薩","二十五菩薩","アポロン","ムーサ","エウテルペ","エコー","パン","ブラギ","ヘイムダル","ワイナミョイネン","サラスヴァティー","クリシュナ","ガンダルヴァ","ナーラダ","ダグザ","ココペリ","ガブリエル","イスラーフィール","サンダルフォン","アムドゥスキアス","迦陵頻伽","山彦","小豆洗い","鳴釜","狸囃子","琴古主","琵琶牧々","三味長老","木魚達磨","算盤坊主","ローレライ","ネック"]};
+const topicBase=n=>n.replace(/（.*$/,"").trim();
+const applyTopics=e=>{
+ const name=topicBase(e.name);
+ if(e.scriptType)return;
+ if(e.kind==="感情"){
+  if(NT.some(([n])=>n===name)&&!e.sh.includes(name))e.sh.push(name);
+  if(NE.some(([n])=>n===name)&&!e.en.includes(name))e.en.push(name);
+ }
+ for(const [k,names] of Object.entries(topicNames)){
+  if(!(names.includes(name)||names.includes(e.name)||k==="空"&&e.kind==="宇宙的存在"||k==="音"&&e.kind==="音・周波数"))continue;
+  if(e.fortune&&e.kind!=="タロットカード")continue;
+  if(["星","節制","死神","ワンドのエース"].includes(name)&&e.kind!=="タロットカード")continue;
+  const list=["空","魂","音"].includes(k)?e.at:["後悔","焦り","無気力"].includes(k)?e.sh:e.en;
+  if(!list.includes(k))list.push(k);
+ }
+};
+E.forEach(applyTopics);
+const newNeeds=[{"name":"執着・手放したい思いがある","col":"#b79853","names":["愛染明王","不動明王","水天","瀬織津姫","レピドライト","スモーキークォーツ","死神","悪魔"],"themes":[]},{"name":"迷いを断ち切り、決断したい","col":"#b79853","names":["不動明王","文殊菩薩","タイガーアイ","アテナ","猿田毘古神","ウプウアウト","恋人","正義"],"themes":[]},{"name":"自分らしくありたい・自信を持ちたい","col":"#b79853","names":["アフロディテ","ローズクォーツ","インカローズ","アポロン","天照大御神","スーリヤ","女帝","力"],"themes":[]},{"name":"新しい始まり・転機を迎えたい","col":"#b79853","names":["ガネーシャ","ヤヌス","ヘルメス","シトリン","ラピスラズリ","愚者","運命の輪","魔術師"],"themes":[]},{"name":"漠然とした不安や恐れがある","col":"#a089bf","names":[],"themes":["不安","恐れ"]},{"name":"怒りやイライラが抑えられない","col":"#a089bf","names":[],"themes":["怒り"]},{"name":"過去の失敗や後悔を引きずっている","col":"#a089bf","names":[],"themes":["後悔"]},{"name":"心も体も疲れ果てて動けない","col":"#a089bf","names":[],"themes":["無気力","安らぎ"]},{"name":"選択肢の前で迷い・決められない","col":"#a089bf","names":[],"themes":["迷い","決断力"]},{"name":"人との比較や嫉妬で苦しい","col":"#a089bf","names":[],"themes":["嫉妬"]},{"name":"手放したい執着や未練がある","col":"#a089bf","names":[],"themes":["執着"]},{"name":"自信がなく・自分を責めてしまう","col":"#a089bf","names":[],"themes":["自己否定","自己受容"]},{"name":"孤独感や疎外感を感じている","col":"#a089bf","names":[],"themes":["孤独"]},{"name":"人間関係や言葉の行き違いに疲れた","col":"#a089bf","names":[],"themes":["人間関係"]},{"name":"悪い流れや不運が続いている気がする","col":"#a089bf","names":[],"themes":["浄化","幸運"]},{"name":"モヤモヤして気力が湧かない","col":"#a089bf","names":[],"themes":["無気力"]}];
+const NAYAMI=[...DATA_SHARED.NAYAMI,...newNeeds],NYR=DATA_SHARED.NAYAMI_RULE||{};
 const NY_FACTS=new Set(NYR.facts||[]);
-const nyOf=e=>{if(e.ny)return e.ny;const out=[],L=k=>NYR[k]||[];
- if(e.fortune){if(L("fortune").includes(e.kind)){const x=e.fortune.item,t=[x.theme,x.upright].filter(Boolean).join(" ");for(const T of NAYAMI)if(T.words.some(w=>t.includes(w)))out.push(T.name)}return e.ny=out}
+const nyOf=e=>{if(e.ny)return e.ny;const out=newNeeds.filter(t=>t.names.includes(topicBase(e.name))||t.themes.some(x=>e.sh.includes(x)||e.en.includes(x))).map(t=>t.name),L=k=>NYR[k]||[];
+ if(e.fortune){if(L("fortune").includes(e.kind)){const x=e.fortune.item,t=[x.theme,x.upright].filter(Boolean).join(" ");for(const T of DATA_SHARED.NAYAMI)if(T.words.some(w=>t.includes(w)))out.push(T.name)}return e.ny=out}
  const sh=e.short||"";
  if(L("exclude").includes(e.kind)||L("block").some(w=>sh.includes(w)))return e.ny=out;
  const strict=L("strict").includes(e.kind),ng=L("ng").some(w=>(e.name+" "+sh).includes(w));
  if(strict&&(ng||L("strictShadow").some(s=>e.sh.includes(s))))return e.ny=out;
  const t=strict?[sh,...e.tags,...e.cards.map(c=>c[1])].join(" "):[sh,...e.tags,...e.cards.map(c=>c[1]+" "+(c[2]||"")),...(e.facts||[]).filter(f=>NY_FACTS.has(f[0])).map(f=>f[1])].join(" ");
  if(L("awe").includes(e.kind)&&(ng||e.cards.some(c=>L("ngCards").some(w=>c[1].includes(w)))))return e.ny=out;
- for(const T of NAYAMI){const W=T.words.filter(w=>t.includes(w)&&!(strict&&L("strictSkip").includes(w)));
+ for(const T of DATA_SHARED.NAYAMI){const W=T.words.filter(w=>t.includes(w)&&!(strict&&L("strictSkip").includes(w)));
   const kh=T.keys.some(x=>e.keys.includes(x)),eh=T.en.some(x=>e.en.includes(x));
   const ok=strict?(kh||eh)&&W.length>0:kh||(eh&&W.length>0)||W.length>=2;
   if(ok&&(strict||kh||!ng))out.push(T.name)}
@@ -149,10 +178,11 @@ let FE_CACHE=null,ALL_CACHE=null;
 const fortuneEntries=()=>FE_CACHE||(FE_CACHE=(()=>{const seen=new Set(E.map(e=>e.id)),out=[];
  for(const src of FORTUNE_SOURCES)for(const x of src.items()){const id=src.key(x);if(seen.has(id)){console.warn("重複のため除外:",id);continue}seen.add(id);
   out.push({id,kind:src.cat,name:x.name,yomi:"",short:"",tags:[],keys:[],en:[],sh:[],at:[],cards:[],fsub:src.sub(x),fortune:{src,item:x},text:src.text(x).filter(Boolean).join(" ")})}
- return out})());
+ out.forEach(applyTopics);return out})());
 const allEntries=()=>ALL_CACHE||(ALL_CACHE=[...E,...fortuneEntries()]);
 const fortuneSub2=(cat,s)=>{const src=FORTUNE_SOURCES.find(x=>x.cat===cat),f=src&&src.sub2&&src.sub2[s];return f?f().map(([n,p])=>[n,e=>!!e.fortune&&p(e.fortune.item)]):[]};
-const GROUPS=[["神・仏",["神","仏"],"神","#c98a1a"],["神獣・神使",["神獣・霊獣","神使"],"獣","#2f9a6a"],["霊",["天使","悪魔","妖怪"],"霊","#8a5ab0"],["宇宙",["宇宙的存在","惑星"],"宙","#3a6ad8"],["自然",["花","パワーストーン"],"然","#3f9b3a"],["占い",["星座","数字"],"占","#d07a1a"],["エネルギー",["音・周波数","チャクラ","気・オーラ"],"気","#2a9aa0"],["神秘",["図形","神具・法具","縁起物"],"秘","#9a6ad0"],["科学",[],"科","#4a8ad8"]].map(([n,cats,ic,col])=>[n,[...cats,...FORTUNE_SOURCES.filter(x=>x.group===n).map(x=>x.cat)],ic,col]).filter(g=>g[1].length);
+const IKAI=["天界・神域", "浄土・仏国土", "冥界・死後世界", "地獄・刑罰世界", "理想郷・楽園", "魔境・精霊界", "狭間・境界領域", "宇宙・世界構造"];
+const GROUPS=[["神・仏",["神","仏"],"神","#c98a1a"],["神獣・神使",["神獣・霊獣","神使"],"獣","#2f9a6a"],["霊",["天使","悪魔","妖怪"],"霊","#8a5ab0"],["宇宙",["宇宙的存在","惑星"],"宙","#3a6ad8"],["自然",["花","パワーストーン"],"然","#3f9b3a"],["神秘",["図形","神具・法具","縁起物","文字"],"秘","#9a6ad0"],["異界",IKAI,"界","#9a8ad8"],["概念",["感情","時間・運命","心・意識","人生・価値","人生・運命"],"概","#ae8957"],["哲学",["思想・智慧","哲学者"],"哲","#558da3"],["エネルギー",["音・周波数","チャクラ","気・オーラ"],"気","#2a9aa0"],["科学",[],"科","#4a8ad8"],["占い",["星座","数字","ルーン文字"],"占","#d07a1a"]].map(([n,cats,ic,col])=>[n,[...cats,...FORTUNE_SOURCES.filter(x=>x.group===n).map(x=>x.cat)],ic,col]).filter(g=>g[1].length);
 const kindOf=e=>e.kind==="世界の神話"?"神":e.kind;
 const grpOf=c=>(GROUPS.find(g=>g[1].includes(c))||["すべて"])[0];
 /* 神・仏は強い順に混ぜる（番号は変えない）：日本の神と仏（如来・菩薩・明王・天部）を、グループのまとまりを保ったまま交互に */
@@ -235,7 +265,7 @@ const vaj=(L,c="#f2c14e",k="#b07a22")=>`<g><rect x="-16" y="-46" width="32" heig
 const lot=(x,y,s=1,c1="#f7b6cf",c2="#fdd7e6")=>`<g transform="translate(${x} ${y}) scale(${s})">${[-3,-2,-1,0,1,2,3].map(i=>`<path d="M0 0 Q-20 -36 0 -70 Q20 -36 0 0Z" transform="rotate(${i*20})" fill="${Math.abs(i)%2?c1:c2}" stroke="#fff" stroke-width="2"/>`).join("")}</g>`;
 
 const flm=(cx,cy,r0,cs)=>{let o="";cs.forEach((c,k)=>{const n=24,lmin=170-k*45,lmax=260-k*50,w=44-k*9;for(let i=0;i<n;i++){const a=i*360/n+k*5,L=lmin+rnd()*(lmax-lmin);o+=`<path d="M${-w} 0 Q${-w*.7} ${-L*.55} ${(rnd()*20-10)|0} ${-L} Q${w*.7} ${-L*.55} ${w} 0Z" transform="translate(${cx} ${cy}) rotate(${a.toFixed(1)}) translate(0 ${-r0})" fill="${c}"/>`}});return o};
-const myo=(bg,core,sym,cs=["#9e130b","#e0401a","#ff9a1f","#ffd36b"])=>`<rect width="1200" height="560" fill="${bg}"/>${flm(820,260,120,cs)}<circle cx="820" cy="260" r="122" fill="${core}"/><g transform="translate(820 260)">${sym}</g><path d="M560 560 L600 480 L700 465 L780 490 L880 470 L980 492 L1060 560Z" fill="#2a2222"/>`;
+const myo=(bg,core,sym,cs=["#9e130b","#e0401a","#ff9a1f","#ffd36b"])=>`<rect width="1200" height="560" fill="${bg}"/>${flm(820,260,120,cs)}${String(sym).trim()?`<circle cx="820" cy="260" r="122" fill="${core}"/>`:`<circle cx="820" cy="260" r="124" fill="${cs[2]}" opacity=".55"/>`}<g transform="translate(820 260)">${sym}</g><path d="M560 560 L600 480 L700 465 L780 490 L880 470 L980 492 L1060 560Z" fill="#2a2222"/>`;
 const bell=`<g transform="translate(0 -10)"><path d="M-46 60 Q-50 -10 0 -24 Q50 -10 46 60Z" fill="#f2c14e" stroke="#b07a22" stroke-width="4"/><rect x="-56" y="56" width="112" height="12" rx="6" fill="#b07a22"/><g transform="translate(0 -70) scale(.55)">${vaj(110)}</g></g>`;
 const fiveV=`<g>${vaj(110)}${[-1,1].map(s=>`<path d="M${s*16} -46 Q${s*56} -80 ${s*30} -112 M${s*16} 46 Q${s*56} 80 ${s*30} 112" stroke="#b07a22" stroke-width="7" fill="none"/>`).join("")}</g>`;
 const tenno=(bg1,bg2,c,sym)=>`${sky("tn"+c.slice(1),bg1,bg2)}${halo(c,.3)}<g transform="translate(820 260)">${sym}</g><path d="M600 560 Q700 470 820 490 Q940 470 1040 560Z" fill="#3a2a2a"/><g transform="translate(820 500)"><ellipse rx="90" ry="26" fill="#5a3a3a"/><circle cx="-60" cy="-10" r="22" fill="#5a3a3a"/><circle cx="-66" cy="-14" r="4" fill="#ffd36b"/></g>`;
@@ -270,8 +300,56 @@ const nord=(id,a,b)=>`${sky(id,a,b)}${[...Array(50)].map(()=>`<circle cx="${(rnd
 const torii=(x,y,s,c="#d23a1c")=>`<g transform="translate(${x} ${y}) scale(${s})"><rect x="-70" y="-10" width="12" height="140" fill="${c}"/><rect x="58" y="-10" width="12" height="140" fill="${c}"/><rect x="-80" y="10" width="160" height="10" fill="${c}"/><path d="M-100 -22 Q0 -36 100 -22 L96 -10 Q0 -22 -96 -10Z" fill="#2a1a1a"/><rect x="-90" y="-14" width="180" height="8" fill="${c}"/></g>`;
 const celt=(id,a,b)=>`${sky(id,a,b)}<path d="M0 560 L0 420 Q200 360 420 400 Q700 450 900 380 Q1080 330 1200 380 L1200 560Z" fill="#2a4a2a"/><path d="M0 560 L0 470 Q300 430 600 460 Q900 490 1200 450 L1200 560Z" fill="#1a3a1a"/>${[560,640,720,1000,1080].map((x,i)=>`<rect x="${x}" y="${390-(i%2)*20}" width="26" height="${70+(i%2)*20}" fill="#6a6a6a"/>`).join("")}<g fill="#fff" opacity=".12"><ellipse cx="400" cy="300" rx="400" ry="40"/><ellipse cx="900" cy="240" rx="300" ry="30"/></g>`;
 const meso=(id,a,b)=>`${sky(id,a,b)}<rect y="470" width="1200" height="90" fill="#c8a060"/><g fill="#a8804a" opacity=".55"><rect x="560" y="400" width="520" height="70"/><rect x="620" y="340" width="400" height="60"/><rect x="680" y="290" width="280" height="50"/><rect x="740" y="250" width="160" height="40"/></g>`;
-const kz=(id,a,b,g,ch)=>illus(id,a,b,g,ch);/* 絵は heroart.js の illus（カテゴリ・地域ごとの仮イラスト。図形はシンボルの紋章） */
-const zd=(id,ch)=>{let p="",l="";const n=6+(id.length%3);const pts=[];for(let i=0;i<n;i++)pts.push([560+i*(560/n)+((i*37)%50),140+((i*71+id.length*13)%220)]);pts.forEach(([x,y],i)=>{p+=star(x,y,6,"#fff6dc");if(i)l+=`<line x1="${pts[i-1][0]}" y1="${pts[i-1][1]}" x2="${x}" y2="${y}" stroke="#c9a85a" stroke-width="2" opacity=".7"/>`});return `<g class="ha">${cosmos("z"+id,"#020414","#141a3a",200)}<circle cx="820" cy="280" r="230" fill="none" stroke="#c9a85a" stroke-width="2" opacity=".5"/><circle cx="820" cy="280" r="250" fill="none" stroke="#c9a85a" stroke-width="1" opacity=".35" stroke-dasharray="2 10"/>${l}${p}<text x="820" y="340" text-anchor="middle" font-family="'Shippori Mincho B1',serif" font-weight="800" font-size="160" fill="#f2d98a" opacity=".16">${ch}</text></g>`};
+const kz=(id,a,b,g,ch)=>`<g data-generic-scene="">${illus(id,a,b,g,ch)}</g>`;/* 絵は heroart.js の illus（カテゴリ・地域ごとの仮イラスト。図形はシンボルの紋章） */
+/* 星座の線画（主な星座だけ実際の星の並びを簡略化して描く。座標は 0〜100 の箱。ほかは星の並びを模した抽象図） */
+const CONLINES={
+ orion_con:{p:[[52,5],[30,15],[72,18],[42,50],[52,48],[62,46],[30,88],[78,85]],l:[[0,1],[0,2],[1,3],[2,5],[3,4],[4,5],[3,6],[5,7]]},
+ ursamajor_con:{p:[[78,30],[82,50],[58,58],[52,38],[32,35],[18,38],[4,52]],l:[[0,1],[1,2],[2,3],[3,0],[3,4],[4,5],[5,6]]},
+ ursaminor_con:{p:[[8,48],[25,42],[38,38],[48,45],[52,28],[78,24],[82,50]],l:[[0,1],[1,2],[2,3],[3,4],[4,5],[5,6],[6,3]]},
+ cassiopeia_con:{p:[[5,35],[25,72],[50,40],[75,76],[95,30]],l:[[0,1],[1,2],[2,3],[3,4]]},
+ crux_con:{p:[[50,8],[50,92],[14,46],[84,56]],l:[[0,1],[2,3]]},
+ cygnus_con:{p:[[50,6],[50,94],[50,46],[14,30],[86,34]],l:[[0,2],[2,1],[3,2],[2,4]]},
+ lyra_con:{p:[[50,8],[36,55],[64,50],[70,86],[40,90]],l:[[0,1],[0,2],[1,2],[2,3],[3,4],[4,1]]},
+ scorpio:{p:[[22,12],[30,28],[22,40],[45,46],[55,60],[60,72],[66,84],[78,92],[92,84],[97,72]],l:[[0,1],[1,2],[1,3],[3,4],[4,5],[5,6],[6,7],[7,8],[8,9]]},
+ pegasus_con:{p:[[28,30],[74,28],[78,72],[30,76],[6,12],[96,94]],l:[[0,1],[1,2],[2,3],[3,0],[0,4],[2,5]]},
+ gemini:{p:[[30,12],[48,16],[32,42],[35,66],[22,88],[54,42],[56,68],[66,90]],l:[[0,2],[2,3],[3,4],[1,5],[5,6],[6,7],[2,5]]},
+ coronaborealis_con:{p:[[8,72],[24,50],[44,36],[64,38],[80,52],[92,74]],l:[[0,1],[1,2],[2,3],[3,4],[4,5]]},
+ triangulum_con:{p:[[16,74],[56,8],[86,82]],l:[[0,1],[1,2],[2,0]]},
+ leo:{p:[[20,76],[22,58],[28,42],[24,26],[36,12],[48,10],[70,38],[74,56],[94,46]],l:[[0,1],[1,2],[2,3],[3,4],[4,5],[2,6],[6,8],[6,7],[7,0],[7,8]]},
+ aquila_con:{p:[[50,46],[44,30],[56,62],[18,14],[88,10],[34,92]],l:[[0,1],[0,2],[1,3],[2,4],[2,5]]},
+ libra:{p:[[18,52],[48,18],[82,46],[54,78]],l:[[0,1],[1,2],[2,3],[3,0]]},
+ sagitta_con:{p:[[8,50],[92,50],[78,34],[78,66]],l:[[0,1],[1,2],[1,3]]},
+ corvus_con:{p:[[18,18],[80,24],[74,78],[28,72]],l:[[0,1],[1,2],[2,3],[3,0],[0,2]]}
+};
+const BIGMOON=new Set(["io_moon","europa_moon","ganymede_moon","callisto_moon","titan_moon","enceladus_moon","mimas_moon","tethys_moon","dione_moon","rhea_moon","iapetus_moon","charon_moon","miranda_moon","ariel_moon","umbriel_moon","titania_moon","oberon_moon","ceres","eris","haumea","makemake"]);
+const MOONCOL={io_moon:["#f0d05a","#b0601a"],europa_moon:["#efe8dc","#b09a86"],titan_moon:["#e8a858","#8a5420"],enceladus_moon:["#f6faff","#a6b6cc"],ganymede_moon:["#a8988a","#5e5046"],callisto_moon:["#7a6a5a","#3a3028"],mimas_moon:["#c4c0bc","#6e6a66"],charon_moon:["#a8a4a8","#5a565c"],ceres:["#9a948c","#4c4640"],eris:["#e8e8ee","#9a9aa8"],makemake:["#c88a6a","#7a4630"],haumea:["#eef0f4","#a0a4b0"]};
+const PARENTCOL={"火星":["#a8806a","#5a3a2c"],"木星":["#b49a70","#5a4630"],"土星":["#c4b48c","#645a44"],"天王星":["#98c0c8","#46666e"],"海王星":["#8aa0d0","#3a4a78"],"冥王星":["#a8968a","#5a4a42"],"ハウメア":["#dcdee6","#8a8e9c"]};
+const zd=(id,ch)=>{
+ const e=(typeof byId!=="undefined"&&byId[id])||{tags:[]},T=e.tags||[],hs=[...id].reduce((h,c)=>(h*31+c.charCodeAt(0))>>>0,7);let sd=hs%2147483646+1;const Rn=()=>(sd=sd*16807%2147483647)/2147483647,fx=n=>+n.toFixed(1);
+ const wm=``;
+ /* 衛星・準惑星：球または不整形の天体 */
+ if(/_moon$/.test(id)||["ceres","eris","haumea","makemake"].includes(id)){
+  const par=(T.map(t=>t.match(/^(.+)の衛星$/)).find(Boolean)||[])[1]||"",pc=PARENTCOL[par]||["#8a8a98","#40404a"],mc=MOONCOL[id]||pc,big=BIGMOON.has(id),u="mb"+id.replace(/[^\w]/g,"");
+  let body;
+  if(big){const r=id==="haumea"?[170,110]:[142,142],ang=id==="haumea"?-18:0;
+   let cr="";for(let i=0;i<(id==="europa_moon"?0:14);i++){const a=Rn()*6.28,d=Math.sqrt(Rn())*r[0]*.82,cx=Math.cos(a)*d,cy=Math.sin(a)*d*(r[1]/r[0]),rr=(id==="mimas_moon"&&i===0)?44:Rn()*14+4;if(id==="mimas_moon"&&i===0){cr+=`<circle cx="-48" cy="-30" r="${rr}" fill="${mc[1]}" opacity=".5"/><circle cx="-48" cy="-30" r="${rr*.2}" fill="${mc[0]}" opacity=".7"/>`;continue}cr+=`<circle cx="${fx(cx)}" cy="${fx(cy)}" r="${fx(rr)}" fill="${mc[1]}" opacity="${fx(Rn()*.25+.2)}"/><circle cx="${fx(cx-rr*.2)}" cy="${fx(cy-rr*.2)}" r="${fx(rr*.8)}" fill="none" stroke="${mc[0]}" stroke-width="1.2" opacity=".4"/>`}
+   if(id==="europa_moon")for(let i=0;i<9;i++){const x1=Rn()*260-130,y1=Rn()*260-130;cr+=`<path d="M${fx(x1)} ${fx(y1)}Q${fx(x1+Rn()*90-45)} ${fx(y1+Rn()*90-45)} ${fx(x1+Rn()*160-80)} ${fx(y1+Rn()*160-80)}" stroke="#a05a3a" stroke-width="${fx(Rn()*2+1)}" fill="none" opacity=".55"/>`}
+   if(id==="io_moon")for(let i=0;i<7;i++)cr+=`<circle cx="${fx(Rn()*200-100)}" cy="${fx(Rn()*200-100)}" r="${fx(Rn()*10+5)}" fill="#3a2410" opacity=".7"/>`;
+   if(id==="titan_moon")cr=`<circle r="${r[0]+14}" fill="${mc[0]}" opacity=".22"/>`;
+   body=`<g transform="translate(820 272) rotate(${ang})"><clipPath id="${u}c"><ellipse rx="${r[0]}" ry="${r[1]}"/></clipPath><ellipse rx="${r[0]+26}" ry="${r[1]+26}" fill="${mc[0]}" opacity=".08"/><ellipse rx="${r[0]}" ry="${r[1]}" fill="url(#${u}g)"/><g clip-path="url(#${u}c)">${cr}<ellipse rx="${r[0]}" ry="${r[1]}" fill="url(#${u}s)"/></g></g>`}
+  else{const pts=[...Array(11)].map((_,i)=>{const a=i*Math.PI*2/11,rx=(98+Rn()*34)*(1.18),ry=(98+Rn()*34)*.88;return [fx(Math.cos(a)*rx),fx(Math.sin(a)*ry)]});
+   body=`<g transform="translate(820 272) rotate(${fx(Rn()*60-30)})"><clipPath id="${u}c"><path d="M${pts.map(p=>p.join(" ")).join("L")}Z" /></clipPath><path d="M${pts.map(p=>p.join(" ")).join("L")}Z" fill="url(#${u}g)" stroke="${mc[0]}" stroke-opacity=".3" stroke-width="2" stroke-linejoin="round"/><g clip-path="url(#${u}c)">${[...Array(10)].map(()=>`<circle cx="${fx(Rn()*220-110)}" cy="${fx(Rn()*160-80)}" r="${fx(Rn()*16+4)}" fill="${mc[1]}" opacity="${fx(Rn()*.3+.2)}"/>`).join("")}<rect x="-170" y="-130" width="340" height="260" fill="url(#${u}s)"/></g></g>`}
+  return `<g class="ha">${cosmos("z"+id,"#020414","#0c1230",170)}<defs><radialGradient id="${u}g" cx="38%" cy="34%" r="80%"><stop offset="0" stop-color="${mc[0]}"/><stop offset="1" stop-color="${mc[1]}"/></radialGradient><radialGradient id="${u}s" cx="30%" cy="28%" r="95%"><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".78"/></radialGradient></defs>${par&&par!=="ハウメア"?`<circle cx="1180" cy="640" r="300" fill="${pc[0]}" opacity=".28"/><circle cx="1180" cy="640" r="300" fill="none" stroke="${pc[0]}" stroke-width="2" opacity=".35"/>`:""}${wm}${body}</g>`}
+ /* 恒星：光の十字と光芒 */
+ if(["vega","altair","polaris"].includes(id)){const c={vega:"#cfe0ff",altair:"#f4f6ff",polaris:"#fff0c0"}[id],u="st"+id;
+  return `<g class="ha">${cosmos("z"+id,"#020414","#0c1230",190)}<defs><radialGradient id="${u}"><stop offset="0" stop-color="${c}" stop-opacity=".9"/><stop offset=".25" stop-color="${c}" stop-opacity=".25"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></radialGradient></defs>${wm}<circle cx="820" cy="272" r="260" fill="url(#${u})"/><path d="M820 12L832 262L820 532L808 262ZM540 272L820 260L1100 272L820 284Z" fill="${c}" opacity=".55"/><path d="M640 92L826 266L1000 452L814 278ZM1000 92L826 278L640 452L814 266Z" fill="${c}" opacity=".22"/><circle cx="820" cy="272" r="22" fill="#fff"/><circle cx="820" cy="272" r="40" fill="none" stroke="${c}" stroke-width="1.5" opacity=".5"/></g>`}
+ /* 星座 */
+ const cl=CONLINES[id];let p="",l="";
+ if(cl){const sx=360,sy=300,ox=640,oy=122,P=cl.p.map(([x,y])=>[fx(ox+x*sx/100),fx(oy+y*sy/100)]);
+  l=cl.l.map(([a,b])=>`<line x1="${P[a][0]}" y1="${P[a][1]}" x2="${P[b][0]}" y2="${P[b][1]}" stroke="#c9a85a" stroke-width="2" opacity=".75"/>`).join("");
+  p=P.map(([x,y],i)=>star(x,y,i%3?5:7,"#fff6dc")).join("")}
+ else{const n=6+(id.length%3),pts=[];for(let i=0;i<n;i++)pts.push([560+i*(560/n)+((i*37)%50),140+((i*71+id.length*13)%220)]);pts.forEach(([x,y],i)=>{p+=star(x,y,6,"#fff6dc");if(i)l+=`<line x1="${pts[i-1][0]}" y1="${pts[i-1][1]}" x2="${x}" y2="${y}" stroke="#c9a85a" stroke-width="2" opacity=".7"/>`})}
+ return `<g class="ha">${cosmos("z"+id,"#020414","#141a3a",200)}<circle cx="820" cy="280" r="230" fill="none" stroke="#c9a85a" stroke-width="2" opacity=".5"/><circle cx="820" cy="280" r="250" fill="none" stroke="#c9a85a" stroke-width="1" opacity=".35" stroke-dasharray="2 10"/>${l}${p}</g>`};
 const gm=(id,c1,c2,sh)=>`${velvet("gm"+id,c1)}<g transform="translate(820 280)">${sh==="cab"?cab(c1,c2,`<ellipse cx="20" cy="20" rx="110" ry="70" fill="${c2}" opacity=".25"/>`):`<polygon points="0,-150 110,-60 80,120 -80,120 -110,-60" fill="${c1}"/><polygon points="0,-150 110,-60 0,-20" fill="${c2}" opacity=".9"/><polygon points="0,-150 -110,-60 0,-20" fill="${c2}" opacity=".55"/><polygon points="-110,-60 0,-20 -80,120" fill="${c1}" opacity=".8"/><polygon points="110,-60 0,-20 80,120" fill="${c2}" opacity=".4"/><polygon points="0,-20 80,120 -80,120" fill="${c2}" opacity=".3"/><path d="M-40 -100 L-20 -70" stroke="#fff" stroke-width="8" opacity=".7" stroke-linecap="round"/>`}</g>`;
 const SC={bishaja:()=>kz("bishaja","#0c0a08","#3a2c1c","#f8ecd8","闍"),
 manzenshahatsu:()=>kz("manzenshahatsu","#0c0a08","#3a2c1c","#f8ecd8","満"),
@@ -3167,26 +3245,687 @@ surgat:()=>kz("surgat","#060406","#2a1a2a","#e8d0e8","鍵"),
 frimost:()=>kz("frimost","#060406","#2a1a2a","#e8d0e8","惑"),
 magoth:()=>kz("magoth","#060406","#2a1a2a","#e8d0e8","幻"),
 yanganytan:()=>kz("yanganytan","#060406","#2a1a2a","#e8d0e8","燭"),
-demogorgon:()=>kz("demogorgon","#060406","#2a1a2a","#e8d0e8","源")
+demogorgon:()=>kz("demogorgon","#060406","#2a1a2a","#e8d0e8","源"),
+tsuchinoko:()=>kz("tsuchinoko","#060a0a","#1a2a2a","#e0ece8","槌"),
+bakekujira:()=>kz("bakekujira","#060a0a","#1a2a2a","#e0ece8","鯨"),
+amefurikozo:()=>kz("amefurikozo","#060a0a","#1a2a2a","#e0ece8","雨"),
+amazakebaba:()=>kz("amazakebaba","#060a0a","#1a2a2a","#e0ece8","酒"),
+akateko:()=>kz("akateko","#060a0a","#1a2a2a","#e0ece8","赤"),
+okubi:()=>kz("okubi","#060a0a","#1a2a2a","#e0ece8","首"),
+bakezori:()=>kz("bakezori","#060a0a","#1a2a2a","#e0ece8","履"),
+uwan:()=>kz("uwan","#060a0a","#1a2a2a","#e0ece8","鳴"),
+aonyobo:()=>kz("aonyobo","#060a0a","#1a2a2a","#e0ece8","眉"),
+furaribi:()=>kz("furaribi","#060a0a","#1a2a2a","#e0ece8","揺"),
+yomotsushikome:()=>kz("yomotsushikome","#060a0a","#1a2a2a","#e0ece8","黄"),
+harionago:()=>kz("harionago","#060a0a","#1a2a2a","#e0ece8","針"),
+onikuma:()=>kz("onikuma","#060a0a","#1a2a2a","#e0ece8","熊"),
+mikaribaba:()=>kz("mikaribaba","#060a0a","#1a2a2a","#e0ece8","箕"),
+menreiki:()=>kz("menreiki","#060a0a","#1a2a2a","#e0ece8","面"),
+akurojinnohi:()=>kz("akurojinnohi","#060a0a","#1a2a2a","#e0ece8","悪"),
+ashimagari:()=>kz("ashimagari","#060a0a","#1a2a2a","#e0ece8","絡"),
+kidomaru:()=>kz("kidomaru","#060a0a","#1a2a2a","#e0ece8","童"),
+furuutsubo:()=>kz("furuutsubo","#060a0a","#1a2a2a","#e0ece8","靫"),
+ikuchi:()=>kz("ikuchi","#060a0a","#1a2a2a","#e0ece8","長"),
+chochinbi:()=>kz("chochinbi","#060a0a","#1a2a2a","#e0ece8","灯"),
+oketsu:()=>kz("oketsu","#060a0a","#1a2a2a","#e0ece8","産"),
+obariyon:()=>kz("obariyon","#060a0a","#1a2a2a","#e0ece8","負"),
+kechibi:()=>kz("kechibi","#060a0a","#1a2a2a","#e0ece8","怨"),
+shidaidaka:()=>kz("shidaidaka","#060a0a","#1a2a2a","#e0ece8","高"),
+umizato:()=>kz("umizato","#060a0a","#1a2a2a","#e0ece8","琵"),
+rojinnohi:()=>kz("rojinnohi","#060a0a","#1a2a2a","#e0ece8","老"),
+okurisuzume:()=>kz("okurisuzume","#060a0a","#1a2a2a","#e0ece8","雀"),
+yashimanohageda:()=>kz("yashimanohageda","#060a0a","#1a2a2a","#e0ece8","禿"),
+shunobon:()=>kz("shunobon","#060a0a","#1a2a2a","#e0ece8","朱"),
+mamedanuki:()=>kz("mamedanuki","#060a0a","#1a2a2a","#e0ece8","豆"),
+azukihakari:()=>kz("azukihakari","#060a0a","#1a2a2a","#e0ece8","豆"),
+gangikozo:()=>kz("gangikozo","#060a0a","#1a2a2a","#e0ece8","牙"),
+kyuso:()=>kz("kyuso","#060a0a","#1a2a2a","#e0ece8","鼠"),
+enko_kappa:()=>kz("enko_kappa","#060a0a","#1a2a2a","#e0ece8","猿"),
+momonjii:()=>kz("momonjii","#060a0a","#1a2a2a","#e0ece8","爺"),
+ishinagenjo:()=>kz("ishinagenjo","#060a0a","#1a2a2a","#e0ece8","石"),
+suzurinotamashii:()=>kz("suzurinotamashii","#060a0a","#1a2a2a","#e0ece8","硯"),
+kyorinrin:()=>kz("kyorinrin","#060a0a","#1a2a2a","#e0ece8","経"),
+korori:()=>kz("korori","#060a0a","#1a2a2a","#e0ece8","疫"),
+kaichigo:()=>kz("kaichigo","#060a0a","#1a2a2a","#e0ece8","貝"),
+inenbi:()=>kz("inenbi","#060a0a","#1a2a2a","#e0ece8","念"),
+nodeppo:()=>kz("nodeppo","#060a0a","#1a2a2a","#e0ece8","蝙"),
+jubokko:()=>kz("jubokko","#060a0a","#1a2a2a","#e0ece8","樹"),
+nanatsuhiro:()=>kz("nanatsuhiro","#060a0a","#1a2a2a","#e0ece8","尋"),
+sanmotogorozaemon:()=>kz("sanmotogorozaemon","#060a0a","#1a2a2a","#e0ece8","魔"),
+ushirogami:()=>kz("ushirogami","#060a0a","#1a2a2a","#e0ece8","後"),
+kowai:()=>kz("kowai","#060a0a","#1a2a2a","#e0ece8","異"),
+aburabo:()=>kz("aburabo","#060a0a","#1a2a2a","#e0ece8","油"),
+moreya:()=>kz("moreya","#0c0a08","#3a2c1c","#f8ecd8","洩"),
+moritaku:()=>kz("moritaku","#0c0a08","#3a2c1c","#f8ecd8","宅"),
+chikato:()=>kz("chikato","#0c0a08","#3a2c1c","#f8ecd8","鹿"),
+kodamahiko:()=>kz("kodamahiko","#0c0a08","#3a2c1c","#f8ecd8","玉"),
+katakurabe:()=>kz("katakurabe","#0c0a08","#3a2c1c","#f8ecd8","倉"),
+morita:()=>kz("morita","#0c0a08","#3a2c1c","#f8ecd8","達"),
+izuhayao:()=>kz("izuhayao","#0c0a08","#3a2c1c","#f8ecd8","早"),
+yatsuagatasukune:()=>kz("yatsuagatasukune","#0c0a08","#3a2c1c","#f8ecd8","縣"),
+aizuhime:()=>kz("aizuhime","#0c0a08","#3a2c1c","#f8ecd8","津"),
+takeminakatahikokamiwake:()=>kz("takeminakatahikokamiwake","#0c0a08","#3a2c1c","#f8ecd8","別"),
+takeiootomonushi:()=>kz("takeiootomonushi","#0c0a08","#3a2c1c","#f8ecd8","居"),
+yatsukao:()=>kz("yatsukao","#0c0a08","#3a2c1c","#f8ecd8","矢"),
+amenomichine:()=>kz("amenomichine","#0c0a08","#3a2c1c","#f8ecd8","道"),
+wakahirume:()=>kz("wakahirume","#0c0a08","#3a2c1c","#f8ecd8","稚"),
+isetsuhiko:()=>kz("isetsuhiko","#0c0a08","#3a2c1c","#f8ecd8","風"),
+omizunu:()=>kz("omizunu","#0c0a08","#3a2c1c","#f8ecd8","水"),
+kunisatsuchi:()=>kz("kunisatsuchi","#0c0a08","#3a2c1c","#f8ecd8","槌"),
+amenooshihi:()=>kz("amenooshihi","#0c0a08","#3a2c1c","#f8ecd8","弓"),
+amatsukume:()=>kz("amatsukume","#0c0a08","#3a2c1c","#f8ecd8","久"),
+takehiratori:()=>kz("takehiratori","#0c0a08","#3a2c1c","#f8ecd8","鳥"),
+nainokami:()=>kz("nainokami","#0c0a08","#3a2c1c","#f8ecd8","震"),
+tahirikishimarumi:()=>kz("tahirikishimarumi","#0c0a08","#3a2c1c","#f8ecd8","島"),
+kayanarumi:()=>kz("kayanarumi","#0c0a08","#3a2c1c","#f8ecd8","飛"),
+mikahayahi:()=>kz("mikahayahi","#0c0a08","#3a2c1c","#f8ecd8","甕"),
+toyohiwake:()=>kz("toyohiwake","#0c0a08","#3a2c1c","#f8ecd8","豊"),
+nagashiraha:()=>kz("nagashiraha","#0c0a08","#3a2c1c","#f8ecd8","麻"),
+sashikuniookami:()=>kz("sashikuniookami","#0c0a08","#3a2c1c","#f8ecd8","刺"),
+konohanachiru:()=>kz("konohanachiru","#0c0a08","#3a2c1c","#f8ecd8","散"),
+mihotsuhime:()=>kz("mihotsuhime","#0c0a08","#3a2c1c","#f8ecd8","穂"),
+utsushihikanasaku:()=>kz("utsushihikanasaku","#0c0a08","#3a2c1c","#f8ecd8","穂"),
+sahohime:()=>kz("sahohime","#0c0a08","#3a2c1c","#f8ecd8","春"),
+kushimachi:()=>kz("kushimachi","#0c0a08","#3a2c1c","#f8ecd8","占"),
+tamahime:()=>kz("tamahime","#0c0a08","#3a2c1c","#f8ecd8","恋"),
+sugane:()=>kz("sugane","#0c0a08","#3a2c1c","#f8ecd8","須"),
+unochihiko:()=>kz("unochihiko","#0c0a08","#3a2c1c","#f8ecd8","潮"),
+kihisakamitakahiko:()=>kz("kihisakamitakahiko","#0c0a08","#3a2c1c","#f8ecd8","峰"),
+takuzudama:()=>kz("takuzudama","#0c0a08","#3a2c1c","#f8ecd8","対"),
+adakayanushitakikihime:()=>kz("adakayanushitakikihime","#0c0a08","#3a2c1c","#f8ecd8","滝"),
+amatsukunitama:()=>kz("amatsukunitama","#0c0a08","#3a2c1c","#f8ecd8","国"),
+hikosachi:()=>kz("hikosachi","#0c0a08","#3a2c1c","#f8ecd8","盾"),
+matamatsukutamanomurahime:()=>kz("matamatsukutamanomurahime","#0c0a08","#3a2c1c","#f8ecd8","朝"),
+amenotomi:()=>kz("amenotomi","#0c0a08","#3a2c1c","#f8ecd8","富"),
+kunioshitomi:()=>kz("kunioshitomi","#0c0a08","#3a2c1c","#f8ecd8","富"),
+torinarumi:()=>kz("torinarumi","#0c0a08","#3a2c1c","#f8ecd8","鳴"),
+tootsuyamasakitarashi:()=>kz("tootsuyamasakitarashi","#0c0a08","#3a2c1c","#f8ecd8","岬"),
+ashinadaka:()=>kz("ashinadaka","#0c0a08","#3a2c1c","#f8ecd8","葦"),
+amenohibaraoshinadomi:()=>kz("amenohibaraoshinadomi","#0c0a08","#3a2c1c","#f8ecd8","原"),
+yashimamuji:()=>kz("yashimamuji","#0c0a08","#3a2c1c","#f8ecd8","島"),
+futemimi:()=>kz("futemimi","#0c0a08","#3a2c1c","#f8ecd8","布"),
+funozuno:()=>kz("funozuno","#0c0a08","#3a2c1c","#f8ecd8","蔓"),
+fuhanomojikunusunu:()=>kz("fuhanomojikunusunu","#0c0a08","#3a2c1c","#f8ecd8","蕾"),
+hinaterinukatabichioikochini:()=>kz("hinaterinukatabichioikochini","#0c0a08","#3a2c1c","#f8ecd8","照"),
+hikawahime:()=>kz("hikawahime","#0c0a08","#3a2c1c","#f8ecd8","河"),
+fukafuchinomizuyarehana:()=>kz("fukafuchinomizuyarehana","#0c0a08","#3a2c1c","#f8ecd8","淵"),
+iiyorihiko:()=>kz("iiyorihiko","#0c0a08","#3a2c1c","#f8ecd8","飯"),
+oonutehime:()=>kz("oonutehime","#0c0a08","#3a2c1c","#f8ecd8","鐸"),
+amenohiritome:()=>kz("amenohiritome","#0c0a08","#3a2c1c","#f8ecd8","洲"),
+kushiyatama:()=>kz("kushiyatama","#0c0a08","#3a2c1c","#f8ecd8","鵜"),
+yametsuhime:()=>kz("yametsuhime","#0c0a08","#3a2c1c","#f8ecd8","八"),
+shiomitsutama:()=>kz("shiomitsutama","#0c0a08","#3a2c1c","#f8ecd8","潮"),
+nyoihoju:()=>kz("nyoihoju","#0c0a08","#3a2c1c","#f8ecd8","珠"),
+heki:()=>kz("heki","#0c0a08","#3a2c1c","#f8ecd8","璧"),
+kashinoheki:()=>kz("kashinoheki","#0c0a08","#3a2c1c","#f8ecd8","完"),
+jet:()=>kz("jet","#0a0a0e","#2a2a3a","#f0f0ff","黒"),
+nephrite:()=>kz("nephrite","#0a0a0e","#2a2a3a","#f0f0ff","玉"),
+padparadscha:()=>kz("padparadscha","#0a0a0e","#2a2a3a","#f0f0ff","蓮"),
+kohinoor:()=>kz("kohinoor","#0a0a0e","#2a2a3a","#f0f0ff","光"),
+hopediamond:()=>kz("hopediamond","#0a0a0e","#2a2a3a","#f0f0ff","青"),
+blackprinceruby:()=>kz("blackprinceruby","#0a0a0e","#2a2a3a","#f0f0ff","紅"),
+toadstone:()=>kz("toadstone","#0a0a0e","#2a2a3a","#f0f0ff","蟇"),
+aetites:()=>kz("aetites","#0a0a0e","#2a2a3a","#f0f0ff","鷲"),
+tamamonomae:()=>kz("tamamonomae","#060a0a","#1a2a2a","#e0ece8","藻"),
+gagoze:()=>kz("gagoze","#060a0a","#1a2a2a","#e0ece8","鐘"),
+zenkigoki:()=>kz("zenkigoki","#060a0a","#1a2a2a","#e0ece8","従"),
+ura:()=>kz("ura","#060a0a","#1a2a2a","#e0ece8","温"),
+shinnoakugoro:()=>kz("shinnoakugoro","#060a0a","#1a2a2a","#e0ece8","魔"),
+mujina:()=>kz("mujina","#060a0a","#1a2a2a","#e0ece8","狢"),
+kijo:()=>kz("kijo","#060a0a","#1a2a2a","#e0ece8","般"),
+rajomonnooni:()=>kz("rajomonnooni","#060a0a","#1a2a2a","#e0ece8","門"),
+akuroo:()=>kz("akuroo","#060a0a","#1a2a2a","#e0ece8","陸"),
+hachimendaio:()=>kz("hachimendaio","#060a0a","#1a2a2a","#e0ece8","八"),
+amabiko:()=>kz("amabiko","#060a0a","#1a2a2a","#e0ece8","彦"),
+jinjahime:()=>kz("jinjahime","#060a0a","#1a2a2a","#e0ece8","姫"),
+kuko:()=>kz("kuko","#060a0a","#1a2a2a","#e0ece8","空"),
+osankitsune:()=>kz("osankitsune","#060a0a","#1a2a2a","#e0ece8","狐"),
+ogumo:()=>kz("ogumo","#060a0a","#1a2a2a","#e0ece8","蜘"),
+koromodako:()=>kz("koromodako","#060a0a","#1a2a2a","#e0ece8","蛸"),
+kuragenohinotama:()=>kz("kuragenohinotama","#060a0a","#1a2a2a","#e0ece8","海"),
+namikozo:()=>kz("namikozo","#060a0a","#1a2a2a","#e0ece8","波"),
+shamichoro:()=>kz("shamichoro","#060a0a","#1a2a2a","#e0ece8","三"),
+mokugyodaruma:()=>kz("mokugyodaruma","#060a0a","#1a2a2a","#e0ece8","木"),
+sorobanbozu:()=>kz("sorobanbozu","#060a0a","#1a2a2a","#e0ece8","算"),
+sansei:()=>kz("sansei","#060a0a","#1a2a2a","#e0ece8","山"),
+kokibi:()=>kz("kokibi","#060a0a","#1a2a2a","#e0ece8","雉"),
+kinkakuginkaku:()=>kz("kinkakuginkaku","#060a0a","#1a2a2a","#e0ece8","角"),
+gochinyorai:()=>kz("gochinyorai","#0c0a06","#3a2a18","#f8ecd0","智"),
+taizogobutsu:()=>kz("taizogobutsu","#0c0a06","#3a2a18","#f8ecd0","蓮"),
+jikongobutsu:()=>kz("jikongobutsu","#0c0a06","#3a2a18","#f8ecd0","持"),
+vasudhara:()=>kz("vasudhara","#0c0a06","#3a2a18","#f8ecd0","財"),
+enmaten:()=>kz("enmaten","#0c0a06","#3a2a18","#f8ecd0","焔"),
+shichimentennyo:()=>kz("shichimentennyo","#0c0a06","#3a2a18","#f8ecd0","面"),
+nijushishoten:()=>kz("nijushishoten","#0c0a06","#3a2a18","#f8ecd0","護"),
+tennin:()=>kz("tennin","#0c0a06","#3a2a18","#f8ecd0","天"),
+gaki:()=>kz("gaki","#0c0a06","#3a2a18","#f8ecd0","餓"),
+uhodoji:()=>kz("uhodoji","#0c0a08","#3a2c1c","#f8ecd8","雨"),
+suzukagozen:()=>kz("suzukagozen","#0c0a08","#3a2c1c","#f8ecd8","鈴"),
+smithsonite:()=>kz("smithsonite","#0a0a0e","#2a2a3a","#f0f0ff","癒"),
+magnesite:()=>kz("magnesite","#0a0a0e","#2a2a3a","#f0f0ff","静"),
+poudretteite:()=>kz("poudretteite","#0a0a0e","#2a2a3a","#f0f0ff","愛"),
+jeremejevite:()=>kz("jeremejevite","#0a0a0e","#2a2a3a","#f0f0ff","澄"),
+phosphophyllite:()=>kz("phosphophyllite","#0a0a0e","#2a2a3a","#f0f0ff","繊"),
+okenite:()=>kz("okenite","#0a0a0e","#2a2a3a","#f0f0ff","柔"),
+pezzottaite:()=>kz("pezzottaite","#0a0a0e","#2a2a3a","#f0f0ff","喜"),
+vivianite:()=>kz("vivianite","#0a0a0e","#2a2a3a","#f0f0ff","再"),
+epidote:()=>kz("epidote","#0a0a0e","#2a2a3a","#f0f0ff","育"),
+datolite:()=>kz("datolite","#0a0a0e","#2a2a3a","#f0f0ff","整"),
+grandidierite:()=>kz("grandidierite","#0a0a0e","#2a2a3a","#f0f0ff","和"),
+phenakite:()=>kz("phenakite","#0a0a0e","#2a2a3a","#f0f0ff","覚"),
+petalite:()=>kz("petalite","#0a0a0e","#2a2a3a","#f0f0ff","静"),
+danburite:()=>kz("danburite","#0a0a0e","#2a2a3a","#f0f0ff","光"),
+herderite:()=>kz("herderite","#0a0a0e","#2a2a3a","#f0f0ff","閃"),
+baryte:()=>kz("baryte","#0a0a0e","#2a2a3a","#f0f0ff","重"),
+hauyne:()=>kz("hauyne","#0a0a0e","#2a2a3a","#f0f0ff","藍"),
+benitoite:()=>kz("benitoite","#0a0a0e","#2a2a3a","#f0f0ff","導"),
+serendibite:()=>kz("serendibite","#0a0a0e","#2a2a3a","#f0f0ff","偶"),
+astrophyllite:()=>kz("astrophyllite","#0a0a0e","#2a2a3a","#f0f0ff","星"),
+shattuckite:()=>kz("shattuckite","#0a0a0e","#2a2a3a","#f0f0ff","話"),
+cavansite:()=>kz("cavansite","#0a0a0e","#2a2a3a","#f0f0ff","宙"),
+ulexite:()=>kz("ulexite","#0a0a0e","#2a2a3a","#f0f0ff","視"),
+halite:()=>kz("halite","#0a0a0e","#2a2a3a","#f0f0ff","清"),
+calcite:()=>kz("calcite","#0a0a0e","#2a2a3a","#f0f0ff","活"),
+cristobalite:()=>kz("cristobalite","#0a0a0e","#2a2a3a","#f0f0ff","雪"),
+lechatelierite:()=>kz("lechatelierite","#0a0a0e","#2a2a3a","#f0f0ff","雷"),
+staurolite:()=>kz("staurolite","#0a0a0e","#2a2a3a","#f0f0ff","十"),
+titanite:()=>kz("titanite","#0a0a0e","#2a2a3a","#f0f0ff","輝"),
+moissanite:()=>kz("moissanite","#0a0a0e","#2a2a3a","#f0f0ff","宙"),
+dumortierite:()=>kz("dumortierite","#0a0a0e","#2a2a3a","#f0f0ff","意"),
+painite:()=>kz("painite","#0a0a0e","#2a2a3a","#f0f0ff","稀"),
+cinnabar:()=>kz("cinnabar","#0a0a0e","#2a2a3a","#f0f0ff","朱"),
+nativegold:()=>kz("nativegold","#0a0a0e","#2a2a3a","#f0f0ff","金"),
+amaterasuite:()=>kz("amaterasuite","#0a0a0e","#2a2a3a","#f0f0ff","照"),
+takamagahara:()=>kz("takamagahara","#0c0a08","#4a3c1c","#fff0c8","天"),
+asgard:()=>kz("asgard","#0c0a08","#4a3c1c","#fff0c8","宮"),
+olympus:()=>kz("olympus","#0c0a08","#4a3c1c","#fff0c8","山"),
+heaven_christ:()=>kz("heaven_christ","#0c0a08","#4a3c1c","#fff0c8","国"),
+valhalla:()=>kz("valhalla","#0c0a08","#4a3c1c","#fff0c8","盾"),
+vaikuntha:()=>kz("vaikuntha","#0c0a08","#4a3c1c","#fff0c8","蓮"),
+kailasa:()=>kz("kailasa","#0c0a08","#4a3c1c","#fff0c8","嶺"),
+tori_ten:()=>kz("tori_ten","#0c0a08","#4a3c1c","#fff0c8","三"),
+kunlun:()=>kz("kunlun","#0c0a08","#4a3c1c","#fff0c8","崙"),
+kamuimosir:()=>kz("kamuimosir","#0c0a08","#4a3c1c","#fff0c8","神"),
+gokuraku:()=>kz("gokuraku","#0c0608","#4a2438","#ffe0ee","楽"),
+joruri:()=>kz("joruri","#0c0608","#4a2438","#ffe0ee","瑠"),
+tosotsuten:()=>kz("tosotsuten","#0c0608","#4a2438","#ffe0ee","弥"),
+myoki:()=>kz("myoki","#0c0608","#4a2438","#ffe0ee","喜"),
+fudaraku:()=>kz("fudaraku","#0c0608","#4a2438","#ffe0ee","観"),
+ryozen:()=>kz("ryozen","#0c0608","#4a2438","#ffe0ee","鷲"),
+mitsugon:()=>kz("mitsugon","#0c0608","#4a2438","#ffe0ee","密"),
+rengezo:()=>kz("rengezo","#0c0608","#4a2438","#ffe0ee","華"),
+yomi:()=>kz("yomi","#05060c","#1c1c3a","#c8c8f0","泉"),
+hades_world:()=>kz("hades_world","#05060c","#1c1c3a","#c8c8f0","冥"),
+duat:()=>kz("duat","#05060c","#1c1c3a","#c8c8f0","夜"),
+niflheim:()=>kz("niflheim","#05060c","#1c1c3a","#c8c8f0","霧"),
+helheim:()=>kz("helheim","#05060c","#1c1c3a","#c8c8f0","棺"),
+sheol:()=>kz("sheol","#05060c","#1c1c3a","#c8c8f0","陰"),
+irkalla:()=>kz("irkalla","#05060c","#1c1c3a","#c8c8f0","門"),
+mictlan:()=>kz("mictlan","#05060c","#1c1c3a","#c8c8f0","骨"),
+xibalba:()=>kz("xibalba","#05060c","#1c1c3a","#c8c8f0","闇"),
+pokunamosir:()=>kz("pokunamosir","#05060c","#1c1c3a","#c8c8f0","地"),
+hachidai:()=>kz("hachidai","#0c0404","#4a1410","#ffb8a0","獄"),
+hakkan:()=>kz("hakkan","#0c0404","#4a1410","#ffb8a0","寒"),
+naraka:()=>kz("naraka","#0c0404","#4a1410","#ffb8a0","罰"),
+gehenna:()=>kz("gehenna","#0c0404","#4a1410","#ffb8a0","炎"),
+jahannam:()=>kz("jahannam","#0c0404","#4a1410","#ffb8a0","火"),
+tokoyo:()=>kz("tokoyo","#040c08","#1c4a2c","#d0f8d8","常"),
+tirnanog:()=>kz("tirnanog","#040c08","#1c4a2c","#d0f8d8","若"),
+avalon:()=>kz("avalon","#040c08","#1c4a2c","#d0f8d8","林"),
+horai:()=>kz("horai","#040c08","#1c4a2c","#d0f8d8","蓬"),
+eden:()=>kz("eden","#040c08","#1c4a2c","#d0f8d8","園"),
+elysium:()=>kz("elysium","#040c08","#1c4a2c","#d0f8d8","野"),
+jannah:()=>kz("jannah","#040c08","#1c4a2c","#d0f8d8","園"),
+aaru:()=>kz("aaru","#040c08","#1c4a2c","#d0f8d8","麦"),
+magmell:()=>kz("magmell","#040c08","#1c4a2c","#d0f8d8","野"),
+togenkyo:()=>kz("togenkyo","#040c08","#1c4a2c","#d0f8d8","桃"),
+shambhala:()=>kz("shambhala","#040c08","#1c4a2c","#d0f8d8","雪"),
+hesperides:()=>kz("hesperides","#040c08","#1c4a2c","#d0f8d8","林"),
+nenokuni:()=>kz("nenokuni","#04100e","#1a3c38","#c8f0e8","根"),
+jotunheim:()=>kz("jotunheim","#04100e","#1a3c38","#c8f0e8","巨"),
+alfheim:()=>kz("alfheim","#04100e","#1a3c38","#c8f0e8","光"),
+svartalfheim:()=>kz("svartalfheim","#04100e","#1a3c38","#c8f0e8","黒"),
+muspelheim:()=>kz("muspelheim","#04100e","#1a3c38","#c8f0e8","炎"),
+vanaheim:()=>kz("vanaheim","#04100e","#1a3c38","#c8f0e8","海"),
+kakurezato:()=>kz("kakurezato","#04100e","#1a3c38","#c8f0e8","隠"),
+annwn:()=>kz("annwn","#04100e","#1a3c38","#c8f0e8","釜"),
+ryugu:()=>kz("ryugu","#04100e","#1a3c38","#c8f0e8","宮"),
+sanzu:()=>kz("sanzu","#08060e","#2c2444","#e0d8f8","渡"),
+yomotsuhirasaka:()=>kz("yomotsuhirasaka","#08060e","#2c2444","#e0d8f8","坂"),
+saino:()=>kz("saino","#08060e","#2c2444","#e0d8f8","石"),
+purgatory:()=>kz("purgatory","#08060e","#2c2444","#e0d8f8","浄"),
+limbo:()=>kz("limbo","#08060e","#2c2444","#e0d8f8","縁"),
+styx_river:()=>kz("styx_river","#08060e","#2c2444","#e0d8f8","川"),
+acheron:()=>kz("acheron","#08060e","#2c2444","#e0d8f8","嘆"),
+lethe:()=>kz("lethe","#08060e","#2c2444","#e0d8f8","忘"),
+gjoll:()=>kz("gjoll","#08060e","#2c2444","#e0d8f8","橋"),
+bifrost:()=>kz("bifrost","#08060e","#2c2444","#e0d8f8","虹"),
+sirat:()=>kz("sirat","#08060e","#2c2444","#e0d8f8","橋"),
+chuu:()=>kz("chuu","#08060e","#2c2444","#e0d8f8","四"),
+shumisen:()=>kz("shumisen","#03040c","#1a2650","#d0e0ff","山"),
+sanzendaisen:()=>kz("sanzendaisen","#03040c","#1a2650","#d0e0ff","千"),
+sangai:()=>kz("sangai","#03040c","#1a2650","#d0e0ff","界"),
+rokudo:()=>kz("rokudo","#03040c","#1a2650","#d0e0ff","輪"),
+jikkai:()=>kz("jikkai","#03040c","#1a2650","#d0e0ff","十"),
+ninerealms:()=>kz("ninerealms","#03040c","#1a2650","#d0e0ff","九"),
+ginnungagap:()=>kz("ginnungagap","#03040c","#1a2650","#d0e0ff","虚"),
+ashiharanonakatsukuni:()=>kz("ashiharanonakatsukuni","#03040c","#1a2650","#d0e0ff","葦"),
+midgard:()=>kz("midgard","#03040c","#1a2650","#d0e0ff","環")
 };
 
+/* Noto Sans Siddham, Runic, Ogham and Noto Serif Hebrew — static glyph outlines.
+   SIL Open Font License 1.1, see docs/work_1212/Noto-LICENSE.txt.
+   Complete syllables are shaped together to preserve conjuncts and vowel marks. */
+const letterOutlines={
+ "𑖀": [
+  "-52 -707 845 845",
+  "M111 -638Q111 -652 123 -659Q144 -646 168 -637Q186 -666 221 -666Q245 -666 266 -656Q287 -645 315 -645Q361 -645 394 -683L484 -619L304 -411Q369 -404 435 -368Q501 -331 558 -274V-586Q558 -622 566 -642Q573 -663 589 -680L679 -616Q661 -596 654 -576Q648 -557 648 -525V-62Q648 -8 622 9L710 88L687 114L580 18Q559 16 540 6Q521 -4 496 -27Q474 -47 465 -62Q456 -78 456 -88Q456 -107 475 -107Q483 -107 492 -104Q501 -100 511 -91L541 -64Q550 -68 554 -78Q558 -87 558 -107V-232Q522 -265 476 -286Q431 -307 383 -313Q410 -288 424 -258Q439 -227 439 -189Q439 -138 415 -95Q391 -52 348 -26Q306 0 249 0Q214 0 181 -12Q148 -25 111 -54Q67 -89 48 -126Q30 -164 30 -197Q30 -251 75 -290L165 -226Q142 -202 132 -180Q123 -159 123 -137Q123 -76 189 -76Q237 -76 273 -102Q309 -129 329 -169Q349 -209 349 -248Q349 -289 331 -310Q313 -331 286 -331Q249 -331 216 -299L126 -363L251 -507Q192 -546 162 -570Q132 -595 122 -610Q111 -626 111 -638Z"
+ ],
+ "𑖪𑖽": [
+  "-223 -925 1065 1065",
+  "M424 110Q350 59 322 20Q295 -20 295 -58Q230 -92 172 -131Q113 -170 76 -216Q40 -262 40 -318Q40 -356 74 -387Q107 -418 160 -448Q214 -478 274 -514Q220 -550 192 -573Q165 -596 155 -611Q145 -626 145 -638Q145 -652 157 -659Q178 -646 202 -637Q220 -666 255 -666Q284 -666 308 -656Q333 -645 367 -645Q400 -645 432 -654Q465 -664 490 -683L580 -620Q539 -573 488 -536Q437 -498 385 -465V-50Q385 -3 399 26Q413 56 447 84ZM130 -257Q130 -219 168 -185Q207 -151 295 -100V-412Q249 -385 212 -360Q174 -335 152 -310Q130 -284 130 -257ZM333 -759 242 -821 336 -895 426 -832Z"
+ ],
+ "𑖮𑖿𑖨𑖱𑖾": [
+  "-31 -908 1171 1171",
+  "M666 -86Q625 -111 593 -132Q561 -152 544 -176Q526 -200 526 -233Q526 -259 538 -275Q549 -291 549 -307Q549 -327 532 -341Q514 -355 482 -355Q427 -355 398 -309Q370 -263 370 -178V-129Q370 -116 360 -116Q349 -116 330 -124Q310 -132 295 -143Q280 -154 280 -163V-241Q214 -285 143 -322Q72 -359 20 -377V-403Q82 -428 138 -455Q193 -482 246 -514Q192 -550 164 -573Q137 -596 127 -611Q117 -626 117 -638Q117 -652 129 -659Q150 -646 174 -637Q192 -666 227 -666Q257 -666 283 -656Q309 -645 345 -645Q378 -645 410 -654Q443 -664 468 -683L558 -620Q527 -590 482 -555Q437 -520 384 -485Q331 -450 276 -418Q220 -387 168 -363Q199 -345 228 -326Q258 -306 283 -287Q292 -349 328 -386Q365 -422 422 -422Q457 -422 494 -408Q531 -395 563 -372Q595 -348 615 -318Q635 -288 635 -256Q635 -231 625 -215Q615 -199 615 -180Q615 -163 630 -148Q645 -134 682 -112ZM370 -129V80L346 91L2 -74L18 -106L280 19V-163Q280 -176 290 -176Q302 -176 321 -168Q340 -160 355 -149Q370 -138 370 -129ZM840 142Q805 110 782 82Q758 54 744 22Q730 -10 724 -53Q718 -96 718 -158V-551Q718 -601 700 -636Q683 -671 656 -690Q630 -709 601 -709Q576 -709 562 -696Q548 -684 548 -665Q548 -638 572 -620L489 -647Q474 -661 468 -674Q462 -687 462 -703Q462 -738 486 -762Q509 -787 560 -787Q595 -787 630 -768Q665 -748 709 -704Q753 -661 776 -623Q800 -585 809 -545Q818 -505 818 -455V-120Q818 -39 822 6Q827 52 837 76Q847 101 863 119ZM1014 -403 923 -465 1017 -539 1107 -476ZM1014 -83 923 -145 1017 -219 1107 -156Z"
+ ],
+ "𑖭": [
+  "-72 -707 837 837",
+  "M373 -20Q319 -57 280 -88Q241 -119 220 -156Q200 -192 200 -245Q200 -268 207 -289Q203 -289 199 -289Q148 -289 104 -315Q59 -341 10 -392L36 -415Q71 -382 94 -368Q118 -355 144 -355Q187 -355 220 -393Q254 -431 285 -495Q214 -540 178 -568Q143 -596 130 -613Q118 -630 118 -643Q118 -657 130 -664Q151 -651 175 -642Q193 -671 228 -671Q249 -671 268 -663Q286 -655 311 -655Q349 -655 379 -683L469 -620Q426 -538 393 -480Q360 -423 333 -385Q343 -386 354 -386Q400 -386 447 -366Q494 -347 532 -313V-586Q532 -622 540 -642Q547 -663 563 -680L653 -617Q635 -597 628 -578Q622 -558 622 -526V-122Q622 -56 628 -18Q634 19 648 41Q661 63 684 81L661 107Q612 73 584 43Q555 13 544 -27Q532 -67 532 -130V-257Q501 -283 471 -297Q441 -311 408 -311Q355 -311 324 -280Q294 -249 294 -197Q294 -157 315 -124Q336 -91 396 -46Z"
+ ],
+ "𑖎": [
+  "-36 -706 806 806",
+  "M148 -638Q148 -652 160 -659Q181 -646 205 -637Q223 -666 258 -666Q288 -666 314 -656Q340 -645 376 -645Q409 -645 442 -654Q474 -664 499 -683L589 -620Q572 -598 541 -581Q510 -564 478 -550Q445 -535 422 -518Q400 -500 400 -476V-447Q444 -443 481 -428Q518 -412 559 -384Q600 -355 621 -327Q642 -299 650 -268Q657 -237 657 -199Q657 -163 654 -123Q651 -83 651 -54Q651 -25 662 0Q674 25 703 51L680 77Q635 44 609 18Q583 -9 572 -38Q561 -66 561 -102Q561 -131 564 -168Q567 -204 567 -241Q567 -310 538 -344Q508 -379 443 -379Q421 -379 400 -376V14L375 21Q312 -14 245 -43Q178 -72 118 -91L30 -133Q71 -275 144 -350Q218 -425 310 -442V-492Q242 -537 207 -564Q172 -591 160 -608Q148 -625 148 -638ZM129 -127Q171 -119 220 -106Q268 -92 310 -78V-350Q251 -322 204 -266Q156 -211 129 -127Z"
+ ],
+ "𑖝𑖿𑖨𑖯𑖾": [
+  "-28 -854 989 989",
+  "M368 -256Q368 -243 358 -243Q347 -243 328 -251Q308 -259 293 -270Q278 -281 278 -290V-395Q235 -367 192 -344Q149 -321 110 -305L20 -368Q86 -400 145 -434Q204 -467 261 -507Q203 -546 173 -570Q143 -595 132 -610Q122 -626 122 -638Q122 -652 134 -659Q155 -646 179 -637Q197 -666 232 -666Q262 -666 288 -656Q314 -645 350 -645Q383 -645 416 -654Q448 -664 473 -683L563 -620Q529 -583 478 -540Q427 -496 368 -455ZM368 -256V-47L344 -36L0 -201L16 -233L278 -108V-290Q278 -303 288 -303Q300 -303 319 -295Q338 -287 353 -276Q368 -265 368 -256ZM676 -299Q609 -347 564 -388Q519 -428 496 -467Q473 -506 473 -551Q473 -592 493 -622Q513 -651 555 -680L646 -616Q607 -591 586 -564Q564 -536 564 -500Q564 -461 594 -422Q624 -382 699 -325ZM840 -403 749 -465 843 -539 933 -476ZM840 -83 749 -145 843 -219 933 -156Z"
+ ],
+ "𑖦𑖽": [
+  "-177 -924 1018 1018",
+  "M608 65Q559 31 530 0Q502 -30 490 -64Q479 -99 479 -145V-171Q432 -203 379 -227Q326 -251 273 -263Q249 -247 220 -238Q191 -228 160 -228Q131 -228 102 -246Q72 -263 52 -286Q33 -310 33 -329Q33 -346 53 -354Q73 -361 117 -361Q160 -361 206 -351Q236 -368 252 -390Q267 -412 267 -434Q267 -456 250 -474Q234 -492 210 -508Q186 -525 162 -542Q137 -558 120 -578Q104 -597 104 -621Q104 -643 118 -657Q132 -671 156 -671Q181 -671 202 -663Q224 -655 254 -655Q301 -655 337 -683L427 -620Q418 -605 398 -590Q379 -574 358 -558Q337 -542 322 -526Q307 -511 307 -496Q307 -481 320 -464Q332 -446 344 -426Q357 -406 357 -382Q357 -348 327 -310Q368 -292 406 -268Q445 -244 479 -217V-586Q479 -622 486 -642Q494 -663 510 -680L600 -617Q582 -597 576 -578Q569 -558 569 -526V-137Q569 -85 575 -53Q581 -21 594 0Q608 20 631 39ZM317 -759 226 -821 320 -895 410 -832Z"
+ ],
+ "𑖀𑖽": [
+  "-165 -925 1070 1070",
+  "M111 -638Q111 -652 123 -659Q144 -646 168 -637Q186 -666 221 -666Q245 -666 266 -656Q287 -645 315 -645Q361 -645 394 -683L484 -619L304 -411Q369 -404 435 -368Q501 -331 558 -274V-586Q558 -622 566 -642Q573 -663 589 -680L679 -616Q661 -596 654 -576Q648 -557 648 -525V-62Q648 -8 622 9L710 88L687 114L580 18Q559 16 540 6Q521 -4 496 -27Q474 -47 465 -62Q456 -78 456 -88Q456 -107 475 -107Q483 -107 492 -104Q501 -100 511 -91L541 -64Q550 -68 554 -78Q558 -87 558 -107V-232Q522 -265 476 -286Q431 -307 383 -313Q410 -288 424 -258Q439 -227 439 -189Q439 -138 415 -95Q391 -52 348 -26Q306 0 249 0Q214 0 181 -12Q148 -25 111 -54Q67 -89 48 -126Q30 -164 30 -197Q30 -251 75 -290L165 -226Q142 -202 132 -180Q123 -159 123 -137Q123 -76 189 -76Q237 -76 273 -102Q309 -129 329 -169Q349 -209 349 -248Q349 -289 331 -310Q313 -331 286 -331Q249 -331 216 -299L126 -363L251 -507Q192 -546 162 -570Q132 -595 122 -610Q111 -626 111 -638ZM352 -759 261 -821 355 -895 445 -832Z"
+ ],
+ "𑖭𑖾": [
+  "-18 -780 984 984",
+  "M373 -20Q319 -57 280 -88Q241 -119 220 -156Q200 -192 200 -245Q200 -268 207 -289Q203 -289 199 -289Q148 -289 104 -315Q59 -341 10 -392L36 -415Q71 -382 94 -368Q118 -355 144 -355Q187 -355 220 -393Q254 -431 285 -495Q214 -540 178 -568Q143 -596 130 -613Q118 -630 118 -643Q118 -657 130 -664Q151 -651 175 -642Q193 -671 228 -671Q249 -671 268 -663Q286 -655 311 -655Q349 -655 379 -683L469 -620Q426 -538 393 -480Q360 -423 333 -385Q343 -386 354 -386Q400 -386 447 -366Q494 -347 532 -313V-586Q532 -622 540 -642Q547 -663 563 -680L653 -617Q635 -597 628 -578Q622 -558 622 -526V-122Q622 -56 628 -18Q634 19 648 41Q661 63 684 81L661 107Q612 73 584 43Q555 13 544 -27Q532 -67 532 -130V-257Q501 -283 471 -297Q441 -311 408 -311Q355 -311 324 -280Q294 -249 294 -197Q294 -157 315 -124Q336 -91 396 -46ZM845 -403 754 -465 848 -539 938 -476ZM845 -83 754 -145 848 -219 938 -156Z"
+ ],
+ "𑖮𑖯𑖽": [
+  "-158 -925 1058 1058",
+  "M117 -638Q117 -652 129 -659Q150 -646 174 -637Q192 -666 227 -666Q257 -666 283 -656Q309 -645 345 -645Q378 -645 410 -654Q443 -664 468 -683L558 -620Q526 -584 480 -542Q434 -501 380 -459Q325 -417 268 -380Q211 -342 158 -313Q191 -284 224 -252Q256 -221 282 -192Q292 -278 334 -328Q377 -379 444 -379Q479 -379 516 -364Q552 -350 584 -325Q616 -300 636 -268Q655 -236 655 -202Q655 -175 646 -152Q637 -130 625 -110Q613 -89 604 -66Q595 -44 595 -17Q595 6 611 26Q627 45 665 77L642 103Q623 87 602 70Q580 52 565 39Q533 10 519 -16Q505 -41 505 -70Q505 -100 514 -124Q524 -147 537 -168Q550 -188 560 -208Q569 -229 569 -253Q569 -278 552 -295Q535 -312 504 -312Q438 -312 404 -250Q370 -188 370 -75V-31L356 -25L280 -79V-138Q236 -179 189 -216Q142 -254 98 -284Q55 -314 20 -331V-357Q84 -391 142 -428Q199 -464 255 -508Q197 -546 168 -570Q138 -595 128 -610Q117 -626 117 -638ZM323 -759 232 -821 326 -895 416 -832ZM698 -299Q631 -347 586 -388Q541 -428 518 -467Q495 -506 495 -551Q495 -592 515 -622Q535 -651 577 -680L668 -616Q629 -591 608 -564Q586 -536 586 -500Q586 -461 616 -422Q646 -382 721 -325Z"
+ ],
+ "𑖮": [
+  "-74 -707 833 833",
+  "M117 -638Q117 -652 129 -659Q150 -646 174 -637Q192 -666 227 -666Q257 -666 283 -656Q309 -645 345 -645Q378 -645 410 -654Q443 -664 468 -683L558 -620Q526 -584 480 -542Q434 -501 380 -459Q325 -417 268 -380Q211 -342 158 -313Q191 -284 224 -252Q256 -221 282 -192Q292 -278 334 -328Q377 -379 444 -379Q479 -379 516 -364Q552 -350 584 -325Q616 -300 636 -268Q655 -236 655 -202Q655 -175 646 -152Q637 -130 625 -110Q613 -89 604 -66Q595 -44 595 -17Q595 6 611 26Q627 45 665 77L642 103Q623 87 602 70Q580 52 565 39Q533 10 519 -16Q505 -41 505 -70Q505 -100 514 -124Q524 -147 537 -168Q550 -188 560 -208Q569 -229 569 -253Q569 -278 552 -295Q535 -312 504 -312Q438 -312 404 -250Q370 -188 370 -75V-31L356 -25L280 -79V-138Q236 -179 189 -216Q142 -254 98 -284Q55 -314 20 -331V-357Q84 -391 142 -428Q199 -464 255 -508Q197 -546 168 -570Q138 -595 128 -610Q117 -626 117 -638Z"
+ ],
+ "𑖥𑖹": [
+  "-169 -893 1021 1021",
+  "M108 -737Q154 -737 186 -712Q217 -688 256 -644Q262 -638 262 -633Q262 -617 247 -617Q244 -617 239 -620Q214 -646 194 -658Q175 -669 157 -669Q136 -669 126 -656Q115 -643 115 -621Q115 -602 125 -583Q135 -564 154 -550L141 -529Q83 -549 52 -580Q20 -611 20 -655Q20 -693 42 -715Q65 -737 108 -737ZM461 -113Q461 -155 472 -196Q484 -236 496 -274Q507 -311 507 -342Q507 -365 494 -378Q481 -391 458 -391Q424 -391 396 -334Q369 -278 347 -159L257 -222Q265 -268 274 -304Q284 -340 295 -366Q249 -372 207 -399Q165 -426 120 -475L146 -498Q181 -465 204 -452Q228 -438 254 -438Q324 -438 390 -494Q323 -538 289 -565Q255 -592 243 -608Q231 -625 231 -638Q231 -652 243 -659Q264 -646 288 -637Q306 -666 341 -666Q371 -666 397 -656Q423 -645 459 -645Q489 -645 519 -654Q549 -664 572 -683L662 -620Q618 -559 575 -512Q532 -464 488 -431Q533 -405 565 -364Q597 -324 597 -285Q597 -248 586 -210Q574 -172 562 -135Q551 -98 551 -62Q551 -43 558 -26Q566 -10 588 12Q611 35 655 73L632 99Q555 41 508 -8Q461 -58 461 -113ZM347 -626Q289 -685 269 -722Q249 -759 249 -789Q249 -826 270 -845Q290 -864 324 -864Q362 -864 389 -838Q416 -813 439 -766L419 -748Q390 -783 354 -783Q311 -783 311 -742Q311 -720 325 -696Q339 -672 364 -643Q369 -638 369 -633Q369 -621 356 -621Q352 -621 347 -626Z"
+ ],
+ "𑖧𑖲": [
+  "-57 -707 854 854",
+  "M317 -209Q261 -209 211 -224Q161 -240 122 -266Q84 -292 62 -324Q40 -357 40 -390Q40 -425 70 -442Q99 -458 152 -458Q172 -458 190 -456V-521Q133 -556 104 -578Q74 -601 64 -616Q53 -631 53 -643Q53 -657 65 -664Q86 -651 110 -642Q128 -671 163 -671Q184 -671 202 -663Q221 -655 246 -655Q284 -655 314 -683L404 -620Q389 -596 368 -579Q347 -562 327 -547Q307 -532 294 -516Q280 -501 280 -481V-381Q269 -383 256 -384Q243 -385 229 -385Q131 -385 131 -337Q131 -312 158 -297Q186 -282 251 -282Q304 -282 359 -296Q414 -309 466 -338V-586Q466 -622 474 -642Q481 -663 497 -680L587 -617Q569 -597 562 -578Q556 -558 556 -526V-172Q556 -159 546 -159Q535 -159 516 -167Q496 -175 481 -186Q466 -197 466 -206V-231Q388 -209 317 -209ZM556 -172V-158Q590 -143 624 -118Q657 -93 678 -61Q700 -29 700 7Q700 55 660 89Q620 123 544 123Q473 123 406 91Q338 59 267 -2Q196 -62 114 -147L136 -170Q222 -95 286 -50Q350 -4 402 16Q453 37 501 37Q555 37 582 16Q608 -6 608 -41Q608 -73 590 -89Q572 -105 548 -105Q524 -105 508 -90Q493 -75 493 -55Q493 -44 499 -33L486 -17Q446 -33 424 -54Q403 -75 403 -105Q403 -131 420 -150Q436 -170 466 -175V-206Q466 -219 476 -219Q488 -219 507 -211Q526 -203 541 -192Q556 -181 556 -172Z"
+ ],
+ "𑖥𑖾": [
+  "-41 -706 829 829",
+  "M351 -113Q351 -155 362 -196Q374 -236 386 -274Q397 -311 397 -342Q397 -365 384 -378Q371 -391 348 -391Q314 -391 286 -334Q259 -278 237 -159L147 -222Q155 -268 164 -304Q174 -340 185 -366Q139 -372 97 -399Q55 -426 10 -475L36 -498Q71 -465 94 -452Q118 -438 144 -438Q214 -438 280 -494Q213 -538 179 -565Q145 -592 133 -608Q121 -625 121 -638Q121 -652 133 -659Q154 -646 178 -637Q196 -666 231 -666Q261 -666 287 -656Q313 -645 349 -645Q379 -645 409 -654Q439 -664 462 -683L552 -620Q508 -559 465 -512Q422 -464 378 -431Q423 -405 455 -364Q487 -324 487 -285Q487 -248 476 -210Q464 -172 452 -135Q441 -98 441 -62Q441 -43 448 -26Q456 -10 478 12Q501 35 545 73L522 99Q445 41 398 -8Q351 -58 351 -113ZM643 -403 552 -465 646 -539 736 -476ZM643 -83 552 -145 646 -219 736 -156Z"
+ ],
+ "𑖮𑖳𑖽": [
+  "-274 -928 1158 1158",
+  "M666 -86Q625 -111 593 -132Q561 -152 544 -176Q526 -200 526 -233Q526 -259 538 -275Q549 -291 549 -307Q549 -327 532 -341Q514 -355 482 -355Q427 -355 398 -309Q370 -263 370 -178V-129Q370 -116 360 -116Q349 -116 330 -124Q310 -132 295 -143Q280 -154 280 -163V-241Q214 -285 143 -322Q72 -359 20 -377V-403Q82 -428 138 -455Q193 -482 246 -514Q192 -550 164 -573Q137 -596 127 -611Q117 -626 117 -638Q117 -652 129 -659Q150 -646 174 -637Q192 -666 227 -666Q257 -666 283 -656Q309 -645 345 -645Q378 -645 410 -654Q443 -664 468 -683L558 -620Q527 -590 482 -555Q437 -520 384 -485Q331 -450 276 -418Q220 -387 168 -363Q199 -345 228 -326Q258 -306 283 -287Q292 -349 328 -386Q365 -422 422 -422Q457 -422 494 -408Q531 -395 563 -372Q595 -348 615 -318Q635 -288 635 -256Q635 -231 625 -215Q615 -199 615 -180Q615 -163 630 -148Q645 -134 682 -112ZM370 -129V-115Q408 -98 444 -70Q481 -41 499 -5Q554 -1 594 26Q635 52 658 96Q681 141 681 197L572 155Q572 109 556 80Q540 50 514 40Q514 45 514 50Q514 98 474 132Q434 166 358 166Q287 166 220 134Q152 102 81 42Q10 -19 -72 -104L-50 -127Q36 -52 100 -6Q164 39 216 60Q267 80 315 80Q369 80 396 58Q422 37 422 2Q422 -30 404 -46Q386 -62 362 -62Q338 -62 322 -47Q307 -32 307 -12Q307 -1 313 10L300 26Q260 10 238 -11Q217 -32 217 -62Q217 -88 234 -108Q250 -127 280 -132V-163Q280 -176 290 -176Q302 -176 321 -168Q340 -160 355 -149Q370 -138 370 -129ZM344 -759 253 -821 347 -895 437 -832Z"
+ ],
+ "𑖭𑖲": [
+  "-44 -707 864 864",
+  "M379 -200Q324 -227 285 -250Q246 -274 225 -302Q204 -331 204 -371V-373Q202 -373 199 -373Q148 -373 104 -399Q59 -425 10 -476L36 -499Q71 -466 94 -452Q118 -439 144 -439Q180 -439 210 -458Q239 -476 265 -507Q203 -548 172 -574Q140 -599 129 -615Q118 -631 118 -643Q118 -657 130 -664Q151 -651 175 -642Q193 -671 228 -671Q249 -671 268 -663Q286 -655 311 -655Q349 -655 379 -683L469 -620Q436 -573 408 -536Q381 -500 358 -473Q404 -469 450 -450Q495 -430 532 -399V-586Q532 -622 540 -642Q547 -663 563 -680L653 -617Q635 -597 628 -578Q622 -558 622 -526V-163Q622 -150 612 -150Q601 -150 582 -158Q562 -166 547 -177Q532 -188 532 -197V-346Q496 -371 461 -385Q426 -399 388 -399Q346 -399 322 -380Q298 -362 298 -331Q298 -304 319 -281Q340 -258 398 -227ZM622 -163V-149Q656 -134 690 -109Q723 -84 744 -52Q766 -20 766 16Q766 64 726 98Q686 132 610 132Q539 132 472 100Q404 68 333 8Q262 -53 180 -138L202 -161Q288 -86 352 -40Q416 5 468 26Q519 46 567 46Q621 46 648 24Q674 3 674 -32Q674 -64 656 -80Q638 -96 614 -96Q590 -96 574 -81Q559 -66 559 -46Q559 -35 565 -24L552 -8Q512 -24 490 -45Q469 -66 469 -96Q469 -122 486 -142Q502 -161 532 -166V-197Q532 -210 542 -210Q554 -210 573 -202Q592 -194 607 -183Q622 -172 622 -163Z"
+ ],
+ "𑖪𑖹": [
+  "-171 -893 1032 1032",
+  "M108 -737Q154 -737 186 -712Q217 -688 256 -644Q262 -638 262 -633Q262 -617 247 -617Q244 -617 239 -620Q214 -646 194 -658Q175 -669 157 -669Q136 -669 126 -656Q115 -643 115 -621Q115 -602 125 -583Q135 -564 154 -550L141 -529Q83 -549 52 -580Q20 -611 20 -655Q20 -693 42 -715Q65 -737 108 -737ZM514 110Q440 59 412 20Q385 -20 385 -58Q320 -92 262 -131Q203 -170 166 -216Q130 -262 130 -318Q130 -356 164 -387Q197 -418 250 -448Q304 -478 364 -514Q310 -550 282 -573Q255 -596 245 -611Q235 -626 235 -638Q235 -652 247 -659Q268 -646 292 -637Q310 -666 345 -666Q374 -666 398 -656Q423 -645 457 -645Q490 -645 522 -654Q555 -664 580 -683L670 -620Q629 -573 578 -536Q527 -498 475 -465V-50Q475 -3 489 26Q503 56 537 84ZM220 -257Q220 -219 258 -185Q297 -151 385 -100V-412Q339 -385 302 -360Q264 -335 242 -310Q220 -284 220 -257ZM345 -626Q287 -685 267 -722Q247 -759 247 -789Q247 -826 268 -845Q288 -864 322 -864Q360 -864 387 -838Q414 -813 437 -766L417 -748Q388 -783 352 -783Q309 -783 309 -742Q309 -720 323 -696Q337 -672 362 -643Q367 -638 367 -633Q367 -621 354 -621Q350 -621 345 -626Z"
+ ],
+ "𑖦": [
+  "-64 -705 793 793",
+  "M608 65Q559 31 530 0Q502 -30 490 -64Q479 -99 479 -145V-171Q432 -203 379 -227Q326 -251 273 -263Q249 -247 220 -238Q191 -228 160 -228Q131 -228 102 -246Q72 -263 52 -286Q33 -310 33 -329Q33 -346 53 -354Q73 -361 117 -361Q160 -361 206 -351Q236 -368 252 -390Q267 -412 267 -434Q267 -456 250 -474Q234 -492 210 -508Q186 -525 162 -542Q137 -558 120 -578Q104 -597 104 -621Q104 -643 118 -657Q132 -671 156 -671Q181 -671 202 -663Q224 -655 254 -655Q301 -655 337 -683L427 -620Q418 -605 398 -590Q379 -574 358 -558Q337 -542 322 -526Q307 -511 307 -496Q307 -481 320 -464Q332 -446 344 -426Q357 -406 357 -382Q357 -348 327 -310Q368 -292 406 -268Q445 -244 479 -217V-586Q479 -622 486 -642Q494 -663 510 -680L600 -617Q582 -597 576 -578Q569 -558 569 -526V-137Q569 -85 575 -53Q581 -21 594 0Q608 20 631 39Z"
+ ],
+ "𑖫𑖿𑖨𑖱": [
+  "12 -823 1001 1001",
+  "M213 -172 123 -235Q164 -265 185 -292Q206 -319 206 -344Q206 -360 199 -375Q166 -354 130 -339L40 -402Q104 -432 145 -463Q67 -518 67 -579Q67 -622 104 -656Q140 -690 210 -690Q267 -690 320 -666Q374 -643 414 -606Q454 -569 470 -528Q530 -566 588 -604Q645 -643 696 -680L774 -619V-606Q746 -586 713 -564Q680 -541 645 -517V-162Q645 -149 635 -149Q624 -149 604 -157Q585 -165 570 -176Q555 -187 555 -196V-460Q485 -417 425 -383L335 -446Q398 -486 398 -532Q398 -569 366 -592Q335 -614 275 -614Q217 -614 186 -592Q154 -571 154 -536Q154 -510 173 -487Q205 -519 220 -556L312 -499Q286 -446 236 -404Q269 -373 282 -346Q296 -319 296 -292Q296 -261 274 -232Q253 -202 213 -172ZM645 -162V47L621 58L277 -107L293 -139L555 -14V-196Q555 -209 565 -209Q577 -209 596 -201Q615 -193 630 -182Q645 -171 645 -162ZM939 -515V-120Q939 -39 944 6Q948 52 958 76Q968 101 984 119L961 142Q926 110 902 82Q879 54 865 22Q851 -10 845 -53Q839 -96 839 -158V-641Q839 -678 824 -694Q809 -709 792 -709Q771 -709 760 -696Q749 -684 749 -665Q749 -638 773 -620L690 -647Q675 -663 669 -678Q663 -694 663 -713Q663 -744 682 -766Q701 -787 741 -787Q778 -787 814 -764Q849 -742 877 -704Q905 -665 922 -616Q939 -568 939 -515Z"
+ ],
+ "𑖧𑖽": [
+  "-199 -925 1057 1057",
+  "M313 -129Q261 -129 212 -146Q163 -164 124 -194Q86 -224 63 -260Q40 -297 40 -335Q40 -378 70 -398Q101 -418 156 -418Q174 -418 190 -416V-514Q133 -552 104 -576Q74 -600 64 -616Q53 -631 53 -643Q53 -657 65 -664Q86 -651 110 -642Q128 -671 163 -671Q184 -671 202 -663Q221 -655 246 -655Q284 -655 314 -683L404 -620Q389 -596 368 -579Q347 -562 327 -547Q307 -532 294 -516Q280 -501 280 -481V-339Q270 -341 259 -342Q248 -343 237 -343Q131 -343 131 -276Q131 -243 158 -222Q186 -202 251 -202Q304 -202 359 -218Q414 -234 466 -267V-586Q466 -622 474 -642Q481 -663 497 -680L587 -617Q569 -597 562 -578Q556 -558 556 -526V-100Q556 -48 562 -16Q568 16 582 36Q595 57 618 76L595 102Q546 68 518 38Q489 7 478 -28Q466 -62 466 -108V-154Q428 -142 389 -136Q350 -129 313 -129ZM326 -759 235 -821 329 -895 419 -832Z"
+ ],
+ "ᚠ": [
+  "3 -735 757 757",
+  "M97 0V-714H187V-520Q237 -520 274 -546Q310 -572 330 -614Q350 -656 350 -704V-714H445V-703Q445 -648 424 -600Q404 -553 368 -517Q332 -481 286 -460Q239 -440 187 -440V-329Q267 -329 336 -355Q406 -381 458 -430Q511 -479 541 -548Q571 -617 571 -704V-714H666V-703Q666 -597 630 -513Q594 -429 529 -370Q464 -311 376 -280Q289 -249 187 -249V0Z"
+ ],
+ "ᚢ": [
+  "-31 -735 757 757",
+  "M97 0V-714H192Q266 -714 338 -694Q410 -674 468 -632Q527 -589 562 -522Q597 -454 597 -358V0H504V-353Q504 -447 461 -506Q418 -564 346 -592Q274 -619 187 -619V0Z"
+ ],
+ "ᚦ": [
+  "-92 -735 757 757",
+  "M97 0V-714H182V-626Q325 -609 400 -548Q475 -487 475 -367Q475 -289 450 -238Q426 -186 384 -156Q342 -125 290 -110Q238 -94 182 -88V0ZM182 -164Q247 -175 291 -194Q335 -212 358 -252Q380 -291 380 -364Q380 -453 332 -494Q283 -534 182 -546Z"
+ ],
+ "ᚨ": [
+  "-152 -735 757 757",
+  "M97 0V-714H187L355 -615L320 -555L187 -632V-553L355 -454L320 -394L187 -471V0Z"
+ ],
+ "ᚱ": [
+  "-97 -735 757 757",
+  "M97 0V-714H187L417 -584V-486L335 -345L466 0H370L240 -350L341 -525L187 -612V0Z"
+ ],
+ "ᚲ": [
+  "-33 -573 399 399",
+  "M235 -186 97 -335V-427L236 -562V-452L163 -382V-376L235 -300Z"
+ ],
+ "ᚷ": [
+  "-85 -735 757 757",
+  "M4 0 241 -372 19 -714H119L294 -434L470 -714H565L344 -374L582 0H480L291 -310L99 0Z"
+ ],
+ "ᚹ": [
+  "-128 -735 757 757",
+  "M97 0V-714H187L404 -520V-436L187 -228V0ZM187 -336 330 -479 187 -614Z"
+ ],
+ "ᚺ": [
+  "-13 -735 757 757",
+  "M97 0V-714H187V-510L543 -299V-714H633V0H543V-209L187 -416V0Z"
+ ],
+ "ᚾ": [
+  "-125 -735 757 757",
+  "M209 0V-348L40 -447L76 -510L209 -431V-714H299V-378L467 -279L432 -219L299 -296V0Z"
+ ],
+ "ᛁ": [
+  "-236 -735 757 757",
+  "M96 0V-714H188V0Z"
+ ],
+ "ᛃ": [
+  "-1 -739 511 511",
+  "M172 -393 97 -498V-590L236 -725V-625L166 -555V-549L241 -445ZM272 -243V-343L342 -413V-419L267 -523L336 -575L411 -470V-378Z"
+ ],
+ "ᛇ": [
+  "-125 -735 757 757",
+  "M209 0 40 -99 76 -162 209 -83V-714H299L467 -615L432 -555L299 -632V0Z"
+ ],
+ "ᛈ": [
+  "-106 -735 757 757",
+  "M97 0V-714H187L312 -598L448 -714V-619L313 -503L187 -614V-97L313 -211L448 -95V0L312 -116L187 0Z"
+ ],
+ "ᛉ": [
+  "-75 -735 757 757",
+  "M258 0V-346L0 -714H108L258 -478V-714H348V-478L498 -714H606L348 -346V0Z"
+ ],
+ "ᛊ": [
+  "-187 -735 757 757",
+  "M203 0 38 -180V-184L213 -364V-368L38 -530V-534L223 -714H345L158 -534V-530L335 -369V-364L158 -184V-180L325 0Z"
+ ],
+ "ᛏ": [
+  "-122 -735 757 757",
+  "M214 0V-635L76 -561L40 -621L214 -714H304L472 -615L437 -555L304 -632V0Z"
+ ],
+ "ᛒ": [
+  "-98 -735 757 757",
+  "M97 0V-714H187L464 -550V-466L295 -361L464 -260V-176L187 0ZM187 -386 380 -509 187 -624ZM187 -96 380 -219 187 -334Z"
+ ],
+ "ᛖ": [
+  "-11 -735 757 757",
+  "M97 0V-714H187L363 -588L548 -714H638V0H548V-615L363 -491L187 -614V0Z"
+ ],
+ "ᛗ": [
+  "3 -735 757 757",
+  "M97 0V-714H184L381 -530L579 -714H666V0H579V-245L382 -428L184 -244V0ZM579 -347V-611L437 -479ZM184 -347 326 -480 184 -610Z"
+ ],
+ "ᛚ": [
+  "-152 -735 757 757",
+  "M97 0V-714H188L356 -615L321 -553L190 -630V0Z"
+ ],
+ "ᛜ": [
+  "87 -554 356 356",
+  "M215 -209 97 -335V-427L215 -542H315L433 -427V-335L315 -209ZM250 -284H280L367 -376V-382L280 -467H250L163 -382V-376Z"
+ ],
+ "ᛟ": [
+  "-87 -735 757 757",
+  "M38 0 233 -230 38 -461 242 -714H336L544 -461L349 -230L544 0H435L291 -175L147 0ZM291 -286 441 -463 289 -648 141 -463Z"
+ ],
+ "ᛞ": [
+  "-13 -735 757 757",
+  "M97 0V-714H180L366 -423L555 -714H633V0H555L366 -290L180 0ZM551 -129H555V-584H551L409 -357ZM180 -135H184L323 -357L184 -578H180Z"
+ ],
+ "א": [
+  "-48 -667 696 696",
+  "M52 0V-46H61Q84 -46 92 -54Q99 -63 94 -82L77 -155Q66 -204 68 -244Q70 -283 95 -323L143 -402L86 -467Q61 -495 56 -522Q52 -548 52 -558Q52 -587 60 -606Q68 -625 77 -647H101V-643Q101 -628 109 -607Q117 -586 145 -554L356 -314Q358 -330 366 -352Q375 -374 384 -391L435 -485L412 -489Q387 -493 374 -504Q362 -516 362 -553Q362 -570 368 -594Q373 -618 386 -647H413V-641Q413 -618 424 -608Q435 -597 455 -593L510 -584Q549 -578 549 -530Q549 -520 548 -508Q546 -495 541 -468L478 -478L428 -385Q411 -352 404 -322Q398 -292 398 -266L502 -147Q522 -124 529 -104Q536 -84 536 -64Q536 -32 524 -16Q513 -1 501 10H487Q486 -3 478 -16Q470 -30 450 -52L171 -370L149 -329Q131 -295 129 -266Q127 -237 144 -199L182 -115Q208 -56 182 0Z"
+ ],
+ "ב": [
+  "-79 -666 686 686",
+  "M34 0 62 -109H378Q384 -125 387 -138Q390 -150 391 -166Q392 -182 392 -209V-391Q392 -442 370 -462Q349 -483 305 -483H99Q75 -483 62 -500Q50 -516 50 -555Q50 -572 53 -591Q56 -610 64 -647H91V-644Q91 -620 104 -606Q118 -592 144 -592H325Q383 -592 412 -562Q442 -532 442 -476V-242Q442 -192 438 -162Q435 -133 427 -109H494V0Z"
+ ],
+ "ג": [
+  "-163 -667 695 695",
+  "M304 9Q285 -35 272 -60Q259 -86 244 -111L216 -41Q200 0 164 0H12L39 -109H142Q161 -109 181 -116Q201 -123 215 -136Q229 -150 229 -167V-447Q229 -467 224 -475Q219 -483 202 -483H136Q112 -483 100 -500Q87 -516 87 -555Q87 -572 90 -591Q93 -610 101 -647H128V-644Q128 -620 142 -606Q155 -592 181 -592H236Q262 -592 272 -580Q283 -567 283 -535V-231Q283 -207 286 -190Q290 -173 297 -156Q304 -138 315 -113L357 -16Q351 -6 336 1Q322 8 313 9Z"
+ ],
+ "ד": [
+  "-120 -667 693 693",
+  "M320 7V-304Q320 -371 327 -414Q334 -457 339 -482V-483H61Q38 -483 25 -499Q12 -515 12 -552Q12 -572 15 -591Q18 -610 26 -647H53V-644Q53 -620 66 -606Q80 -592 106 -592H412Q429 -592 436 -585Q442 -578 442 -559V-483H375L389 -29Q367 -7 335 7Z"
+ ],
+ "ה": [
+  "-52 -667 693 693",
+  "M448 7V-300Q448 -369 455 -412Q462 -455 467 -480V-483H109Q86 -483 73 -499Q60 -515 60 -552Q60 -572 63 -591Q66 -610 74 -647H101V-637Q101 -613 116 -602Q131 -592 154 -592H500Q517 -592 524 -585Q530 -578 530 -559V-492L504 -483L517 -29Q495 -7 463 7ZM78 7V-262Q78 -296 85 -313Q92 -330 108 -334L140 -343L146 -336L147 -29Q125 -7 93 7Z"
+ ],
+ "ו": [
+  "-201 -667 693 693",
+  "M182 7V-447Q182 -467 177 -475Q172 -483 155 -483H89Q65 -483 52 -500Q40 -516 40 -555Q40 -572 43 -591Q46 -610 54 -647H81V-644Q81 -620 94 -606Q108 -592 134 -592H191Q217 -592 227 -580Q237 -567 238 -535L251 -30Q240 -18 228 -10Q217 -1 197 7Z"
+ ],
+ "ז": [
+  "-190 -667 692 692",
+  "M145 6Q138 -34 130 -86Q121 -138 116 -190Q110 -241 110 -277Q110 -311 115 -350Q120 -388 128 -424Q136 -459 143 -484L100 -490Q72 -494 61 -506Q50 -519 50 -548Q50 -570 56 -590Q62 -610 77 -647H104V-639Q104 -617 114 -607Q123 -597 143 -594L223 -583Q262 -577 262 -530Q262 -520 260 -507Q259 -494 254 -469L188 -478Q178 -425 174 -386Q170 -347 170 -315Q170 -242 184 -176Q199 -109 224 -30Q203 -9 160 6Z"
+ ],
+ "ח": [
+  "-27 -667 693 693",
+  "M122 7V-299Q122 -366 129 -410Q136 -455 141 -480V-483H124Q100 -483 88 -500Q75 -516 75 -555Q75 -572 78 -591Q81 -610 89 -647H116V-644Q116 -620 130 -606Q143 -592 169 -592H535Q552 -592 558 -585Q565 -578 565 -559V-492L539 -483L552 -29Q530 -7 498 7H483V-299Q483 -366 490 -410Q497 -455 502 -480V-483H181L191 -29Q169 -7 137 7Z"
+ ],
+ "ט": [
+  "-27 -666 686 686",
+  "M133 0Q116 -110 108 -181Q99 -252 99 -286Q99 -330 110 -384Q122 -439 136 -485L100 -490Q73 -494 62 -506Q50 -519 50 -552Q50 -570 56 -590Q62 -610 77 -647H104V-642Q104 -599 143 -593L213 -584Q252 -578 252 -530Q252 -520 250 -507Q249 -494 244 -469L178 -479Q169 -433 164 -386Q159 -338 159 -303Q159 -272 165 -226Q171 -180 192 -109H382Q418 -109 446 -127Q474 -145 493 -178Q527 -238 527 -330Q527 -399 510 -435Q493 -471 468 -484Q443 -497 420 -497Q386 -497 368 -476Q351 -455 341 -415H311Q324 -507 361 -556Q398 -604 456 -604Q522 -604 552 -542Q582 -481 582 -371Q582 -344 578 -298Q574 -251 558 -190Q543 -128 509 -55Q499 -34 489 -22Q479 -10 460 -5Q440 0 400 0Z"
+ ],
+ "י": [
+  "-47 -659 407 407",
+  "M146 -263 111 -300 142 -336Q178 -378 190 -402Q203 -427 203 -452Q203 -466 198 -474Q193 -483 177 -483H89Q65 -483 52 -500Q40 -516 40 -555Q40 -572 43 -588Q46 -605 54 -647H81V-643Q81 -617 95 -604Q109 -592 134 -592H200Q238 -592 256 -568Q274 -545 274 -502Q274 -456 256 -414Q237 -371 211 -340Z"
+ ],
+ "כ": [
+  "-76 -666 686 686",
+  "M49 0 76 -109H296Q358 -109 394 -139Q431 -169 431 -227V-376Q431 -415 414 -438Q398 -462 374 -472Q350 -483 325 -483H107Q83 -483 70 -500Q58 -516 58 -555Q58 -572 61 -591Q64 -610 72 -647H99V-644Q99 -620 112 -606Q126 -592 152 -592H324Q398 -592 442 -550Q485 -507 485 -444V-192Q485 -125 464 -82Q442 -40 410 -20Q377 0 343 0Z"
+ ],
+ "ל": [
+  "-237 -899 933 933",
+  "M215 7Q197 7 190 -4Q182 -14 182 -41V-65Q182 -89 192 -108Q201 -126 223 -150L370 -313Q383 -327 388 -336Q393 -346 393 -358V-437Q393 -483 347 -483H84Q59 -483 47 -500Q35 -517 35 -548Q35 -565 40 -592Q46 -618 54 -647Q62 -676 70 -702Q78 -728 82 -743Q87 -762 70 -765L40 -769Q21 -771 16 -783Q12 -795 12 -810Q12 -824 18 -844Q25 -865 28 -873H48V-870Q48 -842 70 -839L105 -834Q125 -831 131 -814Q137 -797 126 -758L96 -643Q83 -592 135 -592H360Q399 -592 418 -576Q436 -561 442 -538Q447 -516 447 -493L446 -359Q446 -340 440 -322Q433 -303 413 -281L271 -125Q259 -113 255 -100Q251 -87 251 -67V-41Q251 7 215 7Z"
+ ],
+ "מ": [
+  "-33 -666 686 686",
+  "M61 0 95 -241Q106 -316 127 -360Q148 -405 163 -432Q171 -447 174 -456Q177 -465 177 -470Q177 -483 151 -483H94Q70 -483 58 -500Q45 -516 45 -555Q45 -572 48 -588Q51 -605 59 -647H86V-644Q86 -619 100 -606Q115 -592 139 -592H157Q192 -592 206 -581Q219 -570 219 -541V-499L222 -498L314 -598H321Q419 -598 474 -560Q529 -521 552 -446Q574 -372 574 -263Q574 -239 573 -217Q572 -195 568 -168Q565 -140 559 -100Q553 -60 543 0H233L249 -109H465Q488 -109 496 -115Q504 -121 510 -144Q515 -161 518 -184Q520 -206 520 -239Q520 -353 482 -420Q445 -487 365 -487Q320 -487 283 -467Q246 -447 218 -414Q191 -380 174 -340Q157 -300 151 -260L115 0Z"
+ ],
+ "נ": [
+  "-179 -666 686 686",
+  "M25 0 53 -109H181Q222 -109 235 -126Q248 -142 248 -179V-393Q248 -443 233 -463Q218 -483 188 -483H137Q114 -483 101 -499Q88 -515 88 -552Q88 -565 89 -576Q90 -587 94 -603Q97 -619 102 -647H129V-644Q129 -619 143 -606Q157 -592 182 -592H214Q255 -592 278 -572Q302 -553 302 -503V-124Q302 -59 278 -30Q255 0 195 0Z"
+ ],
+ "ס": [
+  "-56 -667 695 695",
+  "M282 9Q198 9 148 -28Q99 -66 77 -129Q55 -192 55 -266Q55 -331 76 -384Q98 -437 120 -481V-483H104Q88 -483 72 -498Q55 -514 55 -557Q55 -571 58 -588Q61 -605 69 -647H96V-642Q96 -617 110 -604Q124 -592 148 -592H367Q429 -592 462 -564Q494 -535 511 -477Q523 -437 526 -402Q528 -366 528 -346Q528 -303 523 -254Q518 -205 504 -158Q490 -112 462 -74Q435 -36 391 -14Q347 9 282 9ZM109 -285Q109 -191 153 -146Q197 -100 285 -100Q476 -100 476 -308Q476 -353 466 -393Q455 -433 428 -458Q400 -483 350 -483H154Q148 -469 138 -442Q127 -414 118 -374Q109 -335 109 -285Z"
+ ],
+ "ע": [
+  "-125 -669 777 777",
+  "M34 86V-35L205 -133L134 -292Q118 -328 114 -382Q109 -436 115 -485L80 -490Q53 -494 42 -506Q30 -518 30 -548Q30 -570 36 -592Q41 -613 54 -647H81V-643Q81 -599 123 -593L193 -584Q232 -578 232 -530Q232 -520 230 -508Q229 -496 224 -469L152 -479Q150 -444 157 -406Q164 -369 178 -342L263 -175Q312 -217 348 -272Q384 -327 406 -380Q429 -433 436 -468L438 -478L352 -490Q327 -494 314 -506Q302 -517 302 -551Q302 -570 307 -589Q312 -608 326 -647H353V-643Q353 -619 364 -608Q375 -596 395 -593L455 -584Q476 -581 488 -568Q499 -555 495 -532L487 -483Q480 -443 460 -382Q441 -320 407 -252Q373 -185 324 -122Q276 -60 212 -18L55 86Z"
+ ],
+ "פ": [
+  "-66 -666 686 686",
+  "M49 0 76 -109H316Q378 -109 414 -139Q451 -169 451 -227V-376Q451 -416 434 -439Q418 -462 394 -472Q370 -483 345 -483H180Q168 -459 154 -426Q140 -392 140 -347V-341Q150 -347 164 -354Q178 -361 199 -361Q223 -361 244 -348Q265 -334 265 -303Q265 -281 256 -266Q246 -250 241 -242Q227 -257 212 -266Q198 -275 175 -275Q156 -275 140 -269Q125 -263 102 -252H75V-265Q75 -329 94 -388Q112 -447 135 -481V-483H107Q83 -483 70 -499Q58 -515 58 -555Q58 -572 61 -588Q64 -605 72 -647H99V-645Q99 -619 114 -606Q130 -592 150 -592H344Q418 -592 462 -550Q505 -507 505 -444V-192Q505 -125 484 -82Q462 -40 430 -20Q397 0 363 0Z"
+ ],
+ "צ": [
+  "-77 -666 686 686",
+  "M30 0 50 -109H337Q349 -109 357 -116Q366 -123 366 -138Q366 -148 360 -156Q355 -165 340 -178L227 -280Q197 -307 186 -343Q176 -379 176 -419V-453Q176 -473 173 -478Q170 -483 150 -483H94Q70 -483 58 -498Q45 -512 45 -552Q45 -569 48 -587Q51 -605 59 -647H86V-643Q86 -618 102 -605Q117 -592 137 -592H174Q210 -592 220 -574Q229 -555 229 -514V-433Q229 -406 236 -388Q243 -371 258 -356Q273 -340 297 -318L308 -307Q310 -325 320 -350Q329 -374 337 -389L391 -487L365 -491Q340 -495 328 -506Q315 -516 315 -552Q315 -564 317 -574Q319 -585 324 -602Q329 -618 339 -647H366V-643Q366 -620 376 -609Q387 -598 408 -595L462 -588Q501 -583 501 -538Q501 -525 498 -502Q495 -480 493 -473L435 -481L381 -381Q366 -353 359 -324Q352 -296 351 -268L411 -212Q427 -197 442 -174Q457 -152 458 -117Q459 -94 445 -62Q431 -31 418 0Z"
+ ],
+ "ק": [
+  "-176 -674 940 940",
+  "M316 7Q282 7 282 -24V-56Q282 -91 288 -110Q295 -130 315 -149L422 -247Q436 -260 444 -270Q453 -279 456 -294Q460 -310 460 -338V-437Q460 -483 408 -483H124Q100 -483 88 -499Q75 -515 75 -555Q75 -572 78 -588Q81 -605 89 -647H116V-644Q116 -619 132 -606Q147 -592 167 -592H413Q514 -592 514 -488V-347Q514 -311 510 -288Q506 -265 496 -250Q487 -234 469 -217L371 -126Q357 -113 354 -96Q351 -79 351 -56V-24Q351 7 316 7ZM86 240V-273Q86 -306 93 -322Q100 -339 116 -346L135 -354L141 -347L155 204Q133 226 101 240Z"
+ ],
+ "ר": [
+  "-131 -667 693 693",
+  "M350 7V-417Q350 -444 337 -464Q324 -483 280 -483H61Q37 -483 24 -499Q12 -515 12 -555Q12 -572 15 -588Q18 -605 26 -647H53V-644Q53 -619 68 -606Q84 -592 104 -592H281Q316 -592 344 -580Q371 -568 388 -538Q405 -508 406 -454L419 -29Q397 -7 365 7Z"
+ ],
+ "ש": [
+  "25 -666 686 686",
+  "M117 0Q100 -101 90 -176Q81 -251 81 -287Q81 -331 93 -386Q105 -442 119 -488L100 -491Q75 -495 62 -506Q50 -517 50 -549Q50 -568 56 -590Q61 -613 74 -647H101V-644Q101 -620 112 -610Q122 -599 143 -595L187 -588Q216 -584 221 -572Q226 -559 226 -550Q226 -530 222 -508Q219 -487 216 -473L161 -482Q151 -436 146 -388Q141 -339 141 -303Q141 -272 147 -226Q153 -179 173 -109H296L360 -488L338 -491Q313 -495 300 -506Q288 -517 288 -548Q288 -570 294 -593Q300 -616 312 -647H339V-644Q339 -620 350 -610Q360 -599 381 -595L425 -588Q454 -584 459 -572Q464 -559 464 -550Q464 -530 460 -508Q457 -487 454 -473L407 -480L344 -109H438Q474 -109 502 -130Q530 -151 551 -186Q572 -221 587 -262Q602 -303 612 -344Q621 -385 626 -418Q631 -451 632 -469L633 -482L574 -487Q547 -489 536 -502Q524 -515 524 -549Q524 -567 528 -586Q533 -604 548 -647H575V-644Q575 -629 581 -614Q587 -598 612 -596L650 -593Q689 -590 686 -534L683 -473Q682 -448 677 -404Q672 -360 662 -306Q652 -253 634 -199Q617 -145 590 -100Q564 -55 526 -28Q489 0 439 0Z"
+ ],
+ "ת": [
+  "-64 -667 693 693",
+  "M25 0 34 -109H89Q109 -109 116 -116Q124 -122 123 -141L117 -268Q115 -314 125 -362Q135 -410 157 -481V-483H121Q97 -483 84 -499Q72 -515 72 -555Q72 -572 75 -588Q78 -605 86 -647H113V-643Q113 -618 128 -605Q144 -592 164 -592H403Q438 -592 466 -580Q493 -568 510 -538Q527 -508 528 -454L541 -29Q519 -7 487 7H472V-417Q472 -445 459 -464Q446 -483 402 -483H196Q195 -473 188 -442Q182 -411 176 -374Q171 -336 171 -303Q171 -267 178 -220Q185 -173 192 -128Q198 -84 198 -55Q198 -38 195 -26Q192 -14 187 0Z"
+ ],
+ "ᚁ": [
+  "-52 -326 439 439",
+  "M114 100V-281H0V-314H335V-281H187V100Z"
+ ],
+ "ᚂ": [
+  "-14 -361 508 508",
+  "M114 100V-281H0V-314H479V-281H331V100H258V-281H187V100Z"
+ ],
+ "ᚃ": [
+  "-19 -437 660 660",
+  "M114 100V-281H0V-314H623V-281H475V100H402V-281H331V100H258V-281H187V100Z"
+ ],
+ "ᚄ": [
+  "-23 -514 813 813",
+  "M114 100V-281H0V-314H767V-281H619V100H546V-281H475V100H402V-281H331V100H258V-281H187V100Z"
+ ],
+ "ᚅ": [
+  "-27 -590 966 966",
+  "M114 100V-281H0V-314H911V-281H763V100H690V-281H619V100H546V-281H475V100H402V-281H331V100H258V-281H187V100Z"
+ ],
+ "ᚆ": [
+  "-52 -707 439 439",
+  "M0 -281V-314H114V-695H187V-314H335V-281Z"
+ ],
+ "ᚇ": [
+  "-14 -742 508 508",
+  "M0 -281V-314H114V-695H187V-314H258V-695H331V-314H479V-281Z"
+ ],
+ "ᚈ": [
+  "-19 -818 660 660",
+  "M0 -281V-314H114V-695H187V-314H258V-695H331V-314H402V-695H475V-314H623V-281Z"
+ ],
+ "ᚉ": [
+  "-23 -895 813 813",
+  "M0 -281V-314H114V-695H187V-314H258V-695H331V-314H402V-695H475V-314H546V-695H619V-314H767V-281Z"
+ ],
+ "ᚊ": [
+  "-27 -971 966 966",
+  "M0 -281V-314H114V-695H187V-314H258V-695H331V-314H402V-695H475V-314H546V-695H619V-314H690V-695H763V-314H911V-281Z"
+ ],
+ "ᚋ": [
+  "-254 -719 843 843",
+  "M15 100 110 -281H0V-314H118L214 -695H287L191 -314H335V-281H183L88 100Z"
+ ],
+ "ᚌ": [
+  "-182 -719 843 843",
+  "M15 100 110 -281H0V-314H118L214 -695H287L191 -314H262L358 -695H431L335 -314H479V-281H327L232 100H159L254 -281H183L88 100Z"
+ ],
+ "ᚍ": [
+  "-110 -719 843 843",
+  "M15 100 110 -281H0V-314H118L214 -695H287L191 -314H262L358 -695H431L335 -314H406L502 -695H575L479 -314H623V-281H471L376 100H303L398 -281H327L232 100H159L254 -281H183L88 100Z"
+ ],
+ "ᚎ": [
+  "-38 -719 843 843",
+  "M15 100 110 -281H0V-314H118L214 -695H287L191 -314H262L358 -695H431L335 -314H406L502 -695H575L479 -314H550L646 -695H719L623 -314H767V-281H615L520 100H447L542 -281H471L376 100H303L398 -281H327L232 100H159L254 -281H183L88 100Z"
+ ],
+ "ᚏ": [
+  "-27 -780 966 966",
+  "M15 100 110 -281H0V-314H118L214 -695H287L191 -314H262L358 -695H431L335 -314H406L502 -695H575L479 -314H550L646 -695H719L623 -314H694L790 -695H863L767 -314H911V-281H759L664 100H591L686 -281H615L520 100H447L542 -281H471L376 100H303L398 -281H327L232 100H159L254 -281H183L88 100Z"
+ ],
+ "ᚐ": [
+  "-10 -476 355 355",
+  "M151 -210 77 -281H0V-314H77L151 -386L224 -314H335V-281H224Z"
+ ],
+ "ᚑ": [
+  "-14 -552 508 508",
+  "M151 -210 77 -281H0V-314H77L151 -386L222 -315L295 -386L368 -314H479V-281H368L295 -210L222 -279Z"
+ ],
+ "ᚒ": [
+  "-19 -628 660 660",
+  "M151 -210 77 -281H0V-314H77L151 -386L222 -315L295 -386L366 -315L439 -386L512 -314H623V-281H512L439 -210L366 -279L295 -210L222 -279Z"
+ ],
+ "ᚓ": [
+  "-23 -705 813 813",
+  "M151 -210 77 -281H0V-314H77L151 -386L222 -315L295 -386L366 -315L439 -386L510 -315L583 -386L656 -314H767V-281H656L583 -210L510 -279L439 -210L366 -279L295 -210L222 -279Z"
+ ],
+ "ᚔ": [
+  "-27 -781 966 966",
+  "M151 -210 77 -281H0V-314H77L151 -386L222 -315L295 -386L366 -315L439 -386L510 -315L583 -386L654 -315L727 -386L800 -314H911V-281H800L727 -210L654 -279L583 -210L510 -279L439 -210L366 -279L295 -210L222 -279Z"
+ ]
+};
+const letterArt=e=>{
+ if(!e.scriptType||!Object.hasOwn(letterOutlines,e.ch))return "";
+ const [viewBox,path]=letterOutlines[e.ch];
+ return `<svg class="letter-art" role="img" aria-label="${esc(e.translit)}" viewBox="${viewBox}"><path d="${path}"/></svg>`;
+};
+
+/* 文字ごとの透かし。オガムの樹枝、ルーンの菱形、梵字の蓮弁、ヘブライ文字の星形。 */
+const letterScene=e=>{
+ const ink=esc(e.col),glyph=letterOutlines[e.ch],id="aura"+e.id;
+ const motifs={
+  siddham:'M0 -110 Q-43 -147 0 -189 Q43 -147 0 -110Z',
+  runic:'M0 -117 L-18 -152 L0 -192 L18 -152Z M0 -132V-179',
+  ogham:'M0 -121V-185 M0 -145Q-28 -146 -22 -170Q-3 -163 0 -145 M0 -156Q24 -160 19 -181Q4 -177 0 -156',
+  hebrew:'M-26 -150 L0 -190 L26 -150 L0 -111Z M-23 -141H23'
+ };
+ const count=e.scriptType==="hebrew"?12:16;
+ const band=Array.from({length:count},(_,i)=>`<path transform="rotate(${i*360/count})" d="${motifs[e.scriptType]}"/>`).join("");
+ return `<defs><radialGradient id="${id}" cx="68%" cy="50%" r="56%"><stop stop-color="${ink}" stop-opacity=".32"/><stop offset="1" stop-color="#07070c"/></radialGradient></defs>
+ <rect width="1200" height="560" fill="#080a10"/><rect width="1200" height="560" fill="url(#${id})"/>
+ <g transform="translate(820 272)" fill="none" stroke="${ink}"><g opacity=".42">${band}</g>
+ <circle r="202" stroke-opacity=".32"/><circle r="196" stroke-dasharray="1 7"/><circle r="109" fill="#100f12" stroke-opacity=".6"/><circle r="103" stroke-opacity=".45"/>
+ <svg x="-76" y="-76" width="152" height="152" viewBox="${glyph[0]}"><path fill="${ink}" stroke="none" d="${glyph[1]}"/></svg></g>`;
+};
 /* ---------- top page ---------- */
+/* 悩みは一覧と検索ダイアログで同じ開閉部品を使用する。 */
+const needPicker=(prefix,selected)=>{
+ if(prefix==="top")return moodPicker(selected);
+ const groups=[["光（陽）","エネルギーを求める",NAYAMI.slice(0,12)],["影（陰）","感情と向き合う",NAYAMI.slice(12)]];
+ return '<div class="need-picker"><div class="need-switch">'+groups.map(([title,desc,items],i)=>
+  `<button type="button" aria-expanded="${items.some(t=>t.name===selected)}" aria-controls="${prefix}-needs-${i}" data-need="${i}"><strong>${title}</strong><span>${desc}</span></button>`).join("")+'</div>'+
+ groups.map(([title,,items],i)=>`<div id="${prefix}-needs-${i}" class="${prefix==="top"?"nyb":"snyg"}" role="group" aria-label="${title}" ${items.some(t=>t.name===selected)?"":"hidden"}>${items.map(t=>`<button type="button" data-ny="${esc(t.name)}" aria-pressed="${t.name===selected}" style="--nc:${t.col}">${esc(t.name)}</button>`).join("")}</div>`).join("")+'</div>';
+};
+const toggleNeed=ev=>{
+ const b=ev.target.closest("button[data-need]");
+ if(!b)return false;
+ const expand=b.getAttribute("aria-expanded")!=="true";
+ for(const item of b.closest(".need-switch").children){
+  const open=item===b&&expand;
+  item.setAttribute("aria-expanded",String(open));
+  $(item.getAttribute("aria-controls")).hidden=!open;
+ }
+ return true;
+};
 const kd=e=>e.kind==="世界の神話"?"神":e.kind;
 const has=(e,t)=>e.tags.some(x=>x.includes(t));
 const cls=(e,t)=>!!e.facts[0]&&e.facts[0][1].includes(t);
 const shinto=e=>e.facts[0]&&e.facts[0][1].includes("神道");
+const splitOther=(eligible,groups)=>{
+ const byName=new Map(Object.entries(groups).flatMap(([group,names])=>names.map(name=>[name,group])));
+ return [...Object.keys(groups),"そのほか"].map(group=>[group,e=>eligible(e)&&(byName.get(e.name)||"そのほか")===group]);
+};
+const extraKinds={"感情":["感情"],"時間・運命":["存在の流れ"],"心・意識":["意識の働き"],"人生・価値":["価値・原理"],"人生・運命":["存在の流れ"],"思想・智慧":["東洋哲学","西洋哲学","深層心理・象徴"],"哲学者":["古代ギリシャ・西洋","近代・現代西洋","東洋思想","神秘思想・錬金術"],"文字":["梵字（種子）","神代文字","ヘブライ文字","オガム文字"],"ルーン文字":["フレイのアエッティル","ヘイムダルのアエッティル","テュールのアエッティル"]};
 const TABS=[
  ["すべて",e=>true,[]],
  ["神",e=>e.kind==="神"||e.kind==="世界の神話",[["日本神話",e=>e.kind==="神"&&(shinto(e)||cls(e,"神仏習合")||e.id==="ebisu")],["ギリシャ神話",e=>e.tags.includes("ギリシャ神話")],["北欧神話",e=>e.tags.includes("北欧神話")],["エジプト神話",e=>e.tags.includes("エジプト神話")],["ケルト神話",e=>e.tags.includes("ケルト神話")],["インド神話",e=>cls(e,"ヒンドゥー")||e.tags.includes("インド神話")],["メソポタミア神話",e=>e.tags.includes("メソポタミア神話")],["中国神話",e=>e.tags.includes("中国神話")||["fukurokuju","jurojin"].includes(e.id)],["朝鮮・チベット",e=>e.tags.includes("朝鮮神話")||e.tags.includes("チベット")],["中央アジア・シベリア",e=>e.tags.includes("中央アジア・シベリア神話")],["アイヌ",e=>e.tags.includes("アイヌ神話")],["東南アジア",e=>e.tags.includes("東南アジア神話")],["オセアニア",e=>e.tags.some(t=>/ハワイ|ポリネシア|マオリ|アボリジニ|メラネシア/.test(t))],["南北アメリカ",e=>(e.tags.includes("中南米・太平洋")&&!e.tags.some(t=>/ハワイ|ポリネシア|マオリ|アボリジニ|メラネシア/.test(t)))||e.tags.includes("北米先住民")||e.tags.includes("イヌイット神話")],["アフリカ",e=>e.tags.includes("アフリカ神話")],["中東・西アジア",e=>["ペルシャ神話","カナン神話","ヒッタイト神話","フェニキア神話","アルメニア神話","アラビア神話"].some(t=>e.tags.includes(t))],["ヨーロッパ各地",e=>["スラヴ神話","バルト神話","フィンランド神話","ローマ神話","エトルリア神話"].some(t=>e.tags.includes(t))],["人神",e=>e.tags.includes("人神")]]],
  ["仏",e=>e.kind==="仏",[["如来",e=>cls(e,"如来")],["菩薩",e=>cls(e,"菩薩")],["明王",e=>cls(e,"明王")],["天部",e=>cls(e,"天部")],["羅漢",e=>cls(e,"羅漢")||cls(e,"仏弟子")],["祖師・高僧",e=>cls(e,"祖師")],["曼荼羅",e=>cls(e,"仏（曼荼羅")],["お経",e=>cls(e,"お経")]]],
- ["天使",e=>kd(e)==="天使",[["聖書の三大天使",e=>["michael","gabriel","raphael"].includes(e.id)],["エノク書",e=>has(e,"エノク書")],["天使の九階級",e=>has(e,"天使の九階級")],["そのほか",e=>!["michael","gabriel","raphael"].includes(e.id)&&!has(e,"エノク書")&&!has(e,"天使の九階級")]]],
+ ["天使",e=>kd(e)==="天使",[["聖書の三大天使",e=>["michael","gabriel","raphael"].includes(e.id)],["エノク書",e=>has(e,"エノク書")],["天使の九階級",e=>has(e,"天使の九階級")],...splitOther(e=>!["michael","gabriel","raphael"].includes(e.id)&&!has(e,"エノク書")&&!has(e,"天使の九階級"),{"大天使・七大天使":["メタトロン","サンダルフォン","ジョフィエル","チャミュエル","ザドキエル","ハニエル","ラジエル","アリエル","バラキエル","イェフディエル","ザフキエル（ツァフキエル）"],"イスラムの天使":["アズラエル","イスラーフィール","マーリク","ハールートとマールート","ムンカルとナキール"],"カバラの72天使":["ヴェフヤー","イェリエル","シタエル","エレミヤー","マハシア","レラエル","アカイヤー","カヘテル","ハジエル","アラディア","ラウヴィヤー","ハハイヤー","イェザレル","メバヘル","ハリエル","ハカミヤー","ラヴィヤー","カリエル","レウヴィヤー","パハリヤー","ネラカエル","イェイアイエル","メラヘル","ハフイヤー","ニターイヤー","ハーイヤー","イェラテル","セエヒヤー","レイイエル","オマエル","レカベル","ヴァサリアー","イェフヤー","レハヒヤー","カヴァキヤー","メナデル","アニエル","ハアミヤー","レハエル","イェイアゼル","ハハヘル","ミカエル（72の守護天使）","ヴェウリアー","イェラヒヤー","セアリヤー","アリエル（72の守護天使）","アサリアー","ミハエル","ヴェフエル","ダニエル（72の守護天使）","ハハシヤー","イマミヤー","ナナエル","ニタエル","メバヒヤー","ポイエル","ネマミヤー","イェイアレル","ハラヘル","ミツラエル","ウマベル","イアハヘル","アナウエル","メヒエル","ダマビヤー","マナケル","エイアエル","ハブイヤー","ロシェル","ジャバミヤー","ハイアイエル","ムミヤー"]})]],
  ["悪魔",e=>kd(e)==="悪魔",[["ソロモン72柱",e=>has(e,"ソロモン72柱")],["キリスト教悪魔",e=>e.tags.includes("キリスト教")],["グリモワール系",e=>e.tags.includes("グリモワール")],["堕天使",e=>e.tags.includes("堕天使")],["世界の悪魔",e=>e.tags.includes("世界の悪魔")]]],
  ["宇宙的存在",e=>kd(e)==="宇宙的存在",[["星の存在",e=>has(e,"宇宙的存在（スピリチュアル）")],["UFO・伝説",e=>!has(e,"宇宙的存在（スピリチュアル）")]]],
  ["妖怪",e=>e.kind==="妖怪",[["日本妖怪",e=>!["西洋の妖精","中国妖怪","世界の妖怪","都市伝説","精霊"].some(t=>e.tags.includes(t))],["中国妖怪",e=>e.tags.includes("中国妖怪")],["世界の妖怪",e=>e.tags.includes("世界の妖怪")],["欧州妖精",e=>e.tags.includes("西洋の妖精")&&!e.tags.includes("精霊")],["都市伝説",e=>e.tags.includes("都市伝説")],["精霊",e=>e.tags.includes("精霊")]]],
  ["神獣・霊獣",e=>e.kind==="神獣・霊獣",[["四神",e=>e.tags.includes("四神")],["東洋",e=>e.tags.includes("東洋")&&!e.tags.includes("四神")],["西洋",e=>e.tags.includes("西洋")]]],
  ["神使",e=>e.kind==="神使",[["獣",e=>e.tags.includes("獣")],["鳥",e=>e.tags.includes("鳥")],["水辺・その他",e=>e.tags.includes("水辺・その他")]]],
  ["花",e=>e.kind==="花",[["日本の花",e=>e.tags.includes("日本の花")],["仏教の花",e=>e.tags.includes("仏教の花")],["世界の花",e=>e.tags.includes("世界の花")]]],
- ["パワーストーン",e=>e.kind==="パワーストーン",[["誕生石",e=>e.tags.some(t=>t.endsWith("月の誕生石"))],["そのほか",e=>!e.tags.some(t=>t.endsWith("月の誕生石"))]]],
+ ["パワーストーン",e=>e.kind==="パワーストーン",[["誕生石",e=>e.tags.some(t=>t.endsWith("月の誕生石"))],...splitOther(e=>!e.tags.some(t=>t.endsWith("月の誕生石")),{"水晶・クォーツ・瑪瑙系":["水晶","ローズクォーツ","タイガーアイ","カーネリアン","オニキス","ルチルクォーツ","アベンチュリン","ブラッドストーン","天眼石","ブルーレースアゲート","モスアゲート","ジャスパー","スモーキークォーツ","アメトリン","モリオン","スーパーセブン"],"隕石・天然ガラス系":["黒曜石","モルダバイト","ギベオン","リビアングラス"],"鉱物・宝石系":["ラブラドライト","マラカイト","インカローズ","フローライト","アイオライト","セレナイト","アズライト","クリソコラ","ラリマー","スギライト","チャロアイト","ヘマタイト","パイライト","アマゾナイト","アパタイト","カイヤナイト","プレナイト","ソーダライト","タンザナイト","スピネル","ジルコン","ロードナイト","レピドライト","アポフィライト","シュンガイト","ユナカイト","ルビーインゾイサイト","アレキサンドライト","クンツァイト","モルガナイト","サンストーン","アラゴナイト","サーペンティン","エンジェライト","セレスタイト","ハウライト","ネフライト（軟玉）","パパラチアサファイア"],"有機・化石系":["琥珀","アンモライト","マザーオブパール","ジェット（黒玉）"],"伝説の宝石・護符石":["コ・イ・ヌール","ホープダイヤモンド","黒太子のルビー","トードストーン（蟇石）","鷲石（アエティテス）"]})]],
  ["惑星",e=>e.kind==="惑星",[["太陽系",e=>!e.tags.includes("恒星")],["星",e=>e.tags.includes("恒星")]]],
  ["星座",e=>e.kind==="星座",[["火",e=>e.tags.includes("火のサイン")],["地",e=>e.tags.includes("地のサイン")],["風",e=>e.tags.includes("風のサイン")],["水",e=>e.tags.includes("水のサイン")],["88星座",e=>e.tags.includes("88星座")]]],
  ["数字",e=>e.kind==="数字",[["一けたの数",e=>/^n[0-9]$/.test(e.id)],["縁起の良い数",e=>["n1","n3","n5","n7","n8"].includes(e.id)],["忌み数",e=>["n4","n9","n13","n666"].includes(e.id)],["宗教・スピリチュアル",e=>["n108","n666","angelnum","n11","n12","n22","n33"].includes(e.id)]]],
@@ -3195,7 +3934,9 @@ const TABS=[
  ["気・オーラ",e=>e.kind==="気・オーラ",[]],
  ["図形",e=>e.kind==="図形",[["神聖幾何学",e=>e.tags.includes("神聖幾何学")],["聖なるしるし",e=>e.tags.includes("聖なるしるし")]]],
  ["神具・法具",e=>e.kind==="神具・法具",[["神道の神具",e=>e.tags.includes("神具")],["仏教の法具",e=>e.tags.includes("法具")]]],
+ ...IKAI.map(k=>[k,e=>e.kind===k,["日本・アイヌ","仏教・インド","北欧","ギリシャ・ローマ","中国","ケルト","一神教","エジプト・メソポタミア","中南米"].filter(n=>E.some(x=>x.kind===k&&x.tags.includes(n))).map(n=>[n,e=>e.tags.includes(n)])]),
  ["縁起物",e=>e.kind==="縁起物",[["日本の縁起物",e=>e.tags.includes("日本の縁起物")],["世界のお守り",e=>e.tags.includes("世界のお守り")]]],
+ ...Object.entries(extraKinds).map(([k,subs])=>[k,e=>kd(e)===k,subs.map(n=>[n,e=>e.tags.includes(n)||e.sub===n])]),
  ...FORTUNE_SOURCES.map(src=>[src.cat,e=>!!e.fortune&&e.fortune.src===src,src.subs.map(n=>[n,e=>!!e.fortune&&e.fortune.src===src&&e.fsub===n])])
 ];
 const ENI={"開運":["開","#e0a020"],"願いごと":["願","#c98a1a"],"守り本尊":["尊","#a8762a"],"厄除け":["守","#5a5a6a"],"勝運":["勝","#d23a1c"],"商売繁盛":["商","#c99a00"],"学業":["学","#2f6fd6"],"縁結び":["縁","#d6489a"],"健康":["健","#3f9b3a"],"心の安らぎ":["安","#3f9b8a"],"未来":["未","#8e3fa8"]};
@@ -3205,7 +3946,7 @@ let ga=[];const gmatch=e=>(!gs.length||gs.every(g=>e.en.includes(g)||e.sh.includ
 /* 今の状態・お悩みを選んでいるときは、分類ごとの件数もそのタグに当てはまるものだけで数える */
 const nyPool=()=>gn?allEntries().filter(e=>nyOf(e).includes(gn)):allEntries();const setA=a=>{ga=a;good=[...ga,...gs].join("・")};const setG=a=>{gs=a;good=[...ga,...gs].join("・")};
 let grp="すべて";
-try{const v=JSON.parse(localStorage.getItem("kz-tab")||"null");if(v&&TABS.some(t=>t[0]===v.t)){tab=v.t;sub=v.s||"";grp=v.g&&GROUPS.some(g=>g[0]===v.g)?v.g:"すべて"}}catch(_){}
+try{const v=JSON.parse(localStorage.getItem("kz-tab")||"null");if(v)v.t=displayKind(v.t);if(v&&TABS.some(t=>t[0]===v.t)){tab=v.t;sub=v.s||"";grp=v.g&&GROUPS.some(g=>g[0]===v.g)?v.g:"すべて"}}catch(_){}
 const save=()=>{try{localStorage.setItem("kz-tab",JSON.stringify({t:tab,s:sub,g:grp}))}catch(_){}};
 const CBG=new Set([]);
 const cbg=e=>{if(!CBG.has(e.id)||!SC[e.id])return"";const sv=seed;seed=11;const g=SC[e.id]();seed=sv;return `<svg class="cbg" viewBox="560 40 520 480" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${g}</svg>`};
@@ -3217,7 +3958,7 @@ const fitName=(t,max=9)=>{t=t.replace(/（.+?）/,"");const n=vlen(t);if(n<=max)
  const l1=ch.slice(0,best).join("").replace(/[ 　]$/,""),l2=ch.slice(best).join("").replace(/^[ 　]/,"");
  return `<span class="fit two" style="--n:${Math.max(vlen(l1),vlen(l2),4).toFixed(2)}">${esc(l1)}<br>${esc(l2)}</span>`};
 const cardDesign=(()=>{
-const T={"すべて":["#d4b77e","#211910","diamond"],"神":["#dabc7d","#211910","sun"],"仏":["#d7b36a","#41212c","lotus"],"神獣・霊獣":["#89c1a7","#10251f","cloud"],"神使":["#e0d3b3","#222222","gate"],"天使":["#c4d9ef","#192332","wing"],"悪魔":["#bd667a","#260c17","gothic"],"妖怪":["#aaa7c7","#171a28","moon"],"宇宙的存在":["#b1a0e7","#1b1731","galaxy"],"惑星":["#8baedb","#111d30","orbit"],"花":["#d5a9b7","#271922","flower"],"パワーストーン":["#b4a1d5","#22192c","gem"],"星座":["#a3b7eb","#151d32","star"],"数字":["#d4b687","#251e18","kazu"],"音・周波数":["#9fd2d4","#0f2224","orbit"],"チャクラ":["#d6a2c4","#2a1626","lotus"],"気・オーラ":["#a8d8c0","#0f2420","cloud"],"図形":["#c8b0ec","#1c1530","geometry"],"神具・法具":["#e0cc98","#221a10","gate"],"縁起物":["#eab0a0","#2a1414","flower"],"神秘":["#c8b0ec","#1c1530","geometry"],"元素":["#a8c4ec","#101a2c","geometry"],"神・仏":["#e6ca8b","#211910","lotus"],"神獣・神使":["#89c5ac","#10251f","cloud"],"霊":["#bea2d8","#21172a","moon"],"宇宙":["#91b7e8","#111d30","orbit"],"自然":["#a8c88e","#1c2817","flower"],"エネルギー":["#9fd2d4","#0f2224","orbit"],"科学":["#a8c4ec","#101a2c","geometry"],"占い":["#d8acd9","#2b192d","geometry"]};const theme=k=>T[k]||T['すべて'];const style=k=>`--c:${theme(k)[0]};--b:${theme(k)[1]}`;
+const T={"文字":["#c9a66f","#221810","geometry"],"ルーン文字":["#91b7c5","#10202b","diamond"],"哲学者":["#93b8ad","#12211f","cloud"],"思想・智慧":["#95b9cb","#112331","geometry"],"感情":["#d89b9e","#321920","lotus"],"時間・運命":["#cba16c","#241d11","sun"],"人生・運命":["#b29ccf","#211832","diamond"],"人生・価値":["#d5b776","#231d10","sun"],"心・意識":["#af9ace","#1d1732","lotus"],"すべて":["#d4b77e","#211910","diamond"],"神":["#dabc7d","#211910","sun"],"仏":["#d7b36a","#41212c","lotus"],"神獣・霊獣":["#89c1a7","#10251f","cloud"],"神使":["#e0d3b3","#222222","gate"],"天使":["#c4d9ef","#192332","wing"],"悪魔":["#bd667a","#260c17","gothic"],"妖怪":["#aaa7c7","#171a28","moon"],"宇宙的存在":["#b1a0e7","#1b1731","galaxy"],"惑星":["#8baedb","#111d30","orbit"],"花":["#d5a9b7","#271922","flower"],"パワーストーン":["#b4a1d5","#22192c","gem"],"星座":["#a3b7eb","#151d32","star"],"数字":["#d4b687","#251e18","kazu"],"音・周波数":["#9fd2d4","#0f2224","orbit"],"チャクラ":["#d6a2c4","#2a1626","lotus"],"気・オーラ":["#a8d8c0","#0f2420","cloud"],"図形":["#c8b0ec","#1c1530","geometry"],"神具・法具":["#e0cc98","#221a10","gate"],"縁起物":["#eab0a0","#2a1414","flower"],"天界・神域":["#e8d28a","#262010","sun"],"浄土・仏国土":["#f0b8d0","#2a1420","lotus"],"冥界・死後世界":["#9a9ad0","#141428","moon"],"地獄・刑罰世界":["#e07a68","#2a1210","gothic"],"理想郷・楽園":["#98d8a8","#12261a","flower"],"魔境・精霊界":["#88c0b8","#102422","cloud"],"狭間・境界領域":["#c0b0e0","#1c1630","gate"],"宇宙・世界構造":["#90b0f0","#10183a","orbit"],"異界":["#b8a8e8","#1c1830","gate"],"神秘":["#c8b0ec","#1c1530","geometry"],"元素":["#a8c4ec","#101a2c","geometry"],"神・仏":["#e6ca8b","#211910","lotus"],"神獣・神使":["#89c5ac","#10251f","cloud"],"霊":["#bea2d8","#21172a","moon"],"宇宙":["#91b7e8","#111d30","orbit"],"自然":["#a8c88e","#1c2817","flower"],"エネルギー":["#9fd2d4","#0f2224","orbit"],"科学":["#a8c4ec","#101a2c","geometry"],"占い":["#d8acd9","#2b192d","geometry"]};const theme=k=>T[k]||T['すべて'];const style=k=>`--c:${theme(k)[0]};--b:${theme(k)[1]}`;
 const cpaths={"sun": "M0 24V0H24 M3 10A7 7 0 0 0 10 3 M11.9 4.3L21.8 5.6 M11.3 6.4L16.0 8.2 M10.3 8.3L18.4 14.2 M8.8 9.9L12.0 13.7 M6.9 11.1L11.3 20.1 M4.9 11.8L5.9 16.7", "lotus": "M0 25V0H25 M3 3Q17 4 16 16Q4 17 3 3Z M3 3L12 12 M8 3Q20 2 22 10 M3 8Q2 20 10 22", "cloud": "M0 24V0H24 M4 11Q4 4 11 4Q16 4 16 9Q16 13 12 13Q9 13 9 10.5Q9 8.5 11 8.5 M16 9Q21 9 22 4 M4 11Q4 17 9 21", "gate": "M0 24V0H24 M4 4H21 M7 4V19 M4 9H17 M12 9V21", "wing": "M0 26V0H26 M3 3Q9 15 23 8 M3 3Q15 9 8 23 M6 6Q13 11 18 10 M6 6Q11 13 10 18", "gothic": "M0 25V0H25 M4 22V12Q4 4 12 4H22 M9 22V14Q9 9 14 9H22 M14.5 14.5L18.5 18.5 M18.5 14.5L14.5 18.5", "moon": "M0 24V0H24 M10.78 5.11A7 7 0 1 0 18.89 13.22A5.6 5.6 0 0 1 10.78 5.11Z M20 17.6L20.6 19.4L22.4 20L20.6 20.6L20 22.4L19.4 20.6L17.6 20L19.4 19.4Z", "galaxy": "M0 22V0H22 M3 13A10 10 0 0 0 13 3 M3 19A16 16 0 0 0 19 3 M9 5.6L9.85 8.15L12.4 9L9.85 9.85L9 12.4L8.15 9.85L5.6 9L8.15 8.15Z", "orbit": "M0 24V0H24 M3 13A10 10 0 0 0 13 3 M3 20A17 17 0 0 0 20 3 M13 11a2 2 0 1 0 0.01 0 M7.5 17.5a1.5 1.5 0 1 0 0.01 0", "flower": "M0 25V0H25 M11 11Q12.63 6.27 15.57 4.93L15.53 6.47L17.07 6.43Q15.73 9.37 11 11M11 11Q16.0 11.09 18.19 13.47L16.7 13.91L17.23 15.36Q14.01 14.99 11 11M11 11Q12.46 15.78 10.87 18.6L10.0 17.32L8.78 18.27Q8.13 15.1 11 11M11 11Q6.9 13.87 3.73 13.22L4.68 12.0L3.4 11.13Q6.22 9.54 11 11M11 11Q7.01 7.99 6.64 4.77L8.09 5.3L8.53 3.81Q10.91 6.0 11 11", "gem": "M0 25V0H25 M3 3L13 7L17 17L7 13Z M3 3L17 17 M13 7L7 13", "star": "M0 25V0H25 M11 5L12.5 9.5L17 11L12.5 12.5L11 17L9.5 12.5L5 11L9.5 9.5Z M20 2L20.5 3.5L22 4L20.5 4.5L20 6L19.5 4.5L18 4L19.5 3.5Z M4 18L4.5 19.5L6 20L4.5 20.5L4 22L3.5 20.5L2 20L3.5 19.5Z", "geometry": "M0 25V0H25 M3 18A15 15 0 0 0 18 3 M3 11A8 8 0 0 0 11 3 M13 15a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", "diamond": "M0 24V0H24 M3 3L15 7L15 15L7 15Z M3 3L15 15", "kazu": "M0 24V0H24 M4 4H20 M4 8.5H15 M4 13H10 M4 4V20 M8.5 4V15 M13 4V10"};
 function frame(k,plate=false){const motif=theme(k)[2], w=plate?400:120,h=plate?185:190,scale=plate?1.5:1;return `<svg class="frame" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" fill="none" stroke="currentColor" aria-hidden="true"><path d="M12 4H${w-12}L${w-4} 12V${h-12}L${w-12} ${h-4}H12L4 ${h-12}V12Z" stroke-width="${plate?1.5:.8}" vector-effect="non-scaling-stroke"/><path d="M15 8H${w-15}L${w-8} 15V${h-15}L${w-15} ${h-8}H15L8 ${h-15}V15Z" stroke-width=".5" opacity=".65" vector-effect="non-scaling-stroke"/>${[[9,9,0],[w-9,9,90],[w-9,h-9,180],[9,h-9,270]].map(([x,y,r])=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(${scale})" stroke-width=".8" opacity=".8"><path d="${cpaths[motif]||cpaths.diamond}"/></g>`).join('')}<path d="M${w/2-5} ${h-7}L${w/2} ${h-12}L${w/2+5} ${h-7}L${w/2} ${h-2}Z" fill="currentColor" opacity=".85"/></svg>`}
 /* 一覧カードの紋章用：カテゴリ紋様（角飾りから外側のL字を除いたもの） */
@@ -3270,6 +4011,9 @@ const cardRing=e=>{
  return `<svg class="emb-ring" viewBox="-100 -100 200 200" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle r="95" stroke-width=".9" opacity=".6"/><circle r="91" stroke-width=".5" opacity=".35"/><g stroke-width="1.6" opacity=".8">${o}</g><circle r="71" style="stroke:var(--c)" stroke-width="1.2" opacity=".75"/><circle r="75" style="stroke:var(--c)" stroke-width=".5" opacity=".5"/></svg>`};
 /* テーマのシンボル（24×24・線画）。色は vocab.js の NE の色を使う */
 const THEME_ICON={
+ "感謝":'<path d="M12 19 4 11a4.5 4.5 0 0 1 8-5 4.5 4.5 0 0 1 8 5Z"/>',
+ "希望":'<path d="m12 2 2.5 7L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-3Z"/>',
+ "安らぎ":'<path d="M3 11q4-5 9 0t9 0M3 16q4-5 9 0t9 0"/>',
  "愛":'<path d="M12 20C5 15 3 11.5 4.5 8.5 6 5.5 10 5.5 12 9c2-3.5 6-3.5 7.5-.5C21 11.5 19 15 12 20Z"/>',
  "慈悲":'<path d="M12 19C8 16 7 12 12 5c5 7 4 11 0 14Z"/><path d="M12 19C6 19 3 15 3 11c4 0 7 3 9 8Zm0 0c6 0 9-4 9-8-4 0-7 3-9 8Z"/>',
  "癒やし":'<path d="M5 19C5 10 10 5 19 5c0 9-5 14-14 14Z"/><path d="M5 19 14 10"/>',
@@ -3309,9 +4053,9 @@ const themeSvg=(n,cls="")=>`<svg${cls?` class="${cls}"`:""} viewBox="0 0 24 24" 
 const themeIcons=e=>{const t=(e.en||[]).filter(n=>THEME_ICON[n]).slice(0,4);return t.length?`<span class="thm" aria-label="テーマ：${t.join("・")}">${t.map(n=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="--tc:${THEME_COL[n]}"><title>${n}</title>${THEME_ICON[n]}</svg>`).join("")}</span>`:`<span class="thm" aria-hidden="true"></span>`};
 const card=e=>{
  const seal=Object.hasOwn(sevenBuddhaSeals,e.id)?sevenBuddhaSeals[e.id]:null;
- const stamp=seal?`<svg viewBox="22 16 176 176" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g stroke-width="1.65">${seal.art}</g></svg>`:e.id==="satan"?`<span class="stamp-satan-glyph">${e.ch}</span>`:e.ch;
+ const stamp=letterArt(e)|| (seal?`<svg viewBox="22 16 176 176" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g stroke-width="1.65">${seal.art}</g></svg>`:e.id==="satan"?`<span class="stamp-satan-glyph">${e.ch}</span>`:esc(e.ch));
  const yomi=String(e.yomi||"").split("／")[0].trim(),art=cardArt(e);
- return `<a class="card vc em${seal?" seven-buddha-card":""}${art?" has-art":""}" data-kind="${esc(kd(e))}" href="#${e.id}" title="${esc(e.name)}${yomi?`（${esc(yomi)}）`:""}${(e.en||[]).length?`\nテーマ：${esc(e.en.join("・"))}`:""}" style="--c:${seal?seal.wash.slice(0,7):e.col};--k:${(TICON[kd(e)]||["","#c9a24a"])[1]};--frame-color:${cardDesign.theme(kd(e))[0]}${seal?`;--seal-ink:${seal.ink};--seal-wash:${seal.wash}`:""}">${cardDesign.frame(kd(e))}${art?`<img class="cart" src="${art.s}" alt="" width="240" height="320" loading="lazy" decoding="async">`:""}<span class="thumb emb" aria-hidden="true">${cardRing(e)}<span class="stamp" style="--c:${seal?seal.wash.slice(0,7):e.col}">${stamp}</span>${yomi?`<span class="emb-yomi${[...yomi].length>11?" long":""}">${esc(yomi)}</span>`:""}</span><small class="no">${e.no}</small>${bonji(e)}${entSym(e)}<b>${fitName(e.name)}</b></a>`;
+ return `<a class="card vc em${e.scriptType?" letter-card":""}${seal?" seven-buddha-card":""}${art?" has-art":""}" data-kind="${esc(kd(e))}" data-script="${esc(e.scriptType||"")}" href="#${e.id}" title="${esc(e.name)}${yomi?`（${esc(yomi)}）`:""}${(e.en||[]).length?`\nテーマ：${esc(e.en.join("・"))}`:""}" style="--c:${seal?seal.wash.slice(0,7):e.col};--k:${(TICON[kd(e)]||["","#c9a24a"])[1]};--frame-color:${cardDesign.theme(kd(e))[0]}${seal?`;--seal-ink:${seal.ink};--seal-wash:${seal.wash}`:""}">${cardDesign.frame(kd(e))}${art?`<img class="cart" src="${art.s}" alt="" width="240" height="320" loading="lazy" decoding="async">`:""}<span class="thumb emb" aria-hidden="true">${cardRing(e)}<span class="stamp" style="--c:${seal?seal.wash.slice(0,7):e.col}">${stamp}</span>${yomi?`<span class="emb-yomi${[...yomi].length>11?" long":""}">${esc(yomi)}</span>`:""}</span><small class="no">${e.no}</small>${bonji(e)}${entSym(e)}<b>${fitName(e.name)}</b></a>`;
 };
 /* スマートフォン版の一覧行：シンボル・読み・名前・分類／中分類・矢印（カード絵がある項目だけ小さな画像を遅延読み込み） */
 const rowCls=new Map();
@@ -3324,35 +4068,88 @@ const row=e=>{
  if(e.fortune){const x=e.fortune.item,c=x.color||"#d8acd9";
   return `<a class="ri" href="#${esc(e.id)}" data-kind="${esc(e.kind)}" style="--rc:${c};--sc:${c}"><span class="ri-sym" aria-hidden="true">${esc(x.symbol||"札")}</span><span class="ri-txt"><b class="ri-name">${esc(e.name)}</b><small class="ri-cat">${esc(rowClass(e))}</small></span>${ROW_ARROW}</a>`}
  const k=kd(e),seal=Object.hasOwn(sevenBuddhaSeals,e.id)?sevenBuddhaSeals[e.id]:null;
- const sym=seal?`<svg viewBox="22 16 176 176" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="2.4">${seal.art}</g></svg>`:esc(e.ch||"");
+ const sym=letterArt(e)||(seal?`<svg viewBox="22 16 176 176" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="2.4">${seal.art}</g></svg>`:esc(e.ch||""));
  const yomi=String(e.yomi||"").split("／")[0].trim(),art=cardArt(e);
  return `<a class="ri" href="#${esc(e.id)}" data-kind="${esc(k)}" style="--rc:${cardDesign.theme(k)[0]};--sc:${seal?seal.wash.slice(0,7):e.col}${seal?`;--si:${seal.ink}`:""}"><span class="ri-sym${seal?" seal":""}${art?" has-art":""}" aria-hidden="true">${art?`<img src="${art.s}" alt="" width="240" height="320" loading="lazy" decoding="async">`:sym}</span><span class="ri-txt">${yomi?`<small class="ri-yomi">${esc(yomi)}</small>`:""}<b class="ri-name">${esc(e.name)}</b><small class="ri-cat">${esc(rowClass(e))}</small></span>${ROW_ARROW}</a>`;
 };
 const curTab=()=>TABS.find(t=>t[0]===tab)||TABS[0];
-const TICON={"すべて":["全","#c9361b"],"神":["神","#c98a1a"],"仏":["仏","#b8862a"],"天使":["翼","#6a8ad0"],"悪魔":["魔","#a8203a"],"宇宙的存在":["星","#6a5ad0","宇宙"],"妖怪":["妖","#d0602a"],"神獣・霊獣":["獣","#2f9a6a","神獣"],"パワーストーン":["石","#9a5ad0","石"],"惑星":["惑","#3a6ad8"],"星座":["座","#4a5ab0"],"数字":["数","#d07a1a"],"タロットカード":["札","#b99ad9"],"神使":["使","#c87a3a"],"花":["花","#d06a9a"],"音・周波数":["音","#2a9aa0"],"チャクラ":["輪","#b0508a"],"気・オーラ":["気","#3fa88a"],"図形":["図","#8a6ad0"],"神具・法具":["具","#b8902a"],"縁起物":["福","#d0503a"],"元素":["元","#4a8ad8"]};
-const CAT={"すべて":"all","神":"kami","天使":"kami","仏":"hotoke","悪魔":"akuma","妖怪":"yokai","神獣・霊獣":"shinju","惑星":"cosmos","星座":"cosmos","宇宙的存在":"cosmos","数字":"kazu","タロットカード":"kazu","パワーストーン":"all","神使":"kami","花":"all","音・周波数":"cosmos","チャクラ":"cosmos","気・オーラ":"cosmos","図形":"kazu","神具・法具":"kami","縁起物":"kami","元素":"cosmos"};
-const GCAT={"神・仏":"kami","神獣・神使":"shinju","霊":"yokai","宇宙":"cosmos","自然":"all","占い":"kazu","エネルギー":"cosmos","神秘":"kazu","科学":"cosmos"};
+const TICON={"すべて":["全","#c9361b"],"神":["神","#c98a1a"],"仏":["仏","#b8862a"],"天使":["翼","#6a8ad0"],"悪魔":["魔","#a8203a"],"宇宙的存在":["星","#6a5ad0","宇宙"],"妖怪":["妖","#d0602a"],"神獣・霊獣":["獣","#2f9a6a","神獣"],"パワーストーン":["石","#9a5ad0","石"],"惑星":["惑","#3a6ad8"],"星座":["座","#4a5ab0"],"数字":["数","#d07a1a"],"タロットカード":["札","#b99ad9"],"神使":["使","#c87a3a"],"花":["花","#d06a9a"],"音・周波数":["音","#2a9aa0"],"チャクラ":["輪","#b0508a"],"気・オーラ":["気","#3fa88a"],"図形":["図","#8a6ad0"],"神具・法具":["具","#b8902a"],"縁起物":["福","#d0503a"],"天界・神域":["天","#e8d28a"],"浄土・仏国土":["浄","#f0b8d0"],"冥界・死後世界":["冥","#9a9ad0"],"地獄・刑罰世界":["獄","#e07a68"],"理想郷・楽園":["楽","#98d8a8"],"魔境・精霊界":["境","#88c0b8"],"狭間・境界領域":["狭","#c0b0e0"],"宇宙・世界構造":["宇","#90b0f0"],"元素":["元","#4a8ad8"]};
+const CAT={"すべて":"all","神":"kami","天使":"kami","仏":"hotoke","悪魔":"akuma","妖怪":"yokai","神獣・霊獣":"shinju","惑星":"cosmos","星座":"cosmos","宇宙的存在":"cosmos","数字":"kazu","タロットカード":"kazu","パワーストーン":"all","神使":"kami","花":"all","音・周波数":"cosmos","チャクラ":"cosmos","気・オーラ":"cosmos","図形":"kazu","神具・法具":"kami","縁起物":"kami","天界・神域":"kami","浄土・仏国土":"hotoke","冥界・死後世界":"yokai","地獄・刑罰世界":"akuma","理想郷・楽園":"all","魔境・精霊界":"yokai","狭間・境界領域":"yokai","宇宙・世界構造":"cosmos","元素":"cosmos"};
+const GCAT={"神・仏":"kami","神獣・神使":"shinju","霊":"yokai","宇宙":"cosmos","自然":"all","占い":"kazu","エネルギー":"cosmos","神秘":"kazu","異界":"yokai","科学":"cosmos"};
 let sub2="";
 const inGroup=(e,g)=>g==="すべて"||GROUPS.find(x=>x[0]===g)[1].includes(kindOf(e));
-const textOf=e=>e.fortune?e.text:[e.name,e.yomi,e.short,...e.tags,...e.keys,...e.en,...e.sh,...e.cards.map(c=>c[1])].join(" ");
+const foldKana=s=>s.normalize("NFKC").toLowerCase().replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96));
+const textOf=e=>e.fortune?e.text:[e.name,e.yomi,e.ch,e.short,...e.tags,...e.keys,...e.en,...e.sh,...e.cards.map(c=>c[1])].join(" ");
 /* 現在の条件（大分類・中分類・下位分類・内訳・テーマ/属性・フリーワード）に当てはまる項目 */
-const selected=()=>{const t=q.trim(),T=curTab(),S=T[2].find(x=>x[0]===sub),S2=S?fortuneSub2(tab,sub).find(x=>x[0]===sub2):null;
- return allEntries().filter(e=>inGroup(e,grp)&&T[1](e)&&(!S||S[1](e))&&(!S2||S2[1](e))&&gmatch(e)&&(!t||textOf(e).includes(t)))};
-const selLabel=()=>sub?(sub2?sub+"／"+sub2:sub):(tab!=="すべて"?tab:grp);
+const selected=({query=q,group=grp,category=tab,subcategory=sub,detail=sub2,
+ themes=gs,attributes=ga,need=gn}={})=>{
+ const keyword=foldKana(query.trim());
+ const [,matchesCategory,children]=TABS.find(([name])=>name===category)||TABS[0];
+ const child=children.find(([name])=>name===subcategory);
+ const inner=child&&fortuneSub2(category,subcategory).find(([name])=>name===detail);
+ return allEntries().filter(e=>(category==="タロットカード"||!e.id.startsWith("tarot/"))&&inGroup(e,group)&&matchesCategory(e)&&(!child||child[1](e))&&(!inner||inner[1](e))&&
+  themes.every(g=>e.en.includes(g)||e.sh.includes(g))&&
+  (!attributes.length||attributes.some(a=>e.at.includes(a)))&&
+  (!need||nyOf(e).includes(need))&&(!keyword||foldKana(textOf(e)).includes(keyword)));
+};
+const selLabel=()=>[grp,tab,sub,sub2].filter(v=>v&&v!=="すべて").join("　›　")||"すべて";
+const categoryMarks={
+ "すべて":'<path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/>',
+ "神・仏":THEME_ICON["慈悲"],
+ "神獣・神使":'<ellipse cx="9" cy="5" rx="1.7" ry="2.6"/><ellipse cx="15" cy="5" rx="1.7" ry="2.6"/><ellipse cx="4" cy="10" rx="1.7" ry="2.5"/><ellipse cx="20" cy="10" rx="1.7" ry="2.5"/><path d="M5 18c0-3 4-8 7-8s7 5 7 8c0 5-5 2-7 2s-7 3-7-2Z"/>',
+ "霊":THEME_ICON["直感"],
+ "宇宙":'<circle cx="12" cy="12" r="7.5"/><ellipse cx="12" cy="12" rx="11.5" ry="3.2" transform="rotate(-32 12 12)"/>',
+ "自然":THEME_ICON["癒やし"],
+ "神秘":THEME_ICON["智慧"],
+ "異界":'<path d="M3 20h18M5 20c0-6 3-9 7-9s7 3 7 9M12 3v5M7.5 6l1.8 2.6M16.5 6l-1.8 2.6"/>',
+ "概念":'<circle cx="8.5" cy="12" r="6.5"/><circle cx="15.5" cy="12" r="6.5"/>',
+ "哲学":'<path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/>',
+ "エネルギー":'<path d="M2 12h4l3-9 5 18 3-9h5"/>',
+ "科学":'<path d="M8 3h8M10 3v7L4 20h16l-6-10V3M8 14h8"/>',
+ "占い":THEME_ICON["希望"],
+ "家系図":'<path d="M9 2h6v6H9zM2 16h6v6H2zM16 16h6v6h-6zM12 8v4M5 16v-4h14v4"/>'
+};
+const categoryMark=n=>`<svg class="category-mark" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round">${categoryMarks[n]||categoryMarks["すべて"]}</svg>`;
 const renderTabs=()=>{document.body&&document.body.dataset&&(document.body.dataset.cat=(tab!=="すべて"&&CAT[tab])||GCAT[grp]||"all");
- const gF=e=>grp==="すべて"||GROUPS.find(g=>g[0]===grp)[1].includes(kindOf(e));
- $("tabs").innerHTML=[["すべて",null,"全","#c9361b"],...GROUPS].map(([n,cats,ic,col])=>{const c=nyPool().filter(e=>inGroup(e,n)).length;return `<button role="tab" data-g="${n}" aria-selected="${!isKinshipRoute()&&n===grp}" style="--c:${col}"><i aria-hidden="true">${ic}</i><span class="ln">${n}</span><span class="sn" aria-hidden="true">${n}</span><small>${c}</small></button>`}).join("")+(KINSHIP_ENABLED?`<button type="button" role="tab" data-kinship aria-selected="${isKinshipRoute()}" style="--c:#c5a675"><i aria-hidden="true">系</i><span class="ln">家系図</span><span class="sn" aria-hidden="true">家系図</span></button>`:"");
- const T=curTab();const cats=grp==="すべて"?TABS.slice(1).map(t=>t[0]):GROUPS.find(g=>g[0]===grp)[1];
- const opt1=[["すべて",e=>gF(e)],...cats.map(c=>[c,TABS.find(t=>t[0]===c)[1]])].map(([n,f])=>[n,nyPool().filter(e=>gF(e)&&f(e)).length]);
- const opt2=T[2].length&&tab!=="すべて"?[["すべて",T[1]],...T[2]].map(([n,f])=>[n,nyPool().filter(e=>T[1](e)&&f(e)).length]):[];
- const row1=opt1.map(([n,c])=>{const ic=TICON[n]||["","#c9a24a"];return `<button data-c="${n}" aria-pressed="${n===tab}" style="--c:${ic[1]}">${n}<small>${c}</small></button>`}).join("");
- const row2=opt2.map(([n,c])=>{const v=n==="すべて"?"":n;return `<button data-s="${v}" aria-pressed="${v===sub}">${n}<small>${c}</small></button>`}).join("");
- /* スマートフォン版：カテゴリ・中分類はプルダウン（PCでは CSS で隠す） */
- const spsel=`<div class="spsel"><label class="${tab!=="すべて"?"on":""}"><span>カテゴリ</span><select data-sp="c" aria-label="カテゴリ">${opt1.map(([n,c])=>`<option value="${esc(n)}"${n===tab?" selected":""}>${esc(n)}（${c}）</option>`).join("")}</select></label><label class="${sub?"on":""}"><span>中分類</span><select data-sp="s" aria-label="中分類"${opt2.length?"":" disabled"}>${opt2.length?opt2.map(([n,c])=>{const v=n==="すべて"?"":n;return `<option value="${esc(v)}"${v===sub?" selected":""}>${esc(n)}（${c}）</option>`}).join(""):`<option>${tab==="すべて"?"カテゴリを選択":"なし"}</option>`}</select></label></div>`;
- $("subtabs").innerHTML=`${spsel}<div class="crow">${row1}</div>${row2?`<div class="srow">${row2}</div>`:""}`;layerShiori();
- $("subtabs").hidden=false;renderSide();typeof paintTop==="function"&&paintTop();keepSel();};
+ $("tabs").innerHTML=[["すべて",null,"全","#c9361b"],...GROUPS].map(([n,cats,ic,col])=>{const c=nyPool().filter(e=>inGroup(e,n)).length;return `<button role="tab" data-g="${n}" aria-selected="${!isKinshipRoute()&&n===grp}" style="--c:${col}">${categoryMark(n)}<span class="ln">${n}</span><span class="sn" aria-hidden="true">${n}</span><small>${c}</small></button>`}).join("")+(KINSHIP_ENABLED?`<button type="button" role="tab" data-kinship aria-selected="${isKinshipRoute()}" style="--c:#c5a675">${categoryMark("家系図")}<span class="ln">家系図</span><span class="sn" aria-hidden="true">家系図</span></button>`:"");
+ // 大分類を選ぶまで下位の選択肢を出さない。
+ const group=GROUPS.find(g=>g[0]===grp);
+ const filters=$("subtabs");
+ filters.hidden=!group;
+ filters.replaceChildren();
+ if(group){
+  const row=(title,names,attr,value)=>{
+   const line=document.createElement("div");
+   line.setAttribute("role","group");
+   line.setAttribute("aria-label",title);
+   line.innerHTML=`<span${attr==="c"?' class="category-type-label"':""}>${esc(title)}</span><div>`+names.map(name=>
+    `<button type="button" data-${attr}="${esc(name)}" aria-pressed="${name===value}">${esc(name||"すべて")}</button>`
+   ).join("")+"</div>";
+   if(names.length>6){
+    const options=line.lastElementChild;
+    const items=[...options.children].slice(5).filter(b=>b.getAttribute("aria-pressed")!=="true");
+    const more=document.createElement("button");
+    more.type="button";
+    more.className="more-types";
+    more.setAttribute("aria-controls",options.id="types-"+attr);
+    const expand=open=>{
+     for(const b of items)b.hidden=!open;
+     more.setAttribute("aria-expanded",String(open));
+     more.textContent=open?"閉じる −":"もっと見る ＋"+items.length;
+    };
+    more.onclick=()=>expand(more.getAttribute("aria-expanded")!=="true");
+    options.append(more);
+    expand(false);
+   }
+   filters.append(line);
+  };
+  row(grp,["すべて",...group[1]],"c",tab);
+  const children=curTab()[2];
+  if(tab!=="すべて"&&children.length)row(tab+"の分類",["",...children.map(x=>x[0])],"s",sub);
+ }
+ renderSide();typeof paintTop==="function"&&paintTop();keepSel();};
 /* PC：左サイドバーのカテゴリ（大分類 › 中分類 › 小分類 のツリー。▸で開閉、選択中の枝は自動で開く） */
-const SIDE_SYM={"神・仏":"神","神獣・神使":"神獣・霊獣","霊":"妖怪","宇宙":"宇宙的存在","自然":"花","占い":"星座","エネルギー":"気・オーラ","神秘":"図形","科学":"元素"};
+const SIDE_SYM={"神・仏":"神","神獣・神使":"神獣・霊獣","霊":"妖怪","宇宙":"宇宙的存在","自然":"花","占い":"星座","エネルギー":"気・オーラ","神秘":"図形","異界":"天界・神域","科学":"元素"};
 const sideOpen=new Set();let sideLast="";
 const renderSide=()=>{const el=$("side");if(!el)return;const P=nyPool(),n=f=>P.filter(f).length;
  /* 選んだ分類が変わったときだけ、その枝を自動で開く（閉じた状態は再描画で戻さない） */
@@ -3363,11 +4160,7 @@ const renderSide=()=>{const el=$("side");if(!el)return;const P=nyPool(),n=f=>P.f
  el.innerHTML=`<p class="side-h">カテゴリ</p>`+`<div class="srw">${tog("","",false)}${item('data-sg="すべて"',grp==="すべて"&&tab==="すべて","すべて","#c9361b","すべて",P.length,"sg")}</div>`+GROUPS.map(([g,cats,ic,col])=>{const gk="g:"+g;
   return `<div class="sgp${sideOpen.has(gk)?" open":""}"><div class="srw">${tog(gk,g,true)}${item(`data-sg="${g}"`,grp===g&&tab==="すべて",SIDE_SYM[g]||cats[0]||"すべて",col,g,n(e=>inGroup(e,g)),"sg")}</div><div class="scs">${cats.map(c=>{const T=TABS.find(t=>t[0]===c);if(!T)return"";const ck="c:"+c,subs=T[2]||[];
    return `<div class="scp${sideOpen.has(ck)?" open":""}"><div class="srw">${tog(ck,c,subs.length>0)}${item(`data-sc="${c}"`,tab===c&&!sub,c,(TICON[c]||["","#c9a24a"])[1],c,n(e=>T[1](e)),"sc")}</div>${subs.length?`<div class="sss">${subs.map(([s,f])=>item(`data-sc="${c}" data-ss="${esc(s)}"`,tab===c&&sub===s,"","",s,n(e=>T[1](e)&&f(e)),"ss")).join("")}</div>`:""}</div>`}).join("")}</div></div>`}).join("")};
-/* 中分類のしおり：折り返した2段目を1段目の下に重ねる（PC） */
-const layerShiori=()=>{const r=document.querySelector("#subtabs .crow");if(!r)return;const bs=[...r.querySelectorAll("button")];if(!bs.length)return;
- bs.forEach(b=>b.classList.remove("lower"));const t0=bs[0].offsetTop;bs.forEach((b,i)=>{b.style.zIndex=String(bs.length-i);if(b.offsetTop>t0+4)b.classList.add("lower")})};
-window.addEventListener("resize",()=>{clearTimeout(window._ls);window._ls=setTimeout(layerShiori,120)});
-const keepSel=()=>{for(const r of document.querySelectorAll("#tabs,#subtabs .crow,#subtabs .srow,#nyrow .nyb")){const b=r.querySelector("[aria-selected=true],[aria-pressed=true]");if(b&&r.scrollWidth>r.clientWidth+2){const x=b.getBoundingClientRect(),y=r.getBoundingClientRect();r.scrollLeft+=x.left-y.left-(y.width-x.width)/2}}};
+const keepSel=()=>{for(const r of document.querySelectorAll("#tabs,#nyrow .nyb")){const b=r.querySelector("[aria-selected=true],[aria-pressed=true]");if(b&&r.scrollWidth>r.clientWidth+2){const x=b.getBoundingClientRect(),y=r.getBoundingClientRect();r.scrollLeft+=x.left-y.left-(y.width-x.width)/2}}};
 const VD_FAV_KEY="yaoyorozu-favorites-v1",VD_BOOKMARK='<svg viewBox="0 0 24 28" aria-hidden="true"><path d="M5 2H19V25L12 19L5 25Z"/></svg>';
 let vdFavorites=new Set(),vdFavMode=false,vdStorageOK=true;
 try{const a=JSON.parse(localStorage.getItem(VD_FAV_KEY)||"[]");if(Array.isArray(a))vdFavorites=new Set(a.filter(x=>typeof x==="string"))}catch(_){vdStorageOK=false}
@@ -3378,7 +4171,7 @@ const spNavSync=()=>{const n=$("spnav");if(!n)return;const fav=vdFavMode&&!locat
  n.querySelector("[data-spnav=fav]").setAttribute("aria-pressed",String(fav))};
 const vdSyncFav=()=>{$("fav-open").setAttribute("aria-pressed",String(vdFavMode));spNavSync();document.querySelectorAll("[data-vd-fav]").forEach(b=>{const yes=vdFavorites.has(b.dataset.vdFav),label=yes?"お気に入り解除":"お気に入り登録";b.setAttribute("aria-pressed",String(yes));b.setAttribute("aria-label",label);b.title=label});document.querySelectorAll(".vd-storage").forEach(b=>b.hidden=vdStorageOK)};
 const vdLeaveFav=()=>{vdFavMode=false;vdSyncFav()};
-const vdScrollFav=()=>$("count")?.scrollIntoView({block:"start"});
+const vdScrollFav=()=>window.scrollTo(0,0);
 const CARD_BATCH_SIZE=36;
 let cardObserver=null;
 const stopCardObserver=()=>{cardObserver?.disconnect();cardObserver=null};
@@ -3390,7 +4183,7 @@ const renderCardBatches=(entries,min=0)=>{
  let shown=0;
  const append=()=>{
   const next=entries.slice(shown,Math.max(shown+size,min));min=0;
-  cards.insertAdjacentHTML("beforeend",next.map(entry=>sp?row(entry):entry.fortune?entry.fortune.src.card(entry.fortune.item):card(entry)).join(""));
+  cards.insertAdjacentHTML("beforeend",next.map(e=>catalogCard(e)).join(""));
   shown+=next.length;cardsShown=shown;
   more.hidden=shown>=entries.length;
   if(more.hidden){
@@ -3399,13 +4192,18 @@ const renderCardBatches=(entries,min=0)=>{
   }
  };
  cards.innerHTML="";
+ more.classList.remove("auto-load");
  more.onclick=append;
  append();
  if(!more.hidden&&typeof IntersectionObserver==="function"){
   const observer=new IntersectionObserver(([entry])=>{
-   if(cardObserver===observer&&entry.isIntersecting)append();
+   if(cardObserver!==observer||!entry.isIntersecting)return;
+   observer.unobserve(more);
+   append();
+   if(!more.hidden)observer.observe(more);
   },{rootMargin:sp?"0px 0px 1200px":"0px 240px 480px"});
   cardObserver=observer;
+  more.classList.add("auto-load");
   observer.observe(more);
  }
 };
@@ -3413,8 +4211,11 @@ const renderCardBatches=(entries,min=0)=>{
 let listPos=null,listMinNext=0;
 const listSig=()=>JSON.stringify([grp,tab,sub,sub2,q,gs,ga,gn,vdFavMode]);
 const list=()=>{const min=listMinNext;listMinNext=0;
- {const sq=$("spq");if(sq&&document.activeElement!==sq&&sq.value!==q)sq.value=q;const sc=$("spcond");if(sc){const n=gs.length+ga.length+(gn?1:0);sc.querySelector("small").textContent=n?String(n):"";sc.classList.toggle("on",!!n)}}
- const r=vdFavMode?E.filter(e=>vdFavorites.has(e.id)):selected();
+ {const sq=$("spq");if(sq&&document.activeElement!==sq&&sq.value!==q)sq.value=q;const nq=$("nq");if(nq&&document.activeElement!==nq&&nq.value!==q)nq.value=q;const n=gs.length+ga.length+(gn?1:0);[$("spcond"),$("ncond")].forEach(sc=>{if(sc){sc.querySelector("small").textContent=n?String(n):"";sc.classList.toggle("on",!!n)}})}
+ $("mood-story").innerHTML=moodStory();
+ const r=vdFavMode?favoriteEntries():selected();
+ listEntries=r;
+ renderCollection();
  $("active").innerHTML=!vdFavMode&&(q.trim()||gs.length||ga.length||gn)?`<div class="actb">${gn?`<button data-rmn>${esc(gn)}<b>×</b></button>`:""}${q.trim()?`<button data-rm="q">「${esc(q.trim())}」<b>×</b></button>`:""}${ga.map(g=>`<button data-rma="${esc(g)}">属性：${esc(g)}<b>×</b></button>`).join("")}${gs.map(g=>`<button data-rm="${esc(g)}">${esc(g)}<b>×</b></button>`).join("")}<button class="actm" data-open-s>条件を変える</button></div>`:"";
  $("count").textContent=vdFavMode?`お気に入り（${r.length}）`:`${gn?gn+"／":""}${good?good+"／":""}${selLabel()}（${r.length}）`;
  document.querySelectorAll(".egrid button").forEach(x=>x.classList.toggle("on",x.dataset.eg===good));
@@ -3430,8 +4231,8 @@ const list=()=>{const min=listMinNext;listMinNext=0;
  if(!r.length&&!ptab)$("cards").innerHTML=`<div class="empty"><p>見つかりませんでした。ほかの言葉やカテゴリで探してみてください。</p>${q.trim()||gs.length||ga.length||gn||tab!=="すべて"?`<button type="button" class="empty-reset" data-empty-reset>条件をすべてクリア</button>`:""}</div>`;
  if(vdFavMode&&!r.length)$("cards").innerHTML='<p class="empty">お気に入りはまだありません。</p>';
  for(const b of $("goods").children)b.setAttribute("aria-pressed",b.dataset.g===good);
- {const ts=$("thstrip");if(ts){ts.hidden=vdFavMode;for(const b of ts.querySelectorAll("button[data-th]"))b.setAttribute("aria-pressed",gs.includes(b.dataset.th))}}
- {const ny=$("nyrow");if(ny){ny.hidden=vdFavMode;for(const b of ny.querySelectorAll("button[data-ny]"))b.setAttribute("aria-pressed",b.dataset.ny===gn);keepSel()}}};
+ {const ny=$("nyrow");if(ny){ny.hidden=false;
+  for(const b of ny.querySelectorAll("button[data-ny]"))b.setAttribute("aria-pressed",b.dataset.ny===gn);keepSel()}}};
 const heroBg=()=>{let st="";const R=(a,b)=>a+Math.random()*(b-a);for(let i=0;i<90;i++)st+=`<circle cx="${R(0,1200).toFixed(0)}" cy="${R(0,600).toFixed(0)}" r="${R(.6,2.2).toFixed(1)}" fill="#fff" opacity="${R(.35,1).toFixed(2)}"${i%6?"":` class="tw" style="animation-delay:${R(0,4).toFixed(1)}s"`}/>`;
  let rays="";for(let i=0;i<28;i++){const a=i*Math.PI*2/28,w=.05;rays+=`<path d="M0 0L${(Math.cos(a-w)*1400).toFixed(0)} ${(Math.sin(a-w)*1400).toFixed(0)}L${(Math.cos(a+w)*1400).toFixed(0)} ${(Math.sin(a+w)*1400).toFixed(0)}Z"/>`}
  const cl=(x,y,k,o)=>`<g opacity="${o}" transform="translate(${x} ${y}) scale(${k})"><ellipse cx="0" cy="0" rx="120" ry="34"/><ellipse cx="-60" cy="-18" rx="60" ry="34"/><ellipse cx="40" cy="-26" rx="70" ry="42"/><ellipse cx="100" cy="-6" rx="50" ry="26"/></g>`;
@@ -3535,26 +4336,33 @@ const bindKinshipZoom=()=>{
 };
 const top=(showKinship=false)=>{
  const d=new Date(),td=E[(d.getFullYear()*372+d.getMonth()*31+d.getDate())%E.length];
- $("app").innerHTML=`<header class="thero band" data-yy="">${heroBg()}<div class="wrap tgrid">
-<div><div class="tlogo"><span class="seal" aria-hidden="true">八百万</span><h1 class="big">八百万図鑑</h1></div><p class="kick" id="kick"></p><p class="sub" id="tsub" style="margin-top:10px"></p>
-<div class="tchips"><span>収録 <b>${allEntries().length}</b> 項目</span></div>
-</div>
-<div class="show" id="show" aria-live="polite"></div>
-</div></header>
-<form class="spsearch" id="spsearch" role="search" action="#"><div class="wrap"><label class="spq"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input id="spq" type="search" enterkeyhint="search" autocomplete="off" placeholder="名前・キーワード" aria-label="名前・キーワードで探す" value="${esc(q)}"></label><button type="submit" class="spgo" id="spgo">検索</button><button type="button" class="spcond" id="spcond" data-open-s aria-label="カテゴリ・属性・テーマで絞り込む"><span class="spc-sp">絞り込み</span><span class="spc-pc">詳細検索</span><small></small></button></div></form>
+ $("app").innerHTML=`<div class="morning">
+<canvas id="mountains" aria-hidden="true"></canvas>
+<div class="morning-copy">
+<small>YAOYOROZU　/　ENCYCLOPEDIA</small>
+<h1>八百万図鑑</h1>
+<p>日本と世界の神々、仏さま、伝承の物語。</p>
+<form class="spsearch" id="spsearch" role="search" action="#"><div class="wrap"><label class="spq"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input id="spq" type="search" enterkeyhint="search" autocomplete="off" placeholder="名前・よみ・キーワード" aria-label="名前・よみ・キーワードで探す" value="${esc(q)}"></label><button type="submit" class="spgo" id="spgo">検索</button><button type="button" class="spcond" id="spcond" data-open-s aria-label="カテゴリ・属性・テーマで絞り込む"><span class="spc-sp">絞り込み</span><span class="spc-pc">詳細検索</span><small></small></button></div></form>
+</div></div>
+<div id="nyrow" aria-label="気持ちや願いから探す" role="group">${needPicker("top",gn)}<div id="mood-story" aria-live="polite"></div></div>
+<section id="collection" hidden aria-label="お気に入り">
+ <div class="art-heading"><h2>お気に入り</h2><button type="button" data-spnav="zukan">図鑑に戻る →</button></div>
+ <div class="art-row"></div>
+</section>
+<div class="catalog-title"><h2>図鑑一覧</h2></div>
+
 <div class="tabbar"><div class="wrap"><div class="tabs" id="tabs" role="tablist" aria-label="種類"></div></div></div>
 <div class="band listtop" style="padding-top:0" ${showKinship?"hidden":""}><div class="wrap fl lgrid">
 <aside class="side" id="side" aria-label="カテゴリ"></aside><div class="lmain">
-<div class="chips subtabs" id="subtabs"></div>
+<div id="subtabs"></div>
 <details class="gfilter" open hidden><summary>ご利益でしぼりこむ</summary><div class="chips" id="goods" style="margin-top:10px">${GOOD.map(g=>`<button data-g="${g}">${g}</button>`).join("")}</div></details>
-<div class="nyrow" id="nyrow" role="group" aria-labelledby="nyrow-h"><p class="nyl" id="nyrow-h">今の状態・お悩みから探す</p><div class="nyb">${NAYAMI.map(T=>`<button type="button" data-ny="${esc(T.name)}" aria-pressed="${T.name===gn}" style="--nc:${T.col}">${esc(T.name)}</button>`).join("")}</div></div>
-<div id="mzban"></div><div class="thstrip" id="thstrip" role="group" aria-label="テーマで探す"><span class="thl">テーマで探す</span>${NE.filter(([n])=>THEME_ICON[n]).map(([n])=>`<button type="button" data-th="${n}" aria-pressed="false" style="--tc:${THEME_COL[n]}" title="${n}" aria-label="${n}">${themeSvg(n)}<span>${n}</span></button>`).join("")}</div><div id="active"></div><section id="tarot-draw" aria-labelledby="tarot-draw-heading" hidden></section><h2 id="count" style="margin-top:8px"></h2>
+<div id="mzban"></div><div id="active"></div><section id="tarot-draw" aria-labelledby="tarot-draw-heading" hidden></section><h2 id="count" style="margin-top:8px"></h2>
 <div id="tarot-list-filters"></div>
 <div class="cards" id="cards"></div>
 <button type="button" id="cards-more" aria-controls="cards" hidden>さらに表示</button>
 </div></div></div>${showKinship?kinshipMarkup():""}`;
  renderTabs();
- document.querySelector(".tchips").addEventListener("click",e=>{const b=e.target.closest("button[data-jt]");if(!b)return;tab=b.dataset.jt;sub="";sub2="";save();renderTabs();list();document.querySelector(".tabbar").scrollIntoView({behavior:"smooth"})});
+ paintLandscape();
  $("side").addEventListener("click",e=>{let b=e.target.closest("button");if(!b)return;
   /* 選択中の分類をもう一度押したら、その枝を開閉する */
   let tg=b.dataset.tg!==undefined?b:null;
@@ -3565,13 +4373,13 @@ const top=(showKinship=false)=>{
  {let t=0;const sq=$("spq");const run=()=>{clearTimeout(t);if(q===sq.value)return;vdLeaveFav();q=sq.value;list()};
   sq.addEventListener("input",()=>{clearTimeout(t);t=setTimeout(run,250)});
   $("spsearch").addEventListener("submit",ev=>{ev.preventDefault();
-   /* PC：詳細検索が開いていればその条件で、閉じていれば全カテゴリから探す */
-   if(window.matchMedia&&matchMedia("(min-width:768px)").matches){const m=$("smodal");
-    if(m&&!m.hidden&&m.classList.contains("inline")){const iq=$("sq");iq.value=sq.value;iq.dispatchEvent(new Event("input"));$("sgo").click();sq.blur();return}
+   if($("mountains")){
     vdLeaveFav();q=sq.value;grp="すべて";tab="すべて";sub="";sub2="";gn="";setA([]);setG([]);save();renderTabs();list();sq.blur();const c=$("count");c&&c.scrollIntoView({behavior:"smooth",block:"start"});return}
    run();sq.blur()})}
- $("subtabs").addEventListener("change",e=>{const s=e.target.closest("select[data-sp]");if(!s)return;vdLeaveFav();if(s.dataset.sp==="c"){tab=s.value;sub=""}else sub=s.value;sub2="";save();renderTabs();list()});
- $("subtabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;vdLeaveFav();if(b.dataset.c!==undefined){tab=b.dataset.c;sub=""}else sub=b.dataset.s;sub2="";save();renderTabs();list()});
+ $("subtabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.classList.contains("more-types"))return;vdLeaveFav();if(b.dataset.c!==undefined){tab=b.dataset.c;sub=""}else sub=b.dataset.s;sub2="";save();renderTabs();list();
+  const attr=b.hasAttribute("data-c")?"data-c":"data-s";
+  $("subtabs").querySelector("["+attr+"][aria-pressed=true]")?.focus({preventScroll:true});
+ });
  $("tarot-draw").addEventListener("click",event=>{
   const reset=event.target.closest("[data-tarot-reset]");
   const slot=event.target.closest("[data-tarot-draw-slot]");
@@ -3588,8 +4396,7 @@ const top=(showKinship=false)=>{
   paintTop();list();
   $("tarot-list-filters").querySelector('[aria-pressed="true"]')?.focus({preventScroll:true});
  });
- $("thstrip").addEventListener("click",e=>{const b=e.target.closest("button[data-th]");if(!b)return;const n=b.dataset.th;setG(gs.includes(n)?gs.filter(x=>x!==n):[...gs,n]);list()});
- $("nyrow").addEventListener("click",e=>{const b=e.target.closest("button[data-ny]");if(!b)return;vdLeaveFav();gn=gn===b.dataset.ny?"":b.dataset.ny;renderTabs();list()});
+ $("nyrow").addEventListener("click",e=>{if(toggleNeed(e))return;const b=e.target.closest("button[data-ny]");if(!b)return;gn=gn===b.dataset.ny?"":b.dataset.ny;renderTabs();list();if(gn)($("mood-story").firstElementChild||$(vdFavMode?"collection":"count")).scrollIntoView({block:"center"})});
  $("cards").addEventListener("click",e=>{if(!e.target.closest("[data-empty-reset]"))return;q="";sub="";gn="";setG([]);setA([]);grp=tab="すべて";renderTabs();list()});
  $("goods").addEventListener("click",e=>{const b=e.target.closest("button");if(b){good=good===b.dataset.g?"":b.dataset.g;list()}});
  if(good)$("goods").parentElement.open=true;
@@ -3739,12 +4546,12 @@ const ES_RULES=[
  ["galaxy",/銀河|宇宙|星雲/],["planet",/惑星|衛星|天体/],["constellation",/星座/],["star",/星|北斗|妙見|すばる|シリウス/],["cloud",/雲|天空|空の/],
  ["heart",/愛|恋|縁結び|ご縁|アフロディーテ|ヴィーナス|エロス/],["eye",/目|眼|千里/],["ghost",/幽霊|怨霊|亡霊|悪霊|死霊|怨|お化け|化け/],["wing",/天使|翼|羽/],["trident",/悪魔|魔王|ソロモン|ゴエティア|地獄|堕天/]
 ];
-const ES_KIND={"仏":"lotus","神":"torii","世界の神話":"crown","妖怪":"ghost","悪魔":"trident","花":"flower","神獣・霊獣":"dragon","星座":"constellation","惑星":"planet","パワーストーン":"gem","天使":"halo","神使":"dog","数字":"number","宇宙的存在":"galaxy","図形":"shape","神具・法具":"tool","縁起物":"lucky","チャクラ":"chakra","音・周波数":"note","気・オーラ":"aura"};
+const ES_KIND={"仏":"lotus","神":"torii","世界の神話":"crown","妖怪":"ghost","悪魔":"trident","花":"flower","神獣・霊獣":"dragon","星座":"constellation","惑星":"planet","パワーストーン":"gem","天使":"halo","神使":"dog","数字":"number","宇宙的存在":"galaxy","図形":"shape","神具・法具":"tool","縁起物":"lucky","チャクラ":"chakra","音・周波数":"note","気・オーラ":"aura","天界・神域":"cloud","浄土・仏国土":"lotus","冥界・死後世界":"skull","地獄・刑罰世界":"fire","理想郷・楽園":"flower","魔境・精霊界":"mountain","狭間・境界領域":"torii","宇宙・世界構造":"galaxy"};
 const ES_BUDDHA=[["vajra",/明王|金剛|密教|不動|愛染/],["staff",/地蔵|錫杖/],["pagoda",/塔|舎利/]];
 const esCache=new Map();
 const entSymKey=e=>{if(esCache.has(e.id))return esCache.get(e.id);const k=e.kind;let v=e.id==="dainichi"?"sun":null;
  const own=ES_KIND[k];
- if(k==="花"||k==="パワーストーン"||k==="星座"||k==="惑星"||k==="数字"||k==="図形"||k==="チャクラ"||k==="音・周波数"||k==="気・オーラ")v=own;
+ if(k==="花"||k==="パワーストーン"||k==="星座"||k==="惑星"||k==="数字"||k==="図形"||k==="チャクラ"||k==="音・周波数"||k==="気・オーラ"||IKAI.includes(k))v=own;
  if(!v){for(const[i,re]of ES_RULES)if(re.test(e.name)){v=i;break}}
  if(!v&&k==="仏"){for(const[i,re]of ES_BUDDHA)if(re.test(e.name+e.tags.join(" "))){v=i;break}}
  if(!v){const t=[...e.tags,e.short||""].join(" ");for(const[i,re]of ES_RULES)if(re.test(t)){v=i;break}}
@@ -3819,7 +4626,7 @@ const heroArt=(id,a,b,g,ch)=>{
  const gl=cardDesign.glyph(k);
  const glyphRing=ring(16,d=>`<g transform="translate(${P(174,d)}) rotate(${d+90-135}) scale(.62) translate(-12 -12)"><path d="${gl}"/></g>`);
  const center=e.img?"":sym?`<g transform="translate(${X} ${Y}) scale(1.72) translate(-110 -104)" fill="none" stroke="url(#${u}t)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" filter="url(#${u}b)">${sym.replace(/fill="currentColor"/g,`fill="${g}"`)}</g>`
-  :`<text x="${X}" y="${Y+54}" text-anchor="middle" font-family="'Shippori Mincho B1',serif" font-weight="800" font-size="150" fill="url(#${u}t)" filter="url(#${u}b)">${ch}</text>`;
+  :"";
  return `<g class="ha" data-motif="${motif}"><defs>
   <radialGradient id="${u}bg" cx="${X}" cy="${Y}" r="760" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="${b}"/><stop offset=".45" stop-color="${a}"/><stop offset="1" stop-color="#040303"/></radialGradient>
   <radialGradient id="${u}h" cx="${X}" cy="${Y}" r="250" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="${g}" stop-opacity=".28"/><stop offset=".6" stop-color="${g}" stop-opacity=".08"/><stop offset="1" stop-color="${g}" stop-opacity="0"/></radialGradient>
@@ -3838,8 +4645,10 @@ const illus=(id,a,b,g,ch)=>{
  const e=byId[id]||{id,ch,kind:"",tags:[],facts:[],col:g},k=kd(e),T=e.tags||[],has2=t=>T.some(x=>x.includes(t)),f1=(e.facts&&e.facts[0]&&e.facts[0][1])||"";
  let s=cardHash(id)%2147483646+1;const R=()=>(s=s*16807%2147483647)/2147483647,f=n=>+n.toFixed(1);
  const col=e.col||g,mx=(c,t)=>hexMix(col,c,t),u="il"+id.replace(/[^\w]/g,"");
- const txt=(x,y,size,fill,op=1)=>`<text x="${x}" y="${f(y+size*.36)}" text-anchor="middle" font-family="'Shippori Mincho B1',serif" font-weight="800" font-size="${size}" fill="${fill}" opacity="${op}">${ch}</text>`;
- const medal=(x,y,r,bg,ink,ring)=>`<g><circle cx="${x}" cy="${y}" r="${r+18}" fill="${ring}" opacity=".16"/><circle cx="${x}" cy="${y}" r="${r}" fill="${bg}" stroke="${ring}" stroke-width="6"/><circle cx="${x}" cy="${y}" r="${r-12}" fill="none" stroke="${ring}" stroke-width="2" stroke-dasharray="4 7" opacity=".8"/>${txt(x,y,r*1.15,ink)}</g>`;
+ const keepCh=["文字","ルーン文字","数字"].includes(e.kind),gly=cardDesign.glyph(k);
+ const txt=(x,y,size,fill,op=1)=>keepCh?`<text x="${x}" y="${f(y+size*.36)}" text-anchor="middle" font-family="'Shippori Mincho B1',serif" font-weight="800" font-size="${size}" fill="${fill}" opacity="${op}">${ch}</text>`:"";
+ const halo=(c,o=.3)=>`<g transform="translate(820 250)"><g class="rays">${rays(32,150,560,14,c,o)}</g>${keepCh?`<circle r="205" fill="${c}" opacity=".12"/><circle r="168" fill="none" stroke="${c}" stroke-width="4" opacity=".7"/>`:""}</g>`;
+ const medal=(x,y,r,bg,ink,ring)=>keepCh?`<g><circle cx="${x}" cy="${y}" r="${r+18}" fill="${ring}" opacity=".16"/><circle cx="${x}" cy="${y}" r="${r}" fill="${bg}" stroke="${ring}" stroke-width="6"/><circle cx="${x}" cy="${y}" r="${r-12}" fill="none" stroke="${ring}" stroke-width="2" stroke-dasharray="4 7" opacity=".8"/>${txt(x,y,r*1.15,ink)}</g>`:"";
  const mount=(c,y=430,o=1)=>`<path d="M0 560L0 ${y}L${f(120+R()*60)} ${y-70}L${f(260+R()*60)} ${y-20}L${f(400+R()*60)} ${y-110}L${f(560+R()*40)} ${y-30}L${f(700+R()*60)} ${y-90}L${f(880+R()*60)} ${y-10}L${f(1020+R()*60)} ${y-120}L1200 ${y-40}L1200 560Z" fill="${c}" opacity="${o}"/>`;
  const petals=(n,c)=>[...Array(n)].map(()=>{const x=f(R()*1200),y=f(R()*520),r=f(R()*10+8),rt=f(R()*360);return `<g transform="translate(${x} ${y}) rotate(${rt})"><path d="M0 0Q${-r*.6} ${-r*.8} 0 ${-r*1.6}Q${r*.6} ${-r*.8} 0 0Z" fill="${c}" opacity=".8"/></g>`}).join("");
  const flower5=(x,y,r,c1,c2)=>`<g transform="translate(${x} ${y})">${[0,1,2,3,4].map(i=>`<path d="M0 0Q${-r*.75} ${-r*.55} ${-r*.3} ${-r*1.1}Q0 ${-r*.9} 0 ${-r*.98}Q0 ${-r*.9} ${r*.3} ${-r*1.1}Q${r*.75} ${-r*.55} 0 0Z" transform="rotate(${i*72})" fill="${c1}" stroke="#fff" stroke-width="3"/>`).join("")}<circle r="${r*.38}" fill="${c2}"/></g>`;
@@ -3852,9 +4661,10 @@ const illus=(id,a,b,g,ch)=>{
   if(f1.includes("天部"))return tenno(mx("#1a1030",.7),mx("#6a4a8a",.5),c,`<circle r="96" fill="#2a1a10" stroke="${c}" stroke-width="5"/>${txt(0,0,110,c)}`);
   return `${sky(u,mx("#2a1030",.75),mx("#c89a5a",.5))}${halo(c,.28)}${seat(mx("#d06a8a",.45),mx("#f7c6d8",.4))}<g transform="translate(0 -10)">${medal(X,250,105,mx("#3a2010",.75),c,c)}</g>`}
  /* 天使 */
- if(k==="天使")return angel(u,mx("#4a6a9a",.6),mx("#e8f0ff",.55),mx("#ffffff",.75),mx("#8aa0c8",.4),`<circle r="92" fill="#fffaf0" stroke="#e8c878" stroke-width="6"/><ellipse cy="-128" rx="70" ry="14" fill="none" stroke="#ffd36b" stroke-width="8"/>${txt(0,0,104,mx("#5a6a9a",.3))}`);
+ if(k==="天使")return keepCh?angel(u,mx("#4a6a9a",.6),mx("#e8f0ff",.55),mx("#ffffff",.75),mx("#8aa0c8",.4),`<circle r="92" fill="#fffaf0" stroke="#e8c878" stroke-width="6"/><ellipse cy="-128" rx="70" ry="14" fill="none" stroke="#ffd36b" stroke-width="8"/>${txt(0,0,104,mx("#5a6a9a",.3))}`):`${sky(u,mx("#4a6a9a",.6),mx("#e8f0ff",.55))}${wings(mx("#ffffff",.75),mx("#8aa0c8",.4))}${clouds(.85)}`;
  /* 悪魔 */
- if(k==="悪魔")return dark(u,mx("#0a0208",.75),mx("#4a0a1a",.5),mx("#ff3a4a",.4),`${bwing(mx("#3a0a1a",.6))}<circle r="96" fill="#1a0608" stroke="${mx("#c0304a",.4)}" stroke-width="6"/>${txt(0,0,110,mx("#ff8a8a",.4))}`);
+ if(k==="悪魔"&&!keepCh){let st="";for(let i=0;i<50;i++)st+=`<circle cx="${f(R()*1200)}" cy="${f(R()*400)}" r="${f(R()*1.3+.4)}" fill="#fff" opacity="${f(R()*.5+.2)}"/>`;return `${sky(u,mx("#0a0208",.75),mx("#4a0a1a",.5))}${st}<circle cx="1040" cy="130" r="58" fill="${mx("#ff6a5a",.5)}" opacity=".75"/><circle cx="1040" cy="130" r="104" fill="${mx("#ff3a4a",.4)}" opacity=".12"/><g transform="translate(820 260)">${bwing(mx("#3a0a1a",.6))}</g><path d="M0 560 L0 490 Q200 450 420 490 Q640 520 860 480 Q1040 450 1200 490 L1200 560Z" fill="#0a0810"/>`}
+ if(k==="悪魔")return dark(u,mx("#0a0208",.75),mx("#4a0a1a",.5),mx("#ff3a4a",.4),`${bwing(mx("#3a0a1a",.6))}${keepCh?`<circle r="96" fill="#1a0608" stroke="${mx("#c0304a",.4)}" stroke-width="6"/>${txt(0,0,110,mx("#ff8a8a",.4))}`:""}`);
  /* 妖怪：月夜の提灯 */
  if(k==="妖怪"){const paper=mx("#f6e2b4",.8),ink=mx("#3a0a06",.6),glow=mx("#ffb04a",.6);
   const ribs=[...Array(9)].map((_,i)=>{const y=-130+i*32.5,w=Math.sqrt(Math.max(0,1-Math.pow((y)/150,2)))*112;return `<path d="M${f(-w)} ${f(y)}Q0 ${f(y+8)} ${f(w)} ${f(y)}" stroke="${mx("#a06a30",.5)}" stroke-width="2.5" fill="none" opacity=".7"/>`}).join("");
@@ -3895,6 +4705,28 @@ const illus=(id,a,b,g,ch)=>{
  if(k==="パワーストーン")return gm(u,mx("#1a1a2a",.4),mx("#ffffff",.5));
  /* 神（日本）・世界の神話：地域ごとの風景 */
  const sun=(y=210,r=100)=>medal(X,y,r,mx("#3a2010",.7),mx("#ffe0a0",.6),mx("#ffd36b",.55));
+ /* 異界・思想・感情などのカテゴリ：日本の神の鳥居にならないよう、世界観ごとに描き分ける */
+ const KS={
+  "天界・神域":()=>`${sky(u,mx("#1a1840",.65),mx("#f6dca0",.5))}${halo(mx("#ffd36b",.55),.22)}${[[200,360,.7],[520,430,.5],[1080,380,.8]].map(([x,y,o])=>`<path d="M${x-130} ${y}L${x-90} ${y-50}L${x-40} ${y-20}L${x} ${y-80}L${x+50} ${y-30}L${x+100} ${y}Q${x} ${y+40} ${x-130} ${y}Z" fill="${mx("#e8d8b0",.4)}" opacity="${o*.6}"/>`).join("")}${clouds(.6)}${sun(250,100)}`,
+  "浄土・仏国土":()=>`${sky(u,mx("#2a1030",.65),mx("#f8d0b0",.5))}${halo(mx("#ffd8a0",.55),.26)}${petals(16,mx("#ffd0e0",.5))}${lot(X,490,2.6)}${lot(X-330,520,1.3,mx("#f7b6cf",.4),mx("#fdd7e6",.4))}${lot(X+330,520,1.3,mx("#f7b6cf",.4),mx("#fdd7e6",.4))}${clouds(.4)}${sun(240,100)}`,
+  "冥界・死後世界":()=>`${cosmos(u,mx("#06060e",.8),mx("#262650",.6),70)}<circle cx="1040" cy="120" r="54" fill="#d8dcf0" opacity=".8"/><circle cx="1040" cy="120" r="100" fill="#8a90d0" opacity=".12"/><g fill="#8a90d0" opacity=".12"><ellipse cx="400" cy="420" rx="300" ry="30"/><ellipse cx="900" cy="470" rx="320" ry="34"/></g><path d="M0 500Q300 470 600 500T1200 500V560H0Z" fill="${mx("#10102a",.7)}"/><g stroke="#aab0f0" stroke-width="2" fill="none" opacity=".35">${[0,1,2,3].map(i=>`<path d="M${i*60} ${510+i*10}q${60} -14 ${120} 0t${120} 0t${120} 0t${120} 0t${120} 0t${120} 0t${120} 0t${120} 0t${120} 0t${120} 0"/>`).join("")}</g>${[...Array(5)].map((_,i)=>`<g transform="translate(${f(200+R()*900)} ${f(120+R()*280)})"><circle r="26" fill="#8ad0ff" opacity=".13"/><path d="M0 -20Q9 0 0 9Q-9 0 0 -20Z" fill="#a8e0ff" opacity=".6"/></g>`).join("")}${medal(X,250,96,mx("#10102a",.7),mx("#c8ccf8",.5),mx("#8a90d0",.5))}`,
+  "地獄・刑罰世界":()=>`${sky(u,mx("#120303",.85),mx("#8a2208",.55))}<circle cx="1040" cy="120" r="56" fill="${mx("#ff6a4a",.5)}" opacity=".75"/><circle cx="1040" cy="120" r="102" fill="#ff3a1a" opacity=".12"/>${flm(820,590,110,["#7a0a06","#c8300e","#ff7a18","#ffc04a"])}${mount(mx("#0a0202",.9),500,1)}${[...Array(26)].map(()=>`<circle cx="${f(R()*1200)}" cy="${f(R()*480)}" r="${f(R()*2+.8)}" fill="#ffb04a" opacity="${f(R()*.6+.2)}"/>`).join("")}`,
+  "理想郷・楽園":()=>`${sky(u,mx("#1a3a4a",.55),mx("#f8e8b8",.5))}${halo(mx("#fff0b0",.5),.16)}${mount(mx("#4a7a5a",.6),460,.8)}${ground(mx("#2a5a3a",.65))}${petals(30,mx("#ffd0e0",.5))}${clouds(.4)}${sun(230,100)}`,
+  "魔境・精霊界":()=>`${sky(u,mx("#04201c",.7),mx("#3a8a78",.6))}${mount(mx("#0e2a26",.8),440,.9)}${[...Array(26)].map(()=>`<circle cx="${f(R()*1200)}" cy="${f(R()*540)}" r="${f(R()*2+.8)}" fill="#c8ffb0" opacity="${f(R()*.6+.2)}"/>`).join("")}<g fill="#fff" opacity=".1"><ellipse cx="300" cy="420" rx="320" ry="36"/><ellipse cx="900" cy="380" rx="300" ry="30"/></g>${ygr(mx("#06161a",.85))}${medal(X,250,96,mx("#082220",.65),mx("#b0ffe0",.45),mx("#7ad8c0",.5))}`,
+  "狭間・境界領域":()=>`${sky(u,mx("#241848",.6),mx("#f0a878",.5))}<circle cx="${X}" cy="330" r="130" fill="#ffd8a0" opacity=".55"/>${sea(mx("#3a2a58",.6),mx("#1a1430",.7),400)}${torii(X-4,200,2.3,mx("#c8402a",.7))}<g fill="#fff" opacity=".12"><ellipse cx="300" cy="380" rx="300" ry="20"/></g>`,
+  "宇宙・世界構造":()=>`${cosmos(u,mx("#02030c",.8),mx("#26286a",.6),190)}<g transform="translate(${X} 270)" fill="none" stroke="${mx("#a0b0ff",.5)}" opacity=".6"><ellipse rx="300" ry="80" transform="rotate(-14)" stroke-width="3"/><ellipse rx="380" ry="110" transform="rotate(-14)" stroke-width="1.5" stroke-dasharray="6 10"/></g>${star(1040,120,5,"#cfe0ff")}${star(560,90,3,"#ffe0c0")}${medal(X,270,100,mx("#0a0a2a",.6),mx("#dfe8ff",.5),mx("#8aa0ff",.5))}`,
+  "感情":()=>`${sky(u,mx("#2a0a18",.7),mx("#e8a0a8",.5))}${[5,4,3,2,1].map(i=>`<ellipse cx="${X}" cy="270" rx="${90+i*58}" ry="${110+i*52}" fill="${mx("#ffb0c0",.5)}" opacity="${(.06+(5-i)*.012).toFixed(3)}"/>`).join("")}${petals(14,mx("#ffd0dc",.5))}${medal(X,270,100,mx("#3a1020",.6),mx("#ffd8e0",.5),mx("#e8a0b0",.5))}`,
+  "心・意識":()=>`${sky(u,mx("#0e0a24",.75),mx("#6a4a9a",.5))}${[0,1,2,3,4,5].map(i=>`<circle cx="${X}" cy="270" r="${130+i*46}" fill="none" stroke="${mx("#d8c8ff",.5)}" stroke-width="${(2.4-i*.3).toFixed(1)}" opacity="${(.55-i*.08).toFixed(2)}"/>`).join("")}${medal(X,270,100,mx("#180e30",.6),mx("#e8dcff",.5),mx("#b8a0e8",.5))}`,
+  "時間・運命":()=>`${sky(u,mx("#1a1208",.7),mx("#a87a3a",.5))}<g transform="translate(${X} 270)" fill="none" stroke="${mx("#ffe0a0",.5)}"><circle r="230" stroke-width="3" opacity=".5"/><circle r="214" stroke-width="1" stroke-dasharray="3 7" opacity=".5"/>${[...Array(12)].map((_,i)=>`<path d="M0 -230V-204" stroke-width="${i%3?2:5}" transform="rotate(${i*30})" opacity=".6"/>`).join("")}<path d="M0 0L0 -170M0 0L110 40" stroke-width="3" opacity=".4"/></g>${medal(X,270,96,mx("#2a1c0a",.6),mx("#ffe8b0",.5),mx("#e0b860",.5))}`,
+  "人生・運命":()=>KS["時間・運命"](),
+  "人生・価値":()=>`${washi(u,mx("#241a08",.7),mx("#c0a060",.5))}${halo(mx("#ffe0a0",.5),.18)}${medal(X,270,100,mx("#2a1c0a",.6),mx("#ffe8b0",.5),mx("#e0b860",.5))}`,
+  "哲学者":()=>`${temple(u,mx("#10201e",.7),mx("#8ab0a8",.5))}${clouds(.3)}${medal(X,290,96,mx("#10201e",.65),mx("#d8f0e8",.5),mx("#93b8ad",.5))}`,
+  "哲学":()=>KS["哲学者"](),
+  "思想・智慧":()=>KS["哲学者"](),
+  "文字":()=>`${washi(u,mx("#1a1208",.7),mx("#9a7a4a",.5))}<g fill="none" stroke="${mx("#ffe0a0",.5)}" opacity=".3"><circle cx="${X}" cy="270" r="214" stroke-width="2"/><circle cx="${X}" cy="270" r="232" stroke-width="1" stroke-dasharray="3 8"/></g>${medal(X,270,100,mx("#241808",.65),mx("#ffe8b8",.5),mx("#d4b070",.5))}`,
+  "ルーン文字":()=>`${nord(u,mx("#06101a",.75),mx("#2a4a5a",.6))}<g fill="#fff" opacity=".1"><path d="M560 560L640 300L720 560ZM900 560L980 330L1060 560Z"/></g>${medal(X,260,100,mx("#0e1e2a",.65),mx("#d8f0ff",.5),mx("#91b7c5",.5))}`
+ };
+ if(KS[e.kind])return KS[e.kind]();
  if(e.kind==="世界の神話"){
   if(has2("ギリシャ")||has2("ローマ"))return `${temple(u,mx("#1a1a3a",.6),mx("#8a9ac8",.5))}${clouds(.5)}${sun(300,96)}`;
   if(has2("北欧")||has2("フィンランド")||has2("バルト")||has2("スラヴ"))return `${nord(u,mx("#05081a",.7),mx("#2a3a5a",.6))}${sun(230,100)}`;
@@ -3922,7 +4754,7 @@ taizokai:[{t:"胎蔵界曼荼羅の地図",d:"上が東。地名のように、�
   ["hannya",450,705,"般若",22],["fudo",375,705,"不動",22],["gozanze",525,705,"降三世",22],["daiitoku",580,705,"大威徳",18],
   ["kokuzo",400,795,"虚空蔵"],["senju",500,795,"千手"],["juichimen",450,885,"十一面"],["jizo",110,500,"地蔵"],["jogaisho",790,500,"除蓋障"],["kongosatta",680,500,"金剛薩埵"],
   ["shokannon",190,300,"聖観音",18],["fukukenjaku",255,300,"不空羂索",18],["byakue",190,395,"白衣",18],["tara",255,395,"多羅",18],["bikuchi",190,490,"毘倶胝",18],["hae",255,490,"葉衣",18],["daizuiku",190,585,"大随求",18],["batou",255,585,"馬頭",18],["nyoirin",190,680,"如意輪",18],["seishi",255,680,"勢至",18],
-  ["taishaku",450,26,"帝釈天",18],["nitten",330,26,"日天",18],["bonten",570,26,"梵天",18],["ishanaten",35,30,"伊舎那天",18],["katen",865,30,"火天",18],["enma",865,500,"焔摩天",18],["kangiten",865,330,"歓喜天",18],["kishimojin",865,680,"鬼子母神",18],
+  ["taishaku",450,26,"帝釈天",18],["nitten",330,26,"日天",18],["bonten",570,26,"梵天",18],["ishanaten",35,30,"伊舎那天",18],["katen",865,30,"火天",18],["enmaten",865,500,"焔摩天",18],["kangiten",865,330,"歓喜天",18],["kishimojin",865,680,"鬼子母神",18],
   ["rasetsuten",865,970,"羅刹天",18],["suiten",450,970,"水天",18],["gatten",330,970,"月天",18],["chiten",570,970,"地天",18],["futen",35,970,"風天",18],["bishamon",35,500,"毘沙門天",18],["kuyo",35,330,"九曜",18],["nijuhasshuku",35,680,"二十八宿",18],
   ["daikoku",700,970,"大黒天",18],["benzaiten",200,970,"弁財天",18],["dakiniten",700,26,"荼枳尼天",18]],
  m:{gai:"いちばん外側。インドの神々や星の神が、仏教の守り神としてぐるりと囲みます。十二天は方角どおりにならびます。",monjuin:"文殊菩薩を中心とした、智慧の院です。",shakain:"お釈迦さまを中心とした院です。",henchi:"すべての仏の智慧を表す院。中心は炎の三角形です。",
@@ -3951,7 +4783,7 @@ kongokai:[{t:"金剛界曼荼羅の地図",d:"九つの区画（九会）が、�
  p:[["dainichi",450,450,"大日如来",36],["shiharamitsu",450,385,"四波羅蜜",16],
   ["amida",450,270,"無量寿（阿弥陀）",30],["ashuku",450,630,"阿閦",30],["hosho",270,450,"宝生",30],["fukujoju",630,450,"不空成就",30],["kongosatta",372,742,"金剛薩埵",18],["juroku",528,742,"十六大菩薩",16],
   ["hachikuyo",200,200,"八供養",18],["hachikuyo",700,700,"八供養",18],["shisho",450,170,"四摂（鎖）",16],["shisho",450,800,"四摂（鉤）",16],
-  ["kengo16",110,450,"賢劫十六尊",18],["kengo16",790,450,"賢劫十六尊",18],["nijutten",450,32,"二十天",18],["bonten",150,32,"梵天",16],["taishaku",750,32,"帝釈天",16],["nitten",150,868,"日天",16],["gatten",750,868,"月天",16],["suiten",35,250,"水天",16],["katen",865,250,"火天",16],["enma",35,650,"焔摩天",16],["bishamon",865,650,"毘沙門天",16],["kangiten",450,868,"毘那夜迦（歓喜天）",16]],
+  ["kengo16",110,450,"賢劫十六尊",18],["kengo16",790,450,"賢劫十六尊",18],["nijutten",450,32,"二十天",18],["bonten",150,32,"梵天",16],["taishaku",750,32,"帝釈天",16],["nitten",150,868,"日天",16],["gatten",750,868,"月天",16],["suiten",35,250,"水天",16],["katen",865,250,"火天",16],["enmaten",35,650,"焔摩天",16],["bishamon",865,650,"毘沙門天",16],["kangiten",450,868,"毘那夜迦（歓喜天）",16]],
  m:{outer:"いちばん外側を守る二十の天部の神々。多くはもとインドの神々です。",kengo:"今の時代（賢劫）に現れる千の仏を代表する十六人の菩薩が、四辺に四人ずつならびます。",inner:"大日如来を中心に、四波羅蜜・四仏・十六大菩薩・八供養・四摂の菩薩たちが集まる、成身会の中心部です。"},
  deco:()=>{const ring=(x,y,r,f)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f||"#fff8e0"}" stroke="#a08040" stroke-width="2"/>`;let o=ring(450,450,270,"#fbefd0")+ring(450,450,80);
   for(const [x,y] of [[450,270],[450,630],[270,450],[630,450]]){o+=ring(x,y,78);for(const [dx,dy] of [[-48,0],[48,0],[0,-48],[0,48]])o+=`<circle cx="${x+dx}" cy="${y+dy}" r="11" fill="#e0c890" stroke="#a08040"/>`}
@@ -4007,6 +4839,7 @@ const DETAIL_SETS={
  "図形":[["解説","","lead"],["形のしくみ","数学","science"],["起源・由来","歴史","origin","myth"],["宗教・神秘思想での意味","宗教・神秘思想","worship","role","power"],["スピリチュアルでの説","スピリチュアル","astro"],["関連する存在","","related"],["文化的な影響","文化","culture","place","look"],["逸話・豆知識","","trivia"],["出典","","source"]],
  "神具・法具":[["解説","","lead"],["起源・由来","神話・宗教","origin","myth"],["使われ方・まつられる場所","宗教","worship","role","power","place"],["形・素材","伝承","look"],["関連する存在","","related"],["文化的な影響","文化","culture"],["逸話・豆知識","","trivia"],["出典","","source"]],
  "縁起物":[["解説","","lead"],["起源・由来","伝承","origin","myth"],["ご利益（言い伝え）","言い伝え","power","role"],["形・色の意味","言い伝え","look"],["行事・ゆかりの地","民間信仰","worship","place"],["関連する存在","","related"],["文化的な影響","文化","culture"],["逸話・豆知識","","trivia"],["出典","","source"]],
+ "異界":[["解説","","lead"],["起源・由来","神話・宗教","origin","myth"],["世界のかたち","伝承","look"],["治める者・住む者","伝承","role"],["場所・ゆかりの地","伝承","place","worship"],["教え・行き方","宗教・伝承","power"],["関連する存在","","related"],["文化的な影響","文化","culture"],["逸話・豆知識","","trivia"],["出典","","source"]],
  "チャクラ":[["解説","","lead"],["ヨーガ・タントラの伝統","宗教","origin","role","look","myth","worship"],["近代スピリチュアルでの対応","スピリチュアル","astro","power"],["関連する存在","","related"],["逸話・豆知識","","culture","trivia"],["出典","","source"]]
 };
 const DETAIL_FACT=[
@@ -4029,6 +4862,7 @@ const DETAIL_FACT_CAT={
  "花":[["science",/^(原産|季節|季節・色|種類|香り|色|大きさ|形|特徴|和名|日本名|産地|主な産地)$/],["astro",/^(主な花言葉（諸説あり）|花言葉|ことば|象徴)$/],["myth",/^(ゆかりの神話・伝承)$/]],
  "パワーストーン":[["science",/^(鉱物|鉱物名|鉱物・成り立ち|主な鉱物|硬さ|硬度|主な産地|産地|色|模様|形|しくみ|元素|和名|日本名|性質)$/],["astro",/^(誕生石|星座|スピリチュアル|スピリチュアルでの色|意味|お守り|力|守護星（占星術）)$/]],
  "音・周波数":[["science",/^(科学的な事実|しくみ|周波数|発見|単位|音の高さ|波の種類)$/],["astro",/^(スピリチュアルでの説|スピリチュアル)$/],["worship",/^(使われる場面|宗教での使われ方)$/]],
+ "異界":[["origin",/^(名前の意味|名前の由来|読み方|別名|語源|意味)$/],["look",/^(かたち|構造|広さ|大きさ|川|樹|橋|入口|入口の守り|橋の番人)$/],["role",/^(治める者|主|住む者|番人|渡し守|裁判官|案内役|門の番|守る者|守り|脇侍|最上位|最下層)$/],["place",/^(場所|所在|聖地とする宗教|場所の例|時代)$/],["power",/^(教え|行き方|渡る者|行く者|行き先|期間|性質|八つ|三つ|四つの大陸|六つ|十|九つ|三つの渡り|いつ渡るか)$/],["myth",/^(神話|物語|話|あらすじ|言い伝え)$/],["worship",/^(信仰|日本での広まり|日本での姿|日本|日本の風習|ことば)$/],["source",/^出典の種類$/],["related",/^(つながる世界|ゆかりの存在)$/]],
  "気・オーラ":[["origin",/^(伝わる文化|名前の意味|広まり)$/],["role",/^考え方$/],["worship",/^使われる場面$/],["astro",/^スピリチュアルでの説$/],["science",/^科学的な事実$/],["culture",/^のちの影響$/]],
  "図形":[["science",/^(形|数学的な性質|自然の中の例)$/],["worship",/^(ゆかりの思想|仏教では|ユダヤ教では|西洋魔術では|日本では|西洋では|インドでは)$/],["origin",/^(名前の意味|名前の由来|古い例)$/],["astro",/^スピリチュアルでの説$/],["culture",/^(のちの影響|注意)$/],["related",/^ゆかりの神仏$/]],
  "神具・法具":[["related",/^ゆかりの神仏$/],["worship",/^(使われる場面|まつられる場所|チベットでは|世界では)$/],["look",/^(形|素材)$/],["myth",/^神話$/],["origin",/^(名前の意味|名前の由来|もとの意味|もとの姿|別名)$/]],
@@ -4036,6 +4870,7 @@ const DETAIL_FACT_CAT={
  "チャクラ":[["origin",/^(サンスクリット名|名前の意味)$/],["look",/^(位置（伝統）|元素（伝統）|蓮の花びらの数|種字（ビージャ）|象徴の図形|乗り物の動物)$/],["astro",/^(色（近代の対応）|近代のテーマ|スピリチュアルでの説)$/]],
  "宇宙的存在":[["science",/^(本物の天体|実際の金星|天体|距離|地球からの距離|明るさ|発見|位置)$/],["astro",/^(説の内容|スピリチュアル|考え方|流行|広まった時期)$/]]
 };
+for(const k of IKAI){DETAIL_SETS[k]=DETAIL_SETS["異界"];DETAIL_FACT_CAT[k]=DETAIL_FACT_CAT["異界"]}
 const DETAIL_SEC=[
  ["origin",/(由来|起源|誕生|名前の意味|生まれ|成り立ち|正体|はじまり|始まり)/],
  ["mantra",/(真言|お経|経典)/],
@@ -4057,7 +4892,7 @@ const culture=e=>{const k=kd(e),c=(e.facts[0]&&e.facts[0][1])||"",t=e.tags,T=TAB
  if(k==="悪魔")return {"ソロモン72柱":"西洋魔術（ゴエティア）","キリスト教悪魔":"キリスト教","グリモワール系":"西洋魔術（魔導書）","堕天使":"ユダヤ教・キリスト教","世界の悪魔":"世界の伝承"}[sn]||"";
  if(k==="妖怪")return {"日本妖怪":"日本の民間伝承","中国妖怪":"中国の伝承","欧州妖精":"ヨーロッパの民間伝承","都市伝説":"現代の都市伝説","精霊":"西洋の伝承・錬金術"}[sn]||"";
  if(k==="神獣・霊獣")return sn==="西洋"?"西洋の神話・伝承":"東アジアの神話・伝承";
- if(k==="神使")return "日本の神社信仰";if(k==="花")return t.includes("仏教の花")?"仏教":t.includes("日本の花")?"日本の文化・信仰":"世界の神話・伝承";if(k==="惑星")return "天文学（太陽系）";if(k==="星座")return "西洋占星術";if(k==="パワーストーン")return "鉱物・石の文化";if(k==="宇宙的存在")return "天文学／スピリチュアル思想";if(k==="音・周波数")return t.includes("スピリチュアル")?"スピリチュアル思想（科学的な裏付けなし）":t.includes("宗教")?"物理学（音響）／宗教・文化":"物理学";if(k==="チャクラ")return "インドのヨーガ・タントラ／近代スピリチュアル思想";if(k==="気・オーラ"||k==="図形"){const v=(e.facts.find(f=>/^(伝わる文化|ゆかりの思想)$/.test(f[0]))||[])[1];return v||""}if(k==="神具・法具")return t.includes("法具")?"仏教（密教など）":"日本（神道）";if(k==="縁起物")return t.includes("日本の縁起物")?"日本の民間信仰":"世界の民間信仰";
+ if(k==="神使")return "日本の神社信仰";if(k==="花")return t.includes("仏教の花")?"仏教":t.includes("日本の花")?"日本の文化・信仰":"世界の神話・伝承";if(k==="惑星")return "天文学（太陽系）";if(k==="星座")return "西洋占星術";if(k==="パワーストーン")return "鉱物・石の文化";if(k==="宇宙的存在")return "天文学／スピリチュアル思想";if(k==="音・周波数")return t.includes("スピリチュアル")?"スピリチュアル思想（科学的な裏付けなし）":t.includes("宗教")?"物理学（音響）／宗教・文化":"物理学";if(k==="チャクラ")return "インドのヨーガ・タントラ／近代スピリチュアル思想";if(k==="気・オーラ"||k==="図形"){const v=(e.facts.find(f=>/^(伝わる文化|ゆかりの思想)$/.test(f[0]))||[])[1];return v||""}if(IKAI.includes(k))return t.find(x=>["日本・アイヌ","仏教・インド","北欧","ギリシャ・ローマ","中国","ケルト","一神教","エジプト・メソポタミア","中南米"].includes(x))||"";if(k==="神具・法具")return t.includes("法具")?"仏教（密教など）":"日本（神道）";if(k==="縁起物")return t.includes("日本の縁起物")?"日本の民間信仰":"世界の民間信仰";
  return ""};
 const relList=e=>{const g=e.rel||[];const use=g.length>1&&Array.isArray(g[0][1])&&g[0][1].length>8?g.slice(1):g;const o=[],seen=new Set([e.id]);
  for(const [,a] of use)for(const it of a||[]){const id=it[2];if(id&&byId[id]&&!seen.has(id)){seen.add(id);o.push(it)}}
@@ -4065,9 +4900,9 @@ const relList=e=>{const g=e.rel||[];const use=g.length>1&&Array.isArray(g[0][1])
 let PSHOWN=new Set(); /* 基本情報に表示した facts の値（詳細情報での重複表示を避ける） */
 const profile=e=>{const src=PROF[e.id]||e.facts;const k=kd(e);PSHOWN=new Set();const pick=(re,n=2)=>{const o=[];for(const [a,v] of src)if(re.test(a)&&v&&v!=="@keys"&&!o.includes(v))o.push(v);const r=o.slice(0,n);r.forEach(v=>PSHOWN.add(v));return r.join("／")};
  const T=TABS.find(t=>t[0]!=="すべて"&&t[1](e)),S=T&&T[2].find(x=>x[1](e));const cl=T?(T[0]+(S?"／"+S[0]:"")):e.kind;
- const al=[];for(const [a,v] of src)if(/^(別名|呼び名|別の書き方|ローマでの名|アッカド語名|シュメール名|漢訳名|梵名|正式名|中国語|英語名|略称|和名)$/.test(a)&&v&&!al.includes(v)){al.push(v);PSHOWN.add(v)}const m=e.name.match(/（(.+?)）/);if(m&&!al.some(a=>a.includes(m[1])))al.unshift(m[1]);
+ const al=[];for(const [a,v] of src)if(/^(別名|呼び名|別の書き方|ローマでの名|アッカド語名|シュメール名|漢訳名|梵名|正式名|中国語|英語名|略称|和名)$/.test(a)&&v&&!al.includes(v)){al.push(v);PSHOWN.add(v)}const m=e.name.match(/（(.+?)）/);if(m&&!e.scriptType&&!["正義（概念）","ゼノン（ストア派）","空（くう）"].includes(e.name)&&!al.some(a=>a.includes(m[1])))al.unshift(m[1]);
  const symRe=k==="仏"?/^(シンボル|姿|姿・持ち物|武器|印)$/:/^(シンボル|姿|姿・持ち物|持ち物|武器|印)$/;let sym=pick(symRe);if(!sym&&SYM[e.id])sym=SYM[e.id];const ride=pick(/(乗りもの|乗り物|使い|神使|聖獣|お供)/);if(ride)sym=(sym?sym+"／":"")+"使い・乗り物："+ride;
- const chip=(a,cls)=>a.map(x=>`<a class="pk${cls}" href="#" data-go="${esc(x)}">${esc(x)}</a>`).join("");
+ const chip=(a,cls)=>a.map(x=>`<a class="pk th${cls}" href="#" data-go="${esc(x)}" style="--tc:${THEME_COL[x]||"#c99a00"}">${THEME_ICON[x]?themeSvg(x,"thi"):""}<span>${esc(x)}</span></a>`).join("");
  const X=[];const add=(l,v)=>{if(v)X.push([l,esc(v)])};
  if(k==="神"){add("神格",pick(/^(神格|司るもの|役割|表すもの|守るもの|正体)$/));if(e.kind==="神"){add("御神徳",e.keys.join("、"));add("主な神社",pick(/^(主な神社|信仰の中心|主な寺社)$/,1))}else add("信仰の中心",pick(/^(信仰の中心)$/,1))}
  else if(k==="仏"){add("尊格",(c=>{const m=c.match(/仏（(.+?)）/);return m?m[1]:""})((e.facts[0]&&e.facts[0][1])||""));add("功徳",e.keys.join("、"));if(e.shingon&&e.shingon[0])add("真言",e.shingon[0][1]);add("持物",pick(/^(持ち物|持物)$/,1))}
@@ -4086,21 +4921,26 @@ const profile=e=>{const src=PROF[e.id]||e.facts;const k=kd(e);PSHOWN=new Set();c
  else if(k==="気・オーラ"){add("考え方",pick(/^考え方$/,1));add("スピリチュアルでの説",pick(/^スピリチュアルでの説$/,1))}
  else if(k==="図形"){add("形",pick(/^形$/,1));add("スピリチュアルでの説",pick(/^スピリチュアルでの説$/,1))}
  else if(k==="神具・法具"){add("ゆかりの神仏",pick(/^ゆかりの神仏$/,1));add("使われる場面",pick(/^使われる場面$/,1))}
+ else if(IKAI.includes(k)){add("場所",pick(/^場所$/,1));add("治める者",pick(/^(治める者|主)$/,1))}
  else if(k==="縁起物"){add("ご利益（言い伝え）",pick(/^ご利益（言い伝え）$/,1));add("ゆかりの行事・場所",pick(/^ゆかりの行事・場所$/,1))}
  else if(k==="宇宙的存在"){add("実際の天体",pick(/^(本物の天体|実際の金星)$/,1));add("語られている説",pick(/^(説の内容|スピリチュアル)$/,1))}
- const rows=[["名称",`<span class="nmw">${fitName(e.name,13)}</span>`],["読み方",esc(e.yomi)],["別名・異称",esc(al.join("、"))],["分類",esc(cl)],["系統・文化圏",esc(culture(e))],["属性",e.at.map(a=>`<a class="pk at" href="#" data-goa="${esc(a)}">${esc(a)}</a>`).join("")],["象徴",esc(e.shocho||"")],["概要",esc(e.short)],["シンボル・持ち物",esc(sym)],...X,
+ if(!X.length&&k==="悪魔")for(const label of ["名前の意味","由来","役割","特徴","登場","伝承"])add(label,pick(new RegExp("^"+label+"$"),1));
+ if(e.scriptType&&e.scriptType!=="kana")add("文字名・転写",pick(/^文字名・転写$/,1));
+ if(e.scriptType==="kana")add("カードの表記","読みの仮名");
+ const region=entryRegion(e);
+ const rows=[["名称",`<span class="nmw">${fitName(e.name,13)}</span>`],["読み方",esc(e.yomi)],["別名・異称",esc(al.join("、"))],["分類",esc(cl)],["系統・文化圏",esc(culture(e))],["国・地域",esc(region)],["属性",e.at.map(a=>`<a class="pk at" href="#" data-goa="${esc(a)}">${esc(a)}</a>`).join("")],["象徴",esc(e.shocho||"")],["概要",esc(e.short)],["シンボル・持ち物",esc(sym)],...X,
   ["テーマ",chip(e.en,"")+chip(e.sh," shd")],["関連項目",relList(e)]];
  return rows.filter(r=>r[1])};
 
 const profileMarkup=e=>{
- const common=["分類","系統・文化圏","別名・異称","属性","象徴","概要","シンボル・持ち物"];
+ const common=["分類","国・地域","系統・文化圏","別名・異称","属性","象徴","概要","シンボル・持ち物"];
  const other=["テーマ","関連項目"];
  const rows=profile(e);
  const commonRows=common.map(label=>rows.find(([key])=>key===label)).filter(Boolean);
  const otherRows=rows.filter(([key])=>other.includes(key));
  const specificRows=rows.filter(([key])=>!common.includes(key)&&!other.includes(key)&&key!=="名称"&&key!=="読み方");
  const group=(title,items,extraClass="")=>`<section class="prof-group${extraClass}"><h3>${esc(title)}</h3>${items.length?`<dl>${items.map(([key,value])=>`<dt>${esc(key)}</dt><dd>${value}</dd>`).join("")}</dl>`:"<p>表示できる固有情報はありません。</p>"}</section>`;
- return `<section class="facts prof"><h2 class="ptitle">基本情報</h2><div class="prof-groups">${group("共通プロフィール",commonRows)}${group(kd(e)+"の固有プロフィール",specificRows)}${otherRows.length?group("その他の情報",otherRows," prof-group--other"):""}</div><p class="pnote">※属性・象徴・テーマは、伝承や象徴をもとにした図鑑独自の解釈です。</p></section>`;
+ return `<section class="facts prof"><h2 class="ptitle">基本情報</h2><div class="prof-groups">${group("共通プロフィール",commonRows)}${specificRows.length?group(kd(e)+"の固有プロフィール",specificRows):""}${otherRows.length?group("その他の情報",otherRows," prof-group--other"):""}</div><p class="pnote">※属性・象徴・テーマは、伝承や象徴をもとにした図鑑独自の解釈です。</p></section>`;
 };
 
 /* 詳細情報：既存データを DETAIL_SETS の項目へ振り分けて、開いた状態で表示（データのない項目は出さない） */
@@ -4144,25 +4984,42 @@ const realPrompt=e=>{const strip=x=>String(x).replace(/<[^>]+>/g,"");
 
 const relItem=([n,s,id])=>id&&byId[id]?`<a href="#${id}">${esc(n)} →<small>${esc(s)}</small></a>`:`<span>${esc(n)}<small>${esc(s)}</small></span>`;
 /* 詳細ページ上部のタイトル：カテゴリ名の行、印（図形はシンボル）。図鑑番号は表示しない */
-const heroKicker=e=>{const k=kd(e),g=(typeof GROUPS!=="undefined"&&GROUPS.find(x=>x[1].includes(kindOf(e))))||null;
- return `<p class="kicker"><span class="kc">${esc(g?g[0]:k)}</span><span class="ks">${esc(k===e.kind?k:e.kind)}</span></p>`};
-const heroStamp=e=>Object.hasOwn(symArt,e.id)?`<svg viewBox="30 24 160 160" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${symArt[e.id]()}</svg>`:e.ch;
+const heroKicker=e=>`<p class="kicker"><span class="ks">${esc(e.kind)}</span></p>`;
+const heroStamp=e=>letterArt(e)|| (Object.hasOwn(symArt,e.id)?`<svg viewBox="30 24 160 160" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${symArt[e.id]()}</svg>`:esc(e.ch));
 const motifMask=k=>`url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 28 28" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${cardDesign.glyph(k)}"/></svg>`)}")`;
 const hexMix=(c1,c2,t)=>{const h=c=>{c=String(c||"#c9a24a").replace("#","");if(c.length===3)c=[...c].map(x=>x+x).join("");return [0,2,4].map(i=>parseInt(c.slice(i,i+2),16)||0)};const A=h(c1),B=h(c2);return "#"+A.map((v,i)=>Math.round(v*(1-t)+B[i]*t).toString(16).padStart(2,"0")).join("")};
-const heroScene=e=>SC[e.id]();
+const heroScene=e=>e.scriptType&&Object.hasOwn(letterOutlines,e.ch)?letterScene(e):typeof SC[e.id]==="function"?SC[e.id]():kz(e.id,"#100e12","#302533","#e7cb91",esc(e.ch||e.name[0]));
 /* 詳細ページでは登録画像（ちび・リアル）を表示せず、仮イラストを出す（大日如来は専用の絵のまま） */
+/* 参考画像（API で見つけた写真・美術品。手作りの画像ではないので、出典とライセンスを必ず添える） */
+const refImgMarkup=e=>{const r=e.refimg;if(!r||!r.file)return"";const src=(typeof IMGS!=="undefined"&&IMGS[r.file])||r.file;const lic=r.license_url?`<a href="${esc(r.license_url)}" target="_blank" rel="noopener">${esc(r.license)}</a>`:esc(r.license||"");
+ return`<section class="refimg"><h2>参考画像</h2><figure><img src="${src}" alt="${esc(e.name)}の参考画像" loading="lazy" decoding="async"><figcaption>${r.author?`${esc(r.author)} / `:""}${lic} / <a href="${esc(r.page_url)}" target="_blank" rel="noopener">${esc(r.source||"出典")}</a>${/BY/.test(r.license||"")?"（縮小して掲載）":""}</figcaption></figure></section>`};
 const HERO_IMAGE_IDS=new Set(["dainichi"]);
 /* 存在からのメッセージ（エネルギーの上）。データの msg（段落の配列）がある項目だけ表示。msgnote は元にした伝承（「元にした伝承：…」の形で書く） */
-const msgMarkup=e=>Array.isArray(e.msg)&&e.msg.length?`<section class="emsg"><h2>${esc(e.name.replace(/（.*$/,""))}からのメッセージ</h2><blockquote>${e.msg.map((t,i)=>`<p${i>1?' class="more"':""}>${esc(t)}</p>`).join("")}</blockquote>${e.msg.length>2?`<button type="button" class="emsg-more" aria-expanded="false">続きを読む</button>`:""}${e.msgnote?`<details class="emsg-src"><summary>${esc((e.msgnote.match(/^元にした(伝承|教え)/)||["元にした伝承"])[0])}</summary><p class="note">${esc(e.msgnote.replace(/^元にした(伝承|教え)：/,""))}</p></details>`:""}</section>`:"";
+const msgMarkup=e=>Array.isArray(e.msg)&&e.msg.length?`<section class="emsg"><blockquote>${e.msg.map((t,i)=>`<p${i>1?' class="more"':""}>${esc(t)}</p>`).join("")}</blockquote>${e.msg.length>2?`<button type="button" class="emsg-more" aria-expanded="false">続きを読む</button>`:""}${e.msgnote?`<details class="emsg-src"><summary>${esc((e.msgnote.match(/^元にした(伝承|教え)/)||["元にした伝承"])[0])}</summary><p class="note">${esc(e.msgnote.replace(/^元にした(伝承|教え)：/,""))}</p></details>`:""}</section>`:"";
 const page=e=>{if(!HERO_IMAGE_IDS.has(e.id)&&(e.img||e.real||e.realbg))e={...e,img:null,real:null,realbg:null};
- /* カード絵（img/<id>_card_l.webp）がある項目は、上部にその絵を出す（PCは右、スマートフォンは名前の上） */
- const art=e.id==="dainichi"?null:cardArt(e);seed=11;document.body&&document.body.dataset&&(document.body.dataset.cat=CAT[kd(e)]||"all");
- const dainichiArt=e.id==="dainichi";
- const hk=kd(e),hth=cardDesign.theme(hk);document.body.dataset.motif=hth[2];document.body.style.setProperty("--motif",motifMask(hk));
- $("app").innerHTML=`<header data-motif="${hth[2]}" style="--acc:${hth[0]};--acc2:${(TICON[hk]||["","#c9a24a"])[1]}" class="hero${dainichiArt?" dainichi-hero":`${e.img?" has-img":""}${REALONLY&&e.real?" real":""}${art?" has-art":""}`}">${art?`<img class="hero-artbg" src="${art.l}" alt="" aria-hidden="true" decoding="async"><img class="simg hero-art" data-ar=".75" src="${art.l}" alt="${esc(e.name)}の絵" width="720" height="960" decoding="async" fetchpriority="high">`:""}${dainichiArt?`<img class="dainichi-art" src="img/ui/dainichi-hero.webp?v=4c9cc8fed9" width="1536" height="576" alt="金色の光背を背に蓮華座に座る大日如来">`:`<svg viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${e.real?`<defs><filter id="paint" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="10" result="d"/><feGaussianBlur in="d" stdDeviation="2.2" result="b"/><feColorMatrix in="b" type="saturate" values=".7" result="c"/><feComponentTransfer in="c"><feFuncR type="linear" slope=".82"/><feFuncG type="linear" slope=".8"/><feFuncB type="linear" slope=".78"/></feComponentTransfer></filter><radialGradient id="vig" cx="62%" cy="50%" r="75%"><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".65"/></radialGradient><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="1.6" numOctaves="1" seed="9"/><feColorMatrix values="0 0 0 0 .55  0 0 0 0 .45  0 0 0 0 .3  0 0 0 .22 0"/></filter></defs>`:""}<g transform="translate(820 278) scale(${e.zoom||(e.img?1.25:1)}) translate(-820 -278)"><g class="scn">${heroScene(e)}</g>${e.realbg?`<image class="rbg" href="${U(e.realbg)}" x="0" y="0" width="1200" height="560" preserveAspectRatio="xMidYMid slice"/>`:""}${e.real?`<rect class="rfx" width="1200" height="560" fill="url(#vig)"/><rect class="rfx" width="1200" height="560" filter="url(#grain)"/>`:""}${e.img?`<image class="simg" data-ar="${e.ar||.75}" data-chibi="${U(e.img.replace(".webp","_l.webp"))}" data-car="${e.ar||.75}" href="${U(e.img.replace(".webp","_l.webp"))}" x="630" y="88" width="380" height="380" preserveAspectRatio="xMidYMid meet"/>`:""}</g></svg>`}
-${e.real&&!REALONLY&&!dainichiArt?`<div class="vtog" role="group" aria-label="絵のタイプ"><button data-v="chibi" aria-pressed="true">ちび</button><button data-v="real" aria-pressed="false">リアル</button></div>`:""}${vdFavButton(e)}<div class="title"><span class="stamp" style="--c:${e.col};--k:${(TICON[kd(e)]||["","#c9a24a"])[1]}">${heroStamp(e)}</span><div>${heroKicker(e)}<h1>${esc(e.name)}</h1><p class="yomi">${esc(e.yomi)}</p><div class="tags">${e.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div></div></div></header>
+ const hk=kd(e), hth=cardDesign.theme(hk);
+ document.body.dataset.cat=CAT[hk]||"all";
+ document.body.dataset.motif=hth[2];
+ document.body.style.setProperty("--motif",motifMask(hk));
+ seed=11;
+ const scene=heroScene(e);
+ const customScene=!!scene;
+ const sceneCanvas=customScene ? (scene.match(/<rect\b[^>]*>/g)||[]).find(rect=>
+  /\bwidth="1200"/.test(rect)&&/\bheight="560"/.test(rect)&&!/\bopacity=/.test(rect)) : undefined;
+ let sceneFill=sceneCanvas?.match(/\bfill="([^"]+)"/)?.[1]||"#181510";
+ let sceneDefs="";
+ if(/^url\(/.test(sceneFill)){const gid=sceneFill.match(/#([^)"']+)/)?.[1],gm=gid&&scene.match(new RegExp(`<(linear|radial)Gradient[^>]*id="${gid}"[^>]*>([\\s\\S]*?)</\\1Gradient>`)),st=gm?[...gm[2].matchAll(/stop-color="([^"]+)"/g)].map(m=>m[1]):[];
+  if(gm&&gm[1]==="linear"&&st.length>1){sceneDefs=`<defs><linearGradient id="esg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${st[0]}"/><stop offset="1" stop-color="${st[st.length-1]}"/></linearGradient></defs>`;sceneFill="url(#esg)"}
+  else sceneFill=st.length?st[st.length-1]:"#181510"}
+ $("app").innerHTML=`<header class="entry-heading${customScene?" has-scene":""}" data-entry="${esc(e.id)}" style="--tone:${categoryColor(e)}">
+ ${customScene?`<svg class="entry-scene" aria-hidden="true">${sceneDefs}<rect width="100%" height="100%" fill="${esc(sceneFill)}"/><svg class="entry-scene-art" x="30%" width="70%" height="100%" overflow="visible" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid meet">${scene}</svg></svg>`:""}
+ ${catalogSymbol(e)}
+ <div class="entry-heading-copy">${heroKicker(e)}<h1>${esc(e.name)}</h1><p>${esc(e.yomi)}</p>
+ <div class="tags">${e.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div></div>
+ ${vdFavButton(e)}</header>
 <main class="band"><div class="wrap">
 <div>
+${refImgMarkup(e)}
 ${SHOWMORE?mzHTML(e):""}
 ${msgMarkup(e)}
 <section><h2>エネルギー</h2><p class="hook">${e.hook}</p>
@@ -4177,32 +5034,26 @@ ${SHOWMORE?e.secs.map(([h,b])=>`<section><h2>${h}</h2><div>${b}</div></section>`
 ${SHOWMORE?`<section><h2>つながり</h2>${e.rel.map(([h,a])=>`<h3 class="sub2">${h}</h3><div class="rel">${a.map(relItem).join("")}</div>`).join("")}</section>
 <section><h2>出典</h2><p style="font-size:15px">${e.src}</p></section>`:""}
 </div></div></main>
-<section class="dev band" style="margin:0"><div class="wrap"><div class="box"><h3><span>画像生成プロンプト</span><button id="copy">コピー</button></h3><pre id="prompt"></pre></div><div class="box" style="margin-top:16px"><h3><span>リアル用プロンプト（ChatGPT向け）</span><button id="copy2">コピー</button></h3><pre id="prompt2"></pre></div></div></section>`;
+<section class="dev band" style="margin:0"><div class="wrap"><div class="box"><h3><span>画像生成プロンプト</span><button id="copy">コピー</button></h3><pre id="prompt"></pre></div></div></section>`;
  document.querySelector(".facts.prof").addEventListener("click",ev=>{const aa=ev.target.closest("a[data-goa]");if(aa){ev.preventDefault();setA([aa.dataset.goa]);setG([]);grp="すべて";tab="すべて";sub="";q="";save();location.hash="";setTimeout(()=>{const t=document.querySelector(".tabbar");t&&t.scrollIntoView()},60);return}
  const a=ev.target.closest("a[data-go]");if(!a)return;ev.preventDefault();setA([]);setG([a.dataset.go]);grp="すべて";tab="すべて";sub="";q="";save();location.hash="";setTimeout(()=>{const t=document.querySelector(".tabbar");t&&t.scrollIntoView()},60)});
  {const mb=document.querySelector(".emsg-more");mb&&mb.addEventListener("click",()=>{const o=mb.closest(".emsg").classList.toggle("open");mb.setAttribute("aria-expanded",o);mb.textContent=o?"閉じる":"続きを読む"})}
  $("prompt").textContent=e.prompt;
- $("prompt2").textContent=realPrompt(e);
  if(SHOWMORE)try{mzBind(e)}catch(_){}
- if(e.real&&!REALONLY&&!dainichiArt){const tg=document.querySelector(".vtog"),im=document.querySelector(".simg");const set=v=>{let st=null;try{localStorage.setItem("kz-v",v)}catch(_){}
-  tg.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===v));
-  im.setAttribute("href",v==="real"?U(e.real):im.dataset.chibi);document.querySelector(".hero").classList.toggle("real",v==="real");im.dataset.ar=v==="real"?(e.rar||.75):im.dataset.car;typeof placeTitle==="function"&&placeTitle()};
-  tg.addEventListener("click",ev=>{const b=ev.target.closest("button");if(b)set(b.dataset.v)});
-  let v="chibi";try{v=localStorage.getItem("kz-v")||"chibi"}catch(_){}if(v==="real")set("real")}
- $("copy2").addEventListener("click",()=>{const b=$("copy2");navigator.clipboard.writeText(realPrompt(e)).then(()=>{b.textContent="コピーしました";setTimeout(()=>b.textContent="コピー",1500)}).catch(()=>{b.textContent="コピーできません"})});
  $("copy").addEventListener("click",()=>{const b=$("copy");navigator.clipboard.writeText(e.prompt).then(()=>{b.textContent="コピーしました";setTimeout(()=>b.textContent="コピー",1500)}).catch(()=>{b.textContent="コピーできません"})});};
 
-const placeTitle=()=>{const h=document.querySelector(".hero");if(!h)return;const t=h.querySelector(".title"),n=t.querySelector("h1");
- h.classList.remove("below");h.style.removeProperty("--ah");
- const W=h.clientWidth,H=h.clientHeight,k=Math.max(W/1200,H/560),offX=(W-1200*k)/2,L=Math.max(W*.05,16);
- const im=h.querySelector(".simg"),hr=h.getBoundingClientRect();let charLeft=offX+(820-(h.querySelector(".ha")?212:142.5))*k;
- if(im){const r=im.getBoundingClientRect();charLeft=r.left-hr.left+r.width/2-Math.min(r.width,r.height*(+im.dataset.ar||.75))/2}
- const avail=charLeft-L-20;
- let tw;
- if(h.classList.contains("dainichi-hero")){tw=Math.min(440,W<=700?W-32:W*.42)}
- else if(avail>=250){tw=Math.min(440,avail)}else{h.classList.add("below");h.style.setProperty("--ah",(h.classList.contains("has-art")?Math.round(Math.min(W*1.2,560)):h.classList.contains("has-img")?Math.round(Math.min(W*.95,440)):Math.round(Math.min(W*.7,320)))+"px");tw=Math.min(440,W-32)}
- const sc=tw/440;t.style.setProperty("--s",sc.toFixed(3));
- let fs=46*sc;n.style.fontSize=fs+"px";while(n.scrollWidth>n.clientWidth+1&&fs>12){fs-=1;n.style.fontSize=fs+"px"}};
+const placeTitle=()=>{
+ const title=document.querySelector(".entry-heading h1");
+ if(!title)return;
+ title.style.fontSize="";
+ title.style.whiteSpace="nowrap";
+ const width=title.scrollWidth;
+ if(width>title.clientWidth){
+  const size=Math.floor(parseFloat(getComputedStyle(title).fontSize)*title.clientWidth/width);
+  title.style.fontSize=`${Math.max(size,16)}px`;
+ }
+ title.style.whiteSpace="";
+};
 window.addEventListener("resize",placeTitle);
 window.addEventListener("resize",()=>{clearTimeout(window._rz);window._rz=setTimeout(()=>{if(!location.hash.slice(1)&&tab==="すべて")paintTop()},200)});
 const TH={"すべて":["#f0b43c",""],
@@ -4222,9 +5073,9 @@ const TH={"すべて":["#f0b43c",""],
 "気・オーラ":["#5ac8a0","気、プラーナ、マナ、オーラ。<br>世界の文化で語られてきた、見えない力。"],
 "図形":["#b090f0","フラワーオブライフ、五芒星、生命の樹。<br>形にこめられてきた意味と、形のしくみ。"],
 "神具・法具":["#e0b860","八咫鏡、勾玉、金剛杵、錫杖。<br>神と仏の祭りに使われてきた道具。"],
-"縁起物":["#f08a6a","招き猫、だるま、熊手、四つ葉のクローバー。<br>福を招くと言い伝えられてきたもの。"],
+"天界・神域":["#e8d28a","高天原、アースガルズ、オリュンポス。<br>神々や超越者が治め、住む聖域。"],"浄土・仏国土":["#f0b8d0","極楽浄土、東方浄瑠璃世界、兜率天。<br>仏や菩薩が教え導く、清らかな世界。"],"冥界・死後世界":["#9a9ad0","黄泉の国、ハデスの冥界、ドゥアト。<br>死者の魂が赴く、世界の裏側。"],"地獄・刑罰世界":["#e07a68","八大地獄、ナラカ、ゲヘナ。<br>罪が裁かれ、罰を受けるとされる場。"],"理想郷・楽園":["#98d8a8","常世の国、ティル・ナ・ノーグ、蓬莱。<br>苦しみも老いもない、あこがれの国。"],"魔境・精霊界":["#88c0b8","根の国、ヨトゥンヘイム、隠れ里。<br>精霊・巨人・妖怪など、人ならぬ者の世界。"],"狭間・境界領域":["#c0b0e0","三途の川、黄泉比良坂、煉獄。<br>この世とあの世の境目。"],"宇宙・世界構造":["#90b0f0","須弥山世界、九つの世界、六道。<br>いくつもの世界を含む、世界のしくみ。"],"縁起物":["#f08a6a","招き猫、だるま、熊手、四つ葉のクローバー。<br>福を招くと言い伝えられてきたもの。"],
 "チャクラ":["#e07ab8","ムーラダーラからサハスラーラまで。<br>ヨーガの伝統と、近代に加わった考え。"]};
-const paintTop=()=>{const sh=$("show");const T=TABS.find(t=>t[0]===tab)||TABS[0],S=T[2].find(x=>x[0]===sub);
+const paintTop=()=>{if($("mountains"))return;const sh=$("show");const T=TABS.find(t=>t[0]===tab)||TABS[0],S=T[2].find(x=>x[0]===sub);
  const list=E.filter(e=>T[1](e)&&(!S||S[1](e))&&gmatch(e));const th=TH[tab]||TH["すべて"];
  const hero=document.querySelector(".thero");hero.hidden=!(grp==="すべて"&&tab==="すべて");hero.style.setProperty("--tc",th[0]);const tb=document.querySelector(".tabbar");tb&&tb.style.setProperty("--tc",th[0]);
  $("kick").innerHTML=tab==="すべて"?"":`<span style="--c:${th[0]}">${esc(tab)}${S?" ／ "+esc(sub):""}${S&&sub2?" ／ "+esc(sub2):""}</span><b>${selected().length}</b> 項目`;
@@ -4268,7 +5119,18 @@ const dbSym=(e,s)=>{const re=kd(e)==="仏"?/^(シンボル|姿|姿・持ち物|�
  const pick=r=>{const o=[];for(const [a,v] of e.facts||[])if(r.test(a)&&v&&v!=="@keys"&&!o.includes(v))o.push(v);return o.slice(0,2).join("／")};
  let y=pick(re)||s;const ride=pick(/(乗りもの|乗り物|使い|神使|聖獣|お供)/);if(ride)y=(y?y+"／":"")+"使い・乗り物："+ride;return y};
 /* 国・地域：基本情報の「地域」「伝わる地域」「原産」「主な産地」→ 地域名そのものの小分類（日本神話・中国妖怪など）の順に使う */
-const DB_REGION_FACTS=["地域","伝わる地域","原産","主な産地"];
+const formatRegion=value=>{
+ const v=String(value||"").trim().replace(/^日本[／/]\s*/,"日本/");
+ if(/^日本\//.test(v))return v;
+ const local=v.replace(/^日本[・、：: ]*/,"");
+ return /^(北海道|東京都|大阪府|京都府|[一-龥々ヶ]{2,3}県)/.test(local)?"日本/"+local:v;
+};
+const DB_REGION_FACTS=["所在地","出現地域","地域","伝わる地域","原産","主な産地","ゆかりの地"];
+const entryRegion=e=>{
+ const F=new Map(e.facts||[]);
+ const values=DB_REGION_FACTS.map(k=>F.get(k)).filter(Boolean).map(formatRegion);
+ return values.find(v=>v.startsWith("日本/"))||values[0]||"";
+};
 const DB_REGION_SUB={"神":{"日本神話":"日本","ギリシャ神話":"ギリシャ","北欧神話":"北欧","エジプト神話":"エジプト","ケルト神話":"ケルト","インド神話":"インド","メソポタミア神話":"メソポタミア","中国神話":"中国","朝鮮・チベット":"朝鮮・チベット","アイヌ":"日本（アイヌ）","東南アジア":"東南アジア","オセアニア":"オセアニア","南北アメリカ":"南北アメリカ","アフリカ":"アフリカ","中東・西アジア":"中東・西アジア","ヨーロッパ各地":"ヨーロッパ"},
  "妖怪":{"日本妖怪":"日本","中国妖怪":"中国","欧州妖精":"ヨーロッパ"},"神獣・霊獣":{"東洋":"東洋","西洋":"西洋"},"花":{"日本の花":"日本"},"神具・法具":{"神道の神具":"日本"},"縁起物":{"日本の縁起物":"日本"}};
 let DB_META=null,DB_ROWS=null;
@@ -4278,7 +5140,7 @@ const dbRowsBuild=()=>{const M=DB_META||{s:{},r:{},f:{}};
  return allEntries().map((e,i)=>{let grp,kind,sub,region="",src="",date="",sho="",sym="";
   if(e.fortune){grp=e.fortune.src.group;kind=e.fortune.src.cat;sub=e.fsub||"";date=(M.f||{})[e.fsub]||"";sho=e.fortune.item.theme||"";sym=e.fortune.item.motif||""}
   else{kind=kd(e);grp=grpOf(kind);const T=TABS.find(t=>t[0]===kind),S=T&&T[2].find(x=>x[1](e));sub=S?S[0]:"";
-   const F=new Map(e.facts);region=DB_REGION_FACTS.map(k=>F.get(k)).find(Boolean)||((DB_REGION_SUB[kind]||{})[sub])||"";
+   region=entryRegion(e)||((DB_REGION_SUB[kind]||{})[sub])||"";
    src=M.s[e.id]||"";date=M.r[e.id]||"";sho=(M.y||{})[e.id]||"";sym=dbSym(e,(M.m||{})[e.id]||"")}
   const alias=e.fortune?"":((e.facts.find(f=>f[0]==="別名")||[])[1]||"");
   const r={e,no:i+1,name:e.name,yomi:e.yomi||"",grp:grp||DB_NA,kind:kind||DB_NA,sub:sub||DB_NA,region:region||DB_NA,src:src.replace(/<[^>]*>/g,"").trim()||DB_NA,sho:sho||DB_NA,sym:sym||DB_NA,date:date||DB_NA};
@@ -4484,6 +5346,11 @@ const tarotArtPaths={
  "major-2":"img/tarot-high-priestess_l.webp",
  "major-3":"img/tarot-empress_l.webp"
 };
+// ビルド済みの絵がある札だけを登録し、未収録の札は文字で表示する。
+for (const [number,slug] of [[1,"magician"],[4,"emperor"],[5,"hierophant"],[6,"lovers"]]) {
+ const path=`img/tarot-${slug}_l.webp`;
+ if (typeof IMGS!=="undefined" && IMGS[path]) tarotArtPaths[`major-${number}`]=path;
+}
 // Older branch previews embed only the images from the local checkout.
 const tarotArtFallback={"img/tarot-fool_l.webp":"img/ui/tarot-fool.webp?v=e3b68a5709","img/tarot-high-priestess_l.webp":"img/ui/tarot-high-priestess.webp?v=a828494e07","img/tarot-empress_l.webp":"img/ui/tarot-empress.webp?v=8fe353bc4f"};
 const tarotArtSource=path=>{
@@ -4495,7 +5362,7 @@ const tarotFace=(item,reversed=false)=>{
  if(tarotArtPaths[item.id]){
   return `<div class="tarot-face tarot-face-art">${tarotArtwork(item,reversed)}</div>`;
  }
- return `<div class="tarot-face tarot-face-placeholder" style="--tarot-accent:${item.color}">
+ return `<div class="tarot-face tarot-face-placeholder${reversed?" is-reversed":""}" style="--tarot-accent:${item.color}">
   <span class="tarot-face-number" aria-hidden="true">${esc(item.rank ?? item.number)}</span>
   <span class="tarot-face-symbol" aria-hidden="true">${esc(item.symbol)}</span>
   <strong class="tarot-face-name">${esc(item.name)}</strong>
@@ -4519,24 +5386,101 @@ const drawTarotSlot=index=>{
 };
 const tarotOrientation=draw=>draw.reversed?"逆位置":"正位置";
 const tarotMeaning=draw=>draw.reversed?draw.card.reversed:draw.card.upright;
+const tarotQuestions=[
+ "最初の一歩に何を用意する？","二つの選択肢を何で比べる？","誰と何を分かち合いたい？","今の自分が落ち着ける場所は？",
+ "困ったときに頼れる人は？","受け取ったものをどう返したい？","今、力を注ぐものを一つ選ぶなら？","何を続け、何を手放す？",
+ "ここまでの自分をどう労いたい？","どこまでできたら一区切り？","初めてのつもりで何を学びたい？","動く前に何を確かめる？",
+ "自分をいたわる時間をどう作る？","引き受ける責任の範囲は？"
+];
+const tarotQuestion=card=>card.prompt||tarotQuestions[Number(card.id.split("-")[1])-1];
+function tarotPreview(card){
+ const art=tarotArtPaths[card.id]?tarotArtwork(card):`<span class="deck-mark">${esc(card.symbol)}</span>`;
+ return `<article class="leaf-card deck-preview" tabindex="0" style="--tone:${card.color}">
+  <div class="deck-front">${art}<b>${card.name}</b><small>${card.arcana}</small></div>
+  <dl><dt>正位置</dt><dd>${card.upright}</dd><dt>逆位置</dt><dd>${card.reversed}</dd><dt>自分への問い</dt><dd>${tarotQuestion(card)}</dd></dl>
+ </article>`;
+}
+// 各札を正位置・逆位置の順に、行動・内省・関係・基盤・転換の視点に割り当てる。
+// 逆位置で解放や回復を表す札もあるため、向きだけで吉凶を判定しない。
+const tarotLenses={
+ major:"行基 行省 省省 縁縁 基基 基転 縁縁 行基 縁省 省縁 転基 省省 省行 転省 基基 省転 転基 行省 省転 縁省 転縁 基行",
+ wands:"行省 省行 行基 縁縁 行縁 縁省 基基 行縁 基省 基転 行省 行基 縁省 行縁",
+ cups:"縁省 縁基 縁省 省行 転縁 縁省 省行 転省 省縁 縁縁 省省 縁省 縁基 省縁",
+ swords:"省省 省基 省転 省基 省縁 転省 行省 省行 省縁 転転 省省 行基 縁縁 基縁",
+ pentacles:"行基 基基 縁縁 基転 縁転 縁基 省省 行省 基基 基縁 行基 基転 縁基 基省"
+};
+function tarotLens({card,reversed}){
+ const [suit,num]=card.id.split("-");
+ return tarotLenses[suit].split(" ")[Number(num)-(suit==="major"?0:1)][Number(reversed)];
+}
+// 今の札と3枚目の札から、読みをつなぐ提案と問いを同じ組で選ぶ。
+const tarotReflection={
+ 行:{
+  行:["動きの中で一つだけ条件を変え、何が違うか確かめてみましょう。","次に試すとき、何を一つ変えてみたいですか？"],
+  省:["動いたあとに何を感じ、何が起きたのかを振り返ってみましょう。","実際に動いたからこそ分かったことは何ですか？"],
+  縁:["自分から動く前に、その一歩を相手がどう受け取りそうか聞いてみましょう。","次の一歩を考えるとき、誰の意見を聞いてみたいですか？"],
+  基:["やる気のある日だけでなく、忙しい日にも続けられる形を考えてみましょう。","始めたいことのために、いつなら無理なく時間を取れますか？"],
+  転:["動いて得た経験から、次にも持っていくものを選んでみましょう。","やり方を変えるとしても、続けて活かしたい経験は何ですか？"]
+ },
+ 省:{
+  行:["考えてきたことを、やり直しのきく小さな試みに移してみましょう。","まだ答えが出ていないことのうち、今日試せることは何ですか？"],
+  省:["考えが巡るときは、起きたことと、自分がそこから想像したことを書き分けてみましょう。","気になっていることのうち、すでに確かめた事実は何ですか？"],
+  縁:["一人で考えたことを言葉にして、別の視点を取り入れてみましょう。","信頼できる人に、結論を出す前に何を聞いてみたいですか？"],
+  基:["考えを具体化する前に、今使える時間や力を見積もってみましょう。","今週の予定の中で、このことに無理なく使える時間はどれくらいですか？"],
+  転:["考え直すうちに見えてきた、今の自分には合わない前提を一つ挙げてみましょう。","当たり前だと思ってきたことで、今なら見直せそうなものは何ですか？"]
+ },
+ 縁:{
+  行:["やり取りの中で気づいた望みを、自分でも始められる一歩にしてみましょう。","相手と話したことの中で、今日、自分から始められることは何ですか？"],
+  省:["相手の言葉を振り返りながら、自分が何を望んでいたのかも考えてみましょう。","相手に返事をする前に、自分のどんな気持ちを確かめたいですか？"],
+  縁:["話すときは自分の意図と、相手がどう受け取ったかの両方を確かめてみましょう。","一緒に進めていることについて、相手とまず何を確かめたいですか？"],
+  基:["関係を支えるために、それぞれが無理なく引き受けられる範囲を話し合ってみましょう。","今の役割分担で、誰かと相談し直したいことは何ですか？"],
+  転:["大切にしたい関係では、連絡の仕方や距離を調整する余地を探してみましょう。","関係を大切にしながら、どんな関わり方なら今の自分に合いそうですか？"]
+ },
+ 基:{
+  行:["ここまで整えてきた環境や手持ちの道具を、小さな試みに使ってみましょう。","すでにある時間や道具だけで、何を始められますか？"],
+  省:["いつもの手順を一つ選び、それが今も役に立っているか振り返ってみましょう。","続けていることのうち、始めたときの目的を確かめ直したいものは何ですか？"],
+  縁:["一人で支えてきたことの中から、誰かと分け合える部分を探してみましょう。","いつも自分で担っていることで、誰に何を相談できそうですか？"],
+  基:["時間や手間のかかり方を見て、日々の負担を少し軽くできる箇所を探してみましょう。","今週の暮らしに余白を作るために、どの作業を一つ減らせますか？"],
+  転:["変えたいところと、変化の中でも支えになる日課を考えてみましょう。","やり方を変える間も、どんな習慣を一つ続けたいですか？"]
+ },
+ 転:{
+  行:["変化で生まれた余白に、以前から気になっていたことを小さく試す時間を取ってみましょう。","区切りがついたことで、何を試せるようになりましたか？"],
+  省:["変わってほっとしたことと、まだ気がかりなことに、それぞれ言葉を与えてみましょう。","今回の変化について、安心したこととまだ気になることは何ですか？"],
+  縁:["状況が動くと、周りに求める支えも変わります。今の自分に必要なことを一つ伝えてみましょう。","今の変化を受け止めるために、誰にどんな支えを頼めそうですか？"],
+  基:["状況が揺れる間も、自分が安心して戻れる時間や場所を整えてみましょう。","変化が続く日でも無理なく守れる日課は何ですか？"],
+  転:["変化が重なるときは、今日決めることと、材料がそろうまで待てることを考えてみましょう。","今決める必要があることを一つに絞るなら、何ですか？"]
+ }
+};
+const tarotBackground={
+ 行:meaning=>`これまでの行動を振り返ると、「${meaning}」という読みが浮かびます。`,
+ 省:meaning=>`これまで何を考えてきたかに目を向けると、「${meaning}」が手がかりになります。`,
+ 縁:meaning=>`これまでの関わりを振り返る手がかりは、「${meaning}」です。`,
+ 基:meaning=>`これまで積み重ねてきたことを見直すと、「${meaning}」という読みが浮かびます。`,
+ 転:meaning=>`これまでに起きた変化を振り返ると、「${meaning}」が手がかりになります。`
+};
+function spreadReading(draws){
+ const [past,now,future]=draws;
+ const [advice,question]=tarotReflection[tarotLens(now)][tarotLens(future)];
+ const background=tarotBackground[tarotLens(past)](tarotMeaning(past));
+ const reading=`${background}今の「${tarotMeaning(now)}」をふまえ、この先の「${tarotMeaning(future)}」を考えるために、${advice}`;
+ return `<div class="tarot-spread-reading" role="status"><h3>3枚から読む流れ</h3><p>${esc(reading)}</p>
+ <h4>今日の問い</h4><p>${esc(question)}</p></div>`;
+}
 const tarotDrawMarkup=()=>{
  const ready=tarotSpread.every(Boolean);
  return `<h2 id="tarot-draw-heading">3枚引き</h2>
  <div class="cards tarot-spread">${tarotPositions.map((label,index)=>{
   const draw=tarotSpread[index];
-  if(!draw)return `<div class="tarot-drawn"><button type="button" class="tarot-draw-back" data-tarot-draw-slot="${index}" aria-label="${label}のカードを引く"></button><small>${label}</small></div>`;
+  if(!draw)return `<div class="tarot-drawn"><button type="button" class="tarot-draw-back" data-tarot-draw-slot="${index}" aria-label="${label}のカードを引く"><span aria-hidden="true">✧</span>引く</button><small>${label}</small></div>`;
   const {card,reversed}=draw,related=byId[card.relatedId];
-  return `<article class="tarot-drawn" tabindex="-1" data-tarot-result-slot="${index}" style="--tarot-accent:${card.color}">
-   ${tarotFace(card,reversed)}
-   <strong>${label}</strong><small>${tarotOrientation(draw)}</small>
+  return `<article class="tarot-drawn" tabindex="-1" aria-label="${label}、${card.name}、${tarotOrientation(draw)}" data-tarot-result-slot="${index}" style="--tarot-accent:${card.color}">
+   ${tarotFace(card,reversed)}${tarotArtPaths[card.id]?`<b class="${reversed?"is-reversed":""}">${card.name}</b>`:""}
+   <strong>${label}</strong>
    <p>${tarotMeaning(draw)}</p>
    ${related?`<a href="#${esc(related.id)}">${esc(related.name.replace(/（.*$/,""))}</a>`:""}
   </article>`;
  }).join("")}</div>
- ${ready?`<div class="tarot-spread-reading" role="status"><h3>3枚から読む流れ</h3>
-  <p>過去の「${tarotMeaning(tarotSpread[0])}」を手がかりに、今は「${tarotMeaning(tarotSpread[1])}」という視点から状況を見直してみましょう。</p>
-  <p>これから意識するテーマは「${tarotMeaning(tarotSpread[2])}」です。${tarotSpread[2].card.prompt||"このテーマに対して、小さくできることは何でしょうか？"}</p>
- </div>`:""}
+ ${ready?spreadReading(tarotSpread):""}
  ${tarotSpread.some(Boolean)?'<button type="button" data-tarot-reset>引き直す</button>':""}`;
 };
 const tarotMarkup=()=>`<section class="band tarot-page"><div class="wrap">
@@ -4548,7 +5492,7 @@ const tarotMarkup=()=>`<section class="band tarot-page"><div class="wrap">
  </div>
  ${tarotDeckGroups.map(({id,label,cards},index)=>`<section id="tarot-${id}" aria-labelledby="tarot-heading-${id}" ${index?"hidden":""}>
   <h2 id="tarot-heading-${id}">${index?"小アルカナ · ":""}${label}（${cards.length}枚）</h2>
-  <div class="tarot-grid">${cards.map(tarotCardMarkup).join("")}</div>
+  <div class="tarot-grid">${cards.map(tarotPreview).join("")}</div>
  </section>`).join("")}
  <p>図鑑へのリンクは、八百万図鑑が絵柄やテーマから選んだ関連項目です。</p>
  <p>絵柄とカード構成の参考文献 <a href="https://www.willemwitteveen.com/wp-content/uploads/2018/12/The-Pictorial-Key-to-the-Tarot.pdf">A. E. ウェイト『タロット図解』</a></p>
@@ -4572,16 +5516,389 @@ const tarotDetailMarkup=item=>`<section class="band tarot-page"><div class="wrap
  <div class="tarot-grid">${tarotCardMarkup(item).replace("<details ","<details open ")}</div>
  <p>関連する図鑑項目は、絵柄やテーマに沿って選んでいます。</p>
  </div></section>`;
-const route=()=>{{const m=$("smodal");if(m&&m.parentNode!==document.body){m.hidden=true;m.classList.remove("show","inline");document.body.append(m)}}if($("cards")&&location.hash.slice(1)&&!isKinshipRoute())listPos={y:window.scrollY,n:cardsShown,sig:listSig()};stopCardObserver();spNavSync();if(isKinshipRoute()){$("back").hidden=true;top(true);document.title="家系図｜八百万図鑑";window.scrollTo(0,0);return}const id=location.hash.slice(1),e=byId[id];
+function paintLandscape() {
+  const scene = $("mountains");
+  if (!scene) return;
+  const dark = document.documentElement.dataset.theme !== "light";
+  let w = (scene.width = scene.clientWidth * 2),
+    h = (scene.height = scene.clientHeight * 2),
+    c = scene.getContext("2d"),
+    mobile = w < 1362,
+    seed = 711,
+    r = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  let col = (day, night) => (dark ? night : day),
+    sky = c.createLinearGradient(0, 0, 0, h);
+  sky.addColorStop(0, col("#faf8f1", "#101c2b"));
+  sky.addColorStop(0.8, col("#f4e6ce", "#294357"));
+  sky.addColorStop(1, col("#dedccc", "#142838"));
+  c.fillStyle = sky;
+  c.fillRect(0, 0, w, h);
+  let sx = w * 0.5,
+    sy = h * (mobile ? 0.72 : 0.766),
+    radius = h * 0.06;
+  c.fillStyle = col("#cf8456", "#f9e5b8");
+  c.beginPath();
+  c.arc(sx, sy, radius, 0, 7);
+  c.fill();
+  for (let f of [1.12, 1.2, 1.78, 2.55, 3.39]) {
+    c.strokeStyle = col("#ae763c55", "#f8e3a636");
+    c.lineWidth = 1.3;
+    c.beginPath();
+    c.arc(sx, sy, radius * f, 0, 7);
+    c.stroke();
+  }
+  const water = h * 0.84;
+  for (let j = 0; j < 7; j++) {
+    let base = water + j * h * 0.026,
+      amp = h * 0.44 * (1 - j * 0.081),
+      phase = r() * 8,
+      yvals = [];
+    let tint = col(
+      ["#e2cfae", "#d6c6a7", "#bbba9e", "#9ea994", "#788f82", "#496961", "#284944"][j],
+      ["#405970", "#344c61", "#294359", "#20384d", "#142f44", "#0d2234", "#081825"][j],
+    );
+    let grad = c.createLinearGradient(0, base - amp * 0.51, 0, base);
+    grad.addColorStop(0, tint);
+    grad.addColorStop(1, j < 5 ? col("#efe9d9", "#416071") : tint);
+    c.fillStyle = grad;
+    c.beginPath();
+    c.moveTo(0, h);
+    for (let x = 0; x <= w; x++) {
+      let u = x / w,
+        edge = Math.abs(u - 0.5) * 2;
+      let a =
+        0.78 +
+        0.14 * Math.sin(u * 19 + phase) +
+        0.065 * Math.sin(u * 53 + j) +
+        0.032 * Math.sin(u * 101 + phase) +
+        0.02 * Math.sin(x * 0.13) +
+        0.009 * Math.sin(x * 0.45);
+      let y = base - amp * (0.09 + edge ** 1.22 * a) - r() * 3;
+      yvals.push(y);
+      c.lineTo(x, y);
+    }
+    c.lineTo(w, h);
+    c.fill();
+    if (j >= 3) {
+      c.fillStyle = tint;
+      for (let x = 0; x < w; x += 2 + Math.floor(r() * 6)) {
+        let y = yvals[x],
+          height = (0.26 + r() ** 2) * h * 0.008 * (j - 1);
+        if (y > h || r() < 0.21) continue;
+        c.beginPath();
+        c.moveTo(x, y - height);
+        for (let side of [1, -1]) {
+          for (let i = 0; i < 7; i++) {
+            let k = side === 1 ? i : 6 - i;
+            c.lineTo(x + side * (k + 1) * height * 0.031, y - height + (k * height) / 6);
+            c.lineTo(x + side * k * height * 0.019, y - height + ((k + 0.2) * height) / 6);
+          }
+        }
+        c.fill();
+      }
+    }
+    if (j === 2) {
+      c.fillStyle = col("#f5ebd7", "#304d60");
+      c.fillRect(0, water, w, h - water);
+      for (let i = 0; i < 580; i++) {
+        c.fillStyle = r() > 0.5 ? col("#97895e35", "#f2d8ae38") : col("#fff9edaa", "#0b263947");
+        c.fillRect(sx + (r() - 0.5) * w * 0.68, water + r() * h * 0.16, r() * w * 0.049, 1 + r() * 2);
+      }
+    }
+  }
+  {
+    let g = c.createLinearGradient(0, h * 0.24, 0, h * 0.78);
+    g.addColorStop(0, col("#faf8f1", "#101c2b"));
+    g.addColorStop(1, col("#faf8f100", "#101c2b00"));
+    c.fillStyle = g;
+    c.fillRect(0, 0, w, h);
+  }
+  for (let i = 0; i < (w * h) / 29; i++) {
+    c.fillStyle = r() > 0.5 ? "#fff9de1c" : "#251c120b";
+    c.fillRect(r() * w, r() * h, 1.7, 1.7);
+  }
+}
+let landscapeFrame;
+function refreshLandscape() {
+  cancelAnimationFrame(landscapeFrame);
+  landscapeFrame = requestAnimationFrame(paintLandscape);
+}
+window.addEventListener("resize", refreshLandscape);
+new MutationObserver(refreshLandscape).observe(document.documentElement, {
+  attributes: true,
+  attributeFilter: ["data-theme"],
+});
+
+// 検索には従来の辞書名を使い、入口だけを短くする。
+const moodLabels = [
+  "心を落ち着けたい",
+  "流れを変えたい",
+  "一歩踏み出したい",
+  "疲れを癒やしたい",
+  "良縁を願いたい",
+  "ひらめきがほしい",
+  "実りを願いたい",
+  "安心したい",
+  "思いを手放したい",
+  "決断したい",
+  "自分らしくいたい",
+  "新しい始まり",
+  "不安を感じる",
+  "イライラする",
+  "後悔している",
+  "少し疲れた",
+  "決められない",
+  "人と比べてしまう",
+  "手放せない",
+  "自信が持てない",
+  "ひとりで寂しい",
+  "人付き合いに疲れた",
+  "ついていない",
+  "気力が湧かない",
+];
+
+// 気持ちごとの読み物。辞書による全件検索とは別に、入口を一つ提案する。
+const moodStories = {
+  不安を感じる: ["shokannon", "人々の声に耳を傾ける観音菩薩。心配ごとを誰かに聞いてほしいときに。"],
+  少し疲れた: ["tsukuyomi", "静かな夜を託された月読命。忙しい一日の終わりに、月の物語を。"],
+  ひとりで寂しい: ["jizo", "道端で人々を見守るお地蔵さま。身近にある祈りのかたちをたどります。"],
+  決められない: ["athena", "知恵を司るアテナ。いったん立ち止まり、選ぶための視点を変えたいときに。"],
+  自信が持てない: ["amaterasu", "岩戸にこもった天照大御神が、周りの神々の助けで再び光を届ける物語です。"],
+  手放せない: ["sakura", "満開のあと、風に花びらを預ける桜。移り変わりを見つめたいときに。"],
+  心がざわつく: ["hasu", "泥に根を張り、水面に静かに咲く蓮。仏教で大切にされてきた清らかさの象徴です。"],
+  先が見えない: [
+    "amaterasu",
+    "世界が闇に包まれたとき、神々は何をしたのでしょう。天岩戸の神話をひらいてみませんか。",
+  ],
+  心を落ち着けたい: ["shokannon", "人々の声に静かに耳を傾ける観音菩薩。慈悲の物語に触れてみませんか。"],
+  一歩踏み出したい: ["amaterasu", "岩戸の外から聞こえた笑い声が、天照大御神の最初の一歩を誘いました。"],
+  流れを変えたい: ["ganesha", "新しいことを始めるときに祈りを捧げる習慣がある、ガネーシャの物語です。"],
+  疲れを癒やしたい: ["tsukuyomi", "夜の国を託された月読命。休む時間を大切にしたいときに。"],
+  良縁を願いたい: ["okuninushi", "出雲大社に祀られる大国主命は、縁結びの神として親しまれています。"],
+  ひらめきがほしい: ["benzaiten", "音楽や芸能の神として親しまれる弁財天。創作のきっかけを探しているときに。"],
+  実りを願いたい: ["amaterasu", "伊勢神宮では、その年に収穫した新穀を天照大御神に捧げる神嘗祭が行われます。"],
+  安心したい: ["jizo", "道のほとりや村の境に祀られる地蔵菩薩。暮らしのすぐそばにある信仰です。"],
+  思いを手放したい: ["sakura", "散りゆく桜に、季節の移ろいを重ねてきた日本の文化をたどります。"],
+  決断したい: ["athena", "知恵を司るアテナ。迷いの中で、考える時間を持ちたいときに。"],
+  自分らしくいたい: ["hasu", "泥の中から清らかな花を咲かせる蓮。周りに流されずにいたいときに。"],
+  新しい始まり: ["ganesha", "物事の始まりに祈りを捧げる、象の頭をもつ神ガネーシャを紹介します。"],
+  イライラする: ["hasu", "水面に咲く蓮は、仏教で清らかさの象徴とされています。少し立ち止まりたいときに。"],
+  後悔している: ["amaterasu", "岩戸に隠れたあと、再び外へ踏み出す天照大御神の物語です。"],
+  人と比べてしまう: ["hasu", "泥の中から花を咲かせる蓮。自分のペースを大切にしたいときに。"],
+  人付き合いに疲れた: ["tsukuyomi", "ひとりで静かに過ごしたいときに、夜を託された月読命の物語を。"],
+  ついていない: ["ganesha", "障害を取り除くと伝えられるガネーシャ。気持ちを切り替えたいときに。"],
+  気力が湧かない: ["jizo", "身近な道ばたで人々を見守るお地蔵さま。少し休みたいときに。"],
+};
+function currentStory() {
+  const label = moodLabels[NAYAMI.findIndex((t) => t.name === gn)];
+  return moodStories[label] || [];
+}
+function moodStory() {
+  const [id, why] = currentStory();
+  if (!id || !byId[id]) return "";
+  if (vdFavMode) {
+    if (!vdFavorites.has(id)) return "";
+  }
+  if (!vdFavMode && (q.trim() || grp !== "すべて" || tab !== "すべて" || gs.length || ga.length)) return "";
+  return `<a class="mood-story" href="#${id}"><b>${esc(byId[id].name)}　→</b><span>${esc(why)}</span></a>`;
+}
+
+function moodPicker(selected) {
+  const options = NAYAMI.map((t, i) => ({ ...t, label: moodLabels[i] || t.name }));
+  const groups = [
+    ["今の気持ち", options.slice(12)],
+    ["叶えたい願い", options.slice(0, 12)],
+  ];
+  return (
+    '<div class="need-picker"><div class="need-switch">' +
+    groups
+      .map(
+        ([name], i) =>
+          `<button type="button" aria-expanded="false" aria-controls="top-needs-${i}" data-need="${i}">${name}</button>`,
+      )
+      .join("") +
+    "</div>" +
+    groups
+      .map(
+        ([name, a], i) =>
+          `<div class="nyb" role="group" aria-label="${name}" id="top-needs-${i}" hidden>${a
+            .map(
+              (t) =>
+                `<button type="button" title="${esc(t.name)}" data-ny="${esc(t.name)}" aria-pressed="${t.name === selected}" style="--nc:${esc(t.col)}">${esc(t.label)}</button>`,
+            )
+            .join("")}</div>`,
+      )
+      .join("") +
+    "</div>"
+  );
+}
+
+function categoryColor(e) {
+  if (/^#[0-9a-f]{6}$/i.test(e.col)) return e.col;
+  return GROUPS.find(([, kinds]) => kinds.includes(kd(e)))?.[3] || "#a37636";
+}
+function catalogSymbol(e) {
+  const glyph = e.fortune ? esc(e.fortune.item.symbol || "札") : letterArt(e);
+  return glyph ? `<span aria-hidden="true">${glyph}</span>` : entSym(e);
+}
+const catalogIntroductions = {
+  amaterasu: "天の岩戸から、世界に光を取り戻した太陽の神",
+  dainichi: "宇宙そのものを表す、密教の中心仏",
+  taho: "宝塔から、法華経の教えを証明した仏",
+  tsukuyomi: "夜の国を託された、月の神"
+};
+function catalogIntroduction(e) {
+  const intro = catalogIntroductions[e.id] || e.short || e.fortune?.item.theme || e.fsub;
+  return (intro || "").trim().split(/[。\n]/, 1)[0];
+}
+function catalogCard(e, {favorites=false}={}) {
+  if (e.id.startsWith("tarot/")) return tarotPreview(e.fortune.item);
+  const subtitle = favorites
+    ? `<small>${esc(e.yomi || e.fsub || "")}</small>`
+    : `<small class="card-intro"><span>${esc(catalogIntroduction(e))}</span></small>`;
+  return `<a class="leaf-card" style="--tone:${categoryColor(e)};--name-length:${Math.max(1,[...e.name].length)}" href="#${esc(e.id)}">${catalogSymbol(e)}<b>${esc(e.name)}</b>${subtitle}</a>`;
+}
+
+// 既存の詳細情報をそのまま移動し、リンク・イベント・出典を保持する。
+function arrangeEntry(e) {
+  const app = $("app");
+  const profile = app.querySelector(".facts.prof"),
+    book = profile.parentElement;
+  book.classList.add("reading-room");
+  const menu = document.createElement("div");
+  menu.className = "chapter-menu";
+  const panels = [];
+  const add = (title, node) => {
+    if (!node) return;
+    const button = document.createElement("button");
+    button.textContent = title;
+    button.onclick = () => {
+      for (const [key, panel] of panels) {
+        panel.hidden = key !== button;
+        key.setAttribute("aria-pressed", String(key === button));
+      }
+    };
+    panels.push([button, node]);
+    menu.append(button);
+  };
+  const info = book.querySelector(".dtl");
+  if (e.id === "amaterasu" && info) {
+    const story = document.createElement("section"),
+      shrines = document.createElement("section");
+    for (const [heading, body] of e.secs) {
+      const dest = /神社|信仰|遷宮/.test(heading) ? shrines : story;
+      dest.insertAdjacentHTML("beforeend", `<h2>${esc(heading)}</h2><div>${body}</div>`);
+    }
+    book.append(story, shrines);
+    add("神話", story);
+    add("基本情報", profile);
+    add("神社・信仰", shrines);
+    add("詳細・出典", info);
+  } else {
+    add("基本情報", profile);
+    add("詳細・出典", info);
+  }
+  add(
+    e.kind === "神" || e.kind === "仏" ? "ご利益" : "エネルギー",
+    book.querySelector(".gcards")?.parentElement,
+  );
+  const msg = book.querySelector(".emsg");
+  if (msg) {
+    msg.classList.add("open");
+    msg.querySelector(".emsg-more")?.remove();
+    const note = document.createElement("p");
+    note.className = "creation-note";
+    note.textContent =
+      e.id === "amaterasu" ? "神話に着想を得た創作の言葉です。" : "このメッセージは創作です。";
+    msg.append(note);
+    add("心に寄せて", msg);
+  }
+  book.prepend(menu);
+  menu.firstElementChild.click();
+}
+
+// お気に入りの画廊。図鑑本体のカードと詳細画の指定には影響させない。
+function favoriteEntries() {
+  const [storyId] = currentStory();
+  return E.filter(e => vdFavorites.has(e.id) && (!gn || e.id === storyId || nyOf(e).includes(gn)));
+}
+function renderCollection() {
+  const area = $("collection");
+  const entries = favoriteEntries();
+  area.hidden = !vdFavMode || isKinshipRoute();
+  if (area.hidden) return;
+  const row = area.querySelector(".art-row");
+  if (!entries.length) {
+    row.innerHTML = vdFavorites.size ? '<p>この条件に合うお気に入りはありません。</p>' : '<p>お気に入りはまだありません。</p>';
+    return;
+  }
+  if (row.dataset.need === gn && row.querySelector("a")) return;
+  row.dataset.need = gn;
+  row.innerHTML = entries.map(e => catalogCard(e, {favorites:true})).join("");
+  row.onclick = ev => {
+    const link = ev.target.closest("a");
+    if (link && !ev.metaKey && !ev.ctrlKey && !ev.shiftKey) galleryTarget = link.hash;
+  };
+}
+
+
+// 実際にはみ出す距離に合わせて、紹介文を一定の速さで流す。
+function measureCardIntro(event) {
+  const card = event.target.closest(".leaf-card");
+  const intro = card?.querySelector(".card-intro");
+  if (!intro || (event.type === "pointerover" && card.contains(event.relatedTarget))) return;
+  const distance = intro.firstElementChild.getBoundingClientRect().width - intro.clientWidth;
+  intro.classList.toggle("is-overflowing", distance > 1);
+  intro.style.setProperty("--intro-travel", `${-distance}px`);
+  intro.style.setProperty("--intro-duration", `${Math.max(.4, distance / 40)}s`);
+}
+document.addEventListener("pointerover", measureCardIntro);
+document.addEventListener("focusin", measureCardIntro);
+const siteNavigation = document.querySelector("body > nav");
+if (siteNavigation && typeof ResizeObserver !== "undefined") {
+  new ResizeObserver(() => {
+    document.documentElement.style.setProperty("--entry-sticky-top", `${siteNavigation.offsetHeight}px`);
+  }).observe(siteNavigation);
+}
+// 一覧を離れるときに、未描画分も含めてその時点の表示順を固定する。
+let listEntries = [], galleryTarget = "", readingOrder = [], readingFavorites = false;
+function startReading() {
+  const gallery = galleryTarget === location.hash;
+  galleryTarget = "";
+  readingFavorites = gallery || vdFavMode;
+  readingOrder = gallery ? favoriteEntries() : listEntries.filter(e => !e.fortune);
+}
+function entrySteps(id) {
+  const results = readingOrder.length ? readingOrder : selected();
+  const i = results.findIndex(e => e.id === id);
+  if (i < 0) return;
+  const step = (direction, label, item) => {
+    const arrow = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>';
+    return item ? `<a rel="${direction}" href="#${esc(item.id)}">${arrow}<span>${label}<strong>${esc(item.name)}</strong></span></a>`
+                : `<span class="edge" aria-disabled="true">${label}</span>`;
+  };
+  const bar = document.createElement("div");
+  bar.className = "entry-steps";
+  bar.setAttribute("role","navigation");
+  bar.setAttribute("aria-label","一覧の順に移動");
+  bar.innerHTML = `${step("prev","前へ",results[i-1])}
+    <a class="step-count" href="#">${readingFavorites ? "お気に入り" : "一覧へ"}<small>${i+1} / ${results.length}</small></a>
+    ${step("next","次へ",results[i+1])}`;
+  const hero = $("app").querySelector(".entry-heading");
+  if (hero) hero.after(bar);
+  else $("app").prepend(bar);
+}
+const route=()=>{{const m=$("smodal");if(m&&m.parentNode!==document.body){m.hidden=true;m.classList.remove("show","inline");document.body.append(m)}}if($("cards")&&location.hash.slice(1)&&!isKinshipRoute()&&!listPos){startReading();listPos={y:window.scrollY,n:cardsShown,sig:listSig()}}stopCardObserver();spNavSync();if(isKinshipRoute()){top(true);document.title="家系図｜八百万図鑑";window.scrollTo(0,0);return}const id=location.hash.slice(1),e=byId[id];
  if(e&&!detailReady(e)){loadDetail(e).then(()=>{if(location.hash.slice(1)===id)route()},()=>dataError(route));return}
  const tarotItem=id.startsWith("tarot/")?tarotById.get(id.slice(6)):null;
- if(tarotItem){$("back").hidden=true;$("app").innerHTML=tarotDetailMarkup(tarotItem);document.title=tarotItem.name+"｜八百万図鑑";window.scrollTo(0,0);return}
- if(id==="tarot"){$("back").hidden=true;$("app").innerHTML=tarotMarkup();bindTarotGroups();document.title="タロットカード｜八百万図鑑";window.scrollTo(0,0);return}
+ if(tarotItem){$("app").innerHTML=tarotDetailMarkup(tarotItem);entrySteps(id);document.title=tarotItem.name+"｜八百万図鑑";window.scrollTo(0,0);return}
+ if(id==="tarot"){$("app").innerHTML=tarotMarkup();bindTarotGroups();document.title="タロットカード｜八百万図鑑";window.scrollTo(0,0);return}
  if(id==="uranai"||id==="uranai-tarot"){vdLeaveFav();grp="占い";tab=id==="uranai-tarot"?"タロットカード":"すべて";sub="";sub2="";save()}
- if(id==="data"){$("back").hidden=false;const y=dataPage();document.title="データベース｜八百万図鑑";window.scrollTo(0,y||0);return}
- $("back").hidden=!e;
+ if(id==="data"){const y=dataPage();document.title="データベース｜八百万図鑑";window.scrollTo(0,y||0);return}
+
  let lp=null;
- if(e){page(e);placeTitle();document.fonts&&document.fonts.ready.then(placeTitle);document.title="八百万図鑑 "+e.name}else{lp=listPos&&listPos.sig===listSig()?listPos:null;listPos=null;listMinNext=lp?lp.n:0;top();paintTop();document.title="八百万図鑑"}
+ if(e){page(e);arrangeEntry(e);entrySteps(id);placeTitle();document.fonts&&document.fonts.ready.then(placeTitle);document.title="八百万図鑑 "+e.name}else{lp=listPos&&listPos.sig===listSig()?listPos:null;listPos=null;listMinNext=lp?lp.n:0;top();paintTop();document.title="八百万図鑑"}
+ syncHeaderSearch();
  if(!id&&vdFavMode&&!lp)requestAnimationFrame(vdScrollFav);else window.scrollTo(0,lp?lp.y:0);};
 
 /* ---------- search modal ---------- */
@@ -4590,36 +5907,61 @@ if(document.addEventListener&&$("smodal")&&$("smodal").addEventListener){let tq=
  const tile=([g,c,col])=>`<button class="st${tg.includes(g)?" on":""}" data-g="${g}" style="--ec:${col}" aria-pressed="${tg.includes(g)}"><i${THEME_ICON[g]?' class="tsv"':""}>${THEME_ICON[g]?`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${THEME_ICON[g]}</svg>`:c}</i><span>${g}</span></button>`;
  const SIC={cat:'<path d="M6 9h28M9 13h22M12 13v22M28 13v22M10 22h20"/><path d="M4 7q16-4 32 0"/>',attr:'<circle cx="20" cy="20" r="15"/><path d="M20 7l11.3 19.5H8.7zM20 33L8.7 13.5h22.6z"/><circle cx="20" cy="20" r="4"/>',ny:'<circle cx="20" cy="20" r="14"/><path d="M10 21c3.3-4 6.7-4 10 0s6.7 4 10 0"/><path d="M14 14.5c2-2.2 4-2.2 6 0s4 2.2 6 0" opacity=".6"/>',theme:'<path d="M20 34C8 25 4 18 7 12c3-5 10-5 13 1 3-6 10-6 13-1 3 6-1 13-13 22z"/><path d="M20 13l3 8-3 6-3-6z"/>'};
  const shd=(k,t,s)=>`<div class="shd"><svg viewBox="0 0 40 40" aria-hidden="true">${SIC[k]}</svg><h3><span class="dia"></span>${t}</h3><p>${s}</p></div>`;
- const ssel=()=>{const o=[...(tn?[tn]:[]),...(tt!=="すべて"?[tt]:[]),...tat,...tg];const el=$("ssel");if(el)el.textContent="選択中："+(o.length?o.join("・"):"なし")};
- const SWIDE=()=>window.matchMedia&&matchMedia("(min-width:1000px)").matches;
- const draw=()=>{const ft=document.querySelector(".sbox footer");if(ft)ft.append($("sgo"),$("sreset"));$("sbody").innerHTML=`<h3 class="sqh"><span class="dia"></span>フリーワード</h3><input id="sq" type="search" placeholder="名前やキーワードでさがす" value="${esc(tq)}">
-<section class="sny">${shd("ny","今の状態・お悩み","今の気持ちから、カテゴリを横断して探す")}<div class="snyg">${NAYAMI.map(T=>`<button type="button" data-ny="${esc(T.name)}" aria-pressed="${T.name===tn}" style="--nc:${T.col}">${esc(T.name)}</button>`).join("")}</div></section>
+ const ssel=()=>{
+  const keepSubdivision=tt===tab&&tt!=="すべて";
+  const matches=selected({
+   query:tq,group:keepSubdivision?grp:grpOf(tt),category:tt,
+   subcategory:keepSubdivision?sub:"",detail:keepSubdivision?sub2:"",
+   themes:tg,attributes:tat,need:tn
+  });
+  $("search-hit-count").textContent=`該当 ${matches.length.toLocaleString("ja-JP")} 件`;
+const o=[...(tn?[tn]:[]),...(tt!=="すべて"?[tt]:[]),...tat,...tg];const el=$("ssel");if(el)el.textContent="選択中："+(o.length?o.join("・"):"なし")};
+ const draw=()=>{$("sbody").innerHTML=`<h3 class="sqh"><span class="dia"></span>フリーワード</h3><input id="sq" type="search" placeholder="名前やキーワードでさがす" value="${esc(tq)}">
+<section class="sny">${needPicker("modal",tn)}</section>
 <div class="scols"><section class="scol">${shd("cat","カテゴリ","どの世界から探すか")}<div class="scat">${TABS.map(([n])=>`<button data-c="${n}" aria-pressed="${n===tt}">${n}</button>`).join("")}</div></section>
 <section class="scol">${shd("attr","属性","惹かれるエネルギー")}<div class="sgrid attr">${ATTR.map(atile).join("")}</div></section>
 <section class="scol">${shd("theme","テーマ","今の自分と向き合う")}<div class="sgrid">${[...NE,...NT].map(tile).join("")}</div></section></div><p class="shint">属性・テーマは複数えらべます。属性はどれかに当てはまるもの、テーマはえらんだものすべてに当てはまるものを表示します。今の状態・お悩みは1つえらべます。${esc(DATA_SHARED.NAYAMI_NOTE||"")}</p>`;
   ssel();
-  if(SWIDE()){const q0=$("sq"),row=document.createElement("div");row.className="sqrow";q0.before(row);row.append(q0,$("sgo"),$("sreset"))}
-  $("sq").addEventListener("input",e=>{tq=e.target.value})};
- /* PCのトップページでは、検索窓のすぐ下にその場で開く（重ねて表示しない） */
- const inlineOK=()=>window.matchMedia&&matchMedia("(min-width:768px)").matches&&$("spsearch")&&!location.hash.slice(1);
- const open=()=>{const m=$("smodal");if(!m.hidden&&m.classList.contains("inline")){close();return}tat=[...ga];tq=q;tt=tab;tg=[...gs];tn=gn;
-  if(inlineOK()){$("spsearch").after(m);m.classList.add("inline");$("spcond").setAttribute("aria-expanded","true")}else{document.body.append(m);m.classList.remove("inline");document.documentElement.style.overflow="hidden"}
-  draw();m.hidden=false;setTimeout(()=>m.classList.add("show"),10);if(m.classList.contains("inline")){const r=m.getBoundingClientRect();if(r.top<70||r.top>innerHeight*.6)window.scrollTo({top:scrollY+$("spsearch").getBoundingClientRect().top-80,behavior:"smooth"})}};
- const close=()=>{const m=$("smodal");m.classList.remove("show");document.documentElement.style.overflow="";$("spcond")&&$("spcond").setAttribute("aria-expanded","false");if(m.classList.contains("inline")){m.hidden=true;return}setTimeout(()=>m.hidden=true,220)};
+  $("sq").addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.isComposing)$("sgo").click()});
+  $("sq").addEventListener("input",e=>{tq=e.target.value;ssel()})};
+ const setExp=v=>["spcond","ncond"].forEach(i=>{const b=$(i);b&&b.setAttribute("aria-expanded",String(v))});
+ const modal=$("smodal");
+ let previousOverflow="";
+ const open=()=>{
+  if(modal.open)return;
+  tat=[...ga];tq=q;tt=tab;tg=[...gs];tn=gn;
+  draw();previousOverflow=document.documentElement.style.overflow;
+  modal.showModal();modal.classList.add("show");setExp(true);
+  document.documentElement.style.overflow="hidden";
+  $("sbody").scrollTop=0;
+ };
+ const close=()=>{
+  if(!modal.open)return;
+  modal.classList.remove("show");modal.close();setExp(false);
+  document.documentElement.style.overflow=previousOverflow;
+ };
+ modal.addEventListener("cancel",ev=>{ev.preventDefault();close()});
+ window.addEventListener("hashchange",close);
  document.addEventListener("click",e=>{if(e.target.closest("[data-open-s]")){e.preventDefault();open();return}
   const rma=e.target.closest("[data-rma]");if(rma){setA(ga.filter(x=>x!==rma.dataset.rma));list();return}
   if(e.target.closest("[data-rmn]")){gn="";renderTabs();list();return}
   const rm=e.target.closest("[data-rm]");if(rm){const v=rm.dataset.rm;if(v==="q")q="";else setG(gs.filter(x=>x!==v));list();return}});
  $("smodal").addEventListener("click",e=>{if(e.target===e.currentTarget||e.target.closest("[data-close-s]")){close();return}
+  if(toggleNeed(e))return;
   const bn=e.target.closest(".snyg button[data-ny]");if(bn){tn=tn===bn.dataset.ny?"":bn.dataset.ny;$("sbody").querySelectorAll(".snyg button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.ny===tn));ssel();return}
   const ba=e.target.closest(".st.sa");if(ba){const g=ba.dataset.a;tat=tat.includes(g)?tat.filter(x=>x!==g):[...tat,g];ba.classList.toggle("on");ba.setAttribute("aria-pressed",tat.includes(g));ssel();return}
   const b=e.target.closest(".st");if(b){const g=b.dataset.g;tg=tg.includes(g)?tg.filter(x=>x!==g):[...tg,g];b.classList.toggle("on");b.setAttribute("aria-pressed",tg.includes(g));ssel();return}
   const c=e.target.closest(".scat button");if(c){tt=c.dataset.c;$("sbody").querySelectorAll(".scat button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.c===tt));ssel()}});
  $("sreset").addEventListener("click",()=>{tat=[];tq="";tt="すべて";tg=[];tn="";draw()});
- $("sgo").addEventListener("click",()=>{vdLeaveFav();setA(tat);q=tq;setG(tg);gn=tn;if(tab!==tt){tab=tt;sub="";sub2="";grp=tt==="すべて"?"すべて":grpOf(tt)}save();close();
+ $("sgo").addEventListener("click",()=>{vdLeaveFav();setA(tat);q=tq;setG(tg);gn=tn;if(tab!==tt||tt==="すべて"){tab=tt;sub="";sub2="";grp=tt==="すべて"?"すべて":grpOf(tt)}save();close();
   const go=()=>{renderTabs();list();const t=window.matchMedia&&matchMedia("(min-width:768px)").matches?$("count"):document.querySelector(".tabbar");t&&t.scrollIntoView({behavior:"smooth",block:"start"})};
   if(location.hash.slice(1)){location.hash="";setTimeout(go,60)}else go()});
- document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("smodal").hidden)close()});}
+
+ /* ヘッダーの検索窓（PC）：トップの検索と同じ動きにする。ほかのページではトップに戻ってから探す */
+ const nf=$("nsearch"),nq=$("nq");
+ if(nf&&nq){const toTop=f=>{if($("spsearch")&&!location.hash.slice(1))f();else{location.hash="";setTimeout(()=>$("spsearch")&&f(),60)}};
+  nq.addEventListener("input",()=>{const sq=$("spq");if(sq&&!location.hash.slice(1)){sq.value=nq.value;sq.dispatchEvent(new Event("input"))}});
+  nf.addEventListener("submit",ev=>{ev.preventDefault();const v=nq.value;nq.blur();toTop(()=>{const sq=$("spq");sq.value=v;$("spsearch").requestSubmit()})})}}
 document.addEventListener("click",ev=>{
  const button=ev.target.closest("[data-vd-fav]");
  if(button){
@@ -4655,7 +5997,7 @@ const colorThemeToggle=$("color-theme-toggle");
 if(colorThemeToggle&&!colorThemeToggle.hidden){
  const themeRoot=document.documentElement;
  try{
-  if(localStorage.getItem("yaoyorozu-color-theme")==="light")themeRoot.dataset.theme="light";
+  if((localStorage.getItem("yaoyorozu-color-theme") || (matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light"))==="light")themeRoot.dataset.theme="light";
  }catch(_){}
  const updateThemeButton=()=>{
   const isLight=themeRoot.dataset.theme==="light";
@@ -4685,6 +6027,24 @@ if(backToTop){
 }
 /* 画面幅がスマートフォン版とPC版の境目をまたいだら、一覧・詳細を描き直す */
 if(SP_MQ&&SP_MQ.addEventListener)SP_MQ.addEventListener("change",()=>{if($("cards")){renderTabs();list();paintTop()}else if(location.hash.slice(1))route()});
+
+// ページ上の検索窓がナビの下から外れたとき、ヘッダーから検索できるようにする。
+function syncHeaderSearch() {
+ const primarySearch=$("spsearch");
+ const logo=document.querySelector("body > nav .logo");
+ const headerSearch=$("nsearch");
+ if(!logo||!headerSearch)return;
+ const primaryVisible=primarySearch?.getClientRects().length &&
+  primarySearch.getBoundingClientRect().bottom > logo.getBoundingClientRect().bottom &&
+  primarySearch.getBoundingClientRect().top < window.innerHeight;
+ document.body.classList.toggle("header-search-visible",!primaryVisible||headerSearch.matches(":focus-within"));
+}
+window.addEventListener("scroll",syncHeaderSearch,{passive:true});
+window.addEventListener("resize",syncHeaderSearch);
+window.addEventListener("hashchange",()=>requestAnimationFrame(syncHeaderSearch));
+$("fav-open")?.addEventListener("click",()=>requestAnimationFrame(syncHeaderSearch));
+$("spnav")?.addEventListener("click",()=>requestAnimationFrame(syncHeaderSearch));
+$("nsearch")?.addEventListener("focusout",()=>requestAnimationFrame(syncHeaderSearch));
 route();
 }
 },err=>{console.error(err);const a=document.getElementById("app");if(a)a.innerHTML='<main class="wrap"><p>データを読み込めませんでした。ページを再読み込みしてください。</p></main>'});
