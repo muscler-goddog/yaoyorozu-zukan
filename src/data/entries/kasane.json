@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "下総国羽生村で、醜いことを嫌われて夫に殺された累の霊が、何十年もあとに一族の娘にとりついて苦しめたという話です。若い僧の祐天が念仏を唱え、とりついた霊たちを成仏させて娘を救いました。1690年の『死霊解脱物語聞書』に記録され、のちに歌舞伎や落語の『真景累ヶ淵』など多くの作品のもとになりました。",
-"secs": [],
+"secs": [["1672年の祐天","『死霊解脱物語聞書』によると、寛文12年（1672年）、羽生村の百姓の娘きくに累の霊がとりつき、苦しめていました。祐天上人が念仏を唱えて、累の霊を成仏させたと記されています。"],["円朝の『真景累ヶ淵』","幕末から明治の落語家、三遊亭円朝は、この話をもとに長編の怪談噺『真景累ヶ淵』をつくり、聞き手を恐れさせました。"]],
 "rel": [["ゆかりの存在",[["お岩","同じく怨霊の怪談","oiwa"],["阿弥陀如来","念仏で救いをもたらす仏","amida"]]]],
 "src": "『死霊解脱物語聞書』（1690年）、法蔵寺の伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Ukiyo-e inspired yokai painting with muted colors, eerie but not gory, Kasane, a vengeful ghost by a misty riverbank being calmed by a young monk chanting with prayer beads, original design not based on any manga, anime, film or game, no text. --ar 3:4",

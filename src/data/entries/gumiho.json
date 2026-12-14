@@ -16,7 +16,7 @@
 "cards": [["見","見抜く力","本当の姿を知る","#c05a3a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "朝鮮半島の伝承で、千年生きた狐が九本の尾をもち、美しい女に化けたものです。人間になるために人の肝を食べようとする恐ろしい存在として語られる一方、人間になりたいと願う切ない姿で描かれることもあり、今でもドラマなどの題材になっています。",
-"secs": [],
+"secs": [["『山海経』の九尾の狐","中国の古い地理書『山海経』には、青丘という国に九つの尾をもつ狐がいて、人を食べるが、その肉を食べた人は毒にあたらないと書かれています。のちの中国では、王が徳をもって治めたときに現れる吉兆ともされました。"],["日本の九尾の狐","日本では、鳥羽上皇に仕えた美女・玉藻前が九尾の狐の化身とされ、退治されたのち、栃木県那須の殺生石になったと語られます。"]],
 "rel": [["ゆかりの存在",[["九尾の狐","日本・中国の九尾の狐","kyubi"],["狐狸精","中国の狐の精","korisei"]]]],
 "src": "朝鮮半島の昔話・民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Gumiho, a beautiful woman in a pale hanbok with nine luminous fox tails behind her under a full moon in a Korean mountain forest, original design not based on any manga, anime, film or game, no text. --ar 3:4",

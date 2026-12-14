@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "『古事記』で、黄泉の国のイザナミの姿を見てしまったイザナギを追いかけた女の鬼です。イザナミの命令で追ってきた醜女に対し、イザナギが髪飾りを投げると山ぶどうに、櫛を投げるとたけのこに変わり、醜女がそれを食べている間に逃げのびました。名前の「醜（しこ）」は強く恐ろしいという意味です。",
-"secs": [],
+"secs": [["桃で追い払う","『古事記』では、黄泉の国から逃げるイザナギを、黄泉醜女に続いて、雷神と黄泉の軍勢が追ってきました。イザナギが黄泉比良坂のふもとにあった桃の実を投げると、追手はみな逃げ帰ったと語られます。"],["千引の岩","桃のおかげで逃げ切ったイザナギは、最後に千人でやっと動かせる大きな岩で黄泉比良坂をふさぎました。この岩をはさんで、イザナギとイザナミは別れの言葉をかわしたとされます。"]],
 "rel": [["ゆかりの存在",[["伊邪那岐命","追われた神","izanagi"],["伊邪那美命","追っ手を放った女神","izanami"],["黄泉の国","冥界・死後世界","yomi"]]]],
 "src": "『古事記』上巻、『日本書紀』神代上。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Ukiyo-e inspired yokai painting with muted colors, eerie but not gory, Yomotsu-shikome, fierce hag-like women of the underworld chasing through a dark cave, grapes and bamboo shoots on the ground, original design not based on any manga, anime, film or game, no text. --ar 3:4",

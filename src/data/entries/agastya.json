@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "『リグ・ヴェーダ』の賛歌の作者とされる聖仙で、小さな体に大きな力をもつと語られます。神々を困らせる悪魔が海に隠れたとき、海の水を飲みほして神々に倒させたといい、伸び続けて太陽の道をふさいだヴィンディヤ山を、自分が戻るまで低くしていろと命じて南へ渡ったとも伝わります。『ラーマーヤナ』ではラーマに神の武器を授けました。南インドではタミル文化の祖として崇められます。",
-"secs": [],
+"secs": [["カノープスの星","インドでは、竜骨座の恒星カノープスを「アガスティヤ」と呼びます。南の空に低く現れる星で、聖仙が南へ向かった話と結びつけられています。"],["東南アジアに広がった信仰","インドネシアのジャワ島では、アガスティヤは「バタラ・グル」とも呼ばれ、中部ジャワのプランバナン寺院のシヴァ堂にも彼をまつる部屋があります。"]],
 "rel": [["ゆかりの存在",[["ラーマ","武器を授けた英雄","rama"],["七聖仙","並び称される聖仙たち","saptarishi"]]]],
 "src": "『リグ・ヴェーダ』、『ラーマーヤナ』森林の巻、『マハーバーラタ』森林の巻。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Agastya, a short powerful sage with a water pot drinking the ocean, sea creatures exposed, a mountain bowing in the distance, original design not based on any manga, anime, film or game, no text. --ar 3:4",

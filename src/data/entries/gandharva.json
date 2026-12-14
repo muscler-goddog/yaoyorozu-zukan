@@ -16,7 +16,7 @@
 "cards": [["楽","音楽","心をうるおす調べ","#c08ab0"],["縁","縁結び","よい出会い","#d6489a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "神々の宴で音楽を奏でる天の楽師です。香りを食べて生きるともいわれ、天女アプサラスとともに歌と踊りで天界をにぎわせます。仏教では八部衆の乾闥婆となりました。",
-"secs": [],
+"secs": [["神々のソーマを守る者","『リグ・ヴェーダ』では、ガンダルヴァは天上で神々の飲み物ソーマを守る者として描かれ、天の水の中に住み、人の言葉や音楽にも深く関わるとされます。"],["蜃気楼と乾闥婆城","仏教では、海や空に現れる蜃気楼を「乾闥婆城（けんだつばじょう）」と呼び、実体のないもののたとえにしました。日本でもこの言葉が使われてきました。"]],
 "rel": [["ゆかりの存在",[["乾闥婆","仏教での姿","kendatsuba"],["アプサラス","伴侶の天女","apsaras"],["インドラ","仕える神","indra"]]]],
 "src": "『リグ・ヴェーダ』、『マハーバーラタ』、プラーナ文献（『バーガヴァタ・プラーナ』『ヴィシュヌ・プラーナ』ほか）、仏典。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, a graceful celestial musician of Indian mythology playing a veena among clouds of a heavenly palace, flowing silk, fragrant incense, original design not based on any manga, anime, film or game, no text. --ar 3:4",

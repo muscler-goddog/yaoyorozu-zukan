@@ -16,7 +16,7 @@
 "cards": [["地","大地の恵み","すべてを支える","#8a6a3a"],["健","健康","心と体","#3f9b3a"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "「広いもの」という名をもつ大地の母神で、天の父ディヤウスと対になって「天と地」と呼ばれました。プラーナ文献では、ヴィシュヌの化身ヴァラーハ（猪）が海に沈んだ大地を牙で持ち上げて救う話でも知られます。",
-"secs": [],
+"secs": [["大地讃歌","『アタルヴァ・ヴェーダ』第12巻の「大地讃歌」は、大地を母とたたえる長い詩で、「大地は母、私はその子」と歌います。インドの大地信仰を知る最古級の資料です。"],["王プリトゥの乳しぼり","プラーナ文献では、大地が作物を隠してしまったとき、王プリトゥが怒って追いつめ、牛の姿の大地から乳をしぼるように穀物や恵みを取り出したと語られます。「プリトヴィー」は、この王の名に由来する呼び名ともされます。"]],
 "rel": [["ゆかりの存在",[["地天","仏教での姿","chiten"],["ヴァラーハ","大地を救った化身","varaha"],["ディヤウス","夫","dyaus"],["ヴァスダーラー","菩薩","vasudhara"]]]],
 "src": "『リグ・ヴェーダ』、プラーナ文献（『バーガヴァタ・プラーナ』『ヴィシュヌ・プラーナ』ほか）",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Prithvi, a motherly Vedic earth goddess in green and ochre robes holding grain and flowers, fertile fields and mountains behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",

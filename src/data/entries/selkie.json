@@ -16,7 +16,7 @@
 "cards": [["帰","ふるさと","帰る場所を思う","#5a7a8a"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "スコットランド北方の島々などに伝わる、アザラシの姿をした海の民です。浜辺でアザラシの皮を脱ぐと美しい人の姿になり、男に皮を隠されたセルキーの女はその妻となって暮らします。けれども、いつか皮を見つけると、家族を残して海へ帰ってしまうと語られます。",
-"secs": [],
+"secs": [["『スール・スケリーの大セルキー』","スコットランドやイングランドに伝わるバラード「スール・スケリーの大セルキー」は、人間の女性との間に子をもうけたセルキーの男の物語で、イギリスの『チャイルド・バラッド』（113番）に収められた、セルキー伝承の代表的な歌です。"],["フェロー諸島のアザラシ女","フェロー諸島にも、浜で皮を脱いで踊るアザラシの女の話「コーパコナン（アザラシの妻）」があり、皮を隠した男の妻になって暮らす筋は、各地のセルキー伝承と共通します。"]],
 "rel": [["ゆかりの存在",[["人魚","海の女","ningyo"],["メロウ","妖怪","merrow"]]]],
 "src": "スコットランド・アイルランドの民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Selkie, a gentle woman stepping out of a sealskin on a rocky Orkney shore at dusk, seals in the waves, wistful mood, original design not based on any manga, anime, film or game, no text. --ar 3:4",

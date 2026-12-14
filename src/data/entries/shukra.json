@@ -16,7 +16,7 @@
 "cards": [["金","金星の力","金曜日の守り","#e0e0f0"],["縁","縁結び","よい出会い","#d6489a"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "アスラ（神々と争う一族）の師で、死者をよみがえらせる秘術をもっていたと語られます。インド占星術では、愛・美・芸術・豊かさを表す星とされます。",
-"secs": [],
+"secs": [["死者をよみがえらせる術","『マハーバーラタ』では、シュクラは死者を生き返らせる術「ムリタサンジーヴァニー」を知っており、神々の師ブリハスパティの子カチャがその術を学びにやってくる話が語られます。"],["金曜日と金星","インドの金曜日は「シュクラヴァーラ」と呼ばれ、金星を意味するシュクラの日です。インド占星術では、結婚や芸術、豊かさに関わる星として重んじられています。"]],
 "rel": [["ゆかりの存在",[["九曜","九つの星の神","kuyo"],["スーリヤ","九曜の中心の太陽","surya"]]]],
 "src": "プラーナ文献（『バーガヴァタ・プラーナ』『ヴィシュヌ・プラーナ』ほか）、インド占星術書。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, シュクラ (Śukra), the Navagraha deity of the planet Venus, seated on a celestial vehicle among stars, symbolic colors of the planet, original design not based on any manga, anime, film or game, no text. --ar 3:4",

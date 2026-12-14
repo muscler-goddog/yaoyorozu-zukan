@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "ヒンドゥー教の家庭では、庭や中庭にトゥラシー（ホーリーバジル）の鉢を置いて毎日拝みます。プラーナ文献では、トゥラシーはもとヴリンダーという貞淑な女性で、のちにこの植物に生まれ変わってヴィシュヌと結ばれたと語られます。ヴィシュヌへの供え物にはトゥラシーの葉が欠かせず、秋にはトゥラシーとヴィシュヌの結婚式が祝われます。",
-"secs": [],
+"secs": [["トゥラシーの結婚式","カールッティカ月の明るい半月の11日ごろから、トゥラシーとヴィシュヌ（聖石シャーリグラーマ）の結婚式「トゥラシー・ヴィヴァーハ」が行われます。この日から結婚の季節が始まるとされています。"],["家の中庭の聖なる植物","インドの多くの家庭では、中庭に「トゥラシー・ヴリンダーヴァン」という台座をつくってトゥラシーを植え、朝夕に水や灯明を供えてまわる習慣があります。"]],
 "rel": [["ゆかりの存在",[["ヴィシュヌ","結ばれた神","vishnu"],["クリシュナ","葉を供える神","krishna"],["ラクシュミー","化身とされることもある女神","lakshmi"]]]],
 "src": "『パドマ・プラーナ』『ブラフマヴァイヴァルタ・プラーナ』、インドの家庭の信仰。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Tulasi, a gentle green-clad goddess emerging from a sacred basil plant in a courtyard shrine, oil lamp and marigolds, original design not based on any manga, anime, film or game, no text. --ar 3:4",

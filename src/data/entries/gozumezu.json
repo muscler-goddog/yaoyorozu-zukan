@@ -16,7 +16,7 @@
 "cards": [["戒","戒め","行いを正す","#6a3a2a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "地獄で罪人を責める鬼の役人で、牛の頭をした「牛頭」と馬の頭をした「馬頭（中国では馬面）」の二人組です。仏典では「牛頭阿傍」の名で地獄の獄卒として出てきます。中国の民間信仰では、閻魔王のもとで死者の魂を冥府へ連れていく使いとされ、日本の地獄絵にもよく描かれました。",
-"secs": [],
+"secs": [["似た名前の別の存在","「馬頭」の名は、馬の頭を頭上にいただく仏「馬頭観音」にも使われますが、獄卒の馬頭とは別の存在です。「牛頭」も、疫病から人を守る神「牛頭天王」とは別の存在です。"],["地獄絵のなかで","日本では、平安時代から鎌倉時代にかけてつくられた地獄絵に、牛頭と馬頭が描かれます。罪人を責める鬼として、閻魔王の前に連れて行く役目をもつ姿が表されました。"]],
 "rel": [["ゆかりの存在",[["閻魔大王","地獄の王","enma"],["鬼","地獄の鬼","oni"],["黒白無常","同じく冥府の使い","kokubyakumujo"]]]],
 "src": "『五苦章句経』などの仏典、中国の民間信仰、日本の地獄絵。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Ox-Head and Horse-Face, two stern underworld guardians with ox and horse heads holding iron tridents before the gates of hell, red mist, original design not based on any manga, anime, film or game, no text. --ar 3:4",

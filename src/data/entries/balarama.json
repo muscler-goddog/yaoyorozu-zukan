@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "クリシュナの兄で、白い肌と怪力で知られ、すきとこん棒を武器にします。農業の守り神としても信仰され、大蛇シェーシャの化身ともされます。十化身の八番目にバララーマを数える伝承があります（仏陀を数える伝承もあります）。",
-"secs": [],
+"secs": [["ロヒニーの子","『バーガヴァタ・プラーナ』では、バララーマはデーヴァキーのお腹に宿った胎児が、ヨーガマーヤーの力でロヒニーの胎内に移されて生まれたとされます。そのため「サンカルシャナ（引き寄せられた者）」とも呼ばれます。"],["すきをもつ者","バララーマは「ハラダラ（すきをもつ者）」とも呼ばれ、農民の守り神でもあります。ヤムナー川を呼び寄せたとき、すきで川を引き寄せたと語られます。"]],
 "rel": [["ゆかりの存在",[["ヴィシュヌ","化身のもと","vishnu"],["ヴィシュヌの十化身","十化身","dashavatara"],["クリシュナ","弟","krishna"]]]],
 "src": "プラーナ文献（『バーガヴァタ・プラーナ』『ヴィシュヌ・プラーナ』ほか）",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Balarama, the fair-skinned elder brother of Krishna holding a plough and mace, blue robes, strong and gentle, original design not based on any manga, anime, film or game, no text. --ar 3:4",
