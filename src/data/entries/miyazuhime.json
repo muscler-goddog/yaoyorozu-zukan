@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "尾張の豪族の娘で、東国を平らげて戻った日本武尊と結婚しました。日本武尊は草薙剣を宮簀媛のもとに置いたまま伊吹山の神を討ちに出かけ、そのまま亡くなってしまいます。宮簀媛は剣を大切にまつり続け、これが熱田神宮の始まりと伝わります。",
-"secs": [],
+"secs": [["歌のやりとり","『古事記』には、倭建命が宮簀媛（美夜受比売）のもとを訪れた際、互いに歌を交わす場面があります。日本武尊の物語の中でも、旅の途中の恋を語る名場面として知られます。"],["草薙剣と熱田神宮","宮簀媛がまつった草薙剣は、三種の神器の一つで、今も名古屋市の熱田神宮に神体としてまつられています。熱田神宮の境外にある氷上姉子神社は、宮簀媛の館があった場所に建つと伝えられています。"]],
 "rel": [["ゆかりの存在",[["日本武尊","夫","yamatotakeru"],["草薙剣","まつり続けた剣","kusanagi"]]]],
 "src": "『古事記』景行天皇記、『日本書紀』景行天皇紀、熱田神宮の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Miyazuhime, a noble Owari princess in ancient robes reverently enshrining a sacred sword wrapped in cloth, solemn and loyal, original design not based on any manga, anime, film or game, no text. --ar 3:4",

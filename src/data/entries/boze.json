@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "トカラ列島の悪石島で、盆の終わりに現れる来訪神です。ビロウの葉をまとい大きな面をつけた三体のボゼが、ボゼマラという棒の先の赤土を人々にこすりつけて回ります。赤土をつけられると悪霊がはらわれ、女性は子宝に恵まれるとも言われます。ボゼが去ると盆が明けます。",
-"secs": [],
+"secs": [["ユネスコ無形文化遺産","悪石島のボゼは、2018年にユネスコ無形文化遺産「来訪神：仮面・仮装の神々」の一つとして登録されました。"],["盆の終わりの神","ボゼは、盆の行事のしめくくりに集落の広場に現れ、ボゼが去ると盆が明けるとされます。島の人々が長く守り伝えてきた行事で、国の重要無形民俗文化財にも指定されています。"]],
 "rel": [["ゆかりの存在",[["トシドン","同じく鹿児島の来訪神","toshidon"],["パーントゥ","泥を塗る来訪神","paantu"]]]],
 "src": "悪石島のボゼの伝承、文化庁の資料。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Boze, three masked visiting deities with huge ears and striped red-black faces in palm-leaf costumes chasing laughing villagers, southern island summer, original design not based on any manga, anime, film or game, no text. --ar 3:4",

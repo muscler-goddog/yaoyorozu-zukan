@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "大晦日の夜、男鹿半島の家々を「泣ぐ子はいねがー、怠け者はいねがー」と叫びながら訪れる来訪神です。囲炉裏にばかりあたっている怠け者の手足にできる火型（ナモミ）をはぎ取るという意味から名前がついたとされます。家の主人は神としてもてなし、なまはげは家族の無病息災や豊作を約束して帰っていきます。",
-"secs": [],
+"secs": [["重要無形民俗文化財","「男鹿のナマハゲ」は、1978年に国の重要無形民俗文化財に指定されました。さらに2018年には、ほかの来訪神行事とあわせて、ユネスコ無形文化遺産に登録されました。"],["訪問の作法","ナマハゲが家に入ると、主人はお酒や料理を出して、ていねいにもてなします。なまはげは「悪い子はいないか」とたずねたあと、家族の無病息災を祈って帰ります。"]],
 "rel": [["ゆかりの存在",[["アマメハギ","同じ「火型をはぐ」来訪神","amamehagi"],["鬼","姿の似た存在","oni"]]]],
 "src": "男鹿のナマハゲの伝承、文化庁「来訪神：仮面・仮装の神々」の資料。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Namahage, a fierce red-faced masked visiting deity in a straw cape holding a wooden blade at the door of a snowy Akita farmhouse on New Year's Eve, protective not cruel, original design not based on any manga, anime, film or game, no text. --ar 3:4",

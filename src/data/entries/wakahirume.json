@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『日本書紀』で、高天原の斎服殿（いみはたどの）で神の衣を織っていたときに、須佐之男命が投げこんだ馬に驚いて機から落ち、亡くなったと語られる女神です。これを知った天照大神は天岩戸にこもりました。のちに神功皇后の前に現れて「活田長峡国（いくたのながおのくに）にいたい」と告げ、これが神戸の生田神社の始まりとされます。天照大神の幼い名、妹神などとする説があります。",
-"secs": [],
+"secs": [["神戸の由来","生田神社は、古代に朝廷から神戸（かんべ）と呼ばれる神社専用の領地を与えられており、これが地名「神戸（こうべ）」のもとになったといわれます。"],["生田の森","生田神社の森は、源平の一ノ谷の戦い（1184年）の舞台の一つで、『平家物語』にも名が見える古い森です。"]],
 "rel": [["ゆかりの神",[["天照大御神","幼い名・妹神などとする説がある","amaterasu"],["須佐之男命","斎服殿に馬を投げこんだ神","susanoo"],["丹生都比売大神","同じ神とする説（丹生都比売神社）","niutsuhime"]]]],
 "src": "『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Wakahirume, a young sun goddess weaving sacred white cloth at a celestial loom, soft dawn light, threads of gold, original design not based on any manga, anime, film or game, no text. --ar 3:4",
