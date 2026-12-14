@@ -41,9 +41,11 @@ function kawara(b,m){
 export function chumon(scene,lib,p,solids){
   const Z=-14,X=center(Z),Y=grade(Z);
   const b=new Workshop(scene,'中門・霞の楼',X,Y,Z);
-  const red=p.red.clone();red.color.multiplyScalar(1.08);
-  const edge=p.edge.clone();edge.color.set(0x195346);
-  const m={...p,edge,red,shu:red,beni:p.red,raden:p.edge,lime:p.wall,gilt:p.gold,sugi:p.wood,hinoki:p.gold};
+  const red=p.red.clone();red.color.multiplyScalar(.69);
+  red.color.lerp(p.wood.color,.32);
+  const gold=p.bronze.clone();gold.roughness=.78;
+  const edge=p.edge.clone();edge.color.set(0x273c32);
+  const m={...p,edge,red,gold,shu:red,beni:red,raden:p.edge,lime:p.wall,gilt:gold,sugi:p.wood,hinoki:p.wood};
   const hit=(x,z,hx,hz)=>solids.push({x:X+x,z:Z+z,hx,hz,r:0});
   const posts=[-6.9,-2.8,2.8,6.9];
   b.box(m.wood,0,5.08,0,15.8,.23,5.94);
@@ -80,7 +82,7 @@ export function chumon(scene,lib,p,solids){
       b.box(m.stone,x,.03,z,4.08,.39,.48);
       for(let j=-10;j<=10;j++){
         b.box(m.edge,x+j*.168,.79,z,.106,1.2,.098);
-        b.cyl(m.gold,x+j*.168,1.39,z,.059,.051);
+
       }
       for(const h of [.46,1.12])b.box(red,x,h,z,4,.125,.18);
       hit(x,z,2,.23);
@@ -100,7 +102,7 @@ export function chumon(scene,lib,p,solids){
       for(let j=-n;j<=n;j++){
         const u=j*len/n;
         rail(u,5.69,.101,.99,.104,red);
-        if(j%2===0)rail(u,6.21,.126,.098,.136,m.gold);
+        if(j%2===0)rail(u,6.21,.126,.098,.136,m.black);
       }
     }
   }

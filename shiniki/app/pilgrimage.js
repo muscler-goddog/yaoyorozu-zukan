@@ -70,16 +70,9 @@ export function pilgrimage(scene,lib,solids){
   const batch=new Batches(scene,28);
   const rock=new T.BoxGeometry();
   const wall=new T.MeshStandardMaterial({map:lib.maps.rock,normalMap:lib.maps['rock-n'],roughness:.87});
-  const cap=new T.MeshStandardMaterial({map:lib.maps.moss,color:0x91ac72});
   for(const s of sides){
-    for(let z=-7;z<143;z+=.87){
-      const x=center(z)+s*3.32;
-      if(stream(z)<5.7||branch(x,z)||z%24>19||z<0||z>139)continue;
-      const y=terrain(x,z),angle=Math.atan2(center(z+.5)-center(z-.5),1);
-      for(let j=0;j<3;j++)batch.put(rock,wall,x,y+.23*j,z,.56,.245,.87,angle,random(.46,.9),true,random(-.041,.041));
-      batch.put(rock,cap,x,y+.61,z,.59,random(.064,.135),.9,angle,random(.65,1.1));
-      hits(x,z,.28,.43);
-    }
+    // Skip the retired wall's random samples to preserve monument locations.
+    for(let n=s<0?920:944;n>0;n--)random();
     for(let z=-3;z<142;z+=random(5,10)){
       const count=Math.floor(random(3,8));
       for(let j=0;j<count;j++){

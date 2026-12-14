@@ -3,7 +3,7 @@ import {X,Z,floorHeight as storey} from './daido-plan.js';
 
 // Filtered wind. No external audio assets.
 export function soundscape(){
-  let ctx,master,wind,noise,filter,water,nextBell=8,nextBird=3;
+  let ctx,master,wind,noise,filter,water,nextBell=8,nextBird=3,nextStep=0;
   function tone(start,hz,end,duration,volume){
     const voice=ctx.createOscillator(),env=gain(master,0);
     voice.frequency.setValueAtTime(hz,start);
@@ -48,6 +48,17 @@ export function soundscape(){
     const depth=room*(.5+.5*smooth(1,-12,z));
     const now=ctx.currentTime;
     water.gain.setTargetAtTime(.034*(1-smooth(0,18,stream(p.z))),now,.34);
+    const speed=Math.hypot(p.vx,p.vz);
+    if(p.grounded&&speed>.65&&now>=nextStep){
+      const step=source(),env=gain(master,0),low=ctx.createBiquadFilter();
+      low.frequency.value=wood?470:710;
+      step.connect(low).connect(env);
+      env.gain.linearRampToValueAtTime(.016,now+.009);
+      env.gain.exponentialRampToValueAtTime(.0001,now+.14);
+      step.start(now,now%4,.15);
+      step.onended=()=>env.disconnect();
+      nextStep=now+Math.max(.26,1.38/speed);
+    }
     if(now>nextBell){
       for(const [hz,level] of [[147,.031],[148,.014],[320,.009],[439,.005]])tone(now,hz,hz,11,level);
       nextBell=now+69;

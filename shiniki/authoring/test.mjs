@@ -41,7 +41,7 @@ import {pilgrimage} from '../app/pilgrimage.js';
 import {chumon} from '../app/chumon.js';
 import {forest} from '../app/forest.js';
 const scene=new T.Scene(),solids=[];
-const mats=Object.fromEntries(['ground','paving','rock','bark','grass','fern','needles','monument','red','wall','tile','gold','black','edge','wood','stone'].map(n=>[n,new T.MeshBasicMaterial()]));
+const mats=Object.fromEntries(['ground','paving','rock','bark','grass','fern','needles','monument','red','wall','tile','gold','bronze','black','edge','wood','stone'].map(n=>[n,new T.MeshBasicMaterial()]));
 const lib={maps:{wood:null,rock:null,'rock-n':null,moss:null},mats,gate:new T.Group(),lamp:new T.Group(),imprint(){}};
 landscape(scene,lib,cfg,solids);
 pilgrimage(scene,lib,solids);
