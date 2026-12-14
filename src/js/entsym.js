@@ -86,12 +86,12 @@ const ES_RULES=[
  ["galaxy",/銀河|宇宙|星雲/],["planet",/惑星|衛星|天体/],["constellation",/星座/],["star",/星|北斗|妙見|すばる|シリウス/],["cloud",/雲|天空|空の/],
  ["heart",/愛|恋|縁結び|ご縁|アフロディーテ|ヴィーナス|エロス/],["eye",/目|眼|千里/],["ghost",/幽霊|怨霊|亡霊|悪霊|死霊|怨|お化け|化け/],["wing",/天使|翼|羽/],["trident",/悪魔|魔王|ソロモン|ゴエティア|地獄|堕天/]
 ];
-const ES_KIND={"仏":"lotus","神":"torii","世界の神話":"crown","妖怪":"ghost","悪魔":"trident","花":"flower","神獣・霊獣":"dragon","星座":"constellation","惑星":"planet","パワーストーン":"gem","天使":"halo","神使":"dog","数字":"number","宇宙的存在":"galaxy","図形":"shape","神具・法具":"tool","縁起物":"lucky","チャクラ":"chakra","音・周波数":"note","気・オーラ":"aura"};
+const ES_KIND={"仏":"lotus","神":"torii","世界の神話":"crown","妖怪":"ghost","悪魔":"trident","花":"flower","神獣・霊獣":"dragon","星座":"constellation","惑星":"planet","パワーストーン":"gem","天使":"halo","神使":"dog","数字":"number","宇宙的存在":"galaxy","図形":"shape","神具・法具":"tool","縁起物":"lucky","チャクラ":"chakra","音・周波数":"note","気・オーラ":"aura","天界・神域":"cloud","浄土・仏国土":"lotus","冥界・死後世界":"skull","地獄・刑罰世界":"fire","理想郷・楽園":"flower","魔境・精霊界":"mountain","狭間・境界領域":"torii","宇宙・世界構造":"galaxy"};
 const ES_BUDDHA=[["vajra",/明王|金剛|密教|不動|愛染/],["staff",/地蔵|錫杖/],["pagoda",/塔|舎利/]];
 const esCache=new Map();
 const entSymKey=e=>{if(esCache.has(e.id))return esCache.get(e.id);const k=e.kind;let v=e.id==="dainichi"?"sun":null;
  const own=ES_KIND[k];
- if(k==="花"||k==="パワーストーン"||k==="星座"||k==="惑星"||k==="数字"||k==="図形"||k==="チャクラ"||k==="音・周波数"||k==="気・オーラ")v=own;
+ if(k==="花"||k==="パワーストーン"||k==="星座"||k==="惑星"||k==="数字"||k==="図形"||k==="チャクラ"||k==="音・周波数"||k==="気・オーラ"||IKAI.includes(k))v=own;
  if(!v){for(const[i,re]of ES_RULES)if(re.test(e.name)){v=i;break}}
  if(!v&&k==="仏"){for(const[i,re]of ES_BUDDHA)if(re.test(e.name+e.tags.join(" "))){v=i;break}}
  if(!v){const t=[...e.tags,e.short||""].join(" ");for(const[i,re]of ES_RULES)if(re.test(t)){v=i;break}}

@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "『十王経』によれば、三途の川を渡ってきた死者の衣を奪衣婆がはぎ取り、懸衣翁がそれを衣領樹の枝にかけます。罪が重いほど枝が深くしなるとされ、その結果が初江王に報告されるといいます。奪衣婆ほど像は多くありません。",
 "secs": [],
-"rel": [["ゆかりの存在",[["奪衣婆","相棒の老婆","datsueba"],["初江王","報告を受ける王","shokoo"],["十王","冥界の王たち","juo"]]]],
+"rel": [["ゆかりの存在",[["奪衣婆","相棒の老婆","datsueba"],["初江王","報告を受ける王","shokoo"],["十王","冥界の王たち","juo"],["三途の川","狭間・境界領域","sanzu"]]]],
 "src": "『地蔵菩薩発心因縁十王経』、十三仏信仰の資料、各寺院の十王図。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Ken'eo, an old man under a great tree by a misty underworld river hanging robes on branches to weigh sins, solemn and quiet, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化"],["執着"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "『古事記』で、黄泉の国のイザナミの姿を見てしまったイザナギを追いかけた女の鬼です。イザナミの命令で追ってきた醜女に対し、イザナギが髪飾りを投げると山ぶどうに、櫛を投げるとたけのこに変わり、醜女がそれを食べている間に逃げのびました。名前の「醜（しこ）」は強く恐ろしいという意味です。",
 "secs": [],
-"rel": [["ゆかりの存在",[["伊邪那岐命","追われた神","izanagi"],["伊邪那美命","追っ手を放った女神","izanami"]]]],
+"rel": [["ゆかりの存在",[["伊邪那岐命","追われた神","izanagi"],["伊邪那美命","追っ手を放った女神","izanami"],["黄泉の国","冥界・死後世界","yomi"]]]],
 "src": "『古事記』上巻、『日本書紀』神代上。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Ukiyo-e inspired yokai painting with muted colors, eerie but not gory, Yomotsu-shikome, fierce hag-like women of the underworld chasing through a dark cave, grapes and bamboo shoots on the ground, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],["恐れ"]],
