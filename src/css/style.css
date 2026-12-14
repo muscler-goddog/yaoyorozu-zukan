@@ -2317,3 +2317,17 @@ body.header-search-visible #nsearch{display:flex;align-items:center;gap:8px}
  --ink:#f2ead8;--mut:#c9c1b2;--gold:#e8cb8b;--line:#5c5241;
  color:var(--ink);border-color:var(--line)
 }
+
+/* 詳細ページ「テーマ」：シンボル付きのタグ（ダーク・ライト両対応） */
+.facts.prof .pk.th{display:inline-flex;align-items:center;gap:6px;margin:0 8px 8px 0;padding:4px 12px 4px 8px;border-radius:999px;font-size:14px;line-height:1.4;
+ color:var(--ink)!important;border:1px solid color-mix(in srgb,var(--tc) 65%,transparent)!important;
+ background:color-mix(in srgb,var(--tc) 16%,transparent)!important}
+.facts.prof .pk.th .thi{flex:none;width:20px;height:20px;color:color-mix(in srgb,var(--tc) 70%,#fff)}
+.facts.prof .pk.th.shd{background:color-mix(in srgb,var(--tc) 22%,#14111a)!important;color:#f3ece2!important;border-color:color-mix(in srgb,var(--tc) 70%,#fff 10%)!important}
+.facts.prof .pk.th.shd .thi{color:color-mix(in srgb,var(--tc) 55%,#fff)}
+.facts.prof a.pk.th:hover{border-color:var(--gold2)!important;background:color-mix(in srgb,var(--tc) 28%,transparent)!important}
+[data-theme="light"] .facts.prof .pk.th{color:var(--ink)!important;background:color-mix(in srgb,var(--tc) 12%,#fff)!important;border-color:color-mix(in srgb,var(--tc) 70%,#555)!important}
+[data-theme="light"] .facts.prof .pk.th .thi{color:color-mix(in srgb,var(--tc) 80%,#111)}
+[data-theme="light"] .facts.prof .pk.th.shd{background:color-mix(in srgb,var(--tc) 22%,#f4f1f5)!important;color:var(--ink)!important}
+[data-theme="light"] .facts.prof .pk.th.shd .thi{color:color-mix(in srgb,var(--tc) 85%,#000)}
+@media(max-width:600px){.facts.prof .pk.th{font-size:13px;padding:3px 10px 3px 7px}.facts.prof .pk.th .thi{width:18px;height:18px}}
