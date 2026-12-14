@@ -4,15 +4,23 @@ if(document.addEventListener&&$("smodal")&&$("smodal").addEventListener){let tq=
  const tile=([g,c,col])=>`<button class="st${tg.includes(g)?" on":""}" data-g="${g}" style="--ec:${col}" aria-pressed="${tg.includes(g)}"><i${THEME_ICON[g]?' class="tsv"':""}>${THEME_ICON[g]?`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${THEME_ICON[g]}</svg>`:c}</i><span>${g}</span></button>`;
  const SIC={cat:'<path d="M6 9h28M9 13h22M12 13v22M28 13v22M10 22h20"/><path d="M4 7q16-4 32 0"/>',attr:'<circle cx="20" cy="20" r="15"/><path d="M20 7l11.3 19.5H8.7zM20 33L8.7 13.5h22.6z"/><circle cx="20" cy="20" r="4"/>',ny:'<circle cx="20" cy="20" r="14"/><path d="M10 21c3.3-4 6.7-4 10 0s6.7 4 10 0"/><path d="M14 14.5c2-2.2 4-2.2 6 0s4 2.2 6 0" opacity=".6"/>',theme:'<path d="M20 34C8 25 4 18 7 12c3-5 10-5 13 1 3-6 10-6 13-1 3 6-1 13-13 22z"/><path d="M20 13l3 8-3 6-3-6z"/>'};
  const shd=(k,t,s)=>`<div class="shd"><svg viewBox="0 0 40 40" aria-hidden="true">${SIC[k]}</svg><h3><span class="dia"></span>${t}</h3><p>${s}</p></div>`;
- const ssel=()=>{const o=[...(tn?[tn]:[]),...(tt!=="すべて"?[tt]:[]),...tat,...tg];const el=$("ssel");if(el)el.textContent="選択中："+(o.length?o.join("・"):"なし")};
+ const ssel=()=>{
+  const keepSubdivision=tt===tab&&tt!=="すべて";
+  const matches=selected({
+   query:tq,group:keepSubdivision?grp:grpOf(tt),category:tt,
+   subcategory:keepSubdivision?sub:"",detail:keepSubdivision?sub2:"",
+   themes:tg,attributes:tat,need:tn
+  });
+  $("search-hit-count").textContent=`該当 ${matches.length.toLocaleString("ja-JP")} 件`;
+const o=[...(tn?[tn]:[]),...(tt!=="すべて"?[tt]:[]),...tat,...tg];const el=$("ssel");if(el)el.textContent="選択中："+(o.length?o.join("・"):"なし")};
  const draw=()=>{$("sbody").innerHTML=`<h3 class="sqh"><span class="dia"></span>フリーワード</h3><input id="sq" type="search" placeholder="名前やキーワードでさがす" value="${esc(tq)}">
-<section class="sny">${shd("ny","今の状態・お悩み","今の気持ちから、カテゴリを横断して探す")}${needPicker("modal",tn)}</section>
+<section class="sny">${needPicker("modal",tn)}</section>
 <div class="scols"><section class="scol">${shd("cat","カテゴリ","どの世界から探すか")}<div class="scat">${TABS.map(([n])=>`<button data-c="${n}" aria-pressed="${n===tt}">${n}</button>`).join("")}</div></section>
 <section class="scol">${shd("attr","属性","惹かれるエネルギー")}<div class="sgrid attr">${ATTR.map(atile).join("")}</div></section>
 <section class="scol">${shd("theme","テーマ","今の自分と向き合う")}<div class="sgrid">${[...NE,...NT].map(tile).join("")}</div></section></div><p class="shint">属性・テーマは複数えらべます。属性はどれかに当てはまるもの、テーマはえらんだものすべてに当てはまるものを表示します。今の状態・お悩みは1つえらべます。${esc(DATA_SHARED.NAYAMI_NOTE||"")}</p>`;
   ssel();
   $("sq").addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.isComposing)$("sgo").click()});
-  $("sq").addEventListener("input",e=>{tq=e.target.value})};
+  $("sq").addEventListener("input",e=>{tq=e.target.value;ssel()})};
  const setExp=v=>["spcond","ncond"].forEach(i=>{const b=$(i);b&&b.setAttribute("aria-expanded",String(v))});
  const modal=$("smodal");
  let previousOverflow="";
@@ -86,7 +94,7 @@ const colorThemeToggle=$("color-theme-toggle");
 if(colorThemeToggle&&!colorThemeToggle.hidden){
  const themeRoot=document.documentElement;
  try{
-  if(localStorage.getItem("yaoyorozu-color-theme")==="light")themeRoot.dataset.theme="light";
+  if((localStorage.getItem("yaoyorozu-color-theme") || (matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light"))==="light")themeRoot.dataset.theme="light";
  }catch(_){}
  const updateThemeButton=()=>{
   const isLight=themeRoot.dataset.theme==="light";
@@ -116,3 +124,21 @@ if(backToTop){
 }
 /* 画面幅がスマートフォン版とPC版の境目をまたいだら、一覧・詳細を描き直す */
 if(SP_MQ&&SP_MQ.addEventListener)SP_MQ.addEventListener("change",()=>{if($("cards")){renderTabs();list();paintTop()}else if(location.hash.slice(1))route()});
+
+// ページ上の検索窓がナビの下から外れたとき、ヘッダーから検索できるようにする。
+function syncHeaderSearch() {
+ const primarySearch=$("spsearch");
+ const logo=document.querySelector("body > nav .logo");
+ const headerSearch=$("nsearch");
+ if(!logo||!headerSearch)return;
+ const primaryVisible=primarySearch?.getClientRects().length &&
+  primarySearch.getBoundingClientRect().bottom > logo.getBoundingClientRect().bottom &&
+  primarySearch.getBoundingClientRect().top < window.innerHeight;
+ document.body.classList.toggle("header-search-visible",!primaryVisible||headerSearch.matches(":focus-within"));
+}
+window.addEventListener("scroll",syncHeaderSearch,{passive:true});
+window.addEventListener("resize",syncHeaderSearch);
+window.addEventListener("hashchange",()=>requestAnimationFrame(syncHeaderSearch));
+$("fav-open")?.addEventListener("click",()=>requestAnimationFrame(syncHeaderSearch));
+$("spnav")?.addEventListener("click",()=>requestAnimationFrame(syncHeaderSearch));
+$("nsearch")?.addEventListener("focusout",()=>requestAnimationFrame(syncHeaderSearch));

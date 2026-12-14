@@ -142,6 +142,11 @@ const tarotArtPaths={
  "major-2":"img/tarot-high-priestess_l.webp",
  "major-3":"img/tarot-empress_l.webp"
 };
+// ビルド済みの絵がある札だけを登録し、未収録の札は文字で表示する。
+for (const [number,slug] of [[1,"magician"],[4,"emperor"],[5,"hierophant"],[6,"lovers"]]) {
+ const path=`img/tarot-${slug}_l.webp`;
+ if (typeof IMGS!=="undefined" && IMGS[path]) tarotArtPaths[`major-${number}`]=path;
+}
 // Older branch previews embed only the images from the local checkout.
 const tarotArtFallback={"img/tarot-fool_l.webp":"@embed(img/embedded/tarot-fool.webp)","img/tarot-high-priestess_l.webp":"@embed(img/embedded/tarot-high-priestess.webp)","img/tarot-empress_l.webp":"@embed(img/embedded/tarot-empress.webp)"};
 const tarotArtSource=path=>{
@@ -153,7 +158,7 @@ const tarotFace=(item,reversed=false)=>{
  if(tarotArtPaths[item.id]){
   return `<div class="tarot-face tarot-face-art">${tarotArtwork(item,reversed)}</div>`;
  }
- return `<div class="tarot-face tarot-face-placeholder" style="--tarot-accent:${item.color}">
+ return `<div class="tarot-face tarot-face-placeholder${reversed?" is-reversed":""}" style="--tarot-accent:${item.color}">
   <span class="tarot-face-number" aria-hidden="true">${esc(item.rank ?? item.number)}</span>
   <span class="tarot-face-symbol" aria-hidden="true">${esc(item.symbol)}</span>
   <strong class="tarot-face-name">${esc(item.name)}</strong>
@@ -177,24 +182,101 @@ const drawTarotSlot=index=>{
 };
 const tarotOrientation=draw=>draw.reversed?"逆位置":"正位置";
 const tarotMeaning=draw=>draw.reversed?draw.card.reversed:draw.card.upright;
+const tarotQuestions=[
+ "最初の一歩に何を用意する？","二つの選択肢を何で比べる？","誰と何を分かち合いたい？","今の自分が落ち着ける場所は？",
+ "困ったときに頼れる人は？","受け取ったものをどう返したい？","今、力を注ぐものを一つ選ぶなら？","何を続け、何を手放す？",
+ "ここまでの自分をどう労いたい？","どこまでできたら一区切り？","初めてのつもりで何を学びたい？","動く前に何を確かめる？",
+ "自分をいたわる時間をどう作る？","引き受ける責任の範囲は？"
+];
+const tarotQuestion=card=>card.prompt||tarotQuestions[Number(card.id.split("-")[1])-1];
+function tarotPreview(card){
+ const art=tarotArtPaths[card.id]?tarotArtwork(card):`<span class="deck-mark">${esc(card.symbol)}</span>`;
+ return `<article class="leaf-card deck-preview" tabindex="0" style="--tone:${card.color}">
+  <div class="deck-front">${art}<b>${card.name}</b><small>${card.arcana}</small></div>
+  <dl><dt>正位置</dt><dd>${card.upright}</dd><dt>逆位置</dt><dd>${card.reversed}</dd><dt>自分への問い</dt><dd>${tarotQuestion(card)}</dd></dl>
+ </article>`;
+}
+// 各札を正位置・逆位置の順に、行動・内省・関係・基盤・転換の視点に割り当てる。
+// 逆位置で解放や回復を表す札もあるため、向きだけで吉凶を判定しない。
+const tarotLenses={
+ major:"行基 行省 省省 縁縁 基基 基転 縁縁 行基 縁省 省縁 転基 省省 省行 転省 基基 省転 転基 行省 省転 縁省 転縁 基行",
+ wands:"行省 省行 行基 縁縁 行縁 縁省 基基 行縁 基省 基転 行省 行基 縁省 行縁",
+ cups:"縁省 縁基 縁省 省行 転縁 縁省 省行 転省 省縁 縁縁 省省 縁省 縁基 省縁",
+ swords:"省省 省基 省転 省基 省縁 転省 行省 省行 省縁 転転 省省 行基 縁縁 基縁",
+ pentacles:"行基 基基 縁縁 基転 縁転 縁基 省省 行省 基基 基縁 行基 基転 縁基 基省"
+};
+function tarotLens({card,reversed}){
+ const [suit,num]=card.id.split("-");
+ return tarotLenses[suit].split(" ")[Number(num)-(suit==="major"?0:1)][Number(reversed)];
+}
+// 今の札と3枚目の札から、読みをつなぐ提案と問いを同じ組で選ぶ。
+const tarotReflection={
+ 行:{
+  行:["動きの中で一つだけ条件を変え、何が違うか確かめてみましょう。","次に試すとき、何を一つ変えてみたいですか？"],
+  省:["動いたあとに何を感じ、何が起きたのかを振り返ってみましょう。","実際に動いたからこそ分かったことは何ですか？"],
+  縁:["自分から動く前に、その一歩を相手がどう受け取りそうか聞いてみましょう。","次の一歩を考えるとき、誰の意見を聞いてみたいですか？"],
+  基:["やる気のある日だけでなく、忙しい日にも続けられる形を考えてみましょう。","始めたいことのために、いつなら無理なく時間を取れますか？"],
+  転:["動いて得た経験から、次にも持っていくものを選んでみましょう。","やり方を変えるとしても、続けて活かしたい経験は何ですか？"]
+ },
+ 省:{
+  行:["考えてきたことを、やり直しのきく小さな試みに移してみましょう。","まだ答えが出ていないことのうち、今日試せることは何ですか？"],
+  省:["考えが巡るときは、起きたことと、自分がそこから想像したことを書き分けてみましょう。","気になっていることのうち、すでに確かめた事実は何ですか？"],
+  縁:["一人で考えたことを言葉にして、別の視点を取り入れてみましょう。","信頼できる人に、結論を出す前に何を聞いてみたいですか？"],
+  基:["考えを具体化する前に、今使える時間や力を見積もってみましょう。","今週の予定の中で、このことに無理なく使える時間はどれくらいですか？"],
+  転:["考え直すうちに見えてきた、今の自分には合わない前提を一つ挙げてみましょう。","当たり前だと思ってきたことで、今なら見直せそうなものは何ですか？"]
+ },
+ 縁:{
+  行:["やり取りの中で気づいた望みを、自分でも始められる一歩にしてみましょう。","相手と話したことの中で、今日、自分から始められることは何ですか？"],
+  省:["相手の言葉を振り返りながら、自分が何を望んでいたのかも考えてみましょう。","相手に返事をする前に、自分のどんな気持ちを確かめたいですか？"],
+  縁:["話すときは自分の意図と、相手がどう受け取ったかの両方を確かめてみましょう。","一緒に進めていることについて、相手とまず何を確かめたいですか？"],
+  基:["関係を支えるために、それぞれが無理なく引き受けられる範囲を話し合ってみましょう。","今の役割分担で、誰かと相談し直したいことは何ですか？"],
+  転:["大切にしたい関係では、連絡の仕方や距離を調整する余地を探してみましょう。","関係を大切にしながら、どんな関わり方なら今の自分に合いそうですか？"]
+ },
+ 基:{
+  行:["ここまで整えてきた環境や手持ちの道具を、小さな試みに使ってみましょう。","すでにある時間や道具だけで、何を始められますか？"],
+  省:["いつもの手順を一つ選び、それが今も役に立っているか振り返ってみましょう。","続けていることのうち、始めたときの目的を確かめ直したいものは何ですか？"],
+  縁:["一人で支えてきたことの中から、誰かと分け合える部分を探してみましょう。","いつも自分で担っていることで、誰に何を相談できそうですか？"],
+  基:["時間や手間のかかり方を見て、日々の負担を少し軽くできる箇所を探してみましょう。","今週の暮らしに余白を作るために、どの作業を一つ減らせますか？"],
+  転:["変えたいところと、変化の中でも支えになる日課を考えてみましょう。","やり方を変える間も、どんな習慣を一つ続けたいですか？"]
+ },
+ 転:{
+  行:["変化で生まれた余白に、以前から気になっていたことを小さく試す時間を取ってみましょう。","区切りがついたことで、何を試せるようになりましたか？"],
+  省:["変わってほっとしたことと、まだ気がかりなことに、それぞれ言葉を与えてみましょう。","今回の変化について、安心したこととまだ気になることは何ですか？"],
+  縁:["状況が動くと、周りに求める支えも変わります。今の自分に必要なことを一つ伝えてみましょう。","今の変化を受け止めるために、誰にどんな支えを頼めそうですか？"],
+  基:["状況が揺れる間も、自分が安心して戻れる時間や場所を整えてみましょう。","変化が続く日でも無理なく守れる日課は何ですか？"],
+  転:["変化が重なるときは、今日決めることと、材料がそろうまで待てることを考えてみましょう。","今決める必要があることを一つに絞るなら、何ですか？"]
+ }
+};
+const tarotBackground={
+ 行:meaning=>`これまでの行動を振り返ると、「${meaning}」という読みが浮かびます。`,
+ 省:meaning=>`これまで何を考えてきたかに目を向けると、「${meaning}」が手がかりになります。`,
+ 縁:meaning=>`これまでの関わりを振り返る手がかりは、「${meaning}」です。`,
+ 基:meaning=>`これまで積み重ねてきたことを見直すと、「${meaning}」という読みが浮かびます。`,
+ 転:meaning=>`これまでに起きた変化を振り返ると、「${meaning}」が手がかりになります。`
+};
+function spreadReading(draws){
+ const [past,now,future]=draws;
+ const [advice,question]=tarotReflection[tarotLens(now)][tarotLens(future)];
+ const background=tarotBackground[tarotLens(past)](tarotMeaning(past));
+ const reading=`${background}今の「${tarotMeaning(now)}」をふまえ、この先の「${tarotMeaning(future)}」を考えるために、${advice}`;
+ return `<div class="tarot-spread-reading" role="status"><h3>3枚から読む流れ</h3><p>${esc(reading)}</p>
+ <h4>今日の問い</h4><p>${esc(question)}</p></div>`;
+}
 const tarotDrawMarkup=()=>{
  const ready=tarotSpread.every(Boolean);
  return `<h2 id="tarot-draw-heading">3枚引き</h2>
  <div class="cards tarot-spread">${tarotPositions.map((label,index)=>{
   const draw=tarotSpread[index];
-  if(!draw)return `<div class="tarot-drawn"><button type="button" class="tarot-draw-back" data-tarot-draw-slot="${index}" aria-label="${label}のカードを引く"></button><small>${label}</small></div>`;
+  if(!draw)return `<div class="tarot-drawn"><button type="button" class="tarot-draw-back" data-tarot-draw-slot="${index}" aria-label="${label}のカードを引く"><span aria-hidden="true">✧</span>引く</button><small>${label}</small></div>`;
   const {card,reversed}=draw,related=byId[card.relatedId];
-  return `<article class="tarot-drawn" tabindex="-1" data-tarot-result-slot="${index}" style="--tarot-accent:${card.color}">
-   ${tarotFace(card,reversed)}
-   <strong>${label}</strong><small>${tarotOrientation(draw)}</small>
+  return `<article class="tarot-drawn" tabindex="-1" aria-label="${label}、${card.name}、${tarotOrientation(draw)}" data-tarot-result-slot="${index}" style="--tarot-accent:${card.color}">
+   ${tarotFace(card,reversed)}${tarotArtPaths[card.id]?`<b class="${reversed?"is-reversed":""}">${card.name}</b>`:""}
+   <strong>${label}</strong>
    <p>${tarotMeaning(draw)}</p>
    ${related?`<a href="#${esc(related.id)}">${esc(related.name.replace(/（.*$/,""))}</a>`:""}
   </article>`;
  }).join("")}</div>
- ${ready?`<div class="tarot-spread-reading" role="status"><h3>3枚から読む流れ</h3>
-  <p>過去の「${tarotMeaning(tarotSpread[0])}」を手がかりに、今は「${tarotMeaning(tarotSpread[1])}」という視点から状況を見直してみましょう。</p>
-  <p>これから意識するテーマは「${tarotMeaning(tarotSpread[2])}」です。${tarotSpread[2].card.prompt||"このテーマに対して、小さくできることは何でしょうか？"}</p>
- </div>`:""}
+ ${ready?spreadReading(tarotSpread):""}
  ${tarotSpread.some(Boolean)?'<button type="button" data-tarot-reset>引き直す</button>':""}`;
 };
 const tarotMarkup=()=>`<section class="band tarot-page"><div class="wrap">
@@ -206,7 +288,7 @@ const tarotMarkup=()=>`<section class="band tarot-page"><div class="wrap">
  </div>
  ${tarotDeckGroups.map(({id,label,cards},index)=>`<section id="tarot-${id}" aria-labelledby="tarot-heading-${id}" ${index?"hidden":""}>
   <h2 id="tarot-heading-${id}">${index?"小アルカナ · ":""}${label}（${cards.length}枚）</h2>
-  <div class="tarot-grid">${cards.map(tarotCardMarkup).join("")}</div>
+  <div class="tarot-grid">${cards.map(tarotPreview).join("")}</div>
  </section>`).join("")}
  <p>図鑑へのリンクは、八百万図鑑が絵柄やテーマから選んだ関連項目です。</p>
  <p>絵柄とカード構成の参考文献 <a href="https://www.willemwitteveen.com/wp-content/uploads/2018/12/The-Pictorial-Key-to-the-Tarot.pdf">A. E. ウェイト『タロット図解』</a></p>
