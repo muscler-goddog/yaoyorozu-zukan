@@ -1,3 +1,4 @@
+import {flickering} from './flicker.js';
 import * as T from '../vendor/three.js';
 import {clamp,smooth} from './space.js';
 export async function library(config){
@@ -14,10 +15,10 @@ export async function library(config){
     })
   ]);
   // Contact shading is evaluated once, in world coordinates, independent of view.
-  const n=1024, data=new Uint8Array(n*n).fill(255),ao=new T.DataTexture(data,n,n,T.RedFormat);
+  const n=2048, data=new Uint8Array(n*n).fill(255),ao=new T.DataTexture(data,n,n,T.RedFormat);
   ao.minFilter=ao.magFilter=T.LinearFilter;ao.needsUpdate=true;
   function imprint(x,z,r,strength=.67){
-    const a=(x+48)*n/96,b=(z+62)*n/96,d=r*n/96;
+    const a=(x+136)*n/272,b=(z+100)*n/272,d=r*n/272;
     for(let j=Math.max(0,Math.floor(b-d));j<Math.min(b+d,n);j++)for(let i=Math.max(0,Math.floor(a-d));i<Math.min(a+d,n);i++){
       data[j*n+i]*=1-strength*(1-smooth(.12,1,Math.hypot(i-a,j-b)/d));
     }
@@ -56,6 +57,9 @@ export async function library(config){
           diffuseColor.rgb=mix(diffuseColor.rgb,moss*.8,smoothstep(.048,.139,moss.g+margin*.078)*(.13+.85*margin));`,
         tree:`float base=smoothstep(.0,.52,vColor.g-vColor.r);
           diffuseColor.rgb=mix(diffuseColor.rgb*vec3(1.35,1.4,1.52),moss*.64,smoothstep(.068,.22,moss.g+base*.125)*.94);`,
+        monument:`float facing=inverseTransformDirection(normal,viewMatrix).y;
+          float cover=smoothstep(.062,.24,moss.g+.058*facing+.034*sin(vPos.y*2.+vPos.z));
+          diffuseColor.rgb=mix(diffuseColor.rgb*1.22,moss*.83,cover*.79);`,
         rock:`float facing=inverseTransformDirection(normal,viewMatrix).y;
           diffuseColor.rgb=mix(diffuseColor.rgb*.53,moss*.91,smoothstep(.04,.18,moss.g+facing*.074));`,
         wood:`float age=texture2D(mossTex,vPos.xy*.6+vPos.zz*.44).g;
@@ -70,7 +74,7 @@ export async function library(config){
       if(wind)shader.fragmentShader="varying vec3 vPos;\n"+shader.fragmentShader;
       if(code)shader.fragmentShader=common+shader.fragmentShader.replace('#include <color_fragment>',`#include <color_fragment>
         vec3 moss=texture2D(mossTex,(vPos.xz+vPos.y*vec2(.44,.84))*.8).rgb;
-        float ambientOcclusion=texture2D(aoTex,(vPos.xz+vec2(48.,62.))/96.).r;`+
+        float ambientOcclusion=texture2D(aoTex,(vPos.xz+vec2(136.,100.))/272.).r;`+
         code.replaceAll('inverseTransformDirection(normal,viewMatrix)','inverseTransformDirection(normalize(vNormal),viewMatrix)'));
       if(wind)shader.fragmentShader=shader.fragmentShader.replace('#include <opaque_fragment>',`
         // Approximate transmission through the thin needle and fern cards.
@@ -81,7 +85,7 @@ export async function library(config){
     return mat;
   }
   const mats={ground:paint('ground','soil'),paving:paint('paving','stone',{},.73),rock:paint('rock','rock'),
-    bark:paint('tree','cedar',{},1.1)};
+    monument:paint('monument','stone',{},.71),bark:paint('tree','cedar',{},1.1)};
   for(const k of ['needles','grass','fern'])mats[k]=paint(k,k,{side:T.DoubleSide,alphaTest:k==='needles'?.36:.34,roughness:1});
   for(const root of [gate.scene,lamp.scene])root.traverse(node=>{
     if(!node.isMesh)return;
@@ -93,6 +97,7 @@ export async function library(config){
       m=paint('lamp','rock',{...opts,color:key==='koke'?0xd2d2bc:0xe4dfd9},.67);
     }else if(key==='akari'){
       m=new T.MeshBasicMaterial({color:new T.Color(2.7,.70,.158)});
+      flickering(m,clock);
     }else{
       m=original;m.side=T.FrontSide;
       if(key==='gilt'||key==='kin'){m.metalness=.38;m.emissive.copy(m.color).multiplyScalar(.34);}

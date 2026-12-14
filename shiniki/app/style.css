@@ -44,8 +44,9 @@ select{border:1px solid var(--rule);background:#17231e;min-width:110px;padding:7
 #pace,#sense{width:100%;margin:0}
 #sound,#meter{width:18px;height:18px}
 #paceValue,#senseValue{font-family:system-ui;color:var(--gold);font-size:14px}
-#visit,#reset,#done{width:100%;border:1px solid var(--rule);padding:11px;margin:16px 0 0;letter-spacing:.12em}
-#visit:hover,#reset:hover{background:#f3e1ba12}
+.destinations button,#reset,#done{width:100%;border:1px solid var(--rule);padding:11px;margin:16px 0 0;letter-spacing:.12em}
+.destinations{display:flex;gap:8px}
+.destinations button:hover,#reset:hover{background:#f3e1ba12}
 #done{background:#e5cca1;color:#1a261e}
 #done:hover{background:#ffe6b8}
 dl{display:grid;grid-template-columns:1fr auto;row-gap:22px}

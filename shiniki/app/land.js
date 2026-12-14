@@ -1,13 +1,14 @@
+import {flickering} from './flicker.js';
 import * as T from '../vendor/three.js';
-import {addMesh,Batches,Surface,terrain,walkingHeight,center,grade,rng,cos,sin,smooth,tau,abs,min,max,clamp} from './space.js';
+import {addMesh,Batches,Surface,channel,terrain,walkingHeight,center,grade,rng,cos,sin,smooth,tau,abs,min,max,clamp} from './space.js';
 
 import {hallClearing as clearing} from './daido-plan.js';
 function ground(scene,mat){
-  const s=new Surface(),n=240,m=398;
+  const s=new Surface(),n=370,m=1024;
   // Denser lattice near the walkable area, skirts run into the foothills.
   const spread=(i,k)=>{const u=i/k*2-1;return .136*k*u+104*u**9;};
   for(let j=0;j<=m;j++)for(let i=0;i<=n;i++){
-    const x=spread(i,n),z=spread(j,m)-29,drift=.21*sin(2.1*x-.38*z)+.14*cos(z*3.4+x);
+    const x=spread(i,n),z=spread(j,m)+34,drift=.21*sin(2.1*x-.38*z)+.14*cos(z*3.4+x);
     const edge=smooth(1.72,3.0,abs(x-center(z))+drift);
     const v=s.v(x,terrain(x,z),z,x*.28,z*.28,[.91,1,.96-edge*(.77+drift*.53)]);
     if(i&&j)s.quad(v-n-2,v-1,v,v-n-1);
@@ -39,14 +40,17 @@ function paving(scene,path,mats,r){
   }
   let z=path.to;
   for(let j=0;z<path.from-.06;j++){
-    const z1=min(path.from,z+r(.52,.82));
+    if(z===36){z=39;continue;}
+    if(z===79){z=89;continue;}
+    const z1=min(path.from,z+r(.52,.82),z<36?36:z<79?79:Infinity);
     const x=j%3===1?[-w,r(-.95,-.74),r(-.19,.2),r(.72,1.04),w]:[-w,r(-.89,-.3),r(.33,.86),w];
     for(let i=0;i<x.length-1;i++)slab(x[i]+.009,x[i+1]-.009,z+.01,z1-.01,false);
     z=z1;
   }
-  for(const d of [-1,1])for(let i=0;i<48;i++){
-    const x=d*(w+.135),l=path.to+(path.from-path.to)*i/48;
-    slab(x-.115,x+.115,l+.009,l+(path.from-path.to)/48-.009,true);
+  for(const d of [-1,1])for(let l=path.to;l<path.from;l++){
+    if(l>=36&&l<39||l>=79&&l<89)continue;
+    const x=d*(w+.135);
+    slab(x-.115,x+.115,l+.009,l+.991,true);
   }
   addMesh(scene,s.geometry(),mats.paving,false);
 }
@@ -57,7 +61,7 @@ function ridges(scene,r){
       const a=i*tau/n,t=j/12,u=a+layer*2.41;
       const l=92+layer*63+t*36+9*cos(u*6)*t+2*sin(u*39);
       const height=19+layer*17+9*sin(u*6)+5*cos(u*11)+2*sin(u*31)+1.5*cos(u*53)+r(-1.27,1.27);
-      const k=s.v(l*sin(a),-13+t*height+5*t,l*cos(a),a,t,.68+.19*cos(a*43)+r(-.1,.13));
+      const k=s.v(l*sin(a),-13+t*height+5*t,34+2*l*cos(a),a,t,.68+.19*cos(a*43)+r(-.1,.13));
       if(i&&j)s.quad(k-n-2,k-1,k,k-n-1);
     }
     addMesh(scene,s.geometry(),new T.MeshBasicMaterial({vertexColors:true,color:[0x506761,0x8f9f99,0xc7c7b7][layer],side:T.DoubleSide}),false);
@@ -88,6 +92,7 @@ function shrines(scene,lib,cfg,solids){
       gl_FragColor=vec4(vec3(.92,.32,.059),.31*a*a*a);
     }`
   });
+  flickering(halo,lib.clock,true);
   const plane=new T.PlaneGeometry(1.6,1.6);
   for(const [index,z] of cfg.lanterns.rows.entries())for(const k of [-1,1]){
     const x=center(z)+k*(index===0?3.32:2.56);
@@ -122,16 +127,26 @@ function scatter(scene,lib,cfg,solids,r){
   }
   rock.setAttribute('color',new T.Float32BufferAttribute(new Float32Array(p.count*3).fill(1),3));
   for(let i=0;i<470;i++){
-    const z=r(-54,25),x=r(-29,29),size=r(.22,1.45);
-    if(clearing(x,z)||abs(x-center(z))<3.05+size||solids.some(o=>(o.x-x)**2+(o.z-z)**2<(size+1.03)**2))continue;
+    const z=r(-54,162),x=r(-29,29),size=r(.22,1.45);
+    if(Math.abs(z-84)<5||Math.abs(z-110)<4||Math.abs(z+14)<4||z>140||clearing(x,z)||abs(x-center(z))<3.05+size||solids.some(o=>(o.x-x)**2+(o.z-z)**2<(size+1.03)**2))continue;
     b.put(rock,lib.mats.rock,x,terrain(x,z)-.19*size,z,size,r(.47,1.14)*size,r(.58,.99)*size,r(0,tau),r(.62,1.22));
     lib.imprint(x,z,size*1.58,.87);
     solids.push({x,z,r:size*.965});
   }
+  const bank=rng(1417);
+  for(const s of [-1,1])for(let i=0;i<175;i++){
+    const x=bank(-45,43);
+    if(abs(x-center(84))<3.45)continue;
+    const size=bank(.09,.88),z=channel(x)+s*bank(1.43,3.19);
+    const y=terrain(x,z)-.13*size;
+    b.put(rock,lib.mats.rock,x,y,z,size*1.24,size*bank(.56,1.13),size*.89,bank(0,tau),bank(.55,1.12));
+    if(size>.41)solids.push({x,z,r:size*.84});
+    lib.imprint(x,z,size*1.35,.83);
+  }
   b.finish();
   const litter=new Surface();
-  for(let i=0;i<3100;i++){
-    const z=r(-38,12),x=r(0,1)**.26*2.32*(r()<.5?-1:1),a=r(0,tau),l=r(.026,.082),w=l*r(.24,.58);
+  for(let i=0;i<9200;i++){
+    const z=r(-38,162),x=r(0,1)**.26*2.32*(r()<.5?-1:1),a=r(0,tau),l=r(.026,.082),w=l*r(.24,.58);
     const c=new T.Color().setHSL(r(.047,.154),r(.33,.64),r(.14,.33));
     const pts=[[0,-l],[-w,-l*.26],[-w*.68,l*.49],[0,l],[w*.68,.54*l],[w,-.18*l],[0,0]].map(([u,v],j)=>{
       const dz=z+cos(a)*u+sin(a)*v,dx=x-sin(a)*u+cos(a)*v,X=dx+center(dz),Y=abs(dx)>1.695&&abs(dx)<1.93?grade(dz)+.057:walkingHeight(X,dz,cfg.path)+.009;

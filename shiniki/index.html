@@ -50,9 +50,11 @@
       <input id="sense" type="range" min="0.2" max="2.5" step="0.1" value="1">
       <label for="pace">歩く速さ <output id="paceValue"></output></label>
       <input id="pace" type="range" min="1.4" max="5.5" step="0.1" value="3.5">
-      <label>風の音<input id="sound" type="checkbox" checked></label>
+      <label>環境音<input id="sound" type="checkbox" checked></label>
       <label>描画情報を表示<input id="meter" type="checkbox"></label>
-      <button id="visit">社殿の前に移動する</button>
+      <div class="destinations" aria-label="移動先">
+        <button id="bridge">石橋</button><button id="chumon">中門前</button><button id="visit">大本堂前</button>
+      </div>
       <button id="reset">鳥居の正面に戻る</button>
     </section>
     <button id="done">閉じる</button>

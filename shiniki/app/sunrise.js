@@ -105,7 +105,14 @@ const fragmentShader=`
     float inside=smoothstep(42.8,43.8,-pos.z)*(1.-smoothstep(72.,73.1,-pos.z))*
       (1.-smoothstep(11.5,12.1,abs(pos.x+2.56)))*(1.-smoothstep(14.3,15.5,pos.y));
     float upper=smoothstep(13.,24.,pos.y);
-    air*=1.-.85*inside-.72*upper;shaft*=1.-.93*inside-.9*upper;
+    float hall=(1.-smoothstep(16.,19.,abs(pos.x+2.56)))*
+      (1.-smoothstep(22.,25.,abs(pos.z+58.)))*smoothstep(4.,6.,pos.y);
+    float threshold=smoothstep(10.,19.,-pos.z)*(1.-hall);
+    air*=1.-.24*threshold;
+    mist=mix(mist,vec3(.48,.49,.45),.32*threshold);
+    shaft*=1.+.17*threshold;
+    air*=max(.06,1.-.85*inside-.72*upper)*(1.-.61*hall);
+    shaft*=max(.04,1.-.93*inside-.9*upper)*(1.-.68*hall);
     color=mix(color,mist,air)+vec3(1.,.78,.43)*(shaft*(.32+scatter*1.88));
     color+=vec3(.115,.061,.025)*pow(toward,24.)*(1.-inside);
     color=film(color*.93);
@@ -176,6 +183,12 @@ export function sunrise(renderer,scene,camera,cfg){
     uniforms.steps.value=steps;resize();
   }
   function render(){
+    const focus=Math.max(-33,Math.round(camera.position.z/18)*18-9);
+    if(sun.target.position.z!==focus){
+      sun.target.position.z=focus;
+      sun.position.copy(sun.target.position).addScaledVector(direction,86);
+      renderer.shadowMap.needsUpdate=true;
+    }
     renderer.info.reset();
     renderer.setRenderTarget(target);renderer.render(scene,camera);
     uniforms.shadows.value=sun.shadow.map.texture;

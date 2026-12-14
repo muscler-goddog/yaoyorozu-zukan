@@ -1,3 +1,4 @@
+import {center} from './space.js';
 import {soundscape} from './sound.js';
 import {placeName as locationName,X,Z} from './daido-plan.js';
 const $=s=>document.querySelector(s);
@@ -85,7 +86,9 @@ export function controls({player,light,canvas,renderer,cfg,temple}){
   }
   $('#guide').onclick=()=>show(true);$('#settings').onclick=()=>show(false);
   $('#done').onclick=$('#close').onclick=()=>panel.close();
-  $('#visit').onclick=()=>{player.place(X+2.03,Z+24,Math.atan(2.03/18),.145);panel.close();};
+  $('#bridge').onclick=()=>{player.place(center(84),84,-Math.PI/2,-.24);panel.close();};
+  $('#chumon').onclick=()=>{player.place(center(-14),2.6,0,.34);panel.close();};
+  $('#visit').onclick=()=>{player.place(X,Z+33,0,.25);panel.close();};
   $('#reset').onclick=()=>{player.reset();panel.close();message('鳥居の正面に戻りました');};
   $('#full').onclick=async()=>{
     try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen();}

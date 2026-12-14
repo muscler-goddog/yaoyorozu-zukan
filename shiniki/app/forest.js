@@ -1,5 +1,5 @@
 import * as T from '../vendor/three.js';
-import {Surface,Batches,terrain,center,rng,sin,cos,tau,abs,max,min,smooth} from './space.js';
+import {branch,stream,Surface,Batches,terrain,center,rng,sin,cos,tau,abs,max,min,smooth} from './space.js';
 
 function cedar(r,detail){
   const body=new Surface(),canopy=new Surface();
@@ -99,14 +99,23 @@ import {hallClearing as clearing} from './daido-plan.js';
 export function forest(scene,lib,cfg,solids){
   const r=rng(cfg.seed+117),b=new Batches(scene,19),trunks=[],root=new Surface(), mats=lib.mats;
   const variants=[cedar(r,true),cedar(r,true),cedar(r,true),cedar(r,false),cedar(r,false)];
+  const trunkLOD=new Map();
+  for(let i=0;i<3;i++){
+    for(let j=0;j<2;j++)trunkLOD.set(variants[i][j],variants[3+i%2][j]);
+  }
   const trees=(x,z,size,h,featured=false)=>{
-    if(clearing(x,z))return;
-    const distance=abs(x-center(z)),near=abs(x)<14&&z>-49&&z<19;
+    if(z>=-10&&z<2&&abs(x+1)<5.5-.53*z)return;
+    if(clearing(x,z)||branch(x,z)||stream(z)<3.8||z>143&&Math.abs(x)<4.6||Math.abs(z+14)<5.6&&abs(x-center(z))<11)return;
+    const distance=abs(x-center(z)),near=distance<10&&z>-49&&z<165;
     if(!featured){
-      if(distance<3.55&&z<16&&z>-42)return;
+      if(distance<3.7&&z<170&&z>-42)return;
       if(distance<2.6&&z>=-50&&z<=18)return;
       if(trunks.some(t=>(t.x-x)**2+(t.z-z)**2<(t.scale+size)**2*1.21))return;
       if(solids.some(t=>(t.x-x)**2+(t.z-z)**2<(t.r+size*.72+.46)**2))return;
+    }
+    if(z> -14){
+      h=r(1.16,1.53);size*=near?1.35:1.1;
+      if(distance<3.45+size*.59||solids.some(t=>Math.hypot(t.x-x,t.z-z)<size*.68+(t.hx||t.box||t.r)))return;
     }
     const y=terrain(x,z),angle=r(0,tau);
     const gap=x>6&&x<40&&abs(z+1.47*x-2)<3.2;
@@ -114,12 +123,19 @@ export function forest(scene,lib,cfg,solids){
     trunks.push({x,z,scale:size});
     const [trunk,crown]=variants[Math.floor(near?r(0,3):r(3,5))];
     const tint=r(.66,1.31);
+    // Keep the original seed sequence outside the portico sightline.
+    if(z< -18&&z>=-36&&abs(x+2.56)<5+(-18-z)*.63){
+      r();r();r();r();
+      if(near)roots(new Surface(),x,y,z,size,r);
+      return;
+    }
     b.put(trunk,mats.bark,x,y,z,size,h,size,angle,tint);
     // Openings upslope let narrow pools of light fall through the stand.
     const k=r(.82,1.37)*(gap?.47:1);
     b.put(crown,mats.needles,x,y,z,k,h,k,angle,new T.Color(r(.74,1.22),r(.94,1.25),r(.81,1.14)));
     if(near)roots(root,x,y,z,size,r);
-    if(abs(x)<24&&z>-80&&z<20)solids.push({x,z,r:size*.674});
+    const [west,east,north,south]=cfg.bounds;
+    if(x>west-2&&x<east+2&&z>north-2&&z<south+2)solids.push({x,z,r:size*.674});
     lib.imprint(x,z,size*1.74,.86);
   };
   for(const [x,z,k,h] of [[-5.5,3.6,1.46,1.23],[5.3,3.3,1.45,1.18],[-5,-2.7,1.22,.98],[4.76,-3.8,1.01,1.11],[-4.44,-8.7,.85,1.05],[5.9,-11,1.3,1.3],[-4.36,7.1,.88,.95],[4.88,7.4,.98,1.2]]){
@@ -132,14 +148,31 @@ export function forest(scene,lib,cfg,solids){
     trees(x,z,size,r(.64,1.19)+size*.064);
   }
   for(let i=0;i<350;i++)trees(r(-38,38),r(-102,-68),r(.7,1.53),r(.73,1.29));
+  for(let i=0;i<680;i++){
+    const z=r(-116,22),x=r(-63,59);
+    if(x< -38||x>38||z< -98)trees(x,z,r(.58,1.36),r(.72,1.19));
+  }
+  for(let i=0;i<2450;i++)trees(r(-54,51),r(32,192),r(.59,1.38),1);
+  for(let i=0;i<265;i++){
+    const z=r(-12,158);
+    trees(center(z)+(i%2?1:-1)*r(4.1,10),z,r(.88,1.57),1);
+  }
   mats.bark.side=T.DoubleSide;
+  const start=scene.children.length;
   b.finish();
+  const cells=scene.children.slice(start),levels=[];
+  for(const cell of cells){
+    const full=cell.geometry,coarse=trunkLOD.get(full);
+    if(!coarse)continue;
+    cell.boundingSphere.radius+=6;
+    levels.push({cell,full,coarse});
+  }
   const rootMesh=new T.Mesh(root.geometry(),mats.bark);rootMesh.receiveShadow=rootMesh.castShadow=true;scene.add(rootMesh);
   const ferns=[tuft(r,true),tuft(r,true)],grass=tuft(r,false);
   const under=new Batches(scene,13);
-  for(let i=0;i<4100;i++){
-    const z=r(-51,22),x=(r()<.5?-1:1)*(2.03+22*r()**1.8)+center(z);
-    if(clearing(x,z))continue;
+  for(let i=0;i<11800;i++){
+    const z=r(-51,166),x=(r()<.5?-1:1)*(2.03+22*r()**1.8)+center(z);
+    if(clearing(x,z)||branch(x,z)||stream(z)<2.34||abs(z+14)<2.4&&abs(x+1)<7)continue;
     const density=sin(1.6*x+z)*cos(.73*z-.4*x);
     if(r()+density*.62<.22)continue;
     const y=terrain(x,z),fern=r()<.265,size=(fern?r(.55,1.36):r(.18,.42))*min(1,.41+(abs(x-center(z))-2)*.74);
@@ -161,4 +194,10 @@ export function forest(scene,lib,cfg,solids){
     else if(a>border+1||z<-71)under.put(ferns[i%2],mats.fern,x,y-.022,z,size*6,size*6,size*6,edges(0,tau),edges(.58,1.2),false);
   }
   under.finish();
+  return camera=>{
+    for(const {cell,full,coarse} of levels){
+      const distance=cell.boundingSphere.center.distanceTo(camera.position);
+      cell.geometry=distance>68?coarse:full;
+    }
+  };
 }

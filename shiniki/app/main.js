@@ -1,4 +1,7 @@
-import {shrine,batchStatic} from './daido.js';
+import {chumon} from './chumon.js';
+import {streamWater} from './water.js';
+import {buildHall} from './hondo.js';
+import {pilgrimage} from './pilgrimage.js';
 import * as T from '../vendor/three.js';
 import {library} from './materials.js';
 import {landscape} from './land.js';
@@ -15,9 +18,11 @@ async function boot(){
   const lib=await library(cfg);
   const solids=[];
   landscape(scene,lib,cfg,solids);
-  forest(scene,lib,cfg,solids);
-  const temple=await shrine(scene,lib,cfg,solids);
-  const detail=batchStatic(temple.root);
+  pilgrimage(scene,lib,solids);
+  const updateTrees=forest(scene,lib,cfg,solids);
+  const temple=await buildHall(scene,lib,solids);
+  chumon(scene,lib,temple.finishes,solids);
+  const water=streamWater(scene,lib);
   const player=new Walker(cfg,solids), light=sunrise(renderer,scene,camera,cfg);
   const ui=controls({player,light,canvas,renderer,cfg,temple});
   let last=performance.now(),elapsed=0;
@@ -28,8 +33,11 @@ async function boot(){
       lib.clock.value=elapsed;
       if(ui.walking())player.tick(dt);
       player.apply(camera);
+      updateTrees(camera);
+      water.visible=Math.abs(camera.position.z-84)<48;
+      temple.root.visible=player.z<74;
       const moved=temple.update(player,dt,elapsed);
-      if(detail(player)||moved)renderer.shadowMap.needsUpdate=true;
+      if(moved)renderer.shadowMap.needsUpdate=true;
       light.render();ui.update(now);
     }
     requestAnimationFrame(frame);
@@ -38,6 +46,7 @@ async function boot(){
   window.addEventListener('pagehide',e=>{
     if(e.persisted)return;
     ui.dispose();temple.dispose();light.dispose();
+    water.dispose();
     const assets=new Set([...Object.values(lib.maps),lib.ao]);
     scene.traverse(m=>{if(m.geometry){assets.add(m.material);assets.add(m.geometry);if(m.isInstancedMesh)assets.add(m);}});
     for(const a of assets)a.dispose();
