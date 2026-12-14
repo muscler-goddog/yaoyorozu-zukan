@@ -65,7 +65,7 @@ const heroArt=(id,a,b,g,ch)=>{
  const gl=cardDesign.glyph(k);
  const glyphRing=ring(16,d=>`<g transform="translate(${P(174,d)}) rotate(${d+90-135}) scale(.62) translate(-12 -12)"><path d="${gl}"/></g>`);
  const center=e.img?"":sym?`<g transform="translate(${X} ${Y}) scale(1.72) translate(-110 -104)" fill="none" stroke="url(#${u}t)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" filter="url(#${u}b)">${sym.replace(/fill="currentColor"/g,`fill="${g}"`)}</g>`
-  :`<text x="${X}" y="${Y+54}" text-anchor="middle" font-family="'Shippori Mincho B1',serif" font-weight="800" font-size="150" fill="url(#${u}t)" filter="url(#${u}b)">${ch}</text>`;
+  :"";
  return `<g class="ha" data-motif="${motif}"><defs>
   <radialGradient id="${u}bg" cx="${X}" cy="${Y}" r="760" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="${b}"/><stop offset=".45" stop-color="${a}"/><stop offset="1" stop-color="#040303"/></radialGradient>
   <radialGradient id="${u}h" cx="${X}" cy="${Y}" r="250" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="${g}" stop-opacity=".28"/><stop offset=".6" stop-color="${g}" stop-opacity=".08"/><stop offset="1" stop-color="${g}" stop-opacity="0"/></radialGradient>
@@ -84,8 +84,10 @@ const illus=(id,a,b,g,ch)=>{
  const e=byId[id]||{id,ch,kind:"",tags:[],facts:[],col:g},k=kd(e),T=e.tags||[],has2=t=>T.some(x=>x.includes(t)),f1=(e.facts&&e.facts[0]&&e.facts[0][1])||"";
  let s=cardHash(id)%2147483646+1;const R=()=>(s=s*16807%2147483647)/2147483647,f=n=>+n.toFixed(1);
  const col=e.col||g,mx=(c,t)=>hexMix(col,c,t),u="il"+id.replace(/[^\w]/g,"");
- const txt=(x,y,size,fill,op=1)=>`<text x="${x}" y="${f(y+size*.36)}" text-anchor="middle" font-family="'Shippori Mincho B1',serif" font-weight="800" font-size="${size}" fill="${fill}" opacity="${op}">${ch}</text>`;
- const medal=(x,y,r,bg,ink,ring)=>`<g><circle cx="${x}" cy="${y}" r="${r+18}" fill="${ring}" opacity=".16"/><circle cx="${x}" cy="${y}" r="${r}" fill="${bg}" stroke="${ring}" stroke-width="6"/><circle cx="${x}" cy="${y}" r="${r-12}" fill="none" stroke="${ring}" stroke-width="2" stroke-dasharray="4 7" opacity=".8"/>${txt(x,y,r*1.15,ink)}</g>`;
+ const keepCh=["文字","ルーン文字","数字"].includes(e.kind),gly=cardDesign.glyph(k);
+ const txt=(x,y,size,fill,op=1)=>keepCh?`<text x="${x}" y="${f(y+size*.36)}" text-anchor="middle" font-family="'Shippori Mincho B1',serif" font-weight="800" font-size="${size}" fill="${fill}" opacity="${op}">${ch}</text>`:"";
+ const halo=(c,o=.3)=>`<g transform="translate(820 250)"><g class="rays">${rays(32,150,560,14,c,o)}</g>${keepCh?`<circle r="205" fill="${c}" opacity=".12"/><circle r="168" fill="none" stroke="${c}" stroke-width="4" opacity=".7"/>`:""}</g>`;
+ const medal=(x,y,r,bg,ink,ring)=>keepCh?`<g><circle cx="${x}" cy="${y}" r="${r+18}" fill="${ring}" opacity=".16"/><circle cx="${x}" cy="${y}" r="${r}" fill="${bg}" stroke="${ring}" stroke-width="6"/><circle cx="${x}" cy="${y}" r="${r-12}" fill="none" stroke="${ring}" stroke-width="2" stroke-dasharray="4 7" opacity=".8"/>${txt(x,y,r*1.15,ink)}</g>`:"";
  const mount=(c,y=430,o=1)=>`<path d="M0 560L0 ${y}L${f(120+R()*60)} ${y-70}L${f(260+R()*60)} ${y-20}L${f(400+R()*60)} ${y-110}L${f(560+R()*40)} ${y-30}L${f(700+R()*60)} ${y-90}L${f(880+R()*60)} ${y-10}L${f(1020+R()*60)} ${y-120}L1200 ${y-40}L1200 560Z" fill="${c}" opacity="${o}"/>`;
  const petals=(n,c)=>[...Array(n)].map(()=>{const x=f(R()*1200),y=f(R()*520),r=f(R()*10+8),rt=f(R()*360);return `<g transform="translate(${x} ${y}) rotate(${rt})"><path d="M0 0Q${-r*.6} ${-r*.8} 0 ${-r*1.6}Q${r*.6} ${-r*.8} 0 0Z" fill="${c}" opacity=".8"/></g>`}).join("");
  const flower5=(x,y,r,c1,c2)=>`<g transform="translate(${x} ${y})">${[0,1,2,3,4].map(i=>`<path d="M0 0Q${-r*.75} ${-r*.55} ${-r*.3} ${-r*1.1}Q0 ${-r*.9} 0 ${-r*.98}Q0 ${-r*.9} ${r*.3} ${-r*1.1}Q${r*.75} ${-r*.55} 0 0Z" transform="rotate(${i*72})" fill="${c1}" stroke="#fff" stroke-width="3"/>`).join("")}<circle r="${r*.38}" fill="${c2}"/></g>`;
@@ -98,9 +100,10 @@ const illus=(id,a,b,g,ch)=>{
   if(f1.includes("天部"))return tenno(mx("#1a1030",.7),mx("#6a4a8a",.5),c,`<circle r="96" fill="#2a1a10" stroke="${c}" stroke-width="5"/>${txt(0,0,110,c)}`);
   return `${sky(u,mx("#2a1030",.75),mx("#c89a5a",.5))}${halo(c,.28)}${seat(mx("#d06a8a",.45),mx("#f7c6d8",.4))}<g transform="translate(0 -10)">${medal(X,250,105,mx("#3a2010",.75),c,c)}</g>`}
  /* 天使 */
- if(k==="天使")return angel(u,mx("#4a6a9a",.6),mx("#e8f0ff",.55),mx("#ffffff",.75),mx("#8aa0c8",.4),`<circle r="92" fill="#fffaf0" stroke="#e8c878" stroke-width="6"/><ellipse cy="-128" rx="70" ry="14" fill="none" stroke="#ffd36b" stroke-width="8"/>${txt(0,0,104,mx("#5a6a9a",.3))}`);
+ if(k==="天使")return keepCh?angel(u,mx("#4a6a9a",.6),mx("#e8f0ff",.55),mx("#ffffff",.75),mx("#8aa0c8",.4),`<circle r="92" fill="#fffaf0" stroke="#e8c878" stroke-width="6"/><ellipse cy="-128" rx="70" ry="14" fill="none" stroke="#ffd36b" stroke-width="8"/>${txt(0,0,104,mx("#5a6a9a",.3))}`):`${sky(u,mx("#4a6a9a",.6),mx("#e8f0ff",.55))}${wings(mx("#ffffff",.75),mx("#8aa0c8",.4))}${clouds(.85)}`;
  /* 悪魔 */
- if(k==="悪魔")return dark(u,mx("#0a0208",.75),mx("#4a0a1a",.5),mx("#ff3a4a",.4),`${bwing(mx("#3a0a1a",.6))}<circle r="96" fill="#1a0608" stroke="${mx("#c0304a",.4)}" stroke-width="6"/>${txt(0,0,110,mx("#ff8a8a",.4))}`);
+ if(k==="悪魔"&&!keepCh){let st="";for(let i=0;i<50;i++)st+=`<circle cx="${f(R()*1200)}" cy="${f(R()*400)}" r="${f(R()*1.3+.4)}" fill="#fff" opacity="${f(R()*.5+.2)}"/>`;return `${sky(u,mx("#0a0208",.75),mx("#4a0a1a",.5))}${st}<circle cx="1040" cy="130" r="58" fill="${mx("#ff6a5a",.5)}" opacity=".75"/><circle cx="1040" cy="130" r="104" fill="${mx("#ff3a4a",.4)}" opacity=".12"/><g transform="translate(820 260)">${bwing(mx("#3a0a1a",.6))}</g><path d="M0 560 L0 490 Q200 450 420 490 Q640 520 860 480 Q1040 450 1200 490 L1200 560Z" fill="#0a0810"/>`}
+ if(k==="悪魔")return dark(u,mx("#0a0208",.75),mx("#4a0a1a",.5),mx("#ff3a4a",.4),`${bwing(mx("#3a0a1a",.6))}${keepCh?`<circle r="96" fill="#1a0608" stroke="${mx("#c0304a",.4)}" stroke-width="6"/>${txt(0,0,110,mx("#ff8a8a",.4))}`:""}`);
  /* 妖怪：月夜の提灯 */
  if(k==="妖怪"){const paper=mx("#f6e2b4",.8),ink=mx("#3a0a06",.6),glow=mx("#ffb04a",.6);
   const ribs=[...Array(9)].map((_,i)=>{const y=-130+i*32.5,w=Math.sqrt(Math.max(0,1-Math.pow((y)/150,2)))*112;return `<path d="M${f(-w)} ${f(y)}Q0 ${f(y+8)} ${f(w)} ${f(y)}" stroke="${mx("#a06a30",.5)}" stroke-width="2.5" fill="none" opacity=".7"/>`}).join("");
@@ -141,6 +144,28 @@ const illus=(id,a,b,g,ch)=>{
  if(k==="パワーストーン")return gm(u,mx("#1a1a2a",.4),mx("#ffffff",.5));
  /* 神（日本）・世界の神話：地域ごとの風景 */
  const sun=(y=210,r=100)=>medal(X,y,r,mx("#3a2010",.7),mx("#ffe0a0",.6),mx("#ffd36b",.55));
+ /* 異界・思想・感情などのカテゴリ：日本の神の鳥居にならないよう、世界観ごとに描き分ける */
+ const KS={
+  "天界・神域":()=>`${sky(u,mx("#1a1840",.65),mx("#f6dca0",.5))}${halo(mx("#ffd36b",.55),.22)}${[[200,360,.7],[520,430,.5],[1080,380,.8]].map(([x,y,o])=>`<path d="M${x-130} ${y}L${x-90} ${y-50}L${x-40} ${y-20}L${x} ${y-80}L${x+50} ${y-30}L${x+100} ${y}Q${x} ${y+40} ${x-130} ${y}Z" fill="${mx("#e8d8b0",.4)}" opacity="${o*.6}"/>`).join("")}${clouds(.6)}${sun(250,100)}`,
+  "浄土・仏国土":()=>`${sky(u,mx("#2a1030",.65),mx("#f8d0b0",.5))}${halo(mx("#ffd8a0",.55),.26)}${petals(16,mx("#ffd0e0",.5))}${lot(X,490,2.6)}${lot(X-330,520,1.3,mx("#f7b6cf",.4),mx("#fdd7e6",.4))}${lot(X+330,520,1.3,mx("#f7b6cf",.4),mx("#fdd7e6",.4))}${clouds(.4)}${sun(240,100)}`,
+  "冥界・死後世界":()=>`${cosmos(u,mx("#06060e",.8),mx("#262650",.6),70)}<circle cx="1040" cy="120" r="54" fill="#d8dcf0" opacity=".8"/><circle cx="1040" cy="120" r="100" fill="#8a90d0" opacity=".12"/><g fill="#8a90d0" opacity=".12"><ellipse cx="400" cy="420" rx="300" ry="30"/><ellipse cx="900" cy="470" rx="320" ry="34"/></g><path d="M0 500Q300 470 600 500T1200 500V560H0Z" fill="${mx("#10102a",.7)}"/><g stroke="#aab0f0" stroke-width="2" fill="none" opacity=".35">${[0,1,2,3].map(i=>`<path d="M${i*60} ${510+i*10}q${60} -14 ${120} 0t${120} 0t${120} 0t${120} 0t${120} 0t${120} 0t${120} 0t${120} 0t${120} 0t${120} 0"/>`).join("")}</g>${[...Array(5)].map((_,i)=>`<g transform="translate(${f(200+R()*900)} ${f(120+R()*280)})"><circle r="26" fill="#8ad0ff" opacity=".13"/><path d="M0 -20Q9 0 0 9Q-9 0 0 -20Z" fill="#a8e0ff" opacity=".6"/></g>`).join("")}${medal(X,250,96,mx("#10102a",.7),mx("#c8ccf8",.5),mx("#8a90d0",.5))}`,
+  "地獄・刑罰世界":()=>`${sky(u,mx("#120303",.85),mx("#8a2208",.55))}<circle cx="1040" cy="120" r="56" fill="${mx("#ff6a4a",.5)}" opacity=".75"/><circle cx="1040" cy="120" r="102" fill="#ff3a1a" opacity=".12"/>${flm(820,590,110,["#7a0a06","#c8300e","#ff7a18","#ffc04a"])}${mount(mx("#0a0202",.9),500,1)}${[...Array(26)].map(()=>`<circle cx="${f(R()*1200)}" cy="${f(R()*480)}" r="${f(R()*2+.8)}" fill="#ffb04a" opacity="${f(R()*.6+.2)}"/>`).join("")}`,
+  "理想郷・楽園":()=>`${sky(u,mx("#1a3a4a",.55),mx("#f8e8b8",.5))}${halo(mx("#fff0b0",.5),.16)}${mount(mx("#4a7a5a",.6),460,.8)}${ground(mx("#2a5a3a",.65))}${petals(30,mx("#ffd0e0",.5))}${clouds(.4)}${sun(230,100)}`,
+  "魔境・精霊界":()=>`${sky(u,mx("#04201c",.7),mx("#3a8a78",.6))}${mount(mx("#0e2a26",.8),440,.9)}${[...Array(26)].map(()=>`<circle cx="${f(R()*1200)}" cy="${f(R()*540)}" r="${f(R()*2+.8)}" fill="#c8ffb0" opacity="${f(R()*.6+.2)}"/>`).join("")}<g fill="#fff" opacity=".1"><ellipse cx="300" cy="420" rx="320" ry="36"/><ellipse cx="900" cy="380" rx="300" ry="30"/></g>${ygr(mx("#06161a",.85))}${medal(X,250,96,mx("#082220",.65),mx("#b0ffe0",.45),mx("#7ad8c0",.5))}`,
+  "狭間・境界領域":()=>`${sky(u,mx("#241848",.6),mx("#f0a878",.5))}<circle cx="${X}" cy="330" r="130" fill="#ffd8a0" opacity=".55"/>${sea(mx("#3a2a58",.6),mx("#1a1430",.7),400)}${torii(X-4,200,2.3,mx("#c8402a",.7))}<g fill="#fff" opacity=".12"><ellipse cx="300" cy="380" rx="300" ry="20"/></g>`,
+  "宇宙・世界構造":()=>`${cosmos(u,mx("#02030c",.8),mx("#26286a",.6),190)}<g transform="translate(${X} 270)" fill="none" stroke="${mx("#a0b0ff",.5)}" opacity=".6"><ellipse rx="300" ry="80" transform="rotate(-14)" stroke-width="3"/><ellipse rx="380" ry="110" transform="rotate(-14)" stroke-width="1.5" stroke-dasharray="6 10"/></g>${star(1040,120,5,"#cfe0ff")}${star(560,90,3,"#ffe0c0")}${medal(X,270,100,mx("#0a0a2a",.6),mx("#dfe8ff",.5),mx("#8aa0ff",.5))}`,
+  "感情":()=>`${sky(u,mx("#2a0a18",.7),mx("#e8a0a8",.5))}${[5,4,3,2,1].map(i=>`<ellipse cx="${X}" cy="270" rx="${90+i*58}" ry="${110+i*52}" fill="${mx("#ffb0c0",.5)}" opacity="${(.06+(5-i)*.012).toFixed(3)}"/>`).join("")}${petals(14,mx("#ffd0dc",.5))}${medal(X,270,100,mx("#3a1020",.6),mx("#ffd8e0",.5),mx("#e8a0b0",.5))}`,
+  "心・意識":()=>`${sky(u,mx("#0e0a24",.75),mx("#6a4a9a",.5))}${[0,1,2,3,4,5].map(i=>`<circle cx="${X}" cy="270" r="${130+i*46}" fill="none" stroke="${mx("#d8c8ff",.5)}" stroke-width="${(2.4-i*.3).toFixed(1)}" opacity="${(.55-i*.08).toFixed(2)}"/>`).join("")}${medal(X,270,100,mx("#180e30",.6),mx("#e8dcff",.5),mx("#b8a0e8",.5))}`,
+  "時間・運命":()=>`${sky(u,mx("#1a1208",.7),mx("#a87a3a",.5))}<g transform="translate(${X} 270)" fill="none" stroke="${mx("#ffe0a0",.5)}"><circle r="230" stroke-width="3" opacity=".5"/><circle r="214" stroke-width="1" stroke-dasharray="3 7" opacity=".5"/>${[...Array(12)].map((_,i)=>`<path d="M0 -230V-204" stroke-width="${i%3?2:5}" transform="rotate(${i*30})" opacity=".6"/>`).join("")}<path d="M0 0L0 -170M0 0L110 40" stroke-width="3" opacity=".4"/></g>${medal(X,270,96,mx("#2a1c0a",.6),mx("#ffe8b0",.5),mx("#e0b860",.5))}`,
+  "人生・運命":()=>KS["時間・運命"](),
+  "人生・価値":()=>`${washi(u,mx("#241a08",.7),mx("#c0a060",.5))}${halo(mx("#ffe0a0",.5),.18)}${medal(X,270,100,mx("#2a1c0a",.6),mx("#ffe8b0",.5),mx("#e0b860",.5))}`,
+  "哲学者":()=>`${temple(u,mx("#10201e",.7),mx("#8ab0a8",.5))}${clouds(.3)}${medal(X,290,96,mx("#10201e",.65),mx("#d8f0e8",.5),mx("#93b8ad",.5))}`,
+  "哲学":()=>KS["哲学者"](),
+  "思想・智慧":()=>KS["哲学者"](),
+  "文字":()=>`${washi(u,mx("#1a1208",.7),mx("#9a7a4a",.5))}<g fill="none" stroke="${mx("#ffe0a0",.5)}" opacity=".3"><circle cx="${X}" cy="270" r="214" stroke-width="2"/><circle cx="${X}" cy="270" r="232" stroke-width="1" stroke-dasharray="3 8"/></g>${medal(X,270,100,mx("#241808",.65),mx("#ffe8b8",.5),mx("#d4b070",.5))}`,
+  "ルーン文字":()=>`${nord(u,mx("#06101a",.75),mx("#2a4a5a",.6))}<g fill="#fff" opacity=".1"><path d="M560 560L640 300L720 560ZM900 560L980 330L1060 560Z"/></g>${medal(X,260,100,mx("#0e1e2a",.65),mx("#d8f0ff",.5),mx("#91b7c5",.5))}`
+ };
+ if(KS[e.kind])return KS[e.kind]();
  if(e.kind==="世界の神話"){
   if(has2("ギリシャ")||has2("ローマ"))return `${temple(u,mx("#1a1a3a",.6),mx("#8a9ac8",.5))}${clouds(.5)}${sun(300,96)}`;
   if(has2("北欧")||has2("フィンランド")||has2("バルト")||has2("スラヴ"))return `${nord(u,mx("#05081a",.7),mx("#2a3a5a",.6))}${sun(230,100)}`;
