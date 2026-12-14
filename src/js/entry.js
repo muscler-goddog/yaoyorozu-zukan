@@ -101,8 +101,7 @@ const realPrompt=e=>{const strip=x=>String(x).replace(/<[^>]+>/g,"");
 
 const relItem=([n,s,id])=>id&&byId[id]?`<a href="#${id}">${esc(n)} →<small>${esc(s)}</small></a>`:`<span>${esc(n)}<small>${esc(s)}</small></span>`;
 /* 詳細ページ上部のタイトル：カテゴリ名の行、印（図形はシンボル）。図鑑番号は表示しない */
-const heroKicker=e=>{const k=kd(e),g=(typeof GROUPS!=="undefined"&&GROUPS.find(x=>x[1].includes(kindOf(e))))||null;
- return `<p class="kicker"><span class="kc">${esc(g?g[0]:k)}</span><span class="ks">${esc(k===e.kind?k:e.kind)}</span></p>`};
+const heroKicker=e=>`<p class="kicker"><span class="ks">${esc(e.kind)}</span></p>`;
 const heroStamp=e=>letterArt(e)|| (Object.hasOwn(symArt,e.id)?`<svg viewBox="30 24 160 160" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${symArt[e.id]()}</svg>`:esc(e.ch));
 const motifMask=k=>`url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 28 28" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${cardDesign.glyph(k)}"/></svg>`)}")`;
 const hexMix=(c1,c2,t)=>{const h=c=>{c=String(c||"#c9a24a").replace("#","");if(c.length===3)c=[...c].map(x=>x+x).join("");return [0,2,4].map(i=>parseInt(c.slice(i,i+2),16)||0)};const A=h(c1),B=h(c2);return "#"+A.map((v,i)=>Math.round(v*(1-t)+B[i]*t).toString(16).padStart(2,"0")).join("")};
@@ -113,14 +112,24 @@ const refImgMarkup=e=>{const r=e.refimg;if(!r||!r.file)return"";const src=(typeo
  return`<section class="refimg"><h2>参考画像</h2><figure><img src="${src}" alt="${esc(e.name)}の参考画像" loading="lazy" decoding="async"><figcaption>${r.author?`${esc(r.author)} / `:""}${lic} / <a href="${esc(r.page_url)}" target="_blank" rel="noopener">${esc(r.source||"出典")}</a>${/BY/.test(r.license||"")?"（縮小して掲載）":""}</figcaption></figure></section>`};
 const HERO_IMAGE_IDS=new Set(["dainichi"]);
 /* 存在からのメッセージ（エネルギーの上）。データの msg（段落の配列）がある項目だけ表示。msgnote は元にした伝承（「元にした伝承：…」の形で書く） */
-const msgMarkup=e=>Array.isArray(e.msg)&&e.msg.length?`<section class="emsg"><h2>${esc(e.name.replace(/（.*$/,""))}からのメッセージ</h2><blockquote>${e.msg.map((t,i)=>`<p${i>1?' class="more"':""}>${esc(t)}</p>`).join("")}</blockquote>${e.msg.length>2?`<button type="button" class="emsg-more" aria-expanded="false">続きを読む</button>`:""}${e.msgnote?`<details class="emsg-src"><summary>${esc((e.msgnote.match(/^元にした(伝承|教え)/)||["元にした伝承"])[0])}</summary><p class="note">${esc(e.msgnote.replace(/^元にした(伝承|教え)：/,""))}</p></details>`:""}</section>`:"";
+const msgMarkup=e=>Array.isArray(e.msg)&&e.msg.length?`<section class="emsg"><blockquote>${e.msg.map((t,i)=>`<p${i>1?' class="more"':""}>${esc(t)}</p>`).join("")}</blockquote>${e.msg.length>2?`<button type="button" class="emsg-more" aria-expanded="false">続きを読む</button>`:""}${e.msgnote?`<details class="emsg-src"><summary>${esc((e.msgnote.match(/^元にした(伝承|教え)/)||["元にした伝承"])[0])}</summary><p class="note">${esc(e.msgnote.replace(/^元にした(伝承|教え)：/,""))}</p></details>`:""}</section>`:"";
 const page=e=>{if(!HERO_IMAGE_IDS.has(e.id)&&(e.img||e.real||e.realbg))e={...e,img:null,real:null,realbg:null};
- /* カード絵（img/<id>_card_l.webp）がある項目は、上部にその絵を出す（PCは右、スマートフォンは名前の上） */
- const art=e.id==="dainichi"?null:cardArt(e);seed=11;document.body&&document.body.dataset&&(document.body.dataset.cat=CAT[kd(e)]||"all");
- const dainichiArt=e.id==="dainichi";
- const hk=kd(e),hth=cardDesign.theme(hk);document.body.dataset.motif=hth[2];document.body.style.setProperty("--motif",motifMask(hk));
- $("app").innerHTML=`<header data-motif="${hth[2]}" style="--acc:${hth[0]};--acc2:${(TICON[hk]||["","#c9a24a"])[1]}" class="hero${dainichiArt?" dainichi-hero":`${e.img?" has-img":""}${REALONLY&&e.real?" real":""}${art?" has-art":""}`}">${art?`<img class="hero-artbg" src="${art.l}" alt="" aria-hidden="true" decoding="async"><img class="simg hero-art" data-ar=".75" src="${art.l}" alt="${esc(e.name)}の絵" width="720" height="960" decoding="async" fetchpriority="high">`:""}${dainichiArt?`<img class="dainichi-art" src="@embed(img/embedded/dainichi-hero.webp)" width="1536" height="576" alt="金色の光背を背に蓮華座に座る大日如来">`:`<svg viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${e.real?`<defs><filter id="paint" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="10" result="d"/><feGaussianBlur in="d" stdDeviation="2.2" result="b"/><feColorMatrix in="b" type="saturate" values=".7" result="c"/><feComponentTransfer in="c"><feFuncR type="linear" slope=".82"/><feFuncG type="linear" slope=".8"/><feFuncB type="linear" slope=".78"/></feComponentTransfer></filter><radialGradient id="vig" cx="62%" cy="50%" r="75%"><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".65"/></radialGradient><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="1.6" numOctaves="1" seed="9"/><feColorMatrix values="0 0 0 0 .55  0 0 0 0 .45  0 0 0 0 .3  0 0 0 .22 0"/></filter></defs>`:""}<g transform="translate(820 278) scale(${e.zoom||(e.img?1.25:1)}) translate(-820 -278)"><g class="scn">${heroScene(e)}</g>${e.realbg?`<image class="rbg" href="${U(e.realbg)}" x="0" y="0" width="1200" height="560" preserveAspectRatio="xMidYMid slice"/>`:""}${e.real?`<rect class="rfx" width="1200" height="560" fill="url(#vig)"/><rect class="rfx" width="1200" height="560" filter="url(#grain)"/>`:""}${e.img?`<image class="simg" data-ar="${e.ar||.75}" data-chibi="${U(e.img.replace(".webp","_l.webp"))}" data-car="${e.ar||.75}" href="${U(e.img.replace(".webp","_l.webp"))}" x="630" y="88" width="380" height="380" preserveAspectRatio="xMidYMid meet"/>`:""}</g></svg>`}
-${e.real&&!REALONLY&&!dainichiArt?`<div class="vtog" role="group" aria-label="絵のタイプ"><button data-v="chibi" aria-pressed="true">ちび</button><button data-v="real" aria-pressed="false">リアル</button></div>`:""}${vdFavButton(e)}<div class="title"><span class="stamp" style="--c:${e.col};--k:${(TICON[kd(e)]||["","#c9a24a"])[1]}">${heroStamp(e)}</span><div>${heroKicker(e)}<h1>${esc(e.name)}</h1><p class="yomi">${esc(e.yomi)}</p><div class="tags">${e.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div></div></div></header>
+ const hk=kd(e), hth=cardDesign.theme(hk);
+ document.body.dataset.cat=CAT[hk]||"all";
+ document.body.dataset.motif=hth[2];
+ document.body.style.setProperty("--motif",motifMask(hk));
+ seed=11;
+ const scene=Object.hasOwn(SC,e.id)?SC[e.id]():"";
+ const customScene=scene && !scene.startsWith('<g data-generic-scene=');
+ const sceneCanvas=customScene ? (scene.match(/<rect\b[^>]*>/g)||[]).find(rect=>
+  /\bwidth="1200"/.test(rect)&&/\bheight="560"/.test(rect)&&!/\bopacity=/.test(rect)) : undefined;
+ const sceneFill=sceneCanvas?.match(/\bfill="([^"]+)"/)?.[1]||"#181510";
+ $("app").innerHTML=`<header class="entry-heading${customScene?" has-scene":""}" data-entry="${esc(e.id)}" style="--tone:${categoryColor(e)}">
+ ${customScene?`<svg class="entry-scene" aria-hidden="true"><rect width="100%" height="100%" fill="${esc(sceneFill)}"/><svg class="entry-scene-art" x="30%" width="70%" height="100%" overflow="visible" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid meet">${scene}</svg></svg>`:""}
+ ${catalogSymbol(e)}
+ <div class="entry-heading-copy">${heroKicker(e)}<h1>${esc(e.name)}</h1><p>${esc(e.yomi)}</p>
+ <div class="tags">${e.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div></div>
+ ${vdFavButton(e)}</header>
 <main class="band"><div class="wrap">
 <div>
 ${refImgMarkup(e)}
@@ -144,24 +153,20 @@ ${SHOWMORE?`<section><h2>つながり</h2>${e.rel.map(([h,a])=>`<h3 class="sub2"
  {const mb=document.querySelector(".emsg-more");mb&&mb.addEventListener("click",()=>{const o=mb.closest(".emsg").classList.toggle("open");mb.setAttribute("aria-expanded",o);mb.textContent=o?"閉じる":"続きを読む"})}
  $("prompt").textContent=e.prompt;
  if(SHOWMORE)try{mzBind(e)}catch(_){}
- if(e.real&&!REALONLY&&!dainichiArt){const tg=document.querySelector(".vtog"),im=document.querySelector(".simg");const set=v=>{let st=null;try{localStorage.setItem("kz-v",v)}catch(_){}
-  tg.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===v));
-  im.setAttribute("href",v==="real"?U(e.real):im.dataset.chibi);document.querySelector(".hero").classList.toggle("real",v==="real");im.dataset.ar=v==="real"?(e.rar||.75):im.dataset.car;typeof placeTitle==="function"&&placeTitle()};
-  tg.addEventListener("click",ev=>{const b=ev.target.closest("button");if(b)set(b.dataset.v)});
-  let v="chibi";try{v=localStorage.getItem("kz-v")||"chibi"}catch(_){}if(v==="real")set("real")}
  $("copy").addEventListener("click",()=>{const b=$("copy");navigator.clipboard.writeText(e.prompt).then(()=>{b.textContent="コピーしました";setTimeout(()=>b.textContent="コピー",1500)}).catch(()=>{b.textContent="コピーできません"})});};
 
-const placeTitle=()=>{const h=document.querySelector(".hero");if(!h)return;const t=h.querySelector(".title"),n=t.querySelector("h1");
- h.classList.remove("below");h.style.removeProperty("--ah");
- const W=h.clientWidth,H=h.clientHeight,k=Math.max(W/1200,H/560),offX=(W-1200*k)/2,L=Math.max(W*.05,16);
- const im=h.querySelector(".simg"),hr=h.getBoundingClientRect();let charLeft=offX+(820-(h.querySelector(".ha")?212:142.5))*k;
- if(im){const r=im.getBoundingClientRect();charLeft=r.left-hr.left+r.width/2-Math.min(r.width,r.height*(+im.dataset.ar||.75))/2}
- const avail=charLeft-L-20;
- let tw;
- if(h.classList.contains("dainichi-hero")){tw=Math.min(440,W<=700?W-32:W*.42)}
- else if(avail>=250){tw=Math.min(440,avail)}else{h.classList.add("below");h.style.setProperty("--ah",(h.classList.contains("has-art")?Math.round(Math.min(W*1.2,560)):h.classList.contains("has-img")?Math.round(Math.min(W*.95,440)):Math.round(Math.min(W*.7,320)))+"px");tw=Math.min(440,W-32)}
- const sc=tw/440;t.style.setProperty("--s",sc.toFixed(3));
- let fs=46*sc;n.style.fontSize=fs+"px";while(n.scrollWidth>n.clientWidth+1&&fs>12){fs-=1;n.style.fontSize=fs+"px"}};
+const placeTitle=()=>{
+ const title=document.querySelector(".entry-heading h1");
+ if(!title)return;
+ title.style.fontSize="";
+ title.style.whiteSpace="nowrap";
+ const width=title.scrollWidth;
+ if(width>title.clientWidth){
+  const size=Math.floor(parseFloat(getComputedStyle(title).fontSize)*title.clientWidth/width);
+  title.style.fontSize=`${Math.max(size,16)}px`;
+ }
+ title.style.whiteSpace="";
+};
 window.addEventListener("resize",placeTitle);
 window.addEventListener("resize",()=>{clearTimeout(window._rz);window._rz=setTimeout(()=>{if(!location.hash.slice(1)&&tab==="すべて")paintTop()},200)});
 const TH={"すべて":["#f0b43c",""],
@@ -183,7 +188,7 @@ const TH={"すべて":["#f0b43c",""],
 "神具・法具":["#e0b860","八咫鏡、勾玉、金剛杵、錫杖。<br>神と仏の祭りに使われてきた道具。"],
 "縁起物":["#f08a6a","招き猫、だるま、熊手、四つ葉のクローバー。<br>福を招くと言い伝えられてきたもの。"],
 "チャクラ":["#e07ab8","ムーラダーラからサハスラーラまで。<br>ヨーガの伝統と、近代に加わった考え。"]};
-const paintTop=()=>{const sh=$("show");const T=TABS.find(t=>t[0]===tab)||TABS[0],S=T[2].find(x=>x[0]===sub);
+const paintTop=()=>{if($("mountains"))return;const sh=$("show");const T=TABS.find(t=>t[0]===tab)||TABS[0],S=T[2].find(x=>x[0]===sub);
  const list=E.filter(e=>T[1](e)&&(!S||S[1](e))&&gmatch(e));const th=TH[tab]||TH["すべて"];
  const hero=document.querySelector(".thero");hero.hidden=!(grp==="すべて"&&tab==="すべて");hero.style.setProperty("--tc",th[0]);const tb=document.querySelector(".tabbar");tb&&tb.style.setProperty("--tc",th[0]);
  $("kick").innerHTML=tab==="すべて"?"":`<span style="--c:${th[0]}">${esc(tab)}${S?" ／ "+esc(sub):""}${S&&sub2?" ／ "+esc(sub2):""}</span><b>${selected().length}</b> 項目`;

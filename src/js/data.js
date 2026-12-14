@@ -6,7 +6,14 @@ const DATA_SHARED={};
 const dataRef=v=>Array.isArray(v)?v.map(dataRef):v&&typeof v==="object"?("$ref" in v?DATA_SHARED[v.$ref]:"$myth" in v?myth(v.$myth):Object.fromEntries(Object.entries(v).map(([k,x])=>[k,dataRef(x)]))):v;
 for(const k in DATA_SHARED_RAW)DATA_SHARED[k]=dataRef(DATA_SHARED_RAW[k]);
 const {LIGHT,SHADOW,KM}=DATA_SHARED;
+// 旧分類名と保存済みの選択を同じ表示名に揃える。
+const displayKind=k=>k==="哲学"?"思想・智慧":k;
 const E=DATA_INDEX.e.map(dataRef);
+for(const e of E)if(e.kind!==displayKind(e.kind)){
+ e.kind=displayKind(e.kind);
+ e.tags=e.tags.map(displayKind);
+ e.facts=e.facts.map(([key,value])=>[key,key==="分類"?value.replace(/^哲学（/,"思想・智慧（"):value]);
+}
 const SYM={},PROF={};
 /* 光・影のエネルギー（キーワードと個別指定 energy から） */
 {const X=DATA_INDEX.x;for(const e of E){const x=X[e.id]||[[],[]];const l=[...new Set([...e.keys.map(k=>KM[k]).filter(Boolean),...x[0]])];e.en=LIGHT.map(a=>a[0]).filter(n=>l.includes(n));e.sh=SHADOW.map(a=>a[0]).filter(n=>x[1].includes(n))}}

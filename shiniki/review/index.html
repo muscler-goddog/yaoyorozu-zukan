@@ -1,0 +1,177 @@
+<!DOCTYPE html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>朝霧の参道 ｜ ブラウザ描画と検証</title>
+<style>
+:root{background:#101b19;color:#f2efe7;font:16px/1.9 system-ui,sans-serif}body{margin:0 auto;max-width:1400px;padding:40px 5% 110px}a{color:#eed7a2;text-underline-offset:5px}h1,h2,h3,strong{font-family:"Yu Mincho","Noto Serif CJK JP",serif}h1{font-size:clamp(32px,4vw,58px);letter-spacing:.1em;margin:14px 0}nav{display:flex;align-items:center;justify-content:space-between;font-size:14px;color:#e5cb98;letter-spacing:.08em}h2{font-size:26px;margin-top:2.2em;border-bottom:1px solid #455047;padding-bottom:.44em}p{max-width:72em;color:#d7dcd5}.grid{display:grid;grid-template-columns:1fr 1fr;gap:27px 18px;margin-top:36px}figure{margin:0;overflow:hidden}figure:first-child,figure:nth-child(8){grid-column:1/-1}img{display:block;width:100%;height:auto}figcaption{margin-top:9px;font-size:14px;color:#f4efe3}figcaption b{font:14px monospace;color:#edc787;display:inline-block;margin-right:13px}section{max-width:1020px;margin:75px auto 0;overflow-wrap:anywhere}section h1{font-size:32px}table{width:100%;display:block;overflow-x:auto;border-collapse:collapse;font-size:15px}td,th{padding:12px 15px;text-align:left;border-bottom:1px solid #3e4a43;vertical-align:top}th{color:#edce93;background:#23322a}td:first-child{min-width:8em}li{margin-bottom:10px}strong{color:#f1d497} @media(max-width:720px){.grid{display:block}figure{margin-bottom:22px}td,th{min-width:6em;padding:9px}table{font-size:13px}}
+</style>
+<nav><span>八百万図鑑　／　神域探訪</span><a href="#report">検証記録へ ↓</a></nav>
+<h1>朝霧の参道</h1>
+<p>Chromium の実際の WebGL 描画です。画像をクリックすると、保存した原寸の PNG が開きます。00～13 は標準画質の 1536 × 864、14・15 は 1920 × 1080 です。検証用に視点を固定し、13 のみ配置確認のため枝葉の描画を切っています。山稜や俯瞰の視点は通常の歩行では移動できない高さです。</p>
+<p>探索するには、展開したフォルダーの shiniki に移動して <code>python start.py</code> を実行してください。</p>
+<div class="grid"><figure><a href="images/00-start.png"><img src="images/00-start.png" alt="開始画面　｜　八百万図鑑・神域探訪" width="1536" height="864" loading="lazy"></a><figcaption><b>00</b>開始画面　｜　八百万図鑑・神域探訪</figcaption></figure><figure><a href="images/01-gate.png"><img src="images/01-gate.png" alt="鳥居の正面　｜　朝霧と右上から差す朝日" width="1536" height="864" loading="lazy"></a><figcaption><b>01</b>鳥居の正面　｜　朝霧と右上から差す朝日</figcaption></figure><figure><a href="images/02-threshold.png"><img src="images/02-threshold.png" alt="鳥居をくぐった直後　｜　灯籠の間から参道を望む" width="1536" height="864" loading="lazy"></a><figcaption><b>02</b>鳥居をくぐった直後　｜　灯籠の間から参道を望む</figcaption></figure><figure><a href="images/03-path.png"><img src="images/03-path.png" alt="参道中央付近　｜　上り勾配と杉林" width="1536" height="864" loading="lazy"></a><figcaption><b>03</b>参道中央付近　｜　上り勾配と杉林</figcaption></figure><figure><a href="images/04-side.png"><img src="images/04-side.png" alt="鳥居の側面　｜　柱の傾きと横架材の納まり" width="1536" height="864" loading="lazy"></a><figcaption><b>04</b>鳥居の側面　｜　柱の傾きと横架材の納まり</figcaption></figure><figure><a href="images/05-reverse.png"><img src="images/05-reverse.png" alt="鳥居の背面　｜　参道から入口を振り返る" width="1536" height="864" loading="lazy"></a><figcaption><b>05</b>鳥居の背面　｜　参道から入口を振り返る</figcaption></figure><figure><a href="images/06-detail.png"><img src="images/06-detail.png" alt="柱の近景　｜　朱塗りと木目" width="1536" height="864" loading="lazy"></a><figcaption><b>06</b>柱の近景　｜　朱塗りと木目</figcaption></figure><figure><a href="images/07-forest.png"><img src="images/07-forest.png" alt="杉林の内側　｜　幹の間から届く木漏れ日" width="1536" height="864" loading="lazy"></a><figcaption><b>07</b>杉林の内側　｜　幹の間から届く木漏れ日</figcaption></figure><figure><a href="images/08-overview.png"><img src="images/08-overview.png" alt="入口の俯瞰　｜　笠木とほぼ同じ高さから参道を確認" width="1536" height="864" loading="lazy"></a><figcaption><b>08</b>入口の俯瞰　｜　笠木とほぼ同じ高さから参道を確認</figcaption></figure><figure><a href="images/09-lantern.png"><img src="images/09-lantern.png" alt="石灯籠の近景　｜　火袋と苔の質感" width="1536" height="864" loading="lazy"></a><figcaption><b>09</b>石灯籠の近景　｜　火袋と苔の質感</figcaption></figure><figure><a href="images/10-end.png"><img src="images/10-end.png" alt="参道の終点　｜　入口方向を望む" width="1536" height="864" loading="lazy"></a><figcaption><b>10</b>参道の終点　｜　入口方向を望む</figcaption></figure><figure><a href="images/11-mountain.png"><img src="images/11-mountain.png" alt="樹冠の上　｜　遠景の山稜" width="1536" height="864" loading="lazy"></a><figcaption><b>11</b>樹冠の上　｜　遠景の山稜</figcaption></figure><figure><a href="images/12-aerial.png"><img src="images/12-aerial.png" alt="上空からの全景　｜　林冠の切れ間と参道" width="1536" height="864" loading="lazy"></a><figcaption><b>12</b>上空からの全景　｜　林冠の切れ間と参道</figcaption></figure><figure><a href="images/13-canopy-section.png"><img src="images/13-canopy-section.png" alt="配置確認用　｜　樹冠の葉を非表示にした俯瞰" width="1536" height="864" loading="lazy"></a><figcaption><b>13</b>配置確認用　｜　樹冠の葉を非表示にした俯瞰</figcaption></figure><figure><a href="images/bench-medium.png"><img src="images/bench-medium.png" alt="フルHDの計測画面　｜　標準画質・F3表示" width="1536" height="864" loading="lazy"></a><figcaption><b>14</b>フルHDの計測画面　｜　標準画質・F3表示</figcaption></figure><figure><a href="images/bench-high.png"><img src="images/bench-high.png" alt="フルHDの計測画面　｜　高画質・F3表示" width="1536" height="864" loading="lazy"></a><figcaption><b>15</b>フルHDの計測画面　｜　高画質・F3表示</figcaption></figure></div><section id="report"><h1 id="八百万図鑑-朝霧の参道">八百万図鑑　朝霧の参道</h1>
+<p>Phase 0・1 の動作検証と課題　｜　2026年12月12日</p>
+<p><strong>品質レビュー待ち。</strong> PC
+ブラウザで操作できる静的な試作です。現時点では性能目標を満たしたと判断できません。Phase
+2 には進んでいません。</p>
+<h2 id="リポジトリと分離の確認">リポジトリと分離の確認</h2>
+<table>
+<thead>
+<tr class="header">
+<th>項目</th>
+<th>結果</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>参照した main</td>
+<td>2151aeae37c5851f7fb788693fb072e87bfdff91</td>
+</tr>
+<tr class="even">
+<td>作業の起点 chatgpt</td>
+<td>877e006829056ac13e7fd0f9cd34f2e7d05df392</td>
+</tr>
+<tr class="odd">
+<td>作業前・再ビルド後の照会</td>
+<td>両ブランチの先端は上記で一致。chatgpt は main
+の全変更を含み、12コミット先行。rules.md は両方とも v1.10</td>
+</tr>
+<tr class="even">
+<td>既存モデル調査</td>
+<td>Visit.html 内の glTF 2.0
+バイナリを検査。注連縄の3組のメッシュと房を再利用。既存の約20mの敷石や、基本形状で描く鳥居、灯籠、樹木は近景に向けて新規制作</td>
+</tr>
+<tr class="odd">
+<td>変更範囲</td>
+<td>ローカルの chatgpt で shiniki/
+のみ追加。新規ブランチ、コミット、push、main への統合、Web
+公開はなし</td>
+</tr>
+<tr class="even">
+<td>既存図鑑への影響</td>
+<td>scripts/build.py --out
+で別々の空の出力先に前後2回ビルド。各285ファイル、30,035
+KiB。全ファイルをバイト比較し、差分0。既存
+HTML、図鑑データ、画像、ビルド、dist/
+の変更なし。通常の図鑑閲覧から追加の3D素材を読み込む経路なし</td>
+</tr>
+</tbody>
+</table>
+<h2 id="実装した範囲">実装した範囲</h2>
+<p>明神鳥居1基、約50mの石畳、石灯籠5対、左右の杉林、苔・シダ・下草、起伏と岩、遠景の山稜。1単位を1mとして設計。朝の光は斜め上から入射し、影の深度を利用して霧中の光を計算します。根と樹幹には杉の実写由来テクスチャを使い、風で樹冠と下草が揺れます。</p>
+<ul>
+<li>Blender 4.3.2 で書き出した GLB 2.0 を Three.js r180 の GLTFLoader
+で読み込み。鳥居は約9.73 m幅、約7 m高、56,932三角形。灯籠は約2.4
+m高、15,384三角形。メッシュは同一材質単位で統合。環境に Draco
+のライブラリがなく、非圧縮の GLB を採用。</li>
+<li>林内は幹と根を立体形状で生成。遠い初期配置では幹と枝の分割数を削減。葉群と灯籠には区画ごとのインスタンス描画を使用。静止した朝日の影は初回と影解像度変更時に更新。霧の計算は縦横半分の解像度で行い、深度を使って補間。</li>
+<li>自動、低、標準、高、最高を選択可能。自動は機器判別で標準または軽量設定を選ぶ方式。F3
+の GPU
+メモリ表示は頂点、インデックス、インスタンス、テクスチャ、主要な描画バッファからの概算で、ドライバの実メモリ値は取得していません。</li>
+</ul>
+<h2 id="検証結果">検証結果</h2>
+<table>
+<thead>
+<tr class="header">
+<th>確認内容</th>
+<th>確認方法と結果</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>起動と表示</td>
+<td>ローカル HTTP 上の静的ファイルを Chromium で描画。最終キャプチャで
+JavaScript・シェーダーエラー、HTTP
+エラー、テクスチャ欠落は観測せず。初期の favicon 404
+は専用アイコン追加で修正</td>
+</tr>
+<tr class="even">
+<td>入力</td>
+<td>Playwright で開始ボタン、Pointer Lock、マウス視点、Esc
+解除、キャンバスの再クリック、WASD
+各方向、スペース、感度1.6倍、操作説明、設定、初期位置復帰、F3、全画面開始と終了を確認</td>
+</tr>
+<tr class="odd">
+<td>参道の通過</td>
+<td>実画面と同じ350件の衝突形状でシミュレーション。ブラウザ内でも 1/60
+秒ずつ進め、Z = 12 m から鳥居を通って Z = −38.02 m
+まで約36.13秒。画面の実時間を計った値ではありません</td>
+</tr>
+<tr class="even">
+<td>衝突・復帰</td>
+<td>柱の正面は原点から1.004m、最初の灯籠は中心から0.715m手前で停止。別途、岩87件・樹木40件への進入、左右の林内移動、境界停止、落下復帰を
+Node で検査</td>
+</tr>
+<tr class="odd">
+<td>ジャンプ</td>
+<td>ブラウザで離地と再接地。固定刻みの試験では最高点が地面から約0.50m、滞空約0.63秒。通常の移動は1ステップ最大1/120秒</td>
+</tr>
+<tr class="even">
+<td>見た目</td>
+<td>正面、通過後、参道中央、側面、背面、柱、灯籠、林内、終点、俯瞰、遠景を確認。初期描画から逆光、霧の粒状感、草の切り抜き、台座付近の植生、紙垂の折り、光の通り道を調整。幹と重なった側面カメラも修正</td>
+</tr>
+<tr class="odd">
+<td>資源の確認</td>
+<td>標準画質の複数視点で renderer.info
+のジオメトリ40、テクスチャ25が一定。長時間連続利用や画質切り替え反復でのメモリリークは未検証</td>
+</tr>
+</tbody>
+</table>
+<h2 id="実測した性能">実測した性能</h2>
+<p>Debian GNU/Linux 13、AMD EPYC 9V74 をホストとするクラウド環境。論理
+CPU 3、CPU 割り当ては2コア相当、メモリ上限8 GiB。Chromium 156.0.8078.79
+のヘッドレス版、WebGL 2、ANGLE Vulkan SwiftShader Device (Subzero)。物理
+GPU は使用していません。</p>
+<p><strong>ソフトウェア描画のみの測定値です。</strong>
+1920×1080、倍率1、鳥居正面、空のブラウザプロファイル、127.0.0.1 の
+Python 静的 HTTP サーバー、帯域制限なし。転送はおよそ8.9
+MB。ネットワーク回線の待ち時間を含む公開環境での測定はしていません。</p>
+<table>
+<thead>
+<tr class="header">
+<th>画質</th>
+<th style="text-align: right;">初回送信まで</th>
+<th style="text-align: right;">初回描画完了まで</th>
+<th style="text-align: right;">描画完了間隔からの平均</th>
+<th style="text-align: right;">描画呼び出し / 三角形</th>
+<th style="text-align: right;">GPU資源の推定</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>標準</td>
+<td style="text-align: right;">9.12秒</td>
+<td style="text-align: right;">37.60秒</td>
+<td style="text-align: right;">0.054 FPS</td>
+<td style="text-align: right;">226 / 755,508</td>
+<td style="text-align: right;">155 MiB</td>
+</tr>
+<tr class="even">
+<td>高</td>
+<td style="text-align: right;">11.98秒</td>
+<td style="text-align: right;">55.13秒</td>
+<td style="text-align: right;">0.047 FPS</td>
+<td style="text-align: right;">226 / 755,508</td>
+<td style="text-align: right;">242 MiB</td>
+</tr>
+</tbody>
+</table>
+<p>初回送信はアプリが描画命令を送った時刻です。完了時刻は描画後に WebGL
+の1ピクセルを readPixels で同期取得して記録しました。ブラウザが GPU
+stall を警告しました。FPS
+は初回の影生成を除いた短いサンプルから計算し、同期処理の負荷も含みます。標準の4区間は計74.32秒。高の2区間は計42.49秒。F3
+は短い区間を小数1桁に丸めるので、極端に遅い環境では 0.0 FPS
+と表示されることがあります。</p>
+<p>性能目標の初回10秒、標準60 FPS、高30
+FPSにはこの環境で到達していません。実 GPU
+の速度は未測定であり、上記から推定していません。低速環境では入力の取りこぼしやカクつきが生じ、1フレームに進む時間を0.12秒に制限しているため実時間での移動も遅くなります。</p>
+<h2 id="残る課題と次の確認候補">残る課題と次の確認候補</h2>
+<ol type="1">
+<li>ハードウェアアクセラレーションが使える Windows PC と Mac
+で初回表示、歩行時のフレーム時間分布、入力遅延を測定する。必要に応じて影の事前計算、画面の占有率に応じた樹木・灯籠の詳細度切替、KTX2、Meshopt
+を比較する。</li>
+<li>杉の樹皮は実際の杉に由来しますが、樹冠はモミの小枝の写真を組み合わせています。上空や枝葉の至近では葉の面や反復が分かります。杉の枝葉スキャン、分岐形状の追加、根の起伏に沿う造形が改善候補です。遠景は稜線メッシュで、林内から見える範囲は限られます。</li>
+<li>灯籠の経年表現、岩・下草・根の細かな接地、注連縄の繊維、紙垂の厚さはさらに調整できます。石畳の歩行高は小さな欠けと目地をならしています。衝突は柱・台座・幹・岩の近似形状で、葉や根、灯籠の細部は判定外です。</li>
+<li>実機での長時間試験、移動中の影のちらつき、全方向での接合・干渉、ブラウザごとのマウス固定制限、最高画質の安定性は未確認です。静止した影は樹冠の揺れには追従しません。</li>
+</ol>
+<p>現在の承認対象はこの参道の品質です。拝殿・本殿、参拝操作、音声、天候の切替、図鑑への導線、別世界と
+AI は未着手です。</p>
+</section><a href="#">先頭へ戻る ↑</a></html>

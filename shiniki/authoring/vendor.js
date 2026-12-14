@@ -1,0 +1,6 @@
+// Build only the renderer and utilities used in this independent scene.
+export {WebGLRenderer, BufferGeometry, Float32BufferAttribute, Mesh, SphereGeometry, PlaneGeometry, IcosahedronGeometry, InstancedMesh, Matrix4, Object3D, Vector3, TextureLoader, RepeatWrapping, SRGBColorSpace, MeshStandardMaterial, MeshBasicMaterial, ShaderMaterial, Color, DoubleSide, Scene, FogExp2, HemisphereLight, DirectionalLight, PerspectiveCamera, ACESFilmicToneMapping, PCFShadowMap, MathUtils, DataTexture, RedFormat, LinearFilter, ClampToEdgeWrapping, CanvasTexture, AdditiveBlending, FrontSide, BackSide, MeshDepthMaterial, RGBADepthPacking, Box3, Points, PointsMaterial, Group, Quaternion, Frustum, WebGLRenderTarget, DepthTexture, OrthographicCamera, Vector2, NoBlending, NearestFilter, UnsignedIntType, UnsignedByteType, HalfFloatType, Raycaster} from 'three';
+export {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+export {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
+export {BoxGeometry,CylinderGeometry,TorusGeometry,CircleGeometry,LatheGeometry,TubeGeometry,CatmullRomCurve3,Shape,ExtrudeGeometry,PointLight} from 'three';
+export {Reflector} from 'three/addons/objects/Reflector.js';
