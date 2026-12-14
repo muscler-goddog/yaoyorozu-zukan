@@ -16,7 +16,7 @@
 "cards": [["断","迷いを断つ","悪を退ける剣","#8a2a1a"],["厄","厄除け","災いを遠ざける","#5a6a8a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "不動明王が外道と知恵くらべをしたとき、不動明王が変じた剣と外道が変じた剣が戦い、不動明王の剣が龍となってのみこんだという話が伝わります。そのため、剣に巻きつく龍の姿そのものが不動明王を表すとされます。不動明王の持つ剣に龍が巻きついて表されることもあり、刀や入れ墨の図柄としても好まれました。",
-"secs": [],
+"secs": [["倶利伽羅峠","石川県と富山県の境にある倶利伽羅峠では、1183年に木曽義仲が平氏の大軍を破りました。夜、牛の角に火をつけて敵陣に放つ「火牛の計」で勝ったという話が『源平盛衰記』に伝わります。"],["不動の剣と龍","龍が剣に巻きつく姿は、不動明王の智慧の剣が煩悩をのみこむことを表します。この姿は、倶利伽羅龍王、あるいは「倶利伽羅剣」として、仏画や彫刻に好んで表されます。"]],
 "rel": [["ゆかりの存在",[["不動明王","本来の姿","fudo"],["八大龍王","龍王たち","hachidairyuo"],["矜羯羅童子","不動明王の童子","kongara"]]]],
 "src": "『倶利伽羅大竜勝外道伏陀羅尼経』、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Kurikara, a black dragon coiled around a sacred upright sword wreathed in flames, about to swallow its tip, rocks and waterfall, original design not based on any manga, anime, film or game, no text. --ar 3:4",

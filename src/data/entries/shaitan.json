@@ -16,7 +16,7 @@
 "cards": [],
 "gnote": {"$ref":"DNOTE"},
 "lead": "イスラム教で、人を神の道からそらし悪へさそう存在を表す言葉で、ヘブライ語の「サタン」と同じ語源です。イブリース自身をさすことも、イブリースに従う悪いジンや人間をまとめてさすこともあり、人の心に悪いことをささやくとされます。",
-"secs": [],
+"secs": [["石を投げる巡礼","メッカ巡礼では、巡礼者が、ミナの谷に立つ三つの石柱にむかって石を投げる儀礼があります。これは、イブラーヒーム（アブラハム）が悪魔の誘惑を退けた故事にならうものとされます。"],["アウーズ・ビッラー","イスラム教徒はクルアーンを読み始めるとき、「呪われたシャイターンから、アッラーのもとへ逃れます」と唱えます。心を落ち着けて、神のことばに向かうための習慣です。"]],
 "rel": [["ゆかりの存在",[["イブリース","悪魔の長","iblis"],["ジン","悪いジンもシャイターンと呼ばれる","jinn"],["サタン","同じ語源","satan"]]]],
 "src": "クルアーン、イスラム教の伝承。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Shaitan, shadowy whispering figures of smoke leaning toward a traveler at night in a desert town, Persian miniature style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

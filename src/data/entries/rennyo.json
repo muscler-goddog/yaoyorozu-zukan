@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "本願寺の第8世で、親鸞の教えを、やさしい言葉の手紙『御文章』（御文）にして各地の門徒に送り、多くの人々に広めました。越前の吉崎に道場を開くと、北陸から多くの人が集まりました。のちに京都の山科に本願寺を再興し、本願寺を大きな教団に育てたことから、浄土真宗の「中興の祖」と呼ばれます。",
-"secs": [],
+"secs": [["白骨の御文","蓮如の手紙『御文』の中で、とくに知られるのが「白骨の章」です。「朝には紅顔ありて、夕べには白骨となれる身なり」と、人の命のはかなさを語り、だからこそ今、阿弥陀仏の救いにあずかるようにと呼びかけます。葬儀や法事で今も読まれます。"],["吉崎から山科へ","1471年に越前の吉崎で道場を開いた蓮如のもとには、北陸の人々が数多く集まりました。のちに京都の山科に本願寺を再建し、教団の基礎を築きました。"]],
 "rel": [["ゆかりの存在",[["親鸞","教えを受けついだ宗祖","shinran"],["阿弥陀如来","信じた仏","amida"]]]],
 "src": "『御文章』、本願寺・浄土真宗の資料。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, portrait of the Buddhist monk Rennyo, a Muromachi-period Japanese monk writing a letter with a brush by lamplight, warm and approachable face, many letters beside him, original design not based on any manga, anime, film or game, no text. --ar 3:4",

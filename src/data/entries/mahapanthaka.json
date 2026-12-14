@@ -16,7 +16,7 @@
 "cards": [["慈","兄弟の絆","見守る心","#5a7a3a"],["学","学業","知恵と学び","#2f6fd6"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "釈迦の弟子で、周利槃特（チューダパンタカ）の兄です。かしこく早くに悟りを開きましたが、弟は物覚えが悪く、短い教えも覚えられませんでした。兄は弟を家に帰そうとしましたが、釈迦は弟にほうきを与えて「ちりを払い、垢を除かん」と唱えながらそうじをさせ、弟もやがて悟りを開いたと伝えられます。十六羅漢では第十の半託迦尊者にあたるとされます。",
-"secs": [],
+"secs": [["茗荷の伝説","日本では、弟の周利槃特が自分の名前さえ覚えられず、名札を首に下げて歩いたと語られます。亡くなったあと、墓に生えた草が「名を荷う」から「茗荷（みょうが）」と呼ばれ、食べると物忘れをするという民間伝承が生まれました。"],["兄の優しさ","物覚えのわるい弟を、いったんは家に帰そうとした摩訶槃特でしたが、釈迦はその弟に、掃除という誰にもできる行いを通して悟りへの道を開きました。「ちりを払い、垢を除かん」という言葉は、心の汚れを払うことを意味します。"]],
 "rel": [["羅漢",{"$ref":"RRAKAN"}],["ゆかりの仏",[["周利槃特","弟","handoku"],["釈迦如来","師","shaka"],["十六羅漢","メンバーの一人","juroku_rakan"]]]],
 "src": "仏典（『法句譬喩経』ほか）、各寺院の十六羅漢の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Mahapanthaka, an intelligent elder arhat monk with a thoughtful kind face, simple robes, holding a sutra scroll, watching over a younger monk sweeping in the distance, original design not based on any manga, anime, film or game, no text. --ar 3:4",
