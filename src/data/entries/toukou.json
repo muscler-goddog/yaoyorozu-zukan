@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "東の果ての仙界を治めるとされる男の仙人で、西の崑崙山に住む西王母と対になる存在です。漢代の鏡などに、西王母とともに描かれています。",
 "secs": [["道教と民間信仰","中国の神々は、道教や民間信仰の中でまつられ、地域や時代によって位置づけが異なります。"]],
-"rel": [["ゆかりの存在",[["西王母","対の女仙","seioubo"]]]],
+"rel": [["ゆかりの存在",[["西王母","対の女仙","seioubo"],["崑崙山","天界・神域","kunlun"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, 東王公, Chinese Taoist deity in gongbi painting, 東方の仙界, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","癒やし"],[]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "『遠野物語』によると、山の中で迷った人が見つける立派な屋敷で、門の中には花が咲き、鶏や牛馬がいるのに人の姿はありません。そこにある物を持ち帰ると幸運に恵まれるといいます。ある無欲な女性は何も持たずに帰りましたが、のちに川上から赤いお椀が流れてきて、それで米をはかると米が減らず、家は豊かになったと伝わります。",
 "secs": [],
-"rel": [["ゆかりの存在",[["座敷童子","遠野の家に福をもたらす存在","zashiki"],["山男","遠野物語の山の怪","yamaotoko"]]]],
+"rel": [["ゆかりの存在",[["座敷童子","遠野の家に福をもたらす存在","zashiki"],["山男","遠野物語の山の怪","yamaotoko"],["隠れ里","魔境・精霊界","kakurezato"]]]],
 "src": "柳田国男『遠野物語』（1910年）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Ukiyo-e inspired yokai painting with muted colors, eerie but not gory, Mayoiga, a grand empty farmhouse in a misty mountain valley with blooming flowers and a red lacquer bowl floating on a stream, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["幸運","豊かさ"],[]],
