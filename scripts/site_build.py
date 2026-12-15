@@ -1,4 +1,4 @@
-"""八百万図鑑 公開用ファイルの組み立て（build.py と preview.py が使う）。
+"""八百万大百科 公開用ファイルの組み立て（build.py と preview.py が使う）。
 
 src/（HTML・CSS・JS・データJSON）と img/ から、公開用のファイル一式を作る。
 
@@ -298,7 +298,7 @@ def build_site(r=None, img_cache=None):
     if not m:
         raise ValueError(f'{ENTRY} にスクリプトの読み込み順（<script>{{ … }}</script>）がありません')
     body = EMBED.sub(ui, INCLUDE.sub(inc, m.group(1)))
-    app = ('/* 八百万図鑑 app.js：scripts/build.py が src/ から作るファイル。直接編集しない */\n'
+    app = ('/* 八百万大百科 app.js：scripts/build.py が src/ から作るファイル。直接編集しない */\n'
            '(()=>{\n'
            f'const DATA_VER={dumps(ver)};\n'
            f'const IMGS={dumps(imgs)};\n'
@@ -320,11 +320,11 @@ def build_site(r=None, img_cache=None):
 
 # 法務ページ（src/pages/*.html を共通レイアウトに流し込む）：ファイル名 -> (見出し, 説明文)
 PAGES = {
-    'terms.html': ('利用規約', '八百万図鑑の利用規約です。利用条件、禁止事項、著作権・引用の扱いなどを定めています。'),
-    'privacy.html': ('プライバシーポリシー', '八百万図鑑のプライバシーポリシーです。Cookie、広告配信、アクセス解析、個人情報の取り扱いについて説明します。'),
-    'ads.html': ('広告・アフィリエイトについて', '八百万図鑑の広告・アフィリエイトの掲載についての説明です。'),
-    'disclaimer.html': ('免責事項', '八百万図鑑の掲載内容、占い、画像、外部リンクなどに関する免責事項です。'),
-    'contact.html': ('お問い合わせ', '八百万図鑑へのお問い合わせ方法のご案内です。'),
+    'terms.html': ('利用規約', '八百万大百科の利用規約です。利用条件、禁止事項、著作権・引用の扱いなどを定めています。'),
+    'privacy.html': ('プライバシーポリシー', '八百万大百科のプライバシーポリシーです。Cookie、広告配信、アクセス解析、個人情報の取り扱いについて説明します。'),
+    'ads.html': ('広告・アフィリエイトについて', '八百万大百科の広告・アフィリエイトの掲載についての説明です。'),
+    'disclaimer.html': ('免責事項', '八百万大百科の掲載内容、占い、画像、外部リンクなどに関する免責事項です。'),
+    'contact.html': ('お問い合わせ', '八百万大百科へのお問い合わせ方法のご案内です。'),
 }
 
 

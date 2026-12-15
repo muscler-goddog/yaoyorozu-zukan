@@ -290,7 +290,7 @@ const tarotMarkup=()=>`<section class="band tarot-page"><div class="wrap">
   <h2 id="tarot-heading-${id}">${index?"小アルカナ · ":""}${label}（${cards.length}枚）</h2>
   <div class="tarot-grid">${cards.map(tarotPreview).join("")}</div>
  </section>`).join("")}
- <p>図鑑へのリンクは、八百万図鑑が絵柄やテーマから選んだ関連項目です。</p>
+ <p>図鑑へのリンクは、八百万大百科が絵柄やテーマから選んだ関連項目です。</p>
  <p>絵柄とカード構成の参考文献 <a href="https://www.willemwitteveen.com/wp-content/uploads/2018/12/The-Pictorial-Key-to-the-Tarot.pdf">A. E. ウェイト『タロット図解』</a></p>
  </div></section>`;
 const bindTarotGroups=()=>{

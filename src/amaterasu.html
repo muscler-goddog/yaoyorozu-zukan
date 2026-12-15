@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>八百万図鑑</title>
+<title>八百万大百科</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='#c63a1f'/%3E%3Cstop offset='1' stop-color='#7a1a0e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg transform='rotate(-4 32 32)'%3E%3Crect x='5' y='5' width='54' height='54' rx='10' fill='url(#g)'/%3E%3Crect x='9.5' y='9.5' width='45' height='45' rx='6.5' fill='none' stroke='#f1d58e' stroke-opacity='.85' stroke-width='2'/%3E%3Cg fill='#f8ecd0' font-family=''Shippori Mincho B1','Yu Mincho','Hiragino Mincho ProN','Noto Serif JP',serif' font-weight='800' font-size='15' text-anchor='middle'%3E%3Ctext x='32' y='25'%3E%E5%85%AB%E7%99%BE%3C/text%3E%3Ctext x='32' y='45' font-size='17'%3E%E4%B8%87%3C/text%3E%3C/g%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
 <script>
@@ -20,10 +21,10 @@
 </style>
 </head>
 <body>
-<nav><a class="logo" href="#" aria-label="八百万図鑑 トップへ"><span class="seal" aria-hidden="true">八百万</span><span class="lt"><b>八百万図鑑</b><small>やおよろずずかん</small></span></a><form class="nsearch" id="nsearch" role="search" action="#"><label class="spq"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input id="nq" type="search" enterkeyhint="search" autocomplete="off" placeholder="名前・キーワード" aria-label="名前・キーワードで探す"></label><button type="submit" class="spgo">検索</button><button type="button" class="spcond" id="ncond" data-open-s aria-expanded="false" aria-label="カテゴリ・属性・テーマで絞り込む">詳細検索<small></small></button></form><span class="navr"><a class="visit-link" href="img/ui/Visit.html">境内を歩く</a><button type="button" id="color-theme-toggle" aria-label="ライトモード" aria-pressed="false">ダーク</button><button type="button" id="fav-open" class="vd-bookmark" aria-pressed="false" title="お気に入り一覧"><svg viewBox="0 0 24 28" aria-hidden="true"><path d="M5 2H19V25L12 19L5 25Z"/></svg><span>お気に入り</span></button></span></nav>
+<nav><a class="logo" href="#" aria-label="八百万大百科 トップへ"><span class="seal" aria-hidden="true">八百万</span><span class="lt"><b>八百万大百科</b><small>Find Your Wonder.</small></span></a><form class="nsearch" id="nsearch" role="search" action="#"><label class="spq"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input id="nq" type="search" enterkeyhint="search" autocomplete="off" placeholder="名前・キーワード" aria-label="名前・キーワードで探す"></label><button type="submit" class="spgo">検索</button><button type="button" class="spcond" id="ncond" data-open-s aria-expanded="false" aria-label="カテゴリ・属性・テーマで絞り込む">詳細検索<small></small></button></form><span class="navr"><a class="visit-link" href="img/ui/Visit.html">境内を歩く</a><button type="button" id="color-theme-toggle" aria-label="ライトモード" aria-pressed="false">ダーク</button><button type="button" id="fav-open" class="vd-bookmark" aria-pressed="false" title="お気に入り一覧"><svg viewBox="0 0 24 28" aria-hidden="true"><path d="M5 2H19V25L12 19L5 25Z"/></svg><span>お気に入り</span></button></span></nav>
 <dialog class="smodal" id="smodal" aria-labelledby="stt"><div class="sbox"><header><svg class="sic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><h2 id="stt">エネルギーや条件で探す</h2><output id="search-hit-count" aria-live="polite"></output><button class="sx" data-close-s aria-label="閉じる">×</button></header><div class="sbody" id="sbody"></div><footer><p class="ssel" id="ssel" aria-live="polite"></p><button class="sgo" id="sgo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>検索する</button><button class="sreset" id="sreset">条件をリセット</button></footer></div></dialog>
 <div id="app"><main class="catalog-loading">
- <h1>八百万図鑑</h1>
+ <h1>八百万大百科</h1>
  <p>日本と世界の神々、仏さま、伝承の物語。</p>
  <p role="status">図鑑を読み込み中…</p>
 </main></div>
@@ -47,6 +48,7 @@
 /*@include js/elements.js*/
 /*@include js/scenes.js*/
 /*@include js/letters.js*/
+/*@include js/catart.js*/
 /*@include js/top.js*/
 /*@include js/symbols.js*/
 /*@include js/entsym_idea.js*/

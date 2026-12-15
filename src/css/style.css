@@ -228,7 +228,7 @@ nav{background:rgba(8,6,4,.72);backdrop-filter:blur(10px);-webkit-backdrop-filte
 nav::after{height:1px;background:linear-gradient(90deg,transparent,var(--a1),var(--gold),var(--a1),transparent);opacity:.8}
 nav a.logo,nav a.logo b{color:var(--ink)}
 nav a.logo b{letter-spacing:.22em;font-weight:600}
-nav a.logo small{letter-spacing:.4em;color:var(--gold)}
+nav a.logo small{letter-spacing:.16em;color:var(--gold)}
 nav a.logo .seal,.tlogo .seal{background:linear-gradient(160deg,#b8301a,#7a1a0e);box-shadow:inset 0 0 0 2px #7a1a0e,inset 0 0 0 3.5px rgba(241,213,142,.8),0 0 18px rgba(184,48,26,.35);color:#f8ecd0}
 nav a.back{color:var(--gold2)}
 /* top hero */
@@ -1896,7 +1896,7 @@ dialog.smodal .ssel{max-height:3.2em;overflow:auto}
 /* 参考画像（詳細ページ。API で見つけた写真・美術品をクレジット付きで出す） */
 .refimg figure{margin:0;text-align:center}.refimg img{display:block;width:100%;max-width:420px;height:auto;margin:0 auto;border-radius:4px}.refimg figcaption{margin-top:8px;font-size:12px;line-height:1.6;color:var(--mut);overflow-wrap:anywhere}.refimg figcaption a{color:inherit}
 
-/* 八百万図鑑：山水の表紙・紋章一覧・詳細の章 */
+/* 八百万大百科：山水の表紙・紋章一覧・詳細の章 */
 :root body{
  --bg:#101c2b;--panel:#192939;--ink:#fbf3dd;--mut:#bdc9cd;--line:#3a4b59;--gold:#e1be80;--gold2:#f0dbab;
  --book-font:"Shippori Mincho B1","Yu Mincho","Noto Serif CJK JP",serif;
@@ -2369,3 +2369,29 @@ body.header-search-visible #nsearch{display:flex;align-items:center;gap:8px}
 footer .flinks{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;margin:0;padding:0;list-style:none;letter-spacing:.04em}
 footer .flinks a{display:inline-block;padding:6px 2px;color:var(--mut);text-decoration:none}
 footer .flinks a:hover{color:var(--ver);text-decoration:underline}
+
+/* 分類タブ：トップの山水と同じ作りの小さな風景に（catart.js） */
+#app #tabs{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;justify-content:stretch;border-bottom:0;padding:4px 3px 14px}
+#app #tabs button{flex-direction:column;align-items:stretch;justify-content:flex-start;gap:7px;padding:0 0 8px;min-height:0;border:1px solid var(--line);border-radius:8px;background:var(--panel);overflow:hidden;font:600 14px var(--book-font);letter-spacing:.06em;transition:transform .2s,box-shadow .2s,border-color .2s}
+#app #tabs button .cat-art{display:block;width:100%;height:auto;aspect-ratio:120/72;flex:none}
+#app #tabs button .ln{display:block!important;text-align:center;white-space:nowrap}
+#app #tabs button:hover{color:var(--gold);transform:translateY(-2px);box-shadow:0 6px 16px rgba(60,50,30,.16)}
+#app #tabs button[aria-selected=true]{background:color-mix(in srgb,var(--tone,#a37636) 16%,var(--panel));border-color:var(--gold);border-width:1px;box-shadow:0 0 0 2px var(--gold),0 6px 16px rgba(60,50,30,.16)}
+#app #tabs button[data-g="すべて"]{grid-column:auto}
+:root:not([data-theme="light"]) #app #tabs .cat-art{filter:brightness(.86) saturate(.95)}
+@container(max-width:900px){#app #tabs{grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}}
+@container(max-width:620px){#app #tabs{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}#app #tabs button{font-size:13px;letter-spacing:.02em}}
+@container(max-width:440px){#app #tabs{grid-template-columns:repeat(3,minmax(0,1fr))}#app #tabs button{font-size:12.5px;letter-spacing:0;gap:5px;padding-bottom:6px}}
+
+/* トップの検索欄：枠の縦幅を、ヘッダーの検索や「検索」ボタンに近づける */
+#app .morning #spsearch{padding:4px 4px 4px 14px}
+#app #spsearch .spq,#app #spq{height:44px}
+#app #spgo{height:44px}
+@media(max-width:767px){#app .morning #spsearch{padding:3px 3px 3px 10px}#app #spsearch .spq,#app #spq{height:40px}#app #spgo{height:40px}}
+
+/* ライト時の画像生成プロンプト：黒い箱の上に濃い文字が乗って読めなかったため、箱もライトにする */
+[data-theme="light"] .dev .box{background:#fffdf8;border-color:rgba(122,94,44,.35)}
+[data-theme="light"] .dev .box h3{color:#2b241a}
+[data-theme="light"] .dev pre{color:#4a4030}
+[data-theme="light"] .dev .box button{border-color:#b8903a;color:#6e521c}
+@media(max-width:600px){nav a.logo .lt b{white-space:nowrap;font-size:16px;letter-spacing:.06em}}
