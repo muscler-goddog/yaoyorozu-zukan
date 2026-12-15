@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "アスラの王でありながら、正義と気前のよさで知られた王です。小人の姿をしたヴィシュヌの化身ヴァーマナに「三歩分の土地」を約束したところ、ヴァーマナは巨大になって二歩で天と地をまたぎ、バリは三歩目のために自分の頭を差し出しました。南インドのケーララ州では、年に一度バリ王が民のもとに帰ってくる祭り「オーナム」が祝われます。",
 "secs": [["ヒンドゥー教","ヒンドゥー教の神々の物語は、聖典や地域によってさまざまに語られます。"]],
-"rel": [["ゆかりの存在",[["ヴァーマナ","相手の化身","vamana"],["ヴィシュヌ","化身のもと","vishnu"]]]],
+"rel": [["ゆかりの存在",[["ヴァーマナ","相手の化身","vamana"],["ヴィシュヌ","化身のもと","vishnu"],["ヴィローチャナ","ヒンドゥー教","virochana"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, バリ, Hindu deity in classical Indian painting style, 三歩の約束, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","愛・ご縁"],["おごり"]],
