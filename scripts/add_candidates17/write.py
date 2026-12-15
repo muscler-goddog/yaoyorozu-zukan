@@ -26,7 +26,7 @@ assert not bad,bad
 for o in L: wr(f"src/data/entries/{o['id']}.json",dumps(o))
 s=rd('src/js/scenes.js'); i=s.index('\nconst SC={'); j=s.index('\n};',i)
 for id in SC: assert re.search(r'[{,\n]'+id+r':\(\)=>',s) is None,id
-s=s[:j]+',\n'+',\n'.join(f'{id}:()=>{v}' for id,v in SC.items())+s[j:]; wr('src/js/scenes.js',s)
+s=s[:j]+',\n'+',\n'.join(f"\"{id}\":()=>{v}" for id,v in SC.items())+s[j:]; wr('src/js/scenes.js',s)
 # 逆向きのリンク：新しい項目が指している既存の項目の関連欄に、新しい項目を足す
 REV={"父":"子","母":"子","親":"子","子":"親","娘":"親","子とされる":"親とされる","妻":"夫","夫":"妻","兄弟":"兄弟","姉妹":"姉妹","きょうだい":"きょうだい","相棒の狼":"相棒の狼","相棒の山羊":"相棒の山羊"}
 def kindnote(o):
