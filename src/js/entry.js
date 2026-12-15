@@ -106,7 +106,7 @@ const heroKicker=e=>`<p class="kicker"><span class="ks">${esc(e.kind)}</span></p
 const heroStamp=e=>letterArt(e)|| (Object.hasOwn(symArt,e.id)?`<svg viewBox="30 24 160 160" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${symArt[e.id]()}</svg>`:esc(e.ch));
 const motifMask=k=>`url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 28 28" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${cardDesign.glyph(k)}"/></svg>`)}")`;
 const hexMix=(c1,c2,t)=>{const h=c=>{c=String(c||"#c9a24a").replace("#","");if(c.length===3)c=[...c].map(x=>x+x).join("");return [0,2,4].map(i=>parseInt(c.slice(i,i+2),16)||0)};const A=h(c1),B=h(c2);return "#"+A.map((v,i)=>Math.round(v*(1-t)+B[i]*t).toString(16).padStart(2,"0")).join("")};
-const heroScene=e=>e.scriptType&&Object.hasOwn(letterOutlines,e.ch)?letterScene(e):typeof SC[e.id]==="function"?SC[e.id]():kz(e.id,"#100e12","#302533","#e7cb91",esc(e.ch||e.name[0]));
+const heroScene=e=>kd(e)==="縁起物"?"":e.scriptType&&Object.hasOwn(letterOutlines,e.ch)?letterScene(e):typeof SC[e.id]==="function"?SC[e.id]():kz(e.id,"#100e12","#302533","#e7cb91",esc(e.ch||e.name[0]));
 /* 詳細ページでは登録画像（ちび・リアル）を表示せず、仮イラストを出す（大日如来は専用の絵のまま） */
 /* 参考画像（API で見つけた写真・美術品。手作りの画像ではないので、出典とライセンスを必ず添える） */
 const refImgMarkup=e=>{const r=e.refimg;if(!r||!r.file)return"";const src=(typeof IMGS!=="undefined"&&IMGS[r.file])||r.file;const lic=r.license_url?`<a href="${esc(r.license_url)}" target="_blank" rel="noopener">${esc(r.license)}</a>`:esc(r.license||"");
