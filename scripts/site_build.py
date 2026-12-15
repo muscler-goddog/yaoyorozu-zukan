@@ -223,8 +223,12 @@ def make_image(r, p, cache, size=IMG_SIZE, quality=IMG_QUALITY):
     return b.getvalue()
 
 
-def build_site(r=None, img_cache=None):
-    """公開用ファイル一式を {パス: bytes} で返す"""
+def build_site(r=None, img_cache=None, with_db=False):
+    """公開用ファイル一式を {パス: bytes} で返す。
+
+    with_db=False（公開版）：データベース画面（#data）と data/db.json を含めない。
+    with_db=True（手元用）：データベース画面を含める（build.py --private・preview.py）。
+    """
     r = r or LocalReader()
     out = {}
     html = r.text(ENTRY)
@@ -273,14 +277,15 @@ def build_site(r=None, img_cache=None):
     json.loads(out['data/shared.json'])  # 構文確認
     out['data/index.json'] = dumps({'e': index, 'x': energy, 'd': where, 'm': [e['id'] for e in entries if e.get('msg')]}).encode()
     # データベース画面用：出典（src）・象徴（shocho）・シンボル（sym）と登録日（git の履歴から）。起動時には読まない
-    reg, freg = registered_dates(getattr(r, 'sha', 'HEAD'))
-    out['data/db.json'] = dumps({
-        's': {e['id']: e.get('src') or '' for e in entries},
-        'y': {e['id']: e['shocho'] for e in entries if e.get('shocho')},
-        'm': {e['id']: e['sym'] for e in entries if e.get('sym')},
-        'r': {e['id']: reg[e['id']] for e in entries if e['id'] in reg},
-        'f': freg,
-    }).encode()
+    if with_db:
+        reg, freg = registered_dates(getattr(r, 'sha', 'HEAD'))
+        out['data/db.json'] = dumps({
+            's': {e['id']: e.get('src') or '' for e in entries},
+            'y': {e['id']: e['shocho'] for e in entries if e.get('shocho')},
+            'm': {e['id']: e['sym'] for e in entries if e.get('sym')},
+            'r': {e['id']: reg[e['id']] for e in entries if e['id'] in reg},
+            'f': freg,
+        }).encode()
     for sk, d in shards.items():
         out[f'data/d/{sk}.json'] = dumps(d).encode()
     ver = {p: h(b) for p, b in out.items() if p.startswith('data/')}
@@ -298,6 +303,12 @@ def build_site(r=None, img_cache=None):
     if not m:
         raise ValueError(f'{ENTRY} にスクリプトの読み込み順（<script>{{ … }}</script>）がありません')
     body = EMBED.sub(ui, INCLUDE.sub(inc, m.group(1)))
+    if not with_db:
+        # 公開版：データベース画面へのルートとフッターのリンクを外す（データ本体 db.json も書き出さない）
+        route = re.search(r' if\(id==="data"\)\{.*?return\}\n', body)
+        if not route:
+            raise ValueError('router.js にデータベース画面のルートが見つかりません')
+        body = body[:route.start()] + body[route.end():]
     app = ('/* 八百万大百科 app.js：scripts/build.py が src/ から作るファイル。直接編集しない */\n'
            '(()=>{\n'
            f'const DATA_VER={dumps(ver)};\n'
@@ -310,6 +321,11 @@ def build_site(r=None, img_cache=None):
            '})();\n')
     out['app.js'] = app.encode('utf-8')
     html = html[:m.start()] + f'<script src="app.js?v={h(out["app.js"])}"></script>' + html[m.end():]
+    if not with_db:
+        link = '<li><a href="#data">データベース</a></li>'
+        if link not in html:
+            raise ValueError(f'{ENTRY} にデータベースへのリンクが見つかりません')
+        html = html.replace(link, '')
     if '@embed(' in html or '@include' in html:
         raise ValueError(f'{ENTRY} に置き換えられない @embed/@include が残っています')
     html = build_seo(out, html, entries, imgs)
