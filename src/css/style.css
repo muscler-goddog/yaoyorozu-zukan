@@ -2409,3 +2409,30 @@ footer p.copy{margin:6px 0 16px;text-align:center;font-size:12px;color:var(--mut
 
 /* 中分類の段：見出し文字は出さず、枠の幅だけ残す（消すと、ボタンが縦に並ぶため） */
 #subtabs [role=group]>span:not(.category-type-label){width:0;min-width:0;overflow:hidden;font-size:0;margin:0;padding:0;flex:none}
+
+/* トップの検索：右隣りに「詳細検索」を置く（検索欄と同じ高さ） */
+#app .morning #spsearch .wrap{align-items:center}
+#app #spcond{display:inline-flex;align-items:center;gap:6px;flex:none;height:44px;padding:0 16px;border:1px solid rgba(122,94,44,.35);border-radius:3px;background:var(--panel);color:var(--gold2);font:500 14px var(--book-font);letter-spacing:.06em;cursor:pointer;box-shadow:none}
+#app #spcond:hover{border-color:var(--gold)}
+#app #spcond small{min-width:18px;height:18px;border-radius:9px;background:var(--gold);color:#120e0a;font:700 11px/18px "Noto Sans JP",sans-serif;text-align:center}
+#app #spcond small:empty{display:none}
+#app #spcond .spc-pc{display:inline}
+#app #spcond .spc-sp{display:none}
+@media(max-width:600px){#app #spcond{height:40px;padding:0 10px;font-size:13px;white-space:nowrap}#app #spcond .spc-pc{display:inline}#app #spcond .spc-sp{display:none}}
+
+/* 携帯のヘッダー：文字のタイトルは出さず、印だけにする */
+@media(max-width:600px){nav a.logo .lt{display:none}}
+
+/* 一覧の上の段：大分類（中分類）は四角、小分類は小さなピル型。左揃えにして、境目に細い線を入れる */
+#app #subtabs{gap:0}
+#app #subtabs .crow{justify-content:flex-start;gap:8px;padding-bottom:10px}
+#app #subtabs .crow button{border-radius:8px;min-height:44px}
+#app #subtabs .crow button[aria-pressed=true]{background:#2a2014;color:var(--gold2);border-color:var(--gold2)}
+[data-theme="light"] #app #subtabs .crow button[aria-pressed=true]{background:#f3e6cc;color:#5a3a0c;border-color:#b8903a}
+#app #subtabs .srow{justify-content:flex-start;gap:6px;margin-top:0;padding-top:12px;border-top:1px dashed var(--line);background:none}
+#app #subtabs .srow button{min-height:32px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--mut);font:500 13px var(--book-font);box-shadow:none}
+#app #subtabs .srow button:hover{color:var(--ink);border-color:var(--mut)}
+#app #subtabs .srow button[aria-pressed=true]{background:color-mix(in srgb,var(--c,#c9a24a) 20%,transparent);color:var(--ink);border-color:var(--c,#c9a24a);font-weight:700}
+/* 中分類（四角）と小分類（小さいピル）の大きさを、はっきり変える */
+#app #subtabs .crow button{height:40px!important;min-height:40px!important;border-radius:6px!important;padding:0 14px 0 36px!important;font-size:15px!important}
+#app #subtabs .srow button{height:30px!important;min-height:30px!important;border-radius:999px!important;padding:0 12px!important;font-size:12.5px!important}
