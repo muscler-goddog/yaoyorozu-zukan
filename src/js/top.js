@@ -26,7 +26,7 @@ const splitOther=(eligible,groups)=>{
  const byName=new Map(Object.entries(groups).flatMap(([group,names])=>names.map(name=>[name,group])));
  return [...Object.keys(groups),"そのほか"].map(group=>[group,e=>eligible(e)&&(byName.get(e.name)||"そのほか")===group]);
 };
-const extraKinds={"感情":["感情"],"時間・運命":["存在の流れ"],"心・意識":["意識の働き"],"人生・価値":["価値・原理"],"人生・運命":["存在の流れ"],"思想・智慧":["東洋哲学","西洋哲学","深層心理・象徴"],"哲学者":["古代ギリシャ・西洋","近代・現代西洋","東洋思想","神秘思想・錬金術"],"文字":["梵字（種子）","神代文字","ヘブライ文字","オガム文字"],"ルーン文字":["フレイのアエッティル","ヘイムダルのアエッティル","テュールのアエッティル"]};
+const extraKinds={"感情":["感情"],"時間・運命":["存在の流れ"],"心・意識":["意識の働き"],"人生・価値":["価値・原理"],"思想・智慧":["東洋哲学","西洋哲学","深層心理・象徴"],"哲学者":["古代ギリシャ・西洋","近代・現代西洋","東洋思想","神秘思想・錬金術"],"文字":["梵字（種子）","神代文字","ヘブライ文字","オガム文字"],"ルーン文字":["フレイのアエッティル","ヘイムダルのアエッティル","テュールのアエッティル"]};
 const MSUB=e=>{const t=e.tags;return ["ryokaimandara","kongokai","taizokai","taizokyusonmandara","nihonmikkyomandara"].includes(e.id)?"両界曼荼羅":t.includes("四種曼荼羅")||e.id==="rittaimandara"?"四種曼荼羅":t.includes("別尊曼荼羅")||["hoshimandara","shakamandara","kokuzomandara"].includes(e.id)?"別尊曼荼羅":t.includes("浄土曼荼羅")||e.id==="amidamandara"?"浄土曼荼羅":t.includes("垂迹曼荼羅")?"垂迹曼荼羅":t.includes("チベット仏教")?"チベット仏教":"そのほか"};
 const TABS=[
  ["すべて",e=>true,[]],
