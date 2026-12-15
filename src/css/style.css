@@ -2364,3 +2364,8 @@ body.header-search-visible #nsearch{display:flex;align-items:center;gap:8px}
 :root[data-theme=light] .entry-heading p{color:#4d3f2a}
 :root[data-theme=light] .entry-heading .kicker{color:#8a5a1c}
 :root[data-theme=light] .entry-heading .tags span{color:#4d3a1c;background:#fffaedd9;border-color:#a3733559}
+
+/* フッターのリンク（法務ページへの入口） */
+footer .flinks{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;margin:0;padding:0;list-style:none;letter-spacing:.04em}
+footer .flinks a{display:inline-block;padding:6px 2px;color:var(--mut);text-decoration:none}
+footer .flinks a:hover{color:var(--ver);text-decoration:underline}
