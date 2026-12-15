@@ -15,6 +15,8 @@ for(const e of E)if(e.kind!==displayKind(e.kind)){
  e.facts=e.facts.map(([key,value])=>[key,key==="分類"?value.replace(/^哲学（/,"思想・智慧（"):value]);
 }
 const SYM={},PROF={};
+/* 存在からのメッセージ（msg）がある項目の id（詳細ファイルを読まずに分かるよう index.json に入れてある） */
+const MSG_IDS=new Set(DATA_INDEX.m||[]);
 /* 光・影のエネルギー（キーワードと個別指定 energy から） */
 {const X=DATA_INDEX.x;for(const e of E){const x=X[e.id]||[[],[]];const l=[...new Set([...e.keys.map(k=>KM[k]).filter(Boolean),...x[0]])];e.en=LIGHT.map(a=>a[0]).filter(n=>l.includes(n));e.sh=SHADOW.map(a=>a[0]).filter(n=>x[1].includes(n))}}
 /* 図鑑番号順（若い番号ほど格が高い） */

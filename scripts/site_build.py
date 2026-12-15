@@ -269,7 +269,7 @@ def build_site(r=None, img_cache=None):
         shards.setdefault(sk, {})[e['id']] = det
     out['data/shared.json'] = r.bytes('src/data/shared.json')
     json.loads(out['data/shared.json'])  # 構文確認
-    out['data/index.json'] = dumps({'e': index, 'x': energy, 'd': where}).encode()
+    out['data/index.json'] = dumps({'e': index, 'x': energy, 'd': where, 'm': [e['id'] for e in entries if e.get('msg')]}).encode()
     # データベース画面用：出典（src）・象徴（shocho）・シンボル（sym）と登録日（git の履歴から）。起動時には読まない
     reg, freg = registered_dates(getattr(r, 'sha', 'HEAD'))
     out['data/db.json'] = dumps({

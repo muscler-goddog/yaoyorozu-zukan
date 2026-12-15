@@ -241,6 +241,8 @@ function catalogCard(e, {favorites=false}={}) {
   return `<a class="leaf-card" style="--tone:${categoryColor(e)};--name-length:${Math.max(1,[...e.name].length)}" href="#${esc(e.id)}">${catalogSymbol(e)}<b>${esc(e.name)}</b>${subtitle}</a>`;
 }
 
+// 詳細ページを開くとき最初に表示するタブ名（空なら先頭のタブ）。一度使ったら空に戻す。
+let pendingChapter = "";
 // 既存の詳細情報をそのまま移動し、リンク・イベント・出典を保持する。
 function arrangeEntry(e) {
   const app = $("app");
@@ -296,7 +298,9 @@ function arrangeEntry(e) {
     add("心に寄せて", msg);
   }
   book.prepend(menu);
-  menu.firstElementChild.click();
+  const want = pendingChapter;
+  pendingChapter = "";
+  ([...menu.children].find(b => b.textContent === want) || menu.firstElementChild).click();
 }
 
 // お気に入りの画廊。図鑑本体のカードと詳細画の指定には影響させない。

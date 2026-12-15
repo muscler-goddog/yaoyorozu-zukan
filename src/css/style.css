@@ -1990,6 +1990,11 @@ body.vd-fav .morning,body.vd-fav #app .catalog-title{display:none}
 #nyrow .mood-story{display:grid;gap:8px;text-align:left;max-width:660px;margin:24px auto 0;padding:18px 8px;border-top:1px solid var(--line);text-decoration:none}
 .mood-story b{color:var(--gold);font-size:20px}
 .mood-story span{font-size:15px;line-height:1.9;color:var(--ink)}
+/* 今日のご縁の参考表示の右下：存在からのメッセージがある存在へランダムに移る */
+#nyrow .mood-random{display:flex;justify-content:flex-end;max-width:660px;margin:10px auto 0;padding:0 8px}
+#mood-random{display:inline-flex;align-items:center;gap:.5em;font:inherit;font-size:13px;color:var(--gold);background:transparent;border:1px solid color-mix(in srgb,var(--gold) 45%,transparent);border-radius:5px;padding:8px 14px;cursor:pointer}
+#mood-random svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+#mood-random:hover,#mood-random:focus-visible{background:color-mix(in srgb,var(--gold) 12%,transparent)}
 #app .chapter-menu{scroll-margin-top:90px}
 
 /* 開く前は気持ちの言葉を出さず、操作できることだけを示す */
