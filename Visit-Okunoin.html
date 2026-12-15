@@ -81,7 +81,7 @@ S=vec3(dot(P,r)/13.,dot(P,cross(l,r))/13.,-dot(P,l)/50.);
 gl_Position=shadow?vec4(S,1.):vec4(vec2(dot(d,side),dot(d,up))*scale,z*1.0008-.08003,z);}`)
 shader(g.FRAGMENT_SHADER,`#version 300 es
 precision highp float;
-in vec3 N,S,P;in vec2 U;uniform sampler2D tex,depthMap;uniform bool shadow;uniform vec3 col,eye;out vec4 C;
+in vec3 N,S,P;in vec2 U;uniform sampler2D tex,depthMap;uniform bool shadow;uniform vec3 col,eye;uniform float time;out vec4 C;
 void main(){if(shadow){C=vec4(1);return;}vec3 l=normalize(vec3(-7,10,8)),n=normalize(N);vec3 q=S*.5+.5;float light=1.;
 if(max(abs(S.x),abs(S.y))<.994){light=0.;for(int i=-1;i<=1;i++)for(int j=-1;j<=1;j++)light+=step(q.z-.00042,texture(depthMap,q.xy+vec2(i,j)/2048.).r)/9.;}
 float a=.67+.11*n.y+.43*light*max(dot(n,l),0.);
@@ -99,6 +99,8 @@ float D=length(P-eye);
 vec3 lamp=vec3(abs(P.x)-2.,P.y-1.2,P.z-clamp(7.+4.*round((P.z-7.)/4.),7.,23.));
 float L=1./(1.+dot(lamp,lamp)*2.)+2./(1.+dot(P-vec3(0,2.6,3.),P-vec3(0,2.6,3.)));
 L*=1.-smoothstep(16.,18.,P.z)+smoothstep(20.,22.,P.z);
+float flicker=1.+.045*sin(time*1.7+P.x*.71)+.024*sin(time*3.9+P.z*1.13)+.013*sin(time*8.1+P.x*2.3+P.z);
+L*=flicker;
 L+=1.24/(1.+.125*dot(P-vec3(4.,5.,-8.),P-vec3(4.,5.,-8.)))+1.7/(1.+dot(P-vec3(-5,2.5,14.),P-vec3(-5,2.5,14.)))+1.2/(1.+.36*dot(P-vec3(0.,4.2,20.),P-vec3(0.,4.2,20.)));
 rgb=rgb*vec3(.59,.71,.83)+vec3(1.,.46,.12)*L*(rgb+.2);
 if(col.r>.99&&col.g>.97&&col.b<.01)rgb=vec3(1.,.87,.48);
@@ -175,7 +177,7 @@ function pick(e){
 
 const white=texture(),parts=j.meshes.flatMap((m,mi)=>m.primitives.map(q=>{let vao=g.createVertexArray();g.bindVertexArray(vao);[q.attributes.POSITION,q.attributes.NORMAL,q.attributes.TEXCOORD_0].forEach((i,k)=>{if(i===undefined)return;let a=buf(i,g.ARRAY_BUFFER);g.enableVertexAttribArray(k);g.vertexAttribPointer(k,k===2?2:3,g.FLOAT,false,0,a.byteOffset||0)});let mat=j.materials[q.material],idx=mat.pbrMetallicRoughness.baseColorTexture?.index;return [vao,buf(q.indices,g.ELEMENT_ARRAY_BUFFER),mat.name.slice(0,6).match(/../g).map(x=>parseInt(x,16)/255),j.textures[idx]?.source,({Bell:1,Rope:2,Coin:3,Left:4,Right:5})[j.nodes.find(n=>n.mesh===mi).name.split("_")[0]]||0]}))
 let images=[],ready=false
-function scene(){vec('coin',...(coinPos||[0,0,0]));vec('hand',...(handPos||[0,0,0]));g.uniform1f(loc('spin'),spin);g.uniform1f(loc('swing'),swing);for(let [vao,i,col,id,kind] of parts){if((kind===3&&!coinPos)||(kind>=4&&!handPos))continue;if(globalThis.overview&&vao.tree)continue;int('kind',kind);g.bindVertexArray(vao);vec('col',...col.map(c=>c*(id===undefined?1:1.43)));g.bindTexture(g.TEXTURE_2D,images[id]||white);g.drawElements(g.TRIANGLES,i.count,i.componentType,i.byteOffset||0)}}
+function scene(){g.uniform1f(loc('time'),performance.now()*.001);vec('coin',...(coinPos||[0,0,0]));vec('hand',...(handPos||[0,0,0]));g.uniform1f(loc('spin'),spin);g.uniform1f(loc('swing'),swing);for(let [vao,i,col,id,kind] of parts){if((kind===3&&!coinPos)||(kind>=4&&!handPos))continue;if(globalThis.overview&&vao.tree)continue;int('kind',kind);g.bindVertexArray(vao);vec('col',...col.map(c=>c*(id===undefined?1:1.43)));g.bindTexture(g.TEXTURE_2D,images[id]||white);g.drawElements(g.TRIANGLES,i.count,i.componentType,i.byteOffset||0)}}
 const T=THREE,groups=new Map()
 function add(geo,col,x,y,z){
 geo.translate(x,y,z);let a=groups.get(col)||[[],[],[]];groups.set(col,a)
