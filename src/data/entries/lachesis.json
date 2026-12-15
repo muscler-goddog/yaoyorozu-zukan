@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["知","知恵","運命を見とおす","#8e3fa8"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "運命の三女神モイライの一人で、クロトがつむいだ命の糸の長さをはかり、それぞれの人に運命を割りあてるとされます。",
-"secs": [],
+"secs": [["割り当てる者","ラケシスは、運命の三女神モイライの一人で、名は「割り当てる者」を意味します。紡がれた命の糸の長さを定め、人それぞれに与えられた運命を割りふる役とされます。"],["生まれ変わる魂の前で","プラトンの『国家』のエルの物語では、生まれ変わる魂たちは、ラケシスの前に集まり、くじで順番を引いて次の人生を選びます。「責任は選んだ者にある。神に罪はない」と告げられる場面が描かれます。"]],
 "rel": [["ゆかりの存在",[["モイライ","運命の三女神","moirai"],["クロト","姉妹","clotho"],["アトロポス","姉妹","atropos"]]]],
 "src": "ヘシオドス『神統記』、プラトン『国家』10巻。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Lachesis, a woman of fate measuring a glowing thread of life with a rod, calm and wise, original design not based on any manga, anime, film or game, no text. --ar 3:4",

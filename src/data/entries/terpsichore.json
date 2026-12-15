@@ -16,7 +16,7 @@
 "cards": [["舞","合唱・舞踊","才能を伸ばす","#d06a8a"],["学","学業","知恵と学び","#2f6fd6"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "記憶の女神ムネモシュネとゼウスの九人の娘ムーサの一人です。それぞれの受けもちはローマ時代以降に定まったもので、テルプシコラは合唱・舞踊をつかさどり、竪琴をもつ姿で表されます。",
-"secs": [],
+"secs": [["踊りを楽しむ者","テルプシコラは合唱と舞踊をつかさどるムーサで、名は「踊りの喜び」を意味します。竪琴を手に、軽やかなステップを踏む姿で描かれます。"],["バレエとのつながり","舞踊を表す英語の形容詞「terpsichorean」は、彼女の名に由来し、ダンスにかかわる事柄を指す言葉として今も使われています。"]],
 "rel": [["ゆかりの存在",[["ムーサ（ミューズ）","九人のムーサ","muses"],["ムネモシュネ","母","mnemosyne"],["アポロン","ムーサを率いる神","apollo"]]]],
 "src": "ヘシオドス『神統記』、ローマ時代以降の図像。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Terpsichorē, the Muse of 合唱・舞踊, an elegant Greek goddess holding 竪琴, laurel wreath, soft classical light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

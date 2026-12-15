@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "大地の女神コアトリクエが羽毛の玉から子を宿したことを恥とした娘のコヨルシャウキは、四百人の兄弟とともに母を討とうとしました。ところが母の胎内から武装したウィツィロポチトリが生まれ、コヨルシャウキを討って体をばらばらにし、蛇の山から投げ落としました。1978年にメキシコシティのテンプロ・マヨールから、ばらばらになった彼女を刻んだ大きな円形の石彫が見つかっています。月を表すとする説があります。",
-"secs": [],
+"secs": [["ウィツィロポチトリとの戦い","アステカの神話では、ココヨルシャウキは月の女神で、母コアトリクエが身ごもった末の弟ウィツィロポチトリに反対して、兄弟姉妹たちとともに襲いかかりました。しかし、生まれたばかりのウィツィロポチトリに倒されたと語られます。"],["月の石盤の発見","1978年、メキシコシティの中心で、大神殿の遺跡から、手足を切り離されたココヨルシャウキを描いた大きな円形の石盤が見つかりました。直径は約3メートルあります。"]],
 "rel": [["ゆかりの存在",[["ウィツィロポチトリ","彼女を討った兄弟","huitzilopochtli"],["コアトリクエ","母","coatlicue"],["月","結びつける説がある天体","moon"]]]],
 "src": "『フィレンツェ絵文書』第3巻、テンプロ・マヨールの石彫。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Mesoamerican codex painting style with vivid mineral colors, Coyolxauhqui, an Aztec moon goddess with golden bells on her cheeks, a great carved stone disk under a night sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",

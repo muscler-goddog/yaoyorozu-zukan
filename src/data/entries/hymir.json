@@ -16,7 +16,7 @@
 "cards": [["釣","知恵くらべ","巨人との対決","#4a6a8a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "神々のビールを造るための巨大な鍋を手に入れに来たトールを迎えた巨人です。トールといっしょに海へ釣りに出かけ、トールが牛の頭をえさに大蛇ヨルムンガンドを釣り上げると、おそれたヒュミルが糸を切ってしまったと語られます。",
-"secs": [],
+"secs": [["大蛇を釣る","『ヒュミルの歌』では、トールは巨人ヒュミルと舟に乗り、牛の頭を餌にして、世界蛇ヨルムンガンドを釣り上げようとします。ヒュミルは恐れて綱を切り、トールの槌を逃したと語られます。"],["神々の大釜","神々の宴のための酒をつくる大釜は、ヒュミルの家にありました。トールはその釜を持ち帰り、神々は盛大に宴を開けるようになりました。"]],
 "rel": [["ゆかりの存在",[["トール","釣りをした神","thor"],["ヨルムンガンド","釣り上げられた大蛇","jormungandr"],["テュール","息子ともされる神","tyr"]]]],
 "src": "『詩のエッダ』、スノッリ『散文のエッダ』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Epic Nordic mythological scene, Hymir, a frost giant in a small boat at sea beside a god hauling up a giant serpent on a fishing line, original design not based on any manga, anime, film or game, no text. --ar 3:4",

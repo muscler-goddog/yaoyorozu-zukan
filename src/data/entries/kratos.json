@@ -16,7 +16,7 @@
 "cards": [["力","力","前へ進む力","#8a3a2a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "冥界の川の女神ステュクスの子で、ティターン神族との戦いのとき母とともにいち早くゼウスに味方しました。そのためゼウスは四きょうだいをいつもそばに置いたとヘシオドスは語ります。アイスキュロス『縛られたプロメテウス』では、ビアとともにプロメテウスを岩に縛りつける役で登場します。",
-"secs": [],
+"secs": [["王座の傍らに","ヘシオドスの『神統記』では、クラトス（力）とビア（暴力）、ゼロス（熱意）は、冥界の川ステュクスの子で、ゼウスの玉座のそばに常にいる、とされます。ステュクスが最初にゼウスの味方についた褒美でした。"],["縛られたプロメテウス","アイスキュロスに帰される『縛られたプロメテウス』は、クラトスとビアが、プロメテウスを岩に縛りつける場面から始まります。権力は、神の命令を実行する存在として描かれます。"]],
 "rel": [["ゆかりの存在",[["ニケ","きょうだい","nike"],["ゼウス","仕える神","zeus"],["プロメテウス","岩に縛った相手","prometheus"]]]],
 "src": "ヘシオドス『神統記』、アイスキュロス『縛られたプロメテウス』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, a stern muscular god of strength and might standing beside Zeus's throne, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["護","まもり","大切な場所を守る","#b87a3a"],["厄","厄除け","災いを遠ざける","#5a6a8a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "体に一本だけ通った血管をかかとの栓でふさいだ、青銅でできた巨人です。一日に三度クレタ島をめぐり、近づく船に岩を投げて島を守りました。アルゴ号の英雄たちが来たとき、魔女メデイアの術でかかとの栓を抜かれて倒れたと語られ、「最初のロボット」とも呼ばれます。",
-"secs": [],
+"secs": [["青銅の巨人","アポロニオスの『アルゴナウティカ』では、タロスはクレタ島を守る青銅の巨人で、一日に三度島をめぐって、近づく船に岩を投げつけました。首から足首まで、一本の血管が通っているだけで、その端は釘でふさがれていました。"],["魔女メディア","メディアは魔法でタロスの目を惑わし、足首をとがった岩にぶつけさせました。釘が抜けて命の液体が流れ出し、タロスは倒れました。"]],
 "rel": [["ゆかりの存在",[["ヘパイストス","つくった神","hephaestus"],["ミノタウロス","クレタの怪物","minotaur"],["ゼウス","エウロペに贈ったとされる神","zeus"]]]],
 "src": "アポロニオス『アルゴナウティカ』、アポロドーロス『ビブリオテーケー』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Talos, a towering bronze automaton giant striding around the coast of Crete hurling boulders at ships, glowing bronze, original design not based on any manga, anime, film or game, no text. --ar 3:4",

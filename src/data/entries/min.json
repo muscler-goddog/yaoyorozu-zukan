@@ -16,7 +16,7 @@
 "cards": [["実","実り","豊かな収穫","#2a3a2a"],["商","商売繁盛","豊かさ","#c99a00"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "黒い肌で、片手を上げて殻竿をかかげ、二本の高い羽根の冠をかぶった姿で表される、最も古い時代からの神の一つです。豊かな実りと子孫繁栄の神で、紅海へ向かう砂漠の隊商の守り神でもありました。収穫の祭りではミンの像が行列で運ばれました。",
-"secs": [],
+"secs": [["豊穣の神","ミンは、エジプトの豊穣と男性の力の神で、右腕をあげ、ムチを持つ立像で表されます。聖なる植物はレタスで、その白い汁が豊穣の象徴とされました。"],["ミン祭","ミンの祭りでは、新しい王が即位の儀式を行い、麦の穂を刈る儀式が行われました。農業と王権が結びついていた様子がうかがえます。"]],
 "rel": [["ゆかりの存在",[["アメン","結びつけられた神","amun"],["ホルス","結びつけられた神","horus"]]]],
 "src": "古代エジプトの神殿碑文・『死者の書』、大英博物館・メトロポリタン美術館の収蔵品解説。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Egyptian art style painting with gold and lapis, Min, an ancient Egyptian fertility god with dark skin wearing a tall double plumed crown, one arm raised with a flail, lettuce plants, original design not based on any manga, anime, film or game, no text. --ar 3:4",

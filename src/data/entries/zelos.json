@@ -16,7 +16,7 @@
 "cards": [["競","熱意","前へ進む力","#c06a2a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "冥界の川の女神ステュクスの子で、ティターン神族との戦いのとき母とともにいち早くゼウスに味方しました。そのためゼウスは四きょうだいをいつもそばに置いたとヘシオドスは語ります。",
-"secs": [],
+"secs": [["熱意と競争","ゼロスは「熱意」「競争心」を神格化した神で、ステュクスの子として、ニケ（勝利）、クラトス（力）、ビア（暴力）の兄弟姉妹です。"],["嫉妬の語源","ギリシャ語の「ゼロス」には、競い合う熱意と、人をねたむ心の、両方の意味があります。英語の「zeal（熱意）」や「jealous（嫉妬深い）」の語源です。"]],
 "rel": [["ゆかりの存在",[["ニケ","きょうだい","nike"],["ゼウス","仕える神","zeus"]]]],
 "src": "ヘシオドス『神統記』、アイスキュロス『縛られたプロメテウス』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, a fiery youthful winged god of zeal and rivalry, determined expression, original design not based on any manga, anime, film or game, no text. --ar 3:4",

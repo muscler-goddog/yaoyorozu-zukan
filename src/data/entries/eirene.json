@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ゼウスとテミスの娘で、ホーライの一柱です。アテナイでは紀元前4世紀に平和を祝う祭りが行われ、彫刻家ケフィソドトスが幼い富の神プルトスを腕に抱くエイレーネーの像をつくりました。平和が豊かさを育てるという考えを表したもので、ローマではパクスと呼ばれて崇められました。",
-"secs": [],
+"secs": [["平和の女神","エイレーネーは、ホーライの一人で、平和を表す女神です。ヘシオドスの『神統記』では、エウノミア（秩序）、ディケ（正義）とともに、ゼウスとテミスの娘として並べられます。"],["赤ん坊を抱く像","アテナイには、紀元前375年ごろの彫刻家ケフィソドトスによる、赤ん坊の富の神プルトスを抱くエイレーネー像がありました。平和は、人の暮らしを育てる母のように表されました。"]],
 "rel": [["ゆかりの存在",[["ホーライ","属するグループ","horae"],["テミス","母","themis"],["ゼウス","父","zeus"],["ディケ","姉妹","dike"],["エウノミア","姉妹","eunomia"]]]],
 "src": "ヘシオドス『神統記』、パウサニアス『ギリシア案内記』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Neoclassical oil painting inspired by ancient Greek art, Eirene, a gentle goddess of peace cradling an infant holding a horn of plenty, olive branches and golden light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

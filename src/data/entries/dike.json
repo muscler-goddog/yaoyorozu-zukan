@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ゼウスとテミスの娘で、ホーライの一柱です。ヘシオドスは、人が不正な裁きをするとディケが父ゼウスのもとへ行って訴えると語りました。詩人アラトスは、人の心が荒れた時代に地上を去って空に昇り、乙女座になったとも伝えます。ローマではユスティティアと呼ばれ、天秤と剣をもつ「正義の女神」の姿のもとになりました。",
-"secs": [],
+"secs": [["正義の女神","ディケは、ゼウスと法の女神テミスの娘で、ホーライ（季節の女神たち）の一人として、正義を表します。ヘシオドスは『仕事と日』で、不正な裁きがおこなわれるとき、ディケが泣いて、ゼウスにそれを告げると記しました。"],["アストライアとの重なり","のちの時代には、ディケはおとめ座に昇った星の女神アストライアと同一視され、手に天秤をもつ正義の女神像の原型になりました。"]],
 "rel": [["ゆかりの存在",[["テミス","母","themis"],["ゼウス","父","zeus"],["ホーライ","属するグループ","horae"],["エウノミア","姉妹","eunomia"],["エイレーネー","姉妹","eirene"],["アストライア","同じく乙女座と結びつく女神","astraea"]]]],
 "src": "ヘシオドス『神統記』『仕事と日』、アラトス『パイノメナ』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Neoclassical oil painting inspired by ancient Greek art, Dike, a stern yet kind goddess of justice holding balanced scales, ascending to the stars of Virgo above a dark earth, original design not based on any manga, anime, film or game, no text. --ar 3:4",

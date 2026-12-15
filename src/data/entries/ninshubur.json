@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "シュメールの詩『イナンナの冥界下り』で、女神イナンナは冥界に下る前に、自分が三日たっても戻らなければ助けを求めるよう側近のニンシュブルに言い残しました。言いつけどおりニンシュブルは神々を訪ね回り、知恵の神エンキの助けでイナンナは生き返ります。地上に戻ったイナンナは、身代わりに連れていかれそうになったニンシュブルを守りました。",
-"secs": [],
+"secs": [["イナンナの忠実な側近","ニンシュブルは、シュメールの女神イナンナの宰相で、側近として仕えます。『イナンナの冥界下り』では、イナンナが戻らなかったとき、主人を救うため、神々に助けを求めて回りました。"],["三つの神殿","ニンシュブルは、エンリル、ナンナ、エンキの順に神殿を訪ねます。前の二人に断られても、最後のエンキが力を貸して、イナンナを救い出しました。"]],
 "rel": [["ゆかりの存在",[["イナンナ","仕えた女神","inanna"],["エンキ","助けを与えた神","enki"],["エレシュキガル","冥界の女王","ereshkigal"]]]],
 "src": "シュメール語の詩『イナンナの冥界下り』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Mesopotamian relief and cylinder seal style painting with lapis lazuli and gold, Ninshubur, a loyal messenger goddess running between temples with a staff, lamenting with drums for her lost mistress, original design not based on any manga, anime, film or game, no text. --ar 3:4",

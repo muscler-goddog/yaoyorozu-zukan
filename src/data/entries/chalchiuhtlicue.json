@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アステカで川や湖などの地上の水を司る女神です。生まれたばかりの子どもを水で清める儀式でも名を呼ばれ、出産を守るとされました。神話では五つの太陽の時代のうち第四の時代を治め、その世界は大洪水で終わり、人々は魚に変わったと語られます。",
-"secs": [],
+"secs": [["翡翠のスカート","チャルチウィトリクエの名は「翡翠のスカートの女」を意味します。川、湖、海の水を司り、水を人々に恵む一方で、洪水をもたらす力ももつ女神です。"],["第四の太陽","アステカの神話では、世界は五つの時代（太陽）をへて今にいたるとされます。第四の太陽はチャルチウィトリクエが治めましたが、大洪水で終わったと語られます。"]],
 "rel": [["ゆかりの存在",[["トラロック","夫とされる雨の神","tlaloc"],["ケツァルコアトル","太陽の時代の神話の神","quetzalcoatl"]]]],
 "src": "『フィレンツェ絵文書』（サアグン）、『ボルボニクス絵文書』、太陽の伝説。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Mesoamerican codex painting style with vivid mineral colors, Chalchiuhtlicue, an Aztec water goddess in a jade skirt with a river flowing from her, a newborn being bathed, original design not based on any manga, anime, film or game, no text. --ar 3:4",

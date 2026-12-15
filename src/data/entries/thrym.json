@@ -16,7 +16,7 @@
 "cards": [["盗","知恵くらべ","巨人との対決","#5a6a8a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ミョルニルを地下深くに隠し、返してほしければフレイヤを花嫁によこせと要求しました。怒ったフレイヤが断ったため、トールが花嫁衣装で変装してロキとともに乗りこみ、結婚式で槌が差し出された瞬間に取り返して巨人たちを打ち倒したと「スリュムの歌」は語ります。",
-"secs": [],
+"secs": [["トールの花嫁姿","『スリュムの歌』では、巨人スリュムが、トールの槌ミョルニルを盗みます。返す条件に、女神フレイヤとの結婚を求められ、トールは花嫁姿に変装し、ロキを侍女に仕立てて、巨人たちの宴に乗り込みました。"],["槌を花嫁の膝に","結婚の儀式では、花嫁の膝の上に槌をのせて清める習わしがありました。ミョルニルが膝の上におかれた瞬間、トールは槌をつかんで、巨人たちを打ち倒しました。"]],
 "rel": [["ゆかりの存在",[["トール","花嫁に変装した神","thor"],["フレイヤ","求めた女神","freyja"],["ミョルニル","盗んだ槌","mjolnir"],["ロキ","付き添った神","loki"]]]],
 "src": "『詩のエッダ』、スノッリ『散文のエッダ』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Epic Nordic mythological scene, Thrym, a giant king on a throne in a frost hall awaiting a veiled bride, comic yet epic, original design not based on any manga, anime, film or game, no text. --ar 3:4",

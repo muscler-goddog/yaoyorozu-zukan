@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["試","試練","乗りこえる力","#4a2a3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "マヤのキチェ族の物語『ポポル・ヴフ』で、フン・カメーとともに冥界シバルバーを治める王です。双子の英雄たちに、命をかけた球技や試練の館の試練を与えましたが、最後には倒されました。",
-"secs": [],
+"secs": [["シバルバーの王","ブクブ・カメーは、『ポポル・ヴフ』に登場する冥界シバルバーの二人の主の一人で、もう一人はフン・カメーです。二人は、人間に病や死をもたらす十二人の領主を率いました。"],["球戯の罠","冥界の王たちは、父フン・フンアフプーとヴクブ・フンアフプーを、球戯に招いて罠にかけ、殺しました。のちに英雄双子が球戯で王たちを倒し、復讐を果たします。"]],
 "rel": [["ゆかりの存在",[["フン・カメー","ともに治める王","hunkame"],["フラカン","マヤの神","huracan"],["イシュキック","メソアメリカ","ixquic"]]]],
 "src": "『ポポル・ヴフ』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Vucub-Came, a Maya underworld lord presiding over a ball court in shadowy Xibalba, in the style of Maya painted ceramics, original design not based on any manga, anime, film or game, no text. --ar 3:4",

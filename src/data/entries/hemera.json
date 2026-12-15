@@ -16,7 +16,7 @@
 "cards": [["昼","明るさ","一日の光","#f0c860"],["開","開運","運をひらく","#c99a00"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "夜の女神ニュクスと闇の神エレボスから生まれた昼の女神です。ヘシオドスは、ニュクスとヘメラが大地の果ての館の入り口で入れかわり、一方が出かけると一方が帰って、決していっしょに館にいることはないと語ります。",
-"secs": [],
+"secs": [["夜から生まれた昼","ヘシオドスの『神統記』では、原初のカオスから、エレボス（闇）とニュクス（夜）が生まれ、二人の間にアイテール（上空の輝く空気）とヘメラ（昼）が生まれたと語られます。"],["夜が去る時","夜の女神ニュクスが通り過ぎたあとにヘメラが来て、また夜が来ると去る、という日々の循環が、神話の中で擬人化されています。"]],
 "rel": [["ゆかりの存在",[["ニュクス","母","nyx"],["エレボス","父","erebus"],["アイテール","きょうだい","aether"],["エオス","暁の女神","eos"]]]],
 "src": "ヘシオドス『神統記』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Hemera, a luminous goddess of day with golden hair and white robes stepping out of a dark palace into bright daylight, original design not based on any manga, anime, film or game, no text. --ar 3:4",

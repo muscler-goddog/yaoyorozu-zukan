@@ -16,7 +16,7 @@
 "cards": [["赦","ゆるし","過ちからの再生","#4a4a5a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "オーディンの息子で、目が見えない力の強い神です。すべてのものがバルドルを傷つけないと誓ったので、神々はおもしろがってバルドルに物を投げていました。ただ一つ誓いをしていなかったヤドリギをロキに手渡され、知らずに投げてバルドルを死なせてしまいます。世界の終わりのあと、新しい世界でバルドルとともによみがえると語られます。",
-"secs": [],
+"secs": [["やどりぎの矢","『ギュルヴィたぶらかし』では、バルドルに傷つかない誓いを立てさせた神々は、やどりぎだけには誓わせませんでした。ロキに騙された盲目のヘズが、やどりぎの枝を投げてバルドルを殺したと語られます。"],["ラグナロクのあとで","『巫女の予言』には、世界の終わりのあとに、ヘズとバルドルが仲よく帰ってくると歌われています。罪も悲しみもない新しい世界の象徴として語られます。"]],
 "rel": [["ゆかりの存在",[["バルドル","兄弟","baldr"],["ロキ","だました神","loki"],["オーディン","父","odin"],["ヴァーリ","討った神","vali"]]]],
 "src": "スノッリ『散文のエッダ』、『詩のエッダ』「巫女の予言」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Epic Nordic mythological scene, Hodr, a blind Norse god holding a sprig of mistletoe, sorrowful expression, dim twilight hall, original design not based on any manga, anime, film or game, no text. --ar 3:4",

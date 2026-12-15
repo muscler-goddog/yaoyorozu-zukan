@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "欲望と罪にかかわる女神ですが、人が罪を打ち明けると、そのけがれを食べて清めてくれる女神とされました。サアグンの記録によれば、人々は一生に一度、彼女の神官に罪を告白して清めを受けたといいます。出産や機織りの女神でもあり、『ボルボニクス絵文書』には子を生む姿で描かれています。",
-"secs": [],
+"secs": [["罪を食べる女神","トラソルテオトルは、アステカの大地と情愛の女神で、人の罪や汚れを「食べる」女神として知られます。人は、人生で一度だけ、神官を通じて罪を告白し、赦しを得たと伝えられます。"],["四つの顔","トラソルテオトルは、月の四つの相に応じて、四つの姿をもつとされます。肥沃さと汚れ、死と再生の、相反するものを一人で抱える女神です。"]],
 "rel": [["ゆかりの存在",[["チャルチウィトリクエ","同じく清めにかかわる女神","chalchiuhtlicue"],["テスカトリポカ","結びつく神","tezcatlipoca"]]]],
 "src": "『フィレンツェ絵文書』第1巻・第6巻、『ボルボニクス絵文書』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Mesoamerican codex painting style with vivid mineral colors, Tlazolteotl, an Aztec goddess with cotton ornaments and dark-painted mouth receiving confessions, purifying light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

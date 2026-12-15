@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "『ポポル・ヴフ』で、世界のはじめから神々とともに人間づくりにかかわる祖母の神です。泥や木でつくった人間は失敗しましたが、最後に彼女が白と黄色のトウモロコシを九回ひいて飲みものをつくり、そこから今の人間の体がつくられたと語られます。息子たちの死の後も孫である英雄の双子を育てました。",
-"secs": [],
+"secs": [["トウモロコシで人をつくる","マヤの『ポポル・ヴフ』では、イシュムカネーは、創造の神々を助けて、トウモロコシを挽き、人間の体をつくった老女として描かれます。人は、神々が試行錯誤の末、トウモロコシから作り上げたとされます。"],["双子の祖母","イシュムカネーは、英雄双子フンアフプーとイシュバランケーの祖母として、孫たちを見守り、冥界での試練に送り出す役を担います。"]],
 "rel": [["ゆかりの存在",[["イシュキック","息子の妻","ixquic"],["フラカン","人間づくりの神","huracan"]]]],
 "src": "『ポポル・ヴフ』第1部・第2部・第4部。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classic Maya painted vase style with warm earth colors, Xmucane, a wise Maya grandmother goddess grinding white and yellow maize on a stone metate, first humans forming from the dough, original design not based on any manga, anime, film or game, no text. --ar 3:4",

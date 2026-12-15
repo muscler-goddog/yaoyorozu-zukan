@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["守","守護","入り口を守る","#5a3a2a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "北欧神話で、冥界の入り口にある洞窟グニパヘリルの前で吠えるとされる犬です。『グリームニルの言葉』では、犬の中で最もすぐれたものとされています。世界の終わりラグナロクでは鎖を断ち切り、戦の神テュールと相討ちになるとされます。",
-"secs": [],
+"secs": [["地獄の番犬","ガルムは、ヘルの世界の入口にあたるグニパヘリルの洞穴につながれた犬で、胸は血でぬれていると『巫女の予言』に歌われます。"],["ラグナロクの戦い","世界の終わりの日、ガルムの綱が切れて解き放たれると、軍神テュールと相討ちになると語られます。二人は互いを倒す運命にあります。"]],
 "rel": [["ゆかりの存在",[["ヘル","冥界の女王","hel"],["テュール","戦う相手","tyr"],["フェンリル","ラグナロクの狼","fenrir"],["ヘルヘイム","冥界・死後世界","helheim"]]]],
 "src": "『古エッダ』（巫女の予言、グリームニルの言葉）、スノッリ『ギュルヴィたぶらかし』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Garmr, a huge blood-chested hound chained at the mouth of a dark cave leading to the underworld, original design not based on any manga, anime, film or game, no text. --ar 3:4",

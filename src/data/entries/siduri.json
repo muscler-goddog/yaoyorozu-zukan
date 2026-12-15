@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "『ギルガメシュ叙事詩』で、友を失い不死を求めて旅するギルガメシュが世界の果ての海辺で出会った酒場の女主人です。古バビロニア版では、「人が求める永遠の命は見つからない。おなかを満たし、昼も夜も楽しみ、手をつなぐ子を愛し、妻を喜ばせなさい」と語り、人の生きる喜びを説きました。",
-"secs": [],
+"secs": [["世界の果ての居酒屋","『ギルガメシュ叙事詩』の第10書板で、シドゥリは、世界の果てで居酒屋を営む女性として登場します。永遠の命を求めて旅するギルガメシュに「どこへ行くのですか。命は神々が持っています」と語りかけます。"],["今日を楽しむこと","シドゥリは、ギルガメシュに、「あなたの腹を満たし、昼も夜も楽しみ、清潔な服を着て、胸に抱かれる妻を愛しなさい。それが人間の運命です」と諭します。叙事詩が語る、生きる喜びの一節です。"]],
 "rel": [["ゆかりの存在",[["ギルガメシュ","語りかけた英雄","gilgamesh"],["エンキドゥ","ギルガメシュが失った友","enkidu"]]]],
 "src": "『ギルガメシュ叙事詩』（古バビロニア版、標準版第10の書板）。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Mesopotamian relief and cylinder seal style painting with lapis lazuli and gold, Siduri, a kind veiled tavern keeper goddess by a golden sea at the edge of the world, offering a cup to a weary hero, original design not based on any manga, anime, film or game, no text. --ar 3:4",
