@@ -3612,6 +3612,10 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "bunagaya":()=>kz("bunagaya","#060a0a","#1a2a2a","#e0ece8","火"),
 "notsugo":()=>kz("notsugo","#060a0a","#1a2a2a","#e0ece8","足"),
 "yanboshi":()=>kz("yanboshi","#060a0a","#1a2a2a","#e0ece8","影"),
-"tobyo":()=>kz("tobyo","#060a0a","#1a2a2a","#e0ece8","蛇")
+"tobyo":()=>kz("tobyo","#060a0a","#1a2a2a","#e0ece8","蛇"),
+"shibaten":()=>kz("shibaten","#060a0a","#1a2a2a","#e0ece8","相"),
+"yato":()=>kz("yato","#060a0a","#1a2a2a","#e0ece8","蛇"),
+"hizama":()=>kz("hizama","#060a0a","#1a2a2a","#e0ece8","火"),
+"majimun":()=>kz("majimun","#060a0a","#1a2a2a","#e0ece8","魔")
 };
 
