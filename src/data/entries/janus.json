@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "前と後ろに二つの顔をもつローマ神話の神で、門や扉、物事の始まりと終わりをつかさどります。ギリシャ神話に対応する神がいない、ローマ独自の神です。一年の始まりの月「1月（January）」は、ヤヌスの名にちなみます。",
 "secs": [["ローマ神話","ローマの神々の多くはギリシャの神と重ねられましたが、ヤヌスのようにローマ独自の神もいます。"]],
-"rel": [["ゆかりの存在",[["ゼウス","ローマのユピテル","zeus"]]]],
+"rel": [["ゆかりの存在",[["ゼウス","ローマのユピテル","zeus"],["クゥイリーヌス","世界の神話","quirinus"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ヤヌス, ancient Roman deity, 二つの顔, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","直感"],["迷い"]],
