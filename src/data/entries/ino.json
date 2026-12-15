@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "テーバイ王カドモスの娘で、アタマース王の妻となった女性です。ディオニュソスの養母となったことでヘラの怒りを買い、狂気に陥った夫に追われ、子のメリケルテスを抱いて海に身を投げました。その後、神々に哀れまれて海の女神レウコテアー（白い女神）になったとされます。『オデュッセイア』では、遭難したオデュッセウスを助けて、ベールを与える場面があります。",
 "secs": [],
-"rel": [["ゆかりの存在",[["ディオニュソス","養子","dionysus"],["ヘラ","怒りを向けた女神","hera"]]]],
+"rel": [["ゆかりの存在",[["ディオニュソス","養子","dionysus"],["ヘラ","怒りを向けた女神","hera"],["マーテル・マートゥータ","世界の神話","mater_matuta"]]]],
 "src": "ホメロス『オデュッセイア』5歌、オウィディウス『変身物語』4巻、日本語版Wikipedia「イーノー」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Greek mythological painting with gold accents, dignified and luminous, Leucothea, a white-veiled sea goddess rising from the waves to offer a veil to a shipwrecked sailor in a dark storm, luminous, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","変化・再生"],[]],

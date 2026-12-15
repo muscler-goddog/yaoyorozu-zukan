@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "古代メソポタミアの神で、シュメル時代から信仰されました。もとは農耕と癒やしの神でしたが、時代とともに戦士の神としての性格が強まりました。神々の長エンリルの子とされ、ニップルのエ・シュメシャ神殿が信仰の中心でした。叙事詩『ルガル・エ』では、しゃべる棍棒シャルルを用いて悪魔アサグを倒します。アッシリアの王アッシュル・ナツィルパル2世は、カルフに大きな神殿を建てました。ニンギルスは同じ神の別の名とされます。",
 "secs": [],
-"rel": [["ゆかりの存在",[["エンリル","父","enlil"],["アンズー","物語で関わる怪鳥","anzu"],["グラ","同じ癒やしの神","gula"]]]],
+"rel": [["ゆかりの存在",[["エンリル","父","enlil"],["アンズー","物語で関わる怪鳥","anzu"],["グラ","同じ癒やしの神","gula"],["ザババ","世界の神話","zababa"]]]],
 "src": "叙事詩『ルガル・エ』、グデア王碑文、日本語版Wikipedia「ニヌルタ」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Mesopotamian relief style painting with gold accents, Ninurta, a muscular bearded god with a horned crown and a mace, fighting a storm beast at a ziggurat at dawn, powerful and dignified, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],[]],
