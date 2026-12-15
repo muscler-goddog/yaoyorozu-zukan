@@ -1935,6 +1935,7 @@ nav .visit-link{font-size:14px;white-space:nowrap;color:var(--ink);padding:5px}
 #app .catalog-title,#app .listtop .lgrid,#app .tabbar .wrap{max-width:1140px;width:90%;padding:0;margin:auto}
 #app .catalog-title{display:flex;align-items:center;justify-content:space-between;padding:24px 0 14px;border-top:1px solid var(--line)}
 #app .catalog-title h2{font:23px var(--book-font);letter-spacing:.13em;margin:0}
+#app .catalog-total{margin:0;font:14px var(--book-font);letter-spacing:.08em;color:var(--muted,#6b6257)}#app .catalog-total b{font-size:20px;letter-spacing:.04em;color:inherit;margin:0 2px}
 #app .tabbar{container-type:inline-size;position:static;display:block;background:var(--bg);padding:0;box-shadow:none;border:none}
 #app #tabs{display:flex;mask-image:none;flex-wrap:wrap;padding:0;gap:4px;justify-content:space-between;border-bottom:1px solid var(--line)}
 #app #tabs button{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:6px;white-space:nowrap;background:none;color:var(--ink);box-shadow:none;border:0;border-radius:0;border-bottom:2px solid transparent;padding:10px 5px;font:15px var(--book-font);min-width:0;height:auto}
