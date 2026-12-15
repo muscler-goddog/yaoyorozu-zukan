@@ -3546,6 +3546,7 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "tokihakashi":()=>kz("tokihakashi","#0c0a08","#3a2c1c","#f8ecd8","時"),
 "wazurahinoushi":()=>kz("wazurahinoushi","#0c0a08","#3a2c1c","#f8ecd8","煩"),
 "chimatanokami":()=>kz("chimatanokami","#0c0a08","#3a2c1c","#f8ecd8","辻"),
-"akiguhinoushi":()=>kz("akiguhinoushi","#0c0a08","#3a2c1c","#f8ecd8","冠")
+"akiguhinoushi":()=>kz("akiguhinoushi","#0c0a08","#3a2c1c","#f8ecd8","冠"),
+"kanayago":()=>kz("kanayago","#0c0a08","#3a2c1c","#f8ecd8","鍛")
 };
 
