@@ -3603,6 +3603,9 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "sankioni":()=>kz("sankioni","#060a0a","#1a2a2a","#e0ece8","酒"),
 "shogoro":()=>kz("shogoro","#060a0a","#1a2a2a","#e0ece8","鉦"),
 "bakotsu":()=>kz("bakotsu","#060a0a","#1a2a2a","#e0ece8","馬"),
-"domen":()=>kz("domen","#060a0a","#1a2a2a","#e0ece8","面")
+"domen":()=>kz("domen","#060a0a","#1a2a2a","#e0ece8","面"),
+"pruflas":()=>kz("pruflas","#060406","#2a1a2a","#e8d0e8","梟"),
+"shedim":()=>kz("shedim","#060406","#2a1a2a","#e8d0e8","霊"),
+"ahhazu":()=>kz("ahhazu","#060406","#2a1a2a","#e8d0e8","熱")
 };
 
