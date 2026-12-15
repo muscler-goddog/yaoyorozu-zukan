@@ -1,7 +1,7 @@
 # 八百万図鑑（yaoyorozu-zukan）
 
 神・仏・天使・悪魔・妖怪・神獣・星などを収録した図鑑サイトのデータとソースです。
-このリポジトリは **非公開** で運用します。
+docs/ の資料（指示文・引き継ぎ・調査・照合結果など）は非公開リポジトリ `yaoyorozu-zukan-docs` に移しました（2026-12-16）。ここにはフォント等のライセンス文だけ残しています。
 
 ## フォルダ構成
 
@@ -110,6 +110,12 @@ HTML・CSS・JavaScript・データ（JSON）・画像を別々のファイル�
 - 公開は `dist/` の全ファイルを同じ相対パスで Artifact に送る（rules.md 第5章）。データ登録（`src/data/` の更新と GitHub への push）と公開は別工程。
 - ローカルプレビュー（`preview.bat`）も同じ組み立て方で表示する。データ分離前のコミット（main・chatgpt が古い場合）は従来の1ファイル方式で表示する。
 
+
+### データベース画面（#data）の見せ方（2026-12-16）
+
+- 公開版の通常ページ（`index.html`）にはデータベース画面もリンクもない。
+- 専用ページ：GitHub の Actions secret `DB_PAGE_NAME` に名前を入れると、公開版に `<名前>.html`（データベースつき）が加わる。見るURLは `https://muscler-goddog.github.io/yaoyorozu-zukan/<名前>.html#data`。リンクなし・sitemapなし・noindex。名前はソースに書かない（このリポジトリは public のため）。secret が空なら専用ページは作らない。
+- 手元用：`python scripts/build.py --private`（`dist_private/`）、または `preview.bat`。
 
 ### SEO（2026-12-15）
 

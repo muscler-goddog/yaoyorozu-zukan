@@ -91,7 +91,7 @@ def legacy(make_src):
 
 def build(name, reader, make_src, ver, commit):
     try:
-        files = build_site(reader, _cache) if is_split(reader) else legacy(make_src)
+        files = build_site(reader, _cache, with_db=True) if is_split(reader) else legacy(make_src)
         html = files['index.html'].decode('utf-8')
         i = html.rfind('</body>')
         html = html[:i] + RELOAD % name + html[i:] if i >= 0 else html + RELOAD % name
