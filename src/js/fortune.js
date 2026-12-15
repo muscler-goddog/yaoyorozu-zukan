@@ -21,17 +21,18 @@ const fortuneEntries=()=>FE_CACHE||(FE_CACHE=(()=>{const seen=new Set(E.map(e=>e
 const allEntries=()=>ALL_CACHE||(ALL_CACHE=[...E,...fortuneEntries()]);
 const fortuneSub2=(cat,s)=>{const src=FORTUNE_SOURCES.find(x=>x.cat===cat),f=src&&src.sub2&&src.sub2[s];return f?f().map(([n,p])=>[n,e=>!!e.fortune&&p(e.fortune.item)]):[]};
 const IKAI=["天界・神域", "浄土・仏国土", "冥界・死後世界", "地獄・刑罰世界", "理想郷・楽園", "魔境・精霊界", "狭間・境界領域", "宇宙・世界構造"];
-const GROUPS=[["神・仏",["神","仏"],"神","#c98a1a"],["神獣・神使",["神獣・霊獣","神使"],"獣","#2f9a6a"],["霊",["天使","悪魔","妖怪"],"霊","#8a5ab0"],["宇宙",["宇宙的存在","惑星"],"宙","#3a6ad8"],["自然",["花","パワーストーン"],"然","#3f9b3a"],["神秘",["図形","神具・法具","縁起物","文字"],"秘","#9a6ad0"],["異界",IKAI,"界","#9a8ad8"],["概念",["感情","時間・運命","心・意識","人生・価値","人生・運命"],"概","#ae8957"],["哲学",["思想・智慧","哲学者"],"哲","#558da3"],["エネルギー",["音・周波数","チャクラ","気・オーラ"],"気","#2a9aa0"],["科学",[],"科","#4a8ad8"],["占い",["星座","数字","ルーン文字"],"占","#d07a1a"]].map(([n,cats,ic,col])=>[n,[...cats,...FORTUNE_SOURCES.filter(x=>x.group===n).map(x=>x.cat)],ic,col]).filter(g=>g[1].length);
-const kindOf=e=>e.kind==="世界の神話"?"神":e.kind;
+const GROUPS=[["神・仏",["神","仏"],"神","#c98a1a"],["神獣・神使",["神獣・霊獣","神使"],"獣","#2f9a6a"],["霊",["天使","悪魔","妖怪"],"霊","#8a5ab0"],["宇宙",["宇宙的存在","惑星"],"宙","#3a6ad8"],["自然",["花","パワーストーン"],"然","#3f9b3a"],["神秘",["図形","神具・法具","縁起物","文字","曼荼羅"],"秘","#9a6ad0"],["異界",IKAI,"界","#9a8ad8"],["概念",["感情","時間・運命","心・意識","人生・価値","人生・運命"],"概","#ae8957"],["哲学",["思想・智慧","哲学者"],"哲","#558da3"],["エネルギー",["音・周波数","チャクラ","気・オーラ"],"気","#2a9aa0"],["科学",[],"科","#4a8ad8"],["占い",["星座","数字","ルーン文字"],"占","#d07a1a"]].map(([n,cats,ic,col])=>[n,[...cats,...FORTUNE_SOURCES.filter(x=>x.group===n).map(x=>x.cat)],ic,col]).filter(g=>g[1].length);
+const isMandala=e=>e.kind==="仏"&&!!e.facts[0]&&e.facts[0][1].startsWith("仏（曼荼羅");
+const kindOf=e=>e.kind==="世界の神話"?"神":isMandala(e)?"曼荼羅":e.kind;
 const grpOf=c=>(GROUPS.find(g=>g[1].includes(c))||["すべて"])[0];
 /* 神・仏は強い順に混ぜる（番号は変えない）：日本の神と仏（如来・菩薩・明王・天部）を、グループのまとまりを保ったまま交互に */
-;(()=>{const isJ=e=>e.no&&e.no[0]==="G"&&e.no<"G05000",isB=e=>e.no&&e.no[0]==="B"&&e.no<"B20000";
+;(()=>{const isJ=e=>e.no&&e.no[0]==="G"&&e.no<"G05000",isB=e=>e.no&&e.no[0]==="B"&&e.no<"B20000"&&!isMandala(e);
  const clus=L=>{const bn=x=>x.name.replace(/（.+?）/g,"");const C=[],home=new Map();
   for(const e of L){const g=(e.facts.find(f=>f[0]==="グループ")||[])[1];let par=null;if(g){for(const p of L){if(p!==e&&home.has(p)&&g.startsWith(bn(p))&&(!par||bn(p).length>bn(par).length))par=p}}
    if(par){const c=home.get(par);c.push(e);home.set(e,c)}else{const c=[e];C.push(c);home.set(e,c)}}return C};
  const LJ=E.filter(isJ),LB=E.filter(isB),CJ=clus(LJ),CB=clus(LB);let i=0,j=0,pj=0,pb=0;const M=[];
  while(i<CJ.length||j<CB.length){if(j>=CB.length||(i<CJ.length&&pj/LJ.length<=pb/LB.length)){M.push(...CJ[i]);pj+=CJ[i].length;i++}else{M.push(...CB[j]);pb+=CB[j].length;j++}}
- const GB=[...M,...E.filter(e=>e.no&&e.no[0]==="G"&&!isJ(e)),...E.filter(e=>e.no&&e.no[0]==="B"&&!isB(e))];
+ const GB=[...M,...E.filter(e=>e.no&&e.no[0]==="G"&&!isJ(e)),...E.filter(e=>e.no&&e.no[0]==="B"&&!isB(e)&&!isMandala(e))];
  const out=[];for(const [g,cats] of GROUPS){if(g==="神・仏")out.push(...clus(GB).flat());else for(const c of cats)out.push(...clus(E.filter(e=>kindOf(e)===c)).flat())}
  const rest=E.filter(e=>!out.includes(e));E.length=0;E.push(...out,...rest)})();
 const REALONLY=true;
