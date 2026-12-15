@@ -111,6 +111,12 @@ HTML・CSS・JavaScript・データ（JSON）・画像を別々のファイル�
 - ローカルプレビュー（`preview.bat`）も同じ組み立て方で表示する。データ分離前のコミット（main・chatgpt が古い場合）は従来の1ファイル方式で表示する。
 
 
+### データベース画面（#data）の見せ方（2026-12-16）
+
+- 公開版の通常ページ（`index.html`）にはデータベース画面もリンクもない。
+- 専用ページ：GitHub の Actions secret `DB_PAGE_NAME` に名前を入れると、公開版に `<名前>.html`（データベースつき）が加わる。見るURLは `https://muscler-goddog.github.io/yaoyorozu-zukan/<名前>.html#data`。リンクなし・sitemapなし・noindex。名前はソースに書かない（このリポジトリは public のため）。secret が空なら専用ページは作らない。
+- 手元用：`python scripts/build.py --private`（`dist_private/`）、または `preview.bat`。
+
 ### SEO（2026-12-15）
 
 `scripts/seo_build.py` がビルド時に次を作る（`site_build.build_site` から呼ぶ）。

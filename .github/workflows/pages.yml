@@ -32,6 +32,8 @@ jobs:
           python-version: '3.12'
 
       - name: Build the site
+        env:
+          DB_PAGE_NAME: ${{ secrets.DB_PAGE_NAME }}
         run: |
           python -m pip install Pillow==13.0.0
           python scripts/build.py
@@ -66,7 +68,7 @@ jobs:
                   raise SystemExit(f"Missing detail data: {entry_id}")
           json.loads((data / "shared.json").read_text(encoding="utf-8"))
           if (data / "db.json").exists():
-              raise SystemExit("data/db.json must not be published.")
+              raise SystemExit("data/db.json must not be published under its default name.")
           print(f"Verified {len(ids)} entries and {len(shards)} detail files.")
           PY
 

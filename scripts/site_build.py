@@ -223,11 +223,13 @@ def make_image(r, p, cache, size=IMG_SIZE, quality=IMG_QUALITY):
     return b.getvalue()
 
 
-def build_site(r=None, img_cache=None, with_db=False):
+def build_site(r=None, img_cache=None, with_db=False, secret_page=None):
     """公開用ファイル一式を {パス: bytes} で返す。
 
     with_db=False（公開版）：データベース画面（#data）と data/db.json を含めない。
     with_db=True（手元用）：データベース画面を含める（build.py --private・preview.py）。
+    secret_page：公開版でも、この名前の専用ページ（<名前>.html#data）でだけデータベース画面を見られる。
+      リンク・sitemap なし・noindex。名前はソースに書かず、環境変数 DB_PAGE_NAME（Actions の secret）で渡す。
     """
     r = r or LocalReader()
     out = {}
@@ -331,7 +333,31 @@ def build_site(r=None, img_cache=None, with_db=False):
     html = build_seo(out, html, entries, imgs)
     out['index.html'] = html.encode('utf-8')
     out.update(build_pages(r, h(out['style.css'])))
+    if secret_page and not with_db:
+        out.update(build_secret_page(r, img_cache, secret_page, out))
     return out
+
+
+def build_secret_page(r, img_cache, name, pub):
+    """データベースつきの版を <名前>.html / <名前>.js / data/<名前>.json として書き出す（公開版に足す）"""
+    if not re.fullmatch(r'[A-Za-z0-9_\-]{12,}|[^\s/\\.<>"\'?#]{6,}', name):
+        raise ValueError('DB_PAGE_NAME は6文字以上で、/ . ? # 空白などを含まない名前にしてください')
+    full = build_site(r, img_cache, with_db=True)
+    old_js, old_db = 'data/db.json', f'data/{name}.json'
+    if full['style.css'] != pub['style.css']:
+        raise ValueError('データベース版と公開版で style.css が違います')
+    ver = h(full['data/db.json'])
+    js = full['app.js'].decode('utf-8').replace('"data/db.json"', f'"{old_db}"').replace("'data/db.json'", f"'{old_db}'")
+    js = js.replace('"data/db.json":', f'"{old_db}":')
+    if old_db not in js:
+        raise ValueError('app.js に db.json の参照が見つかりません')
+    jsb = js.encode('utf-8')
+    html = full['index.html'].decode('utf-8')
+    html, n = re.subn(r'app\.js\?v=[0-9a-f]+', f'{name}.js?v={h(jsb)}', html)
+    if n != 1:
+        raise ValueError('index.html に app.js の読み込みが見つかりません')
+    html = html.replace('<head>', '<head>\n<meta name="robots" content="noindex,nofollow,noarchive">', 1)
+    return {f'{name}.html': html.encode('utf-8'), f'{name}.js': jsb, old_db: full['data/db.json']}
 
 
 # 法務ページ（src/pages/*.html を共通レイアウトに流し込む）：ファイル名 -> (見出し, 説明文)

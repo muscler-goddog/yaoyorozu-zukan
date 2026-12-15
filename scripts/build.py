@@ -7,6 +7,7 @@
 公開（Artifact への反映）は別工程。dist/ の中身をそのまま同じ相対パスで公開する。
 """
 import argparse
+import os
 import shutil
 import sys
 from pathlib import Path
@@ -21,7 +22,7 @@ def main():
     ap.add_argument('--private', action='store_true', help='手元用：データベース画面（#data）を含める。公開しない。既定の書き出し先は dist_private/')
     ap.add_argument('--out', type=Path, default=None, help='書き出し先（既定: dist/）')
     a = ap.parse_args()
-    files = build_site(with_db=a.private)
+    files = build_site(with_db=a.private, secret_page=None if a.private else (os.environ.get('DB_PAGE_NAME', '').strip() or None))
     out = (a.out or ROOT / ('dist_private' if a.private else 'dist')).resolve()
     if out.exists():
         if out == ROOT or ROOT not in out.parents and not (out / 'index.html').exists():
