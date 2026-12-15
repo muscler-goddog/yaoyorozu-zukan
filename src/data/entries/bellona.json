@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "戦争の女神で、ギリシャのエニュオにあたります。ローマの城壁の外にあったベローナの神殿では、元老院が戦いから帰った将軍を迎え、神殿の前の柱から敵の国に向けて槍を投げ入れて戦いの始まりを告げました。",
 "secs": [],
-"rel": [["ゆかりの存在",[["アレス","ギリシャの戦いの神（ローマのマルス）","ares"]]]],
+"rel": [["ゆかりの存在",[["アレス","ギリシャの戦いの神（ローマのマルス）","ares"],["エニューオー","世界の神話","enyo"]]]],
 "src": "リウィウス『ローマ建国史』、オウィディウス『祭暦』第6巻。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Roman fresco style painting, Bellona, a fierce Roman war goddess in a crested helmet holding a spear and torch before a temple column, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],["怒り"]],

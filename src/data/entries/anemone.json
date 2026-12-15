@@ -17,7 +17,7 @@
 "gnote": "花の意味や花言葉は、神話・宗教・民間の言い伝えや、のちの時代に広まった解釈によるもので、地域や資料によって異なります。",
 "lead": "ギリシャ神話で、アフロディテに愛された美少年アドニスが狩りで命を落としたとき、その血から咲いたのがアネモネだと語られます。名前はギリシャ語の「風」に由来するといわれます。",
 "secs": [["風の花","風が吹くと花が開くことから「風の花」とも呼ばれます。"]],
-"rel": [["ゆかりの存在",[["アフロディテ","アドニスを愛した女神","aphrodite"]]]],
+"rel": [["ゆかりの存在",[["アフロディテ","アドニスを愛した女神","aphrodite"],["アドーニス","世界の神話","adonis"]]]],
 "src": "各地の神話・伝承、仏典、民間の言い伝え。",
 "prompt": "symbolic sacred flower, elegant botanical painting with gold leaf, アネモネ flower, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁"],["悲しみ"]],

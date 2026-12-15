@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "エトルリアの神で、森や野、土地の境界を守るとされます。ローマの森の神シルウァヌスにあたると考えられ、占いに使われたピアチェンツァの青銅の肝臓の模型にも名前が刻まれています。",
 "secs": [],
-"rel": [["ゆかりの存在",[["タピオ","森の神（フィンランド）","tapio"]]]],
+"rel": [["ゆかりの存在",[["タピオ","森の神（フィンランド）","tapio"],["シルウァーヌス","世界の神話","silvanus"]]]],
 "src": "エトルリアの奉納品・鏡の銘、ピアチェンツァの青銅の肝臓ほか。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Selvans, an Etruscan god of forests and boundaries standing among oaks beside a boundary stone, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["欲"]],

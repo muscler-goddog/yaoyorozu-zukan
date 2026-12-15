@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "古代カナンで信仰された嵐と雨の神で、雷を手にした姿で表されます。ウガリットの神話では、海の神ヤムや死の神モートと戦い、雨と実りを大地にもたらしました。聖書では異教の神として退けられ、のちにソロモン72柱の悪魔バエルやベルゼブブのもとになったとされます。※悪魔のバエルとは別に、もとの神として登録しています。",
 "secs": [["カナンの神々","カナンの神々は、シリアのウガリット遺跡から見つかった粘土板の神話や、聖書の記述などから知られています。"]],
-"rel": [["ゆかりの存在",[["バエル","のちの悪魔","bael"],["ベルゼブブ","のちの悪魔","beelzebub"],["アナト","姉妹","anat"]]]],
+"rel": [["ゆかりの存在",[["バエル","のちの悪魔","bael"],["ベルゼブブ","のちの悪魔","beelzebub"],["アナト","姉妹","anat"],["ヤム","カナン神話の神","yam"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, バアル, ancient Canaanite deity, 雷の槍, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","勇気"],[]],
