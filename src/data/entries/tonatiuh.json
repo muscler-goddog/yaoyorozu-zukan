@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "アステカの太陽神で、現在の世界である「第五の太陽」を象徴します。人々は、太陽が毎日空を渡るためには、戦士の心臓と血が必要だと信じ、儀式の生贄をささげました。「アステカの暦石（太陽の石）」の中央には、舌を出した太陽の顔が表されています。戦いで死んだ戦士は、太陽に付き従って天を渡るとされました。",
 "secs": [],
-"rel": [["ゆかりの存在",[["ウィツィロポチトリ","太陽と結びつく戦いの神","huitzilopochtli"]]]],
+"rel": [["ゆかりの存在",[["ウィツィロポチトリ","太陽と結びつく戦いの神","huitzilopochtli"],["ナナワトズィン","メソアメリカ","nanahuatzin"]]]],
 "src": "『フィレンツェ写本』、日本語版Wikipedia「トナティウ」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Aztec codex-inspired mythological painting with gold and turquoise accents, Tonatiuh, the Aztec sun god with a tongue protruding at the center of a great stone calendar disk, rays of fire and warriors rising, dramatic gold and turquoise, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],[]],

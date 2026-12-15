@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "フルリ人が信仰した嵐の神で、ヒッタイトでは嵐の神タルフンナと重ねられ、神々の王としてあがめられました。雷の矢を持ち、二頭の聖なる牛が引く車に乗った姿で表されます。",
 "secs": [["ヒッタイトの神々","ヒッタイトの神話は、トルコのボアズキョイ（ハットゥシャ）から見つかった粘土板などで知られています。"]],
-"rel": [["ゆかりの存在",[["ヘバト","妻","hebat"],["クマルビ","父とされる神","kumarbi"],["イルルヤンカシュ","戦った竜","illuyanka"]]]],
+"rel": [["ゆかりの存在",[["ヘバト","妻","hebat"],["クマルビ","父とされる神","kumarbi"],["イルルヤンカシュ","戦った竜","illuyanka"],["ウルリクンミ","フルリ","ullikummi"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, テシュブ, ancient Hittite deity, Anatolian relief style, 雷の矢と牛, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],[]],
