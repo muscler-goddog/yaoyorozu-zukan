@@ -241,6 +241,8 @@ function catalogCard(e, {favorites=false}={}) {
   return `<a class="leaf-card" style="--tone:${categoryColor(e)};--name-length:${Math.max(1,[...e.name].length)}" href="#${esc(e.id)}">${catalogSymbol(e)}<b>${esc(e.name)}</b>${subtitle}</a>`;
 }
 
+// 詳細ページを開くとき最初に表示するタブ名（空なら先頭のタブ）。一度使ったら空に戻す。
+let pendingChapter = "";
 // 既存の詳細情報をそのまま移動し、リンク・イベント・出典を保持する。
 // 前へ・次へで移ったとき、開いていた見出し（ご利益など）を引き継ぐ。
 let chapterShown = "", chapterCarry = "";
@@ -302,7 +304,9 @@ function arrangeEntry(e) {
     add("心に寄せて", msg);
   }
   book.prepend(menu);
-  const carry = chapterCarry;
+  // 「今日のご縁」からの遷移は pendingChapter を優先し、それ以外は前後の移動で引き継いだ見出し（chapterCarry）を使う。
+  const carry = pendingChapter || chapterCarry;
+  pendingChapter = "";
   chapterCarry = "";
   const buttons = [...menu.children];
   const wanted = carry && buttons.find(b => b.textContent === carry);
