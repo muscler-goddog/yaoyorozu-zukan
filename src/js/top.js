@@ -455,6 +455,7 @@ const top=(showKinship=false)=>{
  const d=new Date(),td=E[(d.getFullYear()*372+d.getMonth()*31+d.getDate())%E.length];
  $("app").innerHTML=`<div class="morning">
 <canvas id="mountains" aria-hidden="true"></canvas>
+<p class="zukan-total" id="zukan-total" aria-label="登録数 ${E.length.toLocaleString()} 件"><span class="zt-label">登録数</span><b class="zt-num">${E.length.toLocaleString()}</b><span class="zt-unit">件</span></p>
 <button type="button" id="mood-random" class="goen-btn"><span class="goen-glow" aria-hidden="true"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></svg><span>今日のご縁</span></button>
 <div class="morning-copy">
 <small>YAOYOROZU　/　ENCYCLOPEDIA</small>
@@ -467,7 +468,7 @@ const top=(showKinship=false)=>{
  <div class="art-heading"><h2>お気に入り</h2><button type="button" data-spnav="zukan">図鑑に戻る →</button></div>
  <div class="art-row"></div>
 </section>
-<div class="catalog-title"><h2>図鑑</h2><p class="catalog-total" id="catalog-total">登録数 <b>${E.length.toLocaleString()}</b> 件</p></div>
+<div class="catalog-title" aria-hidden="true"></div>
 
 <div class="tabbar"><div class="wrap"><div class="tabs" id="tabs" role="tablist" aria-label="種類"></div></div></div>
 <div class="band listtop" style="padding-top:0" ${showKinship?"hidden":""}><div class="wrap fl lgrid">

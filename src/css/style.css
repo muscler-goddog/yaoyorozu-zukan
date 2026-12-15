@@ -1935,7 +1935,6 @@ nav .visit-link{font-size:14px;white-space:nowrap;color:var(--ink);padding:5px}
 #app .catalog-title,#app .listtop .lgrid,#app .tabbar .wrap{max-width:1140px;width:90%;padding:0;margin:auto}
 #app .catalog-title{display:flex;align-items:center;justify-content:space-between;padding:24px 0 14px;border-top:1px solid var(--line)}
 #app .catalog-title h2{font:23px var(--book-font);letter-spacing:.13em;margin:0}
-#app .catalog-total{margin:0;font:14px var(--book-font);letter-spacing:.08em;color:var(--muted,#6b6257)}#app .catalog-total b{font-size:20px;letter-spacing:.04em;color:inherit;margin:0 2px}
 #app .tabbar{container-type:inline-size;position:static;display:block;background:var(--bg);padding:0;box-shadow:none;border:none}
 #app #tabs{display:flex;mask-image:none;flex-wrap:wrap;padding:0;gap:4px;justify-content:space-between;border-bottom:1px solid var(--line)}
 #app #tabs button{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:6px;white-space:nowrap;background:none;color:var(--ink);box-shadow:none;border:0;border-radius:0;border-bottom:2px solid transparent;padding:10px 5px;font:15px var(--book-font);min-width:0;height:auto}
@@ -1993,6 +1992,12 @@ body.vd-fav .morning,body.vd-fav #app .catalog-title{display:none}
 .mood-story span{font-size:15px;line-height:1.9;color:var(--ink)}
 /* 今日のご縁：トップの背景パネルの右下。存在からのメッセージがある存在へランダムに移る */
 #mood-random{position:absolute;right:max(16px,calc((100% - 1140px)/2 + 8px));bottom:22px;z-index:3;display:inline-flex;align-items:center;gap:.55em;font:500 15px/1 var(--book-font);letter-spacing:.14em;color:#fbe9bd;background:color-mix(in srgb,#0b1c1a 62%,transparent);border:1px solid #e3bd7488;border-radius:999px;padding:12px 20px 12px 16px;cursor:pointer;backdrop-filter:blur(4px);overflow:hidden;box-shadow:0 0 0 0 #e3bd7455,0 4px 18px #0006}
+/* 登録数：トップの背景パネルの左下（今日のご縁と同じ硝子のような見た目） */
+#app .morning .zukan-total{position:absolute;left:max(16px,calc((100% - 1140px)/2 + 8px));bottom:22px;z-index:3;margin:0;display:inline-flex;align-items:baseline;gap:.5em;padding:9px 20px 9px 18px;color:#fbe9bd;background:color-mix(in srgb,#0b1c1a 62%,transparent);border:1px solid #e3bd7466;border-radius:999px;backdrop-filter:blur(4px);box-shadow:0 4px 18px #0006;letter-spacing:.12em;line-height:1;font-family:var(--book-font);text-shadow:0 1px 6px #0008}
+#app .morning .zukan-total .zt-label{font-size:12px;letter-spacing:.2em;color:#e3cf9f}
+#app .morning .zukan-total .zt-num{font-size:24px;font-weight:600;letter-spacing:.06em;color:#fff1cc;font-variant-numeric:tabular-nums}
+#app .morning .zukan-total .zt-unit{font-size:12px;letter-spacing:.1em;color:#e3cf9f}
+@media(max-width:767px){#app .morning .zukan-total{left:14px;bottom:18px;padding:7px 14px 7px 13px}#app .morning .zukan-total .zt-num{font-size:19px}}
 #mood-random svg{width:17px;height:17px;fill:currentColor;position:relative}
 #mood-random span:not(.goen-glow){position:relative}
 #mood-random .goen-glow{position:absolute;inset:0;background:radial-gradient(circle at 20% 50%,#ffe7a866,transparent 70%);opacity:.6}
