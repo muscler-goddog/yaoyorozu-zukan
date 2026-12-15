@@ -225,8 +225,9 @@ const categoryMarks={
  "家系図":'<path d="M9 2h6v6H9zM2 16h6v6H2zM16 16h6v6h-6zM12 8v4M5 16v-4h14v4"/>'
 };
 const categoryMark=n=>`<svg class="category-mark" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round">${categoryMarks[n]||categoryMarks["すべて"]}</svg>`;
+const categoryArt=n=>catArt(n);
 const renderTabs=()=>{document.body&&document.body.dataset&&(document.body.dataset.cat=(tab!=="すべて"&&CAT[tab])||GCAT[grp]||"all");
- $("tabs").innerHTML=[["すべて",null,"全","#c9361b"],...GROUPS].map(([n,cats,ic,col])=>{const c=nyPool().filter(e=>inGroup(e,n)).length;return `<button role="tab" data-g="${n}" aria-selected="${!isKinshipRoute()&&n===grp}" style="--c:${col}">${categoryMark(n)}<span class="ln">${n}</span><span class="sn" aria-hidden="true">${n}</span><small>${c}</small></button>`}).join("")+(KINSHIP_ENABLED?`<button type="button" role="tab" data-kinship aria-selected="${isKinshipRoute()}" style="--c:#c5a675">${categoryMark("家系図")}<span class="ln">家系図</span><span class="sn" aria-hidden="true">家系図</span></button>`:"");
+ $("tabs").innerHTML=[["すべて",null,"全","#c9361b"],...GROUPS].map(([n,cats,ic,col])=>{const c=nyPool().filter(e=>inGroup(e,n)).length;return `<button role="tab" data-g="${n}" aria-selected="${!isKinshipRoute()&&n===grp}" style="--c:${col}">${categoryArt(n)}<span class="ln">${n}</span><span class="sn" aria-hidden="true">${n}</span><small>${c}</small></button>`}).join("")+(KINSHIP_ENABLED?`<button type="button" role="tab" data-kinship aria-selected="${isKinshipRoute()}" style="--c:#c5a675">${categoryMark("家系図")}<span class="ln">家系図</span><span class="sn" aria-hidden="true">家系図</span></button>`:"");
  // 大分類を選ぶまで下位の選択肢を出さない。
  const group=GROUPS.find(g=>g[0]===grp);
  const filters=$("subtabs");
@@ -456,7 +457,7 @@ const top=(showKinship=false)=>{
 <button type="button" id="mood-random" class="goen-btn"><span class="goen-glow" aria-hidden="true"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></svg><span>今日のご縁</span></button>
 <div class="morning-copy">
 <small>YAOYOROZU　/　ENCYCLOPEDIA</small>
-<h1>八百万図鑑</h1>
+<h1>八百万大百科</h1>
 <p>日本と世界の神々、仏さま、伝承の物語。</p>
 <form class="spsearch" id="spsearch" role="search" action="#"><div class="wrap"><label class="spq"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input id="spq" type="search" enterkeyhint="search" autocomplete="off" placeholder="名前・よみ・キーワード" aria-label="名前・よみ・キーワードで探す" value="${esc(q)}"></label><button type="submit" class="spgo" id="spgo">検索</button><button type="button" class="spcond" id="spcond" data-open-s aria-label="カテゴリ・属性・テーマで絞り込む"><span class="spc-sp">絞り込み</span><span class="spc-pc">詳細検索</span><small></small></button></div></form>
 </div></div>
@@ -512,7 +513,7 @@ const top=(showKinship=false)=>{
   paintTop();list();
   $("tarot-list-filters").querySelector('[aria-pressed="true"]')?.focus({preventScroll:true});
  });
- $("mood-random").addEventListener("click",ev=>{const btn=ev.currentTarget;if(btn.classList.contains("go"))return;const ids=[...MSG_IDS].filter(id=>dataById.has(id));if(!ids.length)return;const id=ids[Math.floor(Math.random()*ids.length)];prefetchDetail(id);
+ $("mood-random").addEventListener("click",ev=>{const btn=ev.currentTarget;if(Date.now()-(+btn.dataset.busy||0)<2500)return;btn.dataset.busy=Date.now();btn.classList.remove("go");const ids=[...MSG_IDS].filter(id=>dataById.has(id));if(!ids.length)return;const id=ids[Math.floor(Math.random()*ids.length)];prefetchDetail(id);
   const go=()=>{vdLeaveFav();pendingChapter="心に寄せて";location.hash="#"+id};
   if(matchMedia("(prefers-reduced-motion:reduce)").matches){go();return}
   /* 演出：ボタンから光が広がり、画面が淡く光ってから遷移する */

@@ -313,7 +313,7 @@ const dataPage=()=>{const S=dbState;
  const msg=t=>{$("dmsg").textContent=t;clearTimeout(window._dbm);window._dbm=setTimeout(()=>{const m=$("dmsg");m&&(m.textContent="")},5000)};
  $("dbcsv").addEventListener("click",()=>{const n=(window._dbList||[]).length,d=new Date(),p=x=>String(x).padStart(2,"0");
   const url=URL.createObjectURL(new Blob(["﻿"+dbTable(",")+"\r\n"],{type:"text/csv;charset=utf-8"}));
-  const a=document.createElement("a");a.href=url;a.download=`八百万図鑑_データベース_${d.getFullYear()}${p(d.getMonth()+1)}${p(d.getDate())}.csv`;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),10000);
+  const a=document.createElement("a");a.href=url;a.download=`八百万大百科_データベース_${d.getFullYear()}${p(d.getMonth()+1)}${p(d.getDate())}.csv`;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),10000);
   msg(`表示中の${n.toLocaleString()}件をCSVに書き出しました（保存されない場合は「コピー」で表計算ソフトに貼り付けられます）`)});
  $("dbcopy").addEventListener("click",async()=>{const t=dbTable("\t"),n=(window._dbList||[]).length;
   try{await navigator.clipboard.writeText(t);msg(`表示中の${n.toLocaleString()}件をコピーしました（表計算ソフトに貼り付けられます）`)}
