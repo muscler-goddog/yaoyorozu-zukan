@@ -3579,6 +3579,11 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "akagantaa":()=>kz("akagantaa","#060a0a","#1a2a2a","#e0ece8","赤"),
 "iwaetunnay":()=>kz("iwaetunnay","#060a0a","#1a2a2a","#e0ece8","眼"),
 "okkeruipe":()=>kz("okkeruipe","#060a0a","#1a2a2a","#e0ece8","屁"),
-"chabukuro":()=>kz("chabukuro","#060a0a","#1a2a2a","#e0ece8","袋")
+"chabukuro":()=>kz("chabukuro","#060a0a","#1a2a2a","#e0ece8","袋"),
+"ardatlili":()=>kz("ardatlili","#060406","#2a1a2a","#e8d0e8","風"),
+"xaphan":()=>kz("xaphan","#060406","#2a1a2a","#e8d0e8","炎"),
+"choronzon":()=>kz("choronzon","#060406","#2a1a2a","#e8d0e8","淵"),
+"titivillus":()=>kz("titivillus","#060406","#2a1a2a","#e8d0e8","誤"),
+"ziminiar":()=>kz("ziminiar","#060406","#2a1a2a","#e8d0e8","北")
 };
 

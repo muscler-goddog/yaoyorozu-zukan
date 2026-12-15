@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "もとは旧約聖書の民数記に登場するモアブ人の神「バアル・ペオル（ペオルの主）」で、のちに悪魔とされました。人に楽をして富を得られる発見や発明を授け、怠けさせるとされます。",
 "secs": [["人間の結婚を見に来た悪魔","中世の伝説では、ベルフェゴールは「人間の世界に幸せな結婚はあるのか」を確かめるために地上へ送られました。ルネサンス期のマキャヴェッリはこの伝説をもとにした短編を書いています。"],["七つの大罪と悪魔",{"$ref":"SINS"}]],
-"rel": [["七つの大罪の悪魔",{"$ref":"R7S"}]],
+"rel": [["七つの大罪の悪魔",{"$ref":"R7S"}],["ゆかりの存在",[["ティティヴィラス","中世の小悪魔","titivillus"]]]],
 "src": "民数記、悪魔学の文献、マキャヴェッリ『ベルフェゴール』。",
 "prompt": "Dark romantic oil painting in the style of 19th-century book illustration, dramatic chiaroscuro, Belphegor as a lounging horned demon on a heavy stone throne surrounded by strange clockwork inventions and gears, sly half-closed eyes, teal-gray, bronze and shadow palette, not gory, no text, no modern elements, no anime style. --ar 3:4",
 "energy": [["知恵","安らぎ"],["怠け"]],
