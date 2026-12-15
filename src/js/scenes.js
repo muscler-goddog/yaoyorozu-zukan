@@ -3606,6 +3606,12 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "domen":()=>kz("domen","#060a0a","#1a2a2a","#e0ece8","面"),
 "pruflas":()=>kz("pruflas","#060406","#2a1a2a","#e8d0e8","梟"),
 "shedim":()=>kz("shedim","#060406","#2a1a2a","#e8d0e8","霊"),
-"ahhazu":()=>kz("ahhazu","#060406","#2a1a2a","#e8d0e8","熱")
+"ahhazu":()=>kz("ahhazu","#060406","#2a1a2a","#e8d0e8","熱"),
+"kawahime":()=>kz("kawahime","#060a0a","#1a2a2a","#e0ece8","姫"),
+"shirobozu":()=>kz("shirobozu","#060a0a","#1a2a2a","#e0ece8","白"),
+"bunagaya":()=>kz("bunagaya","#060a0a","#1a2a2a","#e0ece8","火"),
+"notsugo":()=>kz("notsugo","#060a0a","#1a2a2a","#e0ece8","足"),
+"yanboshi":()=>kz("yanboshi","#060a0a","#1a2a2a","#e0ece8","影"),
+"tobyo":()=>kz("tobyo","#060a0a","#1a2a2a","#e0ece8","蛇")
 };
 
