@@ -238,7 +238,7 @@ const renderTabs=()=>{document.body&&document.body.dataset&&(document.body.datas
    const line=document.createElement("div");
    line.setAttribute("role","group");
    line.setAttribute("aria-label",title);
-   line.innerHTML=`<span${attr==="c"?' class="category-type-label"':""}>${esc(title)}</span><div>`+names.map(name=>
+   line.innerHTML=`${attr==="s"?"":`<span${attr==="c"?' class="category-type-label"':""}>${esc(title)}</span>`}<div>`+names.map(name=>
     `<button type="button" data-${attr}="${esc(name)}" aria-pressed="${name===value}">${esc(name||"すべて")}</button>`
    ).join("")+"</div>";
    if(names.length>6){
@@ -466,7 +466,7 @@ const top=(showKinship=false)=>{
  <div class="art-heading"><h2>お気に入り</h2><button type="button" data-spnav="zukan">図鑑に戻る →</button></div>
  <div class="art-row"></div>
 </section>
-<div class="catalog-title"><h2>図鑑一覧</h2></div>
+<div class="catalog-title" aria-hidden="true"></div>
 
 <div class="tabbar"><div class="wrap"><div class="tabs" id="tabs" role="tablist" aria-label="種類"></div></div></div>
 <div class="band listtop" style="padding-top:0" ${showKinship?"hidden":""}><div class="wrap fl lgrid">
