@@ -314,6 +314,33 @@ def build_site(r=None, img_cache=None):
         raise ValueError(f'{ENTRY} に置き換えられない @embed/@include が残っています')
     html = build_seo(out, html, entries, imgs)
     out['index.html'] = html.encode('utf-8')
+    out.update(build_pages(r, h(out['style.css'])))
+    return out
+
+
+# 法務ページ（src/pages/*.html を共通レイアウトに流し込む）：ファイル名 -> (見出し, 説明文)
+PAGES = {
+    'terms.html': ('利用規約', '八百万図鑑の利用規約です。利用条件、禁止事項、著作権・引用の扱いなどを定めています。'),
+    'privacy.html': ('プライバシーポリシー', '八百万図鑑のプライバシーポリシーです。Cookie、広告配信、アクセス解析、個人情報の取り扱いについて説明します。'),
+    'ads.html': ('広告・アフィリエイトについて', '八百万図鑑の広告・アフィリエイトの掲載についての説明です。'),
+    'disclaimer.html': ('免責事項', '八百万図鑑の掲載内容、占い、画像、外部リンクなどに関する免責事項です。'),
+    'contact.html': ('お問い合わせ', '八百万図鑑へのお問い合わせ方法のご案内です。'),
+}
+
+
+def build_pages(r, css_ver):
+    """法務ページ一式と pages.css を {パス: bytes} で返す"""
+    out = {'pages.css': r.bytes('src/css/pages.css')}
+    layout = r.text('src/pages/_layout.html')
+    links = '<ul class="flinks">' + ''.join(
+        f'<li><a href="{f}">{t}</a></li>' for f, (t, _) in PAGES.items()) + '</ul>'
+    for fname, (title, desc) in PAGES.items():
+        body = r.text('src/pages/' + fname)
+        page = layout
+        for k, v in (('%%TITLE%%', title), ('%%DESC%%', desc), ('%%CSSVER%%', css_ver),
+                     ('%%PAGESVER%%', h(out['pages.css'])), ('%%LINKS%%', links), ('%%BODY%%', body)):
+            page = page.replace(k, v)
+        out[fname] = page.encode('utf-8')
     return out
 
 

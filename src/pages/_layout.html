@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>%%TITLE%%｜八百万図鑑</title>
+<meta name="description" content="%%DESC%%">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<script>
+(() => {
+  let theme;
+  try { theme = localStorage.getItem("yaoyorozu-color-theme"); } catch {}
+  if ((theme || (matchMedia("(prefers-color-scheme:dark)").matches ? "dark" : "light")) === "light") {
+    document.documentElement.dataset.theme = "light";
+  }
+})();
+</script>
+<link rel="stylesheet" href="style.css?v=%%CSSVER%%">
+<link rel="stylesheet" href="pages.css?v=%%PAGESVER%%">
+</head>
+<body class="doc-page">
+<nav><a class="logo" href="index.html" aria-label="八百万図鑑 トップへ"><span class="seal" aria-hidden="true">八百万</span><span class="lt"><b>八百万図鑑</b><small>やおよろずずかん</small></span></a><span class="navr"><a class="visit-link" href="index.html">図鑑へ戻る</a><button type="button" id="color-theme-toggle" aria-label="ライトモード" aria-pressed="false">ダーク</button></span></nav>
+<main class="doc">
+<h1>%%TITLE%%</h1>
+%%BODY%%
+</main>
+<footer>
+%%LINKS%%
+<p class="copy">© 八百万図鑑</p>
+</footer>
+<script>
+(()=>{const b=document.getElementById("color-theme-toggle"),r=document.documentElement;
+const u=()=>{const l=r.dataset.theme==="light";b.textContent=l?"ライト":"ダーク";b.setAttribute("aria-label",l?"ライトモード（ダークに切り替え）":"ダークモード（ライトに切り替え）");b.setAttribute("aria-pressed",String(l))};
+b.addEventListener("click",()=>{if(r.dataset.theme==="light")delete r.dataset.theme;else r.dataset.theme="light";try{localStorage.setItem("yaoyorozu-color-theme",r.dataset.theme||"dark")}catch(_){}u()});u()})();
+</script>
+</body>
+</html>

@@ -13,6 +13,7 @@ yaoyorozu-zukan/
 ├── src/                 サイトのソース（正本。下記「ソースの構成」）
 │   ├── amaterasu.html   入口（HTMLの骨組み。各ファイルを /*@include*/ で読み込む）
 │   ├── css/  js/
+│   ├── pages/       法務ページ（利用規約・プライバシーポリシー・広告・免責事項・お問い合わせ）。ビルドで dist/<名前>.html に書き出す
 │   └── data/
 │       ├── entries/     図鑑データ（1件1ファイル：<id>.json）
 │       ├── shared.json  共有の一覧・注記・辞書
