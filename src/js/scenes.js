@@ -3547,6 +3547,22 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "wazurahinoushi":()=>kz("wazurahinoushi","#0c0a08","#3a2c1c","#f8ecd8","煩"),
 "chimatanokami":()=>kz("chimatanokami","#0c0a08","#3a2c1c","#f8ecd8","辻"),
 "akiguhinoushi":()=>kz("akiguhinoushi","#0c0a08","#3a2c1c","#f8ecd8","冠"),
-"kanayago":()=>kz("kanayago","#0c0a08","#3a2c1c","#f8ecd8","鍛")
+"kanayago":()=>kz("kanayago","#0c0a08","#3a2c1c","#f8ecd8","鍛"),
+"chinoouya":()=>kz("chinoouya","#060a0a","#1a2a2a","#e0ece8","乳"),
+"tearaioni":()=>kz("tearaioni","#060a0a","#1a2a2a","#e0ece8","巨"),
+"kawaonago":()=>kz("kawaonago","#060a0a","#1a2a2a","#e0ece8","橋"),
+"kawauba":()=>kz("kawauba","#060a0a","#1a2a2a","#e0ece8","老"),
+"takireio":()=>kz("takireio","#060a0a","#1a2a2a","#e0ece8","滝"),
+"sebozu":()=>kz("sebozu","#060a0a","#1a2a2a","#e0ece8","川"),
+"katashijoro":()=>kz("katashijoro","#060a0a","#1a2a2a","#e0ece8","脚"),
+"chokuboron":()=>kz("chokuboron","#060a0a","#1a2a2a","#e0ece8","猪"),
+"zenfusho":()=>kz("zenfusho","#060a0a","#1a2a2a","#e0ece8","釜"),
+"nandobaba":()=>kz("nandobaba","#060a0a","#1a2a2a","#e0ece8","納"),
+"kaifukibo":()=>kz("kaifukibo","#060a0a","#1a2a2a","#e0ece8","貝"),
+"odorikubi":()=>kz("odorikubi","#060a0a","#1a2a2a","#e0ece8","首"),
+"toriakuma":()=>kz("toriakuma","#060a0a","#1a2a2a","#e0ece8","風"),
+"suzuhikohime":()=>kz("suzuhikohime","#060a0a","#1a2a2a","#e0ece8","鈴"),
+"umanoashi":()=>kz("umanoashi","#060a0a","#1a2a2a","#e0ece8","足"),
+"kamionii":()=>kz("kamionii","#060a0a","#1a2a2a","#e0ece8","髪")
 };
 
