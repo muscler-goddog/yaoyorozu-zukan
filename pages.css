@@ -1,0 +1,15 @@
+/* 法務ページ（利用規約・プライバシーポリシーなど）。style.css の配色（ライト／ダーク）をそのまま使う */
+body.doc-page{min-height:100vh;display:flex;flex-direction:column}
+.doc{width:100%;max-width:760px;margin:0 auto;padding:clamp(28px,5vw,56px) max(5vw,16px) clamp(40px,6vw,72px);flex:1 0 auto;line-height:1.9}
+.doc h1{font-size:clamp(26px,5vw,36px);letter-spacing:.06em;margin:0 0 20px;padding-bottom:14px;border-bottom:2px solid var(--ver)}
+.doc h2{font-size:clamp(18px,3vw,21px);letter-spacing:.04em;margin:2.2em 0 .7em;padding-left:12px;border-left:4px solid var(--ver);line-height:1.4}
+.doc h3{font-family:"Noto Sans JP",sans-serif;font-size:16px;margin:1.4em 0 .4em}
+.doc p,.doc li{font-size:15.5px;overflow-wrap:anywhere}
+.doc ul{padding-left:1.4em;margin:.6em 0}
+.doc li{margin:.35em 0}
+.doc .lead{font-size:16px}
+.doc .meta{margin-top:2.4em;padding-top:14px;border-top:1px solid var(--line);color:var(--mut);font-size:14px}
+.doc .note,.doc .contact-box{padding:12px 16px;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
+.doc mark.ph{background:#ffe27a;color:#3a2a00;padding:1px 6px;border-radius:4px;font-weight:700}
+body.doc-page>footer{letter-spacing:normal}
+body.doc-page>footer .copy{margin:10px 0 0}

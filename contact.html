@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>お問い合わせ｜八百万大百科</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='#c63a1f'/%3E%3Cstop offset='1' stop-color='#7a1a0e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg transform='rotate(-4 32 32)'%3E%3Crect x='5' y='5' width='54' height='54' rx='10' fill='url(#g)'/%3E%3Crect x='9.5' y='9.5' width='45' height='45' rx='6.5' fill='none' stroke='#f1d58e' stroke-opacity='.85' stroke-width='2'/%3E%3Cg fill='#f8ecd0' font-family=''Shippori Mincho B1','Yu Mincho','Hiragino Mincho ProN','Noto Serif JP',serif' font-weight='800' font-size='15' text-anchor='middle'%3E%3Ctext x='32' y='25'%3E%E5%85%AB%E7%99%BE%3C/text%3E%3Ctext x='32' y='45' font-size='17'%3E%E4%B8%87%3C/text%3E%3C/g%3E%3C/g%3E%3C/svg%3E">
+<meta name="description" content="八百万大百科へのお問い合わせ方法のご案内です。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<script>
+(() => {
+  let theme;
+  try { theme = localStorage.getItem("yaoyorozu-color-theme"); } catch {}
+  if ((theme || (matchMedia("(prefers-color-scheme:dark)").matches ? "dark" : "light")) === "light") {
+    document.documentElement.dataset.theme = "light";
+  }
+})();
+</script>
+<link rel="stylesheet" href="style.css?v=e02c575553">
+<link rel="stylesheet" href="pages.css?v=0d64ac4e52">
+</head>
+<body class="doc-page">
+<nav><a class="logo" href="index.html" aria-label="八百万大百科 トップへ"><span class="seal" aria-hidden="true">八百万</span><span class="lt"><b>八百万大百科</b><small>Find Your Wonder.</small></span></a><span class="navr"><a class="visit-link" href="index.html">図鑑へ戻る</a><button type="button" id="color-theme-toggle" aria-label="ライトモード" aria-pressed="false">ダーク</button></span></nav>
+<main class="doc">
+<h1>お問い合わせ</h1>
+<p class="lead">「八百万大百科」へのご意見・ご感想、記載内容の誤りのご指摘、権利に関するご連絡、広告に関するお問い合わせなどは、下記の方法でお送りください。</p>
+
+<h2>お問い合わせ先</h2>
+<p class="contact-box">お問い合わせフォーム（Googleフォーム）は準備中です。公開までしばらくお待ちください。<!-- フォーム公開後：この段落を「<a href="フォームURL" target="_blank" rel="noopener">お問い合わせフォーム</a>からお送りください。」に差し替える --></p>
+
+<h2>お送りいただきたい内容</h2>
+<ul>
+<li><strong>記載内容の誤りのご指摘：</strong>該当ページのURL（または項目名）、誤りと思われる箇所、根拠となる資料があればその名称</li>
+<li><strong>権利侵害のご連絡：</strong>該当ページのURL、権利者のお名前、権利の内容、ご連絡先</li>
+<li><strong>広告に関するご連絡：</strong>広告が表示されたページのURL、広告の内容、お使いの端末・ブラウザ</li>
+<li><strong>その他：</strong>ご用件を具体的にお書きください</li>
+</ul>
+
+<h2>ご注意</h2>
+<ul>
+<li>いただいた内容は、お問い合わせへの対応のためにのみ使用し、<a href="privacy.html">プライバシーポリシー</a>に従って取り扱います。</li>
+<li>返信には、数日お時間をいただくことがあります。内容によっては、返信できない場合があります。</li>
+<li>占いの結果、信仰・宗教に関する個別の相談、鑑定などにはお答えできません。</li>
+<li>営業・勧誘を目的としたご連絡には、お返事しない場合があります。</li>
+</ul>
+
+<p class="meta">運営者：八百万大百科 運営者</p>
+
+</main>
+<footer>
+<ul class="flinks"><li><a href="terms.html">利用規約</a></li><li><a href="privacy.html">プライバシーポリシー</a></li><li><a href="ads.html">広告・アフィリエイトについて</a></li><li><a href="disclaimer.html">免責事項</a></li><li><a href="contact.html">お問い合わせ</a></li></ul>
+<p class="copy">© 八百万大百科</p>
+</footer>
+<script>
+(()=>{const b=document.getElementById("color-theme-toggle"),r=document.documentElement;
+const u=()=>{const l=r.dataset.theme==="light";b.textContent=l?"ライト":"ダーク";b.setAttribute("aria-label",l?"ライトモード（ダークに切り替え）":"ダークモード（ライトに切り替え）");b.setAttribute("aria-pressed",String(l))};
+b.addEventListener("click",()=>{if(r.dataset.theme==="light")delete r.dataset.theme;else r.dataset.theme="light";try{localStorage.setItem("yaoyorozu-color-theme",r.dataset.theme||"dark")}catch(_){}u()});u()})();
+</script>
+</body>
+</html>
