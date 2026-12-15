@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ヴィシュヌ神の十化身の一つで、獅子の頭と人の体をもちます。昼でも夜でもない夕暮れに、屋内でも屋外でもない門の敷居で、魔王ヒラニヤカシプを倒し、信心深い王子プラフラーダを救ったと語られます。",
 "secs": [["ヒンドゥー教","ヒンドゥー教の神々の物語は、聖典や地域によってさまざまに語られます。"]],
-"rel": [["ゆかりの存在",[["ヴィシュヌ","もとの神","vishnu"],["ヴィシュヌの十化身","グループ","dashavatara"]]]],
+"rel": [["ゆかりの存在",[["ヴィシュヌ","もとの神","vishnu"],["ヴィシュヌの十化身","グループ","dashavatara"],["ヒラニヤカシプ","ヒンドゥー教","hiranyakashipu"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ナラシンハ, Hindu deity in classical Indian painting style, 獅子の顔, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],["恐れ"]],

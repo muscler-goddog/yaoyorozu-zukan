@@ -19,7 +19,7 @@
 "gnote": {"$ref":"ENGNOTE"},
 "lead": "ふっくらした頬に笑顔の女性の面で、「多くの福」を呼ぶ縁起のよい顔とされてきました。室町時代の狂言面「乙御前」がもとの一つとされ、天の岩戸の前で踊って神々を笑わせた天宇受売命に起源を求める説もあります。酉の市の熊手や節分の飾りにも欠かせない存在です。",
 "secs": [],
-"rel": [["ゆかりの存在",[["天宇受売命","起源とされる女神","amenouzume"],["熊手","お多福の面が飾られる縁起物","kumade"],["ひょっとこ","対になる男の面","hyottoko"]]]],
+"rel": [["ゆかりの存在",[["天宇受売命","起源とされる女神","amenouzume"],["熊手","お多福の面が飾られる縁起物","kumade"],["ひょっとこ","対になる男の面","hyottoko"],["福助","日本","fukusuke"]]]],
 "src": "狂言・里神楽の資料、日本の民俗・縁起物の資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, an Otafuku mask with plump rosy cheeks and a gentle smile surrounded by plum blossoms and a lucky bamboo rake, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["幸運","愛・ご縁"],[]],
