@@ -3584,6 +3584,9 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "xaphan":()=>kz("xaphan","#060406","#2a1a2a","#e8d0e8","炎"),
 "choronzon":()=>kz("choronzon","#060406","#2a1a2a","#e8d0e8","淵"),
 "titivillus":()=>kz("titivillus","#060406","#2a1a2a","#e8d0e8","誤"),
-"ziminiar":()=>kz("ziminiar","#060406","#2a1a2a","#e8d0e8","北")
+"ziminiar":()=>kz("ziminiar","#060406","#2a1a2a","#e8d0e8","北"),
+"zabaniya":()=>kz("zabaniya","#0a0c14","#2a3450","#eef2ff","炎"),
+"recordingangel":()=>kz("recordingangel","#0a0c14","#2a3450","#eef2ff","書"),
+"moroni":()=>kz("moroni","#0a0c14","#2a3450","#eef2ff","板")
 };
 

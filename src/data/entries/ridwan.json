@@ -17,7 +17,7 @@
 "gnote": {"$ref":"ANG"},
 "lead": "イスラム教で、天国の門を守る天使とされる存在です。名前は「満足」「喜び」を意味する語に由来します。クルアーンには名前は出てきませんが、のちの伝承で、地獄の番人マーリクと対になる存在として語られるようになりました。ムスリム男性の名前としても使われています。",
 "secs": [],
-"rel": [["天使たち",{"$ref":"RANG"}],["ゆかりの存在",[["マーリク","地獄の番人（対になる）","malik"],["ムンカルとナキール","墓の中で死者を問う天使","munkarnakir"]]]],
+"rel": [["天使たち",{"$ref":"RANG"}],["ゆかりの存在",[["マーリク","地獄の番人（対になる）","malik"],["ムンカルとナキール","墓の中で死者を問う天使","munkarnakir"],["ザバーニヤ","天使","zabaniya"]]]],
 "src": "日本語版Wikipedia「リドワン」、イスラム教の伝承。",
 "prompt": "Renaissance oil painting with luminous light, reverent and serene, Renaissance oil painting with luminous light, a serene guardian angel at the gate of a lush garden paradise with flowing rivers and flowering trees, golden light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","安らぎ"],[]],
