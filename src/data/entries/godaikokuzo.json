@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "宇宙のように無限の智慧と福徳をもつ虚空蔵菩薩を、五つの方向・五つの智慧に分けて、五人の菩薩で表したものです。それぞれ白・黄・青・赤・黒の五色で表され、金剛界の五智如来に対応しています。福徳や息災、国家の安泰を祈る修法でまつられました。",
 "secs": [["神護寺の五大虚空蔵","京都・神護寺の多宝塔の五大虚空蔵菩薩像は平安時代のもので、国宝です。"]],
-"rel": [["ゆかりの仏",[["虚空蔵菩薩","もとになる菩薩","kokuzo"],["大日如来","五智の中心","dainichi"]]]],
+"rel": [["ゆかりの仏",[["虚空蔵菩薩","もとになる菩薩","kokuzo"],["大日如来","五智の中心","dainichi"]]],["ゆかりの曼荼羅",[["虚空蔵曼荼羅","虚空蔵","kokuzomandara"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, five seated bodhisattvas in white, yellow, blue, red and black radiating wisdom in a circle within a pagoda, cosmic space, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "sym": "五色の菩薩"

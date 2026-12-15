@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "虚空蔵菩薩の智慧を五方に分けた五大虚空蔵菩薩の一尊で、南に位置するとされます。京都・東寺観智院の像では馬に乗った姿で表されています。",
 "secs": [["五大虚空蔵菩薩","虚空蔵菩薩の智慧を五つに分けて表した菩薩たちで、京都・東寺観智院や神護寺の像がよく知られています。"]],
-"rel": [["ゆかりの存在",[["五大虚空蔵菩薩","グループ","godaikokuzo"],["虚空蔵菩薩","もとの菩薩","kokuzo"]]]],
+"rel": [["ゆかりの存在",[["五大虚空蔵菩薩","グループ","godaikokuzo"],["虚空蔵菩薩","もとの菩薩","kokuzo"]]],["ゆかりの曼荼羅",[["虚空蔵曼荼羅","虚空蔵","kokuzomandara"]]]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, 宝光虚空蔵菩薩, one of the Five Great Akasagarbha bodhisattvas, 馬, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","豊かさ"],[]],

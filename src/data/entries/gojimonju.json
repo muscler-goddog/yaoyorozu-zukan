@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "密教で、「ア・ラ・ハ・シャ・ナ」の五字の真言をとなえて修される文殊菩薩の姿です。頭に五つの髻を結った童子の姿で、右手に剣、左手に経典をのせた蓮を持つのが一般的です。広く知られる文殊菩薩の真言「オン・アラハシャノウ」は、この五字にもとづきます。",
 "secs": [["真言と髻","密教では、文殊菩薩をとなえる真言の字数によって分け、一字・五字・六字・八字の文殊などと呼びます。頭の髻（もとどり）の数を字数に合わせて表すことが多いとされます。"],["五字の意味","五字はそれぞれ、さまざまな教えの意味を表す文字とされ、五字をとなえることで智慧を得るとされてきました。"]],
-"rel": [["文殊の変化身",[["文殊菩薩","もとの菩薩","monju"],["文殊の変化身","まとめ","monjuhenge"],["一字文殊菩薩","一字","ichijimonju"],["六字文殊菩薩","六字","rokujimonju"],["八字文殊菩薩","八字","hachijimonju"]]]],
+"rel": [["文殊の変化身",[["文殊菩薩","もとの菩薩","monju"],["文殊の変化身","まとめ","monjuhenge"],["一字文殊菩薩","一字","ichijimonju"],["六字文殊菩薩","六字","rokujimonju"],["八字文殊菩薩","八字","hachijimonju"]]],["ゆかりの曼荼羅",[["文殊曼荼羅","別尊曼荼羅","monjumandara"]]]],
 "src": "文殊菩薩の各儀軌（大正蔵 密教部）、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Goji Monju Bosatsu, a youthful esoteric bodhisattva with five hair knots, holding a sword in the right hand and a sutra on a blue lotus in the left, seated on a lotus, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵"],[]],
