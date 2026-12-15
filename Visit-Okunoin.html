@@ -140,7 +140,8 @@ function focusView(){go(4);note.textContent=tr(hints[4])}
 function act(k){
  if(mode&&(mode===1||mode===2||k===1||k===2))return
  if(!muted&&window.AudioContext){ac??=new AudioContext();ac.resume()}
- keys.clear();focusView();handPos=coinPos=null;bow=swing=0;mode=k;start=performance.now();press=false
+ keys.clear();if(k===1||k===2)focusView();handPos=coinPos=null;bow=swing=0;mode=k;start=performance.now();press=false
+ if(k===1||k===2)document.querySelector(`#actions button:nth-child(${k})`).disabled=true
  if(k===1){cam.h=2.56;pitch=-.39;zoom=.93}
  if(k===2){pitch=.34;zoom=.71}
  if(k>=3){pitch=.03;zoom=.84}
@@ -167,7 +168,7 @@ function animate(now){
  }
  if(mode===4){label='静かに祈る';let lift=cl(t/.6)*cl((end-t)/.6);handPos=[0,-.094-.39*(1-lift),0];bow=.32*lift}
  note.textContent=tr(label)
- if(t>=end){note.textContent=tr(['','お賽銭を納めました','鈴を鳴らしました','一礼を終えました','祈願を終えました','一拍手を終えました'][mode]);mode=0;handPos=coinPos=null;bow=swing=0}
+ if(t>=end){const finished=mode;note.textContent=tr(['','お賽銭を納めました','鈴を鳴らしました','一礼を終えました','祈願を終えました','一拍手を終えました'][finished]);if(finished===1||finished===2)document.querySelector(`#actions button:nth-child(${finished})`).disabled=false;mode=0;handPos=coinPos=null;bow=swing=0}
  draw()
 }
 function pick(e){
@@ -237,6 +238,12 @@ function roof(x,y,z,w,d,h){
  }
  bend(ink,x,y+.19,z,w+.3,.31,.39,.18)
  for(let a of [-1,1])box(brass,x+a*(w/2+.12),y+.35,z,.07,.32,.41)
+}
+// Reclaimed ground where the former water pavilion stood: a low mossy clearing.
+add(new T.CircleGeometry(2.35,28).rotateX(1.57),0x40533a,-5,.018,14)
+for(let i=0;i<13;i++){
+ let a=i*2.399,r=.42+(i%4)*.31
+ add(new T.IcosahedronGeometry(.16+(i%3)*.07,1),i%3?0x4a5b3b:0x69705b,-5+Math.cos(a)*r,.16,14+Math.sin(a)*r)
 }
 // Elevated sanctuary and covered connecting passage
 box(stone,0,.27,-9,6.55,.55,6.55)
