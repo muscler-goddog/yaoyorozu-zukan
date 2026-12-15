@@ -3595,6 +3595,14 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "teoihebi":()=>kz("teoihebi","#060a0a","#1a2a2a","#e0ece8","蛇"),
 "katsuraotoko":()=>kz("katsuraotoko","#060a0a","#1a2a2a","#e0ece8","月"),
 "suiko":()=>kz("suiko","#060a0a","#1a2a2a","#e0ece8","虎"),
-"okamuro":()=>kz("okamuro","#060a0a","#1a2a2a","#e0ece8","禿")
+"okamuro":()=>kz("okamuro","#060a0a","#1a2a2a","#e0ece8","禿"),
+"takanyudo":()=>kz("takanyudo","#060a0a","#1a2a2a","#e0ece8","高"),
+"obozu":()=>kz("obozu","#060a0a","#1a2a2a","#e0ece8","坊"),
+"hitotsumenyudo":()=>kz("hitotsumenyudo","#060a0a","#1a2a2a","#e0ece8","眼"),
+"atooikozo":()=>kz("atooikozo","#060a0a","#1a2a2a","#e0ece8","影"),
+"sankioni":()=>kz("sankioni","#060a0a","#1a2a2a","#e0ece8","酒"),
+"shogoro":()=>kz("shogoro","#060a0a","#1a2a2a","#e0ece8","鉦"),
+"bakotsu":()=>kz("bakotsu","#060a0a","#1a2a2a","#e0ece8","馬"),
+"domen":()=>kz("domen","#060a0a","#1a2a2a","#e0ece8","面")
 };
 
