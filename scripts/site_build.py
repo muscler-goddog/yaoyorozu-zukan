@@ -26,6 +26,8 @@ import subprocess
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+from seo_build import build_seo
+
 ROOT = Path(__file__).resolve().parent.parent
 ENTRY = 'src/amaterasu.html'
 INCLUDE = re.compile(r'/\*@include ([\w./-]+)\*/')
@@ -310,6 +312,7 @@ def build_site(r=None, img_cache=None):
     html = html[:m.start()] + f'<script src="app.js?v={h(out["app.js"])}"></script>' + html[m.end():]
     if '@embed(' in html or '@include' in html:
         raise ValueError(f'{ENTRY} に置き換えられない @embed/@include が残っています')
+    html = build_seo(out, html, entries, imgs)
     out['index.html'] = html.encode('utf-8')
     return out
 

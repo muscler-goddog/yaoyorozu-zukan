@@ -109,6 +109,17 @@ HTML・CSS・JavaScript・データ（JSON）・画像を別々のファイル�
 - 公開は `dist/` の全ファイルを同じ相対パスで Artifact に送る（rules.md 第5章）。データ登録（`src/data/` の更新と GitHub への push）と公開は別工程。
 - ローカルプレビュー（`preview.bat`）も同じ組み立て方で表示する。データ分離前のコミット（main・chatgpt が古い場合）は従来の1ファイル方式で表示する。
 
+
+### SEO（2026-12-15）
+
+`scripts/seo_build.py` がビルド時に次を作る（`site_build.build_site` から呼ぶ）。
+
+- `index.html` の `<head>`：title・description・canonical・OGP・Twitterカード・JSON-LD（WebSite）
+- `e/<id>.html`：存在ごとの静的ページ（全件）。固有のtitle・description・canonical・OGP・JSON-LD（WebPage・BreadcrumbList）、名前・読み・説明・基本情報・ゆかりの存在へのリンク、図鑑本体（`../#<id>`）へのリンク。検索エンジン向けの入口
+- `sitemap.xml`（トップ＋全存在）・`robots.txt`
+- 図鑑本体（`router.js` の `seoSync`）：画面を切り替えるたびに canonical・description・og を `e/<id>.html` に合わせる
+- 公開URLは環境変数 `SITE_URL`（既定 `https://muscler-goddog.github.io/yaoyorozu-zukan/`）。独自ドメインにしたらこれを変えてビルドする
+
 ## カード絵（2026-12-10）
 
 背景つきの絵（縦3:4）を、一覧カードと詳細ページ上部に出せる。
