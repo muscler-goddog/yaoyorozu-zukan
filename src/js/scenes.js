@@ -3587,6 +3587,14 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "ziminiar":()=>kz("ziminiar","#060406","#2a1a2a","#e8d0e8","北"),
 "zabaniya":()=>kz("zabaniya","#0a0c14","#2a3450","#eef2ff","炎"),
 "recordingangel":()=>kz("recordingangel","#0a0c14","#2a3450","#eef2ff","書"),
-"moroni":()=>kz("moroni","#0a0c14","#2a3450","#eef2ff","板")
+"moroni":()=>kz("moroni","#0a0c14","#2a3450","#eef2ff","板"),
+"nojukubi":()=>kz("nojukubi","#060a0a","#1a2a2a","#e0ece8","火"),
+"nebutori":()=>kz("nebutori","#060a0a","#1a2a2a","#e0ece8","寝"),
+"shussebora":()=>kz("shussebora","#060a0a","#1a2a2a","#e0ece8","螺"),
+"mizoidashi":()=>kz("mizoidashi","#060a0a","#1a2a2a","#e0ece8","骨"),
+"teoihebi":()=>kz("teoihebi","#060a0a","#1a2a2a","#e0ece8","蛇"),
+"katsuraotoko":()=>kz("katsuraotoko","#060a0a","#1a2a2a","#e0ece8","月"),
+"suiko":()=>kz("suiko","#060a0a","#1a2a2a","#e0ece8","虎"),
+"okamuro":()=>kz("okamuro","#060a0a","#1a2a2a","#e0ece8","禿")
 };
 
