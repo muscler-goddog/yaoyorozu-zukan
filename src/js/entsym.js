@@ -88,8 +88,10 @@ const ES_RULES=[
 ];
 const ES_KIND={"仏":"lotus","神":"torii","世界の神話":"crown","妖怪":"ghost","悪魔":"trident","花":"flower","神獣・霊獣":"dragon","星座":"constellation","惑星":"planet","パワーストーン":"gem","天使":"halo","神使":"dog","数字":"number","宇宙的存在":"galaxy","図形":"shape","神具・法具":"tool","縁起物":"lucky","チャクラ":"chakra","音・周波数":"note","気・オーラ":"aura","天界・神域":"cloud","浄土・仏国土":"lotus","冥界・死後世界":"skull","地獄・刑罰世界":"fire","理想郷・楽園":"flower","魔境・精霊界":"mountain","狭間・境界領域":"torii","宇宙・世界構造":"galaxy"};
 const ES_BUDDHA=[["vajra",/明王|金剛|密教|不動|愛染/],["staff",/地蔵|錫杖/],["pagoda",/塔|舎利/]];
+Object.assign(ES_ICON,ES_IDEA_ICON);
 const esCache=new Map();
 const entSymKey=e=>{if(esCache.has(e.id))return esCache.get(e.id);const k=e.kind;let v=e.id==="dainichi"?"sun":null;
+ if(Object.hasOwn(ES_BY_ID,e.id)){esCache.set(e.id,ES_BY_ID[e.id]);return ES_BY_ID[e.id]}
  const own=ES_KIND[k];
  if(k==="花"||k==="パワーストーン"||k==="星座"||k==="惑星"||k==="数字"||k==="図形"||k==="チャクラ"||k==="音・周波数"||k==="気・オーラ"||IKAI.includes(k))v=own;
  if(!v){for(const[i,re]of ES_RULES)if(re.test(e.name)){v=i;break}}
