@@ -3563,6 +3563,22 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "toriakuma":()=>kz("toriakuma","#060a0a","#1a2a2a","#e0ece8","風"),
 "suzuhikohime":()=>kz("suzuhikohime","#060a0a","#1a2a2a","#e0ece8","鈴"),
 "umanoashi":()=>kz("umanoashi","#060a0a","#1a2a2a","#e0ece8","足"),
-"kamionii":()=>kz("kamionii","#060a0a","#1a2a2a","#e0ece8","髪")
+"kamionii":()=>kz("kamionii","#060a0a","#1a2a2a","#e0ece8","髪"),
+"burabura":()=>kz("burabura","#060a0a","#1a2a2a","#e0ece8","提"),
+"gotaimen":()=>kz("gotaimen","#060a0a","#1a2a2a","#e0ece8","顔"),
+"tsukehimokozo":()=>kz("tsukehimokozo","#060a0a","#1a2a2a","#e0ece8","紐"),
+"yanagionna":()=>kz("yanagionna","#060a0a","#1a2a2a","#e0ece8","柳"),
+"kinutanuki":()=>kz("kinutanuki","#060a0a","#1a2a2a","#e0ece8","絹"),
+"fukuromujina":()=>kz("fukuromujina","#060a0a","#1a2a2a","#e0ece8","袋"),
+"eritategoromo":()=>kz("eritategoromo","#060a0a","#1a2a2a","#e0ece8","衣"),
+"uba_amami":()=>kz("uba_amami","#060a0a","#1a2a2a","#e0ece8","皿"),
+"kosamebo":()=>kz("kosamebo","#060a0a","#1a2a2a","#e0ece8","雨"),
+"kawazaru":()=>kz("kawazaru","#060a0a","#1a2a2a","#e0ece8","猿"),
+"nadezato":()=>kz("nadezato","#060a0a","#1a2a2a","#e0ece8","座"),
+"uminarikobozu":()=>kz("uminarikobozu","#060a0a","#1a2a2a","#e0ece8","海"),
+"akagantaa":()=>kz("akagantaa","#060a0a","#1a2a2a","#e0ece8","赤"),
+"iwaetunnay":()=>kz("iwaetunnay","#060a0a","#1a2a2a","#e0ece8","眼"),
+"okkeruipe":()=>kz("okkeruipe","#060a0a","#1a2a2a","#e0ece8","屁"),
+"chabukuro":()=>kz("chabukuro","#060a0a","#1a2a2a","#e0ece8","袋")
 };
 
