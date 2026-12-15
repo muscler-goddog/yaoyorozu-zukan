@@ -453,13 +453,14 @@ const top=(showKinship=false)=>{
  const d=new Date(),td=E[(d.getFullYear()*372+d.getMonth()*31+d.getDate())%E.length];
  $("app").innerHTML=`<div class="morning">
 <canvas id="mountains" aria-hidden="true"></canvas>
+<button type="button" id="mood-random" class="goen-btn"><span class="goen-glow" aria-hidden="true"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></svg><span>今日のご縁</span></button>
 <div class="morning-copy">
 <small>YAOYOROZU　/　ENCYCLOPEDIA</small>
 <h1>八百万図鑑</h1>
 <p>日本と世界の神々、仏さま、伝承の物語。</p>
 <form class="spsearch" id="spsearch" role="search" action="#"><div class="wrap"><label class="spq"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input id="spq" type="search" enterkeyhint="search" autocomplete="off" placeholder="名前・よみ・キーワード" aria-label="名前・よみ・キーワードで探す" value="${esc(q)}"></label><button type="submit" class="spgo" id="spgo">検索</button><button type="button" class="spcond" id="spcond" data-open-s aria-label="カテゴリ・属性・テーマで絞り込む"><span class="spc-sp">絞り込み</span><span class="spc-pc">詳細検索</span><small></small></button></div></form>
 </div></div>
-<div id="nyrow" aria-label="気持ちや願いから探す" role="group">${needPicker("top",gn)}<div id="mood-story" aria-live="polite"></div><div class="mood-random"><button type="button" id="mood-random"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h3.5c2.5 0 3.5 1.5 5 5s2.5 5 5 5H21M3 17h3.5c1.5 0 2.4-.6 3.3-1.8M14.2 8.8C15 7.6 15.9 7 17.5 7H21M18 4l3 3-3 3M18 14l3 3-3 3"/></svg>ランダムに、心に寄せる言葉へ</button></div></div>
+<div id="nyrow" aria-label="気持ちや願いから探す" role="group">${needPicker("top",gn)}<div id="mood-story" aria-live="polite"></div></div>
 <section id="collection" hidden aria-label="お気に入り">
  <div class="art-heading"><h2>お気に入り</h2><button type="button" data-spnav="zukan">図鑑に戻る →</button></div>
  <div class="art-row"></div>
@@ -511,7 +512,12 @@ const top=(showKinship=false)=>{
   paintTop();list();
   $("tarot-list-filters").querySelector('[aria-pressed="true"]')?.focus({preventScroll:true});
  });
- $("mood-random").addEventListener("click",()=>{const ids=[...MSG_IDS].filter(id=>dataById.has(id));if(!ids.length)return;vdLeaveFav();pendingChapter="心に寄せて";location.hash="#"+ids[Math.floor(Math.random()*ids.length)]});
+ $("mood-random").addEventListener("click",ev=>{const btn=ev.currentTarget;if(btn.classList.contains("go"))return;const ids=[...MSG_IDS].filter(id=>dataById.has(id));if(!ids.length)return;const id=ids[Math.floor(Math.random()*ids.length)];prefetchDetail(id);
+  const go=()=>{vdLeaveFav();pendingChapter="心に寄せて";location.hash="#"+id};
+  if(matchMedia("(prefers-reduced-motion:reduce)").matches){go();return}
+  /* 演出：ボタンから光が広がり、画面が淡く光ってから遷移する */
+  btn.classList.add("go");const r=btn.getBoundingClientRect(),fx=document.createElement("div");fx.className="goen-flash";fx.style.setProperty("--x",(r.left+r.width/2)+"px");fx.style.setProperty("--y",(r.top+r.height/2)+"px");document.body.append(fx);
+  setTimeout(()=>{go();setTimeout(()=>fx.remove(),700)},650)});
  $("nyrow").addEventListener("click",e=>{if(toggleNeed(e))return;const b=e.target.closest("button[data-ny]");if(!b)return;gn=gn===b.dataset.ny?"":b.dataset.ny;renderTabs();list();if(gn)($("mood-story").firstElementChild||$(vdFavMode?"collection":"count")).scrollIntoView({block:"center"})});
  $("cards").addEventListener("click",e=>{if(!e.target.closest("[data-empty-reset]"))return;q="";sub="";gn="";setG([]);setA([]);grp=tab="すべて";renderTabs();list()});
  $("goods").addEventListener("click",e=>{const b=e.target.closest("button");if(b){good=good===b.dataset.g?"":b.dataset.g;list()}});

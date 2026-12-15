@@ -1990,11 +1990,22 @@ body.vd-fav .morning,body.vd-fav #app .catalog-title{display:none}
 #nyrow .mood-story{display:grid;gap:8px;text-align:left;max-width:660px;margin:24px auto 0;padding:18px 8px;border-top:1px solid var(--line);text-decoration:none}
 .mood-story b{color:var(--gold);font-size:20px}
 .mood-story span{font-size:15px;line-height:1.9;color:var(--ink)}
-/* 今日のご縁の参考表示の右下：存在からのメッセージがある存在へランダムに移る */
-#nyrow .mood-random{display:flex;justify-content:flex-end;max-width:660px;margin:10px auto 0;padding:0 8px}
-#mood-random{display:inline-flex;align-items:center;gap:.5em;font:inherit;font-size:13px;color:var(--gold);background:transparent;border:1px solid color-mix(in srgb,var(--gold) 45%,transparent);border-radius:5px;padding:8px 14px;cursor:pointer}
-#mood-random svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-#mood-random:hover,#mood-random:focus-visible{background:color-mix(in srgb,var(--gold) 12%,transparent)}
+/* 今日のご縁：トップの背景パネルの右下。存在からのメッセージがある存在へランダムに移る */
+#mood-random{position:absolute;right:max(16px,calc((100% - 1140px)/2 + 8px));bottom:22px;z-index:3;display:inline-flex;align-items:center;gap:.55em;font:500 15px/1 var(--book-font);letter-spacing:.14em;color:#fbe9bd;background:color-mix(in srgb,#0b1c1a 62%,transparent);border:1px solid #e3bd7488;border-radius:999px;padding:12px 20px 12px 16px;cursor:pointer;backdrop-filter:blur(4px);overflow:hidden;box-shadow:0 0 0 0 #e3bd7455,0 4px 18px #0006}
+#mood-random svg{width:17px;height:17px;fill:currentColor;position:relative}
+#mood-random span:not(.goen-glow){position:relative}
+#mood-random .goen-glow{position:absolute;inset:0;background:radial-gradient(circle at 20% 50%,#ffe7a866,transparent 70%);opacity:.6}
+#mood-random:hover,#mood-random:focus-visible{border-color:#f3d995;color:#fff6dc;background:color-mix(in srgb,#0b1c1a 78%,transparent)}
+#mood-random:focus-visible{outline:2px solid #f3d995;outline-offset:3px}
+@media(prefers-reduced-motion:no-preference){
+#mood-random{animation:goen-breathe 3.6s ease-in-out infinite}
+#mood-random svg{animation:goen-twinkle 3.6s ease-in-out infinite}
+#mood-random.go{animation:none;transform:scale(1.08);transition:transform .5s;box-shadow:0 0 28px 8px #ffe3a8aa}
+@keyframes goen-breathe{0%,100%{box-shadow:0 0 0 0 #e3bd7400,0 4px 18px #0006}50%{box-shadow:0 0 22px 4px #e3bd7466,0 4px 18px #0006}}
+@keyframes goen-twinkle{0%,100%{transform:scale(1) rotate(0);opacity:.85}50%{transform:scale(1.18) rotate(18deg);opacity:1}}
+.goen-flash{position:fixed;inset:0;z-index:9999;pointer-events:none;background:radial-gradient(circle at var(--x) var(--y),#fff6d8 0,#ffe2a0cc 14%,#ffe2a000 45%);clip-path:circle(0 at var(--x) var(--y));animation:goen-flash .65s ease-in forwards}
+@keyframes goen-flash{0%{clip-path:circle(0 at var(--x) var(--y));opacity:0}60%{opacity:1}100%{clip-path:circle(150vmax at var(--x) var(--y));opacity:1}}}
+@media(max-width:700px){#mood-random{right:12px;bottom:14px;font-size:14px;padding:10px 16px 10px 13px}}
 #app .chapter-menu{scroll-margin-top:90px}
 
 /* 開く前は気持ちの言葉を出さず、操作できることだけを示す */
