@@ -467,7 +467,7 @@ const top=(showKinship=false)=>{
  <div class="art-heading"><h2>お気に入り</h2><button type="button" data-spnav="zukan">図鑑に戻る →</button></div>
  <div class="art-row"></div>
 </section>
-<div class="catalog-title" aria-hidden="true"></div>
+<div class="catalog-title"><h2>図鑑</h2><p class="catalog-total" id="catalog-total">登録数 <b>${E.length.toLocaleString()}</b> 件</p></div>
 
 <div class="tabbar"><div class="wrap"><div class="tabs" id="tabs" role="tablist" aria-label="種類"></div></div></div>
 <div class="band listtop" style="padding-top:0" ${showKinship?"hidden":""}><div class="wrap fl lgrid">
