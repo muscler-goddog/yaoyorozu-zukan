@@ -2300,7 +2300,7 @@ body.header-search-visible #nsearch{display:flex;align-items:center;gap:8px}
  #nsearch .spcond{display:none}
 }
 .entry-heading .entry-scene{inset:0;width:100%;height:100%;overflow:hidden}
-.entry-scene-art{mask-image:linear-gradient(90deg,transparent,#000 20%,#000 82%,transparent)}
+
 .entry-heading h1{
  color:#e8cb8b;background:linear-gradient(180deg,#fff5d5 10%,#ecd194 45%,#c09a5c 95%);
  background-clip:text;-webkit-text-fill-color:transparent
@@ -2395,3 +2395,12 @@ footer .flinks a:hover{color:var(--ver);text-decoration:underline}
 [data-theme="light"] .dev pre{color:#4a4030}
 [data-theme="light"] .dev .box button{border-color:#b8903a;color:#6e521c}
 @media(max-width:600px){nav a.logo .lt b{white-space:nowrap;font-size:16px;letter-spacing:.06em}}
+
+/* 本文の改行：語句の途中で切れないようにする（「ので／す。」のような途切れを防ぐ） */
+#app p,.entry-body p{word-break:auto-phrase;line-break:strict;text-wrap:pretty}
+/* 一覧の中分類：分類の色で示し、小分類は薄く */
+#subtabs .srow button{border-color:color-mix(in srgb,var(--c,#c9a24a) 55%,transparent)}
+#subtabs .srow button[aria-pressed=true]{border-color:var(--c,#c9a24a);color:var(--c,#c9a24a)}
+.side .sub-lv,.side .lv3,.side [data-level="3"]{opacity:.62}
+/* フッターの著作表示（トップも詳細ページと同じ） */
+footer p.copy{margin:6px 0 16px;text-align:center;font-size:12px;color:var(--mut);opacity:.85}
