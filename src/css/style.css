@@ -2406,3 +2406,6 @@ footer .flinks a:hover{color:var(--ver);text-decoration:underline}
 .side .sub-lv,.side .lv3,.side [data-level="3"]{opacity:.62}
 /* フッターの著作表示（トップも詳細ページと同じ） */
 footer p.copy{margin:6px 0 16px;text-align:center;font-size:12px;color:var(--mut);opacity:.85}
+
+/* 中分類の段：見出し文字は出さず、枠の幅だけ残す（消すと、ボタンが縦に並ぶため） */
+#subtabs [role=group]>span:not(.category-type-label){width:0;min-width:0;overflow:hidden;font-size:0;margin:0;padding:0;flex:none}

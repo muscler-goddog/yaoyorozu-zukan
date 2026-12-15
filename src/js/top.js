@@ -238,7 +238,7 @@ const renderTabs=()=>{document.body&&document.body.dataset&&(document.body.datas
    const line=document.createElement("div");
    line.setAttribute("role","group");
    line.setAttribute("aria-label",title);
-   line.innerHTML=`${attr==="s"?"":`<span${attr==="c"?' class="category-type-label"':""}>${esc(title)}</span>`}<div>`+names.map(name=>
+   line.innerHTML=`<span${attr==="c"?' class="category-type-label"':""}>${esc(title)}</span><div>`+names.map(name=>
     `<button type="button" data-${attr}="${esc(name)}" aria-pressed="${name===value}">${esc(name||"すべて")}</button>`
    ).join("")+"</div>";
    if(names.length>6){
