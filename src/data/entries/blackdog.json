@@ -16,7 +16,7 @@
 "cards": [["知","知らせ","前もって知らせる","#2a2a2a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "イングランド各地で語られる、夜道や十字路に現れる大きな黒い犬です。燃えるような赤い目をもち、その姿を見るのは死の前ぶれと恐れられました。ヨークシャーでは「バーゲスト」、イースト・アングリアでは「ブラック・シャック」と呼ばれます。いっぽうで、夜道の旅人を見守ってくれる黒い犬の話もあります。",
-"secs": [],
+"secs": [["1577年のブラック・シャック","1577年8月4日、イングランド東部のバンゲイとブライスバラの教会に、黒い大きな犬が現れ、雷鳴の中で人々を襲ったと、アブラハム・フレミングの小冊子に記されています。教会の扉には、今も爪あとと伝えられる焦げ跡が残っています。"],["道の守り手でもある","ブラック・ドッグは、不吉な前兆とされる一方で、夜道を行く旅人に寄りそい、安全に送る守護の犬だとする地域もあります。"]],
 "rel": [["ゆかりの存在",[["デュラハン","死の前ぶれ","dullahan"],["狼男","夜の獣","werewolf"],["クー・シー","妖怪","cusith"]]]],
 "src": "イングランドの民間伝承、1577年のバンゲイの記録。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Black Shuck, a huge shaggy black dog with glowing red eyes standing at a foggy English crossroads at night, ominous but noble, original design not based on any manga, anime, film or game, no text. --ar 3:4",

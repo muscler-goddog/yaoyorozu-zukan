@@ -16,7 +16,7 @@
 "cards": [["戒","戒め","夜の水辺に注意","#7a8aa0"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "メキシコなどで語られる女の霊で、名前はスペイン語で「泣く女」を意味します。自分の子どもを川で失った女が、死後も「ああ、わが子よ」と泣きながら川辺をさまよっていると言われます。子どもたちに夜の水辺へ近づかないよう言い聞かせる話としても広く語られてきました。",
-"secs": [],
+"secs": [["川辺の泣き声","ラ・ヨローナは、中南米に広く伝わる幽霊で、白い服を着た女性が、「ああ、私の子どもたちよ」と泣き叫びながら、夜の川辺をさまよいます。子どもを失った悲しみの伝説です。"],["アステカとの関連","スペイン人の到来を前に、夜の街で泣く女の声が聞こえたというアステカの記録と、ラ・ヨローナの物語を結びつける説があります。"]],
 "rel": [["ゆかりの存在",[["バンシー","泣き声の霊","banshee"],["ポンティアナック","子を思う女の霊","pontianak"]]]],
 "src": "メキシコ・中南米の民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, La Llorona, a weeping woman in a flowing white dress wandering a moonlit Mexican riverbank, mist over the water, sorrowful not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",

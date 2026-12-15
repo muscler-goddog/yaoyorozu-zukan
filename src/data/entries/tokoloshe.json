@@ -16,7 +16,7 @@
 "cards": [["守","守り","夜の用心","#5a4a3a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "南アフリカのズールーやコサの人々に伝わる小鬼です。毛深い小人の姿で、水を飲むと姿が見えなくなると言われ、呪術師に送りこまれて人にいたずらや害をなすと恐れられました。背が低いので、ベッドの脚の下にれんがを置いて高くして寝ると届かない、という習わしがありました。",
-"secs": [],
+"secs": [["ベッドを高くする","南アフリカのズールー族やコサ族では、トコロシから身を守るため、ベッドの脚の下にレンガを置いて高くする習慣が、今も伝わっています。トコロシは、小さな体で、夜に人を襲うと言われます。"],["現代にも","トコロシの話は、南アフリカの現代の暮らしにも根づいています。新聞記事などで話題になることもあるほど、人々の暮らしに根づいています。"]],
 "rel": [],
 "src": "南アフリカの民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Tokoloshe, a small hairy goblin peeking from under a bed raised high on bricks in a rural South African home at night, folk-tale mood, original design not based on any manga, anime, film or game, no text. --ar 3:4",
