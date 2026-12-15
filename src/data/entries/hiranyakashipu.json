@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "ヒンドゥーの神話に登場する、ダイティヤ（アスラ）の王です。名前は「金の衣を着た者」の意味で、兄のヒラニヤークシャがヴィシュヌに倒されたあと、ヴィシュヌへの復讐を誓いました。苦行を重ねて創造神ブラフマーから、昼にも夜にも、屋内でも屋外でも、人にも獣にも殺されないという恩恵を授かります。その傲慢さから、ヴィシュヌを信仰する息子プラフラーダを迫害し、ついに現れた人獣の姿のナラシンハ（ヴィシュヌの化身）に、夕暮れの敷居の上で倒されました。",
 "secs": [],
-"rel": [["ゆかりの存在",[["ダイティヤ","属するアスラの一族","daitya"],["ナラシンハ","倒した化身","narasimha"],["ヴィシュヌ","敵","vishnu"],["ヒラニヤークシャ","兄","hiranyaksha"]]]],
+"rel": [["ゆかりの存在",[["ダイティヤ","属するアスラの一族","daitya"],["ナラシンハ","倒した化身","narasimha"],["ヴィシュヌ","敵","vishnu"],["ヒラニヤークシャ","兄","hiranyaksha"],["ホリカ","ヒンドゥー教","holika"]]]],
 "src": "『バーガヴァタ・プラーナ』『ヴィシュヌ・プラーナ』、日本語版Wikipedia「ヒラニヤカシプ」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Hiranyakashipu, a proud asura king in gold armor on his palace throne, a lion-faced Narasimha bursting from a pillar at twilight, dramatic, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["おごり","怒り"]],
