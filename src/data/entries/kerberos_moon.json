@@ -16,7 +16,7 @@
 "cards": [["守","守護","冥界の番犬","#5a4a4a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "2011年に見つかった冥王星の小さな衛星です。名前は冥界の入り口を守る三つの頭の番犬ケルベロスにちなみます。",
-"secs": [],
+"secs": [["ハッブルの発見","ケルベロスは、2011年に、ハッブル宇宙望遠鏡が見つけた、冥王星の小さな衛星です。2013年に、ケルベロスの名がつきました。"],["地獄の番犬","名前は、冥界の番犬ケルベロスにちなみます。冥王星（プルート）は、冥界の神の名で、その衛星にふさわしい名前です。"]],
 "rel": [["ゆかりの存在",[["冥王星","まわりを回る天体","pluto"],["ケルベロス","名前のもとの番犬","cerberus"],["ステュクス","冥王星の衛星","styx_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, a tiny double-lobed moon Kerberos guarding the dark near Pluto, original design not based on any manga, anime, film or game, no text. --ar 3:4",

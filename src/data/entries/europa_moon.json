@@ -16,7 +16,7 @@
 "cards": [["浄","浄化","氷の下の海","#d0c0a0"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "ガリレオ衛星の一つで、表面は氷におおわれ、その下には液体の水の海があると考えられています。生命がいる可能性がある天体として注目されています。名前は白い牡牛に姿を変えたゼウスにさらわれた王女エウロペにちなみ、「ヨーロッパ」の語源とも同じです。",
-"secs": [],
+"secs": [["氷の下の海","エウロパは、ガリレオが1610年に発見した木星の衛星です。表面は氷におおわれ、その下に、地球の海の2倍以上の水が、液体のまま存在すると考えられています。"],["探査機の旅","NASAのエウロパ・クリッパー探査機は、2024年10月に打ち上げられ、木星に向かっています。エウロパの氷と海を調べるのが目的です。"]],
 "rel": [["ゆかりの存在",[["木星","まわりを回る天体","jupiter"],["ゼウス","名前のもとの神話の神","zeus"],["牡牛座","ゼウスが化けた牡牛","taurus"],["イオ","ガリレオ衛星","io_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the icy moon Europa with a cracked white and brown surface, a hidden ocean glowing faintly beneath, original design not based on any manga, anime, film or game, no text. --ar 3:4",

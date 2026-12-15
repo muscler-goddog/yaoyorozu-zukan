@@ -16,7 +16,7 @@
 "cards": [["安","平和","希望のしるし","#d0d0e0"],["安","心の安らぎ","おだやかに","#3f9b8a"],["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "旧約聖書で、大洪水のあとにノアの方舟から放たれ、オリーブの枝をくわえて戻ってきたハトの姿とされる星座です。平和と希望の象徴とされます。16〜17世紀にオランダの天文学者プランシウスがつくった星座です。",
-"secs": [],
+"secs": [["ノアのはと","はと座は、1592年ごろ、オランダの天文学者プランシウスがつくった星座です。ノアの箱舟の洪水のあと、陸地を探して放たれた、オリーブの枝をくわえたはとにちなむとされます。"]],
 "rel": [["ゆかりの存在",[["おおいぬ座","近くの星座","canismajor_con"],["鳩","八幡神の使いの鳩","hato_shinshi"]]]],
 "src": "国立天文台「星座名・星座略符一覧」、国際天文学連合（IAU）の88星座。",
 "prompt": "Elegant celestial illustration in the style of an antique star atlas with gold lines on deep blue, a white dove carrying an olive branch flying low in the southern winter sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",

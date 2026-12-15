@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "伝説の船アルゴ船の竜骨（船底の背骨）の部分の星座です。全天で2番目に明るい恒星カノープスがあり、日本では南の地平線近くにしか見えないため、見ると長生きできる「南極老人星」と呼ばれてきました。プトレマイオスの大きなアルゴ船座を、18世紀にラカーユが分けた星座の一つです。",
-"secs": [],
+"secs": [["アルゴ船の竜骨","りゅうこつ座は、ギリシャ神話のアルゴ船の竜骨にあたる部分です。アルゴ船座はあまりに大きかったため、ラカーユが、りゅうこつ座、とも座、ほ座の三つに分けました。"],["カノープス","りゅうこつ座の一等星カノープスは、シリウスに次いで全天で二番目に明るい星です。日本では、南の低い空に見え、「老人星」と呼ばれて、見ると長生きするといわれました。"]],
 "rel": [["ゆかりの存在",[["カノープス","りゅうこつ座の一等星","canopus"],["とも座","アルゴ船の船尾","puppis_con"],["ほ座","アルゴ船の帆","vela_con"]]]],
 "src": "国立天文台「星座名・星座略符一覧」、国際天文学連合（IAU）の88星座、ギリシャ神話（エラトステネス『星座物語』、ヒュギヌス『天文詩』ほか）。",
 "prompt": "Elegant celestial illustration in the style of an antique star atlas with gold lines on deep blue, the keel of the mythical ship Argo outlined in southern stars, bright Canopus shining low over the horizon, original design not based on any manga, anime, film or game, no text. --ar 3:4",

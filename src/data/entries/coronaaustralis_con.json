@@ -16,7 +16,7 @@
 "cards": [["栄","栄誉","勝利の冠","#c0a070"],["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "いて座の足もとで、暗い星が弧を描いて並ぶ冠の姿の星座です。ギリシャ神話では、酒の神ディオニュソスが冥界から母セメレを救い出したときに天に置いた冠ともいわれます。古代ギリシャのプトレマイオスがまとめた48星座の一つです。",
-"secs": [],
+"secs": [["南の冠","みなみのかんむり座は、古代ギリシャの天文学者プトレマイオスの48星座の一つです。いて座の足もとに、半円形に並ぶ星々です。"]],
 "rel": [["ゆかりの存在",[["かんむり座","北の冠","coronaborealis_con"],["ディオニュソス","冠を置いた神","dionysus"]]]],
 "src": "国立天文台「星座名・星座略符一覧」、国際天文学連合（IAU）の88星座、ギリシャ神話（エラトステネス『星座物語』、ヒュギヌス『天文詩』ほか）。",
 "prompt": "Elegant celestial illustration in the style of an antique star atlas with gold lines on deep blue, a delicate laurel crown of faint stars curving in the southern summer sky near the Milky Way, original design not based on any manga, anime, film or game, no text. --ar 3:4",

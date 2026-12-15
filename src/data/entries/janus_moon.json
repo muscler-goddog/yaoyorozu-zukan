@@ -16,7 +16,7 @@
 "cards": [["変","変化","入れかわる","#a0a0b0"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "土星の衛星で、ほとんど同じ軌道を回るエピメテウスと、約4年ごとに近づいて内側と外側を入れかえるふしぎな動きをします。名前は二つの顔をもつローマの門の神ヤヌスにちなみます。",
-"secs": [],
+"secs": [["軌道の交換","ヤヌスは、1966年にフランスのドルフュスが発見した、土星の衛星です。エピメテウスと、ほぼ同じ軌道を回り、約4年ごとに近づいて、軌道を入れ替えます。"]],
 "rel": [["ゆかりの存在",[["土星","まわりを回る天体","saturn"],["ヤヌス","名前のもとの神","janus"],["エピメテウス","軌道を入れかえる衛星","epimetheus_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, two small moons Janus and Epimetheus swapping orbits beside Saturn's rings, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["流","流れ","しなやかに進む","#7a9ab0"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "はじめは小惑星として見つかり、のちに木星の衛星だとわかった小さな天体です。名前はギリシャ神話の川の神アケロオスの娘で、「美しく流れるもの」という意味のカリロエにちなみます。",
-"secs": [],
+"secs": [["1999年の発見","カリロエは、1999年にアメリカの観測プロジェクト「スペースウォッチ」で見つかった、木星の外側の衛星です。逆行して回っています。"]],
 "rel": [["ゆかりの存在",[["木星","まわりを回る天体","jupiter"],["パシファエ","同じ群の衛星","pasiphae_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, a tiny distant moon Callirrhoe gleaming faintly in a backward orbit around Jupiter, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["変","はじまり","命をつくる","#d08a6a"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "海王星より遠くを回る赤みがかった準惑星です。イースター（復活祭）のすぐあとに見つかったことから、イースター島（ラパヌイ）の人々の創造神で、鳥人信仰とも結びつくマケマケの名がつけられました。",
-"secs": [],
+"secs": [["復活祭の発見","マケマケは、2005年の復活祭（イースター）の直後に発見されたため、仲間うちでは「イースターバニー」と呼ばれていました。"]],
 "rel": [["ゆかりの存在",[["冥王星","同じ準惑星","pluto"],["エリス","同じ準惑星","eris"],["ハウメア","同じ準惑星","haumea"]]]],
 "src": "国際天文学連合（IAU）の命名、NASAの資料、ハワイ・ラパヌイ・ギリシャの神話。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the reddish dwarf planet Makemake in the cold distant Kuiper belt, a faint bird-man motif in the stars, original design not based on any manga, anime, film or game, no text. --ar 3:4",

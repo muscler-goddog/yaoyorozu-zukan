@@ -16,7 +16,7 @@
 "cards": [["支","支える力","天をささえる","#c0b0a0"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "土星のA環のすぐ外側を回る小さな衛星で、赤道のまわりにちりが積もった、空飛ぶ円盤やラビオリのような形をしています。名前は天をささえる巨神アトラスにちなみます。",
-"secs": [],
+"secs": [["環のへりを守る","アトラスは、1980年に、ボイジャー1号の画像から発見された土星の衛星で、土星のA環のすぐ外側にあります。環の物質が外に広がらないように、へりを守る「羊飼い衛星」です。"],["空飛ぶ円盤","2005年にカッシーニ探査機が撮影した画像では、アトラスは、赤道に沿ってリング状の張り出しをもつ、円盤のような形で写っています。"]],
 "rel": [["ゆかりの存在",[["土星","まわりを回る天体","saturn"],["アトラス","名前のもとの巨神","atlas"],["プロメテウス","環のそばの衛星","prometheus_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, a tiny flying-saucer-shaped moon Atlas skimming the outer edge of Saturn's A ring, original design not based on any manga, anime, film or game, no text. --ar 3:4",

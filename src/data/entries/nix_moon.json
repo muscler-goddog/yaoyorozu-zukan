@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","夜のしずけさ","#5a5a7a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "冥王星のまわりを回る小さな衛星の一つで、ヒドラとともに見つかりました。名前は夜の女神ニュクスにちなみ、渡し守カロンの母とされます。冥王星を調べた探査機ニュー・ホライズンズにちなみ、頭文字を「N」にしたともいわれます。",
-"secs": [],
+"secs": [["夜の女神","ニクスは、2005年に、ハッブル宇宙望遠鏡が見つけた、冥王星の衛星です。名前は、ギリシャ神話の夜の女神ニュクスにちなみます。"],["不規則な自転","ニクスは、不規則に自転していることが、観測でわかりました。冥王星とカロンの引力が、複雑に影響していると考えられます。"]],
 "rel": [["ゆかりの存在",[["冥王星","まわりを回る天体","pluto"],["ニュクス","名前のもとの女神","nyx"],["カロン","子とされる渡し守の衛星","charon_moon"],["ヒドラ","同時に見つかった衛星","hydra_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the tiny moon Nix glimmering in the deep night around distant Pluto, original design not based on any manga, anime, film or game, no text. --ar 3:4",

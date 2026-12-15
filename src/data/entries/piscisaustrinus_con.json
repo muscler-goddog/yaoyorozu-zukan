@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","しずかな光","#4a8ab0"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "みずがめ座の水がめからこぼれる水を飲む魚の姿とされる星座です。口もとで輝く一等星フォーマルハウトは、明るい星の少ない秋の南の空でよく目立ち、「秋のひとつ星」とも呼ばれます。古代ギリシャのプトレマイオスがまとめた48星座の一つです。",
-"secs": [],
+"secs": [["南のうお","みなみのうお座は、古代から知られている星座で、一等星フォーマルハウトがあります。みずがめ座が注ぐ水を、口で受けている魚の姿です。"]],
 "rel": [["ゆかりの存在",[["フォーマルハウト","みなみのうお座の一等星","fomalhaut"],["魚座","十二星座の魚","pisces"],["水瓶座","水を注ぐ星座","aquarius"]]]],
 "src": "国立天文台「星座名・星座略符一覧」、国際天文学連合（IAU）の88星座、ギリシャ神話（エラトステネス『星座物語』、ヒュギヌス『天文詩』ほか）。",
 "prompt": "Elegant celestial illustration in the style of an antique star atlas with gold lines on deep blue, a fish drinking water poured from a jar in the autumn southern sky, the lonely bright star Fomalhaut at its mouth, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["守","守護","盾の守り","#8a6a5a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "1683年にウィーンでオスマン帝国軍を破ったポーランド王ヤン3世ソビエスキをたたえて名づけられた、盾の姿の星座です。夏の天の川がとくに明るく見える場所にあります。17世紀にポーランドの天文学者ヘヴェリウスがつくった星座です。",
-"secs": [],
+"secs": [["ソビエスキの盾","たて座は、1684年にヘヴェリウスが、ポーランド王ヤン3世ソビエスキの勝利をたたえて「ソビエスキの盾」と名づけた星座です。1683年のウィーン包囲戦で、オスマン帝国を破った功績にちなみます。"]],
 "rel": [["ゆかりの存在",[["わし座","となりの星座","aquila_con"],["射手座","となりの星座","sagittarius"]]]],
 "src": "国立天文台「星座名・星座略符一覧」、国際天文学連合（IAU）の88星座。",
 "prompt": "Elegant celestial illustration in the style of an antique star atlas with gold lines on deep blue, a heraldic shield set in the bright star clouds of the summer Milky Way, original design not based on any manga, anime, film or game, no text. --ar 3:4",

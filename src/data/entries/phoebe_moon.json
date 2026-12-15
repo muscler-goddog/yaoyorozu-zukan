@@ -16,7 +16,7 @@
 "cards": [["変","変化","遠くから来た","#4a4a4a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "土星から遠くはなれて、逆向きに回る黒っぽい衛星です。写真乾板の観測で見つかった最初の衛星です。太陽系の外側から来て、土星にとらえられた天体と考えられています。名前はティタン族の女神ポイベにちなみます。",
-"secs": [],
+"secs": [["写真で見つけた最初の衛星","フェーベは、1899年にアメリカのピッカリングが、写真乾板から発見した、土星の衛星です。写真によって見つかった、はじめての衛星です。"],["逆向きに回る","フェーベは、土星や他の大きな衛星と逆向きに回っており、外からとらえられた天体だと考えられています。"]],
 "rel": [["ゆかりの存在",[["土星","まわりを回る天体","saturn"],["ポイベー","名前のもとの女神","phoebe"],["イアペトゥス","黒いちりを受ける衛星","iapetus_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the dark cratered moon Phoebe orbiting Saturn backwards far away, faint dusty ring, original design not based on any manga, anime, film or game, no text. --ar 3:4",
