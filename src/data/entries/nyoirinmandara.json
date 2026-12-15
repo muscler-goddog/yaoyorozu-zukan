@@ -16,7 +16,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "如意輪観音を本尊とする修法のために描かれた別尊曼荼羅です。よく知られる「七星如意輪曼荼羅」では、八本の輻（スポーク）をもつ大きな輪の中心に六臂の如意輪観音が座り、まわりに北斗七星の星神と訶梨帝母が配されます。星神はそれぞれ、太陽や月などの持ち物で見分けられます。",
 "secs": [],
-"rel": [["ゆかりの存在",[["如意輪観音","中心の尊","nyoirin"],["北斗七星","まわりに描かれる","hokuto"],["鬼子母神","訶梨帝母として描かれる","kishimojin"],["星曼荼羅（北斗曼荼羅）","北斗七星を描く曼荼羅","hoshimandara"]]]],
+"rel": [["ゆかりの存在",[["如意輪観音","中心の尊","nyoirin"],["北斗七星","まわりに描かれる","hokuto"],["鬼子母神","訶梨帝母として描かれる","kishimojin"],["星曼荼羅（北斗曼荼羅）","北斗七星を描く曼荼羅","hoshimandara"]]],["ゆかりの曼荼羅",[["別尊曼荼羅","密教","bessonmandara"],["観音曼荼羅","別尊曼荼羅","kannonmandara"]]]],
 "src": "JAANUS（日本美術建築用語辞典）「besson mandara」、七星如意輪曼荼羅の白描図像（仏画工房 楽詩舎の解説）。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a six-armed Cintamani-cakra Kannon seated at the hub of a great eight-spoked wheel, the seven stars of the Big Dipper as small deities on the spokes, rose and gold, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["幸運","守護"],[]],

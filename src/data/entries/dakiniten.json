@@ -19,7 +19,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "インドでは人の心臓を食べる恐ろしい女鬼ダーキニーでしたが、仏教に取り入れられ、大日如来に仕える仏となりました。日本では白い狐に乗る天女の姿で表され、稲荷神と同じ神と考えられるようになりました。お寺でまつられるお稲荷さんの多くは、この荼枳尼天です。",
 "secs": [["豊川稲荷","愛知県の豊川稲荷は、正式には妙厳寺という曹洞宗のお寺で、本尊は荼枳尼天（豊川吒枳尼眞天）です。鳥居があっても神社ではなくお寺なのが特徴です。"]],
-"rel": [["ゆかりの存在",[["お稲荷さん","同じとされた","ukanomitama"],["九尾の狐","狐の大妖怪","kyubi"]]],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}]],
+"rel": [["ゆかりの存在",[["お稲荷さん","同じとされた","ukanomitama"],["九尾の狐","狐の大妖怪","kyubi"]]],["胎蔵曼荼羅のほとけ",{"$ref":"RTAIZO"}]],
 "src": "仏典、各寺院の縁起。",
 "prompt": "Classical Japanese Buddhist painting, gold leaf and mineral pigments, Dakiniten, a graceful celestial maiden in flowing robes riding a magnificent white fox through clouds, holding a wish-granting jewel, golden rice ears around, solemn and respectful, no text, no anime style. --ar 3:4",
 "sym": "白狐、宝珠"
