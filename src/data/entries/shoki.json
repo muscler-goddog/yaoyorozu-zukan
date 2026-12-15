@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "唐の玄宗皇帝が病で寝こんだとき、夢に大男が現れて病の鬼を退治し、自分は科挙（役人の試験）に落ちて命を絶った鍾馗だと名乗ったという伝説があります。目覚めると病が治っていたことから、魔よけの神としてあがめられるようになりました。日本でも五月人形や、京都の家の屋根に置く瓦の鍾馗さんとして親しまれています。",
 "secs": [["伝説上の人物","鍾馗は実在が確かめられた人物ではなく、伝説の中の人物です。"]],
-"rel": [["ゆかりの存在",[["関羽（関帝）","中国の人神","kanu"],["疱瘡神","疫病の神","hosogami"]]]],
+"rel": [["ゆかりの存在",[["関羽（関帝）","中国の人神","kanu"],["疱瘡神","疫病の神","hosogami"],["猪口暮露","石燕の画集","chokuboron"]]]],
 "src": "中国の史書、道教・民間信仰の伝承。",
 "prompt": "Traditional Chinese gongbi painting with gold, dignified, Zhong Kui, a fierce bearded demon queller in scholar's hat and red robe brandishing a sword, protective, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],["恐れ"]],
