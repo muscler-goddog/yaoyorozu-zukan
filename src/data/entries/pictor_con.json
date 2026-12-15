@@ -16,7 +16,7 @@
 "cards": [["美","芸術","えがく力","#c08a6a"],["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "画家が絵をかくときに使う画架（イーゼル）の姿の星座です。この星座の星ベータ星のまわりでは、惑星が生まれる途中のちりの円盤が見つかっています。18世紀にフランスの天文学者ラカーユが南天の観測からつくった星座です。",
-"secs": [],
+"secs": [["ベータ星","がか座ベータ星は、若い星で、まわりに円盤があり、その中で惑星が生まれていることが確認されています。"]],
 "rel": [["ゆかりの存在",[["りゅうこつ座","近くの星座","carina_con"],["ちょうこくぐ座","となりの芸術の道具","caelum_con"]]]],
 "src": "国立天文台「星座名・星座略符一覧」、国際天文学連合（IAU）の88星座。",
 "prompt": "Elegant celestial illustration in the style of an antique star atlas with gold lines on deep blue, a painter's easel outlined by faint southern stars, a dusty disk glowing near one star, original design not based on any manga, anime, film or game, no text. --ar 3:4",

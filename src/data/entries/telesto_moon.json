@@ -16,7 +16,7 @@
 "cards": [["導","導き","先を行く","#d0e0e0"],["開","開運","運をひらく","#c99a00"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "テティスと同じ軌道上で、テティスの前方を回る小さなトロヤ衛星です。うしろを回るカリプソと対になっています。名前は海の神オケアノスの娘たちの一人テレストにちなみます。",
-"secs": [],
+"secs": [["テティスの仲間","テレストは、1980年に地上の望遠鏡で発見された、土星の小さな衛星です。テティスの軌道上で、60度先を回っています。"]],
 "rel": [["ゆかりの存在",[["土星","まわりを回る天体","saturn"],["テティス","同じ軌道の衛星","tethys_moon"],["カリプソ","対になる衛星","calypso_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, a tiny smooth moon Telesto leading the icy moon Tethys around Saturn, original design not based on any manga, anime, film or game, no text. --ar 3:4",

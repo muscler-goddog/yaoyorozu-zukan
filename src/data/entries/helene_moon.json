@@ -16,7 +16,7 @@
 "cards": [["美","美しさ","伝説の美女","#e0d0e0"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "ディオネと同じ軌道上を、ディオネの前方60度の位置を保って回る小さな衛星（トロヤ衛星）です。名前はトロイア戦争のきっかけとなった絶世の美女ヘレネにちなみ、ディオネの孫にあたるともいわれます。",
-"secs": [],
+"secs": [["ディオネの仲間","ヘレネは、土星の衛星ディオネの軌道上で、60度先を回る小さな衛星です。1980年に、地上の望遠鏡で発見されました。"],["トロヤ衛星","このように、大きな天体の軌道上のラグランジュ点にいる小さな衛星を、「トロヤ衛星」と呼びます。名前は、トロイアのヘレネにちなみます。"]],
 "rel": [["ゆかりの存在",[["土星","まわりを回る天体","saturn"],["ディオネ","同じ軌道の衛星","dione_moon"],["ゼウス","父とされる神","zeus"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, a tiny moon Helene leading the icy moon Dione along the same orbit around Saturn, original design not based on any manga, anime, film or game, no text. --ar 3:4",

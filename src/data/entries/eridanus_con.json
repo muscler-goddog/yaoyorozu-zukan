@@ -16,7 +16,7 @@
 "cards": [["流","流れ","ゆったり進む","#4a7ab0"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "オリオン座の足もとから南の地平線へ、長くうねって流れる川の姿の星座です。ギリシャ神話では、太陽神の息子ファエトンが父の馬車をあやつりきれずに落ちた川とされます。古代ギリシャのプトレマイオスがまとめた48星座の一つです。",
-"secs": [],
+"secs": [["ファエトンの墜落","エリダヌス座は、太陽神の子ファエトンが、父の太陽の馬車を運転し損ねて、落ちたときに流れた川が星になったと語られます。"],["アケルナル","エリダヌス座の一等星アケルナルは、アラビア語で「川の果て」を意味します。南の空にあり、日本では沖縄などの南の地方でしか見えません。"]],
 "rel": [["ゆかりの存在",[["オリオン座","川のはじまり","orion_con"]]]],
 "src": "国立天文台「星座名・星座略符一覧」、国際天文学連合（IAU）の88星座、ギリシャ神話（エラトステネス『星座物語』、ヒュギヌス『天文詩』ほか）。",
 "prompt": "Elegant celestial illustration in the style of an antique star atlas with gold lines on deep blue, a long winding celestial river of stars flowing from the hunter's foot toward the southern horizon, original design not based on any manga, anime, film or game, no text. --ar 3:4",

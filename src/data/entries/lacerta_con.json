@@ -16,7 +16,7 @@
 "cards": [["敏","すばやさ","すきまを生かす","#5a8a6a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "はくちょう座とアンドロメダ座の間のすきまに、ジグザグの暗い星が並ぶトカゲの姿の星座です。17世紀にポーランドの天文学者ヘヴェリウスがつくった星座です。",
-"secs": [],
+"secs": [["とかげ","とかげ座は、1687年にポーランドの天文学者ヘヴェリウスがつくった星座です。アンドロメダ座とはくちょう座のあいだの、W字に並ぶ星々です。"],["ヘヴェリウスの星座","ヘヴェリウスは、とかげ座、こじし座、やまねこ座、たて座、ろくぶんぎ座など、数多くの星座を決めました。"]],
 "rel": [["ゆかりの存在",[["はくちょう座","となりの星座","cygnus_con"],["アンドロメダ座","となりの星座","andromeda_con"]]]],
 "src": "国立天文台「星座名・星座略符一覧」、国際天文学連合（IAU）の88星座。",
 "prompt": "Elegant celestial illustration in the style of an antique star atlas with gold lines on deep blue, a small lizard of zigzag stars on the edge of the autumn Milky Way, original design not based on any manga, anime, film or game, no text. --ar 3:4",

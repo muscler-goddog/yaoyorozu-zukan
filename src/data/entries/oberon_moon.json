@@ -16,7 +16,7 @@
 "cards": [["王","気品","妖精の王","#9a8a8a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "天王星の五大衛星のうち、いちばん外側を回る衛星です。古いクレーターが多く、高い山もあります。名前はシェイクスピアの『夏の夜の夢』に登場する妖精の王オーベロンにちなみます。",
-"secs": [],
+"secs": [["最も外側の大きな衛星","オベロンは、1787年にハーシェルが発見した、天王星の衛星です。主要な5つの衛星のうち、最も外側にあります。"]],
 "rel": [["ゆかりの存在",[["天王星","まわりを回る天体","uranus"],["チタニア","妖精の女王の名の衛星","titania_moon"],["天王星","まわりを回る惑星","uranus"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the cratered moon Oberon with dark-floored craters, a regal fairy-king aura, Uranus beyond, original design not based on any manga, anime, film or game, no text. --ar 3:4",

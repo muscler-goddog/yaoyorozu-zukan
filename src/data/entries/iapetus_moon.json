@@ -16,7 +16,7 @@
 "cards": [["和","調和","光と影","#7a6a5a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "土星の大きな衛星で、公転の進む側の半球はまっ黒、反対側は白く明るいという、二つの色をもつふしぎな衛星です。赤道にそって高い山脈がのびています。名前はティタン族の神イアペトスにちなみます。",
-"secs": [],
+"secs": [["二色の衛星","イアペトゥスは、1671年にカッシーニが発見した土星の衛星で、半球が黒く、反対の半球が白いという、二色の姿をしています。カッシーニは、土星の西側でしか観測できず、東側で見えなくなることから、この性質に気づきました。"],["赤道の山脈","イアペトゥスには、赤道に沿って、高さ約20キロメートルの山脈があり、クルミのような形をしています。"]],
 "rel": [["ゆかりの存在",[["土星","まわりを回る天体","saturn"],["イアペトス","名前のもとの神","iapetus"],["フェーベ","黒いちりのもととされる衛星","phoebe_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the two-toned moon Iapetus, one hemisphere dark as coal and the other bright white, with an equatorial ridge, original design not based on any manga, anime, film or game, no text. --ar 3:4",

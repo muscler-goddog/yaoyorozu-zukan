@@ -16,7 +16,7 @@
 "cards": [["育","はぐくみ","幼い神を守る","#9a8a7a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "木星のメインリングのふちを回る、とても小さな衛星です。1日もかからず木星を一周します。名前は幼いゼウスを育てたニンフのアドラステイアにちなみます。",
-"secs": [],
+"secs": [["ちかく速い衛星","アドラステアは、1979年にボイジャー2号の画像から見つかった木星の小さな衛星で、木星の主環の外縁の近くを、約7時間で一周します。木星の自転（約10時間）より速く回っています。"],["名前の由来","名前は、ギリシャ神話で赤ん坊のゼウスを育てたニンフ、アドラステイアにちなみます。"]],
 "rel": [["ゆかりの存在",[["木星","まわりを回る天体","jupiter"],["アドラステイア","名前のもとの女神","adrasteia"],["メティス","となりの内側の衛星","metis_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, a tiny moon Adrastea skimming the edge of Jupiter's main ring, original design not based on any manga, anime, film or game, no text. --ar 3:4",

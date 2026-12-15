@@ -16,7 +16,7 @@
 "cards": [["眼","見る力","大きな目","#c0c0c0"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "土星の大きな衛星のうち、いちばん内側を回る衛星です。直径の3分の1ほどもある巨大なクレーター「ハーシェル」があり、大きな目のように見えます。名前はギリシャ神話の巨人族ギガースの一人ミマスにちなみます。",
-"secs": [],
+"secs": [["大きなクレーター","ミマスは、1789年にハーシェルが発見した、土星の衛星です。直径約130キロメートルのハーシェル・クレーターが、表面の大きな特徴です。"],["デス・スターに似ている","ハーシェル・クレーターのため、映画『スター・ウォーズ』のデス・スターに似ているといわれます。映画の公開は1977年で、ミマスの鮮明な画像は、1980年のボイジャーまで撮れませんでした。"]],
 "rel": [["ゆかりの存在",[["土星","まわりを回る天体","saturn"],["エンケラドゥス","となりの衛星","enceladus_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the small icy moon Mimas with an enormous crater like a single eye, Saturn's rings behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",

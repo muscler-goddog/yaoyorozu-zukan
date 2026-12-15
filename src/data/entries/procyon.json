@@ -16,7 +16,7 @@
 "cards": [["先","先がけ","先に昇る","#c99a00"],["友","友情","小犬の星","#d6489a"],["開","開運","冬の夜空の星","#3f9b8a"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "こいぬ座でいちばん明るい星で、ベテルギウス、シリウスとともに冬の大三角をつくります。名前はギリシャ語で「犬の前に」という意味で、おおいぬ座のシリウスより少し先に東の空に昇ってくることに由来します。",
-"secs": [],
+"secs": [["犬の前に昇る星","プロキオンは、ギリシャ語で「犬の前」を意味し、おおいぬ座のシリウスより少し前に昇ることに由来します。地球から約11.5光年にあります。"],["白色矮星の相棒","プロキオンのそばには、暗い白色矮星プロキオンBがあります。1896年に、アメリカのシェーバーレがリック天文台で発見しました。"]],
 "rel": [["ゆかりの存在",[["シリウス","おおいぬ座の星","sirius"],["ベテルギウス","冬の大三角","betelgeuse"]]]],
 "src": "天文学の資料、各地の神話と伝承。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines, the bright star Procyon in the small dog constellation rising before Sirius in a winter sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",

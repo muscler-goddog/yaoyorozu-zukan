@@ -16,7 +16,7 @@
 "cards": [["続","継続","追いかけ続ける","#e0903a"],["強","力強さ","牡牛の目","#d23a1c"],["開","開運","冬の夜空の星","#c99a00"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "おうし座の牛の目にあたる位置で、オレンジ色に輝く一等星です。名前はアラビア語で「後に続くもの」を意味し、すばる（プレアデス星団）を追いかけるように昇ってくることに由来します。",
-"secs": [],
+"secs": [["約65光年のオレンジ色の星","アルデバランは、地球から約65光年のところにある、赤色巨星です。太陽の約40倍の大きさがあり、オレンジ色に輝いています。"],["ヒアデス星団との関係","アルデバランは、おうし座のV字に並ぶヒアデス星団と同じ方向に見えますが、星団よりずっと手前にあり、星団の仲間ではありません。"]],
 "rel": [["ゆかりの存在",[["牡牛座","おうし座","taurus"],["プレアデス","追いかける星団","pleiades"]]]],
 "src": "天文学の資料、各地の神話と伝承。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines, the orange star Aldebaran as the glowing eye of a bull constellation following the Pleiades, original design not based on any manga, anime, film or game, no text. --ar 3:4",

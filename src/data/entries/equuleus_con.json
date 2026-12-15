@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "ペガスス座の鼻先にある、とても小さな星座で、全天で2番目に小さい星座です。ペガススの兄弟の馬ケレリスとも、海神ポセイドンの馬ともいわれます。古代ギリシャのプトレマイオスがまとめた48星座の一つです。",
-"secs": [],
+"secs": [["小さな馬","こうま座は、古代ギリシャの天文学者ヒッパルコスが星座として名づけたとされ、全天で2番目に小さな星座です。"]],
 "rel": [["ゆかりの存在",[["ペガスス座","となりの天馬","pegasus_con"],["ポセイドン","馬の神","poseidon"]]]],
 "src": "国立天文台「星座名・星座略符一覧」、国際天文学連合（IAU）の88星座、ギリシャ神話（エラトステネス『星座物語』、ヒュギヌス『天文詩』ほか）。",
 "prompt": "Elegant celestial illustration in the style of an antique star atlas with gold lines on deep blue, a small foal's head outlined by faint stars beside the great winged horse in the autumn sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",

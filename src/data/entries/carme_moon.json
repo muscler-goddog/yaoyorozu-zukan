@@ -16,7 +16,7 @@
 "cards": [["群","仲間","群れをまとめる","#7a7a9a"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "木星を逆向きに回る衛星の仲間（カルメ群）の中でいちばん大きな衛星です。名前はゼウスとの間に、クレタの女神ブリトマルティスを生んだニンフのカルメにちなみます。",
-"secs": [],
+"secs": [["カルメ群","カルメは、1938年に、ニコルソンが発見した、木星の逆行する衛星です。同じような軌道をもつ衛星のグループ「カルメ群」の代表です。"]],
 "rel": [["ゆかりの存在",[["木星","まわりを回る天体","jupiter"],["パシファエ","逆行する衛星","pasiphae_moon"],["アナンケ","逆行する衛星","ananke_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, a dim small moon Carme circling Jupiter in a retrograde orbit with its family, original design not based on any manga, anime, film or game, no text. --ar 3:4",

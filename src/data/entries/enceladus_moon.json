@@ -16,7 +16,7 @@
 "cards": [["浄","浄化","わき出る泉","#f0f8ff"],["健","健康","心と体","#3f9b3a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "太陽系でいちばん白く光を反射する天体の一つで、南極付近の割れ目から水蒸気や氷のつぶを宇宙へふき上げています。氷の下には海があると考えられ、生命の可能性が注目されています。名前はギリシャ神話の巨人ギガースの一人エンケラドスにちなみます。",
-"secs": [],
+"secs": [["噴き出す水","エンケラドゥスは、1789年にハーシェルが発見した、土星の衛星です。2005年にカッシーニ探査機が、南極付近の割れ目から、水の粒が噴き出しているのを見つけました。"],["地下の海","噴き出す水の中から、塩分や有機物の分子が見つかり、氷の下に、液体の海があることを示す有力な証拠となっています。生命がいる可能性のある場所として、世界の研究者が注目しています。"]],
 "rel": [["ゆかりの存在",[["土星","まわりを回る天体","saturn"],["ミマス","となりの衛星","mimas_moon"],["タイタン","土星最大の衛星","titan_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the brilliant white icy moon Enceladus spraying geysers of ice from its south pole into space, Saturn behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["正","正直","うそをつかない","#4a4a5a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "ギリシャ神話で、太陽神アポロンに仕えたカラスの姿とされる星座です。水をくみに行かされたカラスは寄り道をし、うそをついて言いわけをしたため、罰として白かった羽を黒くされ、水の入った杯（コップ座）の前に置かれたまま飲めなくされたといわれます。古代ギリシャのプトレマイオスがまとめた48星座の一つです。",
-"secs": [],
+"secs": [["アポロンのカラス","からす座は、アポロンの使いのカラスが、杯に水を汲んでくるよう言われたのに、イチジクの実が熟すのを待って遅れ、水蛇のせいにして嘘をついたため、罰として星座にされたと語られます。"]],
 "rel": [["ゆかりの存在",[["アポロン","仕えた神","apollo"],["コップ座","飲めない杯","crater_con"],["うみへび座","カラスがとまる大蛇","hydra_con"]]]],
 "src": "国立天文台「星座名・星座略符一覧」、国際天文学連合（IAU）の88星座、ギリシャ神話（エラトステネス『星座物語』、ヒュギヌス『天文詩』ほか）。",
 "prompt": "Elegant celestial illustration in the style of an antique star atlas with gold lines on deep blue, a black crow outlined by four stars perched on a great sea serpent, a golden cup just out of reach, original design not based on any manga, anime, film or game, no text. --ar 3:4",

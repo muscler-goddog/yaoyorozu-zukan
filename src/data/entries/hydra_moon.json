@@ -16,7 +16,7 @@
 "cards": [["守","守護","入り口を守る","#6a8a7a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "冥王星の小さな衛星の一つで、ニクスとともに見つかりました。名前は冥界の入り口を守ったともいわれる九つの頭の大蛇ヒュドラにちなみます。探査機ニュー・ホライズンズにちなみ、頭文字を「H」にしたともいわれます。",
-"secs": [],
+"secs": [["冥王星の外側の衛星","ヒドラは、2005年に、ハッブル宇宙望遠鏡の画像から見つかった冥王星の衛星で、ニクスとともに、同時に発見されました。"],["探査機の頭文字","ニクスとヒドラの名前は、ギリシャ神話にちなむと同時に、冥王星探査機ニュー・ホライズンズ（New Horizons）の頭文字「N」と「H」にも重ねられています。"]],
 "rel": [["ゆかりの存在",[["冥王星","まわりを回る天体","pluto"],["ヒュドラ","名前のもとの大蛇","hydra"],["ニクス","同時に見つかった衛星","nix_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the small elongated moon Hydra in the outer dark around Pluto, original design not based on any manga, anime, film or game, no text. --ar 3:4",

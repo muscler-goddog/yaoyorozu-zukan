@@ -16,7 +16,7 @@
 "cards": [["育","はぐくみ","神々の母","#b0b0b0"],["健","健康","心と体","#3f9b3a"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "土星の衛星の中でタイタンの次に大きな衛星で、ほとんどが氷でできています。名前はクロノス（ローマのサトゥルヌス＝土星）の妻で、ゼウスら神々の母であるレアにちなみます。",
-"secs": [],
+"secs": [["土星で2番目に大きい衛星","レアは、1672年にカッシーニが発見した、土星で2番目に大きな衛星です。氷でできていて、表面には、たくさんのクレーターがあります。"]],
 "rel": [["ゆかりの存在",[["土星","まわりを回る天体","saturn"],["レア","名前のもとの女神","rhea"],["クロノス","夫","cronus"],["タイタン","土星最大の衛星","titan_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the large icy moon Rhea with ancient craters, Saturn's rings in the background, original design not based on any manga, anime, film or game, no text. --ar 3:4",
