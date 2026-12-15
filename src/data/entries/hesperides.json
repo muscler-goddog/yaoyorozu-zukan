@@ -17,7 +17,7 @@
 "gnote": {"$ref":"IKNOTE"},
 "lead": "ヘラが結婚祝いに贈られた黄金のリンゴの木が育つ園です。ヘスペリデスたちと竜ラドンが見張り、ヘラクレスがリンゴをとりに来る話は十二の功業の一つに数えられます。",
 "secs": [],
-"rel": [["ゆかりの存在",[["ヘラクレス","リンゴを取る英雄","heracles"],["アトラス","世界を支える巨人","atlas"],["ヘラ","リンゴの持ち主","hera"]]]],
+"rel": [["ゆかりの存在",[["ヘラクレス","リンゴを取る英雄","heracles"],["アトラス","世界を支える巨人","atlas"],["ヘラ","リンゴの持ち主","hera"],["ヘスペロス","世界の神話","hesperus"]]]],
 "src": "ヘシオドス『神統記』、アポロドロス『ギリシャ神話』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a twilight orchard with golden apples glowing, a coiled serpent at the base, Greek mythology, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","守護"],[]],

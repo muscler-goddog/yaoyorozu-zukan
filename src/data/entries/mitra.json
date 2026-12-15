@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "名前は「友」「契約」を意味し、人と人との約束を守らせる神です。『リグ・ヴェーダ』ではたいていヴァルナとともに「ミトラ・ヴァルナ」として呼ばれます。紀元前14世紀のミタンニ王国の条約文にも名前が見え、イランのミスラと同じ起源の神と考えられています。",
 "secs": [["ミトラ・ヴァルナ","『リグ・ヴェーダ』ではミトラはほとんどヴァルナと二柱で呼ばれ、ミトラが昼や友愛、ヴァルナが夜や水と法を受け持つ対になる神として歌われます。"],["ミタンニの条約","紀元前14世紀ごろ、ヒッタイトとミタンニの条約文には、証人の神々としてミトラ、ヴァルナ、インドラ、ナーサティヤが並んで記されています。ヴェーダの神々と古い関係があることを示す資料です。"]],
-"rel": [["ゆかりの存在",[["ヴァルナ","対の神","varuna"],["ミスラ","イランの同じ起源の神","mithra"],["スーリヤ","太陽の神","surya"]]]],
+"rel": [["ゆかりの存在",[["ヴァルナ","対の神","varuna"],["ミスラ","イランの同じ起源の神","mithra"],["スーリヤ","太陽の神","surya"],["ソル・インヴィクトス","世界の神話","sol_invictus"]]]],
 "src": "『リグ・ヴェーダ』、ミタンニとヒッタイトの条約文。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Mitra, a radiant benevolent Vedic god of friendship and contracts with a golden sun disk, clasping hands in a gesture of covenant, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","守護"],["うそ"]],
