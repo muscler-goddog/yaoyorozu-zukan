@@ -3540,6 +3540,12 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "lambtonworm":()=>kz("lambtonworm","#0c0a08","#3a2c1c","#f8ecd8","虫"),
 "guivre":()=>kz("guivre","#0c0a08","#3a2c1c","#f8ecd8","蛇"),
 "bakunawa":()=>kz("bakunawa","#0c0a08","#3a2c1c","#f8ecd8","月"),
-"herensuge":()=>kz("herensuge","#0c0a08","#3a2c1c","#f8ecd8","竜")
+"herensuge":()=>kz("herensuge","#0c0a08","#3a2c1c","#f8ecd8","竜"),
+"tsukitatsufunado":()=>kz("tsukitatsufunado","#0c0a08","#3a2c1c","#f8ecd8","杖"),
+"michinonagachiha":()=>kz("michinonagachiha","#0c0a08","#3a2c1c","#f8ecd8","帯"),
+"tokihakashi":()=>kz("tokihakashi","#0c0a08","#3a2c1c","#f8ecd8","時"),
+"wazurahinoushi":()=>kz("wazurahinoushi","#0c0a08","#3a2c1c","#f8ecd8","煩"),
+"chimatanokami":()=>kz("chimatanokami","#0c0a08","#3a2c1c","#f8ecd8","辻"),
+"akiguhinoushi":()=>kz("akiguhinoushi","#0c0a08","#3a2c1c","#f8ecd8","冠")
 };
 
