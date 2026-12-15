@@ -2474,3 +2474,6 @@ footer p.copy{margin:6px 0 16px;text-align:center;font-size:12px;color:var(--mut
 [data-theme="light"] #app #tabs button .ln{color:#1c1812}
 @container(max-width:620px){#app #tabs button .ln{font-size:17px}}
 @container(max-width:440px){#app #tabs button .ln{font-size:15px;letter-spacing:.02em}}
+/* 「中分類」「小分類」の見出し語は出さず、ボタンの段だけにする */
+#app #subtabs div.crow>span,#app #subtabs div.srow>span{display:none!important}
+#app #subtabs div.crow,#app #subtabs div.srow,#app #subtabs div.crow:has(>.category-type-label){grid-template-columns:minmax(0,1fr)!important}
