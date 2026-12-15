@@ -16,7 +16,7 @@
 "cards": [["誘","ひかれる心","魅力に用心","#3a8a9a"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "ブラジルのアマゾン地域で語られる水の女で、「水の母」とも呼ばれます。長い髪の美しい女、または人魚の姿で川に現れ、美しい歌声で男を誘って川の底へ連れていくと言われます。ヨーロッパのセイレーンや人魚の話とも重なりながら、ブラジルの民話として広く語られています。",
-"secs": [],
+"secs": [["水の歌い手","イアーラは、ブラジルのアマゾン川に伝わる水の精で、美しい声で歌って、男性を水中に誘うとされます。名は、トゥピ語の「水の貴婦人」にあたります。"],["水辺の戒め","アマゾンでは、夜の川に近づくことへの戒めとして、イアーラの話が語り継がれています。"]],
 "rel": [["ゆかりの存在",[["セイレーン","歌で誘う海の怪物","siren"],["人魚","水の女","ningyo"],["ローレライ","歌で誘う川の精","lorelei"]]]],
 "src": "ブラジルの民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Iara, a beautiful river spirit with long dark hair singing on a rock in the Amazon river at twilight, water lilies, enchanting, original design not based on any manga, anime, film or game, no text. --ar 3:4",

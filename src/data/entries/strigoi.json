@@ -16,7 +16,7 @@
 "cards": [["守","守り","夜の災いを遠ざける","#4a2a2a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "ルーマニアの伝承で、死後に墓からよみがえり、家族や村人の命を弱らせるとされる死霊です。生まれつきの特徴や死に方によってストリゴイになるとされ、生きたまま魂を抜け出させる魔女のような「生きたストリゴイ」もいると言われます。ニンニクで身を守る習わしは、ヨーロッパの吸血鬼の話にもつながっています。",
-"secs": [],
+"secs": [["生きているストリゴイ","ルーマニアの伝承には、「生きているストリゴイ」と「死んだストリゴイ」がいます。生きているストリゴイは、生まれつき特別な力をもち、死後に蘇るとされます。"],["ドラキュラとの関係","ブラム・ストーカーの『ドラキュラ』（1897年）は、ルーマニアの吸血鬼伝承を土台にしています。ストリゴイの名は、ラテン語の「鳥（フクロウ）」にあたる語に由来するとされます。"]],
 "rel": [["ゆかりの存在",[["ヴァンパイア","西洋の吸血鬼","vampire"],["狼男","夜の魔物","werewolf"]]]],
 "src": "ルーマニアの民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Strigoi, a pale gaunt revenant rising from a misty Romanian village graveyard with wooden crosses and garlic braids on a cottage door, eerie not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",

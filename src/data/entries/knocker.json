@@ -16,7 +16,7 @@
 "cards": [["知","知らせ","大切な合図","#7a6a4a"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "コーンウォールやウェールズの鉱山にすむとされる小さな妖精です。坑道の奥から聞こえる壁をたたく音はノッカーのしわざで、その音は豊かな鉱脈のありかを教えている、あるいは落盤の危険を知らせていると考えられました。鉱夫たちはノッカーのために食べ物のかけらを残しておいたといいます。",
-"secs": [],
+"secs": [["鉱山の叩く音","ノッカーは、イングランド南西部コーンウォールの錫鉱山にすむ小さな精で、坑道の中で、トントンと叩く音を立てると言われます。この音は、豊かな鉱脈のある場所を知らせるとされました。"],["ペースティの耳","コーンウォールの鉱夫は、昼食のパイ「ペースティ」の端を、ノッカーのために残しておきました。この習慣は、アメリカに渡った鉱夫たちによって「トミーノッカー」として伝わりました。"]],
 "rel": [["ゆかりの存在",[["ドワーフ","地下の職人","dwarf"],["ノーム","土の精霊","gnome"],["コボルト","ドイツの鉱山の精","kobold"]]]],
 "src": "コーンウォール・ウェールズの鉱夫の伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Knocker, a small bearded mine fairy tapping on a tunnel wall by candlelight in a Cornish tin mine, glints of ore, original design not based on any manga, anime, film or game, no text. --ar 3:4",

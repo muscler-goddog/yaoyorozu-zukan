@@ -16,7 +16,7 @@
 "cards": [["整","ととのえる","暮らしを大切に","#7a5a7a"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "ロシアの伝承に出てくる女の家の精です。夜になると糸をつむぐ音を立てると言われ、家の中がきちんとしていれば家事を手伝いますが、だらしない家では物を散らかしたり、眠る人を悩ませたりします。家を守るドモヴォーイの妻とされることもあります。",
-"secs": [],
+"secs": [["家のキキーモラ","キキーモラには、家にすむものと、沼にすむものの二つの型があります。家にすむキキーモラは、夜に糸を紡ぎ、掃除をして家事を助けますが、怠け者の家族には、仕事を妨げるといいます。"],["沼のキキーモラ","沼にすむキキーモラは、子どもをさらうとも語られ、水辺に近づかないようにという戒めとして伝わっています。"]],
 "rel": [["ゆかりの存在",[["ドモヴォーイ","スラヴの家の精","domovoi"],["ブラウニー","家を手伝う妖精","brownie"]]]],
 "src": "ロシアの民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Kikimora, a tiny mysterious female house spirit spinning thread at a spinning wheel by candlelight in a Russian cottage at night, original design not based on any manga, anime, film or game, no text. --ar 3:4",
