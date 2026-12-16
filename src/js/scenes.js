@@ -3737,6 +3737,12 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "dagr":()=>kz("dagr","#0c0a08","#3a2c1c","#f8ecd8","昼"),
 "gullinbursti":()=>kz("gullinbursti","#0c0a08","#3a2c1c","#f8ecd8","猪"),
 "svadilfari":()=>kz("svadilfari","#0c0a08","#3a2c1c","#f8ecd8","馬"),
-"hyrrokkin":()=>kz("hyrrokkin","#0c0a08","#3a2c1c","#f8ecd8","舟")
+"hyrrokkin":()=>kz("hyrrokkin","#0c0a08","#3a2c1c","#f8ecd8","舟"),
+"hu":()=>kz("hu","#0c0a08","#3a2c1c","#f8ecd8","言"),
+"nehebkau":()=>kz("nehebkau","#0c0a08","#3a2c1c","#f8ecd8","蛇"),
+"mehen":()=>kz("mehen","#0c0a08","#3a2c1c","#f8ecd8","環"),
+"aker":()=>kz("aker","#0c0a08","#3a2c1c","#f8ecd8","獅"),
+"banebdjedet":()=>kz("banebdjedet","#0c0a08","#3a2c1c","#f8ecd8","羊"),
+"hatmehit":()=>kz("hatmehit","#0c0a08","#3a2c1c","#f8ecd8","魚")
 };
 
