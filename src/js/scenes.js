@@ -3616,6 +3616,11 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "shibaten":()=>kz("shibaten","#060a0a","#1a2a2a","#e0ece8","相"),
 "yato":()=>kz("yato","#060a0a","#1a2a2a","#e0ece8","蛇"),
 "hizama":()=>kz("hizama","#060a0a","#1a2a2a","#e0ece8","火"),
-"majimun":()=>kz("majimun","#060a0a","#1a2a2a","#e0ece8","魔")
+"majimun":()=>kz("majimun","#060a0a","#1a2a2a","#e0ece8","魔"),
+"namtar":()=>kz("namtar","#060406","#2a1a2a","#e8d0e8","運"),
+"rabisu":()=>kz("rabisu","#060406","#2a1a2a","#e8d0e8","潜"),
+"agratbatmahlat":()=>kz("agratbatmahlat","#060406","#2a1a2a","#e8d0e8","夜"),
+"eishetzenunim":()=>kz("eishetzenunim","#060406","#2a1a2a","#e8d0e8","誘"),
+"naamahdemon":()=>kz("naamahdemon","#060406","#2a1a2a","#e8d0e8","夢")
 };
 
