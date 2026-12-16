@@ -43,7 +43,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </footer>
 <script>
 (()=>{const b=document.getElementById("color-theme-toggle"),r=document.documentElement;
-const u=()=>{const l=r.dataset.theme==="light";b.textContent=l?"ライト":"ダーク";b.setAttribute("aria-label",l?"ライトモード（ダークに切り替え）":"ダークモード（ライトに切り替え）");b.setAttribute("aria-pressed",String(l))};
+const u=()=>{const l=r.dataset.theme==="light";b.innerHTML=l?'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg>':'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 14.6A8 8 0 0 1 9.4 4.5a8 8 0 1 0 10.1 10.1z"/><path d="M16.5 3.5l.5 1.4 1.4.5-1.4.5-.5 1.4-.5-1.4-1.4-.5 1.4-.5z"/></svg>';b.setAttribute("aria-label",l?"ライトモード（ダークに切り替え）":"ダークモード（ライトに切り替え）");b.title=l?"ライトモード":"ダークモード";b.setAttribute("aria-pressed",String(l))};
 b.addEventListener("click",()=>{if(r.dataset.theme==="light")delete r.dataset.theme;else r.dataset.theme="light";try{localStorage.setItem("yaoyorozu-color-theme",r.dataset.theme||"dark")}catch(_){}u()});u()})();
 </script>
 </body>
