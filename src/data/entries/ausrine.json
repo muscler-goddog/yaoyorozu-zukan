@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "リトアニアの伝承で、明けの明星（金星）をあらわす女神です。太陽の女神サウレの娘、または侍女とされ、朝ごとにサウレのために火をおこすと語られます。",
-"secs": [],
+"secs": [["明けの明星の女神","アウシュリネは、リトアニアの、神話の、明けの、明星（金星）の、女神です。夜明けを、告げる、星として、語られます。"],["民謡","リトアニアの、民謡（ダイナ）に、現れ、太陽の、娘や、朝の、象徴として、歌われます。夜明けの、星を、見て、一日を、始める、と、静かな、力が、湧いてきます。"]],
 "rel": [["ゆかりの存在",[["サウレ","太陽の女神","saule"],["メーヌオ","月の神","menuo"]]]],
 "src": "リトアニアの民謡（ダイナ）と伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ausrine, a Lithuanian dawn goddess with golden hair holding the morning star above misty fields at sunrise, original design not based on any manga, anime, film or game, no text. --ar 3:4",

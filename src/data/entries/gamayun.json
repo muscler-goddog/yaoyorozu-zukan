@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["知","知恵","告げられることば","#4a6aa0"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ロシアの伝承で、女性の頭をもつ鳥の姿をした予言の鳥です。神々の言葉を人々に伝え、未来を告げるとされます。画家ヴァスネツォフの絵や、詩人ブロークの詩で広く知られるようになりました。",
-"secs": [],
+"secs": [["予言の鳥","ガマユンは、ロシアの、民話や、図像に、登場する、予言の、鳥です。女の、顔を、持つ、鳥の姿で、描かれます。"],["ヴァスネツォフ","ロシアの、画家ヴィクトル・ヴァスネツォフの、絵（1897年）で、広く、知られています。"],["心に寄せて","未来を、告げる、美しい、鳥の、絵は、未来への、不安と、期待を、同時に、感じさせます。"]],
 "rel": [["ゆかりの存在",[["シリン","楽園の鳥","sirin"]]]],
 "src": "ヴィクトル・ヴァスネツォフの絵（1897年）、アレクサンドル・ブロークの詩ほか。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Gamayun, a prophetic bird with a woman's face perched on a branch at sunset over a vast sea, Russian Symbolist painting style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

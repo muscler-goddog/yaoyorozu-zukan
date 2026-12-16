@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","美しい歌","#a06aa0"],["幸","幸運","楽園のしるし","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ロシアの伝承で、女性の頭と胸をもつ鳥の姿で描かれる楽園の鳥です。その歌声はとても美しく、聞いた人はすべてを忘れてしまうともいわれます。民衆版画（ルボーク）などに多く描かれました。",
-"secs": [],
+"secs": [["顔が女性の鳥","シリンは、ロシアの、民間伝承や、絵画に、登場する、上半身が、女性、下半身が、鳥の、姿の、存在です。美しい、歌声で、聞く人を、魅了すると、語られます。"],["喜びと悲しみ","アルコノストと、対に、語られ、シリンは、悲しみ、アルコノストは、喜びを、表す、鳥とも、いわれます。"],["心に寄せて","美しい、歌声に、惹かれる、気持ちは、時代を、越えて、変わりません。心を、揺らす、音に、そっと、耳を、傾けたくなります。"]],
 "rel": [["ゆかりの存在",[["ガマユン","予言の鳥","gamayun"],["セイレーン","歌う鳥女","siren"]]]],
 "src": "ロシアの民衆版画（ルボーク）と伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Sirin, a paradise bird with a crowned woman's head singing on a golden branch, Russian lubok folk print style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

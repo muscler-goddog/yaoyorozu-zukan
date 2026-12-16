@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "インカなどアンデスの人々が語った、地下世界ウク・パチャの主です。死者をつかさどり、鉱山の奥深くにも住むとされました。スペイン人が来てからは、キリスト教の悪魔と同一視されるようになりましたが、本来は悪の存在ではなく、地下世界の主として恐れられ、敬われた存在とされています。",
-"secs": [],
+"secs": [["地下の主","スーパイは、アンデスの、先住民の、伝承で、地下や、鉱山の、世界を、司る、存在です。のちに、キリスト教の、影響で、悪魔と、同一視されました。"],["鉱山","鉱山の、坑道に、住むと、信じられ、鉱夫たちは、安全を、願って、供え物を、捧げました。"],["心に寄せて","暗い、場所で、働く、人々が、見えない、存在に、祈った、気持ちは、仕事の、安全を、願う、切実さを、伝えます。"]],
 "rel": [],
 "src": "インカの伝承、日本語版Wikipedia「スーパイ」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical mythological painting with gold accents, dignified and luminous, Supay, an Andean lord of the underworld with glowing eyes in a dark mine tunnel surrounded by offerings, earth tones and gold, original design not based on any manga, anime, film or game, no text. --ar 3:4",

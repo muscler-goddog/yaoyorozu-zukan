@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["守","守護","境界を守る","#3a6a3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "エトルリアの神で、森や野、土地の境界を守るとされます。ローマの森の神シルウァヌスにあたると考えられ、占いに使われたピアチェンツァの青銅の肝臓の模型にも名前が刻まれています。",
-"secs": [],
+"secs": [["境界の神","セルヴァンスは、エトルリアの、神で、森や、境界を、守る、神です。ローマの、シルウァーヌスに、通じると、いわれます。若い、男の、姿で、描かれ、境界石に、名が、刻まれる、ことも、ありました。境界を、守る、神は、自分と、他者の、距離を、大切にする、感覚を、思わせます。"]],
 "rel": [["ゆかりの存在",[["タピオ","森の神（フィンランド）","tapio"],["シルウァーヌス","世界の神話","silvanus"]]]],
 "src": "エトルリアの奉納品・鏡の銘、ピアチェンツァの青銅の肝臓ほか。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Selvans, an Etruscan god of forests and boundaries standing among oaks beside a boundary stone, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["射","狙いを定める","道をひらく力","#a8402a"],["勝","勝運","勝負に強く","#d23a1c"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "河の神・河伯の娘柳花が日の光を受けて身ごもり、大きな卵を生み、そこから生まれたのが朱蒙です。幼いころから弓の腕がすぐれ、扶余のことばで弓の名人を意味する「朱蒙」と呼ばれました。扶余の王子たちにねたまれて逃げるとき、川の魚やすっぽんが橋をつくって渡らせたといわれます。卒本の地で高句麗を建て、死後は始祖としてまつられました。",
-"secs": [],
+"secs": [["高句麗の建国者","朱蒙（東明聖王）は、高句麗の、建国者と、伝えられる、人物です。『三国史記』などによれば、卵から、生まれたと、語られます。"],["弓の名手","「朱蒙」は、「弓の、名人」を、意味するとも、いわれ、扶余で、疎まれ、南へ、逃れて、国を、建てたと、語られます。"],["心に寄せて","逆境の、中から、新しい、場所を、築いた、物語は、環境が、変わっても、歩み出せると、励ましてくれます。"]],
 "rel": [["ゆかりの存在",[["柳花","母","yuhwa"],["河伯","祖父","habaek"],["檀君","朝鮮の建国神話","dangun"]]]],
 "src": "金富軾『三国史記』高句麗本紀、一然『三国遺事』、李奎報「東明王篇」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Jumong, a young heroic Korean archer-king in ancient Goguryeo armor drawing a great bow, fish and turtles forming a bridge across a river behind him, original design not based on any manga, anime, film or game, no text. --ar 3:4",

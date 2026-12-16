@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "マオリの伝承で、天のランギと地のパパの子の一人です。きょうだいたちが父と母を引き離して光の世界をつくったとき、ただ一人反対し、父について天に昇りました。それ以来、嵐や風を子どもたちとしてくり出し、森の神タネや海の神タンガロアと戦い続けているといわれます。",
-"secs": [],
+"secs": [["風と嵐の神","タフィリマテアは、マオリ神話で、風と、嵐の、神です。両親ランギとパパを、引き離すことに、反対し、兄弟たちを、嵐で、襲いました。"],["怒りの理由","天と、地が、引き離された、悲しみから、嵐を、起こし、海や、森を、荒らしたと、語られます。"],["心に寄せて","怒りの、奥に、悲しみが、ある、ことは、人の、心でも、しばしば、あります。荒れた、気持ちに、そっと、気づきたくなります。"]],
 "rel": [["ゆかりの存在",[["ランギとパパ","親","rangi"],["タネ","戦うきょうだい","tane"],["タンガロア","戦うきょうだい","tangaroa"],["トゥ","戦うきょうだい","tu"]]]],
 "src": "マオリの口承、グレイ『ポリネシア神話』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Maori-inspired painting with carved patterns and New Zealand landscapes, Tawhirimatea, a fierce Maori storm god commanding swirling winds and dark clouds over a tossing sea and bending forest, original design not based on any manga, anime, film or game, no text. --ar 3:4",

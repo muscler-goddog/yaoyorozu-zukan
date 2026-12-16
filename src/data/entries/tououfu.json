@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "道教の神で、男の仙人たちを統べる、東の仙界の主とされます。西の仙界で女の仙人を統べる西王母と対になる存在として、漢代以降に信仰されました。神仙説が広まるなかで、西王母の対として整えられていった神です。",
-"secs": [],
+"secs": [["東の仙人の長","東王父は、中国の、神話の、男仙の、長で、西の、仙女の、長、西王母と、対に、語られます。東華帝君とも、呼ばれます。西王母と、対にして、陰陽の、バランスを、表すと、解釈されます。"],["心に寄せて","東と、西、陰と、陽の、ように、対に、なる、ものが、調和する、という、考え方は、バランスを、整える、手がかりに、なります。"]],
 "rel": [["ゆかりの存在",[["西王母","対になる女神","seioubo"]]]],
 "src": "『神異経』、日本語版Wikipedia「東王父」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Traditional Chinese ink painting with mineral pigments and gold accents, Dongwanggong, the Eastern King Father of Daoist immortals seated on a cloud throne with attendants and crane, mountains in mist, original design not based on any manga, anime, film or game, no text. --ar 3:4",

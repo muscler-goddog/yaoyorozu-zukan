@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "福建や台湾で広く信仰される、医術の神です。宋の時代に実在したとされる医者、呉夲（ごとう）が人々を助けた徳によって、死後に神として祀られたと伝わります。病気平癒の祈りを集め、台湾各地に廟があります。",
-"secs": [],
+"secs": [["医の神","保生大帝は、中国の、福建省や、台湾で、信仰される、医の神です。宋の、時代に、実在したとされる、医者、呉本が、神格化されたと、伝えられます。"],["台湾での信仰","台湾各地に、保生大帝を、祀る、廟（慈済宮など）が、あり、病気の、平癒を、祈る、人々が、訪れます。"],["心に寄せて","病の、苦しみに、寄り添った、医者が、神として、祀られる、ことは、人を、思う、気持ちの、尊さを、思わせます。"]],
 "rel": [],
 "src": "福建・台湾の民間信仰、日本語版Wikipedia「保生大帝」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Traditional Chinese ink painting with mineral pigments and gold accents, Baosheng Dadi, a kindly Chinese god of medicine in scholar robes holding herbs and a gourd in a temple courtyard, warm light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "マオリの伝承で、天のランギと地のパパのいちばん末の子で、天と地が引き離されたときもまだ母の胸の中にいたといいます。いまも大地の中にいて、彼が動いたり歩き回ったりすると地震や火山の噴火が起こると考えられています。",
-"secs": [],
+"secs": [["地震の神","ルアウモコは、マオリ神話で、地震と、火山を、司る、神です。ランギとパパの、末の子で、母パパが、うつ伏せに、された時、まだ、胎内に、いたと、語られます。母の、胸の中で、地底に、住み、動くたびに、地が、揺れると、考えられました。"],["心に寄せて","大地の、揺れに、神の、名を、与えた、人々の、思いは、恐れと、敬いが、寄り添って、いるように、思えます。"]],
 "rel": [["ゆかりの存在",[["ランギとパパ","親","rangi"],["ペレ","ハワイの火山の女神","pele"]]]],
 "src": "マオリの口承、グレイ『ポリネシア神話』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Maori-inspired painting with carved patterns and New Zealand landscapes, Ruaumoko, a Maori god of earthquakes stirring deep underground, glowing magma and cracking earth, original design not based on any manga, anime, film or game, no text. --ar 3:4",

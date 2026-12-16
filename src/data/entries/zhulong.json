@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "中国の古い書物『山海経』に登場する神です。人の顔をもつ赤い龍の姿で、鐘山の神とされます。目を開けると昼になり、閉じると夜になり、息を吹くと冬になり、吐くと夏になるなど、世界の時間そのものを動かす存在として語られます。",
-"secs": [],
+"secs": [["燭を照らす龍","燭陰は、『山海経』に、登場する、鍾山の、神です。人の、顔に、蛇の、体で、赤い、姿と、語られます。"],["昼夜と季節","目を、開けば、昼に、閉じれば、夜に、なり、息を、吹けば、冬、吸えば、夏に、なると、語られます。"],["心に寄せて","昼夜と、季節の、移ろいを、一柱の、神に、託した、想像力は、時の、流れを、大きく、受け止める、手がかりに、なります。"]],
 "rel": [],
 "src": "『山海経』、日本語版Wikipedia「燭陰」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Traditional Chinese ink painting with mineral pigments and gold accents, Zhulong, a red dragon-god with a human face holding a glowing torch in his mouth over the mountains, one eye open to bring daylight, Chinese ink painting, original design not based on any manga, anime, film or game, no text. --ar 3:4",

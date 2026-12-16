@@ -16,7 +16,7 @@
 "cards": [["授","子授け","新しい命","#8aa04a"],["健","健康","心と体","#3f9b3a"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "『詩経』大雅「生民」によると、子を授かるよう祈った姜嫄が、天帝の大きな足あとの親指の跡をふむと身ごもり、后稷を生みました。不思議な生まれの子を捨てると、牛や羊が守り、森の人に拾われ、鳥が翼でおおってあたためたといわれます。后稷は周の始祖となり、姜嫄は先祖の母として『詩経』魯頌「閟宮」にもうたわれています。",
-"secs": [],
+"secs": [["后稷の母","姜嫄は、周の、始祖、后稷の、母です。『詩経』の、「生民」に、巨人の、足跡を、踏んで、身ごもった、と歌われます。"],["捨てられた子","生まれた子を、不吉と、考えて、捨てましたが、牛や羊が、守り、鳥が、羽で、覆ったため、拾い上げて、育てたと、語られます。"],["心に寄せて","一度は、手放しても、守られて、育つ、命の、物語は、人の、力を、超えた、見えない、支えが、あると、思わせます。"]],
 "rel": [["ゆかりの存在",[["后稷","子","houji"]]]],
 "src": "『詩経』大雅「生民」・魯頌「閟宮」、司馬遷『史記』周本紀。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Jiang Yuan, an ancient Chinese noblewoman in simple Zhou-dynasty robes stepping into a giant glowing footprint in a field, birds circling protectively, original design not based on any manga, anime, film or game, no text. --ar 3:4",

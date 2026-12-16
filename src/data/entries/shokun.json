@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "戦国時代の楚の歌『楚辞』九歌に「湘君」「湘夫人」として歌われる湘江の神です。のちに、聖王舜の二人の妃である娥皇と女英が、旅先で亡くなった夫を追って湘江に身を投げ、川の神になったという伝説と結びつきました。二人が流した涙が竹にしみてまだら模様になったとされ、その竹は湘妃竹と呼ばれます。",
-"secs": [],
+"secs": [["湘水の女神","湘君と湘夫人は、『楚辞』九歌に、歌われる、湘水（湖南省）の、女神です。のちに、舜の、二人の、妃、娥皇と、女英と、同一視されました。九歌では、神が、現れるのを、待つ、切ない、心情が、歌われます。"],["心に寄せて","待つ、時間の、切なさを、詩にした、古人の、心は、今も、変わらず、胸に、響きます。"]],
 "rel": [["ゆかりの存在",[["雲中君","同じ『楚辞』九歌の神","unchukun"],["黄帝","伝説の帝の系譜","koutei"]]]],
 "src": "『楚辞』九歌、劉向『列女伝』、張華『博物志』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Traditional Chinese gongbi painting with mineral colors and gold, Xiangjun and Xiang Furen, two graceful river goddesses on the misty Xiang River among spotted bamboo, autumn leaves on the water, original design not based on any manga, anime, film or game, no text. --ar 3:4",

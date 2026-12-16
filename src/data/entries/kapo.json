@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "火の女神ペレの姉妹の一柱で、フラの踊り手たちに守り神として敬われてきた女神です。ペレが豚の神カマプアアに追われたとき、カポが体の一部を投げて気をそらし、ペレを救ったという話が伝わります。癒やしや呪術とも結びつく強い力の女神とされます。",
-"secs": [],
+"secs": [["ペレの妹","カポは、ハワイの、女神で、火山の、女神ペレの、妹と、語られます。豊穣や、呪術の、力を、持つと、伝えられます。"],["姿を、変える力","カマプアアを、遠ざける、ために、策を、使った、話など、機転に、富む、女神として、語られることが、あります。"],["心に寄せて","力で、真っ向から、立ち向かう、だけでなく、知恵で、場を、収める、強さを、見せてくれます。"]],
 "rel": [["ゆかりの存在",[["ペレ","姉妹","pele"],["ナマカオカハイ","姉妹","namakaokahai"],["カマプアア","ペレを追った神","kamapuaa"]]]],
 "src": "ハワイの口承、M. W. ベックウィズ『ハワイの神話』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Hawaiian volcanic landscape painting with tropical light, Kapo, a Hawaiian goddess dancing hula among ferns and lehua blossoms, red flowers in her hair, original design not based on any manga, anime, film or game, no text. --ar 3:4",

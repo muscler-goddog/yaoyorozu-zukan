@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "12世紀のオットーの伝記によると、ヴォルガストやハーフェルベルクでまつられた神で、神殿には金で飾った大きな盾があり、戦いのときに持ち出されたといいます。春の祭りでは「わたしは野に草を生やし、木に葉をつける者」という神のことばが伝えられ、春の芽吹きと戦いの神とされます。",
-"secs": [],
+"secs": [["春と戦の神","ヤロヴィトは、バルト海南岸の、スラヴ人が、信仰した、神で、春と、戦いを、司ると、語られます。名は、「猛る、春」を、意味する、語に、由来するとされます。神殿に、金の、盾が、祀られていたと、中世の、聖職者の、記録に、あります。春を、迎える、喜びと、勢いは、昔も、今も、人の、心を、動かします。"]],
 "rel": [["ゆかりの存在",[["スヴェントヴィト","西スラヴの神","svantevit"],["ヴェスナ","春の女神","vesna"]]]],
 "src": "エッボ・ヘルボルド『バンベルクのオットー伝』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Slavic folk art painting with rich embroidery colors, Jarovit, a youthful Slavic god of spring and war with a great golden shield in a blooming meadow, original design not based on any manga, anime, film or game, no text. --ar 3:4",

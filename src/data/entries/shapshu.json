@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "古代ウガリット（シリア）の太陽の女神です。昼は天を渡って地上を照らし、夜は冥界へ降りて死者の世界を行き来するとされました。『バアル神話』では、死んだバアルを探すアナトを助け、のちにバアルの復活にも関わります。裁きと正義を司る女神でもあります。",
-"secs": [],
+"secs": [["ウガリットの太陽","シャプシュは、ウガリット（現在のシリア）の、神話の、太陽の、女神です。バアルの、死を、悼み、アナトの、遺体の、探索を、助けたと、語られます。"],["使者","神々の、使者として、冥界と、天を、往来し、生と、死の、あいだを、つなぐ、存在です。"],["心に寄せて","日々、昇る、太陽が、悲しみの、後にも、変わらず、訪れる、ことに、救われる、思いが、あります。"]],
 "rel": [["ゆかりの存在",[["バアル","助けた嵐の神","baal"]]]],
 "src": "ウガリット文書『バアル神話』、日本語版Wikipedia「シャプシュ」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical mythological painting with gold accents, dignified and luminous, Shapshu, a radiant Ugaritic sun goddess with a winged sun disk crown crossing a sky of gold, bronze age style, luminous, original design not based on any manga, anime, film or game, no text. --ar 3:4",

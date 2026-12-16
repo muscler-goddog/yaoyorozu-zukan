@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "古代トルコの人々は天テングリとならんで、大地と水を聖なるものとしました。突厥の碑文には聖なる山地「オテュケン」が国の中心として出てきて、大地の女神と結びつけて考えられています。モンゴルでは大地の女神エトゥゲンとして、草原の恵みをもたらす母とされました。",
-"secs": [],
+"secs": [["モンゴルの大地","エトゥゲンは、モンゴルの、伝承の、大地の、女神で、「エトゥゲン・エケ（大地の、母）」とも、呼ばれます。遊牧民は、山や、川の、主に、祈るとともに、大地への、感謝を、捧げました。"],["心に寄せて","足もとの、大地に、感謝する、気持ちは、自然と、ともに、暮らす、人々の、知恵に、通じます。"]],
 "rel": [["ゆかりの存在",[["テングリ","対になる天の神","tengri"],["ウマイ","母なる女神","umay"]]]],
 "src": "オルホン碑文、プラノ・カルピニらの旅行記、モンゴルの民俗資料。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Painting inspired by Central Asian steppe art and shamanic traditions, Etugen, a mother earth goddess formed of green hills and rivers of the Mongolian steppe, grazing horses, original design not based on any manga, anime, film or game, no text. --ar 3:4",

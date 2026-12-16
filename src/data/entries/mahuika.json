@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "マオリなどポリネシアの伝承で、火を守る老女神です。英雄マウイが世界の火を消して火を求めに来ると、マフイカは指の爪の火を一本ずつ与えましたが、マウイはそのたびに消してしまいました。最後の爪を投げつけて世界を火で包みましたが、マウイが雨を呼んで火を消し、残った火は木の中に逃げこみました。それから人々は木をこすって火をおこせるようになったといいます。",
-"secs": [],
+"secs": [["火の女神","マフイカは、マオリ神話の、火の、女神です。指の、爪に、火を、宿していると、語られます。"],["マウイと火","英雄マウイが、人間に、火を、もたらすため、マフイカを、訪ねて、爪の火を、もらう、物語が、語られます。"],["心に寄せて","大切な、ものを、分けてもらう、ことで、暮らしが、あたたかくなる、物語です。分かち合いの、尊さを、感じます。"]],
 "rel": [["ゆかりの存在",[["マウイ","火を求めた英雄","maui"],["ペレ","ハワイの火の女神","pele"]]]],
 "src": "マオリの口承、グレイ『ポリネシア神話』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Maori-inspired painting with carved patterns and New Zealand landscapes, Mahuika, an ancient Maori fire goddess with flames burning at her fingertips in a volcanic cave, sparks flying, original design not based on any manga, anime, film or game, no text. --ar 3:4",
