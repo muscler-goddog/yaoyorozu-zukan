@@ -3755,6 +3755,10 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "chinnamasta":()=>kz("chinnamasta","#040e08","#1a4a2a","#c8f0d8","首"),
 "dhumavati":()=>kz("dhumavati","#040e08","#1a4a2a","#c8f0d8","煙"),
 "bagalamukhi":()=>kz("bagalamukhi","#040e08","#1a4a2a","#c8f0d8","黄"),
-"matangi":()=>kz("matangi","#040e08","#1a4a2a","#c8f0d8","楽")
+"matangi":()=>kz("matangi","#040e08","#1a4a2a","#c8f0d8","楽"),
+"menshen":()=>kz("menshen","#0c0a08","#3a2c1c","#f8ecd8","門"),
+"zhubajie":()=>kz("zhubajie","#0c0a08","#3a2c1c","#f8ecd8","豚"),
+"shawujing":()=>kz("shawujing","#0c0a08","#3a2c1c","#f8ecd8","河"),
+"gyumao":()=>kz("gyumao","#0c0a08","#3a2c1c","#f8ecd8","牛")
 };
 
