@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "古代メソポタミアの神で、シュメル時代から信仰されました。もとは農耕と癒やしの神でしたが、時代とともに戦士の神としての性格が強まりました。神々の長エンリルの子とされ、ニップルのエ・シュメシャ神殿が信仰の中心でした。叙事詩『ルガル・エ』では、しゃべる棍棒シャルルを用いて悪魔アサグを倒します。アッシリアの王アッシュル・ナツィルパル2世は、カルフに大きな神殿を建てました。ニンギルスは同じ神の別の名とされます。",
 "secs": [["英雄神","ニヌルタは、メソポタミアで、農耕や戦い、狩猟を司る英雄神です。神々の王エンリルの子で、ラガシュの神ニンギルスと同じ神ともされます。農耕とも深いつながりをもつ神です。"],["怪物を倒す","シュメールの叙事詩『ルガル・エ』では、ニヌルタが山の怪物アサグを倒し、石を積んで山を作り、チグリス川の水を人の田畑に導いたと語られます。後世のアッカドの神話では、神の運命の粘土板を盗んだ怪鳥アンズーを倒します。アッシリアの王アッシュルナシルパル2世は、カルフ（ニムルド）にニヌルタの神殿を建てました。"]],
-"rel": [["ゆかりの存在",[["エンリル","父","enlil"],["アンズー","物語で関わる怪鳥","anzu"],["グラ","同じ癒やしの神","gula"],["ザババ","世界の神話","zababa"]]]],
+"rel": [["ゆかりの存在",[["エンリル","父","enlil"],["アンズー","物語で関わる怪鳥","anzu"],["グラ","同じ癒やしの神","gula"],["ザババ","世界の神話","zababa"],["ニンギルス","メソポタミア神話の神","ningirsu"]]]],
 "src": "叙事詩『ルガル・エ』、グデア王碑文、日本語版Wikipedia「ニヌルタ」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Mesopotamian relief style painting with gold accents, Ninurta, a muscular bearded god with a horned crown and a mace, fighting a storm beast at a ziggurat at dawn, powerful and dignified, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],[]],

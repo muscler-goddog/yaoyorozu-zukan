@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ヒッタイトとルウィの魔術と医術の女神で、神々の産婆も務めます。鉄の玉座と、馬の引く戦車を持ち、天に住むとされます。『テリピヌ神話』では、姿を消した植物の神を連れ戻す方法を、神々に教える役割です。名前は、「雲や煙の精」を意味するのかもしれません。",
 "secs": [],
-"rel": [["ゆかりの存在",[["テリピヌ","神話で連れ戻される神","telipinu"]]]],
+"rel": [["ゆかりの存在",[["テリピヌ","神話で連れ戻される神","telipinu"],["ハンナハンナ","ヒッタイトの女神","hannahanna"]]]],
 "src": "『テリピヌ神話』、英語版Wikipedia「Kamrusepa」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Near Eastern relief style with warm stone, bronze and lapis accents, dignified, Kamrusepa, the Hittite goddess of magic and medicine beside an iron throne with healing rite items, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","癒やし"],[]],

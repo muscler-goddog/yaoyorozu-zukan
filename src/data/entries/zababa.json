@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "古代メソポタミアの戦いの神で、シュメールの都市キシュの守護神として信仰されました。のちにニヌルタと結びつけられ、アッカドやアッシリア、バビロニアでも戦いの神として崇拝されます。王たちが戦場で勝利を祈る相手でもありました。",
 "secs": [],
-"rel": [["ゆかりの存在",[["ニヌルタ","結びつけられた戦いの神","ninurta"]]]],
+"rel": [["ゆかりの存在",[["ニヌルタ","結びつけられた戦いの神","ninurta"],["バウ","メソポタミア神話の女神","bau"]]]],
 "src": "キシュ出土の碑文、日本語版Wikipedia「ザババ」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Mesopotamian relief style painting with gold accents, Zababa, a bearded war god with a mace and a lion-headed staff standing before the city gates of Kish, bronze and gold, powerful, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],[]],
