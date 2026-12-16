@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "メソポタミアの、植物と冥界を司り、時に戦いも司り、蛇とよく結びつく神です。父のニナズと、多くの役割を共有しました。名前は、ヤコブセンの解釈で、「よき樹の主」を意味するとされ、別名をギシュバンダ（「小さな木」）といいます。ニナズとニンギリッダの子で、姉妹にアマシラマとラバルシラマがいます。おもに冥界の場面に現れ、『アダパ』の神話では、ドゥムジとともに、アヌの天の宮殿の門番を務めます。「冥界の椅子を担ぐ者」とも呼ばれました。蛇、特にムシュフシュを象徴とし、中心の祭祀地は、ラガシュとウルの間の農村とみられるギシュバンダです。ラガシュ、ギルス（グデア建立）、ウルなどに神殿がありました。",
 "secs": [],
-"rel": [["ゆかりの存在",[["ムシュフシュ","象徴の聖獣","mushussu"],["ドゥムジ","共に門番を務める神","dumuzi"],["ゲシュティンアンナ","妻とされることがある女神","geshtinanna"]]]],
+"rel": [["ゆかりの存在",[["ムシュフシュ","象徴の聖獣","mushussu"],["ドゥムジ","共に門番を務める神","dumuzi"],["ゲシュティンアンナ","妻とされることがある女神","geshtinanna"],["ニンアズ","親","ninazu"]]]],
 "src": "『アン＝アヌム』、『アダパ』、英語版Wikipedia「Ningishzida」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Mesopotamian cylinder-seal style relief with warm clay and gold accents, dignified, Ningishzida, a Mesopotamian underworld and vegetation god with serpents rising from his shoulders beside a sacred tree, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","守護"],[]],

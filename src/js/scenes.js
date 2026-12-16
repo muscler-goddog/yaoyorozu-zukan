@@ -3712,6 +3712,11 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "dodola":()=>kz("dodola","#0c0a08","#3a2c1c","#f8ecd8","雨"),
 "pikuolis":()=>kz("pikuolis","#0c0a08","#3a2c1c","#f8ecd8","闇"),
 "jumis":()=>kz("jumis","#0c0a08","#3a2c1c","#f8ecd8","穂"),
-"usins":()=>kz("usins","#0c0a08","#3a2c1c","#f8ecd8","馬")
+"usins":()=>kz("usins","#0c0a08","#3a2c1c","#f8ecd8","馬"),
+"ningirsu":()=>kz("ningirsu","#0c0a08","#3a2c1c","#f8ecd8","鳥"),
+"bau":()=>kz("bau","#0c0a08","#3a2c1c","#f8ecd8","癒"),
+"ninazu":()=>kz("ninazu","#0c0a08","#3a2c1c","#f8ecd8","蛇"),
+"ninisina":()=>kz("ninisina","#0c0a08","#3a2c1c","#f8ecd8","犬"),
+"hannahanna":()=>kz("hannahanna","#0c0a08","#3a2c1c","#f8ecd8","祖")
 };
 
