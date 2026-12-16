@@ -3762,6 +3762,9 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "gyumao":()=>kz("gyumao","#0c0a08","#3a2c1c","#f8ecd8","牛"),
 "seolmundae":()=>kz("seolmundae","#0c0a08","#3a2c1c","#f8ecd8","巨"),
 "jowangsin":()=>kz("jowangsin","#0c0a08","#3a2c1c","#f8ecd8","竈"),
-"seonangsin":()=>kz("seonangsin","#0c0a08","#3a2c1c","#f8ecd8","境")
+"seonangsin":()=>kz("seonangsin","#0c0a08","#3a2c1c","#f8ecd8","境"),
+"herotwins":()=>kz("herotwins","#0c0a08","#3a2c1c","#f8ecd8","双"),
+"hunhunahpu":()=>kz("hunhunahpu","#0c0a08","#3a2c1c","#f8ecd8","父"),
+"illapa":()=>kz("illapa","#0c0a08","#3a2c1c","#f8ecd8","雷")
 };
 
