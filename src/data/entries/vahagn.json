@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "アルメニアの神話で竜退治の英雄神とされ、火と勇気をつかさどります。古い歌では、燃える葦の茎から、火の髪と炎のひげをもって生まれたと歌われています。天の川はヴァハグンがわらを運んだあとだとする伝承もあります。",
 "secs": [["アルメニアの神々","キリスト教以前のアルメニアの神々は、のちの歴史書などに断片的に記録されています。"]],
-"rel": [["ゆかりの存在",[["アストギク","恋人","astghik"],["アラマズド","アルメニアの最高神","aramazd"]]]],
+"rel": [["ゆかりの存在",[["アストギク","恋人","astghik"],["アラマズド","アルメニアの最高神","aramazd"],["ハイク","アルメニア神話の祖神","hayk"],["ヴィシャプ","アルメニア神話の龍","vishap"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ヴァハグン, ancient Armenian deity, 燃える葦, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","変化・再生"],[]],

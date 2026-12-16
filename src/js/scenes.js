@@ -3783,6 +3783,10 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "nemain":()=>kz("nemain","#0c0a08","#3a2c1c","#f8ecd8","戦"),
 "etain":()=>kz("etain","#0c0a08","#3a2c1c","#f8ecd8","蝶"),
 "sirona":()=>kz("sirona","#0c0a08","#3a2c1c","#f8ecd8","蛇"),
-"ogmios":()=>kz("ogmios","#0c0a08","#3a2c1c","#f8ecd8","舌")
+"ogmios":()=>kz("ogmios","#0c0a08","#3a2c1c","#f8ecd8","舌"),
+"nane":()=>kz("nane","#0c0a08","#3a2c1c","#f8ecd8","盾"),
+"spandaramet":()=>kz("spandaramet","#0c0a08","#3a2c1c","#f8ecd8","地"),
+"hayk":()=>kz("hayk","#0c0a08","#3a2c1c","#f8ecd8","弓"),
+"vishap":()=>kz("vishap","#0c0a08","#3a2c1c","#f8ecd8","龍")
 };
 
