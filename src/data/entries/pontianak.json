@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "マレー半島やインドネシアで語られる女の幽霊で、出産のときに亡くなった女性がなるとされます。長い黒髪に白い服の姿で、近くにいるとプルメリア（フランジパニ）の甘い香りや赤ん坊の泣き声がすると言われます。インドネシアのポンティアナック市の名は、この霊を追い払って町を開いたという話に由来するとも伝わります。",
 "secs": [["出産で亡くなった女性","ポンティアナックは、マレー半島や東南アジアに伝わる、出産中や妊娠中に亡くなった女性の幽霊です。美しい女性の姿で現れますが、本性を現すと、人を襲うと言われます。"],["地名の由来","インドネシアのカリマンタン島の都市ポンティアナックの名は、この幽霊に由来するという言い伝えがあります。町を築いた人々が、この幽霊に悩まされた、という話です。"]],
-"rel": [["ゆかりの存在",[["トヨル","マレーの小鬼","toyol"],["バンシー","泣き声で知らせる霊","banshee"],["ポコン","幽霊","pocong"]]]],
+"rel": [["ゆかりの存在",[["トヨル","マレーの小鬼","toyol"],["バンシー","泣き声で知らせる霊","banshee"],["ポコン","幽霊","pocong"],["ランスイヤル","吸血鬼","langsuyar"]]]],
 "src": "マレーシア・インドネシアの民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Pontianak, a pale woman spirit with long black hair in a white dress beneath a frangipani tree at night, falling blossoms, eerie and sorrowful, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["癒やし"],["悲しみ","恐れ"]],

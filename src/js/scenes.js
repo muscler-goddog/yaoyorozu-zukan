@@ -3644,6 +3644,13 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "nasnas":()=>kz("nasnas","#060a0a","#1a2a2a","#e0ece8","半"),
 "shiqq":()=>kz("shiqq","#060a0a","#1a2a2a","#e0ece8","半"),
 "cadejo":()=>kz("cadejo","#060a0a","#1a2a2a","#e0ece8","犬"),
-"mokelembembe":()=>kz("mokelembembe","#060a0a","#1a2a2a","#e0ece8","河")
+"mokelembembe":()=>kz("mokelembembe","#060a0a","#1a2a2a","#e0ece8","河"),
+"tikbalang":()=>kz("tikbalang","#060a0a","#1a2a2a","#e0ece8","馬"),
+"kapre":()=>kz("kapre","#060a0a","#1a2a2a","#e0ece8","木"),
+"nunosapunso":()=>kz("nunosapunso","#060a0a","#1a2a2a","#e0ece8","塚"),
+"sigbin":()=>kz("sigbin","#060a0a","#1a2a2a","#e0ece8","影"),
+"tiyanak":()=>kz("tiyanak","#060a0a","#1a2a2a","#e0ece8","赤"),
+"batibat":()=>kz("batibat","#060a0a","#1a2a2a","#e0ece8","柱"),
+"langsuyar":()=>kz("langsuyar","#060a0a","#1a2a2a","#e0ece8","髪")
 };
 
