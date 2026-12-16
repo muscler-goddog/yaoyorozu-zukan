@@ -152,6 +152,7 @@ ${SHOWMORE?e.secs.map(([h,b])=>`<section><h2>${h}</h2><div>${b}</div></section>`
 ${SHOWMORE?`<section><h2>つながり</h2>${e.rel.map(([h,a])=>`<h3 class="sub2">${h}</h3><div class="rel">${a.map(relItem).join("")}</div>`).join("")}</section>
 <section><h2>出典</h2><p style="font-size:15px">${e.src}</p></section>`:""}
 </div></div></main>
+${amzMarkup(e)}
 <section class="dev band" style="margin:0"><div class="wrap"><div class="box"><h3><span>画像生成プロンプト</span><button id="copy">コピー</button></h3><pre id="prompt"></pre></div></div></section>`;
  document.querySelector(".facts.prof").addEventListener("click",ev=>{const aa=ev.target.closest("a[data-goa]");if(aa){ev.preventDefault();setA([aa.dataset.goa]);setG([]);grp="すべて";tab="すべて";sub="";q="";save();location.hash="";setTimeout(()=>{const t=document.querySelector(".tabbar");t&&t.scrollIntoView()},60);return}
  const a=ev.target.closest("a[data-go]");if(!a)return;ev.preventDefault();setA([]);setG([a.dataset.go]);grp="すべて";tab="すべて";sub="";q="";save();location.hash="";setTimeout(()=>{const t=document.querySelector(".tabbar");t&&t.scrollIntoView()},60)});
