@@ -3771,6 +3771,8 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "baronsamedi":()=>kz("baronsamedi","#0c0a08","#3a2c1c","#f8ecd8","墓"),
 "unkulunkulu":()=>kz("unkulunkulu","#0c0a08","#3a2c1c","#f8ecd8","葦"),
 "mwari":()=>kz("mwari","#0c0a08","#3a2c1c","#f8ecd8","雨"),
-"amadioha":()=>kz("amadioha","#0c0a08","#3a2c1c","#f8ecd8","雷")
+"amadioha":()=>kz("amadioha","#0c0a08","#3a2c1c","#f8ecd8","雷"),
+"skywoman":()=>kz("skywoman","#0c0a08","#3a2c1c","#f8ecd8","空"),
+"mishipeshu":()=>kz("mishipeshu","#0c0a08","#3a2c1c","#f8ecd8","豹")
 };
 

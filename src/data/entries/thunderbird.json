@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "北米の多くの先住民の伝承に登場する巨大な霊鳥で、はばたくと雷が鳴り、まばたくと稲妻が走るとされます。北西海岸のトーテムポールの上にも、翼を広げた姿で彫られています。",
 "secs": [["北米の伝承","北米先住民の伝承は、民族ごとに異なり、宗教的に大切な内容も多く含まれます。ここでは広く紹介されている内容にとどめます。"]],
-"rel": [["ゆかりの存在",[["ガルーダ","神鳥","garuda"],["迦楼羅","霊鳥","karura"]]]],
+"rel": [["ゆかりの存在",[["ガルーダ","神鳥","garuda"],["迦楼羅","霊鳥","karura"],["ミシペシュ","五大湖地方の水の精霊","mishipeshu"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, サンダーバード, Native North American spiritual figure, respectful, 広げた翼, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],[]],
