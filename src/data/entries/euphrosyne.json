@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "三美神（カリス）の一柱で、歓喜と祝祭を司る女神です。名前は古代ギリシャ語で「喜び」を意味する言葉に由来します。ゼウスとエウリュノメの娘で、姉妹のアグライアー、タレイアとともに、宴や踊り、祝いの席の喜びを守りました。別名エウティミアーでも呼ばれます。",
-"secs": [],
+"secs": [["喜びの女神","エウプロシュネーは、三美神カリテスの一柱で、名は「喜び」「陽気さ」を表します。ヘシオドスの『神統記』では、ゼウスとエウリュノメの娘で、アグライアーとタレイアの姉妹とされます。"],["宴と詩の席に","カリテスは、宴や舞踏、詩歌の場に姿を見せ、人の暮らしに喜びと優雅さを添える女神たちと考えられました。三人は、ふつう手を取り合って輪になる姿で描かれます。"]],
 "rel": [["ゆかりの存在",[["カリス","三美神","charis"],["アグライアー","姉妹","aglaia"],["アプロディーテー","仕える女神","aphrodite"]]]],
 "src": "ヘシオドス『神統記』、日本語版Wikipedia「エウプロシュネー」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Greek mythological painting with gold accents, dignified and luminous, Euphrosyne, a joyful goddess crowned with flowers in a festive garden feast, soft pink and gold light, warm and graceful, original design not based on any manga, anime, film or game, no text. --ar 3:4",

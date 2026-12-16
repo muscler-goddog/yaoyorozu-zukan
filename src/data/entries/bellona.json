@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "戦争の女神で、ギリシャのエニュオにあたります。ローマの城壁の外にあったベローナの神殿では、元老院が戦いから帰った将軍を迎え、神殿の前の柱から敵の国に向けて槍を投げ入れて戦いの始まりを告げました。",
-"secs": [],
+"secs": [["戦争の女神","ベローナは、戦争を神格化したローマの女神で、しばしば軍神マルスの姉妹や妻とされます。ローマには、紀元前296年に将軍アッピウス・クラウディウス・カエクスが戦いの最中に誓願して建てた、ベローナの神殿がありました。"],["開戦の儀式","ローマが外国に宣戦するときは、フェティアーレスと呼ばれる神官が、ベローナ神殿の前にある小さな柱「戦争の柱」の前に立ち、敵地に見立てた土地へ槍を投げる儀式を行いました。神殿は元老院が外国の使節を迎える場所としても使われました。"]],
 "rel": [["ゆかりの存在",[["アレス","ギリシャの戦いの神（ローマのマルス）","ares"],["エニューオー","世界の神話","enyo"]]]],
 "src": "リウィウス『ローマ建国史』、オウィディウス『祭暦』第6巻。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Roman fresco style painting, Bellona, a fierce Roman war goddess in a crested helmet holding a spear and torch before a temple column, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "北欧神話の霜の巨人で、スルーズゲルミルの子です。オーディンたちが原初の巨人ユミルを殺したとき、流れた血が大洪水になり、巨人たちはほとんど溺れ死にました。ベルゲルミルは妻とともに石臼（舟）に乗って逃れ、その子孫がのちの霜の巨人たちになったと語られます。",
-"secs": [],
+"secs": [["洪水を生きのびた巨人","ベルゲルミルは、北欧神話の最初の巨人ユミルの孫にあたる霜の巨人です。『ヴァフスルーズニルの歌』によれば、オーディンらがユミルを殺したとき、流れ出た血で巨人たちはほとんど溺れましたが、ベルゲルミルは妻とともに「ルードル」に乗って逃れました。"],["霜の巨人の祖","『ギュルヴィたぶらかし』によれば、この夫婦から新たな霜の巨人たちが生まれたとされます。ベルゲルミルの父はスルーズゲルミル、祖父はユミルです。北欧神話の世界が、巨人たちの血で作られていることを物語る存在です。"]],
 "rel": [["ゆかりの存在",[["ユミル","祖先の原初の巨人","ymir"],["オーディン","ユミルを倒した神","odin"]]]],
 "src": "『古エッダ』『ヴァフスルーズニルの歌』、スノッリ『エッダ』、日本語版Wikipedia「ベルゲルミル」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Norse mythological painting in the style of 19th-century Nordic romanticism, Bergelmir, a frost giant with a long white beard sailing a stone mill-boat on a flood of blood among ice floes, pale blue light, dramatic, original design not based on any manga, anime, film or game, no text. --ar 3:4",

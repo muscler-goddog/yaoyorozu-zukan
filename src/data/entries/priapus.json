@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "豊穣と家畜、果樹園や庭を守るとされるギリシャの神です。小アジアのランプサコスで信仰が起こったとされ、ディオニュソスとアプロディーテーの子とする伝承があります。大きな男性のしるしをもつ姿の像が、畑や庭、道端に置かれ、実りを守り、悪い目や盗人を遠ざけるお守りとされました。のちにローマでも広く親しまれ、庭の守りの像としてたくさん作られました。",
-"secs": [],
+"secs": [["ヘレスポントスの神","プリアポスは、小アジアのヘレスポントス沿岸の町ランプサコスで、豊穣の神として篤く信仰された神です。果樹園や庭、家畜、養蜂、漁などを守る神として、ギリシャ・ローマ世界に広まりました。"],["庭の番人","ローマでは、庭に立てた木像のプリアポスが、鳥や盗人を追い払う案山子の役目を果たしました。ホラティウスの『風刺詩』第1巻第8歌は、エスクィリヌスの丘の庭に立つプリアポス像が、魔女たちの所業を語る形をとっています。"]],
 "rel": [["ゆかりの存在",[["ディオニュソス","父とされる神","dionysus"],["アプロディーテー","母とされる女神","aphrodite"]]]],
 "src": "オウィディウス『祭暦』、ローマ時代の『プリアペイア』詩集、日本語版Wikipedia「プリアポス」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Greek mythological painting with gold accents, dignified and luminous, Priapus, a rustic fertility guardian god with a pruning knife and a basket of fruit among vines and an orchard, sunlit and earthy, original design not based on any manga, anime, film or game, no text. --ar 3:4",

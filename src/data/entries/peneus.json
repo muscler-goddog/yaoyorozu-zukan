@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ギリシャ北部、テッサリア地方を流れる大河、ペーネイオス川を神格化した河神です。娘のダプネーがアポロンに追われ、父に救いを求めて月桂樹に姿を変えたという物語で知られます。名高いテンペの谷を流れ、牧草地や森林を潤すと語られました。",
-"secs": [],
+"secs": [["テッサリアの大河","ペーネイオスは、ギリシャ北部のテッサリア地方を流れる川と、その川の神です。ヘシオドスの『神統記』には、オケアノスとテテュスから生まれた河神たちの一人として名が挙げられています。"],["ダプネーの父","オウィディウスの『変身物語』では、ペーネイオスの娘ダプネーがアポロンに追われ、父に助けを求めて月桂樹に姿を変えます。以後、アポロンは月桂樹を自らの聖なる木としました。"]],
 "rel": [["ゆかりの存在",[["ダプネー","娘","daphne"],["アポロン","娘を追った神","apollo"]]]],
 "src": "オウィディウス『変身物語』1巻、日本語版Wikipedia「ペーネイオス」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Greek mythological painting with gold accents, dignified and luminous, Peneus, a river god with reeds in his hair and a flowing urn in the lush Vale of Tempe, laurel trees at the edge, soft green light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

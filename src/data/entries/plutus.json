@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "富と穀物の豊かな実りを司るギリシャの神です。デーメーテールと人間のイアシオーンの子とされ、豊穣の角（コルヌコピア）を持つ子どもの姿で、母デーメーテールやペルセポネーのそばに表されました。ゼウスに目を見えなくされたため、富が公平に分配されないという話が、アリストパネスの喜劇『富の神』に描かれます。冥界の神プルートーンとは別の存在ですが、名前が似ています。",
-"secs": [],
+"secs": [["富の神","プルートスは、富と作物の豊かな実りを神格化した神です。ヘシオドスの『神統記』によれば、女神デーメーテールが人間の男イアシオーンと交わって産んだ子です。名は「富」を意味します。"],["盲目の神","アリストファネスの喜劇『プルートス』では、ゼウスがプルートスを盲目にしたため、富は善人にも悪人にも見さかいなく配られてしまう、と語られます。目が治ると、富は正直な人に行き渡ります。紀元前388年に上演されたこの作品は、富の分配への風刺として知られます。"]],
 "rel": [["ゆかりの存在",[["デメテル","母","demeter"],["ハデス","名前が似た冥界の王","hades"]]]],
 "src": "ヘシオドス『神統記』、アリストパネス『富の神』、日本語版Wikipedia「プルートス」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Greek mythological painting with gold accents, dignified and luminous, Plutus, a young god of wealth holding a cornucopia overflowing with grain and gold coins beside Demeter in a golden wheat field, original design not based on any manga, anime, film or game, no text. --ar 3:4",

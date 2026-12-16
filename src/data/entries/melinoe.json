@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ギリシャ神話に登場する、夜と亡霊の女神です。『オルペウス讃歌』では、冥界の女王ペルセポネーとゼウスの娘として語られ、体の半分が白く、半分が黒い幽霊の姿とされます。夜に亡霊を連れて地上を歩き、人を脅かしますが、供物によってなだめられるとされました。",
-"secs": [],
+"secs": [["冥界の幽霊の女神","メリノエーは、オルペウス教の『讃歌』第71に登場する女神です。冥界の女王ペルセポネーが、ゼウスと交わって産んだ娘で、ゼウスが、冥界の王プルートーの姿に化けて訪れたとされています。"],["半分は白く半分は黒く","『讃歌』には、メリノエーは人びとの前に幽霊の姿で現れ、その手足の半分は白く、半分は黒いと書かれています。人びとを幻でおびやかし、地上をさまよう存在として歌われます。"]],
 "rel": [["ゆかりの存在",[["ペルセポネ","母","persephone"],["ヘカテ","近い性格の女神","hecate"]]]],
 "src": "『オルペウス讃歌』71、日本語版Wikipedia「メリノエー」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Greek mythological painting with gold accents, dignified and luminous, Melinoe, a ghostly goddess half pale half dark gliding through a moonlit graveyard with spirits following her, saffron veil, eerie, original design not based on any manga, anime, film or game, no text. --ar 3:4",

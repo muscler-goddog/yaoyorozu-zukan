@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ローマの女神で、授乳する母や乳飲み子を見守ります。ロムルスとレムスが雌狼に乳をもらったと伝わる無花果の木の近くに聖所があり、お供えにはぶどう酒ではなく乳が使われました。",
-"secs": [],
+"secs": [["乳を与える女神","ルーミーナは、母親の授乳と、乳を飲む幼い子を守るローマの女神です。名は「乳房」を意味するラテン語ルーマに由来するとされ、ウァロの著作が伝えます。供え物には、酒ではなく乳が用いられました。"],["ルミナリスのいちじく","ローマの建国神話では、双子のロムルスとレムスが、雌狼に乳を与えられたのは、ティベリス川の近くのいちじくの木のそばでした。この木は「ルミナリスのいちじく」と呼ばれ、ルーミーナの聖なる木とされました。"]],
 "rel": [],
 "src": "ウァッロ『ラテン語について』、日本語版Wikipedia「ルミナ」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Roman fresco style mythological painting with warm gold accents, dignified, Rumina, a gentle Roman goddess of nursing mothers beside a fig tree where a she-wolf feeds twin infants, soft milky light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

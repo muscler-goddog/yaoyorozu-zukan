@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "女神ヘカテーに従うとされる、女の姿をした怪物です。青銅（またはロバ）の脚をもち、炎のような髪をして、さまざまな姿に変身して旅人を脅かします。美しい女に化けて若い男をおびきよせ、その血と肉を食らうと語られます。アリストパネスの喜劇『蛙』では、悪口を浴びせられると逃げ去る存在として描かれています。",
-"secs": [],
+"secs": [["姿を変える怪物","エンプーサは、さまざまな姿に変わる女の怪物です。アリストファネスの喜劇『蛙』では、冥界で、牛やロバ、美しい女、犬と次々に姿を変えて現れ、片脚は青銅、もう片脚はロバの脚をしていると描かれます。"],["ヘカテの従者","後世の伝承では、エンプーサは女神ヘカテが遣わす怪物とされ、旅人を襲うと信じられました。美しい女に化けて男を誘い、肉を食うという話もあります。のちのラミアなどとともに、人を襲う女の怪異として語られます。"]],
 "rel": [["ゆかりの存在",[["ヘカテ","従えるとされる女神","hecate"],["ラミア","同じ類の怪物","lamia"]]]],
 "src": "アリストパネス『蛙』、ピロストラトス『テュアナのアポロニオス伝』、日本語版Wikipedia「エンプーサ」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Greek mythological painting with gold accents, dignified and luminous, Empusa, a shape-shifting night demoness with a flaming hair and one bronze leg and one donkey leg, drifting through a moonlit road, ominous, original design not based on any manga, anime, film or game, no text. --ar 3:4",

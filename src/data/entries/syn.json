@@ -16,7 +16,7 @@
 "cards": [["拒","館の戸口","ささやかな加護","#8a8a6a"],["縁","縁結び","よい出会い","#d6489a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "スノッリ『散文のエッダ』「ギュルヴィたぶらかし」35章は、アース神族の女神を列挙しています。シュンはその一柱で、館の戸口を守り、入るべきでない者を締め出す女神。裁きの場で弁護する。伝わることは多くありません。",
-"secs": [],
+"secs": [["扉を守る女神","シュンは、北欧神話の女神で、スノッリの『ギュルヴィたぶらかし』によれば、館の扉を守り、中に入れたくない者を拒みます。裁判では、被告が否認する際に呼ばれる女神でもあり、「シュンが関わった」と言えば、否認の意味になりました。"],["名の意味","名は、古ノルド語で「拒否」を意味します。扉を閉ざして守る存在が、拒む力そのものを表す神格になった例です。"]],
 "rel": [["ゆかりの存在",[["フリッグ","アース神族の女神の長","frigg"],["エイル","同じく列挙される女神","eir"]]]],
 "src": "スノッリ『散文のエッダ』「ギュルヴィたぶらかし」35章。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Epic Nordic mythological scene, Syn, a Norse goddess of the Aesir in a simple woven gown, quiet dignified presence, northern light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

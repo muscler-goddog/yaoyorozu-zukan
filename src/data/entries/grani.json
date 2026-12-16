@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "北欧の英雄シグルズの愛馬です。オーディンの八本脚の馬スレイプニルの血をひく灰色の馬で、シグルズが竜ファヴニルを倒したあとも、主人を乗せてブリュンヒルドのもとへ炎の壁を越えました。主人の死後は悲しんで、うなだれたと語られます。",
-"secs": [],
+"secs": [["シグルズの愛馬","グラーニは、北欧の英雄伝説『ヴォルスンガ・サガ』で、英雄シグルズの愛馬です。オーディンの八本脚の馬スレイプニルの血筋を引く馬とされ、シグルズが選んだ最良の馬でした。"],["竜の財宝を運ぶ","シグルズが竜ファヴニルを倒したとき、グラーニは、その財宝を背に載せて運びました。『ヴォルスンガ・サガ』では、金の重みを背負う馬として、シグルズの竜退治の物語に欠かせない存在です。"]],
 "rel": [["ゆかりの存在",[["スレイプニル","祖先の馬","sleipnir"]]]],
 "src": "『ヴォルスンガ・サガ』『古エッダ』、日本語版Wikipedia「グラニ」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Norse mythological painting in the style of 19th-century Nordic romanticism, Grani, a noble grey stallion with a flowing mane leaping over a wall of fire with a hero in armor, dramatic and heroic, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "北欧神話で夜明けを神格化した神で、昼の神ダグの父です。『古エッダ』の『ヴァフスルーズニルの歌』では、夜の女神ノートと結ばれて、まばゆい光をもつダグが生まれたと語られます。ダグは馬で空を駆けて、昼をもたらします。",
-"secs": [],
+"secs": [["夜明けの神","デリングは、北欧神話の神で、昼を司る神ダグの父です。『ヴァフスルーズニルの歌』第25節には、「ナルフィの子ノートが夜をつくり、デリングの子ダグが昼をつくった」と歌われています。"],["夜と昼の系譜","スノッリの『ギュルヴィたぶらかし』によれば、巨人ノートの三番目の夫がデリングで、息子ダグは父に似て、明るく美しかったとされます。オーディンは、母ノートと息子ダグに馬車を与え、二人は交代で空を巡り、夜と昼をつくりだします。"]],
 "rel": [],
 "src": "『古エッダ』『ヴァフスルーズニルの歌』、日本語版Wikipedia「デリング」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Norse mythological painting in the style of 19th-century Nordic romanticism, Dellingr, a radiant god of the dawn standing before a rising sun in pink and gold sky, a swift white horse nearby, serene, original design not based on any manga, anime, film or game, no text. --ar 3:4",

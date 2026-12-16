@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "三美神（カリス）の一柱で、輝きと優美を司る女神です。ヘシオドス『神統記』では、ゼウスとエウリュノメの娘で、姉妹のエウプロシュネー、タレイアとともにアプロディーテーに仕えます。同じ『神統記』で、鍛冶の神ヘパイストスの妻として語られています。後世の絵画や彫刻では、三美神として手をつないだ姿で表されます。",
-"secs": [],
+"secs": [["輝きの女神","アグライアーは、ゼウスとオケアノスの娘エウリュノメの間に生まれた三美神カリテスの一柱で、名は「輝き」を意味します。ヘシオドスの『神統記』では、エウプロシュネー、タレイアとともに三姉妹とされます。"],["ヘパイストスの妻","『神統記』には、カリテスの中でもっとも若いアグライアーを、足の不自由な名工ヘパイストスが妻にしたと書かれています。職人の神と、美と優雅の女神の組み合わせです。"]],
 "rel": [["ゆかりの存在",[["カリス","三美神","charis"],["エウプロシュネー","姉妹","euphrosyne"],["アプロディーテー","仕える女神","aphrodite"],["ヘパイストス","夫とされる神","hephaestus"]]]],
 "src": "ヘシオドス『神統記』、日本語版Wikipedia「アグライアー」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Greek mythological painting with gold accents, dignified and luminous, Aglaia, a graceful goddess of splendor in a flowing golden gown, three graces dancing in a sunlit grove, luminous and elegant, original design not based on any manga, anime, film or game, no text. --ar 3:4",

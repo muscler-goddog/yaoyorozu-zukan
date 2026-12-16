@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ギリシャ神話で出産を守る女神です。ゼウスとヘラの娘とされ、お産の痛みや安らぎを司りました。ヘラが怒ると出産を遅らせるともいわれ、ヘラクレスやアポロンの誕生の物語にも登場します。クレタ島のアミニソスの洞窟で古くからまつられ、手に松明を持つ姿で表されます。ローマではルキーナと同一視されました。",
-"secs": [],
+"secs": [["お産を守る女神","エイレイテュイアは、出産を司る女神です。『イリアス』では、ゼウスの妻ヘラの娘で、産みの苦しみを人の女性に送る存在として描かれます。クレタ島のアムニソスには、この女神の洞窟があると『オデュッセイア』にも書かれています。"],["ヘラクレスの誕生","アポロドロスの『ギリシア神話』では、ヘラは嫉妬のため、ヘラクレスの母アルクメネの出産を遅らせようと、エイレイテュイアを家の前に座らせ、手足を組ませて出産を止めたとされます。侍女のガランティスが機転で、すでに生まれたと叫んで女神を驚かせ、ようやく無事に生まれました。"]],
 "rel": [["ゆかりの存在",[["ヘラ","母","hera"],["ゼウス","父","zeus"],["アルテミス","出産の女神ともされる女神","artemis"]]]],
 "src": "ホメロス『イリアス』、『ホメロス風讃歌』第3歌、日本語版Wikipedia「エイレイテュイア」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Greek mythological painting with gold accents, dignified and luminous, Eileithyia, a calm goddess of childbirth holding a torch beside a laboring woman in a candlelit chamber, warm soft light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

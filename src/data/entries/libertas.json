@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ローマで自由を擬人化した女神です。奴隷が解放されるときにかぶったフリギア帽を手にした姿で貨幣に描かれました。この姿は近代のフランス革命やアメリカ独立で自由の象徴として受け継がれ、ニューヨークの自由の女神像（1886年）もリベルタスの姿がもとになっています。",
-"secs": [],
+"secs": [["自由の女神","リベルタスは、「自由」を神格化したローマの女神です。ローマ共和政は、王を追放して自由を得た歴史を誇りとしており、リベルタスはその理念の象徴でした。アウェンティヌスの丘に神殿がありました。"],["解放の帽子","ローマでは、奴隷が解放されるときに、フリギア帽に似た「ピレウス」という円錐形の帽子をかぶる習慣がありました。リベルタスの像はこの帽子をもつ姿で描かれ、のちの近代の自由の象徴へつながっていきます。ニューヨークの自由の女神像の源流も、この女神にあるといわれます。"]],
 "rel": [["ゆかりの存在",[["コンコルディア","ローマの徳の女神","concordia"]]]],
 "src": "リウィウス『ローマ建国史』、ローマの貨幣。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Roman fresco style painting, Libertas, a dignified Roman goddess holding a liberty cap on a staff, broken chains at her feet, bright open sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",

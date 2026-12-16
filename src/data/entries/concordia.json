@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "貴族と平民の争いが終わったことを記念して神殿が建てられたと伝わる、調和の女神です。フォルム・ロマヌムのコンコルディア神殿は元老院の会議にも使われました。夫婦の和合の守り神ともされ、貨幣には握手する手とともに描かれました。",
-"secs": [],
+"secs": [["調和の女神","コンコルディアは、市民の間の一致と調和を神格化したローマの女神です。名は、心を一つにすることを意味します。オリーブの枝や、豊穣の角、握手する二つの手などで表されました。"],["身分の争いのあとに","プルタルコスの『カミッルス伝』やオウィディウスの『祭暦』には、貴族と平民の長い争いが収まった紀元前367年ごろ、将軍カミッルスが、フォルムにコンコルディアの神殿を誓願したと語られています。争いを鎮めた感謝と、再び争わない願いを込めたものとされます。"]],
 "rel": [["ゆかりの存在",[["ハルモニア","ギリシャの調和の女神","harmonia"],["エイレーネー","平和の女神","eirene"]]]],
 "src": "オウィディウス『祭暦』、プルタルコス『カミルス伝』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Roman fresco style painting, Concordia, a serene Roman goddess holding an olive branch and cornucopia, two hands clasped in harmony before a temple, original design not based on any manga, anime, film or game, no text. --ar 3:4",

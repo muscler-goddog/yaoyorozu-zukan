@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "希望の女神で、ローマの貨幣には花のつぼみをもち、軽く衣のすそをつまんで前へ進む若い女性の姿で描かれました。つぼみは、これから咲く未来を表すとされます。ギリシャの「パンドラの箱」に最後に残ったエルピス（希望）にあたります。",
-"secs": [],
+"secs": [["希望の女神","スペスは、ラテン語で「希望」を意味する女神です。花のつぼみを手にして、裾を少し持ち上げて歩き出す姿で表されました。実りをもたらす作物への期待とも結びつけられました。"],["フォルム・ホリトリウムの神殿","タキトゥスの『年代記』によれば、第一次ポエニ戦争のころに執政官アティリウス・カラティヌスが、野菜市場のフォルム・ホリトリウムにスペスの神殿を建てました。のちに火災で焼け、ゲルマニクスによって再建されたと記されています。"]],
 "rel": [["ゆかりの存在",[["フィデス","ローマの徳の女神","fides"],["パンドラ","箱に希望が残った話","pandora"]]]],
 "src": "キケロ『神々の本性について』、リウィウス、ローマの貨幣。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Roman fresco style painting, Spes, a hopeful young Roman goddess walking forward lightly holding a flower bud, lifting the hem of her robe, spring dawn, original design not based on any manga, anime, film or game, no text. --ar 3:4",

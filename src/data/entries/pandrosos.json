@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ケクロプスの娘の中で、アテナに託された箱を開けなかった娘とされます。アクロポリスのエレクテイオンのそばには、アテナが植えた聖なるオリーブの木とともにパンドロソスの聖域があり、アテナの祭りではその名が唱えられました。",
-"secs": [],
+"secs": [["言いつけを守った姉妹","パンドロソスは、アテナイの初代王ケクロプスの娘で、名は「すべてに露を与える者」と解されます。アテナから預かった籠を、姉妹のアグラウロスとヘルセは開けてしまいましたが、パンドロソスだけは守ったと伝わります。"],["パンドロセイオン","アクロポリスには、エレクテイオンのそばにパンドロソスの聖域パンドロセイオンがあり、アテナが贈った聖なるオリーブの木が立っていました。アテナ・ポリアスの信仰と深く結びついた存在として、アテナイの人々にまつられました。"]],
 "rel": [["ゆかりの存在",[["アテナ","仕えた女神","athena"],["オリーブ","聖域にあった木","olive"],["アグラウロス","姉妹","aglauros"],["ヘルセ","姉妹","herse"]]]],
 "src": "パウサニアス『ギリシア案内記』、アポロドロス『ビブリオテーケー』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Neoclassical oil painting inspired by ancient Greek art, Pandrosos, a faithful maiden beside the sacred olive tree on the Acropolis, morning dew on silver leaves, original design not based on any manga, anime, film or game, no text. --ar 3:4",

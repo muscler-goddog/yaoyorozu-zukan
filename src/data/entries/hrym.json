@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "北欧神話に登場する霜の巨人です。世界の終わりラグナロクの日、東の海から、死者の爪で作られた船ナグルファルに乗って神々の世界へ攻め込む軍勢を率い、舵を取るとされます。神々との最後の戦いの一翼を担う存在として語られます。",
-"secs": [],
+"secs": [["ラグナロクの巨人","フリュムは、北欧神話の最終戦争ラグナロクで、巨人たちを率いて東から来る者です。『巫女の予言』では、フリュムが盾を前に構えて、ナグルファルという船で進んでくると歌われます。"],["死者の爪の船","スノッリの『ギュルヴィたぶらかし』では、ナグルファルは死者の爪で作られた船で、完成を遅らせるために、死者の爪は切って葬るべきだと語られます。この船はラグナロクで海に浮かび、フリュムが舵を取ります。"]],
 "rel": [],
 "src": "『巫女の予言』、日本語版Wikipedia「フリュム」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Norse mythological painting in the style of 19th-century Nordic romanticism, Hrym, a frost giant steering the great ship Naglfar made of dead men's nails across a stormy eastern sea at Ragnarok, icy blue tones, original design not based on any manga, anime, film or game, no text. --ar 3:4",

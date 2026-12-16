@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ギリシャ神話に登場する、恐ろしい姿の女の怪物の姉妹です。名前は「恐ろしいもの」を意味します。ステンノー、エウリュアレー、メドゥーサの三人で、そのうちメドゥーサだけが不死ではなく、英雄ペルセウスに首を切られました。髪は蛇で、その顔を見た者は石になるとされました。切り落とされたメドゥーサの首は、女神アテナの盾にはめこまれ、魔除けの意匠（ゴルゴネイオン）として神殿や盾に描かれました。",
-"secs": [],
+"secs": [["三姉妹の怪物","ゴルゴーンは、ステンノー、エウリュアレー、メドゥーサの三姉妹です。『神統記』によれば、海の神ポルキュスとケトーの娘で、そのうち不死ではないのはメドゥーサだけでした。"],["メドゥーサの最期","ペルセウスはアテナの助けを借り、盾に映る姿を見ながらメドゥーサの首を切り落としました。ヘシオドスは、その首から翼ある馬ペガソスと巨人クリュサオルが生まれたと語っています。切り落とした後もその首は、見る者を石に変える力を持つとされました。"]],
 "rel": [["ゆかりの存在",[["メドゥーサ","死すべき三人目の姉妹","medusa"],["ステンノー","不死の姉","stheno"],["エウリュアレー","不死の姉","euryale"],["アテナ","首を盾にはめた女神","athena"]]]],
 "src": "ヘシオドス『神統記』、アポロドーロス『ギリシア神話』、日本語版Wikipedia「ゴルゴーン」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Greek mythological painting with gold accents, dignified and luminous, three monstrous Gorgon sisters with snake hair and bronze hands and golden wings in a dark sea cave, a hero's mirrored shield visible in the distance, original design not based on any manga, anime, film or game, no text. --ar 3:4",

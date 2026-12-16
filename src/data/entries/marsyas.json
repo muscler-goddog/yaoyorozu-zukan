@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "女神アテナが捨てた笛（アウロス）を拾って上達したサテュロスです。笛の腕に自信をもち、竪琴の神アポロンに音楽の勝負を挑みました。勝負はムーサたちの審判で行われ、アポロンは楽器をさかさにしても弾けると言って勝ち、敗れたマルシュアースは生皮をはがれたと語られます。神に挑んだ者への戒めとして知られ、その流れる血から川（マルシュアース川）が生まれたともされます。",
-"secs": [],
+"secs": [["アテナの笛","マルシュアースは、フリュギアのサテュロス（または半獣の神）です。伝承では、女神アテナが笛（アウロス）を発明しましたが、吹くと頬がふくれて顔が醜くなるのを見て、笛を投げ捨てました。それを拾ったのがマルシュアースです。"],["アポロンとの競い","笛が上手になったマルシュアースは、竪琴の神アポロンに勝負を挑みました。ムーサたちが審判を務め、負けた者は勝者に好きなようにされる約束でした。オウィディウスの『変身物語』第6巻では、マルシュアースは敗れ、皮を剥がれました。オウィディウスは、悲しんだ森の者たちの涙から、川マルシュアースが生まれたと語ります。"]],
 "rel": [["ゆかりの存在",[["アポロン","勝負した神","apollo"],["アテナ","笛を捨てた女神","athena"],["サテュロス","同じ種族","satyr"]]]],
 "src": "オウィディウス『変身物語』6巻、アポロドーロス『ギリシア神話』、日本語版Wikipedia「マルシュアース」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Greek mythological painting with gold accents, dignified and luminous, Marsyas the satyr playing a double flute in a contest against Apollo with his golden lyre, the Muses watching, tense dramatic light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

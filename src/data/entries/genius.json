@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ローマ人が、人ひとりひとりや家、場所、国などに宿ると考えた守護霊です。男性にはゲニウス、女性にはユーノーという守りの霊が宿り、誕生から死ぬまでその人を見守るとされました。誕生日には、自分のゲニウスに供物をささげて祝います。「天才（ジーニアス）」という英語の語源でもあります。",
-"secs": [],
+"secs": [["人に宿る守護霊","ゲニウスは、ローマで男性一人ひとりに生まれたときから宿り、一生を見守るとされた守護霊です。女性に宿る守護霊はユーノーと呼ばれました。名は「生み出す」を意味する語に由来します。"],["誕生日の祝い","ローマ人は誕生日に、自分のゲニウスに酒や菓子、花を供えました。場所にもゲニウスが宿ると考えられ、「ゲニウス・ロキ（その土地の守護霊）」という言葉が生まれました。この言葉は、現代でも土地に固有の雰囲気を指して使われています。"]],
 "rel": [["ゆかりの存在",[["ペナーテース","家の守り神","penates"]]]],
 "src": "ホラティウス『書簡詩』、日本語版Wikipedia「ゲニウス」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Roman painting with gold accents, dignified and luminous, Genius, a winged guardian spirit standing behind a Roman man pouring a libation at a small household altar, warm lamp light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

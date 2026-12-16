@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ギリシャ神話に登場する、女のケンタウロスです。ケンタウロスとラピテース人の戦いの場で、夫のキュラロスが討たれると、嘆き悲しんで、夫を貫いた槍で自らの命を絶ちました。数少ない女のケンタウロスとして、愛情の深さを語られます。",
-"secs": [],
+"secs": [["夫の後を追った女","ヒュロノメは、ケンタウロス族の女性で、夫キュラロスとともに描かれる、愛情深い夫婦の話で知られます。オウィディウスの『変身物語』第12巻では、ラピテス族の王ペイリトオスの婚礼の宴で起きた戦いが舞台です。"],["最期","戦いのなかでキュラロスは槍に胸を貫かれて倒れます。ヒュロノメは夫を抱きしめ、最期の言葉を受け止めたのち、同じ槍に身を投げて、夫に寄り添って亡くなりました。ケンタウロスには珍しい、美しく優しい女性として語られます。"]],
 "rel": [["ゆかりの存在",[["ケンタウロス","仲間の種族","centaur"],["キュラロス","夫","cyllarus"]]]],
 "src": "オウィディウス『変身物語』、日本語版Wikipedia「ヒュロノメ」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Greek mythological painting with gold accents, dignified and luminous, Hylonome, a graceful female centaur with braided hair mourning beside her fallen husband in a quiet Greek meadow, soft light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

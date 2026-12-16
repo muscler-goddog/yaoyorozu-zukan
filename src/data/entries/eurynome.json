@@ -16,7 +16,7 @@
 "cards": [["喜","よろこび","美しさを生む","#c08ab0"],["縁","縁結び","よい出会い","#d6489a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "オケアノスとテテュスの娘で、名前は「広く治める者」を意味します。ゼウスとのあいだに、美・喜び・祝祭の三女神カリテスを生んだとヘシオドスは語ります。母ヘラに天から投げ落とされたヘパイストスを、テティスとともに海の洞窟で9年間かくまって育てたとも伝わります。",
-"secs": [],
+"secs": [["オケアノスの娘","エウリュノメは、ヘシオドスの『神統記』で、オケアノスとテテュスの娘とされる女神です。ゼウスとの間に、三美神カリテスのアグライアー、エウプロシュネー、タレイアを産みました。"],["ヘパイストスを匿う","『イリアス』第18巻では、鍛冶の神ヘパイストスが、ヘラに天から投げ落とされたとき、海の女神テティスとエウリュノメが、海の底の洞窟で九年間、かくまって育てたと語られます。ヘパイストスは二人のために、装身具をさまざまに作ったといいます。"]],
 "rel": [["ゆかりの存在",[["カリテス","娘たち","charis"],["テテュス","母","tethys"],["ゼウス","カリテスの父","zeus"],["ヘパイストス","育てた神","hephaestus"]]]],
 "src": "ヘシオドス『神統記』、アポロドーロス『ビブリオテーケー』ほか。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Eurynome, a beautiful ocean goddess with flowing sea-green robes, three small graces dancing in light beside her, gentle sea cave, original design not based on any manga, anime, film or game, no text. --ar 3:4",
