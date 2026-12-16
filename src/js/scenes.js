@@ -3679,6 +3679,13 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "karkadann":()=>kz("karkadann","#0c0a08","#3a2c1c","#f8ecd8","角"),
 "anqa":()=>kz("anqa","#0c0a08","#3a2c1c","#f8ecd8","翼"),
 "huma":()=>kz("huma","#0c0a08","#3a2c1c","#f8ecd8","運"),
-"jackalope":()=>kz("jackalope","#0c0a08","#3a2c1c","#f8ecd8","兎")
+"jackalope":()=>kz("jackalope","#0c0a08","#3a2c1c","#f8ecd8","兎"),
+"teutates":()=>kz("teutates","#0c0a08","#3a2c1c","#f8ecd8","部"),
+"rosmerta":()=>kz("rosmerta","#0c0a08","#3a2c1c","#f8ecd8","豊"),
+"sucellus":()=>kz("sucellus","#0c0a08","#3a2c1c","#f8ecd8","槌"),
+"sulis":()=>kz("sulis","#0c0a08","#3a2c1c","#f8ecd8","泉"),
+"pwyll":()=>kz("pwyll","#0c0a08","#3a2c1c","#f8ecd8","智"),
+"maponos":()=>kz("maponos","#0c0a08","#3a2c1c","#f8ecd8","若"),
+"smertrios":()=>kz("smertrios","#0c0a08","#3a2c1c","#f8ecd8","蛇")
 };
 

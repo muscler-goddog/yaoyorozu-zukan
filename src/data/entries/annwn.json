@@ -17,7 +17,7 @@
 "gnote": {"$ref":"IKNOTE"},
 "lead": "ウェールズの物語で、現世の下か隣にあるとされる異界です。アラウン王が治め、尽きない大釜があるともされます。『アヌーヴンの略奪』という詩は、アーサーと仲間がこの釜を求めて船で渡る旅を歌います。",
 "secs": [],
-"rel": [["ゆかりの存在",[["アヴァロン","似た島","avalon"]]]],
+"rel": [["ゆかりの存在",[["アヴァロン","似た島","avalon"],["プイス","ケルト神話の神","pwyll"]]]],
 "src": "『マビノギオン』、『タリエシンの書』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a mysterious otherworld with a glowing cauldron on a mist-covered island, Welsh myth, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","変化・再生"],[]],
