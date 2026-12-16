@@ -16,7 +16,7 @@
 "cards": [["導","道案内","迷わない航路","#3a6a8a"],["開","開運","運をひらく","#c99a00"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "神武天皇が東へ向かう途中、亀の背に乗り、釣りをしながら現れた神とされます。天皇の船の水先案内をつとめ、のちに大和の国造（倭国造）の祖になりました。大阪の大和田住吉神社などでまつられています。",
-"secs": [],
+"secs": [["神武東征の水先案内","椎根津彦は、『日本書紀』で、神武天皇の東征のとき、速吸の門（豊予海峡とされる）で、亀の背に乗って釣りをして現れ、船の案内を申し出た国つ神です。『古事記』では、槁根津日子の名で、同じ話が語られます。"],["老人に変装","『日本書紀』によれば、神武天皇が大和を攻めるとき、椎根津彦は、蓑と笠をつけた老人に変装し、敵の中を通り抜けて、神聖な土を取ってくるなど、大きな働きをしました。"]],
 "rel": [["ゆかりの存在",[["神武天皇","案内した天皇","jimmu"],["八咫烏","同じく道案内をした鳥","yatagarasu"]]]],
 "src": "『古事記』中巻、『日本書紀』神武天皇紀。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Shiinetsuhiko, a Japanese sea guide deity riding on the back of a giant turtle while fishing, guiding ancient ships across a calm sea, original design not based on any manga, anime, film or game, no text. --ar 3:4",

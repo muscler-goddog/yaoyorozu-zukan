@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『古事記』で、イザナギが禊のために身につけていたものを脱ぎ捨てるとき、袋から生まれた神です。名前は「時を計る（量る）人」を意味するとされ、時間の経過や区切りにかかわる神と考えられています。『日本書紀』では「時置師神（ときおかしのかみ）」と書かれます。",
-"secs": [],
+"secs": [["袋から生まれた神","時量師神は、『古事記』で、イザナギが禊の前に捨てた袋から生まれた神です。名は、時間を測る人を意味すると解釈されますが、はっきりとした由来は伝わっていません。"]],
 "rel": [["ゆかりの存在",[["イザナギ","生んだ神","izanagi"]]]],
 "src": "『古事記』上巻、日本語版Wikipedia「時量師神」。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, an ancient sundial and a cloth bag in a misty dawn, a god of time as a faint presence above, gold leaf, serene, original design not based on any manga, anime, film or game, no text. --ar 3:4",

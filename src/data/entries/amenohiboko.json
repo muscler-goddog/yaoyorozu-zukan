@@ -16,7 +16,7 @@
 "cards": [["渡","新しい地へ","海をこえる縁","#8a5a3a"],["商","商売繁盛","豊かさ","#c99a00"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『古事記』によれば、新羅の王子が赤い玉から生まれた妻を追って日本に渡り、但馬に住みついたとされます。持ってきた八種の神宝は出石神社にまつられ、のちに子孫の多遅摩毛理（田道間守）は、天皇の命で常世の国へ橘を求めに行ったと語られます。",
-"secs": [],
+"secs": [["新羅の王子","天之日矛は、『古事記』によれば、新羅の王子で、赤い玉から生まれた美しい女を妻にしました。ところが、あるとき妻が、「親の国へ帰る」と言って、船で日本の難波へ渡ってしまいます。"],["但馬に住む","日矛は、妻を追って日本へ渡りましたが、難波に入れず、但馬の国に住みつきました。『古事記』は、その子孫が、のちに常世の国へ橘を取りに行った但馬守や、神功皇后の母につながると記しています。"]],
 "rel": [["ゆかりの存在",[["阿加流比売神","妻","akaruhime"]]]],
 "src": "『古事記』中巻（応神天皇記）、『日本書紀』垂仁天皇紀、出石神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Amenohiboko, a noble ancient Korean prince deity crossing the sea in a ship carrying sacred treasures, wearing ancient Silla-style robes, original design not based on any manga, anime, film or game, no text. --ar 3:4",

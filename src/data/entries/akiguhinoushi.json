@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『古事記』で、イザナギが投げ捨てた冠から生まれた神です。名前は「飽きるほど食べる主」という意味とされ、穢れを食べて取り去る神、あるいは食物や豊かさにかかわる神、と解釈する説があります。はっきりした性格はわかっていませんが、禊の場面で生まれる神々のひとりです。",
-"secs": [],
+"secs": [["冠から生まれた神","飽咋之宇斯能神は、『古事記』で、イザナギが禊の前に捨てた冠から生まれた神です。名は、「飽きるほど食う」の意味にとれ、食べ物の豊かさを表すという説があります。"]],
 "rel": [["ゆかりの存在",[["イザナギ","生んだ神","izanagi"]]]],
 "src": "『古事記』上巻、日本語版Wikipedia「飽咋之宇斯能神」。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, an ancient crown set on a mossy stone beside a stream, a god of plenty as a faint presence, gold leaf, serene, original design not based on any manga, anime, film or game, no text. --ar 3:4",

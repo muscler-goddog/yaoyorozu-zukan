@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "ヴェーダ（古代インド）の雨と雷の神です。雲を従えて雷鳴をとどろかせ、雨を降らせて大地を潤し、植物を実らせます。『リグ・ヴェーダ』には、彼をたたえる賛歌がいくつかあり、雨の神として、インドラやヴァルナと性格が重なります。",
-"secs": [],
+"secs": [["雨と雷の神","パルジャニヤは、『リグ・ヴェーダ』の神で、雨をもたらす雷雲を神格化した存在です。第5巻83の讃歌などで、雷鳴をとどろかせて、牛や草木を潤す神として歌われます。"],["大地を肥やす","讃歌では、パルジャニヤが雨を降らせると、大地が草で満ち、生き物が喜ぶと歌われます。雨を求める農耕の民の、祈りの対象でした。"]],
 "rel": [["ゆかりの存在",[["インドラ","同じ雷雨の神","indra"],["ヴァルナ","水の神","varuna"]]]],
 "src": "『リグ・ヴェーダ』5・7巻、日本語版Wikipedia「パルジャニヤ」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Parjanya, a thunder and rain deity above dark swelling clouds pouring rain on a parched village, lightning and golden light behind him, dramatic, original design not based on any manga, anime, film or game, no text. --ar 3:4",

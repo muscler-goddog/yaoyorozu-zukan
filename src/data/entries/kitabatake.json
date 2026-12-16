@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "父の親房は後醍醐天皇に仕えた公家で、南朝の中心として活躍し、天皇の位が正しく受けつがれてきたことを説く『神皇正統記』を著しました。子の顕家は若くして陸奥の軍を率いて京へ攻めのぼり、足利尊氏を九州へ追いやりましたが、21歳で和泉の石津で戦死しました。明治時代に、父子は阿部野神社や霊山神社にまつられました。",
-"secs": [],
+"secs": [["『神皇正統記』","北畠親房は、南北朝時代の公家で、南朝を支えた政治家です。『神皇正統記』を著し、日本の皇統の正統性を、神代から歴史を追って論じました。"],["父と子","親房の子、顕家は、若くして陸奥守となり、奥州から大軍を率いて、京へ攻め上った武将です。1338年、和泉国の石津で戦死しました。大阪の阿倍野神社は、親房と顕家の父子をまつっています。"]],
 "rel": [["ゆかりの存在",[["楠木正成","ともに南朝を支えた","kusunoki"]]]],
 "src": "『神皇正統記』、『太平記』、阿部野神社・霊山神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, portrait of the historical Japanese figure Kitabatake Chikafusa and Akiie, an elderly court noble writing a history with a brush beside his young son in armor, father and son, original design not based on any manga, anime, film or game, no text. --ar 3:4",

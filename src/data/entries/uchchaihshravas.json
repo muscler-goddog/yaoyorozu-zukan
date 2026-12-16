@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "ヒンドゥーの神話で、乳海攪拌の際に海から生まれた十四の宝の一つとされる神馬です。純白の体をもち、七つの頭をもつとされることもあります。のちに神々の王インドラの乗り物になったと語られます。もっとも優れた馬の象徴として知られます。",
-"secs": [],
+"secs": [["乳海から生まれた馬","ウッチャイヒシュラヴァスは、神々とアスラが協力して、乳海を攪拌したとき、海から生まれた宝のひとつで、純白の神馬です。『マハーバーラタ』では、七つの頭をもつと語られます。"],["神馬の行方","乳海からは、そのほか、カウストゥバ宝石、聖獣アイラーヴァタ、女神ラクシュミー、甘露アムリタなど、多くの宝が現れます。ウッチャイヒシュラヴァスは、インドラ神の乗り物になったとされます。"]],
 "rel": [["ゆかりの存在",[["インドラ","乗り物にした神","indra"]]]],
 "src": "『マハーバーラタ』『ヴィシュヌ・プラーナ』、日本語版Wikipedia「ウッチャイヒシュラヴァス」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Uchchaihshravas, a pure white divine horse with seven heads rising from the milky ocean, gods and asuras churning the sea behind, luminous, original design not based on any manga, anime, film or game, no text. --ar 3:4",

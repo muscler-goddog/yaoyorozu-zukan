@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『古事記』の、須佐之男命から大国主神をへて続く神々の系譜（十七世神）に、名前が出てくる神です。『古事記』では名前と系譜だけが記され、どんなことをしたかは語られていません。名は、深い淵にたまった水が見えない力で送り出され、流れはじめる、その始まりを表すと考えられています。",
-"secs": [],
+"secs": [["須佐之男命の子孫","深淵之水夜礼花神は、『古事記』の、須佐之男命から大国主神に至る系譜に出てくる神です。淤美豆奴神の父として、記されています。"],["系譜の中の神","『古事記』では、この神が、天之都度閇知泥神を妻とし、淤美豆奴神を産んだとされます。国引きの神淤美豆奴神へ続く系譜の途中に位置する神です。"]],
 "rel": [["ゆかりの神",[["布波能母遅久奴須奴神","父","fuhanomojikunusunu"],["日河比売","母","hikawahime"],["淤美豆奴神","子","omizunu"]]]],
 "src": "『古事記』（712年）。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Fukafuchi-no-mizu-yarehana, a mysterious water deity at a deep dark pool where water begins to spill and flow downstream, moss and mist, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "ヒンドゥーの神話に登場する、多頭の毒蛇の王です。ヤムナー川のよどみにすみつき、毒を流して牛飼いたちを苦しめていました。幼いクリシュナがその頭の上で踊り、毒蛇は力尽きて降参します。クリシュナはカーリヤの命を許し、川を去って別の地へ移るよう命じました。",
-"secs": [],
+"secs": [["ヤムナー川の毒蛇","カーリヤは、インドのヤムナー川に棲む、複数の頭をもつ毒蛇の王です。その毒は川を汚し、岸の牛飼いや牛たちが、水を飲んで倒れました。『バーガヴァタ・プラーナ』に語られます。"],["蛇の頭で踊る","幼いクリシュナは、川に飛び込んで、カーリヤと戦い、その頭の上で踊って、蛇を弱らせました。蛇の妻たちの懇願で、カーリヤは命を助けられ、ラマナカ島へ移るように命じられます。蛇の頭の上で踊るクリシュナの姿は、インドの絵や彫刻で、人気のある題材です。"]],
 "rel": [["ゆかりの存在",[["クリシュナ","懲らしめた神","krishna"],["ナーガ","蛇神の一族","naga"]]]],
 "src": "『バーガヴァタ・プラーナ』『ヴィシュヌ・プラーナ』、日本語版Wikipedia「カーリヤ」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Kaliya, a many-hooded serpent king in the Yamuna river with child Krishna dancing on his heads, cowherds watching, serene and dramatic, original design not based on any manga, anime, film or game, no text. --ar 3:4",

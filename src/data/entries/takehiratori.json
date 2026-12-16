@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『古事記』で天之菩卑能命（天穂日命）の子とされ、出雲国造や武蔵の无邪志国造などの祖神とされる神です。名は「勇ましく、異郷への境を飛ぶ鳥」の意と考えられています。『日本書紀』では、父に続いて葦原中国に遣わされたものの、父と同じく報告をしなかったとされ、天から持ってきた神宝が出雲大社に納められたとも記されています。",
-"secs": [],
+"secs": [["多くの氏族の祖","建比良鳥命は、『古事記』で、天之菩比命の子とされる神です。出雲国造、无邪志国造、上菟上国造、下菟上国造など、多くの国造の祖先と記されています。"],["出雲とのつながり","父の天之菩比命は、出雲国造の祖神です。出雲の祭祀を担う家の系譜が、この神につながることを、古事記は伝えています。"]],
 "rel": [["ゆかりの神",[["天穂日命","父","amenohohi"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、『延喜式』（927年）「出雲国造神賀詞」。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Takehiratori, a brave god descending from heaven like a great bird across the border of the land of Izumo, wings of light over clouds, original design not based on any manga, anime, film or game, no text. --ar 3:4",

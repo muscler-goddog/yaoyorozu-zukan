@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "ヒンドゥー教で、八柱の自然の神々の総称です。名前は「善いもの」「財」を意味し、火、地、風、空、太陽、月、星、天などを表すとされます。『マハーバーラタ』では、聖仙ヴァシシュタの牛を盗んだため呪われ、人間界に生まれることになり、その一人ディヤウスがビーシュマとして生まれたと語られます。",
-"secs": [],
+"secs": [["八柱の神々","ヴァス神群は、インドの神々の一群で、「ヴァス」は「善きもの、富」を意味します。『マハーバーラタ』などでは、八柱とされ、火、大地、風、空、太陽、月などの自然の神々が含まれます。"],["ビーシュマの前世","『マハーバーラタ』によれば、八人のヴァスのうち、プラバーサが、仙人ヴァシシュタの聖なる牛を盗みました。怒ったヴァシシュタは、ヴァスたちを人間に生まれ変わらせると呪います。ヴァスたちは、ガンガー女神の子として生まれ、七人はすぐに水に流されて天に戻りますが、八人目のプラバーサだけが生き残り、のちの英雄ビーシュマとなりました。"]],
 "rel": [["ゆかりの存在",[["アグニ","八柱の一柱","agni"],["スーリヤ","八柱の一柱","surya"]]]],
 "src": "『マハーバーラタ』アーディ・パルヴァン、日本語版Wikipedia「ヴァス」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Eight Vasu deities in a circle of fire earth wind sky sun moon stars and heaven, luminous Indian devotional painting, gold and deep colors, original design not based on any manga, anime, film or game, no text. --ar 3:4",

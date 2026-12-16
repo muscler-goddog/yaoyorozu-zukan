@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "ヒンドゥー神話のアスラ（魔族）の王です。信仰心の深いプラフラーダの子で、バリ王の父にあたります。『チャーンドーギヤ・ウパニシャッド』では、インドラとともに、創造神プラジャーパティのもとへ「真の我」を学びに行きますが、身体を我だと誤解したままアスラの世界に戻ってしまいます。",
-"secs": [],
+"secs": [["アスラの王子","ヴィローチャナは、アスラの王プラフラーダの子で、アスラの王バリの父とされる人物です。『チャーンドーギヤ・ウパニシャッド』に、その名が登場します。"],["自己とは何か","『チャーンドーギヤ・ウパニシャッド』では、神々のインドラと、アスラのヴィローチャナが、創造主プラジャーパティのもとへ、自己（アートマン）を学びに行きます。ヴィローチャナは、水に映る自分の体を見て、体こそが自己だと理解し、アスラたちに教えました。一方、インドラは疑問を抱き、さらに修行を続けて、真の自己を悟ります。"]],
 "rel": [["ゆかりの存在",[["バリ","息子","bali"]]]],
 "src": "『チャーンドーギヤ・ウパニシャッド』、日本語版Wikipedia「ヴィローチャナ」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Virochana, a noble asura king with a golden crown seated before a sage learning a teaching, Vedic mythological painting, original design not based on any manga, anime, film or game, no text. --ar 3:4",

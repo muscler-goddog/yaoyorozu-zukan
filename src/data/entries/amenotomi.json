@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "布刀玉命（太玉命）の孫です。『古語拾遺』によると、神武天皇のとき讃岐と紀伊の忌部を率いて木を伐り、畝傍山のふもとに橿原の宮を造りました。さらに阿波忌部を率いて阿波で麻や穀を植え、のちに東国へ渡って麻のよく育つ土地をひらき、そこが総（ふさ）の国、阿波忌部の住んだところが安房郡になったと伝わります。祖父をまつる社が安房神社とされます。",
-"secs": [],
+"secs": [["忌部氏の祖","天富命は、『古語拾遺』に登場する、忌部氏の祖神です。太玉命の孫にあたり、神武天皇の時代に、祭祀の道具や宮殿の造営を担当したと語られます。"],["阿波から房総へ","『古語拾遺』によれば、天富命は、阿波の忌部の一族を率いて、阿波の地を開き、さらに東へ向かって、房総の地を開拓したと伝えられます。麻の産地を表す「総」や、安房の地名は、この伝承にちなむとされます。"]],
 "rel": [["ゆかりの神",[["布刀玉命","祖父","futodama"],["天日鷲命","率いた阿波忌部の祖","amenohiwashi"],["彦狭知命","率いた職人の神","hikosachi"]]]],
 "src": "『古語拾遺』（807年）、『先代旧事本紀』。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Amenotomi, a pioneering god leading people across the sea from Awa to plant hemp fields on the Boso coast, building a shrine, sunrise, original design not based on any manga, anime, film or game, no text. --ar 3:4",

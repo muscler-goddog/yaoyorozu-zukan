@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『古事記』によると、新羅の沼のほとりで寝ていた女が日の光を受けて赤い玉を生み、その玉が美しい乙女になりました。乙女は天之日矛の妻となりましたが、夫におごった言葉をかけられたため「祖先の国に行く」と言って小舟で難波に渡り、比売碁曾の社にまつられたといいます。夫の天之日矛は後を追って日本へ来ました。",
-"secs": [],
+"secs": [["赤い玉の女","阿加流比売神は、『古事記』によれば、新羅の沼のほとりで、昼寝をした女の陰に、日の光が虹のように差し込み、身ごもって産んだ赤い玉から生まれた女神です。天之日矛が、その玉を手に入れて床の傍に置くと、美しい娘に変わりました。"],["難波へ","日矛の妻となったのち、日矛が傲慢になったため、阿加流比売は「私の祖の国へ行く」と言って、日本の難波へ渡りました。難波の比売碁曽社（大阪市東成区の比売許曽神社が有力）にまつられる神とされます。"]],
 "rel": [["ゆかりの存在",[["天之日矛","夫","amenohiboko"],["下照比売","比売許曽神社の祭神とされる","shitateru"]]]],
 "src": "『古事記』応神天皇記、『日本書紀』垂仁天皇紀、『摂津国風土記』逸文、比売許曽神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Akaruhime, a radiant maiden emerging from a glowing red jewel in sunlight, crossing the sea in a small boat toward Naniwa, original design not based on any manga, anime, film or game, no text. --ar 3:4",

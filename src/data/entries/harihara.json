@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "ヒンドゥー教で、ヴィシュヌ（ハリ）とシヴァ（ハラ）が一つの体に合わさった姿の神です。体の半分がシヴァ、もう半分がヴィシュヌの特徴をもち、シヴァ派とヴィシュヌ派の二つの信仰の結びつきを表すとされます。南インドや、カンボジアなどの東南アジアでも、多くの像が作られました。",
-"secs": [],
+"secs": [["二神がひとつに","ハリハラは、ヒンドゥー教の二大神、ヴィシュヌ（ハリ）とシヴァ（ハラ）を、ひとつの体に合わせた神です。体の半分がヴィシュヌ、半分がシヴァの姿で表され、二つの信仰の対立を、乗り越えようとする思想を表します。"],["東南アジアへ","ハリハラの像は、インドのほか、東南アジアのクメール美術などにも、多く残されています。ヴィシュヌ派とシヴァ派が共存した、地域の信仰の姿を示します。"]],
 "rel": [["ゆかりの存在",[["ヴィシュヌ","半身の神","vishnu"],["シヴァ","半身の神","shiva"]]]],
 "src": "プラーナ文献、日本語版Wikipedia「ハリハラ」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Harihara, a deity whose right half is the blue-white Shiva with a trident and left half is the blue Vishnu with a discus, serene composition in a temple, luminous, original design not based on any manga, anime, film or game, no text. --ar 3:4",

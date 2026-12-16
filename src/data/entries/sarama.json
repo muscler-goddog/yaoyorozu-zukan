@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "ヴェーダの神話に登場する、インドラ神の使いの雌犬です。魔族パニが洞窟に隠した牛の群れを探し当て、取り戻すきっかけをつくります。『リグ・ヴェーダ』には、サラマーとパニの問答が歌として残っています。死者の王ヤマの番犬、サーラメーヤたちの母ともされます。",
-"secs": [],
+"secs": [["インドラの犬","サラマーは、『リグ・ヴェーダ』に登場する、神々の雌犬です。第10巻108の讃歌で、インドラの使いとして、アスラのパニたちに盗まれた牛を、探しに出かけます。"],["パニとの問答","サラマーは、パニの住む山の洞窟に着き、牛を返すよう要求します。パニは、サラマーを買収しようとしますが、サラマーは応じません。この問答が、讃歌の大部分を占めます。サラマーの子らは、ヤマの番犬であるともされます。"]],
 "rel": [["ゆかりの存在",[["インドラ","主人の神","indra"]]]],
 "src": "『リグ・ヴェーダ』、日本語版Wikipedia「サラマー」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Sarama, a swift divine hound running to a hidden cave where stolen cattle are kept by demons, Vedic mythological painting, original design not based on any manga, anime, film or game, no text. --ar 3:4",

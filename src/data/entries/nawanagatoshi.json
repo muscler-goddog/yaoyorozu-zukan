@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "伯耆（鳥取）の豪族で、1333年、隠岐を脱出した後醍醐天皇を迎えて船上山にたてこもり、幕府軍を退けました。建武の新政では重く用いられ、楠木正成らとあわせて「三木一草」の一人に数えられました。1336年、京都での足利尊氏との戦いで亡くなりました。明治時代に名和神社にまつられました。",
-"secs": [],
+"secs": [["後醍醐天皇を迎える","名和長年は、伯耆国（鳥取県）の武士で、1333年、隠岐から脱出した後醍醐天皇を迎え、船上山に立てこもって、挙兵しました。"],["討幕の功臣","船上山での挙兵は、幕府を倒す流れを加速させ、のちに長年は、「三木一草」の一人として、後醍醐天皇に重用されました。鳥取県の名和神社が、長年をまつっています。"]],
 "rel": [["ゆかりの存在",[["楠木正成","ともに三木一草に数えられた","kusunoki"],["新田義貞","ともに南朝方で戦った","nittayoshisada"]]]],
 "src": "『太平記』、名和神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, portrait of the historical Japanese figure Nawa Nagatoshi, a samurai lord standing on Mount Senjo welcoming an emperor's boat, determined face, sails on the sea of Oki, original design not based on any manga, anime, film or game, no text. --ar 3:4",

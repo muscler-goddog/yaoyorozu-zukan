@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "ヒンドゥーの神話に登場するダイティヤ（アスラ）の王で、ヒラニヤカシプの兄です。強大な力をもち、大地の女神プリティヴィーをさらって、宇宙の海の底に隠しました。ヴィシュヌが巨大な猪の姿のヴァラーハとなって現れ、長い戦いの末にヒラニヤークシャを倒し、牙の上に大地を乗せて海から救い出しました。",
-"secs": [],
+"secs": [["大地を海に沈める","ヒラニヤークシャは、ヒラニヤカシプの兄弟とされるアスラです。『バーガヴァタ・プラーナ』などでは、大地の女神を海の底に沈めたと語られます。"],["ヴァラーハ","ヴィシュヌは、巨大な猪ヴァラーハの姿で化身し、海に潜って、牙で大地を持ち上げました。ヒラニヤークシャは、これに立ち向かいますが、ヴァラーハに倒されました。ヴァラーハが大地を救う姿は、インドの彫刻の題材として、多く残っています。"]],
 "rel": [["ゆかりの存在",[["ダイティヤ","属するアスラの一族","daitya"],["ヴァラーハ","倒したヴィシュヌの化身","varaha"],["ヒラニヤカシプ","弟","hiranyakashipu"],["ヴィシュヌ","敵","vishnu"]]]],
 "src": "『バーガヴァタ・プラーナ』『ヴィシュヌ・プラーナ』、日本語版Wikipedia「ヒラニヤークシャ」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Hiranyaksha, a giant gold-eyed asura in the cosmic ocean, dragging the Earth goddess down, Vishnu as a giant boar Varaha rising from the waves, dramatic and reverent, original design not based on any manga, anime, film or game, no text. --ar 3:4",

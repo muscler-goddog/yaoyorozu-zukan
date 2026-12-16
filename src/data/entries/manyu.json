@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "『リグ・ヴェーダ』の賛歌に歌われる、怒りの神格化です。戦いの場で戦士に力を与え、敵を打ち破るものとして、インドラやアグニと並んで呼びかけられます。怒りを、破壊だけでなく、勝利のための力として歌っているのが特徴です。",
-"secs": [],
+"secs": [["怒りの神","マニュは、『リグ・ヴェーダ』で、怒りを神格化した存在です。第10巻の83、84の二つの讃歌で、戦士の怒りの力として、称えられます。"],["戦いの力","讃歌では、マニュは、敵を倒して、味方に勝利をもたらす力として歌われます。怒りが、人を戦いに駆り立て、また勝利を生むという、古い戦士の世界観が、表れています。"]],
 "rel": [["ゆかりの存在",[["インドラ","並べて歌われる神","indra"]]]],
 "src": "『リグ・ヴェーダ』、日本語版Wikipedia「マニュ」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Manyu, a personification of righteous wrath as a fierce red-faced deity with flaming hair holding a mace on a battlefield, Vedic painting, original design not based on any manga, anime, film or game, no text. --ar 3:4",

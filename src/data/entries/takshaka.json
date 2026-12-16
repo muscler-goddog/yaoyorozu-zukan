@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "叙事詩『マハーバーラタ』に登場する、ナーガ（蛇神）の王のひとりです。パーンダヴァの孫パリークシット王は、呪いを受け、七日後にタクシャカに咬まれて死ぬことが定められました。王は防ぐ手立てを尽くしましたが、タクシャカは虫に姿を変えて果物にひそみ、予言どおりに王を咬み殺します。息子のジャナメージャヤ王は報復の蛇の供犠を行い、多くのナーガが炎の中に落ちましたが、聖仙アースティーカが現れてナーガの滅亡を止めたと語られます。",
-"secs": [],
+"secs": [["蛇の王","タクシャカは、『マハーバーラタ』に登場する、ナーガ（蛇族）の王のひとりです。パリークシット王が、修行者を侮辱したため、七日以内に、タクシャカに噛まれて死ぬという呪いを受けます。"],["蛇の供犠","タクシャカは、呪いの通り、パリークシットを噛んで死なせました。息子のジャナメージャヤ王は、復讐のために、世界中の蛇を火に投じる大供犠を行います。しかし、聖者アースティーカが、王を説得して、供犠をやめさせ、タクシャカは救われました。"]],
 "rel": [["ゆかりの存在",[["ナーガ","蛇神族","naga"],["ヴァースキ","同じナーガの王","vasuki"],["シェーシャ","同じナーガの王","shesha"]]]],
 "src": "『マハーバーラタ』アーディ・パルヴァン、日本語版Wikipedia「タクシャカ」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Takshaka, a serpent king in a jeweled hood coiled in a shadowy forest, a great fire sacrifice glowing in the distance, dramatic and reverent, original design not based on any manga, anime, film or game, no text. --ar 3:4",

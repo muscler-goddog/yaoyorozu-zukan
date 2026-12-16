@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "下総（千葉）佐倉藩の名主で、重い年貢に苦しむ村人を救うため、将軍に直訴したと伝わります。訴えは聞き入れられたものの、惣五郎は禁じられた直訴の罪で妻子とともに処刑されたといわれます。その後、藩主の家に災いが続いたため、霊をなぐさめるためにまつられ、宗吾霊堂がつくられました。物語は江戸時代に歌舞伎『東山桜荘子』などで広まりましたが、実際の出来事には分からないことも多いとされます。",
-"secs": [],
+"secs": [["義民","佐倉惣五郎は、江戸時代前期、下総国（千葉県）佐倉藩の領民のために、重い年貢の取り立てを、将軍に直訴したと伝わる人物です。「義民」として語り継がれました。"],["宗吾霊堂","伝承では、惣五郎は直訴の罪で、処刑されたとされます。千葉県成田市の宗吾霊堂は、惣五郎をまつる寺院で、各地で芝居や講談の題材になり、民衆の義侠心の象徴として親しまれました。ただし、歴史的な事実には不明な点も多くあります。"]],
 "rel": [["ゆかりの存在",[["崇徳院","同じく霊をなぐさめるためにまつられた","sutoku"]]]],
 "src": "宗吾霊堂（東勝寺）の縁起、江戸時代の義民伝承、歌舞伎『東山桜荘子』。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, portrait of the historical Japanese figure Sakura Sogoro, an Edo-period village headman in plain clothes kneeling with a petition letter raised above his head in snow, determined and compassionate face, original design not based on any manga, anime, film or game, no text. --ar 3:4",

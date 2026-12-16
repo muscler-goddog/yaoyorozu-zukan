@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "明治時代の仙台に実在した人で、町を歩きまわり、気に入った店に立ち寄ると、その店は客が増えて繁盛したと語られました。亡くなったあと、にこやかに笑う写真が「福の神」として商店に飾られるようになり、仙台市の三瀧山不動院などにまつられています。",
-"secs": [],
+"secs": [["福の神になった人","仙台四郎は、幕末から明治にかけて、宮城県仙台に実在したとされる人物です。商店や飲食店に立ち寄ると、その店は繁盛した、という話が伝わり、「福の神」として慕われるようになりました。"],["写真を飾る","明治時代の写真が残り、商売の守りとして、店先や神棚に飾る習慣が、仙台から全国へ広まりました。大きな招き猫と同じように、商売繁盛を願う人びとに、親しまれています。"]],
 "rel": [["ゆかりの存在",[["恵比寿","商売繁盛の神","ebisu"],["大黒天","福の神","daikoku"]]]],
 "src": "仙台の郷土史資料、三瀧山不動院の資料。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Sendai Shiro, a cheerful round-faced man in a Meiji-era kimono smiling broadly on a bustling old Sendai shopping street, warm and kind, original design not based on any manga, anime, film or game, no text. --ar 3:4",

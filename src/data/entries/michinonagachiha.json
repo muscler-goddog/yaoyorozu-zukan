@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『古事記』で、イザナギが黄泉国から戻り、身につけていたものを次々に脱ぎ捨てるとき、帯から生まれた神です。名前の意味ははっきりしませんが、「長い道」を表すとされ、旅や道の安全にかかわる神と考えられています。『日本書紀』では「長道磐神（ながちはのかみ）」と書かれます。",
-"secs": [],
+"secs": [["帯から生まれた神","道之長乳歯神は、『古事記』で、イザナギが禊の前に捨てた帯から生まれた神です。名は、道の長い道のりを表すと解釈されます。"],["身につけたものから","イザナギが捨てたもの（杖、帯、袋、衣、袴、冠、腕輪）から、十二柱の神が生まれました。そのうち、道に関わる神が複数いることから、黄泉の国からの帰り道が、神話の大きな主題だったことがうかがえます。"]],
 "rel": [["ゆかりの存在",[["イザナギ","生んだ神","izanagi"]]]],
 "src": "『古事記』上巻、日本語版Wikipedia「道之長乳歯神」。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, a long winding road through mountains beginning from a discarded sacred belt, the god as a faint presence above the path, gold leaf, serene, original design not based on any manga, anime, film or game, no text. --ar 3:4",
