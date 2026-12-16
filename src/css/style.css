@@ -2486,3 +2486,13 @@ footer p.copy{margin:6px 0 16px;text-align:center;font-size:12px;color:var(--mut
 /* 「中分類」「小分類」の見出し語は出さず、ボタンの段だけにする */
 #app #subtabs div.crow>span,#app #subtabs div.srow>span{display:none!important}
 #app #subtabs div.crow,#app #subtabs div.srow,#app #subtabs div.crow:has(>.category-type-label){grid-template-columns:minmax(0,1fr)!important}
+
+/* 関連商品（Amazonアソシエイト）：画像生成プロンプトの線の上 */
+.amz{padding-top:0;padding-bottom:28px}
+.amz .box ul{margin:0 0 10px;padding-left:1.2em}
+.amz .box li{margin:4px 0}
+.amz .box a{color:var(--gold2,inherit);text-decoration:underline}
+.amz .box .note{margin:0;font-size:12px}
+[data-theme="light"] .amz .box{background:#fffdf8;border-color:rgba(122,94,44,.35)}
+[data-theme="light"] .amz .box h3{color:#2b241a}
+[data-theme="light"] .amz .box a{color:#6e521c}
