@@ -334,6 +334,8 @@ def build_site(r=None, img_cache=None, with_db=False, secret_page=None):
     out['index.html'] = html.encode('utf-8')
     out.update(build_pages(r, h(out['style.css'])))
     add_pages_to_sitemap(out, PAGES)
+    # Search Console の所有権確認用ファイル（公開ルートに置く）
+    out['google8268c24e7651c400.html'] = r.bytes('src/static/google8268c24e7651c400.html')
     if secret_page and not with_db:
         out.update(build_secret_page(r, img_cache, secret_page, out))
     return out
