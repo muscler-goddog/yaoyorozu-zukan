@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "海のかなたの理想郷で、神々や不老不死の果実があるとされます。少名毘古那神は、国づくりののち常世へ渡ったと語られます。垂仁天皇の命で田道間守が常世の国で非時香菓（橘とされる）を持ち帰ったという話も有名です。",
-"secs": [],
+"secs": [["海のかなたの国","常世の国は、日本の古い伝承で、海のかなたにあるとされる、永遠の世界です。『古事記』では、少名毘古那神が、常世の国へ、渡ったと語られ、『日本書紀』では、田道間守が、常世の国から、橘を持ち帰る話が、記されます。"],["田道間守","垂仁天皇の命で、田道間守は、不老不死の「非時香菓（ときじくのかくのみ）」を求めて、常世の国へ渡り、10年後に戻りましたが、天皇は、すでに亡くなっていたと伝えられます。この果実は、橘とされます。"]],
 "rel": [["ゆかりの存在",[["少名毘古那神","常世へ渡った神","sukunabikona"],["ニライカナイ","沖縄の他界","niraikanai"],["蓬莱山","中国の不老不死の島","horai"]]]],
 "src": "『古事記』『日本書紀』『丹後国風土記』逸文。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a dreamlike island across a calm sea with orange trees in eternal spring, Japanese mythology, original design not based on any manga, anime, film or game, no text. --ar 3:4",

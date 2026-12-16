@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "聖書では「天の国」「神の国」などと呼ばれ、神のもとで涙も死もない状態が約束されます。『ヨハネの黙示録』には、天から降りてくる新しいエルサレムが、十二の真珠の門と宝石の土台をもつ都として描かれます。場所なのか状態なのかなど、教派によって理解は異なります。",
-"secs": [],
+"secs": [["神の国","キリスト教の天国は、神の御座があり、救われた者が、神とともにいるとされる場所です。『ヨハネの黙示録』21章には、神が天から降りてくる、新しいエルサレムが、描かれます。そこでは、神が、すべての涙を、ぬぐわれ、もはや死も、悲しみもないとされます。"],["ダンテの天国","ダンテの『神曲』の「天国篇」では、天国は、九つの天球と、その外の、至高天（エンピレオ）からなる世界として、描かれました。"]],
 "rel": [["ゆかりの存在",[["ミカエル","天の軍勢を率いる","michael"],["ガブリエル","神の使い","gabriel"],["ルシファー","天から落ちた者","lucifer"]]]],
 "src": "新約聖書（マタイによる福音書、ヨハネの黙示録など）。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a luminous city of pearl gates and crystal light descending from heaven, serene, original design not based on any manga, anime, film or game, no text. --ar 3:4",

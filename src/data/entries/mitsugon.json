@@ -18,7 +18,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "密教で、大日如来の本質（法身）が住む世界をいいます。真言宗では、さとりの世界はどこか遠くではなく、この世界そのものであるという考えがあります。平安時代の覚鑁は、高野山を密厳浄土とあおぎました。",
-"secs": [],
+"secs": [["大日如来の浄土","密厳浄土（みつごんじょうど）は、真言宗で、大日如来の、浄土とされる世界です。空海は、大日如来の世界を、密厳国と呼びました。"],["この世が浄土","平安時代の覚鑁は、密厳院を、開いて、密厳浄土の信仰を、広めました。阿弥陀の極楽は、死後に往く世界ですが、密厳浄土は、この世のままで、浄土であるという考えが、特徴とされます。"]],
 "rel": [["ゆかりの存在",[["大日如来","主","dainichi"]]]],
 "src": "『大乗密厳経』、空海『即身成仏義』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a mandala-shaped lotus palace of golden light, esoteric Buddhist atmosphere, original design not based on any manga, anime, film or game, no text. --ar 3:4",

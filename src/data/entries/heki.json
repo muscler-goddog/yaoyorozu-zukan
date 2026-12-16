@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"HGNOTE"},
 "lead": "古代中国で、祭りの道具や身分を示す宝として使われた玉器です。多くは軟玉で作られ、円盤の中心に丸い穴があります。新石器時代の良渚文化までさかのぼり、周の時代には天をまつる玉器と定められ、日や月を表す最も大切な祭器とされました。「完璧」「双璧」などのことばにも残っています。",
-"secs": [],
+"secs": [["天を祭る玉","璧（へき）は、古代中国の、中央に穴がある、円盤状の玉器です。新石器時代の、良渚文化（紀元前3300〜2300年ごろ）の遺跡から、多数、出土しています。"],["天と地","『周礼』には、蒼い璧で、天を祭ると記され、円い璧は、天を、四角い琮（そう）は、地を、表すと、考えられました。璧は、権威と、財産の象徴でもあり、のちには、墓に、納められました。"]],
 "rel": [["ゆかり",[["和氏の璧","「完璧」の故事の名玉","kashinoheki"],["ネフライト","璧の主な材料（軟玉）","nephrite"]]]],
 "src": "『周礼』、中国考古学の資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, gold leaf accents, soft light, an ancient Chinese jade bi disc with a central hole, carved with fine spiral patterns, raised toward the sky at an altar, misty dawn, original design not based on any manga, anime, film or game, no text. --ar 3:4",

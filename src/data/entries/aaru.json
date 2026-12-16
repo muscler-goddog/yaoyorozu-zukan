@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "死者の裁判に合格した者は、オシリスの治める葦の野で、生前と同じように畑を耕して暮らすと考えられました。麦はとても高く育つとされます。",
-"secs": [],
+"secs": [["葦の野","アアル（イアル）の野は、古代エジプトの死後世界で、裁きを通過した死者が、暮らす豊かな野です。『死者の書』（第110章）には、大麦や小麦が、人の背丈より高く育つ、水路の巡る農地として描かれます。"],["オシリスの国","アアルは、冥界の王オシリスが治める地とされます。死者は、そこで、畑を耕して、収穫するとされ、墓には、代わりに働く、小さな像（シャブティ）が、納められました。"]],
 "rel": [["ゆかりの存在",[["オシリス","治める","osiris"],["ドゥアト","通りぬける世界","duat"]]]],
 "src": "『死者の書』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a golden wheat field beside a river of reeds under a warm sky, Egyptian tomb painting style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "ヘブライ語聖書では、死者が行く地の底の世界です。『詩篇』『ヨブ記』などに登場し、初期にはよい者も悪い者もそこへ行くと考えられていました。のちに、義人の復活や天国、罪人の地獄といった考えが加わっていきます。",
-"secs": [],
+"secs": [["陰府","シェオル（陰府）は、ヘブライ語聖書で、死者が下る、地下の世界です。『詩編』6編6節には、「死んでしまえば、あなたの名を、唱える者はなく、陰府で、誰が、あなたをたたえるでしょう」とあります。"],["バビロンの王","『イザヤ書』14章では、バビロンの王が、陰府に下るさまが、描かれ、そこでは死者たちが、王を迎えます。初期のイスラエルでは、善人も悪人も、同じ、シェオルに行くと、考えられていました。"]],
 "rel": [["ゆかりの存在",[["ゲヘナ","のちの刑罰の場","gehenna"],["天国","のちの救いの場","heaven_christ"]]]],
 "src": "ヘブライ語聖書（『詩篇』『ヨブ記』『イザヤ書』）。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a deep dim hollow beneath the earth with faint lamp light, ancient Near East mood, original design not based on any manga, anime, film or game, no text. --ar 3:4",

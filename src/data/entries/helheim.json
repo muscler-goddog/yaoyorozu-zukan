@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "病気や老衰で亡くなった者が行くとされる国です。戦死者はヴァルハラなどへ行くと語られます。バルドルの死のあと、ヘルモーズが九日九夜馬を走らせてヘルを訪ね、バルドルの帰還を頼みます。",
-"secs": [],
+"secs": [["ヘルの国","ヘルヘイムは、北欧神話の、女神ヘルが治める、死者の国です。スノッリの『ギュルヴィたぶらかし』によれば、オーディンが、ヘルを、ニヴルヘイムに投げ込み、九つの世界を、治める力を、与えました。"],["ヘルの館","ヘルの館の名はエーリューズニル、皿はフンガル（飢え）、ナイフはスルト（空腹）、寝台はコル（病）と、語られます。病や老いで、亡くなった者が、この国へ行くとされます。"]],
 "rel": [["ゆかりの存在",[["ヘル","女王","hel"],["ガルム","門の番犬","garm"],["バルドル","ここへ行った神","baldr"],["ギョッル川","冥界の川","gjoll"],["ニヴルヘイム","呼び名の関係","niflheim"]]]],
 "src": "『エッダ』（『ギュルヴィたぶらかし』第34章ほか）。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a gloomy hall behind a golden bridge over a roaring river, pale light, northern mythology, original design not based on any manga, anime, film or game, no text. --ar 3:4",

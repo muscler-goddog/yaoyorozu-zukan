@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "地下に住む黒のエルフの国です。『エッダ』ではドヴェルグ（ドワーフ）と同じような存在として語られることがあり、神々の宝を作る名工が住む地下世界とされます。",
-"secs": [],
+"secs": [["黒いエルフの国","スヴァルトアールヴヘイムは、北欧神話で、黒（闇）のエルフ（スヴァルトアールヴ）が、住む世界です。『ギュルヴィたぶらかし』には、地中に住む、黒いエルフが、いると記されます。"],["ドワーフとの関係","黒いエルフは、地中に住む、ドワーフ（小人）と、同じ存在を、指すという説があります。ドワーフは、神々の宝を、作る名工として、語られます。"]],
 "rel": [["ゆかりの存在",[["アルフヘイム","光のエルフの国","alfheim"]]]],
 "src": "『ギュルヴィたぶらかし』ほか。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a dark underground forge realm lit by embers, intricate metalwork, northern mythology, original design not based on any manga, anime, film or game, no text. --ar 3:4",

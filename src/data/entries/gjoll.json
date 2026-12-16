@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "ヘルの国へ向かう道にある川で、金でおおわれた橋がかかります。橋の番人の巨人の娘モーズグズは、ヘルモーズに、バルドルが昨日通ったことを告げたと語られます。",
-"secs": [],
+"secs": [["ヘルへの川","ギョッル川は、北欧神話で、死者の国ヘルヘイムへ向かう道にある、川です。『ギュルヴィたぶらかし』によれば、川には、金で、覆われた橋ギャッラルブルーが、架かっています。"],["橋の番人","橋は、巨人の女性、モーズグズが、守っています。バルドルの死後、神ヘルモーズが、使者として、この橋を渡り、バルドルを、取り戻そうと、ヘルのもとへ向かいました。"]],
 "rel": [["ゆかりの存在",[["ヘルヘイム","川の向こう","helheim"],["バルドル","ここを通った神","baldr"]]]],
 "src": "スノッリ『ギュルヴィたぶらかし』第49章。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a golden bridge over a roaring grey river under dim sky, northern mythology, original design not based on any manga, anime, film or game, no text. --ar 3:4",

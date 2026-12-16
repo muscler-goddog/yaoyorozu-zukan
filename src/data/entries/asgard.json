@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "『エッダ』では、アース神族が暮らす神々の世界です。人間の世界ミズガルズとは虹の橋ビフレストで結ばれ、橋はヘイムダルが見張ります。オーディンの館ヴァルハラをはじめ、神々の館が建ち並ぶとされます。",
-"secs": [],
+"secs": [["神々の国","アースガルズは、北欧神話で、アース神族が、住む世界です。スノッリの『ギュルヴィたぶらかし』によれば、虹の橋ビフレストで、人間の世界ミズガルズと、つながっています。"],["城壁","アース神族は、巨人の石工に、城壁を、築かせようとして、期限内に完成させたら、報酬を渡すという、約束をしました。石工の馬スヴァジルファリのおかげで、完成しそうになり、神々は、策略で、約束を破ったと、語られます。"]],
 "rel": [["ゆかりの存在",[["オーディン","アース神族の長","odin"],["トール","アース神族の雷神","thor"],["ヘイムダル","橋の番人","heimdall"],["ヴァルハラ","オーディンの館","valhalla"],["ビフレスト","人間界への橋","bifrost"],["ミズガルズ","人間の世界","midgard"]]]],
 "src": "『エッダ』（スノッリの『ギュルヴィたぶらかし』ほか）。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a golden fortress city on a cloud-high plateau, a rainbow bridge descending, northern light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

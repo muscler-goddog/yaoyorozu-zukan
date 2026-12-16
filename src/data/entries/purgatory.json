@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "小さな罪を清めるための、一時的な浄化の状態や場所です。ダンテの『神曲』では、七つの大罪を一つずつ清める七層の山として描かれ、頂上には地上楽園があります。",
-"secs": [],
+"secs": [["清めの場所","煉獄は、カトリックの教えで、死後に、罪を清めてから、天国へ向かうとされる、場所です。1274年の第2リヨン公会議や、1439年のフィレンツェ公会議などで、教義として、確認されました。"],["ダンテの煉獄","ダンテの『神曲』の「煉獄篇」は、煉獄を、七つの環（傲慢、嫉妬、憤怒、怠惰、貪欲、暴食、色欲）を持つ、山として、描きました。"]],
 "rel": [["ゆかりの存在",[["天国","行き先","heaven_christ"],["辺獄","別の境","limbo"]]]],
 "src": "ダンテ『神曲』煉獄篇。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a terraced mountain of seven ledges with soft purifying light rising toward a garden, Dante-inspired, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "仏教の宇宙観で、欲界の六つの天の二番目にあたります。須弥山のてっぺんにあり、中央に帝釈天、四方に八つずつ、あわせて三十三の天があるとされます。釈迦が亡き母のために、この天で教えを説いたという伝えがあります。",
-"secs": [],
+"secs": [["三十三天","忉利天（とうりてん）は、仏教の宇宙観で、須弥山の頂上にある天です。サンスクリット語で、「三十三（トラーヤストリンシャ）」を意味し、三十三天とも呼ばれます。帝釈天（インドラ）が、中心の城に住み、四方に八天ずつ、三十二の神が、住むとされます。"],["摩耶夫人への説法","仏伝によれば、釈迦は、亡くなった母の摩耶夫人に、教えを説くため、忉利天に昇り、三か月の間、説法したと語られます。のちに、三道の宝階で、地上に、降りたとも、伝えられます。"]],
 "rel": [["ゆかりの存在",[["帝釈天","主","taishaku"],["釈迦如来","母のために説法したと伝わる","shaka"],["須弥山世界","忉利天のある世界","shumisen"]]]],
 "src": "『倶舎論』、『阿含経』、『摩訶摩耶経』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a golden palace city on a mountain summit above the clouds with thirty-three towers, Buddhist heavenly realm, original design not based on any manga, anime, film or game, no text. --ar 3:4",

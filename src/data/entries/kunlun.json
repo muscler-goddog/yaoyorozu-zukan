@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "中国の神話や道教で、西の果てにそびえる聖なる山です。不老不死をつかさどる西王母が住み、食べると長生きできる桃（蟠桃）がなると語られます。『山海経』『淮南子』などにあらわれます。",
-"secs": [],
+"secs": [["西王母の山","崑崙山は、中国神話で、西方の果てにある、聖なる山です。『山海経』には、西王母が、この山に住み、豹の尾と、虎の歯をもつ姿と、記されます。"],["不死の桃","のちの伝承では、西王母は、不老不死の桃を、育てる女神として、語られます。『穆天子伝』には、周の穆王が、西へ旅して、西王母と、会ったと記されます。"]],
 "rel": [["ゆかりの存在",[["西王母","山の主","seioubo"],["東王公","対をなす仙人","toukou"],["玉皇大帝","道教の最高神","gyokkotei"]]]],
 "src": "『山海経』『淮南子』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a jade mountain with peach trees amid immortal mists, Chinese gongbi painting, original design not based on any manga, anime, film or game, no text. --ar 3:4",

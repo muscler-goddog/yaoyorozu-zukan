@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "黄泉から逃げた伊邪那岐命が、追ってくる黄泉軍に桃の実を三つ投げて撃退し、最後は千引の石を坂の中央に引き据えて道を断ちました。この石を挟んで二神が別れの言葉を交わします。",
-"secs": [],
+"secs": [["黄泉との境","黄泉比良坂は、『古事記』で、この世と、黄泉の国の境にある、坂です。イザナギは、黄泉から、逃げ帰るとき、この坂の麓で、桃の実を投げて、追ってきた、黄泉の軍勢を、退けました。"],["千引の岩","イザナギは、千人で引くほどの、大岩（千引の岩）で、坂をふさぎ、岩を挟んで、イザナミと、別れの言葉を、交わしました。イザナミは「あなたの国の人を、一日に千人、絞め殺そう」と言い、イザナギは「それなら、私は、一日に千五百の産屋を、建てよう」と答えました。"]],
 "rel": [["ゆかりの存在",[["伊邪那岐命","逃げた夫","izanagi"],["伊邪那美命","黄泉の主","izanami"],["黄泉の国","坂の先","yomi"]]]],
 "src": "『古事記』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a steep stone slope between darkness and light with a great boulder and peach trees, Japanese myth, original design not based on any manga, anime, film or game, no text. --ar 3:4",

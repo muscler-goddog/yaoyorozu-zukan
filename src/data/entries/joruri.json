@@ -18,7 +18,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "『薬師経』が説く、東の方角にある仏の国です。大地が青い瑠璃でできていて、薬師如来がここで教えを説いています。薬師如来が仏になる前に立てた十二の誓い（十二大願）には、病をいやし、人々の苦しみを除くことが含まれます。",
-"secs": [],
+"secs": [["瑠璃の浄土","東方浄瑠璃世界は、薬師如来が治める、東方の浄土です。『薬師如来本願功徳経』によれば、この世界は、瑠璃でできており、極楽世界に、似て美しい国とされます。"],["十二の大願","薬師如来は、菩薩だったころに、十二の大願を、立てました。病気を癒し、貧しい人を、助けるなどの、現世での救いを、誓うもので、日本では、病気平癒の、信仰を、集めました。"]],
 "rel": [["ゆかりの存在",[["薬師如来","主","yakushi"],["日光菩薩","脇侍","nikko"],["月光菩薩","脇侍","gakko"],["極楽浄土","西方の浄土","gokuraku"]]]],
 "src": "『薬師如来本願功徳経』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a land of lapis-blue ground with pillars of lapis and crystal under morning light, serene Buddha realm, original design not based on any manga, anime, film or game, no text. --ar 3:4",

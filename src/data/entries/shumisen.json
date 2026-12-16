@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "仏教の宇宙観では、須弥山を中心に九山八海が同心円状に囲み、その外側の海に四つの大陸があります。私たち人間は南の閻浮提（南贍部洲）に住むとされます。頂上には帝釈天の忉利天、山腹には四天王がいます。",
-"secs": [],
+"secs": [["世界の中心","須弥山は、古代インドの宇宙観で、世界の中心に、そびえる山です。仏教に取り入れられ、『倶舎論』などによれば、海の上に、高さ8万由旬の山があり、周りを、七つの金の山と、海が囲み、四つの大陸（四大洲）が、浮かびます。"],["南の大陸","四つの大陸のうち、南にある贍部洲（閻浮提）が、人間の住む世界とされます。須弥山の頂上には、忉利天があり、日月は、山の中腹を、巡るとされます。"]],
 "rel": [["ゆかりの存在",[["忉利天","山頂の天","tori_ten"],["帝釈天","頂上の主","taishaku"],["持国天","東を守る","jikoku"],["増長天","南を守る","zocho"],["広目天","西を守る","komoku"],["毘沙門天","北を守る","bishamon"],["三千大千世界","須弥山世界が集まった大きな世界","sanzendaisen"]]]],
 "src": "『倶舎論』『長阿含経』世記経。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a colossal cosmic mountain rising from an ocean with concentric rings of mountains and four continents, Buddhist cosmology painting, original design not based on any manga, anime, film or game, no text. --ar 3:4",

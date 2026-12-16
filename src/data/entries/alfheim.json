@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "『グリームニルの歌』には、フレイが幼いころ、歯が生えた祝いにアルフヘイムを贈られたと語られます。光のエルフは太陽より美しいと『ギュルヴィたぶらかし』に書かれます。",
-"secs": [],
+"secs": [["エルフの国","アルフヘイムは、北欧神話で、光のエルフ（リョースアールヴ）が、住む世界です。『グリームニルの歌』5節によれば、神々は、フレイが、はじめて歯が生えたときの祝いとして、アルフヘイムを、贈りました。"]],
 "rel": [["ゆかりの存在",[["フレイ","治める","freyr"]]]],
 "src": "『グリームニルの歌』、『ギュルヴィたぶらかし』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a bright forest realm of luminous mist and silver trees, ethereal elves' land, northern mythology, original design not based on any manga, anime, film or game, no text. --ar 3:4",

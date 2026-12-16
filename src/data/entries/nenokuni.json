@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "須佐之男命が、母の国と慕って行くと言った国です。のちに大国主命が訪ねると、須勢理毘売と恋に落ち、須佐之男命が出す蛇の室、ムカデと蜂の室などの試練を受けます。",
-"secs": [],
+"secs": [["地下の国","根の国（根之堅州国）は、日本神話の、地下にある世界です。『古事記』によれば、須佐之男命は、母イザナミの住む「根の堅州国」へ、行きたいと、泣き叫んで、高天原を、追われました。"],["大国主神の試練","後に大国主神は、須佐之男命のいる根の国を、訪れ、須世理毘売と、結ばれます。須佐之男命は、蛇の室、ムカデと蜂の室、野の焼き討ちなど、試練を与えましたが、須世理毘売や、ネズミの助けで、乗り越えました。"]],
 "rel": [["ゆかりの存在",[["須佐之男命","主","susanoo"],["大国主命","試練を受けた","okuninushi"],["黄泉の国","同じとされる説も","yomi"]]]],
 "src": "『古事記』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a deep subterranean land of roots and shadowy halls with a thread of light, Japanese mythology, original design not based on any manga, anime, film or game, no text. --ar 3:4",

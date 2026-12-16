@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "冥界を取り巻く川で、神々の誓いに使われました。この水にかけた誓いは破れません。擬人化されたステュクスは、ティタン戦争でゼウスの味方をした女神でもあります。",
-"secs": [],
+"secs": [["誓いの川","ステュクス川は、ギリシャ神話の、冥界を巡る川です。ヘシオドスの『神統記』によれば、神々は、ステュクスの水にかけて、誓いを立て、偽りの誓いを立てた神は、一年間、息もできず、九年間、神々から、追放されます。"],["アキレウス","後世の伝承では、アキレウスの母テティスが、幼い息子を、ステュクスの水に浸して、不死身にしたが、踵を、持っていたため、そこだけが、弱点になったと語られます。この話は、古代ローマの詩人スタティウスの作品に、見えます。"]],
 "rel": [["ゆかりの存在",[["ハデスの冥界","川のある世界","hades_world"],["アケローン川","同じ冥界の川","acheron"],["レーテー川","同じ冥界の川","lethe"]]]],
 "src": "ヘシオドス『神統記』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a dark river winding around an underworld with silver mist, classical Greek mood, original design not based on any manga, anime, film or game, no text. --ar 3:4",

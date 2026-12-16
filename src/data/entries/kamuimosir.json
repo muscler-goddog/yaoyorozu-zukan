@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "アイヌの伝承で、神々（カムイ）が住む世界です。カムイは人の世界を訪れるとき、熊やふくろうなどの姿をまとって来ると語られます。人間の世界（アイヌモシリ）とは別の場所にありますが、神謡や昔話ではカムイの暮らしが人間のように描かれます。",
-"secs": [],
+"secs": [["神々の世界","カムイモシリは、アイヌの伝承で、神々（カムイ）が暮らす世界です。人間の世界（アイヌモシリ）と、対になって語られます。"],["神々の家","伝承では、カムイは、それぞれ、神の国に、人間と同じような家を、持って暮らしています。人間の世界に来るときは、クマや、フクロウなどの姿を、とり、人間に、肉や毛皮を、贈るとされます。"]],
 "rel": [["ゆかりの存在",[["ポクナモシリ","地の下の世界","pokunamosir"]]]],
 "src": "アイヌの神謡・昔話など口承文芸。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a mountain forest meadow at dawn where nature spirits gather, Ainu patterns, soft light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

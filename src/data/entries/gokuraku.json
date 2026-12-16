@@ -18,7 +18,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "『阿弥陀経』は、ここから西へ十万億の仏の国を過ぎたところに極楽という世界があり、阿弥陀仏が説法していると説きます。苦しみがなく、七つの宝でできた池や楼閣があり、蓮の花の上に生まれ変わるとされます。源信の『往生要集』（985年）以降、日本の浄土信仰の中心になりました。",
-"secs": [],
+"secs": [["西方の浄土","極楽浄土は、阿弥陀如来が、教えを説く、西方の世界です。『無量寿経』によれば、法蔵菩薩が、四十八の願を立て、その修行の末に、阿弥陀仏と、なって、極楽を、築いたと語られます。"],["念仏","『無量寿経』の第十八願は、心から信じて、「南無阿弥陀仏」と、念仏する者を、極楽に、往生させるという、誓いです。法然や親鸞が、この願を、浄土教の中心に、置きました。"]],
 "rel": [["ゆかりの存在",[["阿弥陀如来","主","amida"],["勢至菩薩","脇侍","seishi"],["観音菩薩","脇侍","shokannon"]]]],
 "src": "『無量寿経』『観無量寿経』『阿弥陀経』、源信『往生要集』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a jeweled lotus pond with golden pavilions and trees of seven treasures under pink-gold light, Buddhist paradise painting, original design not based on any manga, anime, film or game, no text. --ar 3:4",

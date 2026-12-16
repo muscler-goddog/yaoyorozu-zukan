@@ -16,7 +16,7 @@
 "cards": [["豊","豊かさ","力強い恵み","#2a2a2a"],["商","商売繁盛","豊かさ","#c99a00"],["健","健康","心と体","#3f9b3a"]],
 "gnote": "神使は、神さまの使いとして大切にされてきた動物です。どの動物がどの神の使いかは、神社や神話ごとの言い伝えによります。",
 "lead": "体の模様などの特別なしるしをもつ一頭の牡牛が選ばれ、神殿で大切に飼われました。死ぬと手厚くミイラにされ、サッカラの地下墓所セラペウムに葬られました。ギリシャの歴史家ヘロドトスも、その見分け方を書き残しています。",
-"secs": [],
+"secs": [["聖なる牡牛","アピスは、古代エジプトの、メンフィスで、まつられた、聖なる牡牛です。創造神プタハの、生きた化身とされました。ヘロドトスの『歴史』第3巻には、額に白い三角の模様がある、黒い牛が、アピスに選ばれたと、記されます。"],["セラペウム","死んだアピス牛は、ミイラにされ、メンフィス近郊のサッカラの、地下墓所セラペウムに、葬られました。後の時代の、ギリシャとエジプトの神、セラピスの名は、「オシリス・アピス」に由来します。"]],
 "rel": [["ゆかりの存在",[["プタハ","仕える神","ptah"],["オシリス","死後に結びついた神","osiris"]]]],
 "src": "古代エジプトの神殿碑文・『死者の書』、大英博物館・メトロポリタン美術館の収蔵品解説。ヘロドトス『歴史』巻3。",
 "prompt": "sacred messenger animal, gold leaf mythological painting, ancient Egyptian art style painting with gold and lapis, Apis, a sacred black bull with a white triangle on its forehead and a sun disk between its horns, temple of Memphis, original design not based on any manga, anime, film or game, no text. --ar 3:4",

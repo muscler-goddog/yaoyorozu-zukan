@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "阿閦如来が仏になる前に怒りのない心を誓い、その結果できたとされる国です。『維摩経』では、維摩居士が妙喜世界からこの世界へ来た者だと説かれます。阿弥陀の極楽より古い浄土信仰とも考えられています。",
-"secs": [],
+"secs": [["阿閦仏の浄土","妙喜世界（アビラティ）は、阿閦如来が、治める東方の浄土です。『維摩経』では、維摩居士が、もとは、妙喜世界の人で、この世に、現れたと語られます。"]],
 "rel": [["ゆかりの存在",[["阿閦如来","主","ashuku"],["極楽浄土","西方の浄土","gokuraku"]]]],
 "src": "『阿閦仏国経』『維摩経』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a still blue-gold buddha land with clear water and unshakable mountains, calm light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

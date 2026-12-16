@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "仏教では、生き物は生前の行い（業）に応じて六つの世界のどこかに生まれ、死ぬとまた別の世界に生まれ変わるとされます。六道を離れることが、さとりであり解脱です。日本では、六道の苦しみを救うとされる六地蔵が各地に祀られています。",
-"secs": [],
+"secs": [["六つの世界","六道は、仏教で、迷う者が、生まれ変わりを繰り返す、六つの世界です。地獄、餓鬼、畜生、修羅（阿修羅）、人、天の六つで、行いの結果によって、どこに生まれ変わるかが、決まるとされます。"],["『往生要集』","平安時代の僧、源信が、985年に著した『往生要集』は、六道の中でも、地獄と極楽の様子を、詳しく描き、日本人の、死後観に、大きな影響を与えました。"]],
 "rel": [["ゆかりの存在",[["地蔵菩薩","六道を巡って救う","jizo"],["阿修羅","修羅道の主","ashura"],["餓鬼","餓鬼道の住人","gaki"],["八大地獄","地獄道","hachidai"],["三界","六道を含む世界","sangai"]]]],
 "src": "『倶舎論』、源信『往生要集』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a wheel of six realms in a circle rendered in Buddhist painting, serene and symbolic, original design not based on any manga, anime, film or game, no text. --ar 3:4",
