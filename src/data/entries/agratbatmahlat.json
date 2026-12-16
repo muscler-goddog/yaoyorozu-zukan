@@ -16,7 +16,7 @@
 "cards": [],
 "gnote": {"$ref":"DNOTE"},
 "lead": "ユダヤの伝承に登場する悪魔で、サマエルの四人の妻の一人とされます。ほかの三人はリリス、ナアマ、マハラトです。タルムード（ペサヒーム112b）では、18万の破壊の天使とともに、火曜と金曜の夜に外へ出るので、その夜に一人で出歩いてはならないとされます。かつては毎日いたものの、賢者ハニナ・ベン・ドサとアバイにより、活動をこの夜に限られたとされています。バヒヤ・ベン・アシェルによれば、四つの節目（夏至・冬至・春分・秋分）の一つを支配し、日没から真夜中までを治めます。ゾーハルでは破壊の軍勢の長であり、ソロモン王が四人の悪魔の女王を支配できたとも伝わります。伝説では、夢の中でダビデと交わり、アスモデウスを産んだといいます。",
-"secs": [],
+"secs": [["四人の女王","アグラト・バト・マハラトは、ユダヤ教の伝承の中で、悪霊の、四人の女王の一人とされる存在です。バビロニア・タルムードの『ペサヒーム』112bに、名が見えます。"],["夜に出る","タルムードによれば、アグラトは、十八万の、悪霊の軍勢を率いて、夜に現れ、安息日の前夜と、水曜の夜に、とくに力を持つとされます。ラビたちは、水曜の夜の、外出を戒めました。"]],
 "rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["サマエル","夫とされる悪魔","samael"],["リリス","同じ四人の女王の一人","lilith"],["アスモデウス","産んだとされる悪魔","asmodeus"]]]],
 "src": "英語版Wikipedia「Agrat bat Mahlat」、タルムード、ゾーハル。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, a veiled female demon queen riding a night chariot at the head of a dark host above rooftops, crescent moon, no seals or sigils, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "ドイツ語圏のアルプスやスロベニアの民間伝承に出てくる女の存在です。クリスマスから公現祭までの12日間の真冬の夜に家々を巡り、糸紡ぎが終わっているかを確かめます。怠け者や断食を破った者を罰し、勤勉な者には報いるとされ、穀物の実りにも影響すると考えられました。チロルでは「しわだらけの顔で、鉤鼻の小さな老婆」と描かれ、古い記述では、白鳥やガチョウのような大きな足を一つもつといいます。洗礼を受けなかった子の魂が付き従うともいわれます。今も「ペルヒテンラウフ」の祭りが主にザルツブルクの山間部で行われ、牙や尾をもつ醜い姿の「シャッハペルヒテン」と、高い頭飾りの美しい姿の「シェーンペルヒテン」が練り歩きます。",
-"secs": [],
+"secs": [["冬至の頃の女神","ペルヒタは、アルプス地方の民間伝承で、冬至の前後、「十二夜」の間に、家々を巡る女神です。バイエルンやオーストリアなどで、伝承が知られます。"],["怠け者を罰する","民話では、ペルヒタは、勤勉な人には、贈り物を、与え、怠け者には、罰を与えるとされます。特に、紡ぎ仕事を、年内に終えることが、求められたと伝えられます。現在も、アルプス地方で、ペルヒタの仮面行列が、行われています。"]],
 "rel": [["ゆかりの存在",[["ワイルドハント","共に語られる冬の一団","wildhunt"]]]],
 "src": "英語版Wikipedia「Perchta」、ヤーコプ・グリム『ドイツ神話学』。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Victorian storybook illustration style, eerie but not gory, an old woman with a hooked nose and one large goose foot entering a snowy Alpine cottage at midwinter, a spinning wheel, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

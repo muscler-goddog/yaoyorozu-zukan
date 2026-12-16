@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "加藤曳尾庵の随筆『我衣』に記された妖怪です。1819年、肥前国の浜辺に、二本の角と人の顔をもつ長さ約6mの魚のようなものが現れ、「われは龍宮からの使い、神社姫である。7年は豊作が続くが、その後コロリという病がはやる。わが写し絵を見れば難を逃れ、長生きできる」と語ったといいます。その絵は刷られて売り歩かれ、多くの家で大切にされました。",
-"secs": [],
+"secs": [["予言する人魚","神社姫は、江戸時代後期の文政2年（1819年）ごろ、肥前国（長崎県・佐賀県）の海に現れたと、瓦版に伝えられる、人魚のような姿の妖怪です。顔は美しい女性で、体は魚の、姿をしています。"],["龍宮の使い","瓦版によれば、自分を龍宮の使いと名乗り、「これから、豊作が続くが、疫病も流行る。私の姿を写して見せよ」と告げて、海へ去ったとされます。アマビコと同じく、予言と、疫病除けの、絵の信仰が、結びついた妖怪です。"]],
 "rel": [["ゆかりの存在",[["人魚","人魚の仲間とされる","ningyo"],["アマビエ","同じく姿絵がお守りになる予言の妖怪","amabie"],["アマビコ","同じく予言する妖怪","amabiko"]]]],
 "src": "加藤曳尾庵『我衣』（江戸時代）、水野皓山『以文会随筆』、国立歴史民俗博物館蔵「姫魚」図。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Jinja-hime, a long luminous fish with a serene human face and two small horns, crimson belly and a three-pronged sword tail, rising from waves at a moonlit shore, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [],
 "gnote": {"$ref":"DNOTE"},
 "lead": "新約聖書の福音書に出てくる、ある人にとりついた悪霊が名乗った名前です。墓場に住み、鎖も効かないほど暴れていた男にイエスが名を尋ねると、「名はレギオン。大勢だから」と答えました。レギオンはローマ軍の「軍団」を意味する言葉で、多くの悪霊が一つの身体に宿っていたことを表します。イエスが悪霊たちを追い出すと、近くの豚の群れに入り、豚は湖になだれ落ちたと語られます。",
-"secs": [],
+"secs": [["大勢","レギオンは、新約聖書の『マルコによる福音書』5章に出てくる、悪霊の名乗った名前です。ゲラサ人の地で、イエスが、墓場に住む男に、名を尋ねると、「われわれは大勢なので、レギオンと言います」と答えました。"],["豚の群れ","悪霊たちは、豚の群れに、入ることを願い、イエスが許すと、二千匹ほどの豚が、湖に、なだれ込んで、溺れ死にました。「レギオン」は、ローマ軍の、軍団を表す言葉で、占領への、抵抗を、示すとする解釈もあります。"]],
 "rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["サタン","悪魔の王","satan"],["ベルゼブブ","悪霊たちの頭とされる悪魔","beelzebub"]]]],
 "src": "新約聖書『マルコによる福音書』5章1〜20節、『ルカによる福音書』8章26〜39節。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, a haunted man among rocky tombs by a lake at night, many shadowy faces rising from him, a distant herd of swine, no seals or sigils, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

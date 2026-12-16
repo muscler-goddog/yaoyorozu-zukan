@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "アイルランドやスコットランドの伝承で、丘や古い塚の中にすむ妖精の民です。ミール族に敗れたダーナ神族が地下の世界に移り住んだものと語られます。人は彼らを恐れ敬い、名前を直接呼ばず「よき人々」などと呼びました。バンシー（シーの女）も彼らの一員とされます。",
-"secs": [],
+"secs": [["丘の民","アオス・シーは、アイルランドとスコットランドの、伝承に出てくる、妖精の民です。「シー（sídh）」と呼ばれる、古墳や丘の中に、住むとされます。"],["神々の末裔","アイルランド神話の、ダーナ神族が、ミレシウス族に、敗れた後、地下の世界に、移り住み、アオス・シーになったと語られます。人びとは、彼らを、敬意を込めて「良き人びと」などと、婉曲に呼びました。"]],
 "rel": [["ゆかりの存在",[["バンシー","丘の民の女","banshee"],["ダグザ","地下に移ったダーナ神族の神","dagda"],["フェアリー","西洋の妖精","fairy"]]]],
 "src": "アイルランドの伝承、W. B. イェイツ編『アイルランドの妖精物語と民話』。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Victorian fairy painting style, Aos Si, shining fairy folk emerging from a grassy hill mound under moonlight in Ireland, a glowing doorway, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "月にいるとされる男の妖怪です。中国では、月で桂の木を切り続ける呉剛の伝説があり、日本の『絵本百物語』には、月の中の隅を俗に桂男と呼ぶとあります。長く見ていると、桂男が手を出して見る者を招き、招かれた者は寿命が縮むと伝えられます。中国の意味から転じて、美男を指す言葉にもなりました。月の神ツクヨミが保食神を殺したという日本神話と結びつき、月に死のイメージが加わったという解釈もあります。",
-"secs": [],
+"secs": [["月の桂","桂男は、月の中に見える男で、長く月を見ていると、桂男が、手招きして、寿命を縮めるといわれます。月に生える、桂の木と結びついた伝承で、中国では、月に桂の木があり、呉剛という男が、切り続けるという話があります。"],["石燕の絵","日本では、鳥山石燕が、桂男を妖怪として描きました。月を見るのは、よいが、見すぎてはいけないという、戒めともいわれます。"]],
 "rel": [["ゆかりの存在",[["月読命","月の神","tsukuyomi"]]]],
 "src": "『絵本百物語』『山海経』『酉陽雑俎』、日本語版Wikipedia「桂男」。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Japanese yokai painting in the style of Edo-period ukiyo-e and Toriyama Sekien, ink and muted mineral colors, eerie but gentle, Katsura-otoko, a pale man reaching out a hand from the shadow on the moon beside a laurel tree, a person gazing up at night, ukiyo-e style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

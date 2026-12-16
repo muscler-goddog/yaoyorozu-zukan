@@ -16,7 +16,7 @@
 "cards": [],
 "gnote": {"$ref":"DNOTE"},
 "lead": "バビロニア神話に登場する病気の悪霊・魔神で、バビロニアとアッシリアで広く知られていました。人に熱病や黄疸をもたらすとされ、ラマシュトゥ、ラバスなどと同じ一群の悪霊の一柱です。名称は男性形の語尾をもちますが、しばしば女神として描かれます。",
-"secs": [],
+"secs": [["熱病の悪霊","アッハーズは、バビロニアなどで、知られた、熱病や、黄疸をもたらす、悪霊です。名は、アッカド語で、「捕らえる者」を意味します。"],["呪文","病をもたらす悪霊は、呪文で、追い払われました。メソポタミアの医療は、薬草などの治療と、呪術師による、儀式を、あわせて、行いました。"]],
 "rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["ラマシュトゥ","同じ一群の悪霊","lamashtu"]]]],
 "src": "日本語版Wikipedia「アッハーズ」。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, a feverish demon with a burning red haze hovering over a sick bed in a Babylonian house, clay tablets nearby, no seals or sigils, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

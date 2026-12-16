@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "フィリピンの民間伝承に出てくる、木に住む巨人です。語源は、アラビア語の「カーフィル」からスペイン語の「cafre」を経たとされ、スペイン人が先住民のネグリトに使った言葉でした。背が高く、色が黒く、毛深くて筋肉質で、腰布（バハグ）を身につけ、姿を消す帯を巻くという話もあります。夜行性で、大きな葉巻を吸い、蛍はその葉巻の火の粉だといわれます。アカシア、マンゴー、竹、バレテなどの、実のならない木の上に座り、悪戯をしたり、旅人を迷わせたりします。木を切り倒されると復讐することもあります。人と親しくなる話や、好きになった女性を追う話があり、願いを叶える魔法の白い石をもつ話もあります。",
-"secs": [],
+"secs": [["葉巻を吸う巨人","カプレは、フィリピンの民間伝承に出てくる、大きな木に棲む、毛深い巨人です。いつも、大きな葉巻を吸っていて、木の下で、人が迷うのは、カプレのしわざだと、いわれます。"],["大木の主","カプレは、マンゴーやバナナなどの、古い大きな木に宿るとされ、人に危害を加えるより、人を迷わせるいたずらが、多いと語られます。"]],
 "rel": [],
 "src": "英語版Wikipedia「Kapre」、C・フランシスコ「国土の神話的怪物」（1955年）、M・L・タン（2008年）ほか。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Victorian storybook illustration style, eerie but not gory, a tall dark hairy giant in a loincloth smoking a huge cigar on a branch of a lightning-scarred acacia tree at night, fireflies, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

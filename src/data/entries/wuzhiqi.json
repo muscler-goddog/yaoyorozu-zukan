@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "中国の淮水に住み、人々に害をなしたとされる水の怪物です。『太平広記』巻467の「李湯」に登場し、禹による退治の記録は、『古岳瀆経』にあったとされます。猿に似た姿で、頭は白く、体は青く、首を100尺ほども伸ばし、力は象の大群より強く、動作は非常に敏捷だったといいます。禹の臣下が何度も鎮めようとして失敗し、最後に庚辰が太い縄と金の鈴をつけて、亀山に封じたとされます。宋代から広まり、戯曲などを通じて知られるようになりました。猿の姿や能力、山に封じられた点などから、『西遊記』の孫悟空の原型の一つではないかと、古くから考えられています。",
-"secs": [],
+"secs": [["淮水の怪物","無支祁は、中国の伝説の、淮水に棲む怪物です。猿に似た姿で、水を、あふれさせて、人びとを苦しめたと語られます。唐の時代の伝奇小説『古岳瀆経』に、禹が、これを捕らえた物語があります。"],["孫悟空の原型","後世、孫悟空のもとになった、妖怪とする説が、あります。長い鎖で、淮水の、亀山の下に、封じられたと語られます。"]],
 "rel": [],
 "src": "『太平広記』『古岳瀆経』、日本語版Wikipedia「無支祁」。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Traditional East Asian painting style with ink and mineral pigments, mythic and eerie but gentle, a white-headed blue-bodied ape-like water monster with a long stretching neck bound by a thick rope and golden bells at the foot of a mountain, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

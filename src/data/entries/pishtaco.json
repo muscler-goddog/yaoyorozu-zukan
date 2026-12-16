@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "ペルーやボリビアのアンデス地方で語られる、怪人の伝承です。白人やメスティーソの男の姿で、長いナイフを持つことがあるとされます。先住民を狙い、その体から脂肪を取り出すといいます。首を落とす、腹を裂く、体を切り分けるなどの方法のほか、魔法の粉で気絶させ、肛門から脂を抜くと、数日のうちに致命的な病気になるともいわれます。夜に襲う、または道で一人旅の者を待ち伏せるとされます。ホセ・マリア・アルゲダスの短編に「ロス・ピシュタコス」があります。",
-"secs": [],
+"secs": [["脂肪を奪う男","ピシュタコは、アンデス地方（ペルー、ボリビア）で、語られる、先住民の脂肪を、奪うとされる、白人の男の怪人です。人を殺して、脂肪を、取り、機械の潤滑油や、薬にするといわれます。"],["植民地の記憶","この伝承は、スペインの植民地時代の、搾取の記憶を反映すると、人類学者らは、指摘しています。現代でも、外部の人間に対する、不信を、表す物語として語られます。"]],
 "rel": [],
 "src": "英語版Wikipedia「Pishtaco」、A・カネッサ、M・ウェイスマンテルらの研究。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Victorian storybook illustration style, eerie but not gory, a tall shadowy man with a long knife waiting on a lonely Andean mountain road at night, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

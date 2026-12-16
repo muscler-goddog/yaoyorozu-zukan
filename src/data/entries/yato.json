@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "『常陸風土記』の行方郡の条に見える、蛇の姿をした神です。蛇の身で頭に角があり、郡家の周辺の原野や、郡家の西の谷に現れたとされます。その姿を見た者は、一族もろとも滅びると伝えられました。説話の舞台は、現在の茨城県行方市の玉造や麻生の辺りとされます。蛇神は水神の表象とされることが多く、夜刀神への祭祀は、稲作に関わる水利の管理と関係するとの見方があり、志田諄一は、地域の農耕を左右する国魂神としての性格を指摘しています。",
-"secs": [],
+"secs": [["常陸国風土記の蛇","夜刀神は、『常陸国風土記』の行方郡の条に出てくる、角のある蛇の姿の神です。見た者は、一族が滅ぶとされ、人びとは恐れて、逃げたと記されます。"],["神と人の境","継体天皇の時代に、箭括氏麻多智が、谷の葦原を開墾し、田を作ろうとしました。夜刀神が、邪魔をしたため、麻多智は、武器を持って、蛇を追い払い、山の入り口に、境界の杭を立てて、「ここから上は神の地、下は人の田」と宣言しました。人と神との、土地の分け方を語る、古い伝承です。"]],
 "rel": [],
 "src": "『常陸風土記』行方郡、日本語版Wikipedia「夜刀神」。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Japanese yokai painting in the style of Edo-period ukiyo-e and Toriyama Sekien, ink and muted mineral colors, eerie but gentle, Yato-no-kami, a horned serpent god rising from a marshy valley under dark reeds in ancient Hitachi, ukiyo-e style, mystical, original design not based on any manga, anime, film or game, no text. --ar 3:4",

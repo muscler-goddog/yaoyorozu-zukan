@@ -16,7 +16,7 @@
 "cards": [],
 "gnote": {"$ref":"DNOTE"},
 "lead": "『アヴェスター』のティル・ヤシュトで、雨をもたらすシリウスの星の神ティシュトリヤと戦う干ばつの悪魔です。白い馬の姿のティシュトリヤと黒い馬の姿のアパオシャは海辺で三日三晩戦い、はじめはアパオシャが勝ちましたが、人々の祈りと供え物で力を得たティシュトリヤが勝ち、雨が大地にもたらされました。",
-"secs": [],
+"secs": [["干ばつの悪魔","アパオシャは、ゾロアスター教の、旱魃（日照り）の悪魔です。『アヴェスター』の「ティシュトリヤ・ヤシュト」に、描かれます。"],["黒い馬","雨をもたらす星ティシュトリヤは、白い馬の姿、アパオシャは、黒い馬の姿で、海の上で、戦います。最初、ティシュトリヤは、負けますが、供養を受けて、力を得て、勝利し、雨が、大地を潤します。"]],
 "rel": [["ゆかりの存在",[["ティシュトリヤ","戦う雨の星の神","tishtrya"],["アーリマン","悪の霊","ahriman"]]]],
 "src": "『アヴェスター』ティル・ヤシュト（ヤシュト8）。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Apaosha, a gaunt black hairless stallion demon of drought on a cracked dry shore, a white horse of rain approaching, original design not based on any manga, anime, film or game, no text. --ar 3:4",

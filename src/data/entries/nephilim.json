@@ -16,7 +16,7 @@
 "cards": [],
 "gnote": {"$ref":"DNOTE"},
 "lead": "旧約聖書の『創世記』6章に、「神の子ら」が人間の娘たちのもとに入って産ませた子として語られる種族です。名前の意味は「（天から）落ちてきた者たち」とされ、一般には巨人と解釈されます。『民数記』には、カナンの地にいた巨人として登場します。外典『ヨベル書』や『エノク書』では、「神の子ら」を天から降りた天使（堕天使）とし、その子らが地上に暴虐をもたらしたと語られます。善悪をそなえた悪魔というより、堕天使と人間の間に生まれた存在として知られます。",
-"secs": [],
+"secs": [["巨人たち","ネフィリムは、旧約聖書の『創世記』6章4節に出てくる、巨人の種族です。「神の子ら」が、人の娘たちのところへ、入って、産ませた子で、「昔の勇士、名のある者」とされます。"],["エノク書","外典の『エノク書』では、天から降りた、見張りの天使たちが、人の娘と交わり、巨人が生まれたと詳しく語られます。『民数記』13章には、ネフィリムの末裔とされる、アナク人の話も、出てきます。"]],
 "rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["シェムハザ","『エノク書』で人間の娘と交わった堕天使の長","shemhazai"],["サマエル","堕天使とされる天使","samael"],["メタトロン","『エノク書』のエノクが天使になった姿","metatron"]]]],
 "src": "旧約聖書『創世記』6章1〜4節、『民数記』13章32〜33節、『ヨベル書』7章、『エノク書』。日本語版Wikipedia「ネフィリム」。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, a towering giant standing on a ruined plain beneath a stormy sky, fallen angels fading in the clouds, no seals or sigils, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

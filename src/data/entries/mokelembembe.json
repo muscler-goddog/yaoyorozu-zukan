@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "コンゴ川流域に住むとされる、水辺の怪物です。いくつかのバンツー系の神話で、爬虫類、霊、竜脚類に似た動物などとして語られます。ロイ・マッカルの目撃証言では、蛇のような頭、長く細い尾、ゾウかカバほどの体をもち、後脚には3本の爪があり、赤茶色で、首にオンドリのような襟飾りがあるとされます。草食で、日中に岸に上がって植物を食べ、川岸の粘土に洗い出された洞穴に住むといいます。近づく丸木舟は「運命づけられ」、船を襲って乗員を殺しますが、食べないと語られます。最初の報告は、ドイツ人大尉ルートヴィヒ・フォン・シュタイン・ツー・ラウスニッツによるもので、1913年のことです。多くの科学者は存在を疑い、クロサイが元だろうとされています。",
-"secs": [],
+"secs": [["コンゴの未確認動物","モケーレ・ムベンベは、コンゴ川流域の、リクアラ地方の、伝承に出てくる、水辺の、大きな生き物です。竜脚類のような、姿とされます。"],["探検","1980年代に、アメリカの探検家ロイ・マッカルらが、コンゴのテレ湖へ、調査に向かいましたが、決定的な証拠は、得られませんでした。現在も、未確認動物として、語られています。"]],
 "rel": [],
 "src": "英語版Wikipedia「Mokele-mbembe」、ウィリー・レイ『肺魚とユニコーン』（1941年）、ロイ・マッカル（1987年）ほか。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Victorian storybook illustration style, eerie but not gory, a reddish-brown long-necked creature with a frill emerging from a misty Congo river near a canoe, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

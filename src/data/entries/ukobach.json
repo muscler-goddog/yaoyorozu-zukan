@@ -16,7 +16,7 @@
 "cards": [],
 "gnote": {"$ref":"DNOTE"},
 "lead": "『地獄の辞典』で、いつも体が燃えている姿で現れる下級の悪魔とされます。花火と揚げ物を発明したといわれ、地獄の大きなかまの油の番をしているとされます。1863年版の挿絵では、フライパンと火かき棒を持った姿で描かれました。",
-"secs": [],
+"secs": [["火の悪魔","ウコバクは、地獄の火を、絶やさないよう、保つとされる悪魔です。『地獄の辞典』に、挙げられ、炎に包まれた体で、描かれます。"],["料理人","『地獄の辞典』では、ウコバクは、地獄の鍋の下の火を、絶やさず、煮え立つ油の中で、罪人を、揚げ続ける、地獄の料理人のような存在とされます。"]],
 "rel": [["ゆかりの存在",[["ベルゼブブ","地獄の主の一人","beelzebub"],["ヤン・ガン・イ・タン","悪魔","yanganytan"]]]],
 "src": "コラン・ド・プランシー『地獄の辞典』（1818年、1863年版の挿絵）。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, 19th-century French engraving style, Ukobach, a small imp with a flaming body holding a frying pan and a poker beside an infernal cauldron, humorous rather than frightening, original design not based on any manga, anime, film or game, no text. --ar 3:4",

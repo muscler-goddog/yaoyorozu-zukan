@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "スコットランド高地に伝わる、胸に白いぶちのある大きな黒猫の妖精です。亡くなった人の魂を、神さまのもとへ行く前に奪うと考えられ、葬儀の前の夜は遺体の部屋で火をたかず、なぞなぞや音楽で猫の気をそらしながら見守りました。サウィンの夜にミルクを置いておく家には祝福を与え、置かない家の牛の乳を枯らすとも言われました。",
-"secs": [],
+"secs": [["黒い妖精の猫","ケット・シーは、スコットランド高地の、伝承に出てくる、胸に白い斑のある、大きな黒猫の妖精です。人間を化かすといわれ、魔女が、変身した姿だという話もあります。"],["ミルクの皿","サウィンの夜に、人びとは、ケット・シーのために、ミルクの皿を、置いて、機嫌を取ったと伝えられます。置かなければ、家畜の乳に、呪いが、かけられると言われました。"]],
 "rel": [["ゆかりの存在",[["クー・シー","スコットランドの妖精の犬","cusith"],["猫又","日本の化け猫","nekomata"]]]],
 "src": "スコットランド高地の民間伝承、J. G. キャンベル『スコットランド高地と島々の迷信』。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Victorian fairy painting style, Cat Sith, a large black fairy cat with a white star on its chest sitting on a stone wall in the Highlands under moonlight, original design not based on any manga, anime, film or game, no text. --ar 3:4",

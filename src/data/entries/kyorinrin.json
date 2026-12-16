@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "経文が化けた付喪神で、鳥山石燕の『百器徒然袋』に、巻物がほどけて竜のような姿で舞い上がる様子が描かれています。解説では、経を読まずにしまいこんでおくと化けて出るという意味がこめられているとされ、学びを生かさないことへの戒めとも受けとられています。",
-"secs": [],
+"secs": [["経典の付喪神","経凛々は、読まれずに、しまい込まれた経文が、竜のような姿の付喪神になったものです。鳥山石燕の『画図百器徒然袋』（1784年）に描かれています。"],["名の響き","名の「凛々」は、経典の、凛とした響きを、連想させます。経典を粗末にするな、という戒めを、込めた妖怪といわれます。"]],
 "rel": [["ゆかりの存在",[["付喪神","道具の妖怪","tsukumogami"],["硯の魂","同じ画集の付喪神","suzurinotamashii"]]]],
 "src": "鳥山石燕『百器徒然袋』（1784年）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Ukiyo-e inspired yokai painting with muted colors, eerie but not gory, Kyorinrin, unrolled sutra scrolls forming a dragon-like creature with eyes, soaring out of a temple bookcase, original design not based on any manga, anime, film or game, no text. --ar 3:4",

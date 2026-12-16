@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "バリ島の伝承に出てくる、夜に頭と内臓だけが飛ぶ、怪異です。昼は普通の人間の姿で暮らし、夜になると、頭が内臓（心臓、肺、肝臓など）をぶら下げたまま体から離れて飛びます。通常の姿でも、異様に長い舌と大きな牙をもつとされます。妊婦のお腹の赤ん坊や新生児の血を飲むために探し、墓地で屍をあさり、豚などの動物にも変身するといいます。黒魔術を使う人間ともされ、その女王は、寡婦の魔女ランダです。長い舌と鋭い牙をもつ頭のレヤック像を、家の飾りとして吊るすこともあります。",
-"secs": [],
+"secs": [["バリ島の魔術師","レヤックは、バリ島の伝承に出てくる、夜に頭と内臓だけが、体から離れて飛ぶ、魔術師です。人に、病や死をもたらすと、恐れられています。"],["ランダとの関わり","バリの伝統演劇では、魔女ランダが、レヤックの、女王として登場します。善の聖獣バロンと、悪のランダの戦いは、バリ・ヒンドゥーの世界観を表す、演目です。"]],
 "rel": [["ゆかりの存在",[["ランダ","女王とされる魔女","rangda"],["バロン","対となる聖獣","barong"]]]],
 "src": "英語版Wikipedia「Leyak」。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Traditional East Asian painting style with ink and mineral pigments, mythic and eerie but gentle, a flying human head with entrails dangling, a long tongue and fangs, over a Balinese temple at night, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

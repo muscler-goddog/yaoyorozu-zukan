@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "江戸時代の怪談『稲生物怪録』で、魔王・山本五郎左衛門が主人公の稲生平太郎に語る中に名前が出てくる妖怪です。多くの絵巻では名前が出るだけですが、絵巻によって「真野」「真の」「しんの」など書き方が分かれています。宮地水位の『異境備忘録』では、魔界の13の棟梁の一人で、第6の魔王とされています。",
-"secs": [],
+"secs": [["魔王のひとり","神野悪五郎は、広島県三次市に伝わる『稲生物怪録』で、山本五郎左衛門が、自分とは別の魔王として、名を挙げる存在です。伝承では、神野悪五郎と山本五郎左衛門が、どちらが先に平太郎を驚かせるかを競い、悪五郎が先に挑みましたが、驚かせることができなかったと語られます。"],["語り継がれる魔王","江戸時代の怪異談の中の、魔王の名が、現代の小説、漫画などに、取り入れられて、広く知られるようになりました。"]],
 "rel": [["ゆかりの存在",[["山本五郎左衛門","名を挙げた魔王","sanmotogorozaemon"]]]],
 "src": "『稲生物怪録』の諸絵巻（『怪談之由来併画』『稲生武太夫一代記』など）、宮地水位『異境備忘録』。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Shinno Akugoro, a shadowy demon lord in formal Edo-period robes with hair standing on end, half-emerging from darkness in an old samurai house, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "アラブの文化で語られる、体が半分しかない怪物です。19世紀の『千夜一夜物語』の翻訳者エドワード・ウィリアム・レーンは、「半分の頭、半分の体、片腕、片脚をもつ」と記し、非常に身軽に跳ねるといいます。ソマリアの神話にも似た存在がいて、触れただけで、短い間に肉をはがして殺すといわれます。ソマリアの似た怪物クングルーフは、ジンのシクと人間の子とされました。スンナ派の解釈には見られませんが、シーア派の資料には時々登場し、クルアーン2章30節の、人間が創られる前に、ジンとともに地上にいた者とされます。『千夜一夜物語』には、魔術師が片目に墨を塗ると、ナスナースに変わる人物が出てきます。ボルヘスの『幻獣辞典』にも載っています。",
-"secs": [],
+"secs": [["半分の怪物","ナスナースは、アラブの伝承に出てくる、体が半分しかない、怪物です。片脚で跳ねて、移動すると語られます。人間の半分の形をしている、とされます。"],["シクとの関係","アラビア半島には、同じように半身の怪物シク（shiqq）も、語られます。『千夜一夜物語』などの、アラブの文学にも、この種の怪物が、登場します。"]],
 "rel": [["ゆかりの存在",[["ジン","関わりがある精霊","jinn"]]]],
 "src": "英語版Wikipedia「Nasnas」、E・W・レーン訳『千夜一夜物語』、ボルヘス『幻獣辞典』。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Victorian storybook illustration style, eerie but not gory, a half-bodied creature with half a head, one arm and one leg hopping across a moonlit Arabian desert, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

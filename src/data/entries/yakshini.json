@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "ヒンドゥー教、仏教、ジャイナ教に登場する、女性の自然の精霊です。ヤクシャの女性形で、財宝の神クベーラの従者とされます。善いヤクシニーは守護神として祀られ、一方で、悪戯好きでポルターガイストのように振る舞い、人に憑いたり呪ったりするものもいます。地中に隠された財宝を守るともいわれます。ジャイナ教では、25人のヤクシーが、ティールタンカラ（祖師）の守護の女神です。インドの美術では、花咲くアショーカ樹のそばで、幹に足をかけ、枝に手を添える姿で表され、バールフット、サーンチー、マトゥラーの仏塔の欄楯に、微笑む裸身の像が刻まれています。これらは豊穣と結びつくとされ、のちにシャーラバンジカーという、インド彫刻や寺院建築の定番の装飾像になりました。",
-"secs": [],
+"secs": [["自然の女霊","ヤクシニーは、ヤクシャ（インドの自然の精霊）の、女性形です。樹木や水辺に宿る、豊穣の女霊で、ヒンドゥー教、仏教、ジャイナ教の、いずれにも、取り入れられました。"],["彫刻に残る姿","インドのバールフットやサーンチーなどの、古い仏教遺跡の、門や欄楯には、樹のそばに立つ、ヤクシニーの彫刻が、多く残されています。"]],
 "rel": [["ゆかりの存在",[["クベーラ","仕える財宝の神","kubera"],["ラークシャサ","同じインドの精霊・魔","rakshasa"]]]],
 "src": "英語版Wikipedia「Yakshini」、R・N・ミシュラ『ヤクシャ信仰と図像学』（1981年）ほか。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Traditional East Asian painting style with ink and mineral pigments, mythic and eerie but gentle, a smiling yakshini standing beside a flowering ashoka tree with her foot on the trunk and hand on a branch, in the style of Sanchi stone carving, , original design not based on any manga, anime, film or game, no text. --ar 3:4",
