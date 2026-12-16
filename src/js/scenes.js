@@ -3657,6 +3657,15 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "krahang":()=>kz("krahang","#060a0a","#1a2a2a","#e0ece8","籠"),
 "maenak":()=>kz("maenak","#060a0a","#1a2a2a","#e0ece8","井"),
 "phipop":()=>kz("phipop","#060a0a","#1a2a2a","#e0ece8","腹"),
-"jeoseungsaja":()=>kz("jeoseungsaja","#060a0a","#1a2a2a","#e0ece8","使")
+"jeoseungsaja":()=>kz("jeoseungsaja","#060a0a","#1a2a2a","#e0ece8","使"),
+"gaisai":()=>kz("gaisai","#060a0a","#1a2a2a","#e0ece8","戦"),
+"chifun":()=>kz("chifun","#060a0a","#1a2a2a","#e0ece8","屋"),
+"shoto":()=>kz("shoto","#060a0a","#1a2a2a","#e0ece8","貝"),
+"horo":()=>kz("horo","#060a0a","#1a2a2a","#e0ece8","鐘"),
+"heikan":()=>kz("heikan","#060a0a","#1a2a2a","#e0ece8","獄"),
+"sangei":()=>kz("sangei","#060a0a","#1a2a2a","#e0ece8","香"),
+"xiangliu":()=>kz("xiangliu","#060a0a","#1a2a2a","#e0ece8","蛇"),
+"kyuuei":()=>kz("kyuuei","#060a0a","#1a2a2a","#e0ece8","九"),
+"heihei":()=>kz("heihei","#060a0a","#1a2a2a","#e0ece8","旱")
 };
 
