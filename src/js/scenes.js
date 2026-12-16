@@ -3624,6 +3624,14 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "naamahdemon":()=>kz("naamahdemon","#060406","#2a1a2a","#e8d0e8","夢"),
 "puriel":()=>kz("puriel","#0a0c14","#2a3450","#eef2ff","火"),
 "angelofpresence":()=>kz("angelofpresence","#0a0c14","#2a3450","#eef2ff","顔"),
-"batriel":()=>kz("batriel","#0a0c14","#2a3450","#eef2ff","雨")
+"batriel":()=>kz("batriel","#0a0c14","#2a3450","#eef2ff","雨"),
+"wildhunt":()=>kz("wildhunt","#060a0a","#1a2a2a","#e0ece8","狩"),
+"wolpertinger":()=>kz("wolpertinger","#060a0a","#1a2a2a","#e0ece8","混"),
+"mapinguari":()=>kz("mapinguari","#060a0a","#1a2a2a","#e0ece8","毛"),
+"nachzehrer":()=>kz("nachzehrer","#060a0a","#1a2a2a","#e0ece8","屍"),
+"perchta":()=>kz("perchta","#060a0a","#1a2a2a","#e0ece8","冬"),
+"pishtaco":()=>kz("pishtaco","#060a0a","#1a2a2a","#e0ece8","脂"),
+"tatzelwurm":()=>kz("tatzelwurm","#060a0a","#1a2a2a","#e0ece8","蜥"),
+"draugr":()=>kz("draugr","#060a0a","#1a2a2a","#e0ece8","墓")
 };
 
