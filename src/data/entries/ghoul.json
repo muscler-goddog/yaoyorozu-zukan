@@ -17,7 +17,7 @@
 "gnote": {"$ref":"DNOTE"},
 "lead": "アラビアの民間伝承で、砂漠にすみ、姿を変えて旅人を迷わせ、食べてしまうと恐れられた魔物で、ジンの一種ともされます。女のグールは「グーラ」と呼ばれます。『千夜一夜物語』を通じてヨーロッパに伝わり、墓をあばいて死体を食べる怪物のイメージが広まりました。",
 "secs": [["シディ・ヌマーンの物語","『千夜一夜物語』の「シディ・ヌマーン」の話では、食事のとき米粒しか食べない妻が、じつは夜に墓場で死体を食べるグーラだったという筋が語られます。この話が18世紀にヨーロッパに紹介されました。"],["英語になったグール","英語では1786年の小説『ヴァテック』などで「ghoul」が使われるようになり、墓あらしや死体をむさぼる怪物を表す言葉として広まりました。"]],
-"rel": [["ゆかりの存在",[["ジン","仲間とされる精霊","jinn"],["イフリート","ジンの一種","ifrit"]]]],
+"rel": [["ゆかりの存在",[["ジン","仲間とされる精霊","jinn"],["イフリート","ジンの一種","ifrit"],["シク","ジン","shiqq"]]]],
 "src": "『千夜一夜物語』、アラビアの民間伝承。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Ghoul, a shape-shifting desert creature lurking near ancient ruins at moonlit dunes, half-transformed, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["恐れ","欲"]],
