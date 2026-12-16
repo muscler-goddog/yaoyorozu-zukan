@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "ドイツ南部のバイエルンやバーデン＝ヴュルテンベルクのアルプスの森にいるとされる、伝説の動物です。小さな哺乳類に、ほかの動物の翼、角、尾、牙がついた姿で、最もよくいわれるのは、ウサギの頭、リスの体、シカの角、キジの翼をもつ姿です。17世紀の木版画に描かれたものは、ショープ乳頭腫ウイルスにより、角のような腫瘍ができたウサギかもしれないといわれます。19世紀のバイエルンの剥製師が、組み合わせた剥製を作って観光客に売ったことで、広く知られるようになりました。今も剥製が宿屋に飾られ、土産物になっており、ミュンヘンのドイツ狩猟・漁業博物館に常設展示があります。",
 "secs": [],
-"rel": [],
+"rel": [["ゆかりの存在",[["ジャッカロープ","日本の神","jackalope"]]]],
 "src": "英語版Wikipedia「Wolpertinger」。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Victorian storybook illustration style, eerie but not gory, a small woodland creature with a rabbit head, squirrel body, deer antlers and pheasant wings in an Alpine forest, , original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心"],["迷い"]],
