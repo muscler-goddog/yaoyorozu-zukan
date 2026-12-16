@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "フィンランドの伝承で、死者の国トゥオネラの王です。トゥオネラは黒い川の向こうにあり、川には白鳥が泳いでいます。『カレワラ』では、ワイナミョイネンが船づくりの呪文を求めてトゥオネラに行き、娘たちに眠らされて閉じこめられそうになりますが、蛇に姿を変えて逃げ帰ります。",
 "secs": [["死者の国の王","トゥオニは、フィンランドの叙事詩『カレワラ』に登場する、死者の国トゥオネラの主です。妻のトゥオネタルとともに、黒い川の向こうの国を治めます。"],["ワイナミョイネンの旅","『カレワラ』第16章で、賢者ワイナミョイネンは、知識を求めて、生きたままトゥオネラを訪れます。黒い川を渡った先で、トゥオニの一族に引き止められますが、危うく生きたまま戻ってきます。"]],
-"rel": [["ゆかりの存在",[["ワイナミョイネン","訪れた歌い手","vainamoinen"],["ロヴィアタル","娘","loviatar"],["レンミンカイネン","トゥオネラの川で命を落とした英雄","lemminkainen"]]]],
+"rel": [["ゆかりの存在",[["ワイナミョイネン","訪れた歌い手","vainamoinen"],["ロヴィアタル","娘","loviatar"],["レンミンカイネン","トゥオネラの川で命を落とした英雄","lemminkainen"],["トゥオネタル","妻","tuonetar"],["キヴタル","フィンランド神話の霊","kivutar"]]]],
 "src": "『カレワラ』第16章・第14章。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Romantic Finnish painting in the style of Kalevala illustrations, Tuoni, a grim yet calm king of the dead beside the black river of Tuonela, a single swan gliding on dark water, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["安らぎ","変化・再生"],["恐れ"]],

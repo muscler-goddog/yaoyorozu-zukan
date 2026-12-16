@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "フィンランドの森の神で、苔のひげをはやした姿で語られます。狩人たちは森に入る前にタピオに祈り、獲物を授けてくれるよう願いました。",
 "secs": [["カレワラ","フィンランドの神話は、19世紀にエリアス・リョンロートが民間の詩を集めて編んだ叙事詩『カレワラ』などで知られています。"]],
-"rel": [["ゆかりの存在",[["ウッコ","空の神","ukko"]]]],
+"rel": [["ゆかりの存在",[["ウッコ","空の神","ukko"],["ヒーシ","フィンランド神話の霊","hiisi"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, タピオ, Finnish Kalevala mythology figure, northern forests and lakes, 苔のひげ, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","安らぎ"],[]],
