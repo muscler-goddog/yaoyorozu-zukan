@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"ENGNOTE"},
 "lead": "北海道を代表する民芸品で、鮭をくわえた熊などの姿を木で彫ったものです。1924年（大正13年）、徳川義親の提案で、八雲の開拓農場の副業として試作されたのが始まりとされ、昭和に入って全国に知られ、戦後の観光ブームで人気を得て昭和40年代に最盛期を迎えました。アイヌ文化でも熊は大切な存在で、お土産としてだけでなく、魔除けや家の守りとして飾る家もあります。",
-"secs": [],
+"secs": [["北海道の民芸","木彫りの熊は、北海道の、代表的な民芸品です。1920年代に、尾張徳川家の当主、徳川義親が、スイス旅行で、熊の木彫りを、買い、北海道の八雲町の、徳川農場で、農民に、彫らせたのが、始まりとされます。"],["アイヌの彫り手","その後、アイヌの彫り手たちも、木彫りの熊を作り、北海道各地に、広まりました。鮭をくわえた熊の姿は、北海道の、観光土産として、広く知られるようになりました。"]],
 "rel": [],
 "src": "日本語版Wikipedia「木彫りの熊」、北海道の民芸資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, Sacred fantasy painting in Japanese nihonga and watercolor style, a hand-carved wooden bear holding a salmon in its mouth on a snowy Hokkaido hearth, soft warm light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

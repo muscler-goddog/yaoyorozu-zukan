@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"ENGNOTE"},
 "lead": "ひょうたんは、ウリ科の植物の実で、中身をくりぬいて水や酒を入れる容器に使われてきました。六つのひょうたんで「無病（六瓢）」と読む語呂合わせから、病気をしないようにとの願いがこめられた縁起物です。豊臣秀吉の馬印が「千成瓢箪」だったことから、出世の縁起物ともされます。",
-"secs": [],
+"secs": [["六瓢箪","六瓢箪（むびょうたん）は、瓢箪を、六つ並べて、「無病（むびょう）」と、語呂合わせにした、縁起物です。瓢箪は、「ひょうたんが、ふくらむ」ように、商売が、栄えるともいわれます。"],["千成瓢箪","豊臣秀吉が、戦場で、掲げた馬印「千成瓢箪」は、有名です。戦に勝つごとに、瓢箪を、一つずつ、増やしたという、逸話が、伝わります。"]],
 "rel": [["ゆかりの存在",[["福禄寿","ひょうたんを持つ七福神","fukurokuju"]]]],
 "src": "日本語版Wikipedia「ヒョウタン」、日本の民俗・縁起物の資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, Sacred fantasy painting in Japanese nihonga and watercolor style, six golden gourds hanging from a vine against a pale gold background, shimmering light, auspicious, original design not based on any manga, anime, film or game, no text. --ar 3:4",

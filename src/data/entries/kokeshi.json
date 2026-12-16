@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"ENGNOTE"},
 "lead": "ろくろで挽いた木の人形で、丸い頭と円柱の胴をもつ、簡素で愛らしい姿をしています。江戸時代後期から、東北地方の温泉地で湯治に訪れた人への土産物として売られるようになりました。子どもの無事な成長や家内安全を願って贈られ、産地ごとに形や描彩の特徴が異なります。",
-"secs": [],
+"secs": [["東北の木の人形","こけしは、東北地方の温泉地などで、作られてきた、木の人形です。江戸時代後期に、木地師が、轆轤で作った、木の玩具が、始まりとされます。"],["系統","伝統こけしは、鳴子、遠刈田、津軽など、11の系統に、分けられます。ミズキや桜などの、木から作られ、丸い頭と、円柱の胴を持ちます。子どもの無事な成長を、願う縁起物として、親しまれます。"]],
 "rel": [["ゆかりの存在",[["だるま","同じ日本の民芸の縁起物","darumadoll"]]]],
 "src": "日本語版Wikipedia「こけし」、東北地方の民芸資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, Sacred fantasy painting in Japanese nihonga and watercolor style, a row of traditional kokeshi dolls with round heads and painted floral patterns on a wooden shelf in an onsen inn, soft lantern light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

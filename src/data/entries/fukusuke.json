@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"ENGNOTE"},
 "lead": "大きな頭と低い背、ちょんまげに裃姿で正座してお辞儀をする、福を招く人形です。江戸時代に商家の福の神として広まり、お店の客を迎えるしるしとして飾られました。モデルには諸説があり、はっきりしていません。足袋の老舗「福助」の商標としても知られます。",
-"secs": [],
+"secs": [["福の神の人形","福助は、頭が大きく、背が低い、ちょんまげに、裃（かみしも）姿で、正座する人形です。商家の店先に、飾られ、福を招く、縁起物として、親しまれてきました。"]],
 "rel": [["ゆかりの存在",[["招き猫","店先の縁起物","manekineko"],["お多福","対でならぶことがある","okame"]]]],
 "src": "日本の民俗・縁起物の資料、日本語版Wikipedia「福助株式会社」。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, Sacred fantasy painting in Japanese nihonga and watercolor style, a seated Fukusuke doll with a large head, topknot and ceremonial kamishimo bowing politely, shop interior with warm light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

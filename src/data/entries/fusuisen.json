@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"ENGNOTE"},
 "lead": "中国の古い銭の形（丸い形に四角い穴）をもとにした吉祥のお守りです。表に「招財進寶（財を招き、宝を進める）」という吉祥の文字が入ったものがよく知られ、赤い紐で結んで財布に入れたり、玄関などに飾ったりして金運を願います。風水の縁起物として華人社会に広まりました。",
-"secs": [],
+"secs": [["財を招く古銭","招財進寶の古銭（風水銭）は、中国の古い、銭の形をした、お守りです。「招財進寶」は、財を招き、宝を進める、という意味の、吉祥の言葉です。"],["銭の形","中国の古い銭は、丸い形に、四角い穴が、開いています。これは、天は円く、地は方形という、古い宇宙観を、表すとも、いわれます。"]],
 "rel": [["ゆかりの存在",[["三本足の蛙","金運の縁起物でよく並べられる","jinchan"]]]],
 "src": "中国の民俗・風水の資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, Sacred fantasy painting in Japanese nihonga and watercolor style, ancient round copper coins with square holes tied with red cord and the lucky characters, auspicious red and gold background, original design not based on any manga, anime, film or game, no text. --ar 3:4",

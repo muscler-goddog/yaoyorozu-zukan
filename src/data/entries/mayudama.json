@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"ENGNOTE"},
 "lead": "正月、とくに小正月に、ヌルデ・エノキ・ヤナギなどの枝に小さく切った餅や団子をさして飾る行事です。東日本では蚕の繭の形にすることが多く、「繭玉」と呼ばれます。一年の五穀豊穣や養蚕の成功を、あらかじめ祝って祈る意味をもち、左義長で飾ったり食べたりする地方もあります。",
-"secs": [],
+"secs": [["小正月の飾り","まゆ玉（繭玉）は、小正月（1月15日ごろ）に、木の枝に、餅や、団子を、さして、飾るものです。繭の形に、作った餅は、養蚕の豊作を、願うものです。"],["餅花","同じような飾りは、地域により「餅花」「団子花」とも呼ばれます。稲穂に見立てて、五穀豊穣を、祈る行事で、小正月の、花の行事として、各地に、伝わります。"]],
 "rel": [["ゆかりの存在",[["だるま","お正月の縁起物","darumadoll"]]]],
 "src": "日本語版Wikipedia「餅花」、日本の年中行事の民俗資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, Sacred fantasy painting in Japanese nihonga and watercolor style, a willow branch hung with many white mochi rice cakes shaped like silkworm cocoons, small red and white decorations, snowy farmhouse interior, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"ENGNOTE"},
 "lead": "寄席・歌舞伎・大相撲などの興行で、客が多く入った（大入りになった）とき、関係者へ祝儀として配られる小さな袋です。赤地に白く「大入」と書かれたものが多く、中には「ご縁」があるようにと五円玉などが入れられてきました。中身は使い、袋は楽屋や家に飾って、次の大入りを祈ります。",
-"secs": [],
+"secs": [["大入袋","大入袋は、興行が、大入りになったときに、関係者へ、配られる、祝儀袋です。大相撲や、寄席、歌舞伎、映画館などで、使われました。「大入」と書かれた、赤い小さな袋に、お金を入れます。"],["縁起物として","袋の中の、金額は、五円（ご縁）が、縁起がよいと、いわれることもあります。多くの人が、訪れることを願う、縁起物として、神棚や、店に、飾られます。"]],
 "rel": [["ゆかりの存在",[["招き猫","お店・興行の縁起物","manekineko"],["熊手","商売繁盛の縁起物","kumade"]]]],
 "src": "日本語版Wikipedia「大入袋」、日本の興行文化の資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, Sacred fantasy painting in Japanese nihonga and watercolor style, a small red auspicious envelope with white lettering resting on a stage edge of a traditional theater, warm stage light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
