@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "『アイルランド来寇の書』に語られる、ダーナ神族の三人の女王の一人です。ダーナ神族の三姉妹の一人で、ミール族がアイルランドに来たとき、姉妹のフォドラ、エリウとともに自分の名をこの島につけるよう求めました。詩の中ではバンバはアイルランドの別名として使われます。三姉妹は土地そのものと王権を表す主権の女神と考えられています。",
-"secs": [],
+"secs": [["アイルランドの名前","バンバは、アイルランド神話の、ダーナ神族の三姉妹バンバ、フォドラ、エリウの一人です。『侵略の書』によれば、ミレシウス族がアイルランドに上陸したとき、三姉妹は、それぞれ、国に自分の名がつくことを願いました。"],["詩の中のアイルランド","三姉妹のうち、エリウの名が、アイルランドの正式な呼び名エーリウ（エール）になりました。バンバの名は、詩の中で、アイルランドを指す美しい別名として使われ続けています。"]],
 "rel": [["ゆかりの存在",[["ダグザ","同じダーナ神族の神","dagda"]]]],
 "src": "『アイルランド来寇の書（レボル・ガバーラ・エーレン）』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Celtic illuminated manuscript inspired painting with interlace borders, Banba, a stately sovereignty goddess of Ireland standing on green hills by the sea, a golden crown and flowing green cloak, original design not based on any manga, anime, film or game, no text. --ar 3:4",

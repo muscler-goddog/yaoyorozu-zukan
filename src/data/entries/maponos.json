@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "古代のケルトの若さの神で、主にブリテン北部で知られ、ガリアでも信仰されました。ローマ時代のブリテンでは、アポロと同一視されました。名前は「大いなる息子」を意味し、ガリア語の「マポス」（少年、息子）に、「大きい」を表す接尾辞が付いたものです。証拠の多くは、ブランプトン、コーブリッジ、リブチェスター、チェスターホルムなどの碑文で、ブリテンでは軍の場と、ガリアでは民間の場と結びつくとされます。そのほか、シャマリエールのガリアの呪文板、竪琴を奏でる姿の像、『ラヴェンナ地誌』の地名にも名が出ます。ウェールズのマボン・アプ・モドロンは、マポノスに由来するらしく、アイルランドのアンガスも、おそらく関係があります。",
-"secs": [],
+"secs": [["少年の神","マポノスは、ブリテン北部とガリアで信仰された、若さや音楽の神です。名は、ガリア語の「少年、息子」を意味する語にもとづくとされます。ローマ時代のブリテンでは、アポロと結びつけられ、「アポロ・マポノス」として碑文に刻まれました。"],["ウェールズのマボン","中世ウェールズの物語『キルフーフとオルウェン』には、幼いころに母モドロンから引き離され、囚われの身となったマボン・アプ・モドロンが登場します。この人物が、神マポノスの記憶をとどめていると考えられています。"]],
 "rel": [["ゆかりの存在",[["アポロン","習合したローマの神","apollo"],["アンガス","関係するアイルランドの神","aengus"]]]],
 "src": "英語版Wikipedia「Maponos」、ブリテンとガリアの碑文。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Gallo-Roman votive relief style with weathered stone and gold accents, dignified, Maponos, a youthful Celtic god harping beside a northern British fort, weathered stone relief, Apollo-like, original design not based on any manga, anime, film or game, no text. --ar 3:4",

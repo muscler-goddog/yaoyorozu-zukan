@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ゾロアスター教で、最高神アフラ・マズダーとともにある六柱の聖なる不死の者（アムシャ・スプンタ）の一柱で、「善い心」を表します。伝承では、ザラスシュトラ（ゾロアスター）を最初にアフラ・マズダーのもとに導いたとされ、牛と家畜を守ります。白い衣を身につけることが彼をたたえるしるしとされました。",
-"secs": [],
+"secs": [["善い心","ウォフ・マナフは、ゾロアスター教の最高神アフラ・マズダーが生んだ、聖なる不死者「アムシャ・スプンタ」の一柱で、名は「善い心」を意味します。ゾロアスターの教えでは、善い思考が、人を神に近づける最初の力とされます。"],["ペルシャの暦","ウォフ・マナフは、後世のペルシャ語ではバフマンと呼ばれます。イランの暦では、バフマンは第11の月の名にもなっています。善い心は、牛や家畜の保護とも結びつけられました。"]],
 "rel": [["ゆかりの存在",[["アフラ・マズダー","仕える最高神","ahuramazda"],["アシャ","同じアムシャ・スプンタ","asha"],["アカ・マナフ","対立する悪魔","akamanah"]]]],
 "src": "『アヴェスター』（ガーサー、ヤスナ）、パフラヴィー語文献『ブンダヒシュン』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Persian Achaemenid relief style painting with gold and lapis, Vohu Manah, a luminous figure of good mind in white robes guiding a prophet, a calm white cow beside him, original design not based on any manga, anime, film or game, no text. --ar 3:4",

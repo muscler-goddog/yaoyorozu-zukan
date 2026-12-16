@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "『カレワラ』の冒頭で、空の乙女イルマタルは海に降りて長い間ただよっていました。水の上に出したその膝にカモが巣をつくって卵を産み、卵が転がり落ちて割れると、殻の下半分は大地に、上半分は天に、黄身は太陽に、白身は月になりました。そののちイルマタルは岬や島をかたちづくり、長い年月ののち歌い手ワイナミョイネンを生みました。",
-"secs": [],
+"secs": [["空の乙女","イルマタルは、フィンランドの叙事詩『カレワラ』第1章に登場する、空の乙女です。長い孤独のあと、空から海へと降り、波に身を任せました。"],["世界の卵","海に浮かぶイルマタルの膝に、一羽の鴨が巣を作って卵を産みました。イルマタルが膝を動かすと卵が落ちて割れ、下の殻は大地に、上の殻は天に、黄身は太陽に、白身は月になりました。のちに、イルマタルは長い妊娠の末、賢者ワイナミョイネンを産みます。"]],
 "rel": [["ゆかりの存在",[["ワイナミョイネン","子","vainamoinen"],["ウッコ","天の神","ukko"]]]],
 "src": "エリアス・リョンロート編『カレワラ』第1章。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Romantic Finnish painting in the style of Kalevala illustrations, Ilmatar, the air maiden floating on a vast sea with her knee above the water, a duck's eggs breaking into sun and moon, original design not based on any manga, anime, film or game, no text. --ar 3:4",

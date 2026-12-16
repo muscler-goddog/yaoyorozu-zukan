@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アステカの神で、名前は「左きき」の意味です。雨の神トラロックに仕える神々の一人とされ、漁や鳥とりのための網や、先を鋭くした槍を発明した神と語られます。湖畔の暮らしをするアステカの人々にとって、魚や水鳥は大切な食べ物だったため、この神も深く敬われました。",
-"secs": [],
+"secs": [["左利きの神","オポチトリは、アステカ神話で、雨神トラロックにつながる水の神々のひとりです。名は「左利き」を意味します。『フィレンツェ文書』には、魚を獲る網や、鳥を獲る道具を発明した神として記されています。"]],
 "rel": [["ゆかりの存在",[["トラロック","仕えた雨の神","tlaloc"]]]],
 "src": "『フィレンツェ写本』、日本語版Wikipedia「オポチトリ」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Aztec codex-inspired mythological painting with gold and turquoise accents, Opochtli, an Aztec god of fishing and bird-catching holding a net and a harpoon beside a lake with reeds, turquoise and gold, original design not based on any manga, anime, film or game, no text. --ar 3:4",

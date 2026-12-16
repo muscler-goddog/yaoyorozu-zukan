@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アステカ（メシーカ）の神で、名前は「花の王子」を意味します。花と音楽、踊り、遊び、詩、愛を司り、若く陽気な姿で表されます。双子の女神ショチケツァルと対になり、祭りや遊戯、詩人たちを守る神とされました。",
-"secs": [],
+"secs": [["花の王子","ショチピリは、アステカ神話の、花と歌、踊り、遊戯、芸術をつかさどる神です。名は「花の王子」を意味します。若々しい男性の姿で、花で飾られた姿に表されます。"],["花に飾られた像","メキシコ州トラルマナルコで見つかったとされるショチピリ像は、座った姿勢で、体のあちこちに花の彫刻が施されています。現在はメキシコシティの国立人類学博物館に収蔵されています。"]],
 "rel": [["ゆかりの存在",[["ショチケツァル","双子の女神","xochiquetzal"]]]],
 "src": "『フィレンツェ写本』、日本語版Wikipedia「ショチピリ」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Aztec codex-inspired mythological painting with gold and turquoise accents, Xochipilli, a young Aztec god of flowers and music seated on a throne carved with blossoms, a feathered headdress and a flute in hand, warm festive light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

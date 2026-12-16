@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ガリアで信仰されていた神で、特にローヌ川とソーヌ川の流域で、よく知られます。約10点のラテン語の奉納碑文と、100点以上の像が残りますが、古典の文献には名が現れません。髭を生やした壮年の男の姿で、ガリア風の服を着て、片手に長柄の槌を、もう片手に丸い腹の壺を持っています。樽、アンフォラ、犬（三つ頭のこともある）、カラスが添えられた像もあります。役割には、自然の豊かさと多産、日々の豊かさ、冥界の神、木工や樽作りの守護神など、さまざまな説があり、ローマの森の神シルウァヌスとよく混同されます。名前は、「良い」と「打つ」から、「よく打つ者」と解釈され、配偶神は、ナントスエルタとされます。",
-"secs": [],
+"secs": [["槌と壺の神","スケッルスは、ガリア（現在のフランスなど）で信仰された神で、長い柄の槌と壺をもつ、髭の男性の姿で表されます。名は、ガリア語の「よき打ち手」に由来するという説が有力です。"],["妻ナントスウェルタ","ガリア・ローマ時代の像や祭壇には、スケッルスの妻とされる女神ナントスウェルタとともに表されたものがあります。古典文献にはほとんど名が現れず、おもに像や碑文から知られる神です。"]],
 "rel": [["ゆかりの存在",[["シルウァヌス","混同されるローマの神","silvanus"]]]],
 "src": "英語版Wikipedia「Sucellus」、ガリア・ローマ期の碑文と像。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Gallo-Roman votive relief style with weathered stone and gold accents, dignified, Sucellus, a bearded Gaulish god holding a long-handled mallet and a round-bellied pot, a dog at his side, weathered stone relief, original design not based on any manga, anime, film or game, no text. --ar 3:4",

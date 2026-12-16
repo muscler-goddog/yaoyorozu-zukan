@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "エトルリアの女神で、知恵や戦い、技芸をつかさどります。ギリシャのアテナにあたり、ローマの女神ミネルウァはこのメンルヴァから生まれたと考えられています。",
-"secs": [],
+"secs": [["エトルリアの知恵の女神","メンルヴァは、エトルリア人の、知恵と戦い、技芸を司る女神です。ギリシャのアテナ、ローマのミネルウァにあたる女神で、のちのローマの女神ミネルウァは、このメンルヴァから取り入れられたと考えられています。"],["三柱の神殿","エトルリアでは、天空神ティニア、その妻ウニ、そしてメンルヴァが三柱の主神として、一つの神殿にまつられました。ローマのカピトリヌスの丘のユピテル、ユノ、ミネルウァの三柱の神殿も、エトルリアの王の時代に始まった信仰を受け継いでいます。"]],
 "rel": [["ゆかりの存在",[["アテナ","相当する神","athena"],["ティニア","三柱の神","tinia"]]]],
 "src": "エトルリアの奉納品・鏡の銘、ピアチェンツァの青銅の肝臓ほか。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Menrva, an Etruscan goddess of wisdom with helmet, spear and aegis, in the style of an Etruscan bronze mirror engraving, original design not based on any manga, anime, film or game, no text. --ar 3:4",

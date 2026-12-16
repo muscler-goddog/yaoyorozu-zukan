@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "古代シュメールの女神で、月神ナンナ（のちのシン）の妻です。名前は「大いなる貴婦人」を意味し、太陽神ウトゥと女神イナンナ（イシュタル）の母とされます。ウルの都を中心に信仰され、月の神殿の主婦として、夢を解き、人々の祈りを夫に取り次ぐ女神とされました。",
-"secs": [],
+"secs": [["ウルの女主人","ニンガルは、シュメールの都市ウルの月神ナンナ（アッカド語でシン）の妻で、「大いなる貴婦人」を意味する女神です。太陽神ウトゥと、金星の女神イナンナの母とされます。"],["ウルの滅亡を嘆く","シュメールの文学『ウル滅亡哀歌』では、ウルが敵に破壊されたとき、ニンガルは、都市の守護女神として、神々の前で激しく嘆き悲しみます。都市が滅びても、守護神が泣いて見送るという、古代メソポタミアの世界観を伝える作品です。"]],
 "rel": [],
 "src": "シュメールの賛歌、日本語版Wikipedia「ニンガル」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Mesopotamian relief style painting with gold accents, Ningal, a serene goddess with a horned crown and a crescent moon behind her in the temple of Ur, lapis and silver tones, calm, original design not based on any manga, anime, film or game, no text. --ar 3:4",

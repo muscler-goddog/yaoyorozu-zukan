@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "古代のブリテンで信仰された、ケルトの女神です。ローマ時代のブリテンでは、「スーリス・ミネルウァ」とも呼ばれました。信仰の中心は、バースの温泉で、ローマ人は「アクアエ・スーリス」と呼び、神殿の泉からは、貨幣や、呪いの鉛板などの奉納物が出ています。命を育む母神であり、同時に呪いを働かせる神でもあり、熱い温泉で、肉体や精神の病を治す、癒やしの神として崇められたとされます。視力や市民の法、光に関する称号と結びつき、神殿のペディメントはゴルゴンの頭で飾られています。名前は、古アイルランド語の「目、視力」と結びつけるのが有力な見方です。",
-"secs": [],
+"secs": [["バースの温泉の女神","スーリスは、ブリテン島で信仰された、温泉の女神です。ローマ人は、現在のバースの温泉地を「アクアエ・スーリス（スーリスの水）」と呼び、女神ミネルウァと結びつけて「スーリス・ミネルウァ」として神殿をまつりました。"],["呪いの板","バースの聖なる泉からは、鉛の板に、盗難などを訴えて犯人を呪う文言を書きつけた「呪いの板」が、多数見つかっています。人びとは、女神が罪人を罰してくれることを願って、これらを泉に投げ入れました。泉の湯は、現在も、約46℃の温かい水が湧き出しています。"]],
 "rel": [],
 "src": "英語版Wikipedia「Sulis」、バース出土の奉納物と呪いの鉛板、ミランダ・グリーン。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Gallo-Roman votive relief style with weathered stone and gold accents, dignified, Sulis, a Romano-British goddess of the hot springs at Bath, gilt bronze head, steaming spring and Gorgon-head pediment, original design not based on any manga, anime, film or game, no text. --ar 3:4",

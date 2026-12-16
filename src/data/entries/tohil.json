@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "グアテマラ高地のキチェ・マヤで信仰された主神の一人です。『ポポル・ヴフ』では、雨と寒さで苦しむ人々に火をもたらしたとされ、その代わりに信仰と供物を求めました。部族の守護神として、戦いや儀式で重んじられました。",
-"secs": [],
+"secs": [["キチェ族の守護神","トヒルは、『ポポル・ヴフ』に出てくる、キチェ族の守護神のひとりです。ほかに、アビリシュ、ハカウィッツの神々がいて、トヒルは、人びとに火を与えた神として語られます。"],["火の力","『ポポル・ヴフ』によれば、雨や雹で人びとの火が消えたとき、トヒルは足で地を踏み、再び火をおこしました。他の部族が火を求めて訪れると、キチェ族は交換条件を出し、それが部族間の関係を変えたと語られます。"]],
 "rel": [],
 "src": "『ポポル・ヴフ』、日本語版Wikipedia「トヒル」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Maya codex-inspired mythological painting with jade and gold accents, Tohil, a K'iche' Maya patron god giving fire to shivering people in a rainy highland night, jade and flame colors, original design not based on any manga, anime, film or game, no text. --ar 3:4",

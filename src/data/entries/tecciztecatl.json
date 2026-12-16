@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アステカ神話で、月になった神です。名前は「法螺貝の者」を意味します。新しい太陽を作るため、神々がテオティワカンで火をおこし、炎に飛び込む者を求めたとき、裕福なテクシステカトルが最初に選ばれましたが、炎の熱に怖くなり、ためらってしまいます。かわりに、貧しくおできだらけのナナワトズィンが飛び込んで太陽になり、あとから飛び込んだテクシステカトルは月になったと語られます。",
-"secs": [],
+"secs": [["月になった神","テクシステカトルは、アステカ神話で、月になった神です。名は「巻き貝の者」を意味します。『フィレンツェ文書』によれば、テオティワカンで、神々が新しい太陽になる者を求めたとき、最初に名乗り出た裕福で美しい神でした。"],["ためらい","豪華な捧げ物を用意したものの、燃え盛る炎の前で四度ためらい、後から来たナナワトズィンに先を越されました。二人とも天に昇りましたが、ほぼ同じ明るさだったため、神々のひとりが月にうさぎを投げつけ、光を弱めたと語られます。月にうさぎが見える言い伝えの由来です。"]],
 "rel": [["ゆかりの存在",[["ナナワトズィン","太陽になった神","nanahuatzin"]]]],
 "src": "『フィレンツェ写本』、日本語版Wikipedia「テクシステカトル」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Aztec codex-inspired mythological painting with gold and turquoise accents, Tecciztecatl, a rich Aztec god with a conch shell standing hesitantly before a great sacred fire at Teotihuacan, a pale moon rising behind him, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "古代シュメールの穀物の女神です。家畜の女神ラハルとともに、神々の食べ物をまかなうために天から降ろされたと語られます。シュメールの物語『家畜と穀物の論争』では、二人がどちらの贈り物が人間にとって大切かを競い合います。穀物の実りと豊かさを表す女神として敬われました。",
-"secs": [],
+"secs": [["穀物の女神","アシュナンは、シュメールの穀物の女神です。名は「穀物」を意味し、大麦や小麦の実りを司ります。家畜の女神ラハルと並んで語られました。"],["家畜との論争","シュメールの文学『家畜と穀物の論争』では、ラハルとアシュナンが、どちらが人に役立つかを争います。二人は、神々に食べ物を与えるために、エンリルとエンキによって作られたと語られます。農耕と牧畜という、二つの暮らしの対立と調和を描く物語です。"]],
 "rel": [],
 "src": "『家畜と穀物の論争』、日本語版Wikipedia「アシュナン」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Mesopotamian relief style painting with gold accents, Ashnan, a gentle goddess of grain holding ears of barley and wheat beside a rival goddess of cattle, golden fields under a ziggurat, lapis and gold, original design not based on any manga, anime, film or game, no text. --ar 3:4",
