@@ -3651,6 +3651,12 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "sigbin":()=>kz("sigbin","#060a0a","#1a2a2a","#e0ece8","影"),
 "tiyanak":()=>kz("tiyanak","#060a0a","#1a2a2a","#e0ece8","赤"),
 "batibat":()=>kz("batibat","#060a0a","#1a2a2a","#e0ece8","柱"),
-"langsuyar":()=>kz("langsuyar","#060a0a","#1a2a2a","#e0ece8","髪")
+"langsuyar":()=>kz("langsuyar","#060a0a","#1a2a2a","#e0ece8","髪"),
+"wewegombel":()=>kz("wewegombel","#060a0a","#1a2a2a","#e0ece8","巣"),
+"pelesit":()=>kz("pelesit","#060a0a","#1a2a2a","#e0ece8","蟋"),
+"krahang":()=>kz("krahang","#060a0a","#1a2a2a","#e0ece8","籠"),
+"maenak":()=>kz("maenak","#060a0a","#1a2a2a","#e0ece8","井"),
+"phipop":()=>kz("phipop","#060a0a","#1a2a2a","#e0ece8","腹"),
+"jeoseungsaja":()=>kz("jeoseungsaja","#060a0a","#1a2a2a","#e0ece8","使")
 };
 
