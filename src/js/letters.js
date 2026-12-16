@@ -347,20 +347,27 @@ const letterOutlines={
   "M151 -210 77 -281H0V-314H77L151 -386L222 -315L295 -386L366 -315L439 -386L510 -315L583 -386L654 -315L727 -386L800 -314H911V-281H800L727 -210L654 -279L583 -210L510 -279L439 -210L366 -279L295 -210L222 -279Z"
  ]
 };
+/* 文字の輪郭を返す。龍体文字は仮名1字ごとの自作アウトライン、ヲシテ文字は対象外（従来の絵のまま）。 */
+const letterGlyph=e=>{
+ if(!e.scriptType)return null;
+ if(e.scriptType==="kana")return /龍体文字/.test(e.name)&&Object.hasOwn(ryutaiOutlines,e.ch)?["0 0 200 200",ryutaiOutlines[e.ch]]:null;
+ return Object.hasOwn(letterOutlines,e.ch)?letterOutlines[e.ch]:null;
+};
 const letterArt=e=>{
- if(!e.scriptType||!Object.hasOwn(letterOutlines,e.ch))return "";
- const [viewBox,path]=letterOutlines[e.ch];
+ const g=letterGlyph(e);if(!g)return "";
+ const [viewBox,path]=g;
  return `<svg class="letter-art" role="img" aria-label="${esc(e.translit)}" viewBox="${viewBox}"><path d="${path}"/></svg>`;
 };
 
 /* 文字ごとの透かし。オガムの樹枝、ルーンの菱形、梵字の蓮弁、ヘブライ文字の星形。 */
 const letterScene=e=>{
- const ink=esc(e.col),glyph=letterOutlines[e.ch],id="aura"+e.id;
+ const ink=esc(e.col),glyph=letterGlyph(e),id="aura"+e.id;
  const motifs={
   siddham:'M0 -110 Q-43 -147 0 -189 Q43 -147 0 -110Z',
   runic:'M0 -117 L-18 -152 L0 -192 L18 -152Z M0 -132V-179',
   ogham:'M0 -121V-185 M0 -145Q-28 -146 -22 -170Q-3 -163 0 -145 M0 -156Q24 -160 19 -181Q4 -177 0 -156',
-  hebrew:'M-26 -150 L0 -190 L26 -150 L0 -111Z M-23 -141H23'
+  hebrew:'M-26 -150 L0 -190 L26 -150 L0 -111Z M-23 -141H23',
+  kana:'M0 -118 Q-26 -150 0 -190 Q26 -150 0 -118Z M0 -132V-180'
  };
  const count=e.scriptType==="hebrew"?12:16;
  const band=Array.from({length:count},(_,i)=>`<path transform="rotate(${i*360/count})" d="${motifs[e.scriptType]}"/>`).join("");
