@@ -3686,6 +3686,13 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "sulis":()=>kz("sulis","#0c0a08","#3a2c1c","#f8ecd8","泉"),
 "pwyll":()=>kz("pwyll","#0c0a08","#3a2c1c","#f8ecd8","智"),
 "maponos":()=>kz("maponos","#0c0a08","#3a2c1c","#f8ecd8","若"),
-"smertrios":()=>kz("smertrios","#0c0a08","#3a2c1c","#f8ecd8","蛇")
+"smertrios":()=>kz("smertrios","#0c0a08","#3a2c1c","#f8ecd8","蛇"),
+"ninkasi":()=>kz("ninkasi","#0c0a08","#3a2c1c","#f8ecd8","麦"),
+"ningishzida":()=>kz("ningishzida","#0c0a08","#3a2c1c","#f8ecd8","樹"),
+"damkina":()=>kz("damkina","#0c0a08","#3a2c1c","#f8ecd8","妻"),
+"ishtaran":()=>kz("ishtaran","#0c0a08","#3a2c1c","#f8ecd8","裁"),
+"nuska":()=>kz("nuska","#0c0a08","#3a2c1c","#f8ecd8","灯"),
+"gibil":()=>kz("gibil","#0c0a08","#3a2c1c","#f8ecd8","火"),
+"lahmu":()=>kz("lahmu","#0c0a08","#3a2c1c","#f8ecd8","毛")
 };
 
