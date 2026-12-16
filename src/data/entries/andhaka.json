@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "ヒンドゥーのプラーナ文献に登場するアスラで、シヴァとパールヴァティーの子とされます。生まれつき盲目でしたが、苦行によって強い力を得て、パールヴァティーに邪な思いを抱き、シヴァに戦いを挑みます。傷つけられるたびに血から新たなアンダカが生まれましたが、シヴァが三叉の槍で貫いて吊るし、ついに敗れました。のちに悔い改めて、シヴァの従者になったと語られます。",
-"secs": [],
+"secs": [["盲目のアスラ","アンダカは、インド神話のアスラで、名は「盲目の者」を意味します。『マツヤ・プラーナ』などでは、シヴァと関わって生まれた、とされます。"],["シヴァに倒される","アンダカは、パールヴァティーを欲して、シヴァに戦いを挑みます。シヴァが三叉の槍で貫くと、その血から、新たなアンダカが生まれ続けます。そこで、女神たちが血を飲み干して、ようやくアンダカは倒されました。インドの彫刻には、シヴァがアンダカを槍で貫く姿が、表されています。"]],
 "rel": [["ゆかりの存在",[["シヴァ","戦った神","shiva"],["パールヴァティー","母とされる女神","parvati"]]]],
 "src": "『マツヤ・プラーナ』『シヴァ・プラーナ』、日本語版Wikipedia「アンダカ」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Andhaka, a blind multi-armed asura challenging Shiva in battle, Shiva impaling him with a trident while drops of blood become new demons, dramatic, original design not based on any manga, anime, film or game, no text. --ar 3:4",

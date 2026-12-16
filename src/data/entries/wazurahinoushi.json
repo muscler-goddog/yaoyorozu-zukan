@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『古事記』で、イザナギが禊のために脱ぎ捨てた衣から生まれた神です。名前は「煩い（悩み、苦労）の主」と解釈されます。黄泉国で受けた穢れや心の重さが、衣と一緒に脱ぎ捨てられたものと考えられ、悩みごとを脱ぎ捨てる祓いの考え方を表すとされています。",
-"secs": [],
+"secs": [["衣から生まれた神","和豆良比能宇斯能神は、『古事記』で、イザナギが禊の前に捨てた衣から生まれた神です。名の「わづらひ」は、煩い、苦しみを表すと考えられます。イザナギが黄泉の穢れを脱ぎ捨てた、という場面の象徴です。"]],
 "rel": [["ゆかりの存在",[["イザナギ","生んだ神","izanagi"]]]],
 "src": "『古事記』上巻、日本語版Wikipedia「和豆良比能宇斯能神」。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, a discarded robe on a riverbank with faint dark mist rising from it, a god of worries as a gentle presence, gold leaf, serene, original design not based on any manga, anime, film or game, no text. --ar 3:4",

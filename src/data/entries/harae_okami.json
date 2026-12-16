@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "罪や穢れを祓い清める神々の総称で、大祓詞に登場する四柱の神を指します。大祓詞では、人々の罪や穢れを、瀬織津姫が川から海へ流し、速開都比売が海で飲みこみ、気吹戸主が息吹で根の国へ吹き払い、速佐須良比売がさすらって消し去る、という流れが語られます。神社の祓戸社や、参拝の前に行う祓いの場で、祓いの神として祭られます。",
-"secs": [],
+"secs": [["四柱の祓いの神","祓戸大神は、罪や穢れを祓い清める神々の総称で、『延喜式』の「大祓詞」には、瀬織津比売、速開都比売、気吹戸主、速佐須良比売の四柱が登場します。"],["罪が海に流れる","大祓詞では、人びとの罪や穢れは、まず川の瀬にいる瀬織津比売が海へ流し、海の底の速開都比売が呑みこみ、気吹戸主が根の国・底の国へ吹き払い、速佐須良比売がさすらい消すと語られます。神道の祓いの考え方を、よく表した文章です。"]],
 "rel": [["ゆかりの存在",[["瀬織津姫","四柱のひとり","seoritsu"],["速佐須良比売","四柱のひとり","hayasasura"]]]],
 "src": "大祓詞（『延喜式』祝詞）、日本語版Wikipedia「祓戸大神」。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, four purification deities along a river flowing to the sea, white paper streamers and clear water, serene and sacred, original design not based on any manga, anime, film or game, no text. --ar 3:4",

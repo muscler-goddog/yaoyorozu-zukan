@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『古事記』で、イザナギが黄泉国から逃げ帰り、身を清める禊をはじめる際に、投げ捨てた杖から生まれた神です。名前の「船戸」は「来な戸（来てはならない戸）」の意味とされ、外から入ってくる悪いものを防ぐ、境界を守る神と考えられています。『日本書紀』では、同じような場面で、杖から生まれる神を「岐神（くなどのかみ）」とし、のちに道祖神や塞の神の信仰とも結びつけられました。",
-"secs": [],
+"secs": [["杖から生まれた神","衝立船戸神は、『古事記』で、黄泉の国から逃げ帰ったイザナギが、禊の前に身につけていたものを投げ捨てたとき、投げた杖から生まれた神です。道をふさぎ、悪いものが入るのを防ぐ神と解釈されます。"],["十二神の最初","このとき、杖、帯、袋、衣、袴、冠、左右の腕輪から、あわせて十二柱の神が生まれました。衝立船戸神は、その最初に生まれた神です。"]],
 "rel": [["ゆかりの存在",[["イザナギ","生んだ神","izanagi"],["道祖神","結びつく境界の神","dosojin"]]]],
 "src": "『古事記』上巻、日本語版Wikipedia「衝立船戸神」。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, a sacred staff planted at a crossroads boundary with a shimenawa and a guardian deity's presence, mist at dawn, serene and sacred, original design not based on any manga, anime, film or game, no text. --ar 3:4",

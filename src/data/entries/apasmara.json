@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "ヒンドゥー教で、無知や忘却を表す小さな魔です。シヴァ神が舞踏の王ナタラージャの姿で踊るとき、片足で踏みつけられています。南インドのチョーラ朝の青銅像として有名で、舞う神の足元で押さえられた小さな姿として表されます。無知を踏み越えて悟りに近づくことを示す、象徴的な姿と説明されます。",
-"secs": [],
+"secs": [["足元の小人","アパスマーラは、インド神話の小人の悪魔で、「無知」「忘却」を表すとされます。シヴァが宇宙の舞を踊る、ナタラージャの像で、シヴァは右足で、このアパスマーラを踏みつけています。"],["無知を踏む","ナタラージャの像では、アパスマーラは、シヴァの足元で、這いつくばった姿で表されます。無知や迷いを抑えて、真理へ導くという、シヴァの働きを象徴するものとされます。"]],
 "rel": [["ゆかりの存在",[["シヴァ","踏みつける神","shiva"]]]],
 "src": "南インドのナタラージャ像、日本語版Wikipedia「アパスマーラ」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Apasmara, a small dwarf demon pressed beneath the raised foot of Nataraja Shiva dancing in a ring of flames, bronze sculpture style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

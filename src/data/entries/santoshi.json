@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "インドで広く信仰されている女神で、名前は「満足の母」を意味します。ガネーシャ神の娘とされ、金曜日に断食をして、ひよこ豆と黒砂糖を供える習わしがあります。1960年代ごろから信仰が広がり、1975年の映画『ジャイ・サントーシー・マー』が大ヒットして、全国に知られました。願いがかなうよう祈る、多くの女性に親しまれています。",
-"secs": [],
+"secs": [["満足の母","サントーシー・マーは、インドの女神で、名は「満足」を意味します。ガネーシャの娘とされることがあり、金曜日に断食して祈る信仰が、広まりました。"],["映画から広まる","この信仰は、1975年に公開されたヒンディー語映画『ジャイ・サントーシー・マー』が、大ヒットしたことをきっかけに、全国へ急速に広まったことで知られます。金曜日には、酸っぱいものを断つという習わしがあります。"]],
 "rel": [["ゆかりの存在",[["ガネーシャ","父とされる神","ganesha"]]]],
 "src": "日本語版Wikipedia「サントーシー・マー」、インドの民間信仰。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Santoshi Mata, a gentle smiling goddess in red and gold sari seated on a lotus holding a sword and a bowl of chickpeas, warm devotional style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

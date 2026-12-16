@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『日本書紀』の天地のはじまりの場面で、国常立尊の次にあらわれた神で、神世七代の一柱です。続いて豊斟渟尊があらわれ、この三柱は男神だったと記されています。名の「サツチ」は神の稲を植える土の意味かといわれますが、これ以降の神話には登場しません。",
-"secs": [],
+"secs": [["国のはじまりの神","国狭槌尊は、『日本書紀』で、国常立尊の次に現れた神です。本文には、国常立尊、国狭槌尊、豊斟渟尊の三柱が、男神として現れたと記されています。"],["名の意味","名の「サツチ」は、国土の土を表すという説があります。『古事記』には登場せず、日本書紀特有の神です。"]],
 "rel": [["ゆかりの神",[["国之常立神","前にあらわれた神","kuninotokotachi"]]]],
 "src": "『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Kunisatsuchi, a primordial earth deity emerging from swirling chaos as the first fertile soil forms, faint rice sprouts, cosmic golden mist, original design not based on any manga, anime, film or game, no text. --ar 3:4",

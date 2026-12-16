@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "職人の神ヴィシュヴァカルマンの娘で、太陽神スーリヤの妻です。プラーナ文献によると、夫のまぶしい光に耐えられず、身代わりに自分の影チャーヤーを残して雌馬の姿で森へ去りました。スーリヤは後を追い、馬の姿で結ばれて医術の双神アシュヴィンが生まれたといいます。古くは『リグ・ヴェーダ』でサラニューとして語られ、死者の王ヤマとヤムナー川の女神の母とされます。",
-"secs": [],
+"secs": [["太陽の妻","サランニュ（サンジュニャー）は、神々の工匠トヴァシュトリの娘です。『リグ・ヴェーダ』では、ヴィヴァスヴァットの妻となって、ヤマとヤミー（双子）を産んだとされます。"],["影を残して","後世のプラーナの伝承では、サンジュニャーは、夫の太陽神スーリヤの輝きに耐えられず、自分の影チャヤーを身代わりに残して、去りました。馬の姿になって、森で苦行したと語られます。"]],
 "rel": [["ゆかりの存在",[["スーリヤ","夫","surya"],["ヤマ","子","yama"],["ヤムナー","子","yamuna"],["チャヤー","ヒンドゥー教","chhaya"]]]],
 "src": "『リグ・ヴェーダ』10.17、『マールカンデーヤ・プラーナ』『ハリヴァンシャ』。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Samjna, a luminous goddess turning into a mare in a forest, leaving her shadow double behind in a sunlit palace, original design not based on any manga, anime, film or game, no text. --ar 3:4",

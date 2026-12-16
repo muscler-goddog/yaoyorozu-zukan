@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "叙事詩『ラーマーヤナ』に登場する、羅刹の女性です。魔王ラーヴァナに捕らえられた王妃シーターを見張る役でしたが、優しい心で彼女に寄り添い、励ましました。ラーヴァナが滅び、ラーマが勝つ夢を見て、それを周りに語り、シーターの希望になりました。敵の側にいながら、善意を貫いた人として語られます。",
-"secs": [],
+"secs": [["シーターを慰めた羅刹女","トリジャターは、『ラーマーヤナ』で、アショーカ園に囚われたシーターを見張る、羅刹女のひとりです。ほかの羅刹女がシーターを脅すなか、トリジャターだけは、シーターに優しく接しました。"],["夢","トリジャターは、ある夜の夢を、ほかの羅刹女たちに語ります。ラーマが勝利を収め、ランカーが滅びるという夢です。この話は、囚われのシーターにとって、希望の支えとなりました。"]],
 "rel": [["ゆかりの存在",[["ラーヴァナ","仕えた魔王","ravana"],["ラーマ","勝つと夢で見た王子","rama"]]]],
 "src": "『ラーマーヤナ』、日本語版Wikipedia「トリジャター」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Trijata, a kindly rakshasi sitting beside the sorrowing Sita in an Ashoka grove, comforting her with a gentle hand, soft evening light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

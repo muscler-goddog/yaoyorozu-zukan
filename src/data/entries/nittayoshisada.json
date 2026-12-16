@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "上野（群馬）の武士で、1333年、後醍醐天皇の呼びかけに応えて挙兵し、鎌倉を攻め落として鎌倉幕府を滅ぼしました。稲村ヶ崎で黄金の太刀を海に投げ入れて祈ると潮が引き、軍勢が鎌倉へ攻め入ることができたという話が『太平記』に語られます。その後は南朝方として足利尊氏と戦い、越前の藤島で亡くなりました。明治時代に藤島神社にまつられました。",
-"secs": [],
+"secs": [["鎌倉幕府を倒す","新田義貞は、上野国（群馬県）の新田荘を本拠とした武将です。1333年、後醍醐天皇の討幕の動きに呼応して挙兵し、鎌倉に攻め込んで、鎌倉幕府を滅ぼしました。"],["越前での最期","南北朝の争乱では、後醍醐天皇方の中心として戦い、1338年、越前の藤島で戦死しました。福井県の藤島神社が、義貞をまつっています。"]],
 "rel": [["ゆかりの存在",[["楠木正成","ともに南朝方で戦った","kusunoki"],["名和長年","ともに南朝方で戦った","nawanagatoshi"]]]],
 "src": "『太平記』、藤島神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, portrait of the historical Japanese figure Nitta Yoshisada, a samurai general on the shore of Inamuragasaki casting a golden sword into the sea as the tide recedes, original design not based on any manga, anime, film or game, no text. --ar 3:4",

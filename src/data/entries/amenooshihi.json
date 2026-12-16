@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "大伴氏の祖神とされる神です。『古事記』では天孫・邇邇芸命が天から降りるとき、天津久米命とともに、背に靫（ゆき）を負い、頭椎（くぶつち）の大刀を腰にさし、弓矢を手にして先導したと語られます。『日本書紀』の一書では、天槵津大来目（天津久米命）を率いて先払いをしたとされます。",
-"secs": [],
+"secs": [["大伴氏の祖","天忍日命は、『古事記』で、天孫ニニギの降臨のとき、天津久米命とともに武装して先導した神です。大伴連らの祖先とされ、大伴氏は、朝廷の軍事を担う有力な氏族でした。"],["万葉歌人の家","大伴氏は、のちに『万葉集』の歌人、大伴家持などを輩出した家です。家持の歌には、先祖が天孫に仕えたことを誇る言葉が、詠み込まれています。"]],
 "rel": [["ゆかりの神",[["邇邇芸命","先導した天孫","ninigi"],["天津久米命","ともに先導した神","amatsukume"],["高御産巣日神","父とされる","takamimusubi"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）、『古語拾遺』（807年）、『新撰姓氏録』（815年）。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Amenooshihi, an armored heavenly warrior with quiver, bow and a mallet-headed sword leading a divine procession down through clouds, original design not based on any manga, anime, film or game, no text. --ar 3:4",

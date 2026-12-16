@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『日本書紀』の一書で、兄の五十猛命、姉の大屋津姫命とともに日本中に木の種をまき、紀伊国にまつられたと語られる女神です。和歌山市の都麻都比売神社などにまつられ、植林や木の守り神とされています。伝わる話はきょうだいの神話のほかには多くありません。",
-"secs": [],
+"secs": [["三兄妹の神","抓津姫神は、『日本書紀』の一書に、五十猛命、大屋都比売神とともに、須佐之男命の子として語られる女神です。三柱は、紀伊国に渡り、木の種を植えたとされます。"],["紀伊の信仰","和歌山県には、抓津姫神をまつる神社があり、大屋都比売神とともに、紀伊国の山や木を守る神として、まつられています。"]],
 "rel": [["ゆかりの存在",[["須佐之男命","父","susanoo"],["五十猛神","兄","isotakeru"],["大屋都比売神","姉妹","ooyatsuhime"]]]],
 "src": "『日本書紀』神代上 第八段一書第五、都麻都比売神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Tsumatsuhime, a young goddess planting saplings on a misty mountainside, fresh green leaves and sunlight, original design not based on any manga, anime, film or game, no text. --ar 3:4",
