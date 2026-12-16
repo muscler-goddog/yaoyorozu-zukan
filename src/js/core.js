@@ -8,7 +8,7 @@ const myth=a=>`<div class="myth">${a.map(([h,p])=>`<div><h3>${h}</h3><p>${p}</p>
    商品は asin（長い形式：AMZ_TAG が付く）か url（短縮リンクをそのまま使う）のどちらかで書く。
    AMZ_ITEMS はすべての存在ページに表示。個別に出し分けたいときは AMZ_BY_ID[存在ID] に同じ形式の配列を書く。 */
 const AMZ_TAG="yaoyorozu01-22";
-const AMZ_ITEMS=[{name:"関連商品（サンプル）",url:"https://link.amazon/B0a8oU1fI"}];
+const AMZ_ITEMS=[{name:"小判猫 招き猫 6号 右手（常滑焼）",asin:"B00DRRRJOS"}];
 const AMZ_BY_ID={};
 const amzUrl=it=>it.url||`https://www.amazon.co.jp/dp/${encodeURIComponent(it.asin)}?tag=${encodeURIComponent(AMZ_TAG)}`;
 const amzMarkup=e=>{const l=(AMZ_BY_ID[e&&e.id]||AMZ_ITEMS).filter(it=>it&&(it.url||it.asin));if(!l.length)return"";
