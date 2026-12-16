@@ -16,7 +16,7 @@
 "cards": [["導","魂の羅針盤","羅針盤の石","#4a5ab0"],["受","自己受容","ありのままの自分","#5a7a5a"],["変","変容","人生の転機","#8e3fa8"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "カリウム、鉄、チタンをふくむ珍しいケイ酸塩鉱物で、金色に光る細い刃のような結晶が星のように放射状に広がるのが特徴です。この姿から、ギリシャ語の「星」と「葉」をあわせて名づけられました。やわらかく割れやすいため、白っぽい母岩ごと切って磨いたものが多く見られます。",
-"secs": [],
+"secs": [["星の葉","星葉石（アストロフィライト）は、ギリシャ語の「星（astron）」と「葉（phyllon）」にちなんで命名された鉱物です。金色から茶色の、細い板状の結晶が、放射状に広がる様子から名づけられました。"],["ノルウェー","1854年に、ノルウェーのラルヴィク地方で発見され、命名されました。チタンや鉄、マンガンを含むケイ酸塩鉱物です。"]],
 "rel": [["ゆかりの石",[["ルチルクォーツ","金色の針の石","rutile"]]]],
 "src": "鉱物学の資料（mindat.org、Wikipedia 英語版・日本語版など）。石の意味はパワーストーンとしての言い伝え（クリスタルヒーリングの書籍など）。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, golden-bronze bladed astrophyllite crystals radiating like stars in a pale stone slab, original design not based on any manga, anime, film or game, no text. --ar 3:4",

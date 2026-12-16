@@ -16,7 +16,7 @@
 "cards": [["澄","透明さ","澄んだ心","#e0f0f0"],["光","光","きらめく結晶","#c99a00"],["浄","浄化","すっきりさせる","#2f6fd6"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "透明や白、淡い緑の美しい結晶をつくる鉱物です。熱すると薄くはがれるため、ギリシャ語の「はがれる」にちなんで名づけられました。ある面から見ると魚の目のように光ることから、日本では「魚眼石」と呼ばれます。",
-"secs": [],
+"secs": [["魚の目の石","アポフィライトは、魚眼石（ぎょがんせき）とも呼ばれる鉱物で、加熱すると葉のようにはがれることから、ギリシャ語の「離れる（apo）」と「葉（phyllon）」にちなむ名がつけられました。"],["インドの産地","美しい結晶は、インドのデカン高原（プネー周辺）の、玄武岩の空洞に産出します。モース硬度は4.5〜5で、傷がつきやすい石です。"]],
 "rel": [["ゆかりの存在",[["水晶","透明な石","crystal"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, clear pyramidal apophyllite crystals with a pale green glow on dark velvet, original design not based on any manga, anime, film or game, no text. --ar 3:4",

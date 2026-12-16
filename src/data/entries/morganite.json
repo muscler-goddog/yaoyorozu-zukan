@@ -16,7 +16,7 @@
 "cards": [["恋","愛情","やわらかな桃色","#f0b0a0"],["縁","縁結び","よい出会い","#d6489a"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "ベリルという鉱物のうち、マンガンをふくんでピンクや桃色になったものです。1910年にマダガスカルで良質なものが見つかり、宝石学者クンツが鉱物収集家J・P・モルガンにちなんで名づけました。",
-"secs": [],
+"secs": [["ベリルの仲間","モルガナイトは、ベリル（緑柱石）の、ピンクからオレンジがかった変種で、エメラルドやアクアマリンの仲間です。色は、マンガンによります。モース硬度は7.5〜8です。"],["銀行家の名","1910年ごろ、ティファニー社の宝石学者ジョージ・クンツが、アメリカの銀行家で、宝石の収集家でもあった、J.P.モルガンにちなんで、名づけました。"]],
 "rel": [["ゆかりの存在",[["エメラルド","同じベリルのなかま","emerald"],["アクアマリン","同じベリルのなかま","aquamarine"],["クンツァイト","名づけた学者が同じ","kunzite"]]]],
 "src": "鉱物学・宝石学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a delicate peach-pink morganite gemstone faceted in a cushion shape on velvet, original design not based on any manga, anime, film or game, no text. --ar 3:4",

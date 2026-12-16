@@ -16,7 +16,7 @@
 "cards": [["閃","インスピレーション","新しい発想","#8e3fa8"],["智","明晰さ","頭をすっきり","#8a6ad0"],["変","意識の進化","前へ進む力","#8e3fa8"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "カルシウムとベリリウムをふくむリン酸塩鉱物で、ドイツ・ザクセン地方で最初に見つかり、その地方の鉱山長官の名前が付けられました。ブラジルなどのペグマタイトから、ガラスのような光沢をもつ小さな結晶として見つかります。",
-"secs": [],
+"secs": [["ザクセンの鉱山官","ヘルデル石は、ベリリウムとカルシウムのリン酸塩鉱物で、ドイツのザクセンで、鉱山の行政官だった、ジギスムント・アウグスト・ヴォルフガング・フォン・ヘルダーにちなんで、命名されました。"],["ペグマタイト","ペグマタイトという、大きな結晶を作る岩石中に、できる鉱物で、モース硬度は5〜5.5です。アメリカのメイン州や、ブラジルから、質の高い結晶が、産出します。"]],
 "rel": [["シナジー12の石",[["フェナカイト","シナジー12の一つ","phenakite"],["ダンビュライト（ダンブリ石）","シナジー12の一つ","danburite"],["モルダバイト","シナジー12の一つ","moldavite"]]]],
 "src": "鉱物学の資料（mindat.org、Wikipedia 英語版・日本語版など）。石の意味はパワーストーンとしての言い伝え（クリスタルヒーリングの書籍など）。「シナジー12」はロバート・シモンズ『The Book of Stones』などで紹介される、組み合わせると力を高め合うとされる12種の石。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a small pale yellow-green glassy herderite crystal on matrix, sharp detail, original design not based on any manga, anime, film or game, no text. --ar 3:4",

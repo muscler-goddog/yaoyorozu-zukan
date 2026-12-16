@@ -16,7 +16,7 @@
 "cards": [["望","希望","前を向く","#3ab0a0"],["安","心の安らぎ","おだやかな色","#3f9b8a"],["和","調和","心のバランス","#2f6fd6"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "長石のなかまの微斜長石のうち、青緑色のものをアマゾナイトと呼びます。名前は南米のアマゾン川に由来しますが、実際にはアマゾン川流域ではほとんど産出しないともいわれます。パワーストーンの世界では、希望をもたらす石とされます。",
-"secs": [],
+"secs": [["緑の長石","アマゾナイトは、微斜長石（カリ長石）の緑色の変種です。青緑の色は、微量の鉛と水に由来すると考えられ、モース硬度は6〜6.5です。"],["名の由来","名はアマゾン川にちなみますが、実際にアマゾン川流域で、この石が見つかっているとは限りません。当初、この地で見つかった別の緑色の石と、誤って結びつけられたとされる説があります。"]],
 "rel": [["ゆかりの存在",[["ターコイズ","青緑の石","turquoise"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, smooth polished turquoise-green amazonite stones with white streaks, original design not based on any manga, anime, film or game, no text. --ar 3:4",

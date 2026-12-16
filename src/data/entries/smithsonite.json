@@ -16,7 +16,7 @@
 "cards": [["癒","癒やし","心の傷に","#8fc8c0"],["安","安心","心の安定","#3f9b8a"],["愛","愛","やさしい愛情","#d6489a"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "亜鉛をふくむ炭酸塩鉱物で、ぶどうの房のような丸い粒の集まりや、皮膜のような形で見つかります。古くから亜鉛の鉱石として掘られ、きれいな青緑やピンクのものは観賞用の石としても人気があります。名前は、スミソニアン協会の設立資金を遺したイギリスの化学者ジェームズ・スミソンにちなみます。",
-"secs": [],
+"secs": [["スミソニアンの名","菱亜鉛鉱（スミソナイト）は、亜鉛の炭酸塩鉱物で、名は、イギリスの化学者・鉱物学者、ジェームズ・スミッソンにちなんで、1832年に命名されました。遺贈によって、アメリカのスミソニアン協会が、設立されるきっかけになった人物です。"],["やわらかな色","ぶどうのような、丸い塊の形が多く、モース硬度は、4〜4.5です。青、緑、ピンク、黄など、色は、含まれる不純物で、変わります。"]],
 "rel": [["ゆかりの石",[["ラリマー","やさしい青緑の石","larimar"],["ローズクォーツ","愛と癒やしの石","rosequartz"]]]],
 "src": "鉱物学の資料（mindat.org、Wikipedia 英語版・日本語版など）。石の意味はパワーストーンとしての言い伝え（クリスタルヒーリングの書籍など）。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a botryoidal blue-green and soft pink smithsonite specimen with a waxy pearly luster, original design not based on any manga, anime, film or game, no text. --ar 3:4",

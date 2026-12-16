@@ -16,7 +16,7 @@
 "cards": [["守","厄除け","悪いものを遠ざける","#5a6a8a"],["落","落ち着き","地に足をつける","#7a6a5a"],["静","静けさ","煙のような色","#3a3a3a"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "水晶が、地中の天然の放射線を長い年月浴びることで、煙のような茶色や黒っぽい色になったものです。スコットランドでは「ケアンゴーム」と呼ばれ、伝統衣装の飾りに使われてきました。パワーストーンの世界では、心を落ち着かせ、地に足をつける石とされます。",
-"secs": [],
+"secs": [["煙色の水晶","スモーキークォーツ（煙水晶）は、茶色から灰色の、石英です。天然の放射線で、アルミニウムなどの不純物が、変化して、色がつくと説明されます。モース硬度は7です。"],["スコットランドの石","スコットランドの、ケアンゴーム山地で、産出するものは「ケアンゴーム」と呼ばれ、スコットランドの国石とされます。スイスのアルプスも、有名な産地です。"]],
 "rel": [["ゆかりの存在",[["水晶","同じなかまの石","crystal"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a smoky brown quartz crystal point glowing softly with misty light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["静","心の平穏","おだやかな青","#a8d0e8"],["解","解放","ストレスを手放す","#3f9b8a"],["清","純粋さ","澄んだ心","#e0f0f0"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "アルミニウムとホウ素をふくむ鉱物で、1883年にシベリアで小さな結晶が見つかり、記載されました。のちにナミビアで宝石になる青い結晶が見つかりましたが、長いあいだ世界でもっとも希少な宝石の一つとされてきました。見る角度で青から無色、淡い黄色へと色が変わって見えます。",
-"secs": [],
+"secs": [["シベリアで発見","ジェレメジェバイトは、アルミニウムのホウ酸塩鉱物で、1883年に、ロシア・シベリアで、見つかった鉱物です。名は、ロシアの鉱物学者パーヴェル・ジェレメーエフにちなみます。"],["ナミビアの青","1970年代に、ナミビアで、透明で青い、宝石質の結晶が見つかり、一躍、知られるようになりました。モース硬度は、6.5〜7.5で、非常に希少な宝石です。"]],
 "rel": [["ゆかりの石",[["アクアマリン","水色の宝石","aquamarine"]]]],
 "src": "鉱物学の資料（mindat.org、Wikipedia 英語版・日本語版など）。石の意味はパワーストーンとしての言い伝え（クリスタルヒーリングの書籍など）。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a slender transparent pale cornflower-blue jeremejevite crystal standing on dark velvet, original design not based on any manga, anime, film or game, no text. --ar 3:4",

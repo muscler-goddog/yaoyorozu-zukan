@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "樹木が水の中で長い年月をかけて化石になったもので、褐炭の一種です。黒から暗い茶色で、やわらかな光沢があり、新石器時代からビーズなどの飾りに使われてきました。イギリスのヴィクトリア女王が夫アルバート公の喪に服すときに身につけたことで有名になり、英語で漆黒を意味する「jet-black」もこの石に由来します。",
-"secs": [],
+"secs": [["黒い化石","ジェット（黒玉）は、樹木が水中で、長い年月をかけて、化石化してできた、褐炭の一種です。モース硬度は2.5〜4と柔らかく、磨くと、深い黒い艶が出ます。"],["喪の宝飾","イギリスのウィットビーが、産地として、有名です。1861年に、ヴィクトリア女王が、夫のアルバート公を亡くしたあと、長い喪に服したことで、ヴィクトリア朝の英国で、喪の宝飾品として、大流行しました。"]],
 "rel": [["ゆかりの石",[["琥珀","同じく樹木から生まれ、こすると静電気をおびる","amber"],["黒曜石","黒い石","obsidian"]]]],
 "src": "鉱物学の資料（mindat.org など）、宝石の歴史の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a polished jet black mourning brooch and carved beads with a soft velvety luster on dark cloth, original design not based on any manga, anime, film or game, no text. --ar 3:4",

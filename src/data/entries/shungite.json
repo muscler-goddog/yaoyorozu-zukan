@@ -16,7 +16,7 @@
 "cards": [["守","厄除け","身を守る","#5a6a8a"],["浄","浄化","すっきりさせる","#2f6fd6"],["根","安定","地に足をつける","#3a3a3a"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "ロシアのカレリア地方、シュンガ村の周辺でとれる黒い岩石で、炭素を多く含んでいます。天然のフラーレンという特別な形の炭素分子が見つかったことで、科学者にも注目されました。パワーストーンの世界では、浄化や魔除けの石とされます。",
-"secs": [],
+"secs": [["カレリアの黒い石","シュンガイトは、ロシアのカレリア共和国、シュンガ村の周辺で、見つかる、炭素に富んだ黒い岩石です。約20億年前の、岩石で、炭素の含有量が、非常に高いものもあります。"],["フラーレン","1992年に、この岩石から、炭素の分子フラーレンが、見つかったことで、注目されました。石の名は、産地のシュンガ村にちなみます。"]],
 "rel": [["ゆかりの存在",[["黒曜石","黒い石","obsidian"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, matte black shungite stones and polished pyramid on dark slate, original design not based on any manga, anime, film or game, no text. --ar 3:4",

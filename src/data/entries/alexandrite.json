@@ -16,7 +16,7 @@
 "cards": [["変","変化","二つの顔","#5a8a6a"],["開","開運","運をひらく","#c99a00"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "光の種類によって色が変わる「変色効果」をもつ、たいへん珍しい宝石です。ロシアのウラル山脈で見つかり、皇太子（のちの皇帝アレクサンドル2世）にちなんで名づけられました。赤と緑がロシア帝国の軍の色だったことから大切にされたといわれます。",
-"secs": [],
+"secs": [["皇太子の名","アレキサンドライトは、クリソベリル（金緑石）の変種で、1830年代にロシアのウラル山脈で発見されたと伝わります。名は、のちのロシア皇帝アレクサンドル2世に由来するとされます。"],["色が変わる","自然光の下では青緑、白熱灯やろうそくの光の下では赤みを帯びる「変色効果」が特徴です。微量のクロムによって、光の波長で吸収が変わるためで、モース硬度は8.5と、ダイヤモンド、コランダムに次ぐ硬さです。"]],
 "rel": [["ゆかりの存在",[["エメラルド","緑の宝石","emerald"],["ルビー","赤の宝石","ruby"]]]],
 "src": "鉱物学・宝石学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, an alexandrite gemstone glowing green in daylight on one side and red in candlelight on the other, original design not based on any manga, anime, film or game, no text. --ar 3:4",

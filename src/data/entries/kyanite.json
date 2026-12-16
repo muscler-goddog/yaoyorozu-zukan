@@ -16,7 +16,7 @@
 "cards": [["学","学業","集中する力","#2f6fd6"],["直","まっすぐ","一本の筋","#2a5ab0"],["柔","柔軟さ","向きで変わる","#8e3fa8"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "細長い板のような青い結晶をつくる鉱物です。同じ結晶でも、長い方向にはナイフで傷がつくのに、横の方向には傷がつかないほど硬いという、方向によって硬さが大きく違う性質をもっています。",
-"secs": [],
+"secs": [["青い鉱物","カイヤナイト（藍晶石）は、アルミニウムのケイ酸塩鉱物で、名は、ギリシャ語の「濃い青（kyanos）」に由来します。変成岩の中に、産出し、青色の板状の結晶が、特徴です。"],["方向で硬さが違う","結晶の方向により、硬さが違い、長さ方向で、モース硬度が4.5〜5、幅方向で、6.5〜7と、大きく異なります。この異方性が、名前の由来にも、鉱物の見分けにも、使われます。"]],
 "rel": [["ゆかりの存在",[["ラピスラズリ","青い石","lapis"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, long blade-like deep blue kyanite crystals with silky streaks, original design not based on any manga, anime, film or game, no text. --ar 3:4",

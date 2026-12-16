@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"ENGNOTE"},
 "lead": "稚児（小さな子ども）の姿をかたどった張り子の人形で、底が丸く重くなっているため、倒してもすぐ起き上がります。福島県会津地方で古くから親しまれ、毎年1月10日の十日市（初市）で、家族の人数より1個多く買って神棚などに一年間飾る習わしがあります。「七転び八起き」の願いがこめられた縁起物です。",
-"secs": [],
+"secs": [["倒れても起きる","起き上がり小法師は、福島県会津地方に、伝わる、倒しても、必ず起き上がる、小さな人形です。底に重りが入り、七転び八起きの、縁起として、親しまれています。"],["十日市","会津の新年の市「十日市」（1月10日）では、家族の人数に、一つ足して、買う習わしがあります。人数より一つ多く買うのは、福を迎える数の、余裕を持たせるためとされます。"]],
 "rel": [["ゆかりの存在",[["赤べこ","同じ会津の郷土玩具","akabeko"],["だるま","同じく起き上がる縁起物","darumadoll"]]]],
 "src": "日本語版Wikipedia「起き上がり小法師」、会津地方の民俗資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, Sacred fantasy painting in Japanese nihonga and watercolor style, small round red and white tumbler dolls in the shape of a child, rows of them on a household shelf, warm lantern light, Aizu winter, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"ENGNOTE"},
 "lead": "柳の枝などで作った輪に糸で網を張り、羽根やビーズをさげた飾りです。北米先住民のオジブワ族に伝わる、蜘蛛の女「アシビカーシ」が子どもたちを守るという言い伝えにちなむとされ、悪い夢は網に捕まって朝の光で消え、よい夢だけが羽根を伝って眠る人に届くと語られています。のちに多くの先住民の部族や世界中に広まりました。",
-"secs": [],
+"secs": [["北米先住民のお守り","ドリームキャッチャーは、北アメリカ先住民のオジブウェ族に、伝わるお守りです。柳の枝で、輪を作り、糸で網を張って、羽根を下げた飾りで、乳児の寝床の上に、吊るされました。"],["悪い夢を捕まえる","言い伝えでは、網が悪い夢を捕らえ、朝の光で消し、良い夢だけが、羽根を伝って、眠る人に届くとされます。オジブウェ語では「アサビケシイ（蜘蛛）」にちなむ名で呼ばれます。20世紀後半に、他の先住民の部族や、世界各地にも、広まりました。"]],
 "rel": [],
 "src": "北米先住民の民俗資料、日本語版Wikipedia「ドリームキャッチャー」。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, Sacred fantasy painting in Japanese nihonga and watercolor style, a dreamcatcher with a willow hoop, a delicate woven web, turquoise beads and soft feathers hanging, swaying in moonlight over a quiet night, Native American spirit, original design not based on any manga, anime, film or game, no text. --ar 3:4",

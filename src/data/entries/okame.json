@@ -18,7 +18,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"ENGNOTE"},
 "lead": "ふっくらした頬に笑顔の女性の面で、「多くの福」を呼ぶ縁起のよい顔とされてきました。室町時代の狂言面「乙御前」がもとの一つとされ、天の岩戸の前で踊って神々を笑わせた天宇受売命に起源を求める説もあります。酉の市の熊手や節分の飾りにも欠かせない存在です。",
-"secs": [],
+"secs": [["福を招く顔","お多福（おかめ）は、ふっくらした頬と、低い鼻、広いおでこの、笑顔の女性の面です。神楽や、里神楽では、ひょっとこの面と、対で、登場します。"],["天宇受売命","お多福の起源は、天岩戸の前で、踊った、天宇受売命だとする説があります。また、酉の市の熊手に、飾られる縁起物としても、知られ、福を、かき集める願いが、込められています。"]],
 "rel": [["ゆかりの存在",[["天宇受売命","起源とされる女神","amenouzume"],["熊手","お多福の面が飾られる縁起物","kumade"],["ひょっとこ","対になる男の面","hyottoko"],["福助","日本","fukusuke"]]]],
 "src": "狂言・里神楽の資料、日本の民俗・縁起物の資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, an Otafuku mask with plump rosy cheeks and a gentle smile surrounded by plum blossoms and a lucky bamboo rake, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["導","魂の導き","道しるべ","#4a5ab0"],["感","直感","内なる声","#6a5ad0"],["覚","精神の覚醒","目ざめ","#3a5ad8"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "バリウムとチタンをふくむケイ酸塩鉱物で、1907年にカリフォルニア州サンベニト郡で見つかりました。三角形の平たい青い結晶が特徴で、宝石になる結晶はほぼこの地域からしか採れません。紫外線をあてると青白く光ります。1985年にカリフォルニア州の「州の宝石」に選ばれました。",
-"secs": [],
+"secs": [["カリフォルニアの宝石","ベニトアイトは、バリウムとチタンのケイ酸塩鉱物で、1907年に、アメリカ・カリフォルニア州のサンベニト郡で発見されました。名は、この郡にちなみます。"],["紫外線で光る","宝石質のものは、ほぼ、この地域でしか産出しません。三角形の結晶が特徴で、紫外線を当てると、鮮やかな青白い蛍光を放ちます。1985年に、カリフォルニア州の州の宝石に指定されました。"]],
 "rel": [["ゆかりの石",[["サファイア","同じ青い宝石","sapphire"],["タンザナイト","青紫の宝石","tanzanite"]]]],
 "src": "鉱物学の資料（mindat.org、Wikipedia 英語版・日本語版など）。石の意味はパワーストーンとしての言い伝え（クリスタルヒーリングの書籍など）。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a sapphire-blue triangular benitoite crystal on white natrolite matrix, faint blue glow, original design not based on any manga, anime, film or game, no text. --ar 3:4",

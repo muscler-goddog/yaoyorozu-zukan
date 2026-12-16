@@ -16,7 +16,7 @@
 "cards": [["時","悠久の時","44億年の記憶","#c8a050"],["輝","輝き","強い光","#c99a00"],["開","開運","はじまりの石","#3f9b8a"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "ダイヤモンドのように強い輝きをもつ鉱物です。オーストラリアのジャックヒルズでは約44億年前にできたジルコンの粒が見つかっており、地球上で見つかった最も古い鉱物とされています。人工的に作られるキュービックジルコニアとは別のものです。",
-"secs": [],
+"secs": [["もっとも古い鉱物","ジルコンは、ジルコニウムのケイ酸塩鉱物で、モース硬度は7.5です。オーストラリアのジャックヒルズで見つかった、ジルコンの結晶から、約44億年前という、地球上で、もっとも古い、年代が、測定されました。"],["年代を測る石","ジルコンは、ウランを取り込み、鉛に変わる、時間をもとに、年代を測る「放射年代測定」に、広く使われています。ダイヤモンドの人工代用品の、キュービックジルコニア（ジルコニウムの酸化物）とは、別の物質です。"]],
 "rel": [["ゆかりの存在",[["ダイヤモンド","強い輝きの宝石","diamond"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a brilliant faceted golden zircon gem beside an ancient rock with tiny glittering grains, original design not based on any manga, anime, film or game, no text. --ar 3:4",

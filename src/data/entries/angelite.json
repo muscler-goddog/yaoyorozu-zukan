@@ -16,7 +16,7 @@
 "cards": [["穏","おだやか","やさしい気持ち","#9ab8e0"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "青いアンハイドライトのうち、ペルーで産出する空色のものに1980年代以降つけられた流通名です。水にふれると石膏に変わってしまうため、水で洗うのは避けます。名前のとおり、天使とつながり心をおだやかにする石として親しまれています。",
-"secs": [],
+"secs": [["空色の硬石膏","エンジェライトは、無水石膏（アンハイドライト）の淡い青色のものです。硫酸カルシウムの鉱物で、モース硬度は3.5と柔らかく、宝飾品に使うときは、取り扱いに注意が必要です。"],["ペルー","名は、天使（エンジェル）を連想させる、空色にちなむ商品名です。主な産地は、ペルーです。"]],
 "rel": [["ゆかりの存在",[["セレスタイト","同じ空色の石","celestite"],["ラリマー","空色の石","larimar"],["ミカエル","天使","michael"]]]],
 "src": "鉱物図鑑・鉱物学の資料。石の意味はパワーストーンとしての言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a soft pale sky-blue angelite stone with a gentle matte sheen, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "イギリスの大英帝国王冠の正面にはめこまれた、約140カラットの赤い石です。14世紀にエドワード黒太子が手に入れたとされ、イギリスの王冠の宝石の中でもっとも古いものの一つです。長くルビーと考えられていましたが、のちにレッドスピネルとわかりました。ヘンリー5世はこの石をつけた兜でアジャンクールの戦いに出たと伝わります。",
-"secs": [],
+"secs": [["赤い尖晶石","「黒太子のルビー」は、イギリスの王冠に飾られた、大きな赤い石です。長くルビーと呼ばれましたが、実際は、赤いスピネル（尖晶石）であることが、のちに明らかになりました。"],["王冠の正面","1367年に、スペインのカスティーリャ王が、イングランドの黒太子エドワードへ贈ったと伝えられます。現在は、大英帝国王冠（インペリアル・ステート・クラウン）の前面に、はめ込まれています。"]],
 "rel": [["ゆかりの石",[["スピネル","本当の石の種類","spinel"],["ルビー","長く同じ石と考えられていた","ruby"]]]],
 "src": "イギリス王室の宝器の資料、宝石の歴史の資料。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a large uncut blood-red spinel set at the front of a jeweled royal crown, medieval helmet in shadow, dark velvet, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["幸","幸運な偶然","チャンスをつかむ","#3aa060"],["感","直感","ひらめき","#6a5ad0"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "1902年にスリランカで見つかった鉱物で、名前はスリランカの古い呼び名「セレンディブ」から付けられました。宝石になる透明な結晶はスリランカやミャンマーのモゴックからわずかしか見つかっておらず、世界有数の希少な宝石とされます。「思いがけない幸運な発見」を意味する英語「セレンディピティ」も、同じ地名に由来することばです。",
-"secs": [],
+"secs": [["スリランカの古名","セレンディバイトは、カルシウム、マグネシウム、アルミニウムなどを含む、ホウケイ酸塩鉱物です。スリランカの古い名「セレンディブ」にちなみ、1902年に、スリランカで、記載されました。"],["希少な宝石","宝石として、使える、質のよい結晶は、世界で、ごくわずかしか、知られていません。後に、ミャンマーのモゴックでも、見つかりました。"]],
 "rel": [],
 "src": "鉱物学の資料（mindat.org、Wikipedia 英語版・日本語版など）。石の意味はパワーストーンとしての言い伝え（クリスタルヒーリングの書籍など）。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a faceted very dark blue serendibite gemstone with deep inner glow, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["陽","太陽の力","明るさと自信","#e08a3a"],["開","開運","運をひらく","#c99a00"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "石の中の小さな結晶が光を反射して、オレンジ色や赤にきらきらかがやく石です。月の光のような青白い光をもつムーンストーンと対になる「太陽の石」とされます。ヴァイキングが航海に使った「太陽の石」は、別の鉱物（方解石など）だったと考えられています。",
-"secs": [],
+"secs": [["太陽のきらめき","サンストーンは、長石（オリゴクレースなど）の中に、赤茶色の、薄い板状の鉱物（ヘマタイトやゲーサイト）が、含まれて、金属のようにきらめく石です。この光り方を「アベンチュレッセンス」と呼びます。"],["オレゴンの州石","アメリカ・オレゴン州の、サンストーンは、銅を含む、透明感のあるもので、1987年に、州の宝石に、指定されました。ノルウェーなどにも、産地があります。"]],
 "rel": [["ゆかりの存在",[["ムーンストーン","対になる月の石","moonstone"],["ラブラドライト","光る長石のなかま","labradorite"]]]],
 "src": "鉱物学・宝石学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a glowing orange sunstone with glittering inner sparkles like sunlight, original design not based on any manga, anime, film or game, no text. --ar 3:4",

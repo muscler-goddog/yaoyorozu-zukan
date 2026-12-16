@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","やさしい紫","#b090c8"],["変","変化","重なりをほどく","#8e3fa8"],["癒","癒やし","心をしずめる","#3f9b8a"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "リチウムを含む雲母のなかまで、薄い板が重なってできており、きらきらとうろこのように光ります。名前はギリシャ語の「うろこ」に由来します。リチウムの原料として使われてきた鉱物でもあります。",
-"secs": [],
+"secs": [["リチウムの雲母","レピドライトは、リチウムを含む雲母の鉱物で、名は、ギリシャ語の「うろこ（lepis）」に由来します。薄くはがれる、鱗のような、結晶の性質を表します。"],["ピンクがかった紫","モース硬度は2.5〜3で、柔らかい石です。ピンクから紫の色は、マンガンによります。リチウムの原料の一つとして、鉱物資源としても、利用されてきました。"]],
 "rel": [["ゆかりの存在",[["アメジスト","紫の石","amethyst"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, shimmering lavender-pink lepidolite with layered mica flakes like scales, original design not based on any manga, anime, film or game, no text. --ar 3:4",

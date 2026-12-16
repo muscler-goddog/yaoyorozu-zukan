@@ -16,7 +16,7 @@
 "cards": [["閃","インスピレーション","創造力","#8e3fa8"],["智","明晰さ","冷静な判断","#2f6fd6"],["誠","高潔","まっすぐな心","#1a4ad0"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "火山岩の中にできる青い鉱物で、ドイツのアイフェル地方のものが特にあざやかなことで知られます。結晶はとても小さく、宝石としてカットできるものはごくわずかです。名前は「結晶学の父」と呼ばれるフランスの鉱物学者アユイにちなみます。ラピスラズリをつくる鉱物の一つとしてふくまれることもあります。",
-"secs": [],
+"secs": [["火山の青い石","アウイナイト（藍方石）は、ソーダライトの仲間の鉱物で、鮮やかな青色を持つことで知られます。1807年に、イタリアのヴェスヴィオ火山で発見され、結晶学者ルネ・ジュスト・アユイにちなんで、命名されました。"],["ドイツのアイフェル","ドイツのアイフェル地方など、火山岩のなかに見つかり、モース硬度は5.5〜6です。結晶が、とても小さいものが多く、宝石としては希少です。"]],
 "rel": [["ゆかりの石",[["ラピスラズリ","ふくまれることがある石","lapis"],["ソーダライト","同じグループの青い鉱物","sodalite"]]]],
 "src": "鉱物学の資料（mindat.org、Wikipedia 英語版・日本語版など）。石の意味はパワーストーンとしての言い伝え（クリスタルヒーリングの書籍など）。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, tiny vivid electric-blue hauyne crystals embedded in grey volcanic rock, macro view, original design not based on any manga, anime, film or game, no text. --ar 3:4",

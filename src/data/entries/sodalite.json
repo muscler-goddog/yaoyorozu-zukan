@@ -16,7 +16,7 @@
 "cards": [["学","学業","考えを整理する","#2f6fd6"],["静","冷静さ","落ち着いた青","#2a4a9a"],["真","誠実","まっすぐな心","#3f9b8a"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "ナトリウムを多く含む鉱物で、名前もナトリウムを表す「ソーダ」に由来します。深い青に白い筋が入る見た目は、ラピスラズリに似ていますが、金色の粒は入っていません。パワーストーンの世界では、考えを整理する知性の石とされます。",
-"secs": [],
+"secs": [["ソーダの石","ソーダライトは、ナトリウムに富む、塩素を含む、ケイ酸塩鉱物で、名は、成分のソーダ（ナトリウム）に由来します。1806年に、グリーンランドで、発見されました。"],["青に白い筋","濃い青色の地に、白い方解石の筋が、入ることが多く、モース硬度は5.5〜6です。ラピスラズリに似ますが、黄鉄鉱の粒が、少ない点で、見分けられます。カナダのオンタリオ州などが、産地です。"]],
 "rel": [["ゆかりの存在",[["ラピスラズリ","似た青い石","lapis"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, deep royal blue sodalite with white veins polished into smooth stones, original design not based on any manga, anime, film or game, no text. --ar 3:4",

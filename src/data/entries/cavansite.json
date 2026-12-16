@@ -16,7 +16,7 @@
 "cards": [["宙","宇宙的な視点","大きな流れにのる","#8a8a98"],["閃","発想力","新しい発想","#8e3fa8"],["浄","悲しみの浄化","心をしずめる","#2a6ae0"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "カルシウムとバナジウムをふくむケイ酸塩鉱物で、名前は成分の頭文字を組み合わせたものです。1967年にアメリカ・オレゴン州で見つかりましたが、よく知られる標本はインドのプネー近郊の玄武岩から採れたもので、白い沸石の上に、あざやかな青の針状結晶が小さな花のように集まっています。",
-"secs": [],
+"secs": [["青い花","カバンシ石は、カルシウムとバナジウムのケイ酸塩鉱物で、名は、成分の元素、カルシウム（Ca）、バナジウム（Va）、ケイ素（Si）に由来します。鮮やかな青は、バナジウムによる色です。"],["産地","1967年にアメリカのオレゴン州で、新鉱物として記載されました。のちに、インドのプネー付近で、美しい結晶が見つかり、世界中に広まりました。"]],
 "rel": [["ゆかりの石",[["オケナイト（オーケン石）","同じインドの玄武岩の石","okenite"],["アポフィライト","インドの玄武岩の石","apophyllite"]]]],
 "src": "鉱物学の資料（mindat.org、Wikipedia 英語版・日本語版など）。石の意味はパワーストーンとしての言い伝え（クリスタルヒーリングの書籍など）。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, vivid blue cavansite rosettes sitting on white stilbite crystals in a basalt cavity, original design not based on any manga, anime, film or game, no text. --ar 3:4",
