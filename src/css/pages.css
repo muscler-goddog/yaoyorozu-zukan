@@ -13,3 +13,6 @@ body.doc-page{min-height:100vh;display:flex;flex-direction:column}
 .doc mark.ph{background:#ffe27a;color:#3a2a00;padding:1px 6px;border-radius:4px;font-weight:700}
 body.doc-page>footer{letter-spacing:normal}
 body.doc-page>footer .copy{margin:10px 0 0}
+/* ヘッダーの「戻る」は TOP の「境内を歩く」と同じ見た目（下線なし） */
+body.doc-page nav .visit-link{text-decoration:none}
+body.doc-page nav .visit-link:hover{text-decoration:underline}
