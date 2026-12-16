@@ -3638,6 +3638,12 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "pocong":()=>kz("pocong","#060a0a","#1a2a2a","#e0ece8","白"),
 "leyak":()=>kz("leyak","#060a0a","#1a2a2a","#e0ece8","首"),
 "yakshini":()=>kz("yakshini","#060a0a","#1a2a2a","#e0ece8","樹"),
-"brahmarakshasa":()=>kz("brahmarakshasa","#060a0a","#1a2a2a","#e0ece8","罰")
+"brahmarakshasa":()=>kz("brahmarakshasa","#060a0a","#1a2a2a","#e0ece8","罰"),
+"sasabonsam":()=>kz("sasabonsam","#060a0a","#1a2a2a","#e0ece8","翼"),
+"chaneque":()=>kz("chaneque","#060a0a","#1a2a2a","#e0ece8","小"),
+"nasnas":()=>kz("nasnas","#060a0a","#1a2a2a","#e0ece8","半"),
+"shiqq":()=>kz("shiqq","#060a0a","#1a2a2a","#e0ece8","半"),
+"cadejo":()=>kz("cadejo","#060a0a","#1a2a2a","#e0ece8","犬"),
+"mokelembembe":()=>kz("mokelembembe","#060a0a","#1a2a2a","#e0ece8","河")
 };
 
