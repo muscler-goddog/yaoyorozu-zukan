@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "『マビノギオン』で、母から妻をもてない呪いをかけられた若者スェウのために、魔術師マースとグウィディオンが三つの花からつくり出した女性です。名前は「花の顔」の意味です。しかしブロデウェッズは別の男と恋をして夫の殺害をはかり、怒ったグウィディオンによって、昼の光を見られないフクロウに変えられました。",
 "secs": [["花からつくられた女","『マビノギオン』では、魔術師マースとグウィディオンが、樫、エニシダ、ナガボノシモツケの花から、ブロデウェッズをつくりました。名は「花の顔」を意味します。"],["梟になって","ブロデウェッズは、夫ルーに隠れてグロヌーと通じ、夫を殺そうとします。ルーは生き延びて復讐を果たし、ブロデウェッズは罰として、昼の光を避ける梟に変えられました。"]],
-"rel": [["ゆかりの存在",[["リアンノン","同じ『マビノギオン』の女性","rhiannon"]]]],
+"rel": [["ゆかりの存在",[["リアンノン","同じ『マビノギオン』の女性","rhiannon"],["グウィディオン","ウェールズ神話の魔術師","gwydion"]]]],
 "src": "『マビノギオン』「マソヌウイの息子マース」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Celtic illuminated manuscript inspired painting with interlace borders, Blodeuwedd, a woman made of oak blossom, broom and meadowsweet flowers, half transforming into a white owl under the moon, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","愛・ご縁"],["うそ"]],
