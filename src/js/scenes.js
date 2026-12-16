@@ -3693,6 +3693,14 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "ishtaran":()=>kz("ishtaran","#0c0a08","#3a2c1c","#f8ecd8","裁"),
 "nuska":()=>kz("nuska","#0c0a08","#3a2c1c","#f8ecd8","灯"),
 "gibil":()=>kz("gibil","#0c0a08","#3a2c1c","#f8ecd8","火"),
-"lahmu":()=>kz("lahmu","#0c0a08","#3a2c1c","#f8ecd8","毛")
+"lahmu":()=>kz("lahmu","#0c0a08","#3a2c1c","#f8ecd8","毛"),
+"chemosh":()=>kz("chemosh","#0c0a08","#3a2c1c","#f8ecd8","戦"),
+"kotharwakhasis":()=>kz("kotharwakhasis","#0c0a08","#3a2c1c","#f8ecd8","匠"),
+"yarikh":()=>kz("yarikh","#0c0a08","#3a2c1c","#f8ecd8","月"),
+"nikkal":()=>kz("nikkal","#0c0a08","#3a2c1c","#f8ecd8","果"),
+"tarhunz":()=>kz("tarhunz","#0c0a08","#3a2c1c","#f8ecd8","雷"),
+"kamrushepa":()=>kz("kamrushepa","#0c0a08","#3a2c1c","#f8ecd8","癒"),
+"shaushka":()=>kz("shaushka","#0c0a08","#3a2c1c","#f8ecd8","愛"),
+"milkom":()=>kz("milkom","#0c0a08","#3a2c1c","#f8ecd8","王")
 };
 
