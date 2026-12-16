@@ -16,7 +16,7 @@
 "cards": [["輝","輝き","まばゆい光","#c99a00"],["育","才能の開花","伸びていく力","#6aa83a"],["光","純粋なエネルギー","強い光","#b8c830"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "カルシウムとチタンをふくむケイ酸塩鉱物で、多くの岩石に小さな粒として入っています。くさびの形をした結晶をつくることから、ギリシャ語の「くさび」にちなんだ「スフェーン」の名でも呼ばれます。光を虹色に分ける力がダイヤモンドより大きく、宝石にカットすると強くきらめきます。",
-"secs": [],
+"secs": [["虹色のきらめき","チタン石は、カルシウムとチタンのケイ酸塩鉱物で、別名はスフェーン（ギリシャ語で「くさび」）です。光を、色ごとに、分ける力（分散）が、ダイヤモンドより、大きいため、強い虹色の輝きを、示します。"],["柔らかさ","モース硬度は、5〜5.5で、宝石としては柔らかく、傷がつきやすい石です。くさび形の結晶が、名の由来になっています。"]],
 "rel": [["ゆかりの石",[["ダイヤモンド","きらめきを比べられる石","diamond"],["ペリドット","黄緑の宝石","peridot"]]]],
 "src": "鉱物学の資料（mindat.org、Wikipedia 英語版・日本語版など）。石の意味はパワーストーンとしての言い伝え（クリスタルヒーリングの書籍など）。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a faceted yellow-green titanite gemstone throwing strong rainbow fire, original design not based on any manga, anime, film or game, no text. --ar 3:4",

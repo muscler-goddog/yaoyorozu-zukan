@@ -16,7 +16,7 @@
 "cards": [["見","本質を見通す","物事の本質を見る","#2a4ab0"],["視","明晰なビジョン","くもりのない目","#3a9ad0"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "ナトリウムとカルシウムをふくむホウ酸塩鉱物で、乾燥した塩湖などにできます。細い繊維がそろって並んでいるため、光ファイバーのように光を伝え、石の下に置いた文字や絵が表面に浮かび上がって見えます。この性質から日本では「テレビ石」と呼ばれます。ホウ素の原料にもなります。",
-"secs": [],
+"secs": [["テレビ石","ウレキサイト（曹灰硼石）は、ナトリウム、カルシウム、ホウ素を含む、水和鉱物で、「テレビ石」とも呼ばれます。繊維状の結晶が、光ファイバーのように、光を伝えて、下に置いた文字や絵が、表面に、浮かんで見えるためです。"],["名の由来","名は、ドイツの化学者ゲオルク・ルートヴィヒ・ウレックスにちなみます。モース硬度は2.5と、とても柔らかく、水に少し溶けます。"]],
 "rel": [],
 "src": "鉱物学の資料（mindat.org、Wikipedia 英語版・日本語版など）。石の意味はパワーストーンとしての言い伝え（クリスタルヒーリングの書籍など）。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a polished white ulexite block showing an abstract pattern projected to its top surface, no letters, original design not based on any manga, anime, film or game, no text. --ar 3:4",

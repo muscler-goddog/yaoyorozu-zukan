@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "古代ギリシャ・ローマから近東にかけての伝承で、出産を助けるお守りとされた石です。ワシが卵を産みやすくするために巣に運ぶと信じられ、この名がつきました。中に小石が入っていて振るとカラカラ鳴ることから、石が別の石を「産む」とも考えられました。ディオスコリデスは、左腕に結んでおなかの子を守り、出産のときは腰に移すとよいと書いています。",
-"secs": [],
+"secs": [["鷲の巣の石","アエティテス（鷲石）は、中が空洞で、振ると中の小石が音を立てる石のかたまりです。古代ローマのプリニウスは『博物誌』で、この石は鷲の巣から見つかり、お産のお守りになると記しています。"],["正体","現代の鉱物学では、褐鉄鉱などの鉄の鉱物が、まるく固まったもので、中の核が乾いて縮んで、からからと鳴ると説明されます。音のする不思議な形が、古くから、お産や、卵のイメージに重ねられました。"]],
 "rel": [],
 "src": "テオプラストス『石について』、ディオスコリデス『薬物誌』、大プリニウス『博物誌』。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a hollow brown ironstone nodule split open to reveal a small loose pebble inside, resting in an eagle's nest on a cliff, warm light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

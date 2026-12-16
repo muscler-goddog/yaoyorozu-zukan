@@ -16,7 +16,7 @@
 "cards": [["護","魔除け","悪いものを寄せつけない","#2a2a30"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "スモーキークォーツの色が濃くなり、ほとんど光を通さない黒色になったものです。日本では岐阜県の苗木地方などで産出したことで知られます。市場には人工的に放射線を当てて黒くしたものも多くあります。強い魔除けの石として扱われてきました。",
-"secs": [],
+"secs": [["黒い水晶","モリオンは、石英が、ほとんど光を通さないほど、黒くなった、黒水晶です。天然の放射線を、長い年月、浴びることによって、アルミニウムなどの不純物が、色を生むと考えられます。"],["スモーキーとの違い","同じ石英のスモーキークォーツの、色が濃いもので、モース硬度は7です。「モリオン」の名の由来は、古代ローマの博物誌に見える、黒い石の名と結びつけられますが、確かではありません。"]],
 "rel": [["ゆかりの存在",[["水晶","同じ鉱物","crystal"],["オニキス","黒い石","onyx"],["黒曜石","黒い石","obsidian"]]]],
 "src": "鉱物図鑑・鉱物学の資料。石の意味はパワーストーンとしての言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a lustrous jet-black morion quartz crystal point on dark velvet with a faint edge glow, original design not based on any manga, anime, film or game, no text. --ar 3:4",

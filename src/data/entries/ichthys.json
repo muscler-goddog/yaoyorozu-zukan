@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"ENGNOTE"},
 "lead": "二本の弧を交差させ、魚を横から見た形にしたしるしです。ギリシャ語で魚を意味する「イクトゥス（ΙΧΘΥΣ）」の各文字を、「イエス・キリスト、神の子、救い主」の頭文字と読み替えることができ、ローマ帝国で迫害されていた初期のキリスト教徒が、信仰を示す隠れたしるしとして用いたといわれます。現在も車のバッジやお守りとして使われています。",
-"secs": [],
+"secs": [["魚のしるし","イクトゥス（ICHTHYS）は、ギリシャ語で「魚」を意味する語です。「イエス・キリスト、神の子、救い主」を意味する、ギリシャ語の頭文字をつなげると、この語になることから、初期キリスト教徒が、信仰の印として、用いました。"],["迫害の時代に","ローマ帝国で、キリスト教が、迫害された時代に、信者たちが、互いを確かめる、合図として、砂に魚の形を描いたといわれます。ローマのカタコンベ（地下墓所）の壁にも、魚の絵が、残されています。"]],
 "rel": [],
 "src": "日本語版Wikipedia「イクトゥス」、初期キリスト教の資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, Sacred fantasy painting in Japanese nihonga and watercolor style, an early Christian ichthys fish symbol carved in stone in a Roman catacomb, soft candlelight, quiet and reverent, original design not based on any manga, anime, film or game, no text. --ar 3:4",

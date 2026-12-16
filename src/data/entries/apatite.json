@@ -16,7 +16,7 @@
 "cards": [["健","健康","骨と歯の成分","#3f9b3a"],["見","見極める","まちがえない目","#3a9ad0"],["変","多彩さ","いろいろな色","#8e3fa8"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "リンを含む鉱物で、青や緑、黄色などさまざまな色があります。ほかの鉱物とまちがえられやすかったことから、ギリシャ語の「欺く」にちなんで名づけられました。人の骨や歯の主な成分も、アパタイトのなかまです。",
-"secs": [],
+"secs": [["だます石","アパタイト（燐灰石）は、リン酸カルシウムの鉱物で、名は、ギリシャ語の「だます（apatao）」に由来します。ベリルやトルマリンなど、他の宝石とよく似た色のものがあり、間違えやすかったためです。"],["骨と歯","人間の骨や歯のエナメル質の主成分は、アパタイトの仲間（ヒドロキシアパタイト）です。モース硬度の基準では「5」にあたる鉱物で、ナイフでも傷がつくほどの硬さです。"]],
 "rel": [],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, vivid neon blue apatite crystals on a dark velvet cloth, original design not based on any manga, anime, film or game, no text. --ar 3:4",

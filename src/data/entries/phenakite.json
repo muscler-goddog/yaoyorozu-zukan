@@ -16,7 +16,7 @@
 "cards": [["感","直感の覚醒","内なる声","#6a5ad0"],["浄","浄化","澄んだ光","#7ab0d0"],["光","高い波動","きらめく結晶","#c99a00"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "ベリリウムをふくむケイ酸塩鉱物で、水晶よりも硬く、無色透明の結晶をつくります。見た目が水晶とよく似ていて、まちがえられたことから「だます者」を意味するギリシャ語から名づけられました。ロシアのウラル山脈のエメラルド鉱山などで見つかります。",
-"secs": [],
+"secs": [["だます石","フェナカイトは、ベリリウムのケイ酸塩鉱物で、名は、ギリシャ語の「だます者（phenax）」に由来します。無色透明で、水晶によく似ており、間違えられたことに、ちなむ命名です。"],["硬さ","モース硬度は7.5〜8で、水晶より、硬い石です。ロシアのウラル山脈のエメラルド鉱山で、1833年に、発見されました。"]],
 "rel": [["シナジー12の石",[["モルダバイト","シナジー12の一つ","moldavite"],["タンザナイト","シナジー12の一つ","tanzanite"],["ペタライト（葉長石）","シナジー12の一つ","petalite"],["ダンビュライト（ダンブリ石）","シナジー12の一つ","danburite"],["ヘルデライト（ヘルデル石）","シナジー12の一つ","herderite"]]],["ゆかりの石",[["水晶","よくまちがえられた石","crystal"]]]],
 "src": "鉱物学の資料（mindat.org、Wikipedia 英語版・日本語版など）。石の意味はパワーストーンとしての言い伝え（クリスタルヒーリングの書籍など）。「シナジー12」はロバート・シモンズ『The Book of Stones』などで紹介される、組み合わせると力を高め合うとされる12種の石。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a colorless brilliant phenakite crystal with sharp rhombohedral faces, crisp highlights, original design not based on any manga, anime, film or game, no text. --ar 3:4",

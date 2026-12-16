@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "ヨーロッパで、年をとったヒキガエルの頭の中にあると信じられた石です。ヒキガエルは皮膚に毒をもつので、その毒を消す石も体の中にもっているはずだと考えられ、毒消しのお守りとして指輪などにはめこまれました。本当の正体は、ジュラ紀や白亜紀にいた魚の、ボタンのような形の歯の化石です。",
-"secs": [],
+"secs": [["蟇の頭の石","トードストーン（蟇石）は、ヒキガエルの頭の中にある、と信じられた、石のことです。中世のヨーロッパでは、毒を消すお守りとされました。シェイクスピアの『お気に召すまま』にも、ヒキガエルの頭の宝石が、言及されています。"],["正体","実際には、白亜紀などの魚、レピドーテスの、化石の歯です。丸く、茶色の光沢をもつ、歯が、石として、見つかり、ヒキガエルに、結びつけられました。"]],
 "rel": [],
 "src": "大プリニウス『博物誌』（1世紀）、エドワード・トプセルの著作（17世紀）、古生物学の資料。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a round brown button-shaped fossil stone set in an antique gold ring beside an old toad among moss, candlelit cabinet of curiosities, original design not based on any manga, anime, film or game, no text. --ar 3:4",

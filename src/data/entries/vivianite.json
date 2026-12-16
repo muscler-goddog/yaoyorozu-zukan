@@ -16,7 +16,7 @@
 "cards": [["癒","悲しみの癒やし","心をしずめる","#3f9b8a"],["再","再生","前へ進む力","#3a6a7a"],["静","心の平穏","おだやかに","#2a4a9a"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "鉄をふくむリン酸塩鉱物で、掘り出したばかりのときはほぼ無色ですが、光にあたるうちに青や緑へと色が深まり、やがて黒っぽくなっていきます。とてもやわらかく、爪でも傷がつくほどです。ボリビアで大きな柱状の結晶が採れることで知られます。",
-"secs": [],
+"secs": [["青くなる鉱物","藍鉄鉱（ビビアナイト）は、鉄のリン酸塩の水和鉱物で、掘り出したときは、無色や淡い色ですが、空気に触れて、酸化すると、青や緑に、色が濃くなります。名は、イギリスのコーンウォールの鉱物学者、ジョン・ヘンリー・ビビアンにちなみます。"],["柔らかい結晶","モース硬度は1.5〜2と、とても柔らかく、爪でも、傷がつきます。骨や化石の周りの、堆積物に、見つかることもあります。"]],
 "rel": [],
 "src": "鉱物学の資料（mindat.org、Wikipedia 英語版・日本語版など）。石の意味はパワーストーンとしての言い伝え（クリスタルヒーリングの書籍など）。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a slender deep blue-green vivianite crystal spray, translucent, moody lighting, original design not based on any manga, anime, film or game, no text. --ar 3:4",

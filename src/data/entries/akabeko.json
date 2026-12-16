@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"ENGNOTE"},
 "lead": "「べこ」は東北地方の方言で「牛」のことです。赤い体に黒い斑点をもち、頭がゆらゆらと揺れる張り子の牛で、福島県会津地方を代表する郷土玩具です。由来には、会津・柳津の円蔵寺の再建のときに黙々と材木を運んだ牛にちなむという話や、赤い色が疱瘡（天然痘）の魔除けになるとされ、子どもが病気にならないよう願って飾られたという話が伝えられています。",
-"secs": [],
+"secs": [["会津の郷土玩具","赤べこは、福島県の会津地方に伝わる、首を振る赤い牛の張り子です。「べこ」は、東北の言葉で牛を意味します。会津の柳津町にある円蔵寺の伝承では、昔、お堂を建てるときに、赤い牛が、木材を運ぶのを手伝ったと語られます。"],["疫病除け","赤い色と、牛の姿は、天然痘（疱瘡）などの疫病を、避けるとされ、子どもの健康を祈る、お守りとして贈られました。今も、会津の土産物として、広く親しまれています。"]],
 "rel": [["ゆかりの存在",[["起き上がり小法師","同じ会津の郷土玩具","okiagari"],["さるぼぼ","同じく赤い厄除けの人形","sarubobo"],["だるま","同じ張り子の縁起物","darumadoll"]]]],
 "src": "日本語版Wikipedia「赤べこ」、会津地方の民俗資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, Sacred fantasy painting in Japanese nihonga and watercolor style, a red papier-mache cow toy with black spots and a nodding head, standing on a snowy Aizu village road with a traditional wooden temple behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",

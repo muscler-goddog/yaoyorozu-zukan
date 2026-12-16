@@ -16,7 +16,7 @@
 "cards": [["浄","浄化","心身をすっきり","#7ab0d0"],["静","リラックス","気持ちを落ち着かせる","#e8e8e0"],["和","調和","感情のバランス","#3f9b8a"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "マグネシウムをふくむ炭酸塩鉱物で、多くは白い塊として見つかり、表面に脳のしわのような模様が出るものもあります。熱に強いことから耐火れんがの原料に、またマグネシウムの原料として工業で広く使われています。白い塊を青く染めて、ターコイズの模造品にされることもあります。",
-"secs": [],
+"secs": [["マグネシウムの炭酸塩","マグネサイト（菱苦土鉱）は、マグネシウムの炭酸塩鉱物で、モース硬度は3.5〜4.5です。名は、古代ギリシャの地名「マグネシア」にちなみます。"],["白い塊","白い、多孔質の塊が多く、染色して、ターコイズに似せたビーズが、作られることがあります。工業的には、耐火れんがの原料としても、重要です。"]],
 "rel": [["ゆかりの石",[["ハウライト","同じく白く、染めてターコイズに似せられる石","howlite"],["ターコイズ","模造されることがある石","turquoise"]]]],
 "src": "鉱物学の資料（mindat.org、Wikipedia 英語版・日本語版など）。石の意味はパワーストーンとしての言い伝え（クリスタルヒーリングの書籍など）。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a white nodular magnesite stone with a cauliflower-like surface pattern, gently lit, original design not based on any manga, anime, film or game, no text. --ar 3:4",

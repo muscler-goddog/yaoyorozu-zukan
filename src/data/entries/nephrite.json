@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "古代中国では軟玉しかとれず、「玉（ぎょく）」と呼ばれて宝石として大切にされました。18世紀にミャンマーで硬玉（ひすい輝石）が見つかってから、区別して軟玉と呼ばれるようになりました。日本では硬玉とともに「翡翠」と呼ばれてきましたが、化学的には別の鉱物です。",
-"secs": [],
+"secs": [["軟玉","ネフライト（軟玉）は、透閃石や緑閃石からなる、緻密な岩石で、モース硬度は6〜6.5です。古代中国で、「玉（ぎょく）」として、尊ばれたのは、主にこの石でした。"],["ヒスイとの違い","ヒスイ（硬玉）は、別の鉱物のヒスイ輝石です。両者が、別物と明らかになったのは、1863年に、フランスの鉱物学者アレクシス・ダムールが、分析したことによります。ニュージーランドのマオリの人びとが、ポウナムと呼ぶ緑の石も、ネフライトです。"]],
 "rel": [["ゆかりの石",[["ヒスイ","硬玉（ひすい輝石）。日本ではともに翡翠と呼ばれる","jade"],["璧","軟玉で作られた古代中国の玉器","heki"]]]],
 "src": "鉱物学の資料（『日本産鉱物型録』など）、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a smooth creamy mutton-fat white and soft green nephrite jade pebble beside a carved jade disc on dark silk, original design not based on any manga, anime, film or game, no text. --ar 3:4",

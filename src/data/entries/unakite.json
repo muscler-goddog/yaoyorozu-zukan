@@ -16,7 +16,7 @@
 "cards": [["和","調和","二つの色","#7a9a6a"],["愛","愛・ご縁","やさしいピンク","#d6489a"],["健","健康","心と体の調和","#3f9b3a"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "緑色の緑簾石と、ピンク色の長石などがまだらに混じり合った岩石です。アメリカのユナカ山地で見つかったことから名づけられました。二つの色が調和していることから、パワーストーンの世界では心と体のバランスを整える石とされます。",
-"secs": [],
+"secs": [["花崗岩の仲間","ユナカイトは、緑色の緑簾石、ピンク色の長石、無色の石英が、まだらに混ざった、岩石です。名は、アメリカ・ノースカロライナ州とテネシー州の境にある、ウナカ山脈にちなみます。"],["緑とピンク","緑は、エピドート、ピンクは、オルソクレース（カリ長石）によります。研磨して、ビーズやカボションに加工されます。"]],
 "rel": [["ゆかりの石",[["緑簾石（エピドート）","緑色の部分の鉱物","epidote"]]]],
 "src": "鉱物学の資料、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, polished unakite with mottled green and salmon pink patterns, original design not based on any manga, anime, film or game, no text. --ar 3:4",

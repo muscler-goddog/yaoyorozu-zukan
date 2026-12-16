@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"ENGNOTE"},
 "lead": "松・竹・梅の三つを組み合わせた、お祝いごとのしるしです。もとは中国で、寒い冬にも変わらない友として大切にされた「歳寒三友」で、日本に伝わって慶事の意匠として広まりました。冬も緑の松、まっすぐに伸びる竹、寒さの中で花を咲かせる梅を、それぞれ長寿・節操・不屈の象徴とみなします。祝いの席の飾りや引出物の模様に使われてきました。",
-"secs": [],
+"secs": [["寒さに耐える三つ","松竹梅は、松、竹、梅の三つを、組み合わせた、めでたいしるしです。もとは中国の「歳寒三友（さいかんさんゆう）」で、冬の寒さの中でも、緑を保つ松と竹、花を咲かせる梅を、愛でた考えです。"],["ランクの意味","日本では、松竹梅は、お祝いの席や、料理、酒の等級にも、使われます。順に、上、中、下と受け取られることがありますが、もとは、この三つに、優劣はありません。"]],
 "rel": [],
 "src": "日本語版Wikipedia「松竹梅」、日本の民俗・縁起物の資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, Sacred fantasy painting in Japanese nihonga and watercolor style, an arrangement of pine branches, green bamboo and blooming plum blossoms in snow, gold leaf background, auspicious and serene, original design not based on any manga, anime, film or game, no text. --ar 3:4",

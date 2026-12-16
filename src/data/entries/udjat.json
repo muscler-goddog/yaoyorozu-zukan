@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"ENGNOTE"},
 "lead": "古代エジプトの神ホルスの目をかたどった護符で、「ウジャト」は「完全なもの」「無傷のもの」という意味です。神話では、ホルスが叔父セトとの戦いで目を失い、癒やされて取り戻したとされ、そこから健康・再生・守りのしるしになりました。ミイラや装身具、船の舳先などにも描かれました。",
-"secs": [],
+"secs": [["ホルスの目","ウジャトの目は、古代エジプトの隼の神ホルスの、目をかたどった護符です。名は「完全なもの」「無傷のもの」という意味で、健康や守護の象徴とされました。"],["取り戻された目","神話では、ホルスが、叔父のセトと戦ったとき、目を傷つけられました。知恵の神トトが、その目を、元に戻したと語られます。この話から、再生と、完全の象徴となり、目の各部分は、分数（1/2、1/4など）を、表す記号としても使われました。"]],
 "rel": [["ゆかりの存在",[["ホルス","目の持ち主","horus"],["セト","ホルスと戦った神","set"]]]],
 "src": "日本語版Wikipedia「ホルスの目」、古代エジプトの宗教資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, Sacred fantasy painting in Japanese nihonga and watercolor style, an Eye of Horus amulet in gold and blue with falcon markings against a lapis lazuli background, sacred and luminous, original design not based on any manga, anime, film or game, no text. --ar 3:4",

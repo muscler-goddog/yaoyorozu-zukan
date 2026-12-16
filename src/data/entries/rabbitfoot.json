@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"ENGNOTE"},
 "lead": "うさぎの後ろ足を加工して、キーホルダーなどにしたお守りです。うさぎは多産で、巣穴を掘って暮らすことから、豊かさや幸運の象徴とされ、その足を持つと幸運が訪れるという信仰が北米やヨーロッパで広まりました。ケルトの信仰やアフリカ系アメリカ人の民間信仰に起源を求める説もありますが、はっきりしません。現在は、動物を傷つけない模造品も多く出回っています。",
-"secs": [],
+"secs": [["幸運のお守り","ラビットフットは、ウサギの後ろ足を、加工した、お守りです。アメリカやヨーロッパで、幸運を呼ぶものとして、キーホルダーなどに、使われてきました。"],["ウサギの足","ウサギは、繁殖力が強く、土の中の巣穴で、暮らす動物として、豊かさや、再生の象徴と、考えられてきました。特に、左の後ろ足が、よいとされる地域もあります。"]],
 "rel": [],
 "src": "北米・ヨーロッパの民俗資料（言い伝えには諸説あり）。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, Sacred fantasy painting in Japanese nihonga and watercolor style, a small good-luck charm made from a rabbit foot with soft white fur on a silver chain, resting on a four-leaf clover, gentle green light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

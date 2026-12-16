@@ -16,7 +16,7 @@
 "cards": [["空","天空","空に心をひらく","#a8c8f0"],["安","心の安らぎ","おだやかに","#3f9b8a"],["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "名前はラテン語の「天の」から来ており、淡い空色の結晶が晶洞（石の中の空洞）にびっしりと並ぶ姿で知られます。ストロンチウムの原料にもなり、花火の赤い色にも使われます。パワーストーンとしては、天とつながり心を静める石といわれます。",
-"secs": [],
+"secs": [["天空の石","セレスタイト（天青石）は、ストロンチウムの硫酸塩鉱物で、名は、ラテン語の「天空（caelestis）」に由来します。淡い青色の結晶が、空の色を思わせることからの命名です。"],["花火の赤","モース硬度は3〜3.5で、割れやすい石です。ストロンチウムは、花火の赤い炎色を出す元素として使われます。マダガスカルやシチリア島が、有名な産地です。"]],
 "rel": [["ゆかりの存在",[["エンジェライト","同じ空色の石","angelite"],["アクアマリン","水色の石","aquamarine"],["水晶","晶洞をつくる石","crystal"]]]],
 "src": "鉱物図鑑・鉱物学の資料。石の意味はパワーストーンとしての言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a geode filled with pale sky-blue celestite crystals glittering softly, original design not based on any manga, anime, film or game, no text. --ar 3:4",

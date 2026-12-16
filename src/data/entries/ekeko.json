@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"ENGNOTE"},
 "lead": "ボリビアやペルーのアンデス地域に暮らすアイマラ族に伝わる願かけ人形です。口ひげを生やし、笑って両手を広げた小太りの男の姿で、毛糸の帽子をかぶっています。手に入れたいもののミニチュア（家や車、お金など）を体にさげ、口にくわえた煙草に火をつけて願うと、かなうといわれます。ボリビアのアラシタ祭で売られ、現在は観光土産としても人気です。",
-"secs": [],
+"secs": [["アンデスの願かけ人形","エケコは、ボリビアやペルーのアンデス地方の、アイマラ族の間で、親しまれる、豊かさの神の人形です。小さな家、食べ物、お金など、望みのものの、ミニチュアを、体に下げた姿をしています。"],["アラシータス","ボリビアのラパスでは、毎年1月24日に、「アラシータス（ミニチュアの市）」が開かれ、人びとは、望みの品のミニチュアを、買い、エケコに祈り、祝福を受けます。"]],
 "rel": [],
 "src": "日本語版Wikipedia「エケコ」、アンデス地域の民俗資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, Sacred fantasy painting in Japanese nihonga and watercolor style, an Ekeko doll, a cheerful mustached figure with a woolen chullo hat, loaded with tiny miniature houses and goods, glowing in a warm Andean market, original design not based on any manga, anime, film or game, no text. --ar 3:4",
