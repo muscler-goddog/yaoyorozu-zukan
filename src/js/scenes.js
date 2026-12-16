@@ -3732,6 +3732,11 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "pothos":()=>kz("pothos","#0c0a08","#3a2c1c","#f8ecd8","思"),
 "geras":()=>kz("geras","#0c0a08","#3a2c1c","#f8ecd8","老"),
 "hybris":()=>kz("hybris","#0c0a08","#3a2c1c","#f8ecd8","傲"),
-"oizys":()=>kz("oizys","#0c0a08","#3a2c1c","#f8ecd8","悲")
+"oizys":()=>kz("oizys","#0c0a08","#3a2c1c","#f8ecd8","悲"),
+"nott":()=>kz("nott","#0c0a08","#3a2c1c","#f8ecd8","夜"),
+"dagr":()=>kz("dagr","#0c0a08","#3a2c1c","#f8ecd8","昼"),
+"gullinbursti":()=>kz("gullinbursti","#0c0a08","#3a2c1c","#f8ecd8","猪"),
+"svadilfari":()=>kz("svadilfari","#0c0a08","#3a2c1c","#f8ecd8","馬"),
+"hyrrokkin":()=>kz("hyrrokkin","#0c0a08","#3a2c1c","#f8ecd8","舟")
 };
 

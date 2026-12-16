@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "北欧神話で、夜の女神ノートの戦車を引く馬です。名前は「霜のたてがみ」を意味します。そのくつわから落ちる泡が、地上に落ちて、露になるとされます。昼の神ダグの馬、スキンファクシと対になる存在です。",
 "secs": [],
-"rel": [["ゆかりの存在",[["スキンファクシ","対となる昼の馬","skinfaxi"]]]],
+"rel": [["ゆかりの存在",[["スキンファクシ","対となる昼の馬","skinfaxi"],["ノート","北欧神話の女神","nott"]]]],
 "src": "『エッダ』、英語版Wikipedia「Skinfaxi and Hrimfaxi」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, a dark horse with a frosty mane pulling a night-goddess's chariot while foam from its bit falls as dew, Norse manuscript style, , original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],[]],
