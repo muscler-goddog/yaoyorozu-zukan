@@ -3773,6 +3773,11 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "mwari":()=>kz("mwari","#0c0a08","#3a2c1c","#f8ecd8","雨"),
 "amadioha":()=>kz("amadioha","#0c0a08","#3a2c1c","#f8ecd8","雷"),
 "skywoman":()=>kz("skywoman","#0c0a08","#3a2c1c","#f8ecd8","空"),
-"mishipeshu":()=>kz("mishipeshu","#0c0a08","#3a2c1c","#f8ecd8","豹")
+"mishipeshu":()=>kz("mishipeshu","#0c0a08","#3a2c1c","#f8ecd8","豹"),
+"arawn":()=>kz("arawn","#0c0a08","#3a2c1c","#f8ecd8","冥"),
+"gwydion":()=>kz("gwydion","#0c0a08","#3a2c1c","#f8ecd8","術"),
+"gwynapnudd":()=>kz("gwynapnudd","#0c0a08","#3a2c1c","#f8ecd8","狩"),
+"branwen":()=>kz("branwen","#0c0a08","#3a2c1c","#f8ecd8","鳥"),
+"bran":()=>kz("bran","#0c0a08","#3a2c1c","#f8ecd8","巨")
 };
 

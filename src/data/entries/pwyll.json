@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ウェールズの神話や文学に出てくる人物で、「マビノギオン」と総称される物語群のうち、『マビノギの四つの枝』の第一の枝の主人公です。名前は「知恵」を意味し、ダヴェドの領主です。狩りの最中に、異界の猟犬の群れを追い払って、自分の犬を鹿に向けたため、異界アンヌーヴンの王アラウンの怒りを買い、償いに、1年間入れ替わって国を治め、敵のハヴガンを一騎打ちで倒します。1年と1日、アンヌーヴンをよく治めたので、「アンヌーヴンの頭」と呼ばれます。のちにリアンノンと出会い、軽率な約束のためにグワウルに奪われかけますが、袋を使った策で取り戻します。リアンノンの息子は連れ去られ、彼女は殺害の濡れ衣を着せられますが、テイルノンに育てられた少年は、のちにプリデリとして戻ります。物語は、プイスの死と、プリデリの即位で終わります。",
 "secs": [["ダヴェドの王","プイスは、中世ウェールズの物語集『マビノギオン』の「マビノギの四つの枝」の第一の枝の主人公で、ダヴェドの領主です。名は「思慮」を意味するともいわれます。"],["異界の王との交換","狩りの途中、プイスは、異界アンヌーヴンの王アラウンの獲物を取ってしまい、償いとして、一年間、アラウンと姿を交換して異界を治めます。その間に、アラウンの敵ハヴガンを倒しました。のちに、美しいリアンノンと出会って結ばれ、息子プリデリを授かります。"]],
-"rel": [["ゆかりの存在",[["リアンノン","妻","rhiannon"],["アンヌーヴン","治めた異界","annwn"]]]],
+"rel": [["ゆかりの存在",[["リアンノン","妻","rhiannon"],["アンヌーヴン","治めた異界","annwn"],["アラウン","ウェールズ神話の王","arawn"]]]],
 "src": "『マビノギの四つの枝』、英語版Wikipedia「Pwyll」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Medieval Welsh manuscript illumination style with rich colors and gold, dignified, Pwyll, a Welsh prince of Dyfed hunting in a misty forest with otherworldly white hounds, Mabinogion illumination, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","勇気"],[]],
