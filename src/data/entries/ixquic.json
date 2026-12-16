@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "マヤ・キチェ族の神話集『ポポル・ヴフ』で、冥界シバルバの王の娘です。冥界の木につるされた英雄フン・フンアフプーの首から唾を手に受けて身ごもり、怒った父から命をねらわれますが、使いの者を説得して地上へ逃れました。地上では夫の母イシュムカネーに認めてもらうため、一本の株からかごいっぱいのトウモロコシを集める試練を乗り越え、双子の英雄を生みました。",
 "secs": [["ひょうたんの木","『ポポル・ヴフ』では、冥界シバルバーの王の娘イシュキックが、フン・フンアフプーの頭蓋骨がかかる木の下へ行き、頭蓋骨が吐いたつばを手に受けると、身ごもったと語られます。"],["英雄双子の母","生まれたのが、フンアフプーとイシュバランケーの双子で、のちに冥界の王たちに挑み、父の仇を討ちます。イシュキックは、冥界から地上に出て、双子を育てました。"]],
-"rel": [["ゆかりの存在",[["イシュムカネー","夫の母","ixmucane"],["フン・カメー","冥界の王","hunkame"],["ブクブ・カメー","冥界の王","vucubkame"]]]],
+"rel": [["ゆかりの存在",[["イシュムカネー","夫の母","ixmucane"],["フン・カメー","冥界の王","hunkame"],["ブクブ・カメー","冥界の王","vucubkame"],["フナフプーとシュバランケー","子","herotwins"],["フン・フナフプー","マヤ神話の神","hunhunahpu"]]]],
 "src": "『ポポル・ヴフ』第2部。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classic Maya painted vase style with warm earth colors, Xquic, a brave young Maya maiden fleeing the underworld under a calabash tree, gathering maize in a magic net, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","変化・再生"],["試練"]],
