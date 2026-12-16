@@ -3721,6 +3721,12 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "bau":()=>kz("bau","#0c0a08","#3a2c1c","#f8ecd8","癒"),
 "ninazu":()=>kz("ninazu","#0c0a08","#3a2c1c","#f8ecd8","蛇"),
 "ninisina":()=>kz("ninisina","#0c0a08","#3a2c1c","#f8ecd8","犬"),
-"hannahanna":()=>kz("hannahanna","#0c0a08","#3a2c1c","#f8ecd8","祖")
+"hannahanna":()=>kz("hannahanna","#0c0a08","#3a2c1c","#f8ecd8","祖"),
+"cybele":()=>kz("cybele","#0c0a08","#3a2c1c","#f8ecd8","母"),
+"attis":()=>kz("attis","#0c0a08","#3a2c1c","#f8ecd8","松"),
+"geryon":()=>kz("geryon","#0c0a08","#3a2c1c","#f8ecd8","牛"),
+"ananke":()=>kz("ananke","#0c0a08","#3a2c1c","#f8ecd8","運"),
+"keres":()=>kz("keres","#0c0a08","#3a2c1c","#f8ecd8","影"),
+"silenus":()=>kz("silenus","#0c0a08","#3a2c1c","#f8ecd8","酒")
 };
 
