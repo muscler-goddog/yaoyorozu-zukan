@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ヨルバの神々（オリシャ）の使者で、人々の祈りや供物を神々に届けます。交差点や分かれ道をつかさどり、いたずら好きなトリックスターとして、人々に選択と試練をもたらすとされます。儀式では最初にエシュに祈りがささげられます。",
 "secs": [["西アフリカの神々","西アフリカの神々の信仰は、大西洋を渡ってブラジルやカリブ海の宗教にも受け継がれました。"]],
-"rel": [["ゆかりの存在",[["オルンミラ","占いの神","orunmila"],["アナンシ","トリックスター","anansi"]]]],
+"rel": [["ゆかりの存在",[["オルンミラ","占いの神","orunmila"],["アナンシ","トリックスター","anansi"],["パパ・レグバ","西アフリカ","papalegba"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, エシュ, West African deity, 十字路, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","直感"],["迷い"]],
