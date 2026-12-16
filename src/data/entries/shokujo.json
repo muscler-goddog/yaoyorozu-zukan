@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "天帝（西王母とも）の娘で、天の川のほとりで雲や錦を織っていましたが、牛飼いの牛郎と結ばれて機織りをしなくなったため、天の川をはさんで引き離され、年に一度、七月七日の夜だけカササギの橋を渡って会えることになったと伝わります。中国の七夕は乞巧節とも呼ばれ、女性たちが織女に裁縫や手芸の上達を願いました。この祭りは日本に伝わり、七夕となりました。",
-"secs": [],
+"secs": [["天の織姫","織女は、中国の、七夕伝説の、織姫です。天の川の、ほとりで、機を、織る、天帝の、孫娘と、語られます。"],["牽牛との再会","牛飼いの、牽牛と、結ばれたが、働くことを、怠り、天帝の、怒りに、触れて、天の川の、両岸に、引き離され、年に一度、七月七日に、会えるようになったと、語られます。"],["心に寄せて","遠く、離れても、一年に、一度でも、会える、約束は、日々を、頑張る、支えに、なります。"]],
 "rel": [["ゆかりの存在",[["ベガ","星","vega"],["アルタイル","夫の星","altair"],["西王母","母とする伝え","seioubo"]]]],
 "src": "『詩経』小雅「大東」、『古詩十九首』、南朝梁『荊楚歳時記』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Traditional Chinese gongbi painting with mineral colors and gold, Zhinu the Weaver Girl, a celestial maiden weaving shimmering cloth beside the Milky Way, magpies forming a bridge across the stars, original design not based on any manga, anime, film or game, no text. --ar 3:4",

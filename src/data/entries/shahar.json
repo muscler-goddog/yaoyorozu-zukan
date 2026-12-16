@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "古代ウガリット（現在のシリア）の神話に登場する、夜明けの神です。夕暮れの神シャリムと対になる双子の神で、一日の始まりを表します。ウガリット文書の「優雅な神々の誕生」という詩に名前が見られます。",
-"secs": [],
+"secs": [["暁の神","シャヘルは、ウガリットの、神話の、暁の、神で、夕暮れの、神シャレムと、対に、語られます。"],["双子","二神は、双子の、神として、描かれ、一日の、始まりと、終わりを、表すと、いわれます。"],["心に寄せて","一日の、始まりと、終わりを、神として、祀る、感覚は、朝夕の、空を、見上げる、気持ちに、通じます。"]],
 "rel": [],
 "src": "ウガリット文書、日本語版Wikipedia「シャヘル」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical mythological painting with gold accents, dignified and luminous, Shahar, a Canaanite dawn god with rosy light spreading across a hill at sunrise, twin star of evening nearby, bronze age style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

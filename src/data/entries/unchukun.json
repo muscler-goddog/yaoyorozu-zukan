@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "楚の国の祭りの歌『楚辞』九歌の一篇「雲中君」で歌われる神です。美しい衣を身にまとい、龍の車に乗って空をかけ、四方の海までを見わたすと描かれます。雲の神と考えられ、恵みの雨をもたらす神として祭られたとされます。",
-"secs": [],
+"secs": [["雲の神","雲中君は、『楚辞』九歌に、歌われる、雲の、神です。かつて、楚の、国で、祭られた、神の、一つと、いわれます。神を、迎え、天へ、帰る、様子が、華やかに、歌われ、雲の、輝きが、讃えられます。空を、流れる、雲を、見上げる、ひとときは、心を、遠くへ、運んでくれます。"]],
 "rel": [["ゆかりの存在",[["湘君と湘夫人","同じ『楚辞』九歌の神","shokun"]]]],
 "src": "『楚辞』九歌、王逸の注。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Traditional Chinese gongbi painting with mineral colors and gold, Yunzhongjun, a noble cloud lord in shimmering robes riding a dragon chariot among billowing clouds, light rain falling on fields, original design not based on any manga, anime, film or game, no text. --ar 3:4",

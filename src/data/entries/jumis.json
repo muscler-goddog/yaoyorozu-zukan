@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ラトヴィアの収穫の霊で、豊作を保証する存在です。畑に住むと考えられ、最後の作物は、ユミスのために刈らずに残されました。二つ穂の茎など、異常に重なって育った果実や花も、ユミスと呼ばれ、食べると、女性や雌の動物が双子を産むとされました。ミケリ、つまり収穫の最後の日に、最後の穂を、歌いながら刈り、結び目にします。穀物で作った輪は、翌年まで保たれ、その種が、最初にまかれます。",
-"secs": [],
+"secs": [["二つに分かれた穂","ユミスは、ラトビアの、民間信仰の、豊穣の、神で、畑の、二つに、分かれた、穂（二つ穂）と、結びつけられます。"],["収穫の儀礼","刈り入れの、最後の、穂を、ユミスの、ために、残す、風習が、あったと、伝えられます。"],["心に寄せて","収穫の、一部を、残して、感謝を、示す、風習は、与えられた、恵みを、分かち合う、気持ちを、思わせます。"]],
 "rel": [],
 "src": "英語版Wikipedia「Jumis」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Slavic and Baltic folk-art woodcut style with earthy colors, Jumis, the Latvian harvest spirit as a double-eared stalk of grain bound in a knot in a golden field, original design not based on any manga, anime, film or game, no text. --ar 3:4",

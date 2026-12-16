@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アルゴンキン語族の人々は、自然のあらゆるものに宿る霊的な力をマニトゥと呼び、そのうち最も大いなるものをギッチ・マニトゥ（キッチ・マニトゥ）と呼びました。アニシナベの伝承では、夢の中で見たものからこの世界をつくったとも語られます。ロングフェローの詩『ハイアワサの歌』（1855年）で広く知られるようになりましたが、宣教師の影響でキリスト教の神と重ねられた面もあるとされます。",
-"secs": [],
+"secs": [["偉大な精霊","ギッチ・マニトゥは、アルゴンキン語族の、人々（オジブワなど）が、信じた、大いなる、精霊です。「大きな、マニトゥ（霊）」を、意味します。"],["自然の中に","人間や、動物、自然の、あらゆるものに、宿る、霊を、統べる、存在と、語られます。キリスト教の、神と、重ねて、語られた、ことも、あります。"],["心に寄せて","あらゆる、ものに、霊が、宿るという、見方は、身の回りの、ものを、大切に、扱う、心を、育てます。"]],
 "rel": [["ゆかりの存在",[["ワカン・タンカ","ラコタの大いなる神秘","wakantanka"]]]],
 "src": "アニシナベの口承、ロングフェロー『ハイアワサの歌』、民族誌資料。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Respectful painting inspired by Native American ledger art and natural landscapes, Gitche Manitou as a vast gentle presence of light over the Great Lakes forests and waters at dawn, no human figure, original design not based on any manga, anime, film or game, no text. --ar 3:4",

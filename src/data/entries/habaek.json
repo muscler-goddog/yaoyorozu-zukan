@@ -16,7 +16,7 @@
 "cards": [["流","流れ","河の恵み","#3a6a8a"],["健","健康","心と体","#3f9b3a"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "高句麗の建国神話に登場する河の神で、娘の柳花は天帝の子・解慕漱と結ばれて朱蒙を生みました。李奎報の「東明王篇」では、河伯が解慕漱の力を試して変身くらべをし、河伯が鯉になると解慕漱はかわうそに、鹿になると山犬に、雉になると鷹になって追い、河伯がその力を認めたと語られます。",
-"secs": [],
+"secs": [["川の神","河伯は、朝鮮の、神話で、川の神です。『三国史記』などの、高句麗の、建国神話で、娘の、柳花が、朱蒙の、母に、なる、物語に、登場します。中国の、黄河の、神、河伯とも、結びつけられます。川の、神を、祖先に、持つ、物語は、水の、恵みへの、感謝を、思わせます。"]],
 "rel": [["ゆかりの存在",[["柳花","娘","yuhwa"],["朱蒙","孫","jumong"],["檀君","朝鮮の建国神話","dangun"]]]],
 "src": "金富軾『三国史記』高句麗本紀、一然『三国遺事』、李奎報「東明王篇」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Habaek, a dignified Korean river god in flowing blue-green ancient robes with a tall official's hat, standing on a great river, carp leaping beside him, original design not based on any manga, anime, film or game, no text. --ar 3:4",

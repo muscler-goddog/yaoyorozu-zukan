@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "古代のカナン（ウガリット）の神話に登場する、海と川の神です。『バアル神話』では、神々の会議で王の座を求め、エルの支持を得たものの、嵐の神バアルが職人神コタルの作った二本の棍棒で彼を打ち倒します。海を混沌の力とみなす考えは、聖書の海の怪物（レヴィアタンやラハブ）の物語とも通じるとされます。",
-"secs": [],
+"secs": [["海の神","ヤムは、ウガリットの、神話の、海と、川の、神です。「海」を、意味し、バアルと、王権を、巡って、争った、神です。"],["バアルとの戦い","ヤムは、バアルと、戦って、敗れた、とされ、嵐と、海の、対立を、表す、神話として、論じられます。"],["心に寄せて","荒れる、海に、人格を、与えた、物語は、不安や、恐れを、語る、手がかりに、なります。"]],
 "rel": [["ゆかりの存在",[["バアル","倒した嵐の神","baal"],["レヴィアタン","聖書の海の怪物（通じるとされる）","leviathan"]]]],
 "src": "ウガリット文書『バアル神話』、日本語版Wikipedia「ヤム」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical mythological painting with gold accents, dignified and luminous, Yam, the sea god of Ugarit, a mighty figure rising from tumultuous waves with a crown of foam, facing an approaching storm god with raised clubs, bronze age style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

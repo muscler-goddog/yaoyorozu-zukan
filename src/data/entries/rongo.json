@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "マオリの伝承で、天と地の子の一人で、育てる作物とくにクマラ（サツマイモ）の神です。平和の神でもあり、戦いの神トゥと対になる存在とされました。嵐の神タフィリマテアに追われたときは、兄弟ハウミアとともに母なる大地の中に隠れたと語られます。ハワイのロノと同じ流れの神とされます。",
-"secs": [],
+"secs": [["平和と栽培の神","ロンゴは、マオリ神話の、栽培された、作物（クマラ）と、平和を、司る、神です。ランギとパパの、子とされます。"],["ポリネシア各地","ポリネシアの、各地で、農耕や、平和の、神として、広く、祀られ、ハワイでは、ロノと、呼ばれます。"],["心に寄せて","争いを、鎮める、神が、農耕と、結びつく、物語は、日々の、営みの、穏やかさの、尊さを、教えてくれます。"]],
 "rel": [["ゆかりの存在",[["ランギとパパ","親","rangi"],["ロノ","同じ流れのハワイの神","lono"],["ハウミア・ティケティケ","兄弟","haumiatiketike"],["トゥ","対になる戦いの神","tu"]]]],
 "src": "マオリの口承、グレイ『ポリネシア神話』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Maori-inspired painting with carved patterns and New Zealand landscapes, Rongo, a peaceful Maori god of cultivated food among rows of kumara plants in a garden, gentle morning light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

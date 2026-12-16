@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ラコタの伝承に登場する蜘蛛の精霊で、人や動物をだまして得をしようとしては、たいてい自分が痛い目にあうトリックスターです。話は笑い話であると同時に、欲ばりやうそを戒める教えとして子どもたちに語られてきました。一方で知恵を授ける存在ともされ、蜘蛛の巣の形からドリームキャッチャーにまつわる話にも登場します。",
-"secs": [],
+"secs": [["蜘蛛のいたずら者","イクトミは、ラコタ（スー族）の、神話に、登場する、蜘蛛の、姿を、した、いたずら者です。人間のような、姿で、現れ、人を、だますことも、あります。"],["教え","失敗談を、通して、人々に、教訓を、伝える、昔話の、主人公と、して、語り継がれます。"],["心に寄せて","失敗を、笑い話に、して、語り継ぐ、文化は、人の、弱さを、受け入れる、やさしさを、感じさせます。"]],
 "rel": [["ゆかりの存在",[["コヨーテ","同じトリックスター","coyote"],["アナンシ","アフリカの蜘蛛のトリックスター","anansi"],["ワカン・タンカ","ラコタの大いなる神秘","wakantanka"]]]],
 "src": "ラコタの口承、エラ・デロリアら民族誌資料。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Respectful painting inspired by Native American ledger art and natural landscapes, Iktomi, a mischievous spider trickster weaving a shimmering web across a prairie sunset, half spider half man, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "エトルリアの冥界の神で、死者の世界を治める存在とされます。冥界の女神マニアと対にして語られることもあります。北イタリアの町マントヴァの名前が、この神に由来するという説が古代から伝えられています。エトルリア自身の文献が少ないため、ローマ時代の著述をもとにした部分が大きく、はっきりしない点が多い神です。",
-"secs": [],
+"secs": [["冥界の王","マントゥスは、エトルリアの、冥界の、神です。ローマの、冥府の、神ディス（プルートー）と、結びつけられます。北イタリアの、都市マントヴァの、名の、由来とも、いわれます。"],["心に寄せて","冥界の、神が、土地の、名に、残ることは、死を、身近な、ものとして、受け止めた、人々の、感覚を、感じさせます。"]],
 "rel": [["ゆかりの存在",[["ハーデース","ギリシャの冥界の神","hades"]]]],
 "src": "セルウィウス『アエネーイス注解』、日本語版Wikipedia「マントゥス」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Etruscan tomb painting style with gold accents, Mantus, the Etruscan god of the underworld seated on a throne in a tomb chamber, dark robes and a calm gaze, red and black fresco, original design not based on any manga, anime, film or game, no text. --ar 3:4",

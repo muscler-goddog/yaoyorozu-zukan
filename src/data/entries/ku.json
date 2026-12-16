@@ -16,7 +16,7 @@
 "cards": [["立","立ち上がる","強く立つ","#a83a2a"],["勝","勝運","勝負に強く","#d23a1c"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "男性の力と戦いを表す神で、さまざまな名前で森の神、漁の神、カヌーづくりの神としてもまつられました。ハワイを統一したカメハメハ大王は、戦の神クーカイリモクの像を大切にしたと伝わります。季節の祭りでは、平和と実りの神ロノと交代でまつられました。",
-"secs": [],
+"secs": [["戦と豊穣の神","クー（Kū）は、ハワイの、四大神の、一柱で、戦いの、神として、知られます。漁や、農耕、森の、木を、切る、ときの、祈りにも、結びつけられました。"],["カメハメハの神","カメハメハ大王が、信仰した、戦の神、クーカイリモクは、クーの、一つの、姿とされ、羽飾りの、神像が、残っています。"],["心に寄せて","戦いの、神でありながら、育てる、力とも、結びつく、クーは、強さと、やさしさが、共に、あることを、思わせます。"]],
 "rel": [["ゆかりの存在",[["カーネ","四大神の一柱","kanehawaii"],["ロノ","交代でまつられる神","lono"],["ペレ","ハワイの女神","pele"]]]],
 "src": "ハワイの口承伝承、19世紀の記録。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ku, a powerful Hawaiian god of war standing tall with a feathered cloak and fierce carved face, Polynesian art inspired, original design not based on any manga, anime, film or game, no text. --ar 3:4",

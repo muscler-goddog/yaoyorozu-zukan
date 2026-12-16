@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ハワイの伝承で、天の父ワーケアと結ばれてハワイの島々を生んだ大地の母神です。マオリのランギとパパと同じく、天と地の夫婦神の系譜に連なります。二人の娘ホオホクカラニからは、最初のタロイモと最初の人間ハーロアが生まれたとされ、ハワイの人々とタロイモは兄弟のような関係にあると考えられています。",
-"secs": [],
+"secs": [["島々を産んだ母","パパハナウモクは、ハワイの、大地の、母神です。天の、父、ワーケアと、結ばれ、ハワイの、島々や、タロイモを、生んだと、語られます。"],["系譜の歌","ハワイの、創世の、歌『クムリポ』などの、系譜に、見え、人々は、大地を、母として、敬いました。"],["心に寄せて","足もとの、大地を、母と、呼ぶ、感覚は、自分が、自然の、一部であることを、思い出させます。"]],
 "rel": [["ゆかりの存在",[["ランギとパパ","マオリの天と地の夫婦神","rangi"],["ハウメア","豊穣の母神","haumea"]]]],
 "src": "『クムリポ』、カマカウなどハワイの伝承資料。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Hawaiian volcanic landscape painting with tropical light, Papahanaumoku, a Hawaiian earth mother goddess giving birth to green islands rising from the Pacific, sky father above, original design not based on any manga, anime, film or game, no text. --ar 3:4",

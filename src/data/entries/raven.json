@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["遊","遊び心","いたずらの知恵","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "北米北西海岸の先住民の神話に登場するワタリガラスで、いたずら好きでありながら世界をつくり変えた文化英雄です。箱に隠されていた太陽や月、星の光を盗みだし、暗かった世界に光をもたらしたと語られます。",
-"secs": [],
+"secs": [["光を盗んだワタリガラス","レイヴンは、北米の、北西海岸（ハイダ、トリンギットなど）の、神話に、登場する、ワタリガラスで、いたずら者であり、文化英雄です。"],["光の物語","暗い、世界に、光を、もたらすため、太陽や、月を、盗む、物語が、広く、語られます。"],["心に寄せて","暗い場所に、光を、届ける、ために、知恵を、尽くす、物語は、小さな、一歩が、世界を、変えうると、思わせます。"]],
 "rel": [["ゆかりの存在",[["コヨーテ","トリックスター","coyote"],["サンダーバード","北米の霊鳥","thunderbird"]]]],
 "src": "北米北西海岸の先住民の伝承（ハイダ、トリンギットほか）。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Raven, a clever black raven carrying the glowing sun in its beak over the dark Pacific Northwest coast, Northwest Coast formline art style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

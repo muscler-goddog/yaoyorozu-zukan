@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "東スラヴの民間伝承で、明けの星ゾーリャ・ウトレンニャヤと宵の星ゾーリャ・ヴェチェルニャヤの姉妹です。朝には太陽の神のために天の門を開け、夕方には閉めると語られます。民間の祈りのことばでは、病気や災いを退けてくれる守りの女神として呼びかけられてきました。",
-"secs": [],
+"secs": [["夜明けと夕べの乙女","ゾーリャは、スラヴの、民間伝承に、現れる、夜明けと、夕暮れの、女神たちです。曙の、ゾーリャと、夕べの、ゾーリャの、姉妹で、語られます。"],["番人","太陽神の、館の、門を、開け閉めし、天の、犬を、鎖に、つなぐ、役目を、持つと、いわれます。"],["心に寄せて","一日の、始まりと、終わりを、見守る、女神は、どんな日にも、区切りが、あることを、やさしく、伝えます。"]],
 "rel": [["ゆかりの存在",[["ダジボーグ","太陽の神","dazhbog"],["エオス","ギリシャの暁の女神","eos"]]]],
 "src": "ロシアの民間の祈祷文・呪文、A. アファナーシエフ『スラヴ人の自然詩的世界観』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Slavic folk art painting with rich embroidery colors, Zorya, two sister goddesses of dawn and dusk opening and closing the golden gates of the sky, morning and evening stars, original design not based on any manga, anime, film or game, no text. --ar 3:4",

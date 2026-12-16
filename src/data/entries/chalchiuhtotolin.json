@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アステカの神で、名前は「翡翠の七面鳥」を意味します。疫病と、罪や穢れの清めにかかわる神で、テスカトリポカが姿を変えたものとされます。疫病が広がると、この神に祈って、病を遠ざけてもらおうとしました。",
-"secs": [],
+"secs": [["宝石の七面鳥","チャルチウトトリンは、アステカの、神で、名は、「宝石の、七面鳥」を、意味します。疫病と、結びつけられる、神でした。"],["浄め","病を、もたらす、と同時に、人々の、罪や、病を、取り除く、神としても、祈られたと、いわれます。病を、おそれながら、癒しを、祈る、人々の、切実さを、感じます。"]],
 "rel": [["ゆかりの存在",[["テスカトリポカ","化身とされる神","tezcatlipoca"]]]],
 "src": "『フィレンツェ写本』、日本語版Wikipedia「チャルチウトトリン」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Aztec codex-inspired mythological painting with gold and turquoise accents, Chalchiuhtotolin, an Aztec god with a jade turkey head and feathered cloak in a misty temple courtyard, turquoise and gold, original design not based on any manga, anime, film or game, no text. --ar 3:4",

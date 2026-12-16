@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "バルカンの雨乞いの儀礼の名前であり、その中心になる、緑の葉をまとった少女です。ペルペルナ、ペペルダなどとも呼ばれ、ペルペルナは男の子、ドドラは女の子が務めることが多いとされます。10〜15歳ほどの子が、新鮮な緑をまとい、子どもたちの行列が歌い踊りながら、家ごとに回って、水をかけられ、振る舞いを受けます。夏の干ばつに雨を呼び、豊穣を祈る儀礼で、多くの研究者は、雷神ペルーンとの関わりを考えます。20世紀に衰えましたが、アルバニアの一部では、干ばつのときに、今も行われることがあります。",
-"secs": [],
+"secs": [["雨乞いの娘","ドドラは、セルビアなどの、バルカン地方の、雨乞いの、儀礼で、中心に、なる、少女の、名です。木の、葉や、花で、全身を、飾り、家々を、まわります。"],["水を、浴びる","家の人が、水を、浴びせ、歌を、歌って、雨を、祈りました。スラヴの、古い、女神との、結びつきも、論じられます。"],["心に寄せて","雨を、待ち望む、気持ちを、みんなで、歌い、踊る、姿は、願いを、共有する、あたたかさを、思わせます。"]],
 "rel": [["ゆかりの存在",[["ペルーン","起源とされる雷神","perun"]]]],
 "src": "英語版Wikipedia「Dodola」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Slavic and Baltic folk-art woodcut style with earthy colors, Dodola, a Balkan girl dressed in fresh green leaves doused with water by villagers in a rain ritual, original design not based on any manga, anime, film or game, no text. --ar 3:4",

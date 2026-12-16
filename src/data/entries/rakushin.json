@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "伝説の帝・伏羲の娘で、洛水で溺れて水の女神になったとされます。三国時代の魏の詩人曹植の『洛神賦』では、洛水のほとりで出会った女神の美しさが「驚く鴻のように軽やかで、遊ぶ龍のようにしなやか」と歌われ、二人は心を通わせながらも神と人の違いから別れていきます。この詩はのちに「洛神賦図」として絵巻にも描かれました。",
-"secs": [],
+"secs": [["洛水の女神","洛神は、中国の、洛水（洛河）の、女神で、宓妃とも、呼ばれます。三国時代の、詩人、曹植の、『洛神賦』で、その、美しさが、歌われました。"],["賦の物語","曹植が、洛水の、ほとりで、出会った、女神への、思いを、描き、結ばれない、悲しみが、詠まれます。"],["心に寄せて","叶わぬ、思いを、美しい、言葉に、昇華した、詩は、悲しみを、抱えた人に、静かに、寄り添います。"]],
 "rel": [["ゆかりの存在",[["伏羲","父とされる帝","fukki"]]]],
 "src": "曹植『洛神賦』、『楚辞』「離騒」「天問」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Traditional Chinese gongbi painting with mineral colors and gold, Luoshen, the graceful goddess of the Luo River gliding over misty waters in flowing silk ribbons, a startled swan and a dragon in the clouds, original design not based on any manga, anime, film or game, no text. --ar 3:4",
