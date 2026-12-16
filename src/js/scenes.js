@@ -3701,6 +3701,12 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "tarhunz":()=>kz("tarhunz","#0c0a08","#3a2c1c","#f8ecd8","雷"),
 "kamrushepa":()=>kz("kamrushepa","#0c0a08","#3a2c1c","#f8ecd8","癒"),
 "shaushka":()=>kz("shaushka","#0c0a08","#3a2c1c","#f8ecd8","愛"),
-"milkom":()=>kz("milkom","#0c0a08","#3a2c1c","#f8ecd8","王")
+"milkom":()=>kz("milkom","#0c0a08","#3a2c1c","#f8ecd8","王"),
+"verethragna":()=>kz("verethragna","#0c0a08","#3a2c1c","#f8ecd8","勝"),
+"rashnu":()=>kz("rashnu","#0c0a08","#3a2c1c","#f8ecd8","秤"),
+"atar":()=>kz("atar","#0c0a08","#3a2c1c","#f8ecd8","火"),
+"ashivanguhi":()=>kz("ashivanguhi","#0c0a08","#3a2c1c","#f8ecd8","報"),
+"mashyamashyana":()=>kz("mashyamashyana","#0c0a08","#3a2c1c","#f8ecd8","始"),
+"daena":()=>kz("daena","#0c0a08","#3a2c1c","#f8ecd8","娘")
 };
 
