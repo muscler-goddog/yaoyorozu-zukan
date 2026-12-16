@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "ヒンドゥーの文献に登場する熊の王で、ブラフマーのあくびから生まれたとされます。『ラーマーヤナ』では、シーター捜索でラーマを助け、ランカーへ飛ぶ前のハヌマーンに、自分の力を思い出させました。戦いにも加わり、インドラジットを傷つけ、ラーヴァナを蹴りました。『バーガヴァタ・プラーナ』では、シヤマンタカ宝石をめぐり、洞窟まで追ってきたクリシュナと、27〜28日戦い、屈して、宝石と娘のジャーンバヴァティーを、クリシュナに与えました。ラーマとクリシュナの両方の誕生を見た、数少ない存在で、きわめて長命とされます。",
-"secs": [],
+"secs": [["熊の王","ジャーンバヴァンは、インドの、叙事詩に、登場する、熊の、王です。『ラーマーヤナ』では、猿の軍勢の、年長の、助言者として、ハヌマーンを、励まします。"],["クリシュナとの戦い","『バーガヴァタ・プラーナ』には、宝石シャマンタカを、めぐって、クリシュナと、戦い、のちに、娘ジャーンバヴァティーを、嫁がせた、話が、あります。"],["心に寄せて","経験豊かな、年長者の、励ましが、誰かの、背中を、押すことが、あります。自分の、力を、忘れた時、声を、かけてくれる人の、ありがたさを、思います。"]],
 "rel": [["ゆかりの存在",[["ハヌマーン","励ました猿の英雄","hanuman"],["ラーマ","助けた王子","rama"],["クリシュナ","戦った神","krishna"],["ヴァーマナ","周回した化身","vamana"]]]],
 "src": "『ラーマーヤナ』、『バーガヴァタ・プラーナ』、英語版Wikipedia「Jambavan」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style with rich vermilion, gold and deep blue, ornate borders, Jambavan, the bear king encouraging Hanuman before his leap to Lanka beside the sea, original design not based on any manga, anime, film or game, no text. --ar 3:4",

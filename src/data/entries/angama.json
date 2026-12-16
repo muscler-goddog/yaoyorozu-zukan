@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "八重山の旧盆に、あの世（グソー）から子孫を連れてやって来る祖霊の老夫婦です。おじいさんのウシュマイとおばあさんのンミーが家々を回り、踊りや歌で先祖を供養します。見物人の「あの世はどんなところ？」といった問いに、裏声のユーモアたっぷりの答えを返すやりとりが名物です。",
-"secs": [],
+"secs": [["石垣島の旧盆","アンガマは、沖縄の、八重山地方で、旧盆に、行われる、行事です。ウシュマイ（翁）と、ンミー（媼）と、呼ばれる、あの世の、使者が、家々を、訪れます。"],["問答","ウシュマイと、ンミーは、集まった、人々と、問答を、交わし、先祖を、供養する、気持ちを、新たにします。"],["心に寄せて","先祖と、今を、生きる人々を、つなぐ、一夜は、毎年、会える、家族の、ありがたさを、思い出させます。"]],
 "rel": [["ゆかりの存在",[["ニライカナイ","あの世・他界","niraikanai"],["ミルク神","同じく八重山の祭りの神","miruku"]]]],
 "src": "八重山諸島の旧盆行事の伝承、沖縄の民俗資料。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Angama, an old man and old woman ancestral spirits with smiling wooden masks dancing at an Okinawan Obon night festival, lanterns and laughter, original design not based on any manga, anime, film or game, no text. --ar 3:4",

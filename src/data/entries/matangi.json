@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"],["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "十大マハーヴィディヤーの第9の女神で、ラリター（トリプラ・スンダリー）の宰相とされ、「タントラのサラスヴァティー」とも呼ばれます。緑または濃い青の姿で、ヴィーナーを持ちます。マハーヴィディヤーは、後プラーナ期の6世紀ごろに、シャークタ派のバクティ運動のなかで成立した女神群です。",
-"secs": [],
+"secs": [["タントラのサラスヴァティー","マータンギーは、十大マハーヴィディヤーの一人で、芸術や、音楽、言葉を、司る、女神とされ、タントラの、サラスヴァティーとも、呼ばれます。"],["身分の外","名は、「マータンガ」（身分の、低いとされた、人々）に、通じると、いわれ、既存の、価値観の、外に、あることを、象徴する、女神です。"],["心に寄せて","身分や、肩書きに、かかわらず、芸術や、言葉は、誰の、ものでもあると、思わせてくれます。"]],
 "rel": [["ゆかりの存在",[["サラスヴァティー","対応する女神","sarasvati"],["トリプラ・スンダリー","仕える女神","tripurasundari"]]]],
 "src": "キンズレー『神的な女性の密教的ヴィジョン』（1997年）、英語版Wikipedia「Mahavidyas」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style with rich vermilion, gold and deep blue, ornate borders, Matangi, the green goddess playing the veena as minister of Lalita, original design not based on any manga, anime, film or game, no text. --ar 3:4",

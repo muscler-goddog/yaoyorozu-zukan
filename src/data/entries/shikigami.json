@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "陰陽師が使役する鬼神のことで、人の心から起こる悪い行いや善い行いを見定める役目をもつとされます。式の神、識の神ともいい、文献によっては式鬼・式鬼神とも書かれます。姿を自由に変えて陰陽師に仕え、とりわけ安倍晴明の式神の話が説話に語られてきました。のちの時代には、紙の人形（人形代）を式神に見立てる話も広まりました。",
-"secs": [],
+"secs": [["陰陽師の使い","式神は、陰陽師が、使役する、とされる、霊的な、存在です。安倍晴明の、伝承で、広く、知られます。"],["一条戻橋","晴明が、式神を、橋の下に、隠していた、という、伝承が、京都の、一条戻橋に、結びついて、語られます。"],["心に寄せて","目に見えない、ものを、身近な、道具のように、扱う、想像力は、日本の、物語の、豊かさを、感じさせます。"]],
 "rel": [["ゆかりの存在",[["天一神","陰陽道の神","nakagami"]]]],
 "src": "日本語版Wikipedia「式神」、『今昔物語集』『源平盛衰記』など。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, an onmyoji in white robes releasing paper shikigami figures that transform into a fox and a crane in the night wind, mysterious and elegant, original design not based on any manga, anime, film or game, no text. --ar 3:4",

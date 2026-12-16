@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "石垣島の川平に、節祭の夜に訪れる来訪神です。クバの葉の笠で顔を隠し、蓑をまとって家々を回り、家の人の前で豊作や家の繁栄を祝う神の言葉（カンフツ）を唱えます。来訪の間、家の人は神の言葉に耳を傾け、もてなします。",
-"secs": [],
+"secs": [["八重山の来訪神","マユンガナシは、沖縄県の、石垣島などで、祀られる、来訪神です。ニライカナイから、訪れて、豊穣を、もたらすと、信じられます。"],["祝いの神","新築の、祝いや、特定の、行事に、現れ、祝福の、言葉を、述べる、神と、して、伝えられます。"],["心に寄せて","遠い、海の向こうから、福を、運んでくる、という、信仰は、まだ、見ぬ、未来への、期待を、そっと、膨らませます。"]],
 "rel": [["ゆかりの存在",[["ニライカナイ","海のかなたの他界","niraikanai"],["トシドン","同じく来訪神","toshidon"]]]],
 "src": "石垣島川平の節祭の伝承、文化庁の資料。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Mayunganashi, a visiting deity wearing a broad palm-leaf hat and straw cape reciting blessings at night at the doorway of an old Ishigaki house, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "沖縄の家々で台所にまつられる火の神で、昔はかまどの三つの石をご神体としました。今も香炉や水、塩、花などを供えて拝まれ、家族の健康と安全を守るとともに、人々の願いを天の神へ伝えてくれる存在と信じられています。旧暦の1日と15日、引っ越しや年中行事のたびに祈りがささげられます。",
-"secs": [],
+"secs": [["沖縄のかまどの神","ヒヌカンは、沖縄で、台所の、火の神として、祀られる、神です。家族を、守り、天上と、人間の、世界を、つなぐ、役割が、あると、考えられます。"],["拝み方","旧暦の、一日と、十五日などに、水、お茶、花、線香を、供え、家族の、無事を、祈ります。"],["心に寄せて","毎日の、食事を、作る、場所に、神を、祀る、感覚は、日常を、大切に、する、心の、現れだと、感じます。"]],
 "rel": [["ゆかりの存在",[["竈神","中国の台所の神","kamadogami"],["ニライカナイ","海のかなたの他界","niraikanai"]]]],
 "src": "『琉球国由来記』（1713年）、沖縄の民間信仰。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Hinukan, an Okinawan hearth deity represented by three stones and an incense burner glowing with warm firelight in a traditional kitchen, original design not based on any manga, anime, film or game, no text. --ar 3:4",

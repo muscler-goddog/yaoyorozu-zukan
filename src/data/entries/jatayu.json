@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "『ラーマーヤナ』に登場する、禿鷲の姿の半神で、「禿鷲の王」と呼ばれます。アルナとシェーニーの子で、兄弟はサンパーティ、ガルダの甥にあたり、ラーマの父ダシャラタ王の旧友でした。若いころ、サンパーティと太陽へ競って飛び、近づきすぎたジャターユを、サンパーティがかばって、翼を失います。ラーヴァナがシーターをさらうとき、救おうとして、年老いた体で戦い、翼を切られて倒れました。息絶えるまぎわに、ラーマとラクシュマナへ、起きたことと、ラーヴァナが南へ向かったことを伝え、ラーマが葬儀を行いました。",
-"secs": [],
+"secs": [["忠義の鳥王","ジャターユは、『ラーマーヤナ』に、登場する、禿鷲の、王です。ラーヴァナに、さらわれる、シーターを、見て、立ち向かいました。"],["最期","傷ついて、倒れた、ジャターユは、ラーマと、ラクシュマナに、シーターの、行方を、伝えて、息を、引き取ります。ラーマは、肉親のように、葬ったと、語られます。"],["心に寄せて","勝てなくても、見過ごせなかった、その、勇気は、力の、大小に、関わらず、誰かを、守りたいと、思う、気持ちの、尊さを、教えてくれます。"]],
 "rel": [["ゆかりの存在",[["ラーマ","葬儀を行った王子","rama"],["シーター","救おうとした王妃","sita"],["ラーヴァナ","戦った魔王","ravana"],["ガルダ","叔父","garuda"]]]],
 "src": "『ラーマーヤナ』アラニヤ・カーンダ、英語版Wikipedia「Jatayu」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style with rich vermilion, gold and deep blue, ornate borders, Jatayu, the vulture king struggling against Ravana's flying chariot to save Sita, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "十大マハーヴィディヤーの第8の女神で、敵を麻痺させる女神です。悪魔マダナースラの言葉も封じたとされ、黄色の姿で、鶴と結びつけられます。マハーヴィディヤーは、後プラーナ期の6世紀ごろに、シャークタ派のバクティ運動のなかで成立した女神群です。",
-"secs": [],
+"secs": [["動きを止める女神","バガラームキーは、十大マハーヴィディヤーの一人で、黄色を、まとう、姿で、描かれます。敵の、言葉や、動きを、止める力（スタンバナ）を、持つと、信じられます。"],["信仰","タントラの、儀礼で、祀られ、黄色い、衣や、花が、捧げられます。ネパールや、インドの、寺院で、参拝されます。"],["心に寄せて","言葉を、飲み込む、静けさは、争いの、渦中で、立ち止まる、力と、考えることも、できます。"]],
 "rel": [["ゆかりの存在",[["カーリー","同じ十大の女神","kali"]]]],
 "src": "キンズレー『神的な女性の密教的ヴィジョン』（1997年）、英語版Wikipedia「Mahavidyas」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style with rich vermilion, gold and deep blue, ornate borders, Bagalamukhi, the yellow goddess who paralyzes enemies with a crane, original design not based on any manga, anime, film or game, no text. --ar 3:4",

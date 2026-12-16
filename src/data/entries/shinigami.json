@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "人を死に誘う、あるいは死ぬ気を起こさせるとされる神の通称です。日本の民間信仰では、不吉な場所や時にとりつくものとして語られ、人形浄瑠璃や落語にも登場します。仏教の閻魔や鬼卒の観念と結びついた形でも語られ、西洋のGrim Reaper（死を告げる者）の訳語にも使われるため、起源や姿は一つに定まりません。",
-"secs": [],
+"secs": [["死に誘う存在","死神は、人を、死へ、誘う、存在として、語られる、神格です。日本では、近世以降の、怪談や、落語に、多く、登場しました。"],["落語の死神","三遊亭圓朝の、落語『死神』は、西洋の、オペラの、筋を、翻案した、とされ、ろうそくを、命に、たとえる、話で、知られます。"],["心に寄せて","死を、怖れる、気持ちは、生を、大切に、する、気持ちの、裏返しです。限りある時間を、どう、過ごしたいかを、そっと、考えさせてくれます。"]],
 "rel": [["ゆかりの存在",[["閻魔大王","死後の裁きの王","enma"],["疫病神","災いをもたらす神","yakubyogami"]]]],
 "src": "日本語版Wikipedia「死神」、日本の民間信仰・落語の資料。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, a thin pale figure in dark robes with a lantern standing at a quiet roadside at dusk, solemn and uncanny, original design not based on any manga, anime, film or game, no text. --ar 3:4",

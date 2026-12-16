@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『日本書紀』の葦原中国平定の第二の一書にだけ登場する女神です。大己貴神（大国主神）が国をゆずって隠れたあと、高皇産霊尊は大物主神に「国津神を妻にするなら、まだ心を許していないのだろう。私の娘の三穂津姫を妻とし、八十万の神を率いて永く皇孫を守りなさい」と告げました。島根県の美保神社などにまつられています。",
-"secs": [],
+"secs": [["大国主の后","三穂津姫は、『日本書紀』で、高皇産霊尊の、娘とされ、大国主神に、嫁いだ、女神です。大国主が、国を、譲る、時に、高皇産霊尊が、娘を、与えた、と語られます。島根県の、美保神社には、事代主神とともに、祀られています。"],["心に寄せて","国を、譲る、という、大きな、決断の、傍らに、寄り添う、存在が、いたという、物語に、静かな、支えの、尊さを、感じます。"]],
 "rel": [["ゆかりの神",[["高御産巣日神","父","takamimusubi"],["大物主神","夫","omononushi"],["大国主命","国をゆずった神","okuninushi"]]]],
 "src": "『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Mihotsuhime, a noble heavenly goddess holding golden rice ears at a seaside shrine of Miho, with the god of the sea and mountain, gentle waves, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "弥勒菩薩の信仰が布袋の姿と結びつき、海の向こうから豊かさを運ぶ神として沖縄に根づいたものです。豊年祭などでは、大きな白い面をつけた「ミルク」が子どもたちを連れて行列し、豊かで平和な世「ミルク世（ゆー）」の到来を願います。",
-"secs": [],
+"secs": [["福々しい弥勒","ミルク神は、沖縄の、八重山地方で、豊年祭などに、登場する、福の神です。弥勒菩薩が、土地の、信仰と、結びついた、姿と、されます。丸い、笑顔の、面を、つけ、子どもたちの、行列を、従えて、練り歩きます。"],["心に寄せて","笑顔で、人々の、前を、歩く、神の、姿は、笑う、ことで、広がる、幸せを、思い出させます。"]],
 "rel": [["ゆかりの存在",[["弥勒菩薩","もとになった仏","miroku"],["布袋","姿のもと","hotei"],["ニライカナイ","海のかなた","niraikanai"]]]],
 "src": "八重山諸島の豊年祭の伝承、沖縄の民俗資料。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Miruku, a smiling deity with a large round white mask and yellow robe leading children in an Okinawan harvest festival procession, original design not based on any manga, anime, film or game, no text. --ar 3:4",
