@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "ヴィシュヌ派では、ヴィシュヌ神が妃のラクシュミーとともに住む最高の世界とされます。ここに到達した魂は、生まれ変わりをくり返す輪廻から解放されると説かれます。宝石の宮殿や蓮の池などで描かれます。",
-"secs": [],
+"secs": [["ヴィシュヌの天界","ヴァイクンタは、ヒンドゥー教で、ヴィシュヌ神と、妻ラクシュミーが、住むとされる天界です。ここに至った者は、輪廻から、解放されると考えられます。"],["門番ジャヤとヴィジャヤ","『バーガヴァタ・プラーナ』には、ヴァイクンタの門番ジャヤとヴィジャヤが、聖者たちの入場を、拒んだため、呪われて、三度、地上に、アスラとして生まれる、という物語があります。この二人が、ヒラニヤークシャらとして、転生します。"]],
 "rel": [["ゆかりの存在",[["ヴィシュヌ","主","vishnu"],["ラクシュミー","ともに住む女神","lakshmi"]]]],
 "src": "プラーナ文献（『バーガヴァタ・プラーナ』ほか）。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a jeweled palace amid lotus pools in a blue-white heaven, Indian devotional painting, original design not based on any manga, anime, film or game, no text. --ar 3:4",

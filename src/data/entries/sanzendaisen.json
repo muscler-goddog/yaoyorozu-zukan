@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "一つの須弥山世界を千個あつめたものを小千世界、それをさらに千個あつめたものを中千世界、さらに千個あつめたものを大千世界といいます。三つの千を重ねるので、あわせて三千大千世界と呼ばれ、一人の仏が教えを及ぼす範囲です。",
-"secs": [],
+"secs": [["全宇宙","三千大千世界は、仏教の宇宙観で、仏の教えが、及ぶ、全宇宙を、表す言葉です。須弥山世界を、千個集めたものを、小千世界、小千世界を千個、集めたものを、中千世界、中千世界を千個集めたものを、大千世界と呼びます。"],["十億","大千世界は、小千、中千、大千と、三度、千を、重ねたので、「三千大千世界」と呼ばれ、世界の数は、十億（千の三乗）になります。これを、一人の仏が、教え導く範囲とされます。"]],
 "rel": [["ゆかりの存在",[["須弥山世界","単位となる世界","shumisen"]]]],
 "src": "『倶舎論』『法華経』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a cosmos of countless small worlds each a glowing mountain world in a vast void, Buddhist cosmology painting, original design not based on any manga, anime, film or game, no text. --ar 3:4",

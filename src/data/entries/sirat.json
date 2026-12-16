@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "クルアーンにはこの橋は出てきませんが、ハディースでは、地獄の上にかかる、髪より細く剣より鋭い橋として語られます。信仰深い者は稲妻のように渡り、罪の重い者は落ちるとされます。",
-"secs": [],
+"secs": [["橋","アッ＝スィラートは、イスラームで、最後の審判の日に、死者が渡る、地獄の上に架かる橋です。預言者の言行録（ハディース）では、髪の毛より、細く、剣より鋭いと、語られます。"],["渡れる者","信仰を守った者は、橋を、稲妻のような速さで、渡り、楽園へたどり着きます。罪が重い者は、橋から、落ちて、地獄に、落ちると語られます。"]],
 "rel": [["ゆかりの存在",[["ジャハンナム","橋の下","jahannam"],["ジャンナ","橋の先","jannah"]]]],
 "src": "ハディース（ブハーリー、ムスリムなど）。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a narrow bright bridge spanning a dark chasm toward a far garden, Islamic miniature style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

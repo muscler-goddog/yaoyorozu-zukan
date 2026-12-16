@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "死者は渡し守カロンの舟でこの川を渡るとされます。渡し賃がない死者は岸にとどまると語られ、古代ギリシャの埋葬では、死者の口に硬貨を入れる風習がありました。",
-"secs": [],
+"secs": [["嘆きの川","アケローン川は、ギリシャ神話の、冥界を流れる川の一つで、名は「悲しみの川」を意味するとされます。ホメロスの『オデュッセイア』第10歌には、冥界の川のうち、アケローンに、他の川が、流れ込むと記されます。"],["渡し守カロン","死者は、渡し守カロンの舟で、川を、渡ります。渡し賃として、死者の口に、硬貨（オボロス）を、入れる風習が、古代ギリシャに、ありました。"]],
 "rel": [["ゆかりの存在",[["ハデスの冥界","川のある世界","hades_world"],["ステュクス川","同じ冥界の川","styx_river"],["プレゲトン","世界の神話","phlegethon"]]]],
 "src": "ホメロス『オデュッセイア』、プラトン『パイドン』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a still black river with a small boat and pale lanterns, Greek underworld, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "アイヌの伝承では、亡くなった人は地の下の世界へ行くと考えられました。そこでは昼夜や季節が人の世界と逆になると語られることがあります。",
-"secs": [],
+"secs": [["地の下の世界","ポクナモシリは、アイヌの伝承の、死者の世界です。「ポクナ」は「下の」、「モシリ」は「世界」を意味します。人間の世界の、下にあると、考えられました。"],["あべこべの世界","伝承によれば、死者の世界は、人間の世界と、反対で、こちらが昼なら、あちらは夜になります。死者は、あの世で、この世と同じような暮らしを続けると、考えられていました。"]],
 "rel": [["ゆかりの存在",[["カムイモシリ","神々の世界","kamuimosir"]]]],
 "src": "アイヌの口承文芸（神謡・昔話）。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a hushed underground land mirrored upside-down under dim sunlight, Ainu motifs, original design not based on any manga, anime, film or game, no text. --ar 3:4",

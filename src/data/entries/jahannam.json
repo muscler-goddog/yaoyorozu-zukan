@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "クルアーンが語る地獄です。七つの門があり、ザックームの木、煮えた水などが罰として描かれます。死者は復活後の裁きを経て、アッ＝スィラート橋を渡る者と、そこから落ちる者に分かれるとされます。",
-"secs": [],
+"secs": [["火の世界","ジャハンナムは、イスラームの、地獄で、罪人が罰を受ける、火の世界です。『クルアーン』では、燃える火と、ザックームという、苦い木の、実が、罪人の食べ物として、描かれます。"],["七つの層","伝統的な解釈では、ジャハンナムには、七つの層（階層）があり、罪の重さで、落ちる場所が、決まるとされます。『クルアーン』15章44節に、七つの門が、あると記されます。"]],
 "rel": [["ゆかりの存在",[["アッ＝スィラート","地獄の上の橋","sirat"],["マーリク","地獄の番人","malik"],["ジャンナ","対となる楽園","jannah"]]]],
 "src": "クルアーン15章44節、37章、56章ほか。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a fiery abyss with seven gates at night, Islamic miniature painting style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

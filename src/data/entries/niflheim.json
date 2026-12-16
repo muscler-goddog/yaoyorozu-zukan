@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "世界のはじまりのとき、北に氷と霧のニヴルヘイム、南に炎のムスペルヘイムがあり、その間にギンヌンガガップが開いていたとされます。スノッリは、オーディンが女神ヘルをニヴルヘイムへ投げ、死者を治めさせたと語ります。",
-"secs": [],
+"secs": [["霧の世界","ニヴルヘイムは、北欧神話で、世界が生まれる前から、あった、氷と霧の世界です。スノッリの『ギュルヴィたぶらかし』では、南の火の国ムスペルヘイムと、北のニヴルヘイムの間に、ギンヌンガガップ（裂け目）があったと語られます。"],["泉と竜","ニヴルヘイムの中心には、泉フヴェルゲルミルがあり、そこから、多くの川が流れ出ます。世界樹ユグドラシルの根を、竜ニーズヘッグが、かじっているとも語られます。"]],
 "rel": [["ゆかりの存在",[["ヘル","死者を治める","hel"],["ニーズヘッグ","世界樹の根をかじる竜","nidhogg"],["ヘルヘイム","死者の国","helheim"],["ユグドラシル","世界樹","yggdrasil"]]]],
 "src": "スノッリ『ギュルヴィたぶらかし』、『巫女の予言』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a world of frozen fog and glaciers under a dim sky, a dark spring among ice, northern mythology, original design not based on any manga, anime, film or game, no text. --ar 3:4",

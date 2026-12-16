@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "地下に重なって並ぶ八つの地獄で、殺生・盗み・邪淫・飲酒・妄語などの罪の重さによって行き先が決まるとされます。最下層の阿鼻地獄は、苦しみが間断なく続くことから無間地獄とも呼ばれます。日本では、源信の『往生要集』や地獄絵を通じて広く知られました。",
-"secs": [],
+"secs": [["八つの地獄","八大地獄は、仏教で説く、苦しみの度合いが、段々と重くなる、八つの地獄です。等活、黒縄、衆合、叫喚、大叫喚、焦熱、大焦熱、阿鼻（無間）の八つです。"],["往生要集","平安時代の源信の『往生要集』（985年）は、八大地獄の様子を、細かく描き、人びとに、地獄の恐ろしさを、伝えました。最下層の阿鼻地獄は、五逆罪などの、重罪を犯した者が、落ちる世界とされます。"]],
 "rel": [["ゆかりの存在",[["閻魔大王","裁く王","enma"],["十王","死後の裁き","juo"],["地蔵菩薩","地獄の衆生を救う","jizo"],["八寒地獄","対をなす寒い地獄","hakkan"]]]],
 "src": "『倶舎論』『大毘婆沙論』、源信『往生要集』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a vast red cavern of fire and iron mountains in a traditional Japanese jigoku-e style, ominous but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",

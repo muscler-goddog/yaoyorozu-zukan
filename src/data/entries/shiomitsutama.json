@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"HGNOTE"},
 "lead": "海幸彦・山幸彦の神話に出てくる二つの玉です。兄の釣り針をなくした火遠理命（山幸彦）は海の神の宮を訪ね、帰るときに釣り針とこの玉を授かりました。兄の火照命（海幸彦）が攻めてくると、潮満珠で潮を満ちさせておぼれさせ、許しをこうと潮干珠で潮を引かせて助け、ついに兄を従わせたと語られます。",
-"secs": [],
+"secs": [["潮満珠・潮干珠","潮満珠（しおみつたま）と、潮干珠（しおひるたま）は、『古事記』『日本書紀』に出てくる、海神が、山幸彦（火遠理命）に、授けた、二つの玉です。潮満珠は、潮を満たし、潮干珠は、潮を引かせます。"],["兄を懲らしめる","山幸彦は、兄の海幸彦から、借りた釣り針を、なくし、海神の宮へ、探しに行きました。針を見つけ、二つの玉を、授かって、地上に戻ると、潮満珠で、海幸彦を、溺れさせ、潮干珠で、助けて、降伏させたと語られます。"]],
 "rel": [["ゆかり",[["綿津見神","玉を授けた海の神","watatsumi"],["火遠理命","玉を受け取った神","hoori"],["火照命","玉で従わされた兄","hoderi"],["豊玉毘売","海の神の娘で山幸彦の妻","toyotamahime"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, gold leaf accents, soft light, two glowing sacred jewels, one surrounded by rising sea water and one by receding tide, held above ocean waves at a sea god's palace, original design not based on any manga, anime, film or game, no text. --ar 3:4",

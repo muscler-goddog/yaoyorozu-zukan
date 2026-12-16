@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "『巫女の予言』は、世界樹の下に「九つの世界」があると歌います。ただ『エッダ』には九つを列挙する箇所がなく、世界の名前の数え方には複数の説があります。ここでは広く知られる並べ方を示します。",
-"secs": [],
+"secs": [["ユグドラシルの九つの世界","北欧神話には、世界樹ユグドラシルの、枝と根に、九つの世界が、あるとされます。『巫女の予言』に「九つの世界」の言葉が、見えます。"],["数え方","九つの世界の名は、文献により、異なりますが、一般には、アースガルズ、ヴァナヘイム、アルフヘイム、ミズガルズ、ヨトゥンヘイム、スヴァルトアールヴヘイム、ニヴルヘイム、ムスペルヘイム、ヘルヘイムなどが、挙げられます。"]],
 "rel": [["ゆかりの存在",[["ユグドラシル","九つの世界を支える","yggdrasil"],["アースガルズ","神々の世界","asgard"],["ミズガルズ","人間の世界","midgard"],["ヨトゥンヘイム","巨人の世界","jotunheim"],["ニヴルヘイム","氷の世界","niflheim"]]]],
 "src": "『エッダ』（『巫女の予言』）、スノッリ『ギュルヴィたぶらかし』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a giant tree whose branches and roots cradle nine small glowing worlds, northern mythology, original design not based on any manga, anime, film or game, no text. --ar 3:4",

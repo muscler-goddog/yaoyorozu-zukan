@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "死者が生前の行いに応じて、浅瀬・橋・深みの三つのどこかを渡るとされることから三途の川といいます。岸には奪衣婆と懸衣翁がいて、罪の重さを衣の重さで量るとされます。日本では棺に六文銭を入れる風習があります。",
-"secs": [],
+"secs": [["三途の川","三途の川は、死者が、冥途へ向かう途中で、渡るとされる川です。日本では、『十王経』などの影響で、死後七日目に、渡るとされます。生前の行いで、渡る場所が、変わると語られます。"],["六文銭","死者の棺に、六文銭を、入れる風習があるのは、三途の川の渡し賃にするためとされます。川のほとりでは、奪衣婆が、死者の衣を、剥ぎ取り、懸衣翁が、枝に掛けて、罪の重さを、量るといいます。"]],
 "rel": [["ゆかりの存在",[["奪衣婆","衣を奪う","datsueba"],["懸衣翁","衣を木にかける","ken_eo"],["閻魔大王","次の裁き","enma"],["地蔵菩薩","子どもを救う","jizo"],["賽の河原","河原のほとり","saino"]]]],
 "src": "『地蔵菩薩発心因縁十王経』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a misty river at dusk with a quiet shore of stones and a small wooden bridge, Japanese Buddhist folklore, original design not based on any manga, anime, film or game, no text. --ar 3:4",

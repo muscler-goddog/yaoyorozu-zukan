@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "年をとらず、病も死もないとされる海のかなたの国です。フィアナ騎士団の詩人オシーンは、妖精ニアヴとともにここを訪れ、三年のつもりが三百年を過ごして、故郷へ戻ると老人になったと語られます。",
-"secs": [],
+"secs": [["常若の国","ティル・ナ・ノーグは、アイルランドの伝承の、海のかなたにある、「常若の国」です。年をとらず、病もない世界として、語られます。"],["オシーンの物語","フィアナ騎士団の戦士オシーンは、金髪の女神ニアヴに誘われ、この国へ渡り、三年を過ごしたつもりが、地上では、三百年が過ぎていました。馬から降りて地面に、足をつけると、たちまち老人になったと語られます。18世紀の詩『ティル・ナ・ノーグのオシーン』で、広く知られました。"]],
 "rel": [["ゆかりの存在",[["ダグザ","ケルトの神","dagda"],["マグ・メル","別の他界","magmell"],["アヴァロン","西の島","avalon"]]]],
 "src": "『オシーンのティル・ナ・ノーグ訪問』（アイルランド語の民間伝承）。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a luminous green isle across a silver sea with white horses, Celtic mythology, golden mist, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "洗礼を受けられなかった幼児や、キリスト以前の義人の魂が行く場所として、中世の神学者が考えました。教会の公式教義ではなく、2007年に国際神学委員会は救いの望みについて述べています。",
-"secs": [],
+"secs": [["辺獄","リンボ（辺獄）は、カトリックの神学で、洗礼を、受けずに亡くなった、人（特に幼児）の魂が、行くと考えられた場所です。地獄ではなく、苦しみもないが、神を見る至福も、ない、境の場所とされます。"],["ダンテと近年","ダンテの『神曲』では、地獄の第一圏として、描かれ、古代の賢人たちが、そこにいます。2007年に、国際神学委員会は、洗礼を受けずに亡くなった幼児は、救われるという「希望」を、示す文書を、発表しました。"]],
 "rel": [["ゆかりの存在",[["煉獄","別の境","purgatory"]]]],
 "src": "ダンテ『神曲』地獄篇第4歌、トマス・アクィナスの神学。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a soft twilight meadow with a castle of seven walls and wise figures in the distance, Dante-inspired, original design not based on any manga, anime, film or game, no text. --ar 3:4",

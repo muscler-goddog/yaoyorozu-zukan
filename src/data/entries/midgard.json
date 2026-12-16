@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "神々が巨人ユミルのまつげで囲った、人間の世界です。世界の中ほどにあり、海をぐるりと取り巻く大蛇ヨルムンガンドに囲まれているとされます。虹の橋ビフレストでアースガルズとつながります。",
-"secs": [],
+"secs": [["人間の世界","ミズガルズは、北欧神話で、人間が住む世界です。名は「中つ囲い」を意味します。スノッリの『ギュルヴィたぶらかし』によれば、神々が、最初の巨人ユミルの、まつ毛（眉）から、作った、囲いの中に、人間の世界を、造ったと語られます。"],["ヨルムンガンド","ミズガルズは、大海に囲まれ、その海に、巨大な蛇ヨルムンガンドが、とぐろを巻いています。ラグナロクで、雷神トールと、この蛇が、戦い、相打ちになると、語られます。"]],
 "rel": [["ゆかりの存在",[["ヨルムンガンド","世界を取り巻く蛇","jormungandr"],["ビフレスト","アースガルズへの橋","bifrost"],["アースガルズ","神々の世界","asgard"]]]],
 "src": "『グリームニルの歌』、スノッリ『ギュルヴィたぶらかし』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a round green land encircled by a vast sea serpent, Norse cosmology, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "世界のはじまりに、北のニヴルヘイムの氷と南のムスペルヘイムの炎が出会って、巨人ユミルが生まれたとされます。ラグナロクで、スルトはムスペルの子らを率いて神々の世界へ攻め上ります。",
-"secs": [],
+"secs": [["火の国","ムスペルヘイムは、北欧神話で、世界の南にある、火の世界です。『ギュルヴィたぶらかし』によれば、炎の剣を持つ巨人スルトが、国境を守っています。"],["ラグナロクの炎","世界の終わり、ラグナロクで、スルトは、炎の剣を持って、軍勢を率いて、攻め入り、神々と、戦います。最後に、スルトが、世界を炎で、焼き尽くすと語られます。"]],
 "rel": [["ゆかりの存在",[["スルト","番人","surtr"],["ニヴルヘイム","対の世界","niflheim"]]]],
 "src": "スノッリ『ギュルヴィたぶらかし』、『巫女の予言』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a southern land of seething flames and glowing rock under a red sky, northern mythology, original design not based on any manga, anime, film or game, no text. --ar 3:4",

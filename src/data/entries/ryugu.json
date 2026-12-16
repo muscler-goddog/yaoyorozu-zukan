@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "『古事記』の火遠理命（山幸彦）は、失った釣り針を探して海神・綿津見神の宮を訪ね、豊玉毘売と結ばれます。のちに浦島伝説と重なり、乙姫のいる竜宮城として広く知られました。",
-"secs": [],
+"secs": [["海の底の宮","竜宮城は、海の底にあるとされる、海神の宮殿です。浦島太郎の物語で、広く知られます。『日本書紀』や『丹後国風土記』には、浦島子が、蓬莱山（常世）で、亀姫と暮らしたという、古い形の話が、記されます。"],["山幸彦の話","『古事記』には、山幸彦（火遠理命）が、釣り針を探して、海神の綿津見神の宮を、訪れる話があります。山幸彦は、そこで、海神の娘、豊玉毘売と結ばれました。竜宮の、原型の物語とされます。"]],
 "rel": [["ゆかりの存在",[["綿津見神","海神","watatsumi"],["豊玉毘売","海神の娘","toyotamahime"]]]],
 "src": "『古事記』『日本書紀』『丹後国風土記』逸文、御伽草子『浦島太郎』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, an undersea palace with coral towers and soft blue-green light, Japanese folklore, original design not based on any manga, anime, film or game, no text. --ar 3:4",

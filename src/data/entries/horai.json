@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "『史記』は、渤海の中に蓬莱・方丈・瀛洲の三つの神山があり、仙人と不死の薬があると記します。秦の始皇帝に命じられた徐福が薬を探して出航した話はよく知られます。日本でも、不老長寿や慶事の象徴として祝いの飾りに使われてきました。",
-"secs": [],
+"secs": [["蓬莱山","蓬莱山は、中国の、東の海に浮かぶとされる、不老不死の仙人が住む山です。司馬遷の『史記』には、渤海のなかに、蓬莱、方丈、瀛洲の、三つの神山があると記されます。"],["徐福","秦の始皇帝は、不老不死の薬を求めて、方士の徐福を、東の海へ、送りました。徐福は、蓬莱の神山を、探しに、数千人の童男童女を連れて、出発したと『史記』に記されます。日本各地に、徐福の渡来伝説が、残っています。"]],
 "rel": [["ゆかりの存在",[["常世の国","日本の理想郷","tokoyo"],["崑崙山","西の仙山","kunlun"]]]],
 "src": "『史記』封禅書・秦始皇本紀、『列子』湯問。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a mountain isle floating on a golden sea with cranes and pines, Chinese immortal realm painting, original design not based on any manga, anime, film or game, no text. --ar 3:4",

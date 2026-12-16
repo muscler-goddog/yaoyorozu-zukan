@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "女神イナンナが姉エレシュキガルを訪ねて冥界へ下り、七つの門を通るたびに衣を脱がされる話で知られます。冥界は暗く、一度入ると帰れない場所でした。",
-"secs": [],
+"secs": [["帰らぬ国","イルカラ（クル）は、メソポタミアの冥界で、女神エレシュキガルが、治める世界です。「帰らぬ国」とも呼ばれ、ほこりと、粘土を、食べ物として暮らす、暗い世界と、描かれます。"],["イナンナの冥界下り","シュメールの神話『イナンナの冥界下り』では、女神イナンナが、七つの門を、通るたびに、衣や装身具を、剥ぎ取られ、裸で、エレシュキガルの前に立ちます。『ギルガメシュ叙事詩』の第12の書板にも、冥界の描写があります。"]],
 "rel": [["ゆかりの存在",[["エレシュキガル","女王","ereshkigal"],["ネルガル","夫","nergal"]]]],
 "src": "『イナンナの冥界下り』『ギルガメシュ叙事詩』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a dusty underworld with seven bronze gates descending, dim lamp light, Mesopotamian relief style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

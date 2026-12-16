@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "クルアーンは、木かげと川の流れる園として描きます。水・乳・酒・蜂蜜の川が流れ、苦しみや疲れのない永遠の住まいとされます。",
-"secs": [],
+"secs": [["楽園","ジャンナは、イスラームで、信仰を守り、善行を積んだ者が、死後に迎えられる、楽園です。アラビア語で「庭園」を意味し、『クルアーン』では、「下に川が流れる庭園」と繰り返し、描かれます。"],["最高の楽園","預言者ムハンマドの言行録（ハディース）には、楽園に、いくつもの階層があり、最上位が「フィルダウス」だと語られます。また、楽園には、八つの門があるとも、伝えられます。"]],
 "rel": [["ゆかりの存在",[["ジャハンナム","対となる火の世界","jahannam"],["アッ＝スィラート","楽園へ渡る橋","sirat"]]]],
 "src": "クルアーン47章15節ほか。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a shaded garden with flowing rivers and pavilions under trees, Islamic miniature painting style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

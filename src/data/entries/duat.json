@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "夜の太陽が旅をする世界であり、死者が裁きを受ける場所でもあります。死者の心臓が真実の羽根より軽ければ、オシリスの国アアルの野に迎えられるとされました。",
-"secs": [],
+"secs": [["夜の世界","ドゥアトは、古代エジプトの、死後の世界で、太陽神ラーが、夜の間に通る世界でもあります。『アムドゥアト（隠された部屋の書）』は、夜を12の時間に分け、ラーが、冥界を、旅する様子を描きます。"],["アペプとの戦い","夜の旅で、ラーは、大蛇アペプに、襲われます。神々が、助けて、アペプを退け、ラーは、夜明けに、再び生まれ変わります。死者もまた、この旅に加わり、再生を、願いました。"]],
 "rel": [["ゆかりの存在",[["オシリス","冥界の王","osiris"],["アヌビス","死者を導く","anubis"],["マアト","真実の羽根","maat"],["トート","裁きを記録","thoth"],["ラー","夜に船で通る","ra"],["アアルの野","楽園","aaru"]]]],
 "src": "『ピラミッド・テキスト』『死者の書』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a night river of the Egyptian underworld with a golden solar barque and stars, hieroglyph walls, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "『華厳経』では、善財童子が観音菩薩を訪ねた山として描かれます。日本では、南の海のかなたに補陀落があると信じられ、僧が小舟で出る補陀落渡海が熊野の那智などから行われました。チベットのポタラ宮の名もここから来ています。",
-"secs": [],
+"secs": [["観音の浄土","補陀落（ふだらく）は、サンスクリット語のポータラカの音訳で、観音菩薩が住む、海辺の山とされます。『華厳経』入法界品では、善財童子が、補陀落山で、観音菩薩に、会うと語られます。"],["補陀落渡海","日本では、熊野の那智の浜から、小舟で、南の海へ、漕ぎ出して、補陀落浄土を目指す、「補陀落渡海」が、平安時代から、江戸時代まで、行われたと記録されます。"]],
 "rel": [["ゆかりの存在",[["聖観音","主","shokannon"],["十一面観音","観音の姿","juichimen"]]]],
 "src": "『華厳経』入法界品、『大唐西域記』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a seaside mountain of white rock with a cave temple and clear sea, Buddhist painting, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "高天原と黄泉の国の中間にある地上の国で、日本の古い呼び名でもあります。大国主命が国づくりをしたのち、天照大御神の孫の邇邇芸命に国を譲り、天孫が降り立ちました。",
-"secs": [],
+"secs": [["中つ国","葦原中国（あしはらのなかつくに）は、日本神話で、天上の高天原と、地下の黄泉の国の間に、ある、人間の世界です。名は、葦が、生い茂る原を意味する、と解されます。"],["国譲り","『古事記』によれば、大国主神が、葦原中国を、整えて、治めていましたが、天照大御神が、この国を、自分の子孫が、治める国として、求めました。交渉と、力比べののち、大国主神は、国を譲りました。"]],
 "rel": [["ゆかりの存在",[["高天原","天の世界","takamagahara"],["黄泉の国","地の下の世界","yomi"],["大国主命","国づくりの神","okuninushi"],["邇邇芸命","天孫降臨","ninigi"]]]],
 "src": "『古事記』『日本書紀』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a wide marsh plain of tall reeds and rice fields under an open sky, Japanese mythology, original design not based on any manga, anime, film or game, no text. --ar 3:4",

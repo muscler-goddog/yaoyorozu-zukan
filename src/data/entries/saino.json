@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "親より先に亡くなった子どもが、親の供養のため河原で石を積む話です。完成する前に鬼が崩してしまいますが、地蔵菩薩があらわれて子を救います。経典ではなく、日本で語られてきた和讃から広まりました。",
-"secs": [],
+"secs": [["子どもの河原","賽の河原は、親より先に亡くなった子どもが、行く河原とされ、鬼に、積んだ石を崩される、という言い伝えがあります。日本の民間信仰で、広く知られます。"],["地蔵が救う","『地蔵和讃』の「これはこの世の事ならず」で始まる歌詞では、子どもが、石を積み、鬼が崩し、最後に、地蔵菩薩が、子どもを、救うと歌われます。各地の寺には、賽の河原を、表す、石積みがあります。"]],
 "rel": [["ゆかりの存在",[["地蔵菩薩","子を救う","jizo"],["三途の川","河原のある川","sanzu"]]]],
 "src": "『賽の河原和讃』（地蔵和讃）。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a pebble shore with small stacked stone cairns and a stone jizo statue at twilight, Japanese folk faith, original design not based on any manga, anime, film or game, no text. --ar 3:4",

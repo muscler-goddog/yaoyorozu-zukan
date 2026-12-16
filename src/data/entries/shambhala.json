@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "チベット仏教の『時輪タントラ』が語る、雪山の奥にあるとされる国です。八枚の花びらの蓮のような形で、代々の王が時輪の教えを守っているとされます。20世紀には神智学や文学作品を通じて、さまざまな神秘的なイメージが加わりました。",
-"secs": [],
+"secs": [["雪山の理想国","シャンバラは、チベット仏教の『時輪タントラ（カーラチャクラ・タントラ）』に出てくる、雪山の奥に、あるとされる、理想の王国です。25人の王が代々治め、最後の王が、世界の戦いで、悪を倒すと語られます。"],["シャングリラ","1933年に、イギリスの作家ジェームズ・ヒルトンが、小説『失われた地平線』で、描いた理想郷「シャングリラ」は、シャンバラの伝説に、着想を得たといわれます。"]],
 "rel": [],
 "src": "『時輪タントラ』、ジェームズ・ヒルトン『失われた地平線』（1933）。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a hidden snow-ringed valley shaped like a lotus with golden towers, Tibetan thangka atmosphere, original design not based on any manga, anime, film or game, no text. --ar 3:4",
