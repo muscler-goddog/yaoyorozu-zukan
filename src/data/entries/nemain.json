@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アイルランド神話の戦の女神で、戦の狂乱を人格化した存在です。軍を混乱させ、味方どうしを討ち合わせます。『クーリーの牛争い』では、メドヴの軍にいて、ネマインの混乱で百人の戦士が恐怖で死んだとされます。モリガンと総称される戦の女神の一人で、バズヴとの結びつきが強く、ともにネイトの妻とされ、バズヴの一面という説もあります。",
-"secs": [],
+"secs": [["戦いの女神","ネマインは、アイルランドの、神話の、戦いの、女神で、「恐慌」を、意味する、名を、持つとされ、モリーガンの、一人と、数えられます。"],["モリーガン","モリーガン、バズヴ、ネマインの、戦の、女神たちは、戦場に、現れ、兵士に、恐れを、与えると、語られます。"],["心に寄せて","恐れという、感情に、名前を、与えた、人々の、まなざしは、不安を、見つめる、一歩を、示しているようです。"]],
 "rel": [["ゆかりの存在",[["モリガン","同じ戦の女神たち","morrigan"],["バズヴ","結びつきの強い女神","badb"]]]],
 "src": "『クーリーの牛争い』、『コルマクの語彙集』、英語版Wikipedia「Nemain」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Celtic manuscript illumination style with interlace knotwork, deep green, gold and silver, Nemain, a frenzied battle spirit shrieking over two armies as warriors strike their own allies in dark mist, original design not based on any manga, anime, film or game, no text. --ar 3:4",

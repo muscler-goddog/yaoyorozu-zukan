@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アイルランドのボイン川の女神で、名前は「白い牝牛」と読まれることが多いです。ダグザとの間に、オェングスを産みました。夫の禁を破り、九本のハシバミに囲まれたセーガスの泉を反時計回りに回ると、水があふれて海まで流れ、ボイン川になりました。ボアンは、腕と脚と目を失って亡くなったとされます。泉、ハシバミ、鮭は、知恵と結びつけられます。",
-"secs": [],
+"secs": [["ボイン川の女神","ボアンは、アイルランドの、神話の、女神で、ボイン川の、名の、由来を、語る、女神です。『ディンシェンハス（地名伝承）』に、物語が、あります。"],["智慧の泉","禁じられた、知恵の泉に、近づいた、ボアンを、泉の水が、襲い、川に、なったと、語られます。"],["心に寄せて","好奇心から、禁を、犯した、物語ですが、そこから、大きな、川が、生まれたと、語る、点に、失敗が、豊かさに、変わる、希望を、感じます。"]],
 "rel": [["ゆかりの存在",[["ダグザ","子の父","dagda"],["オェングス","息子","aengus"]]]],
 "src": "『侵略の書』、『フレーヒ牛捕り』、『場所の伝承詩』、英語版Wikipedia「Boann」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Celtic manuscript illumination style with interlace knotwork, deep green, gold and silver, Boann, goddess of the river Boyne walking around the well of Segais ringed by nine hazel trees as white water rushes out, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "フィリピンの伝承に登場する、巨大な海の竜です。かつて七つあった月を飲み込んだとされ、いまも月食のときに月を食べようとすると語られます。月食になると、人々は鍋や太鼓を叩いて大きな音を出し、竜に月を吐き出させようとしました。",
-"secs": [],
+"secs": [["月を呑む竜","バクナワは、フィリピンの、神話の、月を、食べる、巨大な、竜、あるいは、蛇です。月食は、バクナワが、月を、呑み込んだ、ために、起きると、語られました。"],["騒ぐ","人々は、鍋や、太鼓を、鳴らして、バクナワを、驚かせ、月を、吐き出させたと、いわれます。"],["心に寄せて","皆で、音を、立てて、月を、取り戻す、風習は、一緒に、願う、あたたかさを、感じさせます。"]],
 "rel": [],
 "src": "フィリピンの民間伝承、日本語版Wikipedia「バクナワ」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, Bakunawa, a colossal sea dragon rising from the ocean to swallow a pale moon, villagers beating drums on the shore below, folk art style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

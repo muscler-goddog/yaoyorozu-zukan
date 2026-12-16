@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ウェールズ神話の魔術師で、ドーンの子です。名前は、「木から生まれた者」を意味するかもしれません。『マビノギ』の第四の枝で最も目立ち、プリデリから異界の豚を盗んで、グウィネズとダヴェドの戦いを起こし、プリデリを一騎討ちで倒します。マースとともに、樫、エニシダ、シモツケソウの花から、ブロデウェッドを作り、アリアンロッドの子リュウを育て、アリアンロッドの呪いを破らせます。のちに、ブロデウェッドを、罰としてフクロウに変えます。ウェールズ語で、天の川は、「グウィディオンの城」と呼ばれます。",
-"secs": [],
+"secs": [["ウェールズの魔術師","グウィディオンは、『マビノギオン』第四の枝（マースの、物語）に、登場する、魔術師です。ドーンの、子で、偽りと、魔法の、技に、長けています。"],["ブロデウェズ","花から、女性、ブロデウェズを、作り出した、話や、甥の、ルウの、ために、尽くす、話が、語られます。"],["心に寄せて","知恵と、才覚を、持つ者が、それを、どう、使うかで、物語が、変わる、ことを、考えさせます。"]],
 "rel": [["ゆかりの存在",[["アリアンロッド","リュウの母","arianrhod"],["ブロデウェッド","花から作った妻","blodeuwedd"],["アラウン","豚の持ち主の王","arawn"]]]],
 "src": "『マビノギ』第四の枝、英語版Wikipedia「Gwydion」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Welsh medieval manuscript illumination style with deep forest green, oak brown and silver, Gwydion fab Don, the Welsh magician with a staff conjuring a woman from oak broom and meadowsweet flowers, original design not based on any manga, anime, film or game, no text. --ar 3:4",

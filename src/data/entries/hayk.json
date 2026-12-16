@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アルメニア人の伝説の始祖で、民族名「ハイ」の由来とされます。モヴセス・ホレナツィによれば、ノアの子ヤフェトの末裔で、バビロンの暴君ベルに従わず、「アララド」の近くに移ります。ヴァン湖の近くの戦いで、丘に退いたベルを長い弓で射て、軍を崩しました。もとは狩人の神で、オリオン座の古い名前だったとする説もあります。",
-"secs": [],
+"secs": [["アルメニアの始祖","ハイクは、アルメニアの、伝承の、始祖で、アルメニア人は、自らを、「ハイ」と、呼びます。5世紀の、歴史家モヴセス・ホレナツィが、その、物語を、記しています。"],["ベルとの戦い","バビロンの、暴君ベルの、支配から、逃れて、弓で、ベルを、倒した、と、語られます。星座オリオンと、結びつける、伝承も、あります。"],["心に寄せて","圧政に、屈せず、自由を、選んだ、物語は、自分の、道を、選ぶ、勇気を、思わせます。"]],
 "rel": [["ゆかりの存在",[["ヴァハグン","もう一人の英雄神","vahagn"]]]],
 "src": "モヴセス・ホレナツィ『アルメニア史』、英語版Wikipedia「Hayk」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Armenian medieval manuscript illumination style with khachkar stone carving motifs, deep crimson, apricot orange and basalt grey, Hayk, the legendary Armenian patriarch drawing a long bow on a hill by Lake Van as a titan king falls, Orion stars above, original design not based on any manga, anime, film or game, no text. --ar 3:4",

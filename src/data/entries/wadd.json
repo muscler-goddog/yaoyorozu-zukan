@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "南アラビアのマイーン王国（現在のイエメン）で最も重要な神で、名前は「愛」「友情」を意味します。月の神と考えられ、碑文には「ワッドは父なり」という言葉が残ります。北アラビアのドゥーマト・アル・ジャンダルには、大きな男性の姿の像があったと伝わります。",
-"secs": [],
+"secs": [["南アラビアの月神","ワッドは、南アラビアの、マイーン王国などで、祀られた、月の、神です。名は、「愛」を、意味するとされ、碑文に、多く、見られます。"],["コーラン","『コーラン』第71章には、ヌーフ（ノア）の、時代の、人々が、拝んだ、偶像の、一つとして、名が、挙がります。"],["心に寄せて","古代の、碑文に、刻まれた、短い、祈りは、遠い、時代の、人々の、素朴な、願いを、伝えてくれます。"]],
 "rel": [["ゆかりの存在",[["アルマカ","南アラビアの神","almaqah"]]]],
 "src": "マイーン王国の碑文、イブン・アル・カルビー『偶像の書』、クルアーン第71章。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Painting inspired by ancient Arabian stone reliefs and desert landscapes, Wadd, a South Arabian moon god of love beneath a crescent moon over ancient stone temples of Yemen, a serpent, original design not based on any manga, anime, film or game, no text. --ar 3:4",

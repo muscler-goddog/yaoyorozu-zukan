@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "『マビノギ』の第二の枝「リールの娘ブランウェン」の主人公です。リールの子で、巨人王ブランとマナウィダンの妹にあたります。アイルランド王マソルッフに嫁ぎますが、異母兄エヴニシェンが、アイルランドの馬を傷つけ、ブランは、死者を蘇らせる大釜を贈って償いました。アイルランドで、台所に追われて殴られたブランウェンは、椋鳥を手なずけ、便りをブランへ送ります。ブランがアイルランドを攻め、戦いの末、生き残ったのは七人だけで、ブランウェンは、悲しみのあまり亡くなりました。",
-"secs": [],
+"secs": [["ブリテンの姫","ブランウェンは、『マビノギオン』第二の枝の、主人公で、ブリテンの、王女です。アイルランド王マソルッフの、妃と、なりました。"],["鳥","辛い、扱いを、受けた、ブランウェンは、椋鳥を、育てて、兄ブランに、手紙を、届けさせ、兄の、助けを、求めたと、語られます。"],["心に寄せて","つらい、境遇の、中でも、知恵と、小さな、工夫で、助けを、呼んだ、姿は、一人で、抱え込まなくて、よいと、教えてくれます。"]],
 "rel": [["ゆかりの存在",[["ブラン","兄の巨人王","bran"]]]],
 "src": "『マビノギ』第二の枝、英語版Wikipedia「Branwen ferch Llŷr」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Welsh medieval manuscript illumination style with deep forest green, oak brown and silver, Branwen sending a tamed starling with a message across the sea to her giant brother Bran, original design not based on any manga, anime, film or game, no text. --ar 3:4",

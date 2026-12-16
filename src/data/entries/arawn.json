@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ウェールズ神話の、異界の国アンヌヴンの王です。『マビノギ』の第一の枝に現れ、第四の枝にも言及されます。プイスが、アラウンの猟犬を牡鹿から追い払ったことの償いとして、二人は一年と一日、立場を入れ替え、プイスは、アラウンの敵ハヴガンを倒します。プイスは、アラウンの姿のまま、アラウンの妻を拒み、二人は友となりました。第四の枝では、アラウンの異界の豚が、プリデリに贈られ、グウィディオンの策略で取引されて、戦いになります。のちの伝承では、アンヌヴンの王位が、グウィン・アプ・ニュッズに移ります。",
-"secs": [],
+"secs": [["アンヌンの王","アラウンは、ウェールズの、中世の、物語集『マビノギオン』に、登場する、異界アンヌンの、王です。第一の枝（ペルデュルの、物語）で、プイス王と、立場を、入れ替える、話が、語られます。"],["プイスとの友情","プイスは、アラウンの、獲物の、鹿を、狩ってしまった、償いとして、一年間、アンヌンの、王として、統治し、ともに、国を、治めて、友に、なりました。"],["心に寄せて","立場を、入れ替えて、相手の、国を、守る、物語は、相手の、立場で、考える、ことの、大切さを、思わせます。"]],
 "rel": [["ゆかりの存在",[["プイス","立場を入れ替えた王","pwyll"],["アンヌヴン","治める異界","annwn"],["グウィン・アプ・ニュッズ","のちの異界の王","gwynapnudd"]]]],
 "src": "『マビノギ』第一の枝、英語版Wikipedia「Arawn」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Welsh medieval manuscript illumination style with deep forest green, oak brown and silver, Arawn, the king of Annwn in a grey hunting cloak with otherworldly white hounds beside a stag in a misty forest, original design not based on any manga, anime, film or game, no text. --ar 3:4",

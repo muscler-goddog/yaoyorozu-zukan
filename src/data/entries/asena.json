@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "テュルク系民族（突厥など）の始祖伝説に登場する、灰色の牝狼です。『周書』などの中国史書には、敵に滅ぼされた部族の生き残りの少年を、牝狼が育てて子を産み、その子孫が突厥の王家（阿史那氏）になったと語られます。狼は、部族の祖先と守りの象徴として、テュルク系の人々に敬われています。",
-"secs": [],
+"secs": [["青い狼","アセナは、テュルク系、突厥の、始祖伝説に、登場する、雌狼です。『周書』などの、中国の、史書に、伝承が、記されています。"],["祖先","戦いで、一人、生き残った、少年を、助け、その、子孫から、突厥が、生まれたと、語られます。"],["心に寄せて","弱った、少年を、助けた、狼の、物語は、思いがけない、場所からの、助けに、救われる、ことが、あると、感じさせます。"]],
 "rel": [],
 "src": "『周書』『隋書』、日本語版Wikipedia「アセナ」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, a grey she-wolf nursing a young boy at a snow-covered Altai mountain cave with a sky of stars, solemn and warm, original design not based on any manga, anime, film or game, no text. --ar 3:4",

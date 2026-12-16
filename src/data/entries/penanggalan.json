@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "マレー半島やボルネオ島に伝わる、吸血の女の怪物です。昼は普通の女性ですが、夜になると首と内臓が胴体から離れて飛び回り、産婦や生まれたばかりの赤ちゃんの血を吸うとされます。戸口に、トゲのある枝を置くと、内臓が絡まって近づけないと信じられていました。日本のろくろ首に似た伝承として知られます。",
-"secs": [],
+"secs": [["首だけで飛ぶ女","プナンガランは、マレー世界の、伝承に、現れる、首と、内臓だけで、飛ぶ、女の、怪物です。夜、産褥の、女性や、赤ん坊の、血を、吸うと、信じられます。"],["魔除け","家の、窓や、戸に、とげの、ある、植物を、吊るして、内臓が、引っかかるようにして、防ぐ、といわれます。"],["心に寄せて","出産や、赤ん坊を、守りたい、人々の、切実な、気持ちが、怪異の、物語に、なりました。"]],
 "rel": [["ゆかりの存在",[["ポコン","幽霊","pocong"],["ランスイヤル","吸血鬼","langsuyar"]]]],
 "src": "マレー半島・ボルネオの民間伝承、日本語版Wikipedia「ペナンガラン」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, a woman's floating head with trailing entrails glowing in a dark Malay village night, thorny branches at the door, eerie folk illustration, original design not based on any manga, anime, film or game, no text. --ar 3:4",

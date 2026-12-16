@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "中国の古い書物に出てくる、猛毒をもつ鳥です。羽根を浸した酒が毒になるとされ、「鴆毒（ちんどく）」の言葉の由来になりました。歴史書には毒殺に使われた記録があり、実在の毒鳥と空想の鳥が混じった存在と考えられます。蛇を食べる鳥ともいわれます。",
-"secs": [],
+"secs": [["毒を持つ鳥","鴆は、中国の、伝説の、毒鳥で、羽に、猛毒を、持つと、いわれます。『山海経』などに、類する、記述が、あり、毒を、酒に、浸して、暗殺に、使った、と、語られます。"],["毒見","宮中の、物語で、鴆毒の、酒の、話が、よく、登場し、権力闘争の、象徴として、語られました。"],["心に寄せて","美しい、ものにも、危うさが、あると、教える、物語です。慎重さの、大切さを、思い出させます。"]],
 "rel": [],
 "src": "『山海経』『左伝』、日本語版Wikipedia「鴆」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional Chinese ink painting with mineral pigments and gold accents, a Zhen bird with iridescent purple and green feathers perched on a rock with a poisoned cup beside it, Chinese ink painting, original design not based on any manga, anime, film or game, no text. --ar 3:4",

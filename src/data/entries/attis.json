@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "フリュギアの植生の神で、キュベレーの配偶です。パウサニアスの伝えでは、両性具有の精霊アグディスティスの血から生えたアーモンドの実で、河神の娘ナナが身ごもって生んだとされ、山羊に育てられます。アグディスティス（キュベレーと同一視）が恋をし、婚礼の席で、アッティスは松の下で自らを去勢し、血からスミレが生えました。オウィディウスは、松の樹に変えられたとし、リュディアの異伝では、猪に殺されます。3月24日の「血の日」に嘆き、25日のヒラリアに復活を祝いました。",
-"secs": [],
+"secs": [["キュベレーの愛した青年","アッティスは、フリュギアの、神話で、大地母神キュベレーに、愛された、青年です。オウィディウス『祭暦』などで、その、悲劇が、語られます。"],["死と再生","自ら、命を、絶つなど、悲劇的な、最期と、のちの、復活を、祝う、春の、祭礼が、ローマで、行われたと、伝えられます。"],["心に寄せて","冬の、終わりに、命が、よみがえる、春の、祭礼は、つらい、時期を、越えて、また、歩き出す、力を、思わせます。"]],
 "rel": [["ゆかりの存在",[["キュベレー","配偶の女神","cybele"]]]],
 "src": "パウサニアス『ギリシア記』、カトゥルス、オウィディウス、英語版Wikipedia「Attis」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek vase painting style with warm terracotta and gold accents, dignified, Attis, the Phrygian vegetation god reclining with a pine garland, shepherd's crook, pomegranate and Phrygian cap, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "『フィジオログス』に載る、巨大な海の怪物です。巨大な鯨、大きな海亀、背に大きな棘をもつ怪物などと描かれ、『フィジオログス』は「皮に浜辺があるような大鯨」と記します。あまりに大きいため、船乗りは、砂丘と草木のある岩の島と見誤ります。深みから現れて、船乗りに自分の背に上陸させ、火を焚くと潜り、船も乗員も水底へ引きずり込みます。甘い香りで魚を引き寄せて食べるともいわれます。中世の動物寓意譚、バビロニア・タルムード、『千夜一夜物語』のシンドバードの話、聖ブレンダンの伝説（ヤスコニウス）、古英語の詩『鯨』にも現れます。",
-"secs": [],
+"secs": [["島に見える大亀","アスピドケローネは、中世の、動物誌に、記された、島に、見える、巨大な、海の、生き物です。船乗りが、島と、思い、上陸して、火を、焚くと、怪物は、海に、潜る、と、語られます。"],["聖ブレンダン","『聖ブレンダンの、航海』にも、似た、話が、あり、聖人が、大きな、魚の、背で、ミサを、行ったと、語られます。"],["心に寄せて","見かけに、惑わされる、という、教訓の、物語は、足元を、確かめる、慎重さを、思わせます。"]],
 "rel": [],
 "src": "『フィジオログス』、英語版Wikipedia「Aspidochelone」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, a vast sea turtle-whale mistaken for an island with sand dunes and trees while sailors light a fire on its back, medieval bestiary illumination, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "イブン・アル・カルビーの『偶像の書』などによると、イスラム以前のメッカのカアバの中には人の姿をした赤い石の像フバルがあり、人々は像の前で矢を引いて、結婚や旅、争いごとの答えを占いました。630年にムハンマドがメッカに入ったとき、カアバの偶像はすべて取り除かれました。",
-"secs": [],
+"secs": [["カアバの神像","フバルは、イスラーム以前の、メッカの、カアバに、祀られた、神像の、名です。矢を、用いた、占いが、行われたと、イブン・ヒシャームなどの、史料が、伝えます。"],["占い","大事な、決定の、前に、矢を、引いて、答えを、得る、習慣が、あったと、語られます。"],["心に寄せて","決めかねる時に、何かに、頼りたくなる、気持ちは、今も、変わらない、人の、自然な、姿です。"]],
 "rel": [["ゆかりの存在",[["アッラート","同じ時代の女神","allat"],["アル・ウッザー","同じ時代の女神","uzza"],["マナート","同じ時代の女神","manat"]]]],
 "src": "イブン・アル・カルビー『偶像の書』、イブン・イスハーク『預言者伝』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Painting inspired by ancient Arabian stone reliefs and desert landscapes, Hubal, an ancient red carnelian idol with a golden hand inside a desert sanctuary, seven divining arrows, original design not based on any manga, anime, film or game, no text. --ar 3:4",

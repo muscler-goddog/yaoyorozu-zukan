@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ブリテンの巨人王で、リールとペナルズンの子です。海の神、詩と詩人の神とも考えられています。おもに『マビノギ』の第二の枝に現れ、妹ブランウェンの嫁ぎ先、アイルランド王に、死者を蘇らせる魔法の大釜を贈ります。ブランウェンの便りを受けて、軍とともにアイルランド海を歩いて渡り、戦いで、足に致命傷を負いました。彼の首は、ホワイト・ヒル（ロンドン塔の地）に、フランスに向けて埋められ、侵略から国を守りました。ウェールズの三題詩は、のちにアーサーが首を掘り出したと伝えます。",
-"secs": [],
+"secs": [["祝福されたブラン","ブランは、『マビノギオン』第二の枝に、登場する、ブリテンの、巨人の、王で、「祝福された、ブラン」と、呼ばれます。妹ブランウェンの、ために、アイルランドへ、遠征します。"],["首の伝承","戦いで、致命傷を、負ったブランは、自分の首を、切って、運ぶよう、命じ、その首は、語り続け、のちに、ロンドンの、白い丘に、葬られたと、語られます。"],["心に寄せて","大切な、人を、守るために、戦った、王の、物語は、家族を、思う、気持ちの、強さと、その、重さを、感じさせます。"]],
 "rel": [["ゆかりの存在",[["ブランウェン","妹","branwen"]]]],
 "src": "『ウェールズ三題詩』、『マビノギオン』、英語版Wikipedia「Bran the Blessed」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Welsh medieval manuscript illumination style with deep forest green, oak brown and silver, Bran the Blessed, the giant king wading across the Irish sea with his army, a magic cauldron on a ship, original design not based on any manga, anime, film or game, no text. --ar 3:4",
