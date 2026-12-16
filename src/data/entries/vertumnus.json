@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "季節の移り変わりと果樹の実りを司るローマの神です。自由に姿を変えることができ、オウィディウスの『変身物語』では、果樹の女神ポモナに求愛するため、農夫や兵士、漁師、老女などにさまざまに化けて近づきます。老女の姿でポモナに愛の大切さを説き、最後に本当の姿を見せて、ポモナの愛を得たと語られます。エトルリアから伝わった神とされます。",
-"secs": [],
+"secs": [["変化の神","ウェルトゥムヌスは、ローマの、季節の移り変わりと、変身を、司る神です。オウィディウス『変身物語』第14巻では、老婆や、農夫など、さまざまな姿に、変身して、果樹の女神ポモナに、求愛します。"]],
 "rel": [["ゆかりの存在",[["ポモナ","結ばれた果樹の女神","pomona"]]]],
 "src": "オウィディウス『変身物語』14巻、プロペルティウス、日本語版Wikipedia「ウェルトゥムヌス」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Roman painting with gold accents, dignified and luminous, Vertumnus, a shape-shifting god of seasons in the guise of an old woman presenting fruit to Pomona in an orchard, autumn light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "メソポタミアのビールと醸造の女神です。名前は「ビールの女主人」を意味し、エンキとニンティの娘で、シラシュが姉妹とされることもあります。子には、メフシュ、メク、エメメテ、キトゥシュギリザル、ヌシリッガがいます。酒の良い効果と悪い効果の両方に結びつくとされ、悪い効果を映して、冥界の神々とも関わりがあったらしいといわれます。ニップル、シュルッパク、ウンマ、ウルクなどで崇拝され、『ニンカシ賛歌』は、ビールの醸造法を述べています。図像では、杯を持つ姿で描かれたらしいと考えられています。",
-"secs": [],
+"secs": [["ビールの女神","ニンカシは、シュメールの、ビールを、司る、女神です。名は、「口を満たす女」と、解釈されます。"],["ニンカシ讃歌","紀元前1800年ころの、粘土板に記された、『ニンカシ讃歌』は、女神への、賛美でありながら、麦を、焼いて、パンにし、水と、混ぜて、発酵させる、醸造の過程を、伝える、最古級の、史料です。"]],
 "rel": [["ゆかりの存在",[["エンキ","父神","enki"]]]],
 "src": "『ニンカシ賛歌』、英語版Wikipedia「Ninkasi」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Mesopotamian cylinder-seal style relief with warm clay and gold accents, dignified, Ninkasi, the Sumerian goddess of beer brewing holding a cup beside large brewing vats and barley, original design not based on any manga, anime, film or game, no text. --ar 3:4",

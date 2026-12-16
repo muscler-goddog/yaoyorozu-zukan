@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アナトリア（小アジア）の大地母神キュベレーに仕える、武装した踊り手たちです。盾と槍を打ち鳴らし、太鼓や青銅の楽器で熱狂的に踊りました。ゼウスが赤子のときに、母神レアがクロノスの目から隠すため、コリュバンテスたちが武器を打ち鳴らして泣き声をごまかしたという伝承があります。ギリシャでは、クレタのクーレースと同じとされることもあります。",
-"secs": [],
+"secs": [["キュベレーの従者","コリュバンテスは、小アジアの、大地母神キュベレーに、仕えた、従者たちです。武具を打ち鳴らし、熱狂的に、踊ったとされます。"],["クレテスとの混同","クレタで、幼いゼウスを守った、クレテスと、古代から、しばしば、混同されました。ストラボンも、両者の、関わりに、触れています。"]],
 "rel": [["ゆかりの存在",[["レア","ゼウスを守る母神","rhea"]]]],
 "src": "ストラボン『地理誌』10巻、日本語版Wikipedia「コリュバンテス」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Greek mythological painting with gold accents, dignified and luminous, Korybantes, armed dancers clashing shields and spears around a swaddled infant in a Phrygian mountain cave, torchlight, wild and festive, original design not based on any manga, anime, film or game, no text. --ar 3:4",

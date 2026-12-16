@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "北欧神話で、豊穣の神フレイが持つ、金の剛毛の猪です。名前は「金のたてがみ」を意味します。ドワーフの鍛冶ブロックとエイトリ（シンドリとも）が、ロキとの賭けのなかで、フレイへの贈り物として作りました。エイトリが豚皮を炉に入れ、ブロックが鞴を吹いていると、ハエが刺しても吹き続けたため、金の剛毛の猪ができたと、スノッリが伝えます。剛毛は光って闇を照らし、馬より速く、空も水の上も走ります。『ヒュースドラーパ』は、フレイがバルドルの葬儀に乗った、『ギュルヴィたぶらかし』は、猪の引く馬車に乗ったと記します。",
-"secs": [],
+"secs": [["黄金の猪","グリンブルスティは、「金の剛毛」を、意味する、フレイの猪で、夜も、昼も、闇を、照らしたと、されます。"],["小人の作","スノッリの『詩語法（スカルドスカパルマル）』によれば、小人のブロックルと、エイトリが、ロキの賭けのために、鍛えた、宝の一つです。"]],
 "rel": [["ゆかりの存在",[["フレイ","持ち主の神","freyr"],["ロキ","賭けの相手","loki"]]]],
 "src": "スノッリ『スカルドスカパルマール』、『ヒュースドラーパ』、英語版Wikipedia「Gullinbursti」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Norse manuscript and runestone style with deep blue and silver accents, Gullinbursti, the golden-bristled boar of Freyr running through air with glowing bristles, original design not based on any manga, anime, film or game, no text. --ar 3:4",

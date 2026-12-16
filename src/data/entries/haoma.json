@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ゾロアスター教で、聖なる植物と、その搾り汁を神格化した神です。ヴェーダのソーマに相当し、儀式で搾られて飲まれると、生命力と癒やしをもたらすとされました。『アヴェスター』のヤスナには、ハオマに捧げる賛歌があり、人々に力と健康を授ける神として語られます。",
-"secs": [],
+"secs": [["聖なる飲料","ハオマは、ゾロアスター教の、聖典『アヴェスター』に、現れる、聖なる植物と、その、飲料、そして、神格です。インドのソーマに、当たります。儀礼で、搾られて、供され、『ヤスナ』に、讃歌が、収められています。"]],
 "rel": [],
 "src": "『アヴェスター』ヤスナ9〜11章、日本語版Wikipedia「ハオマ」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Persian miniature painting with gold leaf and rich lapis colors, Haoma, a radiant divine figure pressing the sacred plant into a golden cup at a fire temple, Persian miniature style, luminous, original design not based on any manga, anime, film or game, no text. --ar 3:4",

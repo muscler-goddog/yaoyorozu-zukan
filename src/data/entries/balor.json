@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アイルランド神話で、フォモール族の王とされる巨人で、開くとすべてを死にいたらしめる邪眼をもつ存在です。「自分の孫に殺される」という予言を恐れて娘を塔に閉じ込めましたが、生まれた子の一人がルーでした。第二次マグ・トゥレドの戦いで、ルーは重いまぶたが開かれた瞬間に投石（または槍）でバロールの邪眼を貫き、その目は後ろ向きに敵の軍勢を倒したと語られます。",
-"secs": [],
+"secs": [["邪眼のバロール","バロールは、アイルランドの、神話で、フォモール族の、王で、一つの眼が、開くと、見た者を、滅ぼす、邪眼を、持つと、語られます。"],["ルー神との戦い","『マグ・トゥレドの、第二次戦い』で、孫のルー・ラームファーダに、魔眼を、石で、突き抜かれ、討たれます。"]],
 "rel": [["ゆかりの存在",[["ルー","倒した孫神","lugh"]]]],
 "src": "『マグ・トゥレドの戦い』、日本語版Wikipedia「バロール」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Celtic mythological painting in the style of the Irish revival, rich greens and gold, Balor, a one-eyed giant king of the Fomorians with a heavy eyelid held open by his men, a luminous deadly eye glaring across a battlefield, ominous, original design not based on any manga, anime, film or game, no text. --ar 3:4",

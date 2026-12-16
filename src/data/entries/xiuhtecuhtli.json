@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アステカの火の神で、名前は「トルコ石の王（火の王）」を意味します。「古い神」ウエウエテオトルとしても信仰され、世界の中心に置かれた炉に宿る神とされました。52年ごとに行われる「新しい火の儀式」では、世界が続くかどうかを決める重要な火が、彼の祭りでともされました。",
-"secs": [],
+"secs": [["火と時間の主","シウテクトリは、アステカの、火の神で、名は、「トルコ石の、主」「年の、主」と、訳されます。"],["新しい火","52年ごとに、行われた、新しい火の、儀式では、火が、再び、灯され、世界が、続くことを、祝いました。"]],
 "rel": [],
 "src": "『フィレンツェ写本』、日本語版Wikipedia「シウテクトリ」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Aztec codex-inspired mythological painting with gold and turquoise accents, Xiuhtecuhtli, an Aztec god of fire with a turquoise body and a headdress of flames, holding a fire serpent, standing amid a great sacred fire, dramatic orange and blue, original design not based on any manga, anime, film or game, no text. --ar 3:4",

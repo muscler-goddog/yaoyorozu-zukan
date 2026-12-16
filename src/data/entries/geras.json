@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "老いを擬人化した神で、小さくしなびた老人の姿で描かれます。対になるのは、青春の女神ヘベで、ラテン名はセネクトゥスです。ヘシオドスは、夜の女神ニュクスが一人で生んだとし、ヒュギヌスとキケロは、父をエレボスとします。主にギリシャの壺絵で、ヘラクレスと戦う姿で知られ、禿げた老人が、慈悲を乞う姿で描かれますが、元になった神話は失われています。",
-"secs": [],
+"secs": [["老いの擬人像","ゲラスは、ギリシャ語で「老い」を意味する、擬人化された神です。ヘシオドス『神統記』では、夜の女神ニュクスの子らの一柱に、挙げられます。古代の陶器画などに、小さな老人の姿で、描かれることがあります。"]],
 "rel": [["ゆかりの存在",[["ニュクス","母","nyx"],["ヘベ","対になる青春の女神","hebe"],["ヘラクレス","壺絵で戦う英雄","heracles"]]]],
 "src": "ヘシオドス『神統記』、ヒュギヌス『神話集』、英語版Wikipedia「Geras」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek vase painting style with warm terracotta and gold accents, dignified, Geras, the tiny shriveled old man personifying old age begging before Heracles on a vase, original design not based on any manga, anime, film or game, no text. --ar 3:4",

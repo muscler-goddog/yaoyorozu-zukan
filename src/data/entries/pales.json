@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "羊飼いと家畜を守るローマの神で、女神とされることも男神とされることもあります。毎年4月21日のパリーリア祭では、家畜小屋や羊を清め、牛乳やキビの菓子、ブドウ酒を供え、火やわらの山を飛び越える習わしがありました。この日はローマ建国の記念日とも重ねられています。",
-"secs": [],
+"secs": [["牧畜の神","パレースは、ローマの、家畜と、牧人を、守る神です。4月21日の、パリリア祭では、羊小屋を、浄めて、パレースに、捧げ物をしました。この日は、のちにローマ建国の日と、されました（プルタルコス『ロムルス伝』）。"]],
 "rel": [["ゆかりの存在",[["シルウァーヌス","同じ牧畜の守り神","silvanus"]]]],
 "src": "オウィディウス『祭暦』4巻、日本語版Wikipedia「パレース」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Roman painting with gold accents, dignified and luminous, Pales, a pastoral deity among a flock of sheep in a sunlit meadow while shepherds leap over small bonfires at dawn, festive, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "北欧神話の夜の擬人化で、ヨトゥンヘイムの巨人ノルヴィの娘です。『ギュルヴィたぶらかし』では、三度結婚し、ナグルファリとの間に子アウズ、アンナルとの間に娘ヨルズ（大地）、デリングとの間に子ダグ（昼）をもうけたとされます。写本によっては、ダグの母がヨルズになります。オーディンは、ノートとダグを空に置き、馬車と馬を一頭ずつ与えました。先に走るのはノートで、馬はフリームファクシ、そのくつわの泡が、大地を潤すといわれます。",
-"secs": [],
+"secs": [["夜の女神","ノートは、北欧神話の、夜を、擬人化した、女神です。巨人ノルヴィの、娘とされます。"],["子と馬","『ギュルヴィたぶらかし』によれば、息子の昼ダグとともに、空を、駆け、ノートの馬は、フリームファクシ、ダグの馬は、スキンファクシと、呼ばれます。"]],
 "rel": [["ゆかりの存在",[["スキンファクシ","息子ダグの馬","skinfaxi"],["フリームファクシ","馬車を引く馬","hrimfaxi"],["オーディン","空に置いた神","odin"]]]],
 "src": "『ギュルヴィたぶらかし』、『ヴァフスルーズニルの言葉』、英語版Wikipedia「Nótt」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Norse manuscript and runestone style with deep blue and silver accents, Nott, the Norse goddess of night driving a dark chariot drawn by the horse Hrimfaxi across a starry sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",

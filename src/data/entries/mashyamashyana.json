@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ゾロアスター教の宇宙論の、最初の男女です。名前は「死すべき者」を意味します。『ブンダヒシュン』によれば、オフルマズドの六番目の創造ガヨーマルトは、アフリマンが送った魔女ジェーに殺され、その種子を月が受け取って、動物が生まれました。遺体から樹が生え、その枝から、マシュヤとマシュヤーナが現れます。二人はオフルマズドを助けて、アフリマンと戦うことを約束し、15組の双子をもうけ、その子孫が世界に広がって、人類となりました。",
-"secs": [],
+"secs": [["最初の人間","マシュヤと、マシュヤーナは、ゾロアスター教の、伝承で、最初に、生まれた、男女の、人間です。『ブンダヒシュン』に、記されています。"],["堕落","彼らは、最初、善を、行いましたが、アンラ・マンユの、偽りの、言葉に、従い、嘘を、ついたと、語られます。"]],
 "rel": [["ゆかりの存在",[["アフリマン","戦う相手","ahriman"],["アフラ・マズダー","創造主","ahuramazda"]]]],
 "src": "『ブンダヒシュン』、英語版Wikipedia「Mashya and Mashyana」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Persian relief style with warm stone and gold accents, dignified, Mashya and Mashyana, the first man and woman of Zoroastrian myth emerging from the branches of a great tree, original design not based on any manga, anime, film or game, no text. --ar 3:4",

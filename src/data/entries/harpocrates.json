@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "エジプトの神ホルスの、子どもの姿の神格です。ギリシャ人は、エジプト語の「ハルポクラテス（ホルス・子）」を、指を唇に当てた「静かに」の仕草の神だと受けとり、沈黙と秘密を司る神としました。古代の絵では、母イシスの膝に座る子どもの姿で表され、イシスの子ホルスの象徴として、幼い子を守る護符にもされました。",
-"secs": [],
+"secs": [["幼子ホルス","ハルポクラテスは、ギリシャ語での、呼び名で、エジプトの、「子どものホルス」を、指します。"],["沈黙の仕草","指を、唇に当てた、幼い姿で、描かれ、ギリシャ・ローマでは、沈黙の神と、受け取られました。"]],
 "rel": [["ゆかりの存在",[["ホルス","もとになった神","horus"],["イシス","母","isis"],["オシリス","父","osiris"]]]],
 "src": "プルタルコス『イシスとオシリス』、日本語版Wikipedia「ハルポクラテス」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Egyptian tomb painting style with gold accents, Harpocrates, a naked child god with a sidelock and a finger to his lips sitting on a lotus, soft lapis and gold light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

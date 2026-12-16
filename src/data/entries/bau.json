@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "メソポタミアの女神で、ババとも読まれます。元の中心はギルスで、ラガシュでも崇拝され、のちにキシュへ移りました。ラガシュではニンギルスの妻で、古バビロニア期以降は、キシュのザババの妻とされました。アンの娘で、前3千年紀のラガシュでは、母はガトゥムドゥグです。癒しの役割は、前3千年紀に発達し、「慈悲深い（母）」と呼ばれ、産婆とも関わりました。蠍が、結婚と結びつく象徴で、水鳥や白鳥も、美術に現れます。前2千年紀末には、グラと結びつけられ、同一視されることもありました。",
-"secs": [],
+"secs": [["ラガシュの女神","バウは、シュメールの、ラガシュの、女神で、ニンギルスの、妻とされます。王グデアは、バウに、新年の、祭礼で、供物を、捧げ、人々に、豊かさを、願いました。"]],
 "rel": [["ゆかりの存在",[["ニンギルス","夫","ningirsu"],["ザババ","のちの夫","zababa"],["グラ","同一視された女神","gula"]]]],
 "src": "『アン＝アヌム』、英語版Wikipedia「Bau (goddess)」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Mesopotamian cylinder-seal style relief with warm clay and gold accents, dignified, Bau, the Mesopotamian goddess of Girsu with waterfowl and scorpion symbols beside a healing shrine, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ディオニュソスの養育者であり従者で、従者の中では最も年上の老人です。ひどく年老いた姿は、パッポシレノスと呼ばれます。大酒飲みで、たいてい酔っており、ロバに乗せられたり、サテュロスに支えられたりします。酔うと、特別な知識と予言の力をもつとされ、フリュギアの王ミダスに捕らえられ、「生まれてこないのが最善」と語ったという話（シレノスの知恵）が伝わります。プラトンの『饗宴』では、外見は平凡でも、内に神々を宿すものの例として、ソクラテスが、シレノスの像にたとえられます。",
-"secs": [],
+"secs": [["ディオニュソスの養育者","シレノスは、ディオニュソスの、養い親とされる、年老いたサテュロスです。酒に酔って、ロバに乗る姿で、描かれました。"],["ミダス王の捕虜","アリストテレスの断片によれば、ミダス王に捕らえられたシレノスは、人間にとって最善のことは、生まれてこないことだ、と語ったと、いいます。"]],
 "rel": [["ゆかりの存在",[["ディオニュソス","養い子","dionysus"],["サテュロス","従者の仲間","satyr"]]]],
 "src": "プラトン『饗宴』、エウリピデス『キュクロプス』、パウサニアス、英語版Wikipedia「Silenus」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek vase painting style with warm terracotta and gold accents, dignified, Silenus, the old wise drunken companion of Dionysus supported by satyrs with a wineskin and a donkey, original design not based on any manga, anime, film or game, no text. --ar 3:4",

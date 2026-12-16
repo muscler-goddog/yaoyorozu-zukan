@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "羊の頭をもつエジプトの神で、ヘラクレオポリス・マグナ（ヘネン・ネスウト）で信仰されました。名前は「湖の上にいる者」を意味するともいわれ、創造と王の守りを司る神とされます。ギリシャ人は、ヘラクレスと同一視しました。",
-"secs": [],
+"secs": [["ヘラクレオポリスの神","ヘリシェフは、中部エジプトの、ヘラクレオポリスの、主神で、雄羊の頭を、持つ姿で、表されます。名は、「その湖の上にある者」と、解されます。"],["ギリシャ人の見方","ギリシャ人は、ヘラクレスと、同一視し、その地を、ヘラクレオポリスと、呼びました。"]],
 "rel": [["ゆかりの存在",[["ヘラクレス","ギリシャ人が同一視した英雄","heracles"]]]],
 "src": "『コフィン・テキスト』、日本語版Wikipedia「ヘリシェフ」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Egyptian tomb painting style with gold accents, Heryshaf, a ram-headed god wearing an atef crown standing on a lotus lake, lapis and gold tones, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ギリシャ神話の怪物で、クリュサオルとカリロエの子、メドゥーサの孫です。姿は伝えによって異なり、ヘシオドスは一つの体に三つの頭、アイスキュロスは三つの体、ステシコロスは六本の手足と翼をもつ姿とします。地中海の西の果てのエリュテイア島に住み、二つ頭の犬オルトロスと牛飼いのエウリュティオンに守られた、赤い牛の群れを持っていました。偽アポロドロスによると、ヘラクレスが十番目の功業で、ヒュドラの毒を塗った矢を額に射込んで倒し、牛を奪います。",
-"secs": [],
+"secs": [["三つの体の怪物","ゲリュオンは、西の果ての島エリュテイアに住む、三つの体を持つ巨人で、ヘシオドス『神統記』は、ヘラクレスに、討たれたと、語ります。"],["十番目の功業","ヘラクレスの十二の功業のうち、十番目は、ゲリュオンの、赤い牛を、連れ帰ることでした。番犬オルトロスと、牛飼いのエウリュティオンも、倒されます。"]],
 "rel": [["ゆかりの存在",[["ヘラクレス","倒した英雄","heracles"],["オルトロス","番犬","orthrus"],["メドゥーサ","祖母","medusa"]]]],
 "src": "ヘシオドス『神統記』、偽アポロドロス『ビブリオテーケー』、英語版Wikipedia「Geryon」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek vase painting style with warm terracotta and gold accents, dignified, Geryon, the three-bodied giant of Erytheia with red cattle and the two-headed hound Orthrus at the western edge of the world, original design not based on any manga, anime, film or game, no text. --ar 3:4",

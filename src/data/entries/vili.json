@@ -16,7 +16,7 @@
 "cards": [["意","はじまり","神々の源","#7a8a6a"],["健","健康","心と体","#3f9b3a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "オーディン、ヴェーとともに原初の巨人ユミルを倒し、その体から天地をつくりました。浜辺で見つけた二本の木から最初の人間アスクとエンブラをつくり、ヴィリは知恵と感情（心のはたらき）を与えたとされます。",
-"secs": [],
+"secs": [["オーディンの兄弟","ヴィリは、ボルと、ベストラの、子で、オーディン、ヴェーの、兄弟です。『ギュルヴィたぶらかし』によれば、三兄弟が、浜辺の、二本の木から、最初の人間、アスクとエンブラを、作りました。この時、ヴィリは、知恵と感情を、与えたとされます。"]],
 "rel": [["ゆかりの存在",[["オーディン","兄弟","odin"],["ヴェー","兄弟","ve"],["ユミル","倒した巨人","ymir"]]]],
 "src": "スノッリ『散文のエッダ』「ギュルヴィたぶらかし」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Epic Nordic mythological scene, Vili, a Norse creator god brother of Odin shaping the first humans from driftwood on a misty shore, original design not based on any manga, anime, film or game, no text. --ar 3:4",

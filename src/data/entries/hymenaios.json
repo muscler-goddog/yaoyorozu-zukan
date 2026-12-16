@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "結婚式の祝いの歌や行列を司る神です。婚礼の行列で「ヒュメナイオス」と歌う呼び声が神格化されたものとされ、若い美しい男の姿で、婚礼の松明と花冠を持つ姿で表されます。親はアポロンとムーサの一人とされますが、伝承によって異なります。ローマ神話ではヒュメンと呼ばれました。",
-"secs": [],
+"secs": [["婚礼の歌","ヒュメナイオスは、婚礼の行列で、歌われた、祝いの歌の名であり、それを、擬人化した、神です。サッポーの断片にも、この呼び名が、見えます。"],["結婚の守り","のちの伝承では、アポロンやムーサの子とされ、結婚を、守る若者の姿で、描かれました。"]],
 "rel": [["ゆかりの存在",[["アポロン","父とされる神","apollo"],["アプロディーテー","愛の女神","aphrodite"]]]],
 "src": "オウィディウス『変身物語』10巻、カトゥルス『歌集』61・62、日本語版Wikipedia「ヒュメナイオス」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Greek mythological painting with gold accents, dignified and luminous, Hymenaios, a winged youth with a wedding torch and a flower crown leading a bridal procession at dusk, rose petals and soft candlelight, original design not based on any manga, anime, film or game, no text. --ar 3:4",

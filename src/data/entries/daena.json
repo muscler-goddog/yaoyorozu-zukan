@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ゾロアスター教で、洞察、啓示、良心、宗教を表す言葉であり、人の精神的な性質と個性を人格化した神格でもあります。人は死後に、チンワト橋で裁かれ、その行いに応じて天国か地獄へ向かいます。ダエーナーは、その行いを人格化したもので、『ハードーフト・ナスク』によれば、四日目の暁に、正しい魂は、花を持つ美しい乙女に会い、「私はあなたのダエーナー、あなたの行いの総和」と告げられます。悪い魂は、醜い女に会います。乙女は15歳で、二頭の犬を連れ、正しい者を山とチンワト橋へ導いて、「歌の家」へ連れていきます。",
-"secs": [],
+"secs": [["良心の神格","ダエーナーは、ゾロアスター教で、人の、内なる、良心や、宗教的な、自己を、指す、神格です。"],["死後の出会い","死後、チンワトの橋で、善い人は、美しい乙女の、姿の、ダエーナーに、出会うと、いわれます。"]],
 "rel": [["ゆかりの存在",[["スラオシャ","死後の魂を守る神","sraosha"],["ラシュヌ","魂を裁く神","rashnu"]]]],
 "src": "ウィーデーウダード、『ハードーフト・ナスク』、英語版Wikipedia「Daena」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Persian relief style with warm stone and gold accents, dignified, Daena, the radiant maiden of Zoroastrian belief holding a flower at the Chinvat Bridge with two dogs, original design not based on any manga, anime, film or game, no text. --ar 3:4",

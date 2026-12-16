@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ギリシャ神話に登場するケンタウロスの一人です。『変身物語』では、ケンタウロスの中でも最も美しく、若々しい姿をしていたと語られます。ラピテース人の結婚式で起きた戦いで討たれ、妻のヒュロノメも後を追ったとされます。",
-"secs": [],
+"secs": [["美しいケンタウロス","キュラロスは、ケンタウロスの一人です。オウィディウス『変身物語』第12巻の、ラピタイ族との戦いの場面で、美貌を、称えられます。"],["夫婦の最期","妻のヒュロノメとは、深く愛し合っていましたが、戦いで、槍に倒れ、ヒュロノメも、後を追って、命を絶ったと、語られます。"]],
 "rel": [["ゆかりの存在",[["ケンタウロス","仲間の種族","centaur"]]]],
 "src": "オウィディウス『変身物語』、日本語版Wikipedia「キュラロス」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Greek mythological painting with gold accents, dignified and luminous, Cyllarus, a handsome young centaur with golden hair and a bright coat standing in a Thessalian field, classical portrait, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "トロイア平原を流れるスカマンドロス川の神です。神々のあいだでは「クサントス」の名で呼ばれます。『イリアス』第21歌で、英雄アキレウスが多くのトロイア兵を殺して川を死体で満たしたため、怒った川の神が洪水を起こして彼を襲いました。ヘラの求めに応えた鍛冶神ヘパイストスが炎で川の水を煮立たせ、ようやく川は静まったと語られます。",
-"secs": [],
+"secs": [["トロイアの河神","スカマンドロスは、トロイア（イリオス）の、平野を、流れる、川の神です。神々は、クサントスとも、呼びました。"],["アキレウスとの戦い","『イリアス』第21巻で、アキレウスが、多くのトロイア兵を、川に、投げ込んで、流れをせき止めたため、怒って、氾濫します。ヘパイストスが、火を放って、川を、押し戻しました。"]],
 "rel": [["ゆかりの存在",[["ヘパイストス","炎で退けた神","hephaestus"]]]],
 "src": "ホメロス『イリアス』20〜21歌、日本語版Wikipedia「スカマンドロス」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Greek mythological painting with gold accents, dignified and luminous, Scamander, a river god rising from a flooded plain with a raging torrent against a hero in armor, flames over the water in the distance, dramatic, original design not based on any manga, anime, film or game, no text. --ar 3:4",

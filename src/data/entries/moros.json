@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["戒","受けとめる力","運命と向きあう","#3a3a4a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ヘシオドスの『神統記』で、夜の女神ニュクスが生んだ子の一人として名前があげられる神です。人が避けることのできない運命、とくに死や破滅へ向かう定めをあらわします。",
-"secs": [],
+"secs": [["破滅の運命","モロスは、避けられない運命、破滅を、擬人化した、神です。ヘシオドス『神統記』では、夜の女神ニュクスの子らの一柱とされます。"],["死との近さ","同じ系譜に、死のタナトス、運命の女神モイライなども、並び、人が逃れられない終わりを、象徴します。"]],
 "rel": [["ゆかりの存在",[["ニュクス","母","nyx"],["タナトス","兄弟","thanatos"],["モイライ","運命の三女神","moirai"]]]],
 "src": "ヘシオドス『神統記』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Moros, a shadowy personification of doom, a veiled dark figure holding an hourglass under a night sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",

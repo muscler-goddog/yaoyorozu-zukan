@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ローマのフォルムにある泉の女神で、伝説ではカストルとポルックスが戦いの勝利を知らせに来て、この泉で馬に水を飲ませたといいます。ウェルギリウスの『アエネーイス』では英雄トゥルヌスの姉として、弟を守ろうと戦場を駆けめぐります。泉の水は病を癒やすとされ、水にかかわる職人たちが祭りを行いました。",
-"secs": [],
+"secs": [["フォルムの泉","ユートゥルナは、ローマのフォルムにあった、泉の女神です。レギルス湖の戦いの後、ディオスクーロイ（カストルとポルクス）が、馬に水を飲ませたと、伝えられる、泉でした。"],["アエネーイス","ウェルギリウス『アエネーイス』では、ルトゥリ人の王トゥルヌスの、妹として、登場します。"]],
 "rel": [["ゆかりの存在",[["ニンフ","泉の精霊","nymph"]]]],
 "src": "ウェルギリウス『アエネーイス』第12巻、オウィディウス『祭暦』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Roman fresco style painting, Juturna, a water goddess beside a marble spring basin in the Roman Forum, twin horsemen watering their horses, original design not based on any manga, anime, film or game, no text. --ar 3:4",

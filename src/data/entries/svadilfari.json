@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "北欧神話の牡馬で、八本足の馬スレイプニルの父です。アースガルドの城壁を築くと申し出た、変装したヨトゥンの馬で、築き手は、冬のうちに完成すれば、報酬にフレイヤ、太陽、月を求めました。この馬の働きで、城壁はほぼ完成しましたが、ロキが牝馬に化けて誘い出したため、期限に間に合いませんでした。神々は約束を破り、トールがミョルニルで築き手を倒しました。名前は、おおよそ「不運な旅をするもの」を意味します。",
-"secs": [],
+"secs": [["石工の馬","スヴァジルファリは、アースガルズの城壁を、築いた、石工の、馬です。『ギュルヴィたぶらかし』によれば、驚くほど、大きな石を、運びました。"],["スレイプニルの父","期限内に、城壁が、完成しかけたため、ロキは、雌馬に変身して、馬を、誘い出します。この結果、オーディンの、八本脚の馬、スレイプニルが、生まれました。"]],
 "rel": [["ゆかりの存在",[["スレイプニル","子","sleipnir"],["ロキ","牝馬に化けた神","loki"],["トール","築き手を倒した神","thor"]]]],
 "src": "『ギュルヴィたぶらかし』42章、『巫女の予言・短』、英語版Wikipedia「Svaðilfari」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Norse manuscript and runestone style with deep blue and silver accents, Svadilfari, the giant's stallion hauling huge stones for the wall of Asgard while a mare lures him away, original design not based on any manga, anime, film or game, no text. --ar 3:4",

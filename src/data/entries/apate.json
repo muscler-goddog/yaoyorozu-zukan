@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "だましと策略を司る女神です。ヘシオドスの『神統記』では、夜の女神ニュクスの子たちの一人に数えられます。同じ母から生まれたきょうだいに、皮肉のモモス、苦悩のオイジュス、争いのエリスなどがいます。うそや欺きを神格化したもので、固有の神話はほとんど伝わっていません。",
-"secs": [],
+"secs": [["欺きの神格","アパテーは、「欺き」「だまし」を、擬人化した神格です。ヘシオドス『神統記』では、夜の女神ニュクスの子らの一柱として、列挙されます。"],["夜の子ら","同じくニュクスの子には、死、眠り、非難、苦悩、ネメシスなどが、挙げられ、人の世の、暗い面を、神々として、並べた系譜になっています。"]],
 "rel": [["ゆかりの存在",[["ニュクス","母","nyx"],["モモス","きょうだい","momus"]]]],
 "src": "ヘシオドス『神統記』、日本語版Wikipedia「アパテー」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Greek mythological painting with gold accents, dignified and luminous, Apate, a veiled goddess of deceit with two masks in her hands, standing in dim moonlit shadows, subtle and eerie, original design not based on any manga, anime, film or game, no text. --ar 3:4",

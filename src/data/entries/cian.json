@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アイルランド神話に登場する神で、トゥアハ・デ・ダナーンの一員です。光の神ルーの父として知られます。物語では、トゥレンの三人の息子（ブリアン、ユハル、ユハルバ）に恨まれ、豚の姿に変身して逃げたものの見つかり、討たれてしまいます。息子のルーは、その償いとして三兄弟に、世界中から宝を集めるという難題を課しました。",
-"secs": [],
+"secs": [["ルーの父","キアンは、アイルランド神話の、トゥアハ・デ・ダナーンの、神で、光の神ルーの、父です。"],["フォモールの娘","『侵略の書』などは、キアンが、フォモールの王バロールの、娘エスリンと、結ばれたと、語ります。"]],
 "rel": [["ゆかりの存在",[["ルー","息子","lugh"]]]],
 "src": "『トゥレンの子らの最期』、日本語版Wikipedia「キアン」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Celtic mythological painting in the style of the Irish revival, rich greens and gold, Cian, a Celtic Tuatha De Danann noble standing on an Irish hillside at dusk, spear in hand, green mantle and gold brooch, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ギリシャ神話に登場する、美と愛の女神アプロディーテーに愛された美少年です。ポイニーケーの王キニュラースと娘ミュラーの子で、名前は美しい男性の代名詞としても使われます。アプロディーテーと冥界の女神ペルセポネーの両方に愛され、ゼウスの裁きで一年を分けて二人と過ごすことになりました。のちに狩りで猪に突かれて命を落とし、その血からアネモネの花が咲いたと語られています。死と再生を繰り返す植物神として、西アジアからギリシャに伝わった信仰にもつながります。",
-"secs": [],
+"secs": [["アプロディテの愛した若者","アドーニスは、女神アプロディテに愛された、美しい若者です。猪に突かれて、命を落とし、流れた血からアネモネが咲いたと、オウィディウス『変身物語』は、語ります。"],["名の由来とアドニア祭","名は、セム語で「主」を意味する、アドンに由来すると、考えられています。ギリシャでは、アドニア祭で、女性たちが、屋上に、アドニスの園と呼ばれる、すぐ枯れる鉢植えを、置き、その死を悼みました。"]],
 "rel": [["ゆかりの存在",[["アプロディーテー","愛した女神","aphrodite"],["ペルセポネ","もう一人の愛した女神","persephone"],["アネモネ","血から咲いたとされる花","anemone"]]]],
 "src": "アポロドーロス『ギリシア神話』、オウィディウス『変身物語』、日本語版Wikipedia「アドーニス」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Renaissance mythological painting, a beautiful young hunter lying wounded among red anemones, grieving Aphrodite beside him, soft twilight, original design not based on any manga, anime, film or game, no text. --ar 3:4",

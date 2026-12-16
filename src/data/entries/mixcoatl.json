@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アステカの狩りの神で、名前は「雲の蛇」という意味です。天の川と結びつけられ、赤と白の縞模様に塗られた体で表されます。狩人たちの守り神で、ケツァルコアトルの父とする伝承もあります。",
-"secs": [],
+"secs": [["雲の蛇","ミシュコアトルは、ナワトル語で「雲の、蛇」を、意味し、天の、狩猟の神、星の、神です。トルテカの、英雄、ケツァルコアトルの、父とされる、伝承が、あります。"]],
 "rel": [["ゆかりの存在",[["ケツァルコアトル","子とされる神","quetzalcoatl"]]]],
 "src": "『フィレンツェ写本』、日本語版Wikipedia「ミシュコアトル」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Aztec codex-inspired mythological painting with gold and turquoise accents, Mixcoatl, an Aztec hunter god with red and white striped body paint holding a bow among swirling clouds and the Milky Way, dramatic night sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",

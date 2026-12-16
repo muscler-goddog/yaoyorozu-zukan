@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "苦痛や苦悩を擬人化した女神で、名前は「悲惨」を意味します。ヘシオドスの『神統記』では、夜の女神ニュクスが、父なしで生んだ子の一柱です。固有の神話はありません。ローマでの対応は、ミセリアで、キケロとヒュギヌスは、ノクスとエレボスの子とします。",
-"secs": [],
+"secs": [["苦悩の擬人像","オイジュスは、「苦しみ」「悲嘆」を、擬人化した、女神です。ヘシオドス『神統記』では、夜の女神ニュクスの娘とされます。"],["姉妹","ニュクスの子らには、ほかに、モモス（非難）、ネメシス（義憤）、エリス（争い）などが、挙げられます。"]],
 "rel": [["ゆかりの存在",[["ニュクス","母","nyx"],["モムス","きょうだいの神","momus"]]]],
 "src": "ヘシオドス『神統記』、英語版Wikipedia「Oizys」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek vase painting style with warm terracotta and gold accents, dignified, Oizys, the Greek goddess of misery cloaked in dark veils on a night-shrouded vase, original design not based on any manga, anime, film or game, no text. --ar 3:4",
