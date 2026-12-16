@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ケンタウロス（半人半馬）の一人で、エウエノス川の渡し守として旅人を運んでいました。ヘラクレスの妻デーイアネイラを背に乗せて川を渡る途中で乱暴しようとし、ヘラクレスにヒュドラの毒を塗った矢で射られました。死ぬ間際に、自分の血を「愛を取り戻す薬」だとデーイアネイラに信じさせて渡し、のちにその血を塗ったシャツを着たヘラクレスは毒に苦しんで命を落としました。",
-"secs": [],
+"secs": [["川の渡し守","ネッソスは、エウエノス川で、旅人を、渡していた、ケンタウロスです。ヘラクレスの妻デイアネイラに、手を出そうとして、ヘラクレスに、毒矢で、射られました。"],["偽りの媚薬","ネッソスは、死に際に、自分の血を、愛を保つ薬だと、偽って、デイアネイラに渡しました。ソポクレス『トラキスの女たち』では、この血が、ヘラクレスの死の原因に、なります。"]],
 "rel": [["ゆかりの存在",[["ヘラクレス","倒した英雄","heracles"],["ケンタウロス","同じ種族","centaur"]]]],
 "src": "ソポクレス『トラキスの女たち』、オウィディウス『変身物語』9巻、日本語版Wikipedia「ネッソス」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Greek mythological painting with gold accents, dignified and luminous, Nessus the centaur carrying a woman across a rushing river, an arrow striking him as Heracles watches from the bank, dramatic light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

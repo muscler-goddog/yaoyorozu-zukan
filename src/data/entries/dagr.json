@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "北欧神話で、昼を擬人化した神です。名前は古ノルド語で「昼」を意味します。デリングの子で、母はノートまたはヨルズ（大地）とされます。輝くたてがみの馬スキンファクシが昼を空に引き、オーディンが、母ノートとともに空に置いて、馬車と馬を与え、24時間で大地をめぐらせたと、『ギュルヴィたぶらかし』は伝えます。",
-"secs": [],
+"secs": [["昼の神","ダグ（ダグル）は、北欧神話で、「昼」を、擬人化した、神です。『ギュルヴィたぶらかし』によれば、夜の女神ノートの、子で、父は、デリング（デルリング）とされます。"],["馬の駆ける空","ダグは、馬スキンファクシに、乗って、空を駆け、その鬣から、光が、大地に降ると、語られます。"]],
 "rel": [["ゆかりの存在",[["ノート","母とされる夜の女神","nott"],["スキンファクシ","昼を引く馬","skinfaxi"]]]],
 "src": "『ギュルヴィたぶらかし』、『ヴァフスルーズニルの言葉』、英語版Wikipedia「Dagr」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Norse manuscript and runestone style with deep blue and silver accents, Dagr, the Norse personification of day driving a bright chariot with the horse Skinfaxi, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "メソポタミアの守護の精霊で、名前は「毛深い者」を意味します。家を悪霊から守る存在で、悪魔ではなく、完全な神とも見なされませんでした。エンキ（エア）に、のちにはマルドゥクに仕え、エリドゥの神殿の門番を務めたほか、『アトラハシス』の一部の版では、「海の守護者」とされます。文書によっては、50体までを数えます。もとは、動物の世話をする川の精霊だったかもしれません。『エヌマ・エリシュ』では、アプスーとティアマトの子で、妹の女神ラハムとの間に、アンシャルとキシャルをもうけます。アヌの神統譜では、アヌの先祖として、ドゥリとダリのあとに挙げられます。",
-"secs": [],
+"secs": [["最初の世代","ラフムは、『エヌマ・エリシュ』で、淡水の神アプスーと、海の女神ティアマトから、生まれた、最初の神々の一人です。妹のラハムと、対になります。この二柱から、アンシャルと、キシャルが、生まれ、神々の系譜が、続きました。"]],
 "rel": [["ゆかりの存在",[["ティアマト","『エヌマ・エリシュ』の母","tiamat"],["エンキ","仕えた神","enki"]]]],
 "src": "『エヌマ・エリシュ』、F・ヴィッゲルマン『メソポタミアの守護霊』（1992年）、英語版Wikipedia「Lahmu」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Mesopotamian cylinder-seal style relief with warm clay and gold accents, dignified, Lahmu, a hairy protective spirit with a wavy beard and belted tunic guarding a temple door with a ritual vase, original design not based on any manga, anime, film or game, no text. --ar 3:4",

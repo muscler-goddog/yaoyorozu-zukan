@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "メソポタミアの冥界の神で、蛇や植物と結びつき、のちには戦士の性格も帯びました。蛇咬傷のときに呼ばれる癒しの神で、「蛇の王」とも呼ばれます。親は、エレシュキガルと「大いなる主」、またはエンリルとニンリルなど、伝承が一定しません。妻はふつうニンギリダで、子にニンギシュジダがいます。元の中心はエネギ（神殿エギダ）で、エシュヌンナでは、のちにティシュパクにとって代わられました。ウルの崇拝は、エネギから導入され、ペルシア期まで続きました。象徴は、蛇と、蛇竜のムシュフシュです。",
-"secs": [],
+"secs": [["冥界の神","ニンアズは、シュメールの、冥界に、関わる、神で、「医者の主」を、意味する名とも、解釈されます。蛇の神、ニンギシュジダの、父とされます。"]],
 "rel": [["ゆかりの存在",[["ニンギシュジダ","子","ningishzida"],["エレシュキガル","母とされる女神","ereshkigal"],["ムシュフシュ","象徴の蛇竜","mushussu"]]]],
 "src": "英語版Wikipedia「Ninazu」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Mesopotamian cylinder-seal style relief with warm clay and gold accents, dignified, Ninazu, the Mesopotamian underworld god king of snakes with a mushussu dragon beside a temple of Enegi, original design not based on any manga, anime, film or game, no text. --ar 3:4",

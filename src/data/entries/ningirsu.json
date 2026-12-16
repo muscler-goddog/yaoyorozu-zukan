@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "メソポタミアの神で、ギルスの守護神、ラガシュの神々の主です。ニヌルタの地方的な姿とされ、前3千年紀末のグデアの時代には、すでに同一視されていました。もとは一柱だったのか二柱だったのかは、学者の間で意見が分かれます。エンリルとニンフルサグの子で、姉妹はナンシェ、妻はバウです。主神殿はギルスのエ・ニンヌ（「五十の家」）で、グデアが再建し、その様子は、『グデア円筒碑文』に、最も長いシュメール文学として記されます。獅子二頭の上のアンズー鳥が、ラガシュでの彼の紋章でした。",
-"secs": [],
+"secs": [["ラガシュの主神","ニンギルスは、シュメールの、都市ラガシュの、主神で、「ギルスの主」を、意味します。農耕と、戦いの、神でした。"],["グデア円筒碑文","王グデアが、残した円筒碑文には、ニンギルスの神殿、エニンヌを、建てた経緯が、記されています。"]],
 "rel": [["ゆかりの存在",[["ニヌルタ","同一視される神","ninurta"],["ナンシェ","姉妹","nanshe"]]]],
 "src": "『グデア円筒碑文』、英語版Wikipedia「Ningirsu」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Mesopotamian cylinder-seal style relief with warm clay and gold accents, dignified, Ningirsu, the patron god of Girsu with an Anzu bird emblem above two lions before the Eninnu temple, original design not based on any manga, anime, film or game, no text. --ar 3:4",

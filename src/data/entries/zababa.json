@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "古代メソポタミアの戦いの神で、シュメールの都市キシュの守護神として信仰されました。のちにニヌルタと結びつけられ、アッカドやアッシリア、バビロニアでも戦いの神として崇拝されます。王たちが戦場で勝利を祈る相手でもありました。",
-"secs": [],
+"secs": [["キシュの戦神","ザババは、シュメールの、都市キシュの、戦いの神です。アッカド王サルゴンが、キシュの王の、杯持ちから、身を起こしたという、伝承との、関わりで、語られます。"]],
 "rel": [["ゆかりの存在",[["ニヌルタ","結びつけられた戦いの神","ninurta"],["バウ","メソポタミア神話の女神","bau"]]]],
 "src": "キシュ出土の碑文、日本語版Wikipedia「ザババ」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Mesopotamian relief style painting with gold accents, Zababa, a bearded war god with a mace and a lion-headed staff standing before the city gates of Kish, bronze and gold, powerful, original design not based on any manga, anime, film or game, no text. --ar 3:4",

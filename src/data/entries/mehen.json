@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "エジプト神話の蛇の神で、名前は「とぐろを巻くもの」を意味します。太陽神ラーが、夜に冥界を旅するとき、その舟のまわりにとぐろを巻いて守る姿が、『アムドゥアト』に描かれます。最も古い言及は、『コフィン・テキスト』です。「メヘン」は、盤上遊戯の名でもありますが、規則は分からず、神と遊戯のどちらが先かも、はっきりしません。ハンニヒの辞典は、この蛇をウロボロスと同じものとします。",
-"secs": [],
+"secs": [["蛇の守り手","メヘンは、エジプトの、『アムドゥアト』などに現れる、巨大な蛇です。夜の冥界を、渡る、太陽神ラーの、船を、巻いて、守ります。同じ名の、蛇の形の、盤上遊戯が、古王国時代の、遺物から、見つかっています。"]],
 "rel": [["ゆかりの存在",[["ラー","舟を守る太陽神","ra"],["ウロボロス","同じとされる蛇","ouroboros"]]]],
 "src": "『アムドゥアト』、『コフィン・テキスト』、英語版Wikipedia「Mehen」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Egyptian tomb painting style with lapis, gold and sandstone tones, dignified, Mehen, the coiled Egyptian serpent protecting the barque of Ra through the underworld, original design not based on any manga, anime, film or game, no text. --ar 3:4",

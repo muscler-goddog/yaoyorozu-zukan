@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ローマの森の神で、名前は「森の」という意味です。もとは開墾されていない荒地や森の精でしたが、のちに牧場や家畜を守る神と考えられ、パーンやファウヌス、そして農業の神としてのマールスと同じものとされました。半月形の鎌を持つ気のよい老人の姿で表され、民衆にひろく敬われました。供物には葡萄や麦の穂、豚、乳が捧げられます。",
-"secs": [],
+"secs": [["森と野の神","シルウァーヌスは、ローマの、森と、野と、境界を、見守る、神です。名は、ラテン語の silva（森）に、由来します。"],["素朴な信仰","農村や、家の畑の、境で、祀られ、ギリシャのパンと、結びつけて、語られることも、ありました。"]],
 "rel": [["ゆかりの存在",[["パン","同一視された牧神","pan"],["マルス","農業の神としてのマールスと同一視","mars"],["セルヴァンス","エトルリアの似た神","selvans"],["パレース","世界の神話","pales"],["スケッルス","ケルト神話の神","sucellus"]]]],
 "src": "大カトー『農業論』、日本語版Wikipedia「シルウァーヌス」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Roman painting with gold accents, Silvanus, a kindly old forest god with a pruning sickle, crowned with pine, standing among grapevines and cattle at the forest edge, warm sunlight, original design not based on any manga, anime, film or game, no text. --ar 3:4",

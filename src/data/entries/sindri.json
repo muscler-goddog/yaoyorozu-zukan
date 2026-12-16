@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"],["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "北欧神話に登場するドヴェルグ（小人）の名工です。兄弟のブロックとともに、鍛冶場で神々の宝を鍛えたと『エッダ』に語られます。ロキとの賭けで、トールの槌ミョルニル、フレイの金の猪グリンブルスティ、オーディンの指輪ドラウプニルなどを作りました。ロキはその仕事を邪魔して、のちにドヴェルグたちに口を縫われたと語られます。",
-"secs": [],
+"secs": [["小人の鍛冶","シンドリは、北欧神話の、小人の、鍛冶屋で、エイトリとも、呼ばれます。スノッリの『詩語法』によれば、ブロックルと、協力して、宝を、鍛えました。"],["三つの宝","ロキとの賭けの中で、グリンブルスティ、ドラウプニル、そして、トールの槌ミョルニルを、作ったとされます。"]],
 "rel": [["ゆかりの存在",[["ロキ","賭けをした神","loki"],["トール","槌ミョルニルを使う神","thor"]]]],
 "src": "スノッリ『エッダ（詩語法）』、日本語版Wikipedia「シンドリ」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Norse mythological painting in the style of 19th-century Nordic romanticism, Sindri, a master dwarf smith hammering a glowing hammer at a forge with his brother Brokkr working bellows, sparks flying in a dark mountain workshop, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アイルランドの神話に登場する、戦と大地、王権を結ぶ女神です。バズヴ、モリーガンとともに戦の三女神とされることもあります。物語では、ウルスターの王が、身ごもっていた彼女に馬との競走を強い、勝ったマッハは双子を産んだ直後、ウルスターの男たちが9世代にわたり出産の苦しみに襲われる呪いをかけたと語られます。王都エウィン・マハ（アルマー）の名の由来ともされます。",
-"secs": [],
+"secs": [["アルスターの女","マッハは、アイルランド神話の、複数の、女性の名で、特に、アルスターの、エウィン・マハの、伝承が、知られます。"],["産みの苦しみ","身重の、身で、王の、馬と、競走を、強いられ、双子を、産み落とした後、アルスターの、男たちが、産みの苦しみに、襲われるように、呪ったと、伝えられます。"]],
 "rel": [["ゆかりの存在",[["モリガン","同じ戦の女神","morrigan"]]]],
 "src": "『ウルスターの男たちの出産の苦しみ』、『地名由来譚（ディンシェンハス）』、日本語版Wikipedia「マッハ」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Celtic mythological painting in the style of the Irish revival, rich greens and gold, Macha, a warrior goddess with flaming red hair racing beside a chariot horse across a stormy plain, a raven overhead, dramatic, original design not based on any manga, anime, film or game, no text. --ar 3:4",

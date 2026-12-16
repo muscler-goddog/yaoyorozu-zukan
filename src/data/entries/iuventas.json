@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "若さと青春を司るローマの女神です。少年が成人の衣を着る儀式のとき、ユウェンタースの神殿に硬貨を供える習わしがありました。ローマのカピトリウムのユピテル神殿の中に祀られ、ギリシャの青春の女神ヘーベーと同じ神とされます。ユピテル神殿の建設の際に、テルミヌスとともに場所を譲らなかった神の一つと伝えられます。",
-"secs": [],
+"secs": [["青春の女神","ユウェンタースは、ローマの、青春の神で、ギリシャの女神ヘベに、当たると、されました。"],["神殿","ローマのカピトリウム丘に、祀られ、若者が、成人の衣服を、身につける時などに、関わる、神でした。"]],
 "rel": [["ゆかりの存在",[["ヘベ","同一視された女神","hebe"],["テルミヌス","動かなかった神","terminus"]]]],
 "src": "リウィウス『ローマ建国史』、日本語版Wikipedia「ユウェンタース」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Roman painting with gold accents, dignified and luminous, Iuventas, a fresh young goddess with a flowered crown handing a cup to a youth in a toga, spring light in a temple courtyard, original design not based on any manga, anime, film or game, no text. --ar 3:4",

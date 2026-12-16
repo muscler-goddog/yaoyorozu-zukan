@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "メソポタミアの神で、エンリルのスッカル（宰相）として、門番、助言者、調停者を務め、火や光に結びつきます。ラマシュトゥやガッルのような悪霊に対する守りでもあり、象徴は、杖、灯、雄鶏でした。妻はサダルヌンナです。エンリルの子とする伝承のほか、エヌルとニヌルの子、ハッランではシンとニンガルの子、アヌの子とする説もあり、火の神ギビルが子とされることもあります。中心の崇拝地はニップルで、初期王朝時代から崇拝され、バビロン、ウル、ウルク、アッシュール、ハッランなどでも祀られ、エラムやアラム語の資料にも現れます。前1千年紀の後半は、ハッランが中心だったかもしれません。",
-"secs": [],
+"secs": [["灯火の神","ヌスカは、メソポタミアの、灯火と、光の神です。ニップルの、主神エンリルに、仕える、使者、宰相として、記されます。"]],
 "rel": [["ゆかりの存在",[["エンリル","仕える神","enlil"],["ラマシュトゥ","守る悪霊","lamashtu"]]]],
 "src": "『マクルー』呪文、『アトラハシス』、英語版Wikipedia「Nusku」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Mesopotamian cylinder-seal style relief with warm clay and gold accents, dignified, Nuska, the vizier of Enlil holding a lamp and staff with a rooster at the temple gate of Nippur, original design not based on any manga, anime, film or game, no text. --ar 3:4",

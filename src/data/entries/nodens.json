@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ブリテン島のケルト系の人々に信仰された神で、癒やし、川、狩り、海を司るとされます。グロスターシャーのリドニー・パークには、ローマ時代の大きな神殿跡があり、海や川の神としての像が見つかっています。アイルランドの神ヌアザや、ウェールズのヌーデントと同じ神にたどると考えられています。",
-"secs": [],
+"secs": [["ブリテンの神","ノドンスは、ローマ支配下の、ブリテンで、祀られた、神です。グロスターシャーの、リドニー・パークに、神殿が、ありました。"],["アイルランドのヌアザ","名は、アイルランドの、ヌアザ（銀の手のヌアザ）や、ウェールズの、ヌーデンと、結びつけて、論じられます。"]],
 "rel": [["ゆかりの存在",[["ルー","同じケルトの神","lugh"]]]],
 "src": "リドニー・パークの碑文、日本語版Wikipedia「ノーデンス」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Celtic mythological painting in the style of the Irish revival, rich greens and gold, Nodens, a Celtic god of healing and the sea in a chariot drawn by sea horses over waves, silver arm raised, a Roman-British temple at the shore, serene, original design not based on any manga, anime, film or game, no text. --ar 3:4",

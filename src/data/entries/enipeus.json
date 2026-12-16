@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ギリシャ神話に登場する、テッサリア地方を流れる川の神です。美しい娘テューローは、この川に恋をして、岸辺で川に語りかけていました。そこへ海の神ポセイドーンが川の姿に化けて近づき、娘をだましてしまったと語られます。川そのものは何も知らないまま、物語の入り口になっている神です。",
-"secs": [],
+"secs": [["テッサリアの河神","エニーペウスは、ギリシャ北部、テッサリアを流れる、川の神です。美しい娘ティロは、この川に恋をしました。ホメロス『オデュッセイア』第11巻によれば、ポセイドンが、エニーペウスの姿で、近づき、のちのイオルコスの王ペリアスと、ピュロスの王ネレウスが、生まれました。"]],
 "rel": [["ゆかりの存在",[["ポセイドーン","川の姿に化けた神","poseidon"]]]],
 "src": "ホメーロス『オデュッセイア』、日本語版Wikipedia「エニーペウス」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Greek mythological painting with gold accents, dignified and luminous, Enipeus, a young river god reclining beside a clear Thessalian river with reeds and an urn pouring water, a maiden gazing at the stream, original design not based on any manga, anime, film or game, no text. --ar 3:4",

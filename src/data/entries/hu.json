@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "エジプト神話で、「創造の言葉」を擬人化した神です。アトゥムが創造のときに発した最初の言葉を神格化したとされ、認識を表すシアと、密接に結びつきます。古王国の『ピラミッド・テキスト』では、亡き王の同伴者として現れ、トト神の随員としても描かれました。新王国では、フー、シア、ヘカ、イレル、セジェムが、アメン・ラーの創造の力とされます。プトレマイオス朝には、大気の神シューと融合しました。",
-"secs": [],
+"secs": [["神の言葉","フーは、古代エジプトの、神で、神の口から、発せられる、言葉を、擬人化したものです。"],["創造の言葉","メンフィスの神学などにも、言葉による、創造の考えが、見えます。フーは、シアと、対になって、語られます。"]],
 "rel": [["ゆかりの存在",[["アトゥム","最初の言葉を発した神","atum"],["トト","随員として仕えた神","thoth"],["ヘカ","並ぶ創造の力","heka"],["シュー","融合した神","shu"]]]],
 "src": "『ピラミッド・テキスト』、英語版Wikipedia「Hu (mythology)」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Egyptian tomb painting style with lapis, gold and sandstone tones, dignified, Hu, the Egyptian personification of the creative utterance as a figure in Thoth's retinue at creation, original design not based on any manga, anime, film or game, no text. --ar 3:4",

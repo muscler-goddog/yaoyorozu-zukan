@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "説得と誘いを司る女神です。名前は「説得」を意味し、アプロディーテーに従って、言葉や魅力で人の心を動かす役割をもちます。ヘシオドスの『神統記』ではオーケアノスの娘たちの一人とされ、パウサニアスによると、アテナイではアプロディーテーとともにまつられていました。ローマではスアーダと呼ばれます。",
-"secs": [],
+"secs": [["説得の女神","ペイトーは、ギリシャ語で「説得」を意味する、女神です。アプロディテの、従者として、語られることが、多くあります。"],["崇拝","アテナイやコリントスなどで、アプロディテと並んで、祀られたことが、パウサニアスの記述から、分かります。"]],
 "rel": [["ゆかりの存在",[["アプロディーテー","従う女神","aphrodite"],["ヘルメス","説得の神ともされる","hermes"]]]],
 "src": "ヘシオドス『神統記』、パウサニアス『ギリシア案内記』、日本語版Wikipedia「ペイトー」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Greek mythological painting with gold accents, dignified and luminous, Peitho, an alluring goddess of persuasion whispering to a hesitant listener beside Aphrodite among roses, soft rose light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

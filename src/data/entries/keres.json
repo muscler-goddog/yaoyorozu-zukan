@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ギリシャ神話の、暴力的な死を人格化した、女性の精霊たちです。夜の女神ニュクスの娘で、運命の三女神モイライやタナトスの姉妹とされます。戦場の血なまぐさい死の場所に集まり、死そのものを起こす力はなく、死にゆく者のそばに待ち、その死者を食らうとされます。『ヘラクレスの盾』では、黒く、歯を鳴らし、爪と血への渇きをもつ姿で、魂を、ハデスとタルタロスに運びます。前5世紀の壺絵には、翼のある小さな精霊として描かれています。アンテステリア祭では、ケーレスを追い払う儀礼が行われました。",
-"secs": [],
+"secs": [["暴力の死の精霊","ケーレスは、ギリシャ神話で、暴力による死や、戦場の死を、司る精霊たちです。ヘシオドス『神統記』では、夜の女神ニュクスの娘と、されます。"],["戦場の姿","『ヘラクレスの盾』では、戦場で、血を啜る、恐ろしい姿の、ケールとして、盾に、描かれています。"]],
 "rel": [["ゆかりの存在",[["ニュクス","母","nyx"],["モイライ","姉妹","moirai"],["タナトス","兄弟","thanatos"]]]],
 "src": "ヘシオドス『ヘラクレスの盾』、ホメロス『イリアス』、英語版Wikipedia「Keres (mythology)」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek vase painting style with warm terracotta and gold accents, dignified, Keres, winged dark death spirits hovering over a battlefield beside a fallen warrior on a Greek vase, original design not based on any manga, anime, film or game, no text. --ar 3:4",

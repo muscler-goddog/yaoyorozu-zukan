@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "エジプト神話の原初の蛇の神です。名前は、「カーを与えるもの」「魂を集めるもの」「食物を与えるもの」など、さまざまに訳されます。『ピラミッド・テキスト』では、来世で人の魂を食らう悪の蛇で、太陽神ラーの敵とされましたが、のちには、恵み深い葬送の神となり、マアトの42人の審判者の一人にも数えられます。死者を裁き、罪をゆるし、食物、飲み物、カーを与え、首と喉を守りました。まれに二つの頭に、尾にも頭をもつ姿で描かれ、二つの頭を善悪の二面性とする説があります。",
-"secs": [],
+"secs": [["蛇の神","ネヘブカウは、エジプトの、蛇の神で、名は、「魂を、結びつける者」と、解釈されます。『ピラミッド・テキスト』にも、現れます。死者に、生命を、与える、神として、語られます。"]],
 "rel": [["ゆかりの存在",[["セルケト","母とされる女神","serket"],["レネヌテト","母とされる女神","renenutet"],["ゲブ","父とされる神","geb"],["ラー","敵とも伴侶ともなった神","ra"]]]],
 "src": "『ピラミッド・テキスト』、『コフィン・テキスト』、英語版Wikipedia「Nehebkau」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Egyptian tomb painting style with lapis, gold and sandstone tones, dignified, Nehebkau, the Egyptian primordial snake god with two heads on separate necks in an underworld scene, original design not based on any manga, anime, film or game, no text. --ar 3:4",

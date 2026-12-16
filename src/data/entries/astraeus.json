@@ -16,7 +16,7 @@
 "cards": [["星","星空","古い神の力","#3a4a8a"],["学","学業","知恵と学び","#2f6fd6"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ティターン神族クリオスの子で、暁の女神エオスとのあいだに、北・西・南の風の神々と、明けの明星をはじめとする夜空の星々をもうけたとヘシオドスは語ります。夕暮れや星の空と結びつけられる神です。",
-"secs": [],
+"secs": [["星と風の父","アストライオスは、ティタン神族のクリオスと、エウリュビアの子です。ヘシオドス『神統記』は、曙の女神エオスとの間に、風の神ゼピュロス、ボレアス、ノトスと、星々が生まれたと、伝えます。名は、ギリシャ語の「星」に関わる語に、由来すると、解されています。"]],
 "rel": [["ゆかりの存在",[["エオス","妻","eos"],["ボレアス","子","boreas"],["ゼピュロス","子","zephyrus"],["ノトス","子","notus"],["クリオス","父","crius"]]]],
 "src": "ヘシオドス『神統記』、アポロドーロス『ビブリオテーケー』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, a dusk god of stars with a mantle of twilight sky full of stars and gentle winds, original design not based on any manga, anime, film or game, no text. --ar 3:4",

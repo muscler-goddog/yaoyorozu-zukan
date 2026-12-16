@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "メソポタミアの火の神で、火の恵みの面と、破壊の面の両方を表し、浄めの儀礼にも関わります。象徴は松明で、像は確認されていません。「ギビル」という読みは慣用で、確かな記録ではなく、アッカド名はギルラといいます。配偶神はニンイリガル、従者はナブルム（「炎」）で、親は、エンリル、アヌ、シャラシュ、ヌスカなど、資料により違います。シャマシュとよく並べられ、金属工の守護神として、炉や窯と結びつけられました。稲妻による火事や野焼きの原因ともされ、『マクルー』や『シュルプ』の呪文で、呪術を払うために呼ばれます。初期王朝のシュルッパクから名が知られ、カッシート期のニップルに神殿がありました。",
-"secs": [],
+"secs": [["火の神","ギビルは、シュメール語で「火」を、意味する、神で、浄めの、火を司ります。アッカド語の、呪文集『マクルー（焼却）』では、悪霊や、妖術を、焼き払う、火として、呼びかけられます。"]],
 "rel": [["ゆかりの存在",[["シャマシュ","よく並べられる神","shamash"]]]],
 "src": "ザメ賛歌、『マクルー』『シュルプ』、英語版Wikipedia「Gibil」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Mesopotamian cylinder-seal style relief with warm clay and gold accents, dignified, Gibil, the Mesopotamian fire god holding a torch beside a metalworker's furnace and flames, original design not based on any manga, anime, film or game, no text. --ar 3:4",

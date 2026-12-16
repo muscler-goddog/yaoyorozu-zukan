@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "思慕を擬人化した神で、ヒメロスと深く結びつきます。プラトンの『クラテュロス』では、ヒメロスが、目の前にあり、満たされうるものへの欲望であるのに対し、ポトスは、そこにない、手の届かないものへの思慕で、満たされず、ときに苦しみを伴うと区別されます。固有の神話や崇拝はありませんが、美術や詩の題材になりました。",
-"secs": [],
+"secs": [["憧れの擬人像","ポトスは、ギリシャ語で、遠くにあるものを、恋しく慕う、思いを意味します。ヘシオドスの、アプロディテに従う神々の一人として、エロス、ヒメロスと並べて、語られます。"]],
 "rel": [["ゆかりの存在",[["ヒメロス","対になる欲望の神","himeros"],["エロース","並ぶ愛の神","eros"]]]],
 "src": "プラトン『クラテュロス』、英語版Wikipedia「Himeros」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek vase painting style with warm terracotta and gold accents, dignified, Pothos, a winged youth personifying longing, gazing into the distance beside Aphrodite's procession, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ギリシャ最大の川、アケローオス川を神格化した河神です。オーケアノスとテーテュースの子で、雄牛や蛇などに姿を変えることができました。デーイアネイラの求婚をめぐってヘラクレスと争い、牛に化けたときに角を折られ、その角がのちに豊穣の角（コルヌコピア）になったと語られます。セイレーンの父とされる伝承もあります。",
-"secs": [],
+"secs": [["河神","アケローオスは、ギリシャ最大級の川の神です。ヘシオドス『神統記』では、オケアノスとテテュスの子の河神たちの一人として、数えられます。"],["折れた角","ヘラクレスと、デイアネイラをめぐって争い、蛇や牛に変身して戦いましたが、敗れて、角を折られました。オウィディウス『変身物語』は、この折れた角が、豊穣の角（コルヌコピア）になったと、語ります。"]],
 "rel": [["ゆかりの存在",[["ヘラクレス","争った英雄","heracles"],["セイレーン","子とされる","siren"]]]],
 "src": "ソポクレス『トラキスの女たち』、オウィディウス『変身物語』9巻、日本語版Wikipedia「アケローオス」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Greek mythological painting with gold accents, dignified and luminous, Achelous, a river god with bull horns and a flowing blue beard wrestling Heracles on a riverbank, water spilling from his horn, original design not based on any manga, anime, film or game, no text. --ar 3:4",

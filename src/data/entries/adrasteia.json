@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["正","正しさ","行いが返ってくる","#7a5a5a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "名前は「逃れられない者」を意味し、行いへの報いを与える女神ネメシスの別名、あるいは同じ存在とされることがあります。また、クレタ島で幼いゼウスを育てたニンフにも同じ名前の者がいます。",
-"secs": [],
+"secs": [["ゼウスの養い手","アドラステイアは、クレタ島で、幼いゼウスを育てた、ニンフの一人です。アポロドロスやカリマコスは、姉妹のイデとともに、山羊の乳や蜜で、育てたと、伝えます。"],["ネメシスとの結びつき","のちには、報いの女神ネメシスの、別名としても、用いられました。「逃れられない者」の意とされる、解釈もあります。"]],
 "rel": [["ゆかりの存在",[["ネメシス","同一視される女神","nemesis"],["ゼウス","育てたとされる神","zeus"]]]],
 "src": "アポロドーロス『ビブリオテーケー』、プラトン『パイドロス』ほか。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Adrasteia, a stern goddess of inescapable fate holding a bronze cymbal and a wheel, original design not based on any manga, anime, film or game, no text. --ar 3:4",

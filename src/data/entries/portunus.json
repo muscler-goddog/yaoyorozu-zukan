@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "港、門、鍵を司るローマの神です。鍵を手にした男の姿で表され、毎年8月17日の祭りでは、鍵を火にかざして清める儀式が行われました。ローマのテヴェレ川の船着き場の近くに神殿があり、船乗りや商人から敬われました。ギリシャのパライモーンと同じ神とされます。",
-"secs": [],
+"secs": [["門と港の神","ポルトゥーヌスは、ローマの、門、港、鍵を、守る神です。名は、ラテン語の porta（門）や portus（港）に、結びつきます。"],["ポルトゥナリア祭","8月17日の、ポルトゥナリア祭で、祀られました。ローマには、テヴェレ川の港の近くに、神殿がありました。"]],
 "rel": [["ゆかりの存在",[["ヤヌス","門の神","janus"]]]],
 "src": "ウァッロ『ラテン語論』、日本語版Wikipedia「ポルトゥーヌス」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Roman painting with gold accents, dignified and luminous, Portunus, a bearded god holding a large key standing at a Roman river harbor with merchant ships and warehouses at dusk, original design not based on any manga, anime, film or game, no text. --ar 3:4",

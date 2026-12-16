@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ローマ固有の果樹の女神で、専属の神官がいたほど古くから敬われていました。オウィディウスの『変身物語』では、庭仕事ばかりして恋を退けていたポモナに、姿を変える神ウェルトゥムヌスが老婆に化けて近づき、やがて本当の姿を見せて結ばれたと語られます。",
-"secs": [],
+"secs": [["果樹の女神","ポモナは、ローマの、果樹園と、果実を、司る、女神です。名は、ラテン語の「果実」に、由来します。"],["ウェルトゥムヌスの求愛","オウィディウス『変身物語』第14巻は、変身の神ウェルトゥムヌスが、老婆などに姿を変えて、ポモナに近づき、ついに、結ばれる物語を、語ります。"]],
 "rel": [["ゆかりの存在",[["デメテル","実りの女神","demeter"],["フローラ","ローマの花の女神","flora"],["ウェルトゥムヌス","世界の神話","vertumnus"]]]],
 "src": "オウィディウス『変身物語』第14巻、ウァロ『ラテン語論』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Roman fresco style painting, Pomona, a gentle goddess in an orchard holding a pruning knife and a basket of apples and pears, autumn light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

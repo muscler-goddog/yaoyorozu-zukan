@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ギリシャ神話に登場する、ハルピュイア（女の顔と鳥の体をもつ嵐の精）の一人です。名前は「足の速い者」という意味で、西風の神ゼピュロスの妻になり、英雄アキレウスの不死の馬、クサントスとバリオスを産んだと『イリアス』に語られます。",
-"secs": [],
+"secs": [["足速きハルピュイア","ポダルゲーは、ハルピュイアの一人で、名は「足の速い者」という意味です。ホメロス『イリアス』第16巻によれば、西風ゼピュロスとの間に、アキレウスの、不死の馬、クサントスとバリオスを、生みました。"]],
 "rel": [["ゆかりの存在",[["ハルピュイア","同じ種族","harpuia"]]]],
 "src": "ホメロス『イリアス』16歌、日本語版Wikipedia「ポダルゲー」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Greek mythological painting with gold accents, dignified and luminous, Podarge, a harpy with a woman's face and swift bird wings gliding over a stormy plain with two immortal horses galloping below, dramatic, original design not based on any manga, anime, film or game, no text. --ar 3:4",

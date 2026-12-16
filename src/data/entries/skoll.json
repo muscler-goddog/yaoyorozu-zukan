@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "北欧神話に登場する、太陽を追い続ける狼です。『古エッダ』では、巨人族の狼として、天空で太陽の女神ソールを追い、月を追う兄弟の狼ハティとともに語られます。世界の終末ラグナロクのとき、ついに太陽に追いついて飲みこみ、世界が闇に包まれるとされます。",
-"secs": [],
+"secs": [["太陽を追う狼","スコルは、北欧神話で、天空の、太陽を追う、狼です。『ギュルヴィたぶらかし』によれば、太陽の女神ソールを、追い続けます。"],["ラグナロク","世界の終わりのラグナロクで、スコルは、太陽を、呑み込むと、予言されています（『巫女の予言』）。"]],
 "rel": [["ゆかりの存在",[["ソール","追いかける太陽","sol_norse"],["マーニ","ハティが追う月","mani_norse"]]]],
 "src": "『古エッダ』『巫女の予言』『グリームニルの歌』、日本語版Wikipedia「スコル」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Norse mythological painting in the style of 19th-century Nordic romanticism, a huge pale wolf chasing a blazing sun across a dark sky, snowy peaks below, dramatic, original design not based on any manga, anime, film or game, no text. --ar 3:4",

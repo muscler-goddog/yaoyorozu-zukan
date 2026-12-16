@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ゾロアスター教の、火のヤザタです。名前は聖なる火そのものも指します。真理（アシャ）を守り、火は神の光を運び、真実を試し、最後に溶けた金属で行われる試練の担い手でもあります。祈りでは、アフラ・マズダーの子と呼ばれ、アルダウィヒシュトを助けます。のちの神官の分類では、火は五つに分けられます。『ザムヤド・ヤシュト』では、栄光（ホワルナー）をめぐり、三つの口の竜アジ・ダハーカと争います。竜が火を消すと脅すと、火は退き、続いて竜が栄光をつかもうとすると、火は内側から焼くと脅し、竜も退きました。栄光は海ヴォルカシャに入り、バルズ・ヤザドが取ります。",
-"secs": [],
+"secs": [["火の神","アータルは、ゾロアスター教の、火の、神格で、『アヴェスター』では、アフラ・マズダーの、息子と、呼ばれます。火は、真理（アシャ）を、象徴するとされ、拝火神殿で、守られます。"]],
 "rel": [["ゆかりの存在",[["アフラ・マズダー","父とされる神","ahuramazda"],["アジ・ダハーカ","争う竜","azidahaka"],["フワルナー","争う栄光","khvarenah"]]]],
 "src": "『ザムヤド・ヤシュト』、『アータシュ・ニヤーイシュ』、英語版Wikipedia「Atar」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Persian relief style with warm stone and gold accents, dignified, Atar, the Zoroastrian yazata of fire as a radiant flame on a fire altar in a Persian temple, original design not based on any manga, anime, film or game, no text. --ar 3:4",

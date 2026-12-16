@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アステカで風を神格化した神です。ケツァルコアトルが風の神として現れるときの姿とされ、くちばしのような仮面をつけた姿で表されます。雨を連れてくる風を吹かせ、太陽が動くようにする力をもつとされました。風の神の神殿は、風を妨げないように円形に作られたといわれます。",
-"secs": [],
+"secs": [["風の神","エエカトルは、アステカの、風の神で、ケツァルコアトルの、一つの、姿とされます。名は、ナワトル語で「風」を、意味します。円形の、神殿で、祀られ、雨を、運ぶ風とも、考えられました。"]],
 "rel": [["ゆかりの存在",[["ケツァルコアトル","同一視される神","quetzalcoatl"]]]],
 "src": "『フィレンツェ写本』、日本語版Wikipedia「エエカトル」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Aztec codex-inspired mythological painting with gold and turquoise accents, Ehecatl, an Aztec wind god with a duck-bill mask swirling wind spirals around a circular temple, blue sky and clouds, dynamic, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "古代シュメールの女神で、英雄ギルガメシュの母とされます。名前は「野牛の貴婦人」という意味で、ウルクの王ルガルバンダの妻です。『ギルガメシュ叙事詩』では、息子の見た夢を解き明かし、親友エンキドゥを養子に迎えて、旅立つ二人を導く賢い母として描かれます。",
-"secs": [],
+"secs": [["ギルガメシュの母","ニンスンは、シュメールの、女神で、ギルガメシュの、母とされます。名は、「野牛の、貴婦人」と、訳されます。"],["夢解き","『ギルガメシュ叙事詩』では、息子の夢を、解き、エンキドゥを、養子として、受け入れる、賢い母として、登場します。"]],
 "rel": [["ゆかりの存在",[["ギルガメシュ","息子","gilgamesh"]]]],
 "src": "『ギルガメシュ叙事詩』、日本語版Wikipedia「ニンスン」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Mesopotamian relief style painting with gold accents, Ninsun, a wise goddess with a horned crown interpreting a dream beside a young king in a Uruk palace, lapis and gold tones, original design not based on any manga, anime, film or game, no text. --ar 3:4",

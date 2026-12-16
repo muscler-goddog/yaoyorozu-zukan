@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "メソポタミアの女神で、エンキ（エア）の妻です。ほかの性格は、はっきりしませんが、儀礼的な浄めや祓いに関わり、エンキに祈願者のとりなしをし、悪霊に対しても呼ばれたと考えられています。名前は、「王子（エンキ）の大いなる妻」を意味し、ダムキナは後の形で、古くはダムガルヌナと呼ばれ、フルリ語ではタプキナです。ナンシェ、アサルヒ、マルドゥク、エンビルルの母とされ、『エヌマ・エリシュ』では、マルドゥクの母として登場します。エリドゥとマルギウムで崇拝され、ニップル、シッパル、カルフでも祀られました。ヒッタイトの条約の証人リストや、ヤズルカヤの神殿にも名が現れます。",
-"secs": [],
+"secs": [["エアの妃","ダムキナは、メソポタミアの、知恵と、水の神、エア（エンキ）の、妻です。『エヌマ・エリシュ』によれば、のちの、バビロンの主神、マルドゥクを、生んだ、母です。"]],
 "rel": [["ゆかりの存在",[["エンキ","夫","enki"],["マルドゥク","子","marduk"]]]],
 "src": "『エヌマ・エリシュ』、ザメ賛歌、英語版Wikipedia「Damkina」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Mesopotamian cylinder-seal style relief with warm clay and gold accents, dignified, Damkina, the Mesopotamian goddess consort of Enki seated beside flowing water in a temple of Eridu, original design not based on any manga, anime, film or game, no text. --ar 3:4",

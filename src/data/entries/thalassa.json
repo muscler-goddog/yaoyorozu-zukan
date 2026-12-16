@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "海そのものを神格化した女神です。名前はギリシャ語で「海」を意味します。ヒュギーヌスの『神話集』では、アイテールとヘメラーの娘とされ、魚たちの母とされました。海を司る神としては、ポントスやポセイドンなどが知られますが、タラッサは資料が限られ、伝承は多くありません。",
-"secs": [],
+"secs": [["海を指すことば","タラッサは、ギリシャ語で「海」を意味する言葉で、その擬人化も、あります。クセノポン『アナバシス』では、苦難の行軍を、続けたギリシャの傭兵たちが、黒海を、見て、「タラッタ、タラッタ（海だ、海だ）」と、叫んだ場面が、有名です。"]],
 "rel": [["ゆかりの存在",[["ポセイドン","海の神","poseidon"],["ポントス","海の原初神","pontus"]]]],
 "src": "ヒュギーヌス『神話集』序、日本語版Wikipedia「タラッサ」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Greek mythological painting with gold accents, dignified and luminous, Thalassa, a primordial sea goddess with flowing blue hair merging into waves, fish swimming around her, dawn light on the Aegean, original design not based on any manga, anime, film or game, no text. --ar 3:4",

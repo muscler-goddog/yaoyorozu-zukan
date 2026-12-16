@@ -16,7 +16,7 @@
 "cards": [["道","道を開く旗","古代エジプトの祈り","#6a6a6a"],["健","健康","心と体","#3f9b3a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "名前は「道を開く者」の意味です。祭りの行列や王の遠征の先頭に旗としてかかげられ、戦いの道を開くとされました。死者を冥界へ導く神でもあり、アヌビスとよく似た姿ですが、別の神です。",
-"secs": [],
+"secs": [["道を開く者","ウプウアウトは、古代エジプトの、神で、名は、「道を、開く者」を、意味します。狼、あるいは、山犬の姿で、表されます。王の行列の、先導を、務め、アビドスの、祭礼で、重要な役割を、果たしました。"]],
 "rel": [["ゆかりの存在",[["アヌビス","よく似たジャッカルの神","anubis"],["オシリス","行列で先導した神","osiris"]]]],
 "src": "古代エジプトの神殿碑文・『死者の書』、大英博物館・メトロポリタン美術館の収蔵品解説。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Egyptian art style painting with gold and lapis, Wepwawet, a standing grey jackal-headed Egyptian warrior god holding a mace and bow at the head of a procession, original design not based on any manga, anime, film or game, no text. --ar 3:4",
