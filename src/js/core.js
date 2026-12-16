@@ -11,8 +11,9 @@ const AMZ_TAG="yaoyorozu01-22";
 const AMZ_ITEMS=[{name:"小判猫 招き猫 6号 右手（常滑焼）",asin:"B00DRRRJOS"}];
 const AMZ_BY_ID={};
 const amzUrl=it=>it.url||`https://www.amazon.co.jp/dp/${encodeURIComponent(it.asin)}?tag=${encodeURIComponent(AMZ_TAG)}`;
+const amzImg=it=>it.img||(it.asin?`https://ws-fe.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=${encodeURIComponent(it.asin)}&Format=_SL250_&ID=AsinImage&MarketPlace=JP&ServiceVersion=20070822&WS=1&tag=${encodeURIComponent(AMZ_TAG)}&language=ja_JP`:"");
 const amzMarkup=e=>{const l=(AMZ_BY_ID[e&&e.id]||AMZ_ITEMS).filter(it=>it&&(it.url||it.asin));if(!l.length)return"";
- return `<section class="band amz"><div class="wrap"><div class="box"><h3><span>関連商品</span></h3><ul>${l.map(it=>`<li><a href="${esc(amzUrl(it))}" target="_blank" rel="sponsored noopener">${esc(it.name||"Amazonで見る")}（Amazon.co.jp）</a></li>`).join("")}</ul><p class="note">当サイトはAmazonアソシエイト・プログラムの参加者です。Amazon.co.jpを宣伝しリンクすることによって紹介料を獲得しています。</p></div></div></section>`};
+ return `<section class="band amz"><div class="wrap"><div class="box"><h3><span>関連商品</span></h3><ul>${l.map(it=>{const u=esc(amzUrl(it)),im=amzImg(it),nm=esc(it.name||"Amazonで見る");return `<li class="amz-card">${im?`<a class="amz-img" href="${u}" target="_blank" rel="sponsored noopener"><img src="${esc(im)}" alt="${nm}" loading="lazy" onerror="this.parentNode.remove()"></a>`:""}<a class="amz-name" href="${u}" target="_blank" rel="sponsored noopener">${nm}</a><a class="amz-btn" href="${u}" target="_blank" rel="sponsored noopener">Amazonで見る</a></li>`}).join("")}</ul><p class="note">当サイトはAmazonアソシエイト・プログラムの参加者です。Amazon.co.jpを宣伝しリンクすることによって紹介料を獲得しています。</p></div></div></section>`};
 
 /* ---------- data ---------- */
 /* 共有の一覧・注記（RJP・MNOTE など）は src/data/shared.json に移した（js/data.js が読み込む） */
