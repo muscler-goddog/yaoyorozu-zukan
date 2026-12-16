@@ -3765,6 +3765,12 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "seonangsin":()=>kz("seonangsin","#0c0a08","#3a2c1c","#f8ecd8","境"),
 "herotwins":()=>kz("herotwins","#0c0a08","#3a2c1c","#f8ecd8","双"),
 "hunhunahpu":()=>kz("hunhunahpu","#0c0a08","#3a2c1c","#f8ecd8","父"),
-"illapa":()=>kz("illapa","#0c0a08","#3a2c1c","#f8ecd8","雷")
+"illapa":()=>kz("illapa","#0c0a08","#3a2c1c","#f8ecd8","雷"),
+"olokun":()=>kz("olokun","#0c0a08","#3a2c1c","#f8ecd8","海"),
+"papalegba":()=>kz("papalegba","#0c0a08","#3a2c1c","#f8ecd8","路"),
+"baronsamedi":()=>kz("baronsamedi","#0c0a08","#3a2c1c","#f8ecd8","墓"),
+"unkulunkulu":()=>kz("unkulunkulu","#0c0a08","#3a2c1c","#f8ecd8","葦"),
+"mwari":()=>kz("mwari","#0c0a08","#3a2c1c","#f8ecd8","雨"),
+"amadioha":()=>kz("amadioha","#0c0a08","#3a2c1c","#f8ecd8","雷")
 };
 
