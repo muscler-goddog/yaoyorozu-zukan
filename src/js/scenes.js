@@ -3743,6 +3743,11 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "mehen":()=>kz("mehen","#0c0a08","#3a2c1c","#f8ecd8","環"),
 "aker":()=>kz("aker","#0c0a08","#3a2c1c","#f8ecd8","獅"),
 "banebdjedet":()=>kz("banebdjedet","#0c0a08","#3a2c1c","#f8ecd8","羊"),
-"hatmehit":()=>kz("hatmehit","#0c0a08","#3a2c1c","#f8ecd8","魚")
+"hatmehit":()=>kz("hatmehit","#0c0a08","#3a2c1c","#f8ecd8","魚"),
+"virabhadra":()=>kz("virabhadra","#040e08","#1a4a2a","#c8f0d8","怒"),
+"shitala":()=>kz("shitala","#040e08","#1a4a2a","#c8f0d8","冷"),
+"dattatreya":()=>kz("dattatreya","#040e08","#1a4a2a","#c8f0d8","導"),
+"jatayu":()=>kz("jatayu","#040e08","#1a4a2a","#c8f0d8","鷲"),
+"jambavan":()=>kz("jambavan","#040e08","#1a4a2a","#c8f0d8","熊")
 };
 

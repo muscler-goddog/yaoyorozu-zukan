@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "創造神ブラフマーの子で、多くの娘の父です。娘のサティーがシヴァと結婚したことを快く思わず、自分の祭儀にシヴァを招かずに侮辱しました。それを苦にサティーが命を絶ったことで、怒ったシヴァの眷属に首をはねられ、のちに山羊の頭を授けられてよみがえったと語られます。",
 "secs": [["ヒンドゥー教","ヒンドゥー教の神々の物語は、聖典や地域によってさまざまに語られます。"]],
-"rel": [["ゆかりの存在",[["サティー","娘","sati"],["シヴァ","娘の夫","shiva"],["ブラフマー","父","brahma"]]]],
+"rel": [["ゆかりの存在",[["サティー","娘","sati"],["シヴァ","娘の夫","shiva"],["ブラフマー","父","brahma"],["ヴィーラバドラ","日本の神","virabhadra"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ダクシャ, Hindu deity in classical Indian painting style, 山羊の頭, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵"],["おごり","怒り"]],
