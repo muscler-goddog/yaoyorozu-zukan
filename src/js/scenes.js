@@ -3790,6 +3790,10 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "vishap":()=>kz("vishap","#0c0a08","#3a2c1c","#f8ecd8","龍"),
 "hiisi":()=>kz("hiisi","#0c0a08","#3a2c1c","#f8ecd8","森"),
 "tuonetar":()=>kz("tuonetar","#0c0a08","#3a2c1c","#f8ecd8","闇"),
-"kivutar":()=>kz("kivutar","#0c0a08","#3a2c1c","#f8ecd8","痛")
+"kivutar":()=>kz("kivutar","#0c0a08","#3a2c1c","#f8ecd8","痛"),
+"tabiti":()=>kz("tabiti","#0c0a08","#3a2c1c","#f8ecd8","火"),
+"akana":()=>kz("akana","#0c0a08","#3a2c1c","#f8ecd8","水"),
+"tepegoz":()=>kz("tepegoz","#0c0a08","#3a2c1c","#f8ecd8","眼"),
+"tulpar":()=>kz("tulpar","#0c0a08","#3a2c1c","#f8ecd8","馬")
 };
 
