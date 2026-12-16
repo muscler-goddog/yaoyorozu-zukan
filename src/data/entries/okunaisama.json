@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "東北の旧家にまつられる家の神です。柳田国男の『遠野物語』には、ある家で田植えの人手が足りず困っていると、見知らぬ小さな子どもが現れて手伝い、夕方に姿を消したので、家の中を探すとオクナイサマの像の足が泥だらけだった、という話が記されています。オシラサマとともにまつられることもあります。",
-"secs": [],
+"secs": [["家の神","オクナイサマは、東北地方、特に、岩手県の、旧家で、祀られる、家の神です。柳田國男『遠野物語』にも、登場します。"],["信仰","奥座敷や、納戸に、祀られ、蚕や、家の、繁栄、子どもの、守りなどに、関わると、信じられました。"],["心に寄せて","家の、奥に、静かに、祀られる、神は、日々、暮らしを、見守る、存在への、素朴な、感謝を、表しています。"]],
 "rel": [["ゆかりの存在",[["オシラサマ","ともにまつられる家の神","oshirasama"],["座敷童子","遠野の家に現れる存在","zashiki"]]]],
 "src": "柳田国男『遠野物語』（1910年）、東北地方の民間信仰資料。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Okunaisama, a small cloth-wrapped wooden household deity in an old Tohoku farmhouse alcove, its feet muddy from the rice paddies, soft lamplight, original design not based on any manga, anime, film or game, no text. --ar 3:4",

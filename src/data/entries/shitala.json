@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "天然痘を司る、北インドの女神です。名前は、サンスクリットで「冷たさ」「冷やす者」を意味し、熱からの救いを表します。パールヴァティーの化身または一側面とされ、痘瘡、腫れ物、膿疱、熱を癒やすと信じられます。箕を冠にした若い乙女の姿で、ロバに乗り、短い箒と、冷たい水の壺を持ちます。熱の阿修羅ジュヴァラースラが従者として描かれることがあります。シータラー・アシュタミーなどの祭りでは、前夜に作った冷たい食事を取る家庭があり、南インドでは、マーリアンマンと同一視されます。",
-"secs": [],
+"secs": [["疱瘡の女神","シータラーは、インドで、天然痘などの、熱病を、司ると、信じられた、女神です。名は、「冷やす者」を、意味します。"],["祀り","北インドや、ベンガルで、祀られ、箒、水瓶、箕を、持ち、ロバに、乗る姿で、描かれます。病を、もたらす、と同時に、鎮める、女神として、拝まれました。"],["心に寄せて","病気や、不安を、遠ざけたいと、願う気持ちが、女神の、姿に、なりました。どの時代も、人は、互いの、無事を、祈ってきたのだと、感じます。"]],
 "rel": [["ゆかりの存在",[["パールヴァティー","化身とされる女神","parvati"]]]],
 "src": "『スカンダ・プラーナ』、『デーヴィー・マーハートミヤ』、英語版Wikipedia「Shitala」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style with rich vermilion, gold and deep blue, ornate borders, Shitala, the Hindu goddess of smallpox on a donkey with a broom, a pot of cool water and neem branches, original design not based on any manga, anime, film or game, no text. --ar 3:4",

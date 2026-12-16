@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『日本書紀』推古天皇紀に、599年に大和を中心とする大地震があり、そのあと諸国に「地震神（なゐのかみ）」をまつらせたと記されています。「なゐ」は地震のことで、これは一柱の神の名ではなく、地震をつかさどる神のはたらきを表したものと考えられています。のちに鹿島神宮の要石の伝えから、建御雷神が地震をおさえる神とされるようにもなりました。",
-"secs": [],
+"secs": [["地震の神","なゐの神は、地震を、司る、神です。「なゐ」は、古い、日本語で、大地や、地震を、指します。"],["要石","茨城県の、鹿島神宮の、要石が、地中の、鯰を、押さえている、という、信仰が、江戸時代に、広まりました。揺れる、大地に、祈る、気持ちは、日頃から、備える、大切さにも、つながります。"]],
 "rel": [["ゆかりの神",[["建御雷神","のちに地震をおさえる神とされた","takemikazuchi"]]]],
 "src": "『日本書紀』（720年）。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Nai no Kami, a solemn spirit of the earth calming a trembling land, cracked ground closing beneath ancient villagers praying, dust and light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

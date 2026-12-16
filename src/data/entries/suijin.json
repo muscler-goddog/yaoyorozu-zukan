@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "水（おもに淡水）に関する神の総称です。川や泉、池、井戸、用水路などに宿るとされ、地域ごとに蛇や龍、女神、河童などさまざまな姿で語られてきました。稲作に欠かせない水の恵みを願って、豊作や雨乞いの祈りがささげられるいっぽう、洪水や水難から守ってほしいという願いもこめられています。個々の水の神には、弥都波能売神、罔象女神などが知られます。",
-"secs": [],
+"secs": [["水を守る神","水神は、川や、井戸、池、田の、水を、守る、神の、総称です。日本各地で、祀られ、蛇、河童、龍などが、姿として、語られます。"],["信仰","農耕に、水は、欠かせず、田の、水口に、供え物を、して、祈る、風習が、各地に、見られます。毎日、当たり前に、使う水に、感謝する、気持ちを、思い出させる、信仰です。"]],
 "rel": [["ゆかりの存在",[["龍神","水と雨の神","ryujin"],["瀬織津姫","川の流れで祓う女神","seoritsu"],["水分神","田に水を分け配る神","mikumari"]]]],
 "src": "日本語版Wikipedia「水神」、日本の民間信仰の資料。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, a clear mountain spring flowing past a small stone shrine, a faint dragon shape in the mist, serene, original design not based on any manga, anime, film or game, no text. --ar 3:4",

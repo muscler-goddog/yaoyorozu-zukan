@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "八重山諸島の豊年祭の夜、聖なる森から現れて集落を回り、豊作をもたらすとされる来訪神です。赤い面のアカマタと黒い面のクロマタが一対で、草木で全身をおおった大きな姿をしています。祭りは撮影や記録、内容を外に語ることが厳しく禁じられた秘祭で、詳しいことはあまり伝えられていません。",
-"secs": [],
+"secs": [["八重山の来訪神","アカマタ・クロマタは、沖縄の、八重山地方の、集落で、行われる、秘祭に、登場する、来訪神です。豊年祭の、頃に、あの世から、訪れる、神と、考えられています。"],["秘儀","仮面や、植物で、全身を、覆う、神の、姿は、撮影や、記録が、制限され、集落の、内部の、人々の、間で、受け継がれてきました。"],["心に寄せて","見せない、語らないという、形で、守られてきた、祈りは、共同体の、静かな、信頼を、感じさせます。"]],
 "rel": [["ゆかりの存在",[["ニライカナイ","豊かさが来る他界","niraikanai"],["パーントゥ","同じく沖縄の来訪神","paantu"]]]],
 "src": "八重山諸島の豊年祭の伝承、沖縄の民俗資料。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Two tall leaf-covered visiting deities with red and black masks emerging from a sacred grove at night, torches, mysterious and respectful, original design not based on any manga, anime, film or game, no text. --ar 3:4",

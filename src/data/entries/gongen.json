@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "日本の神につけられる神号（尊称）の一つで、仏や菩薩が、日本の神という「仮の姿」でこの世に現れたとする本地垂迹の考え方にもとづきます。「権」は「仮」の意味で、熊野権現、蔵王権現、白山権現、秋葉権現のように、山岳信仰の神などに用いられました。江戸時代には徳川家康が「東照大権現」として祀られています。明治の神仏分離で権現の名は多くが改められましたが、いまも通称として残っています。",
-"secs": [],
+"secs": [["仏が神となった姿","権現は、仏や、菩薩が、日本の、神の姿を、借りて、現れたとする、考え（本地垂迹説）による、呼び名です。"],["各地の権現","熊野権現、蔵王権現、白山権現など、多くの、権現が、山岳信仰や、修験道と、結びつきました。明治の、神仏分離で、多くは、神社の、名に、改められました。"],["心に寄せて","異なる、信仰が、重なり、ひとつの、祈りに、なった、歴史は、互いを、受け入れる、日本の、信仰の、柔らかさを、感じさせます。"]],
 "rel": [["ゆかりの存在",[["蔵王権現","権現の代表例","zaogongen"],["熊野大神","熊野の権現","kumano"],["白山権現","白山の権現","hakusan"],["愛宕権現","愛宕の権現","atago"]]]],
 "src": "日本語版Wikipedia「権現」、神仏習合の資料。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, a wrathful mountain deity in flames standing on a rocky peak with a luminous Buddha image behind him, solemn and powerful, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "能登半島の集落に、正月や節分のころ現れる来訪神です。囲炉裏にあたってばかりいるとできる火だこ（アマメ）をはぎ取りに来るとされ、怠け者をいましめ、家に福をもたらします。なまはげと同じ考え方をもつ行事で、ユネスコ無形文化遺産「来訪神」の一つです。",
-"secs": [],
+"secs": [["能登の来訪神","アマメハギは、石川県の、能登地方で、行われる、来訪神の、行事です。仮面を、つけた、神が、家々を、訪れます。"],["ユネスコの無形文化遺産","アマメハギは、「来訪神：仮面・仮装の、神々」の、一つとして、2018年に、ユネスコの、無形文化遺産に、登録されました。"],["心に寄せて","冬の、囲炉裏で、できる、火斑（アマメ）を、剥ぎ、怠け心を、戒める、という、いわれの、行事は、新しい年への、気持ちの、切り替えを、思わせます。"]],
 "rel": [["ゆかりの存在",[["なまはげ","同じ考え方の来訪神","namahage"]]]],
 "src": "能登のアマメハギの伝承、文化庁の資料。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Amamehagi, masked visiting deities with tengu and demon faces holding wooden chisels at the door of an old Noto house in winter, original design not based on any manga, anime, film or game, no text. --ar 3:4",

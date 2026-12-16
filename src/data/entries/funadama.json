@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "漁船や商船に宿り、船と乗り手を守ると信じられてきた神です。船をつくるときに帆柱の下などにご神体を納めてまつり、女性の髪の毛や人形、銭、さいころなどがご神体とされました。船霊が鈴のような音を立てる「船霊がいさむ」ことは、大漁や嵐の前触れと受けとめられました。",
-"secs": [],
+"secs": [["船の守護神","船玉神は、船の、安全を、守る、神です。船霊と、呼ばれ、多くの、船で、祀られました。"],["御神体","船の、帆柱の、下などに、女性の、髪、人形、さいころ、銭などを、納めて、祀る、風習が、各地に、伝わります。"],["心に寄せて","航海の、無事を、祈る、人々の、切実な、思いが、船に、宿る、神として、形に、なりました。"]],
 "rel": [["ゆかりの存在",[["住吉三神","航海の神","sumiyoshi"],["金毘羅","航海安全の神","konpira"]]]],
 "src": "日本の漁村・海運の民俗資料（柳田国男『海上の道』ほか）。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Funadama, a small sacred shrine box hidden beneath the mast of a wooden fishing boat glowing softly at dawn on calm seas, original design not based on any manga, anime, film or game, no text. --ar 3:4",

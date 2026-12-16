@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "十大マハーヴィディヤーの第7の女神で、寡婦の女神です。煙のようにやせた姿で、馬のいない戦車に乗り、旗に鴉の印をつけます。マハーヴィディヤーは、後プラーナ期の6世紀ごろに、シャークタ派のバクティ運動のなかで成立した女神群です。",
-"secs": [],
+"secs": [["煙の女神","ドゥーマーヴァティーは、十大マハーヴィディヤーの一人で、名は、「煙に、満ちた者」を、意味します。寡婦の、老女の、姿で、烏を、描いた、旗の、車に、乗ると、語られます。"],["孤独と無常","白い、衣を、まとい、乱れ髪の、姿は、貧しさや、孤独、無常などを、象徴すると、説かれます。ほかの、女神の、華やかな、姿と、対照的です。"],["心に寄せて","孤独や、欠けた部分も、含めて、ひとつの、姿として、受け止めようとする、女神です。寂しい日にも、自分を、責めなくて、よいと、感じさせます。"]],
 "rel": [["ゆかりの存在",[["カーリー","同じ十大の女神","kali"]]]],
 "src": "キンズレー『神的な女性の密教的ヴィジョン』（1997年）、英語版Wikipedia「Mahavidyas」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style with rich vermilion, gold and deep blue, ornate borders, Dhumavati, the smoky gaunt widow goddess in a horseless chariot with a crow banner, original design not based on any manga, anime, film or game, no text. --ar 3:4",

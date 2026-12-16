@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『日本書紀』で、景行天皇が九州からの帰りに「あの山に神はおられるか」とたずねたところ、水沼の県主・猿大海が「この地方に女神がいます。名を八女津媛といい、いつも山の中におられます」と答えたと記される女神です。これが福岡県八女の地名の始まりとされます。",
-"secs": [],
+"secs": [["八女の山の女神","八女津媛は、『日本書紀』の、景行天皇の、記事に、登場する、女神です。九州の、八女の、山中に、いて、天皇が、巡幸の際に、その、存在を、告げられたと、語られます。八女（福岡県）の、地名の、由来を、語る、伝承とも、結びつけられます。"],["心に寄せて","山の、静けさの、中に、人々が、感じとった、神の、気配は、自然を、敬う、日本人の、心の、源を、感じさせます。"]],
 "rel": [],
 "src": "『日本書紀』（720年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Yametsuhime, a mysterious mountain goddess dwelling deep in layered green peaks of Yame, tea fields and mist, original design not based on any manga, anime, film or game, no text. --ar 3:4",
