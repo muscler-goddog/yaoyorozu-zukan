@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "中世ヨーロッパの武勲詩『エイモンの四人の息子』に登場する、魔法の馬です。必要に応じて、一人から四人の兄弟を背に乗せられるよう、体の大きさを変えられました。皇帝シャルルマーニュに捕らえられ、石臼をつけて川に投げ込まれましたが、岩を砕いて逃げ、森に姿を消したと語られます。",
-"secs": [],
+"secs": [["四人兄弟を乗せた馬","バヤールは、フランスの、武勲詩『エイモン公の、四人の、息子』に、登場する、魔法の、馬です。四人の、兄弟を、一度に、乗せる、大きさに、変わると、語られます。"],["最期","のちに、シャルルマーニュ（カール大帝）に、捕らえられ、川に、沈められた、と、語られます。"],["心に寄せて","兄弟を、乗せて、走る、馬の、姿は、家族や、仲間を、背負う、支えの、尊さを、思わせます。"]],
 "rel": [],
 "src": "『エイモンの四人の息子』、日本語版Wikipedia「バヤール」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, a great bay stallion with a flowing mane carrying four armored brothers on his back across a medieval river valley at dawn, illuminated manuscript style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

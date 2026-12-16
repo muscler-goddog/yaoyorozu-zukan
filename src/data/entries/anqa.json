@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "アラブの伝承に出てくる、巨大で賢い鳥です。非常に美しく色鮮やかで、長い首、人間の顔、四対の翼をもち、あらゆる生き物にどこか似ているとされ、首には首輪のような白い模様があります。遠くへ飛び、何世紀かに一度だけ現れるといいます。9世紀の『預言の証拠』では、ソロモン王の運命観に異を唱える鳥として登場し、カズウィーニーは、教訓や道徳的な助言をする、賢い鳥と述べます。約1,700年生き、500歳で交尾し、卵の中で雛が125年とどまるといわれ、象や大魚など、大きな生き物だけを狩ります。カズウィーニーは、カーフ山や、赤道の南の海にある、たどり着けない島に置いています。",
-"secs": [],
+"secs": [["アラブの幻の鳥","アンカーは、アラブの、伝承の、巨大な、鳥で、ペルシャの、シームルグと、似た、存在です。人々から、遠く、離れた、山に、住むと、語られます。"],["伝説","預言者ムハンマドの、時代に、人々を、襲い、神に、罰せられた、など、さまざまな、伝承が、残ります。手の届かない、遠くに、いる、存在は、私たちの、想像を、広げてくれます。"]],
 "rel": [["ゆかりの存在",[["ルフ","同じアラブの巨鳥","rukh"],["シームルグ","近いペルシアの霊鳥","simurgh"]]]],
 "src": "『預言の証拠』、カズウィーニー『被造物の驚異』、英語版Wikipedia「Anqa」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, a colourful bird with a human face, a long neck and four pairs of wings alighting on a mountain peak, Persian miniature style, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

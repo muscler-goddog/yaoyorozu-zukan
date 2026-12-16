@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ガロ・ローマ時代の癒やしの女神で、癒やしの湧き水と結びついていました。ガリア中東部とドナウ川沿いで祀られ、とくにモーゼル渓谷のトレウェリ人に崇められました。蛇を持ち、ときに卵の鉢を持つ像で表され、アポロ・グラヌスなどガリアのアポロと対にされることが多い女神です。名前は、ガリア語の「星」に由来すると考えられます。",
-"secs": [],
+"secs": [["癒しの女神","シローナは、ガリアやゲルマニアで、祀られた、女神で、泉や、温泉と、結びつく、癒しの、神です。「星」と、結びつける、解釈も、あります。"],["アポロとともに","ローマ時代の、碑文では、アポロ・グランヌスと、並べて、祀られ、蛇や、卵を、持つ、姿で、描かれます。湯に、浸かって、ほっとする、感覚は、昔も、今も、心を、癒す、身近な、方法です。"]],
 "rel": [["ゆかりの存在",[["アポロン","対にされた神","apollo"],["ヒュギエイア","似た癒やしの女神","hygieia"]]]],
 "src": "英語版Wikipedia「Sirona (goddess)」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Celtic manuscript illumination style with interlace knotwork, deep green, gold and silver, Sirona, Gallo-Roman healing goddess holding a serpent and a bowl of eggs at a spring sanctuary with stone basins, original design not based on any manga, anime, film or game, no text. --ar 3:4",

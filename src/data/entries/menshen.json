@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "家の門に貼って、邪気を払う神です。もとは、漢代の一対の神、神荼と鬱塁で、その名や像を桃の木の板に描いて門に付けました。唐代以降は、秦叔宝と尉遅恭が、最も一般的な門神になり、今も続きます。『西遊記』第10回には、竜の霊から門を守った二人の肖像を、太宗が門に貼らせた話があります。武の門神は邪を払い、文の門神は、福と幸運を招くとされます。印刷した像を、ふつう旧正月に取り替え、二人が向き合うように貼ります。",
-"secs": [],
+"secs": [["門の守り神","門神は、中国で、家の、門や、扉を、守る、神です。邪鬼を、払う、神として、春節に、新しい、絵を、貼る、風習が、あります。"],["秦叔宝と尉遅恭","唐の、太宗が、悪夢に、悩んだ時、将軍の、秦叔宝（秦瓊）と、尉遅恭が、門を、守り、安眠できた、という、伝承が、広く、知られます。"],["心に寄せて","家の、入口を、守る、神の、絵に、願う、気持ちは、家族の、無事を、思う、安らぎです。"]],
 "rel": [],
 "src": "『西遊記』第10回、クラート編『道教百科』、英語版Wikipedia「Door god」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Chinese ink and mineral-pigment painting style with vermilion, gold and jade green, Chinese door gods Qin Shubao and Yuchi Gong in armor facing each other on paired doors at New Year, original design not based on any manga, anime, film or game, no text. --ar 3:4",

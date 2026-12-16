@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アイルランド神話の女性で、『エーディンへの求婚』の主人公です。トゥアハ・デ・ダナーンのミディルの妻になりますが、前妻フーアムナハの嫉妬で、水たまり、虫、緋色の蠅に変えられます。蠅は長く風に吹き飛ばされたあと、飲み物と一緒に飲まれ、最初の誕生から千十二年後に人として生まれ直しました。のちに大王エオヒドの妻になり、ミディルは、ゲームに勝って、彼女を連れ去ろうとします。「世界で最も美しい女性」と描かれます。",
-"secs": [],
+"secs": [["エーディンの物語","エーディンは、アイルランドの、神話『エーディンへの、求婚』に、登場する、女性です。妖精の、王ミディールに、愛され、人間の、王エオヒドに、嫁いだ、物語が、語られます。"],["転生","嫉妬した、ミディールの、妻に、蝶に、変えられ、のちに、人として、生まれ変わるなど、数度の、変身を、経ると、語られます。"],["心に寄せて","形を、変えても、愛を、探し続ける、物語は、形が、変わっても、続く、思いが、あると、信じさせます。"]],
 "rel": [["ゆかりの存在",[["ダグザ","同じ神族の長老","dagda"]]]],
 "src": "『エーディンへの求婚』、『ダー・デルガの館の崩壊』、英語版Wikipedia「Étaín」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Celtic manuscript illumination style with interlace knotwork, deep green, gold and silver, Etain transformed into a scarlet fly drifting on the wind above a green Irish hill, golden hair, silver comb and basin, original design not based on any manga, anime, film or game, no text. --ar 3:4",

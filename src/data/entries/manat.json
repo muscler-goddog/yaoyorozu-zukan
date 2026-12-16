@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "名前は「定め、分け前」を意味し、人の運命と死を司る女神とされました。メッカとメディナの間のクダイドに黒い石の聖所があり、とくにメディナの人々に崇められたと伝わります。クルアーン第53章では、アッラート、アル・ウッザーとともに名が挙げられています。",
-"secs": [],
+"secs": [["運命の女神","マナートは、イスラーム以前の、アラビアの、女神で、運命と、時を、司る、神として、信仰されました。『コーラン』第53章に、アッラート、ウッザーと、並びます。メッカと、メディナの、間に、あった、聖石が、神の、座と、信じられました。"],["心に寄せて","運命という、わからないものに、名を、与えて、向き合おうとした、人々の、思いを、感じます。"]],
 "rel": [["ゆかりの存在",[["アッラート","同じく名が挙げられる女神","allat"],["アル・ウッザー","同じく名が挙げられる女神","uzza"],["フバル","同じ時代のメッカの神","hubal"]]]],
 "src": "イブン・アル・カルビー『偶像の書』、クルアーン第53章、パルミラなどの碑文。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Painting inspired by ancient Arabian stone reliefs and desert landscapes, Manāt, a pre-Islamic Arabian goddess represented by a sacred stone in a desert sanctuary under stars, original design not based on any manga, anime, film or game, no text. --ar 3:4",

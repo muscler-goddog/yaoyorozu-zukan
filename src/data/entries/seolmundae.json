@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "済州島の巫俗に伝わる、創造の女神です。名前の「ハルマン」は、おばあさんを意味します。スカートに入れて運んだ土を海に注いで、済州島を作り、そのとき、約360のオルムができました。漢拏山も創り、欠けた山頂は山房山になったと伝えます。非常に背が高く、漢拏山を枕にしたとされます。五百人の息子のために作っていた粥の鍋に落ちて死に、嘆いた息子たちが、霊室の五百羅漢の岩になりました。18世紀の『表海録』『耽羅志』が、この伝承を記します。本土の対応する神は、マゴハルミです。",
-"secs": [],
+"secs": [["済州島の巨人","ソルムンデハルマンは、韓国の、済州島の、創世神話に、登場する、巨大な、女神です。島を、作り、漢拏山（ハルラ山）を、築いたと、語られます。"],["衣服","大きな、体で、土を、運び、島の、山や、丘を、形作りました。島の民に、衣服を、作ってやる、約束を、した話も、語られます。"],["心に寄せて","島を、作った、母なる、巨人の、物語は、故郷の、山を、見上げる、時の、あたたかい、気持ちに、つながります。"]],
 "rel": [],
 "src": "『表海録』、『耽羅志』、英語版Wikipedia「Seolmundae Halmang」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Korean minhwa folk painting style with bold mineral colors and soft ink lines, Seolmundae Halmang, the giant goddess of Jeju pouring soil from her skirt to form Hallasan and the oreum hills, original design not based on any manga, anime, film or game, no text. --ar 3:4",

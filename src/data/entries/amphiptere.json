@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "ヨーロッパの紋章学に使われる、翼のある蛇です。日の出のような明るい色の羽毛と、リンドヴルムに似た蛇の体をもち、前腕のほとんどが羽毛に覆われた、コウモリのような翼をもつといわれ、色は緑がかったものが多いとされます。全身が羽毛に覆われ、とげのある尾、鳥のような翼、くちばし状の鼻をもつ姿の描写もあります。ポティエ家の紋章や、トレーム公とジェーヴル公の紋章の支持者として使われました。",
-"secs": [],
+"secs": [["翼のある蛇","アンフィプテレは、翼を、持つ、蛇で、ヨーロッパの、紋章学や、動物誌に、登場します。羽毛の、翼を、持つとも、語られます。アステカの、ケツァルコアトルとの、類似が、論じられる、ことも、あります。"],["心に寄せて","翼を、持つ、蛇の、姿は、地を、這う、存在も、空を、目指す、ことが、できるという、想像力を、与えてくれます。"]],
 "rel": [["ゆかりの存在",[["リンドヴルム","似た蛇竜","lindworm"]]]],
 "src": "英語版Wikipedia「Amphiptere」、C・ローズ『巨人、怪物、竜の事典』（2000年）、フォックス＝デイヴィス『紋章学大全』。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, a feathered winged serpent without legs coiled on a heraldic shield, greenish plumage, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

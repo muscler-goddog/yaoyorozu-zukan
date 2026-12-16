@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "リトアニアの民話に登場する精霊です。火の尾をひいて空を飛ぶ雄鶏や小さな竜の姿で現れ、家の主人に穀物や金などを運んでくるとされます。ただし、その財産は近所の家から盗んだものとも語られ、手に入れた人が幸運と引きかえに悪事に加担することになる、という含みのある存在です。",
-"secs": [],
+"secs": [["リトアニアの家の精","アイトヴァラスは、リトアニアの、民間伝承に、登場する、家に、富を、運ぶ、精霊です。黒い、雄鶏や、龍の、姿で、現れると、いわれます。"],["家の守り","火の、尾を、引いて、空を、飛び、家に、入ると、穀物や、金銭を、運ぶと、語られます。"],["心に寄せて","家に、富を、もたらす、精霊の、話は、日々の、暮らしに、小さな、幸せを、願う、素朴な、気持ちを、映します。"]],
 "rel": [],
 "src": "リトアニアの民話、日本語版Wikipedia「アイトヴァラス」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, Aitvaras, a fiery rooster with a long blazing tail flying over a Lithuanian farmhouse at night carrying grain, folk art style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

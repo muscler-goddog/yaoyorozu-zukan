@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "キチェ・マヤの『ポポル・ヴフ』に語られる、英雄の双子です。父はフン・フナフプー、母はシュキックです。冥界シバルバーに呼び出され、王たちを球戯で破りました。ヴクブ・カキシュ（七のコンゴウインコ）を、策略で倒し、その息子たち、シパクナーとカブラカンも滅ぼします。シパクナーは偽のカニに誘われて山の下に埋められ、カブラカンは毒の肉を食べて穴に閉じ込められました。双子は、フナフプーが太陽に、シュバランケーが月に変わりました。",
-"secs": [],
+"secs": [["双子の英雄","フナフプーと、シュバランケーは、『ポポル・ヴフ』の、双子の、英雄で、父フン・フナフプーの、仇を、討つために、冥界に、挑みます。"],["球技","冥界の、王たちとの、球技で、知恵と、機転で、勝ち、のちに、太陽と、月に、なったと、語られます。"],["心に寄せて","力が、強い、相手にも、知恵と、協力で、立ち向かう、物語は、二人で、乗り越える、心強さを、教えてくれます。"]],
 "rel": [["ゆかりの存在",[["イシュキック","母","ixquic"],["シバルバー","戦った冥界","xibalba"],["カブラカン","倒した相手","cabrakan"]]]],
 "src": "『ポポル・ヴフ』、英語版Wikipedia「Hero Twins」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Maya codex and painted vase style with warm ochre, jade green and cinnabar, The Maya Hero Twins Hunahpu and Xbalanque playing the ballgame against the lords of Xibalba, original design not based on any manga, anime, film or game, no text. --ar 3:4",

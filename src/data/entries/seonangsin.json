@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "朝鮮の、村の守護神です。村、境界、戦いと結びつき、病気や災いから守り、幸運と豊かさをもたらすと考えられました。神は、石塔、大きな石、家、聖なる木などの「ソナンダン」に宿るとされ、旅人は、道にソナンダンを作って三つの石を加え、旅の安全を祈りました。持ち物を置いたり、唾を吐いてから祈ったりする人もいました。ほとんどは女神ですが、男女一対の場合もあり、男の形のマルソナンは、鎧をつけた戦いの神です。『成主グッ』は、邪悪なソジンハンの子で、「卑しい兵」としています。",
-"secs": [],
+"secs": [["村の守り神","ソナンシンは、朝鮮の、民間信仰の、村の、入口や、峠に、祀られる、守り神です。石の、積み重ねや、神木に、祈りを、捧げました。"],["堂","村の、守りとして、ソナンダンと、呼ばれる、祠に、祀られ、村人は、無事を、願いました。"],["心に寄せて","村の、入口に、神を、祀る、感覚は、日本の、道祖神とも、通じ、遠くの、土地と、私たちの、近さを、感じさせます。"]],
 "rel": [["ゆかりの存在",[["山神","同じ朝鮮の土地の神","sanshin"]]]],
 "src": "『成主グッ』、英語版Wikipedia「Seonangshin」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Korean minhwa folk painting style with bold mineral colors and soft ink lines, Seonangshin, the Korean village guardian deity at a stone pile shrine with a sacred tree on a mountain pass, original design not based on any manga, anime, film or game, no text. --ar 3:4",

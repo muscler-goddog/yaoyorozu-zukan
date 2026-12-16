@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "ルーマニアの民話に登場する竜です。蛇のような体に四本の足があり、複数の頭をもつものも語られます。泉や川の水をせき止めて人々を苦しめる悪役として登場し、英雄フェト・フルモスたちに退治されます。",
-"secs": [],
+"secs": [["ルーマニアの多頭竜","バラウールは、ルーマニアの、民話に、現れる、多くの、頭を、持つ、竜です。宝や、水を、守ると、語られます。英雄が、バラウールを、倒す、物語が、数多く、あります。"],["心に寄せて","大きな、ものを、一人で、倒すのでは、なく、知恵を、使って、乗り越える、物語に、勇気が、湧きます。"]],
 "rel": [],
 "src": "ルーマニアの民話、日本語版Wikipedia「バラウル」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, Balaur, a multi-headed four-legged Romanian dragon with fins guarding a spring in the Carpathian mountains, folk painting style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

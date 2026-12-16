@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "後古典期マヤの神話に現れる人物で、植民地初期の『ポポル・ヴフ』に記されます。英雄の双子フナフプーとシュバランケーの父で、異母の兄弟にフン・チョウェンとフン・バツがいます。兄弟のヴクブ・フナフプーとともに、シバルバーの王たちに、「暗い家」でだまされ、犠牲にされました。首は見せしめの樹にかけられ、カラバシュの実になり、その唾が、王の娘シュキックを身ごもらせて、双子が生まれます。双子は王たちを破り、遺骸を取り戻しましたが、蘇らせることはできませんでした。古典期マヤでは、トウモロコシとして再生したとする説もありますが、異論があります。",
-"secs": [],
+"secs": [["トウモロコシの神","フン・フナフプーは、マヤの、聖典『ポポル・ヴフ』に、登場する、神です。双子の、英雄の、父として、語られます。"],["冥界の試練","弟の、ヴクブ・フナフプーと、ともに、冥界シバルバーに、呼ばれ、試練に、失敗して、殺されましたが、その、頭が、木に、かけられ、のちに、双子が、生まれたと、語られます。"],["心に寄せて","失敗の、先に、新しい、命が、続く、物語は、次の、世代へ、願いを、託す、希望を、感じさせます。"]],
 "rel": [["ゆかりの存在",[["イシュキック","唾で身ごもった女性","ixquic"],["シバルバー","犠牲にされた冥界","xibalba"],["フナフプーとシュバランケー","子","herotwins"]]]],
 "src": "『ポポル・ヴフ』、英語版Wikipedia「Hun Hunahpu」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Maya codex and painted vase style with warm ochre, jade green and cinnabar, Hun Hunahpu, whose head hangs in a calabash tree as the maize father of the Hero Twins, original design not based on any manga, anime, film or game, no text. --ar 3:4",
