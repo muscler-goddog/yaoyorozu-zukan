@@ -16,7 +16,7 @@
 "cards": [["伝","伝える力","ことばの使い方","#b06a3a"],["学","学業","知恵と学び","#2f6fd6"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "世界樹ユグドラシルの幹を走り回るリスで、てっぺんにいる鷲のことばを根元の竜ニーズヘッグに、竜のことばを鷲に伝えます。運ぶのはおたがいの悪口で、両者の仲をいっそう悪くしていると語られます。",
-"secs": [],
+"secs": [["悪口を運ぶリス","ラタトスクは、『グリームニルの歌』で、世界樹ユグドラシルを上り下りして、頂上の鷲と根もとの竜ニーズヘッグのあいだで、悪口を運ぶリスと歌われます。"],["「齧り歯」の名","名前は、「錐のような歯」「かじる歯」などの意味と解釈されています。争いの仲立ちをして、わざわざ悪口を大きくして伝える、いたずら者です。"]],
 "rel": [["ゆかりの存在",[["ユグドラシル","すむ木","yggdrasil"],["ニーズヘッグ","根元の竜","nidhogg"],["フレースヴェルグ","北欧神話の存在","hraesvelgr"]]]],
 "src": "スノッリ『散文のエッダ』「ギュルヴィたぶらかし」、『詩のエッダ』「グリームニルの歌」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Epic Nordic mythological scene, Ratatoskr, a lively red squirrel racing up the trunk of the vast world tree with an eagle above and a dragon below, original design not based on any manga, anime, film or game, no text. --ar 3:4",

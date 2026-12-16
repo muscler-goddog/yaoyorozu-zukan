@@ -16,7 +16,7 @@
 "cards": [["花","献身","花言葉","#f0f0f0"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": "花の意味や花言葉は、神話・宗教・民間の言い伝えや、のちの時代に広まった解釈によるもので、地域や資料によって異なります。",
 "lead": "馬酔木は早春に咲く花です。毒があり、馬が食べると酔ったようになることから名がついた。奈良公園に多い。花言葉は「献身、犠牲」などといわれますが、花言葉は国や資料によってさまざまです。",
-"secs": [],
+"secs": [["有毒の木","馬酔木には、グラヤノトキシンという毒があり、馬が食べると酔ったようになることから、名がつきました。奈良公園では、鹿が食べないため、馬酔木の木が多く残っています。"],["『万葉集』の花","馬酔木は『万葉集』にもたびたび詠まれ、古くから親しまれてきた花です。早春に、白い壺形の小さな花を、房のように下げます。"]],
 "rel": [],
 "src": "植物図鑑、各地の民間の言い伝え。",
 "prompt": "Delicate botanical watercolor painting with soft light, clusters of white bell-shaped pieris flowers in a Nara park with deer, original design not based on any manga, anime, film or game, no text. --ar 3:4",

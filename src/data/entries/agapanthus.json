@@ -16,7 +16,7 @@
 "cards": [["花","恋の訪れ","花言葉","#6a8ae0"],["縁","縁結び","よい出会い","#d6489a"],["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": "花の意味や花言葉は、神話・宗教・民間の言い伝えや、のちの時代に広まった解釈によるもので、地域や資料によって異なります。",
 "lead": "アガパンサスは初夏〜夏に咲く花です。名前はギリシャ語の「愛（アガペー）」と「花（アントス）」から。花言葉は「恋の訪れ、知的な装い」などといわれますが、花言葉は国や資料によってさまざまです。",
-"secs": [],
+"secs": [["愛の花","アガパンサスの名は、ギリシャ語の「愛（アガペー）」と「花（アントス）」を組み合わせたものです。南アフリカ原産で、「紫君子蘭」とも呼ばれます。"]],
 "rel": [],
 "src": "植物図鑑、各地の民間の言い伝え。",
 "prompt": "Delicate botanical watercolor painting with soft light, globes of blue agapanthus flowers on tall stems, original design not based on any manga, anime, film or game, no text. --ar 3:4",

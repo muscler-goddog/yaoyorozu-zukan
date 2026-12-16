@@ -16,7 +16,7 @@
 "cards": [["花","慈愛","花言葉","#e0c040"],["開","開運","運をひらく","#c99a00"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": "花の意味や花言葉は、神話・宗教・民間の言い伝えや、のちの時代に広まった解釈によるもので、地域や資料によって異なります。",
 "lead": "蝋梅は冬に咲く花です。ろう細工のような黄色い花で、甘い香りがある。花言葉は「慈愛、先導」などといわれますが、花言葉は国や資料によってさまざまです。",
-"secs": [],
+"secs": [["蝋細工のような花","蝋梅は、花びらが半透明で、蝋細工のように見えるため、この名がつきました。梅の仲間ではなく、別の科の植物です。"],["冬に香る花","1月から2月の、寒い時期に、よい香りの黄色い花が咲きます。中国原産で、日本には江戸時代の初めごろに伝わったとされます。"]],
 "rel": [],
 "src": "植物図鑑、各地の民間の言い伝え。",
 "prompt": "Delicate botanical watercolor painting with soft light, translucent waxy yellow wintersweet blossoms on bare branches in snow, original design not based on any manga, anime, film or game, no text. --ar 3:4",

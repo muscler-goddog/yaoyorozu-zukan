@@ -16,7 +16,7 @@
 "cards": [["花","心が和らぐ","花言葉","#d06aa0"],["安","心の安らぎ","おだやかに","#3f9b8a"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": "花の意味や花言葉は、神話・宗教・民間の言い伝えや、のちの時代に広まった解釈によるもので、地域や資料によって異なります。",
 "lead": "蓮華草は春に咲く花です。昔は田んぼの肥料として植えられ、春の田を紅紫色に染めた。花言葉は「心が和らぐ、あなたと一緒なら苦痛がやわらぐ」などといわれますが、花言葉は国や資料によってさまざまです。",
-"secs": [],
+"secs": [["緑肥の花","蓮華草（ゲンゲ）は、根に根粒菌が共生して、空気中の窒素を土に取りこむため、昔から、稲刈りのあとの田んぼで、肥料にするために育てられてきました。"]],
 "rel": [],
 "src": "植物図鑑、各地の民間の言い伝え。",
 "prompt": "Delicate botanical watercolor painting with soft light, a rice field carpeted with pink-purple Chinese milk vetch flowers in spring, original design not based on any manga, anime, film or game, no text. --ar 3:4",

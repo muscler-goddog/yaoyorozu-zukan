@@ -16,7 +16,7 @@
 "cards": [["花","精神の美","花言葉","#8a6ad0"],["学","学業","知恵と学び","#2f6fd6"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": "花の意味や花言葉は、神話・宗教・民間の言い伝えや、のちの時代に広まった解釈によるもので、地域や資料によって異なります。",
 "lead": "クレマチスは春〜秋に咲く花です。つる性で、大きな花を咲かせる。日本のテッセンもなかま。花言葉は「精神の美、旅人の喜び」などといわれますが、花言葉は国や資料によってさまざまです。",
-"secs": [],
+"secs": [["つる性植物の女王","クレマチスは、ギリシャ語の「つる」に由来する名前で、「つる性植物の女王」と呼ばれます。日本には、テッセンやカザグルマなど、原種が自生しています。"]],
 "rel": [],
 "src": "植物図鑑、各地の民間の言い伝え。",
 "prompt": "Delicate botanical watercolor painting with soft light, large purple clematis flowers climbing a trellis, original design not based on any manga, anime, film or game, no text. --ar 3:4",

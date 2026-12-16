@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": "花の意味や花言葉は、神話・宗教・民間の言い伝えや、のちの時代に広まった解釈によるもので、地域や資料によって異なります。",
 "lead": "地中海沿岸原産の花で、古くから栽培されてきました。20世紀のはじめ、アメリカのアンナ・ジャービスが亡き母をしのんで、母が好きだった白いカーネーションを配ったことが、母の日の始まりとされています。",
-"secs": [],
+"secs": [["母の日の花","1908年、アメリカのアンナ・ジャービスが、亡き母をしのんで、教会で白いカーネーションを配りました。これが母の日の始まりとされ、カーネーションは母の日の花になりました。"],["ゼウスの花","カーネーションの仲間の属名「ディアンサス」は、ギリシャ語で「ゼウスの花」を意味します。古代から、冠にも使われてきた花です。"]],
 "rel": [],
 "src": "各地の神話・伝承、仏典、民間の言い伝え。",
 "prompt": "symbolic sacred flower, elegant botanical painting with gold leaf, soft pink and red carnations arranged in a bouquet with a handwritten thank-you card, original design not based on any manga, anime, film or game, no text. --ar 3:4",

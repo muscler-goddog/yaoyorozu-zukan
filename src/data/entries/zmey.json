@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "ロシアの英雄叙事詩（ブィリーナ）や民話に登場する竜です。三つや十二の頭をもち、火を吐いて空を飛び、王女をさらいます。英雄ドブルイニャ・ニキーチチがズメイと戦い、さらわれた人々を救った話が有名です。南スラヴの伝承のズメイには、人を守る力強い存在として語られるものもあります。",
-"secs": [],
+"secs": [["ゴルイニチ","「ゴルイニチ」は、「山の（ゴラ）子」を意味するとされ、山にすむ竜という意味を含みます。ロシアの民話では、頭を切っても生えてくる竜として語られます。"],["ドブルイニャ・ニキーチチ","英雄ドブルイニャ・ニキーチチは、ブィリーナ（英雄叙事詩）に登場する、キエフの勇士です。ズメイとの戦いで、さらわれた王女ザバーヴァを救ったと語られます。"]],
 "rel": [["ゆかりの存在",[["ドラゴン","西洋の竜","dragon"],["バーバ・ヤーガ","ロシア民話の魔女","babayaga"],["八岐大蛇","日本の多頭の大蛇","yamatanoorochi"]]]],
 "src": "ロシアの英雄叙事詩（ブィリーナ）、アファナーシエフ『ロシア民話集』。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Classical European bestiary engraving style with muted colors, Zmey Gorynych, a three-headed fire-breathing dragon flying over a Russian forest with a bogatyr hero on horseback below, original design not based on any manga, anime, film or game, no text. --ar 3:4",

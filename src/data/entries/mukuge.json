@@ -16,7 +16,7 @@
 "cards": [["花","信念","花言葉","#c08ad0"],["健","健康","心と体","#3f9b3a"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": "花の意味や花言葉は、神話・宗教・民間の言い伝えや、のちの時代に広まった解釈によるもので、地域や資料によって異なります。",
 "lead": "木槿は夏に咲く花です。韓国の国花。一つの花は一日でしぼむが、次々に咲く。花言葉は「信念、繊細な美」などといわれますが、花言葉は国や資料によってさまざまです。",
-"secs": [],
+"secs": [["韓国の国花","木槿は、韓国の国花で、「無窮花（ムグンファ）」と呼ばれ、終わりなく咲き続ける花として、尊ばれています。"],["一日花","木槿の花は、朝に開いて夕方にしぼむ、一日花ですが、夏から秋にかけて、次々と新しい花を咲かせます。"]],
 "rel": [],
 "src": "植物図鑑、各地の民間の言い伝え。",
 "prompt": "Delicate botanical watercolor painting with soft light, delicate pale purple rose of Sharon hibiscus flowers with dark centers, original design not based on any manga, anime, film or game, no text. --ar 3:4",
