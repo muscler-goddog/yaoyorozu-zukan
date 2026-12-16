@@ -100,7 +100,17 @@ const entSymKey=e=>{if(esCache.has(e.id))return esCache.get(e.id);const k=e.kind
  v=v||own||"star";esCache.set(e.id,v);return v};
 /* 概念：ライト背景で薄く見えないよう、種類ごとの色を濃く鮮やかにしたもの（ダークは従来どおり） */
 const ES_IDEA_INK={"感情":"#c8405e","心・意識":"#7a56c8","時間・運命":"#b06d0c","人生・価値":"#b06d0c"};
+/* 概念：存在ごとの色（ライト背景で見分けやすい中濃度。意味に近い色相：怒り=赤、悲しみ=青、嫉妬=緑 など） */
+const ES_IDEA_ID={notionlove:"#d63a5c",notionjealousy:"#2f9468",notionanxiety:"#5b6fc0",notionanger:"#d9341c",
+notionsadness:"#2b72b8",notionjoy:"#ee6a24",notionsolitude:"#4a58a6",notionhope:"#d99700",
+notiontime:"#9a6a18",notionfate:"#b8318c",notiondeath:"#5d6872",notionlife:"#6fa31f",
+notionbirth:"#e8604c",notionrebirth:"#1f9e8a",notionaging:"#85705a",notionfuture:"#1c8fd0",
+notionpast:"#a65f2b",notioneternity:"#5a4bc6",notionchance:"#b8860b",notionchaos:"#8e44ad",
+notionmemory:"#3f6fd1",notionforgetting:"#7b84ab",notiondreaming:"#7b4fd6",notionconsciousness:"#0d8fa6",
+notionunconscious:"#4b3f9e",notionintuition:"#c42d9c",notionsoul:"#3b82c4",notionfreedom:"#00a37a",
+notionhappiness:"#e6508a",notionjustice:"#2a5db0",notioneffort:"#c8512a",notiongrowth:"#3f9f35",
+notiontruth:"#1f4fa0",notionresponsibility:"#6a4c93",notionorder:"#3d6b8e",notionharmony:"#2fa39a"};
 const entSym=e=>{const seal=e.id!=="dainichi"&&Object.hasOwn(sevenBuddhaSeals,e.id)?sevenBuddhaSeals[e.id]:null;
  if(seal)return `<span class="esym seal" aria-hidden="true" style="--ec:${seal.ink}"><svg viewBox="22 16 176 176" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="5">${seal.art}</g></svg></span>`;
- const ink=ES_IDEA_INK[e.kind];
+ const ink=ES_IDEA_ID[e.id]||ES_IDEA_INK[e.kind];
  return `<span class="esym${ink?" idea":""}" aria-hidden="true" style="--ec:${e.col||"#c9a24a"}${ink?`;--ei:${ink}`:""}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${ES_ICON[entSymKey(e)]}</svg></span>`};
