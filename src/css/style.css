@@ -1646,6 +1646,7 @@ nav .navr{display:flex;align-items:center;gap:14px}
  .card.vc .esym.seal{top:4px;right:4px;width:50px;height:50px}
  [data-theme="light"] .card.vc .esym{color:color-mix(in srgb,var(--ec) 85%,#000)}
 }
+[data-theme="light"] .card.vc:not(.has-art) .esym.idea{color:var(--ei)}
 
 /* ===== 2026-12-09 PC：シンボルを上の中央、名前をその下の中央に ===== */
 @media(min-width:768px){
@@ -2169,6 +2170,7 @@ body.vd-fav .art-row b{font-size:21px}
 #app #tabs .category-mark,#app #cards .leaf-card>span,#collection .art-print .esym{
  color:color-mix(in srgb,var(--tone) 71%,var(--ink))
 }
+[data-theme="light"] #app #cards .leaf-card>span.idea{color:var(--ei)}
 #app #cards .leaf-card b,#collection .art-row b,#app #tabs button[aria-selected=true]{
  color:color-mix(in srgb,var(--tone) 49%,var(--ink))
 }
