@@ -3666,6 +3666,14 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "sangei":()=>kz("sangei","#060a0a","#1a2a2a","#e0ece8","香"),
 "xiangliu":()=>kz("xiangliu","#060a0a","#1a2a2a","#e0ece8","蛇"),
 "kyuuei":()=>kz("kyuuei","#060a0a","#1a2a2a","#e0ece8","九"),
-"heihei":()=>kz("heihei","#060a0a","#1a2a2a","#e0ece8","旱")
+"heihei":()=>kz("heihei","#060a0a","#1a2a2a","#e0ece8","旱"),
+"bonnacon":()=>kz("bonnacon","#0c0a08","#3a2c1c","#f8ecd8","牛"),
+"leucrocotta":()=>kz("leucrocotta","#0c0a08","#3a2c1c","#f8ecd8","声"),
+"aspidochelone":()=>kz("aspidochelone","#0c0a08","#3a2c1c","#f8ecd8","亀"),
+"hippocampus":()=>kz("hippocampus","#0c0a08","#3a2c1c","#f8ecd8","海"),
+"hippalektryon":()=>kz("hippalektryon","#0c0a08","#3a2c1c","#f8ecd8","馬"),
+"skinfaxi":()=>kz("skinfaxi","#0c0a08","#3a2c1c","#f8ecd8","昼"),
+"hrimfaxi":()=>kz("hrimfaxi","#0c0a08","#3a2c1c","#f8ecd8","夜"),
+"amphiptere":()=>kz("amphiptere","#0c0a08","#3a2c1c","#f8ecd8","翼")
 };
 
