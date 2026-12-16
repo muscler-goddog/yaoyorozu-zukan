@@ -98,6 +98,9 @@ const entSymKey=e=>{if(esCache.has(e.id))return esCache.get(e.id);const k=e.kind
  if(!v&&k==="仏"){for(const[i,re]of ES_BUDDHA)if(re.test(e.name+e.tags.join(" "))){v=i;break}}
  if(!v){const t=[...e.tags,e.short||""].join(" ");for(const[i,re]of ES_RULES)if(re.test(t)){v=i;break}}
  v=v||own||"star";esCache.set(e.id,v);return v};
+/* 概念：ライト背景で薄く見えないよう、種類ごとの色を濃く鮮やかにしたもの（ダークは従来どおり） */
+const ES_IDEA_INK={"感情":"#c8405e","心・意識":"#7a56c8","時間・運命":"#b06d0c","人生・価値":"#b06d0c"};
 const entSym=e=>{const seal=e.id!=="dainichi"&&Object.hasOwn(sevenBuddhaSeals,e.id)?sevenBuddhaSeals[e.id]:null;
  if(seal)return `<span class="esym seal" aria-hidden="true" style="--ec:${seal.ink}"><svg viewBox="22 16 176 176" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="5">${seal.art}</g></svg></span>`;
- return `<span class="esym" aria-hidden="true" style="--ec:${e.col||"#c9a24a"}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${ES_ICON[entSymKey(e)]}</svg></span>`};
+ const ink=ES_IDEA_INK[e.kind];
+ return `<span class="esym${ink?" idea":""}" aria-hidden="true" style="--ec:${e.col||"#c9a24a"}${ink?`;--ei:${ink}`:""}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${ES_ICON[entSymKey(e)]}</svg></span>`};
