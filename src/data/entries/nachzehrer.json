@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "ドイツの伝承に出てくる屍で、名前は「後から食うもの」を意味します。この語が使われ始めたのは19世紀ですが、信仰は数世紀前からあり、ドイツ北部、シレジア、バイエルンで盛んでした。ポーランド北部のカシューブにも似た存在がいました。悪意から、あるいは愛する者のそばにいたいために、生きている人を死へ引きずり込むとされ、遠くからでも生命力を吸い取れるともいわれます。自分の死に装束や衣服を食べるとされました。目や口が開いている、唇が赤い、遺体が柔らかい、親指を反対の手に握っているといった兆候があるといいます。故人に所持品を与えたときに、危険が最も大きいとされました。",
-"secs": [],
+"secs": [["墓の中の食らう者","ナハツェーラーは、ドイツや、東欧の、民間伝承に、現れる、吸血鬼に、似た、死者です。墓の中で、自分の、屍衣や、肉を、食べると、信じられました。"],["身内の死","食べるたびに、遠く離れた、親族が、衰え、死ぬと、考えられました。口に、石や、硬貨を、入れる、風習が、対策と、して、伝わります。"]],
 "rel": [["ゆかりの存在",[["吸血鬼","のちの吸血鬼像につながる屍","vampire"],["ストリゴイ","似た屍の怪物","strigoi"]]]],
 "src": "英語版Wikipedia「Nachzehrer」、『ドイツ俗信事典』、ボーン『吸血鬼 ヨーロッパの伝説の起源』（2019年）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Victorian storybook illustration style, eerie but not gory, a pale corpse in a shroud chewing its burial cloth in a moonlit graveyard of northern Germany, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

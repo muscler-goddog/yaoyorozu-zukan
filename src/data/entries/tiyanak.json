@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "フィリピンの神話に出てくる、吸血鬼のような存在で、悪魔の子や取り替え子に分類されます。ミンダナオのマンダヤ人は、出産前に母が死んだ子の霊といい、スペイン統治下では、洗礼を受けなかった乳児の魂とされ、現代では、中絶された胎児の復讐ともいわれます。名前がなく、来世へ行けないとされます。ふつうは新生児か幼児の姿で、ジャングルで赤ん坊のように泣いて、旅人を誘います。抱き上げると正体を現して、襲いかかります。鋭い爪と牙が生えた赤ん坊や、長い髭の小さなしわだらけの老人の姿でも語られます。服を裏返しに着る、ニンニク、ロザリオ、名前を与える、白いろうそくを供えるなどで、対抗できるといいます。",
-"secs": [],
+"secs": [["赤ん坊の姿をした妖怪","ティヤナクは、フィリピンの、民間伝承に、現れる、赤ん坊に、似た、妖怪です。洗礼を、受けずに、亡くなった、子の、霊とも、いわれます。森の中で、泣き声を、あげ、拾い上げた、旅人を、襲うと、語られます。"]],
 "rel": [["ゆかりの存在",[["アスワン","同じフィリピンの怪異","aswang"]]]],
 "src": "英語版Wikipedia「Tiyanak」、D・ユージニオ（2002年、2007年）、J・A・サムソン（1965年）ほか。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Victorian storybook illustration style, eerie but not gory, a crying baby bundle in a dark jungle clearing that reveals clawed hands and fangs when lifted by a lantern-bearing traveler, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "新潟県の佐渡島の加茂湖に伝わる、湖の主とされる入道です。頭の上に一つ目があります。馬に乗って遊んでいたところを馬主に捕まり、鮮魚を毎晩献上する約束で放されますが、馬主が鉤を返す約束を破ったため、正月15日に馬主の家を襲うようになった、という話があります。別の説では、鉤を観音堂に納めたところ、入道が退散した、馬主が鉤を売り払って一家が絶えた、という話もあります。旧潟端村（今の両津市潟端）の観音堂では、毎年1月16日に「目一つ行事」が行われていましたが、昭和初期に行事を担う家系が途絶え、2016年の「さどの島銀河芸術祭」をきっかけに、再び注目されました。",
-"secs": [],
+"secs": [["一つ目の坊主","一目入道は、一つの、大きな、目を、持つ、僧の姿の、妖怪です。江戸時代の、絵本や、怪談で、よく、語られました。"],["事八日","関東などでは、二月と十二月の、八日の、事八日に、一つ目の、神や、妖怪が、訪れるとされ、目籠を、竿に、掲げて、追い払う風習が、ありました。"]],
 "rel": [["ゆかりの存在",[["一つ目小僧","一つ目の妖怪","hitotsume"]]]],
 "src": "中野城水『伝説の越後と佐渡』、日本語版Wikipedia「一目入道」。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Japanese yokai painting in the style of Edo-period ukiyo-e and Toriyama Sekien, ink and muted mineral colors, eerie but gentle, Hitotsume-nyudo, a one-eyed monk-like lake master rising from Kamo Lake in Sado at dawn near a small Kannon hall, ukiyo-e style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

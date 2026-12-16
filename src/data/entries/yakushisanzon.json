@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "中央に病気を治す仏・薬師如来、左右に太陽の光を表す日光菩薩と月の光を表す月光菩薩を配した三体一組の仏像です。昼も夜も休まず人々を照らし守ることを表すとされます。奈良・薬師寺の金堂の薬師三尊像は、なめらかな黒い金銅の像で、奈良時代を代表する仏像として知られています。",
-"secs": [],
+"secs": [["東方の薬師如来","薬師三尊は、薬師如来を、中尊に、日光菩薩と、月光菩薩を、脇侍とする、三尊形式です。病を、癒す、仏として、薬師如来は、信仰されました。"],["薬師寺の本尊","奈良の薬師寺金堂の、本尊は、薬師三尊で、国宝です。白鳳期の、仏像の代表作の一つと、いわれます。"]],
 "rel": [["ゆかりの存在",[["薬師如来","中尊","yakushi"],["日光菩薩","脇侍（太陽）","nikko"],["月光菩薩","脇侍（月）","gakko"],["十二神将","薬師如来を守る","juunishinsho"]]]],
 "src": "『薬師瑠璃光如来本願功徳経』、薬師寺・法隆寺などの縁起。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist painting with gold leaf and mineral pigments, Yakushi triad, the Medicine Buddha holding a medicine jar flanked by Nikko and Gakko bodhisattvas with sun and moon discs, lapis lazuli blue light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

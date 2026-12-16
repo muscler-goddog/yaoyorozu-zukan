@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "マレーの民間伝承に出てくる、使い魔です。パラシクとも呼ばれ、信仰は、一神教より前のマレーのアニミズムまで遡るとされ、特にクダー州で盛んだったといいます。持てるのは女だけで、男の対になる存在は、バジャンです。たいていコオロギの姿で、まれにバッタの姿もあり、名前は、虫が羽音を立てることを表す「レシット」に由来します。飼い主は瓶に入れて、ウコンの飯や、薬指の血を与え、捨てるときには、瓶を埋めます。被害者の口に尾から入り、取り憑かれた人は、猫のことをわめきます。ポロンという別の使い魔のペットでもあり、体内で鳴くと、ポロンを呼び、錯乱や失神が起こります。ボモーやドゥクンが、呪文を唱え、被害者に「母」である飼い主の名を言わせて、治します。",
-"secs": [],
+"secs": [["使い魔の精霊","プレシットは、マレー世界の、伝承に、現れる、使い魔の、精霊です。コオロギの、姿を、とると、いわれます。"],["主人との関係","呪術師が、飼い、主人の、命令で、人に、取り憑くと、語られます。血を、与えて、養うと、いわれます。"]],
 "rel": [],
 "src": "英語版Wikipedia「Pelesit」、J・N・マクヒュー『ハントゥ・ハントゥ』ほか。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Victorian storybook illustration style, eerie but not gory, a cricket-like familiar spirit emerging from an earthen bottle beside a Malay woman at night, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

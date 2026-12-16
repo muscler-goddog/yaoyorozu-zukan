@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "長野県の安曇野、有明を中心に広く伝わる伝説上の人物です。多くの話では、坂上田村麻呂が有明山の鬼賊・八面大王を退治したとされますが、田村麻呂の部分は江戸時代以降に加わった要素で、史実ではないとされています。もとは『仁科濫觴記』にある、八面鬼士大王を首領とする盗賊団を仁科の軍が征伐した話から生まれた伝説と考えられています。",
-"secs": [],
+"secs": [["安曇野の大王","魏石鬼八面大王は、長野県の、安曇野に、伝わる、鬼の、首領です。有明山のふもとに、住んだと、伝えられます。"],["田村麻呂の討伐","坂上田村麻呂の、軍に、討たれたと、語られ、信州の、各所に、八面大王を、祀る、伝承が、残ります。"]],
 "rel": [["ゆかりの存在",[["坂上田村麻呂","討ったとされる武将（後世の付会）","tamuramaro"],["鬼","鬼の仲間","oni"]]]],
 "src": "『仁科濫觴記』、『信府統記』（1724年）、安曇野の口碑・寺社縁起。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Hachimen Daio, a mighty mountain ogre lord standing on a rocky peak above the Azumino basin, cave entrance, autumn mist, original design not based on any manga, anime, film or game, no text. --ar 3:4",

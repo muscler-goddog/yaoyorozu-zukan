@@ -16,7 +16,7 @@
 "cards": [["童","倶摩羅天の守り","仏法を守る","#7a5a3a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "金剛界曼荼羅の外側の区画には、仏法を守る二十の天（金剛界二十天）が描かれます。倶摩羅天はその一尊です。名前はサンスクリット語のクマーラ（童子）で、ヒンドゥー教の軍神スカンダの別名です。",
-"secs": [],
+"secs": [["童子の神","倶摩羅天は、インドの、神、クマーラ（スカンダ、鳩摩羅）に、由来する、天です。名は、「童子」を、意味します。"],["胎蔵曼荼羅","シヴァの子と、される、戦の神で、密教の、胎蔵曼荼羅の、外金剛部院に、描かれる、天の一尊です。"]],
 "rel": [["金剛界曼荼羅のほとけ",{"$ref":"RKONGO"}],["ゆかりの存在",[["金剛界二十天","二十天のグループ","nijutten"],["金剛界曼荼羅","描かれる曼荼羅","kongokai"],["スカンダ","ヒンドゥー教でのもとの神","skanda"],["韋駄天","同じくスカンダに由来する天","idaten"]]]],
 "src": "『金剛頂経』系の儀軌、現図金剛界曼荼羅（成身会）の尊名。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf, 倶摩羅天, a guardian deva of the outer court of the Vajradhatu mandala, dignified, original design not based on any manga, anime, film or game, no text. --ar 3:4",
