@@ -3621,6 +3621,9 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "rabisu":()=>kz("rabisu","#060406","#2a1a2a","#e8d0e8","潜"),
 "agratbatmahlat":()=>kz("agratbatmahlat","#060406","#2a1a2a","#e8d0e8","夜"),
 "eishetzenunim":()=>kz("eishetzenunim","#060406","#2a1a2a","#e8d0e8","誘"),
-"naamahdemon":()=>kz("naamahdemon","#060406","#2a1a2a","#e8d0e8","夢")
+"naamahdemon":()=>kz("naamahdemon","#060406","#2a1a2a","#e8d0e8","夢"),
+"puriel":()=>kz("puriel","#0a0c14","#2a3450","#eef2ff","火"),
+"angelofpresence":()=>kz("angelofpresence","#0a0c14","#2a3450","#eef2ff","顔"),
+"batriel":()=>kz("batriel","#0a0c14","#2a3450","#eef2ff","雨")
 };
 
