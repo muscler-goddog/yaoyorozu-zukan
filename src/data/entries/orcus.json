@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ローマの死と冥界を司る神です。名前は冥界そのものを指す言葉としても使われ、誓いを破った者を罰する神ともされました。のちにギリシャのハデス、ローマのプルートーやディース・パテルと同じ神として扱われます。後世のファンタジーに登場する「オーク」の名前の由来の一つとも言われます。",
-"secs": [],
+"secs": [["冥界の神","オルクスは、ローマの死と冥界の神です。ギリシャのハデスやプルートーと同じ位置づけで扱われることがあり、ラテン語では「冥界」そのものを指す語としても使われました。"],["誓いを破る者","プラウトゥスの喜劇などでは、オルクスは冥界そのものを指す語として、ののしりや呪いの言葉にたびたび使われます。死者の国への畏れが、日常の言い回しにも染みこんでいたことがわかります。"]],
 "rel": [["ゆかりの存在",[["ハデス","同一視された神","hades"]]]],
 "src": "プラウトゥス、ウェルギリウス『アエネイス』、日本語版Wikipedia「オルクス」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Roman painting with gold accents, dignified and luminous, Orcus, a grim Roman god of the underworld with a heavy cloak at the gate of a shadowy realm, torchlight and dark stone, ominous, original design not based on any manga, anime, film or game, no text. --ar 3:4",

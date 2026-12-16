@@ -16,7 +16,7 @@
 "cards": [["護","フリッグ","ささやかな加護","#6ab08a"],["縁","縁結び","よい出会い","#d6489a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "スノッリ『散文のエッダ』「ギュルヴィたぶらかし」35章は、アース神族の女神を列挙しています。フリーンはその一柱で、フリッグが守りたいと思う人を危険から守る女神。伝わることは多くありません。",
-"secs": [],
+"secs": [["フリッグの守り手","フリーンは、北欧神話の女神で、主神オーディンの妻フリッグに仕え、人びとを危険から守る役を持っています。スノッリの『ギュルヴィたぶらかし』には、フリッグが守りたい人を、フリーンに預けると書かれています。"],["『巫女の予言』","『巫女の予言』には、「フリンの二度目の悲しみ」という一節があります。フリッグの夫オーディンが、狼フェンリルに食われるときのことだと解釈されています。名は「避難所」「守る者」を表します。"]],
 "rel": [["ゆかりの存在",[["フリッグ","アース神族の女神の長","frigg"],["エイル","同じく列挙される女神","eir"]]]],
 "src": "スノッリ『散文のエッダ』「ギュルヴィたぶらかし」35章。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Epic Nordic mythological scene, Hlín, a Norse goddess of the Aesir in a simple woven gown, quiet dignified presence, northern light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

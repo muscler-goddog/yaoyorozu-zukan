@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "女神フリッグに仕える侍女の女神です。フリッグの靴を預かり、宝石箱を守り、女主人の秘密を打ち明けられるほど信頼されています。『エッダ』では、豊かな髪を金色の帯で束ねた姿で描かれます。フリッグの親しい仲間として、神々の物語の脇に登場します。",
-"secs": [],
+"secs": [["フリッグの侍女","フッラは、北欧神話の主神オーディンの妻フリッグに仕える女神です。スノッリの『ギュルヴィたぶらかし』には、フッラはフリッグの靴を運び、秘密を預かり、小箱を管理すると記されています。長い髪を金の帯でとめた、乙女の姿で描かれます。"],["メルゼブルクの呪文","10世紀ごろにドイツで書き留められた「メルゼブルクの呪文」には、馬の足の傷を癒す呪文に、「フォラ」が女神の一人として登場します。ゲルマン人の間で、フッラが古くから信仰されていたことを示す記録です。"]],
 "rel": [["ゆかりの存在",[["フリッグ","仕える女主人","frigg"]]]],
 "src": "『古エッダ』『巫女の予言』、スノッリ『エッダ（ギュルヴィたぶらかし）』、日本語版Wikipedia「フッラ」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Norse mythological painting in the style of 19th-century Nordic romanticism, Fulla, a loyal goddess with a golden headband carrying a small jewel casket beside Frigg in a bright hall, original design not based on any manga, anime, film or game, no text. --ar 3:4",

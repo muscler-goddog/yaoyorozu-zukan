@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "夢を神格化した神々の総称です。ヘシオドスの『神統記』では夜の女神ニュクスの子とされ、眠りの神ヒュプノスと近い場所に住んでいます。『オデュッセイア』では、偽りの夢は象牙の門から、真実の夢は角の門から人のもとへ出ると語られます。ローマの詩人オウィディウスは、夢の神として、人の姿に化けるモルペウス、動物に化けるポベートール、ものに化けるパンタソスを挙げました。",
-"secs": [],
+"secs": [["夢の一族","オネイロイは、ギリシャ語で「夢」を意味する名をもつ神々です。ヘシオドスの『神統記』には、夜の女神ニュクスが、眠りや死とともに「夢の一族」を産んだと書かれています。"],["角の門と象牙の門","『オデュッセイア』第19巻では、ペネロペイアが、夢には二つの門があると語ります。角の門を通る夢は真実を告げ、象牙の門を通る夢は偽りを告げるというものです。ウェルギリウスの『アエネーイス』でも、冥界を出る門としてこの二つの門が登場します。"]],
 "rel": [["ゆかりの存在",[["ヒュプノス","近くにいる眠りの神","hypnos"],["モルペウス","夢の神","morpheus"],["ニュクス","母","nyx"]]]],
 "src": "ヘシオドス『神統記』、ホメロス『オデュッセイア』19歌、オウィディウス『変身物語』11巻、日本語版Wikipedia「オネイロス」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Greek mythological painting with gold accents, dignified and luminous, Oneiroi, winged dream spirits drifting through two gates of ivory and horn in a starry night sky, soft indigo light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

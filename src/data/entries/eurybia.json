@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ギリシャ神話の古い海の女神で、海のポントスと大地のガイアの娘です。ティタン神のクリオスの妻となり、アストライオス、パラース、ペルセースを産みました。ヘシオドス『神統記』では、心がアダマス（金剛のように固いもの）のようだと描かれます。孫の世代には、風の神々や明けの明星、星々が連なります。",
-"secs": [],
+"secs": [["海から生まれた女神","エウリュビアーは、ガイアが交わることなく産んだ海ポントスと、ガイアとの間に生まれた女神です。ヘシオドスの『神統記』では、海ポントスの娘として系譜に挙げられています。"],["三人の子の母","ティターン神クリオスの妻となり、アストライオス、パラース、ペルセスを産みました。その子孫には、風の神々や星々、のちに魔術の女神となるヘカテの母アステリアの夫ペルセスも含まれます。"]],
 "rel": [["ゆかりの存在",[["クリオス","夫","crius"],["ガイア","母","gaia"],["パラース","息子","pallas"]]]],
 "src": "ヘシオドス『神統記』、日本語版Wikipedia「エウリュビアー」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Greek mythological painting with gold accents, dignified and luminous, Eurybia, a primordial sea goddess with a crown of waves, standing on a shore at dawn with the first stars above, calm and powerful, original design not based on any manga, anime, film or game, no text. --ar 3:4",

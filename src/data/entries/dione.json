@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ギリシャ北西部のドドネにある古い神託所で、ゼウスとならんでまつられた女神です。名前はゼウス（ディオス）の女性形とされ、ホメロスの『イリアス』ではアフロディテの母として登場し、傷ついた娘をなぐさめます。系譜は伝えによってティタン神族、オケアノスの娘などさまざまです。",
-"secs": [],
+"secs": [["古い女神","ディオネは、ギリシャ北西部のドドネにある古い神託所で、ゼウスとともにまつられた女神です。『イリアス』第5巻では、傷ついたアプロディーテーが母ディオネのもとに逃げ込み、膝の上で慰められる場面が描かれます。"],["ゼウスの神域で","ドドネは、ギリシャでもっとも古い神託所とされ、樫の木の葉擦れや、鳥の声、青銅の鍋の響きでゼウスの言葉を聞いたと伝わります。ディオネの名は、ゼウスの女性形とも考えられ、ゼウスの古い配偶神としての姿をうかがわせます。"]],
 "rel": [["ゆかりの存在",[["ゼウス","ドドネでともにまつられる神","zeus"],["アフロディテ","娘（ホメロスの伝え）","aphrodite"],["ディオネ","名前をもらった土星の衛星","dione_moon"]]]],
 "src": "ホメロス『イリアス』第5歌、ヘシオドス『神統記』、ドドネの神託の伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Neoclassical oil painting inspired by ancient Greek art, Dione, a serene ancient goddess beneath the sacred oak of Dodona, doves in the branches, rustling leaves, original design not based on any manga, anime, film or game, no text. --ar 3:4",

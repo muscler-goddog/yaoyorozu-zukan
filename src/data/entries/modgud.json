@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["道","導き","道を示す","#6a7a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "北欧神話で、冥界ヘルへ向かう途中のギョッル川にかかる橋を守る乙女です。バルドルを取りもどしに冥界へ向かったヘルモーズに、だれが何のために来たのかをたずね、道を教えたとされます。",
-"secs": [],
+"secs": [["橋の番人","モーズグズは、北欧神話で、死者の国ヘルへ向かう道に架かる橋ギャッラルブルーを守る女性の巨人です。スノッリの『ギュルヴィたぶらかし』では、バルドルの死後、使者としてヘルへ向かった神ヘルモーズが、橋の上でモーズグズに止められる場面があります。"],["響きの橋","モーズグズは、ヘルモーズに「昨日は五つの死者の軍勢がこの橋を渡っても、ここまで響かなかったのに、あなた一人でこれほど響く。死者の顔色をしていない」と語り、生きている者であることに気づきます。道を教えられたヘルモーズは、さらに北へ進みました。"]],
 "rel": [["ゆかりの存在",[["ヘル","冥界の女王","hel"],["バルドル","冥界へ行った神","baldr"]]]],
 "src": "スノッリ『ギュルヴィたぶらかし』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Modgud, a solemn maiden guarding a golden-roofed bridge over a dark misty river to the underworld, original design not based on any manga, anime, film or game, no text. --ar 3:4",

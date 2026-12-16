@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ケクロプスの三人の娘の一人で、名前は「露」を意味します。姉妹でアテナの箱を開けた話のほか、オウィディウスの『変身物語』では、祭りの行列で歩く姿を見たヘルメスが恋をした娘として語られます。露は作物を育てるものとして、アテナイの祭りとも結びつけられました。",
-"secs": [],
+"secs": [["露の名の娘","ヘルセは、アテナイの初代王ケクロプスの娘です。名は「露」を意味し、姉妹はアグラウロスとパンドロソスです。アポロドロスの『ギリシア神話』によれば、ヘルメスの愛を受けて、息子ケパロスを産みました。"],["アクロポリスの悲劇","姉妹は、女神アテナがアクロポリスの人びとに預けた、中身を見てはならない籠を開けてしまいます。パウサニアスの『ギリシア案内記』によれば、中には蛇に囲まれた幼いエリクトニオスがいました。恐れに駆られた姉妹は、アクロポリスの崖から身を投げたとされます。"]],
 "rel": [["ゆかりの存在",[["ヘルメス","恋をした神","hermes"],["アテナ","箱を託した女神","athena"],["アグラウロス","姉妹","aglauros"],["パンドロソス","姉妹","pandrosos"]]]],
 "src": "オウィディウス『変身物語』第2巻、アポロドロス『ビブリオテーケー』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Neoclassical oil painting inspired by ancient Greek art, Herse, a gentle maiden carrying a basket in a festival procession at dawn, dewdrops glittering on olive leaves, original design not based on any manga, anime, film or game, no text. --ar 3:4",

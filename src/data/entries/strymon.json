@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ギリシャ神話に登場する河神で、トラキア・マケドニア地方を流れるストリモン川の神格化です。トロイア戦争で活躍した王子レーソスの父とされます。ヘーラクレースが、ゲーリュオーンの牛を連れ帰る途中に、この川にかかわる話もあります。",
-"secs": [],
+"secs": [["トラキアの川","ストリューモーンは、トラキアとマケドニアの境を流れるストリモン川の神です。川は今のブルガリアからギリシャを通ってエーゲ海に注ぎ、古代には鶴が群れをなして渡る川としても知られました。"],["レーソスの父","『イリアス』では、トラキア王レーソスが白い馬を連れてトロイアの味方に駆けつけます。後世の伝承では、レーソスは河神ストリューモーンの子とされ、その川の名とともに語られます。"]],
 "rel": [],
 "src": "『イーリアス』、日本語版Wikipedia「ストリュモン」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Greek mythological painting with gold accents, dignified and luminous, Strymon, a bearded river god of Thrace holding a reed and an urn on the bank of a wide river, gold and green, original design not based on any manga, anime, film or game, no text. --ar 3:4",

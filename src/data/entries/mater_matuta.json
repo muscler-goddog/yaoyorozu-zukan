@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "夜明けと港、出産を司るローマの女神で、「朝の母」という意味の名前です。毎年6月11日の祭り（マートラーリア）では、既婚の女性たちが集まり、姉妹の子どもたちの安全を祈る習わしがありました。ギリシャでは海の女神イーノー（レウコテアー）と同じ神とされました。",
-"secs": [],
+"secs": [["朝の母","マーテル・マートゥータは、ローマで暁と港、出産を司る女神です。名は「朝の母」を意味します。ローマの牛市場フォルム・ボアリウムに神殿があり、6月11日の祭り「マトラリア」は、既婚の女性たちだけが参加しました。"],["姉妹の子のために","プルタルコスの『ローマ問題』によれば、祭りでは、女性たちは神殿に奴隷の女を入れてから叩いて追い出し、自分の子ではなく、姉妹の子のために祈りました。プルタルコスは、ギリシャの海の女神レウコテアー（イーノー）と同一視しています。"]],
 "rel": [["ゆかりの存在",[["イーノー","同一視された女神","ino"],["エオス","ギリシャの暁の女神","eos"]]]],
 "src": "オウィディウス『祭暦』6巻、日本語版Wikipedia「マーテル・マートゥータ」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Roman painting with gold accents, dignified and luminous, Mater Matuta, a serene dawn goddess with a veil by a harbor temple at sunrise, women bringing offerings and children, golden light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

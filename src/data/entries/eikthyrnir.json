@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "北欧神話で、戦死者の館ヴァルハラの屋根の上に立ち、世界樹レーラズの葉を食べている牡鹿です。角から水のしずくが落ち、ヒュヴェルゲルミルの泉に流れ込み、そこから世界中の川が流れ出すとされます。『グリームニルの歌』で、ヤギのヘイズルーンとともに語られます。",
-"secs": [],
+"secs": [["ヴァルハラの牡鹿","エイクスュルニルは、『グリームニルの歌』第26節に出てくる牡鹿です。戦死者の館ヴァルハラの屋根の上に立ち、レーラズの木の枝の葉を食べています。"],["世界の川の源","『グリームニルの歌』では、エイクスュルニルの角からしたたる雫が、フヴェルゲルミルの泉に落ち、そこから、世界の川がすべて流れ出すと歌われます。川の名前が列挙され、世界の水の源が一頭の牡鹿であるという、神話的な地理を伝えています。"]],
 "rel": [],
 "src": "『古エッダ』『グリームニルの歌』、日本語版Wikipedia「エイクスュルニル」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Norse mythological painting in the style of 19th-century Nordic romanticism, Eikthyrnir, a mighty stag with branching antlers standing atop the roof of Valhalla grazing on leaves of the world tree, water dripping from his antlers, golden light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

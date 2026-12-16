@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ローマの古い女神で、テヴェレ川の西岸のヤニクルムの丘に森がありました。毎年7月25日にはフリナーリア祭が営まれる、国の公式な祭りでした。しかし、ローマの学者ウァッロの時代にはすでに、女神の性格を知る人はほとんどいなかったと言われます。泉や水に関わる神だったと考えられています。",
-"secs": [],
+"secs": [["謎の女神","フリーナは、ローマの古い女神で、7月25日にフリナーリア祭が行われました。ウァロは、ローマ人の間でさえ、フリーナが何の神であったのか、知る人がほとんどいなかったと記しています。"],["ヤニクルムの森","ヤニクルムの丘の下には、フリーナの聖なる森がありました。プルタルコスの『ガイウス・グラックス伝』によれば、前121年に民衆派の政治家ガイウス・グラックスは、追っ手に追われてこの森へ逃れ、そこで最期を迎えました。"]],
 "rel": [],
 "src": "ウァッロ『ラテン語について』、日本語版Wikipedia「フリナ」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Roman fresco style mythological painting with warm gold accents, dignified, Furrina, an ancient Roman goddess in a sacred grove on the Janiculum hill with a spring flowing from rocks, dappled light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["許","許されな","ささやかな加護","#d08ab0"],["縁","縁結び","よい出会い","#d6489a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "スノッリ『散文のエッダ』「ギュルヴィたぶらかし」35章は、アース神族の女神を列挙しています。ロヴンはその一柱で、許されない恋人たちの結婚を、オーディンとフリッグの許しを得てとりもつ女神。伝わることは多くありません。",
-"secs": [],
+"secs": [["許されない愛を結ぶ女神","ロヴンは、北欧神話の女神で、スノッリの『ギュルヴィたぶらかし』によれば、やさしく、人びとの願いをよく聞き入れます。父親や周りが認めない恋であっても、オーディンとフリッグの許しを得て、結ばれるよう助けたとされます。"],["名の意味","名は「慰め」「許し」を意味する言葉に近く、愛する者たちの間をとりもつ女神として表されます。『ギュルヴィたぶらかし』の女神の列挙に名が見えるだけで、個別の神話は伝わっていません。"]],
 "rel": [["ゆかりの存在",[["フリッグ","アース神族の女神の長","frigg"],["エイル","同じく列挙される女神","eir"]]]],
 "src": "スノッリ『散文のエッダ』「ギュルヴィたぶらかし」35章。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Epic Nordic mythological scene, Lofn, a Norse goddess of the Aesir in a simple woven gown, quiet dignified presence, northern light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

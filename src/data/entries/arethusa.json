@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "オウィディウスによると、アルテミスに仕えるニンフのアレトゥーサは、川の神アルペイオスに追われてアルテミスに助けを求め、泉に変えられました。泉は地下と海の下を流れてシチリア島のオルテュギア島に湧き出し、今もシラクサに「アレトゥーサの泉」が残ります。アルペイオスも海の下を流れて泉に混じり合ったと伝わります。",
-"secs": [],
+"secs": [["泉に変わったニンフ","アレトゥーサは、アルテミスに従うニンフです。オウィディウスの『変身物語』第5巻では、川の神アルペイオスに追われ、アルテミスの助けで泉に姿を変え、海の底を通ってシチリア島のオルテュギアに湧き出たと語られます。"],["シラクサの泉","シチリア島シラクサの旧市街オルティージャ島には、今も「アレトゥーサの泉」と呼ばれる湧水が残っています。海のすぐそばで真水が湧くため、ギリシャ本土の川アルペイオスとつながっているという話が、古代から語り継がれてきました。"]],
 "rel": [["ゆかりの存在",[["アルテミス","仕えた女神","artemis"],["ニンフ","種族","nymph"]]]],
 "src": "オウィディウス『変身物語』第5巻、パウサニアス『ギリシア案内記』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Neoclassical oil painting inspired by ancient Greek art, Arethusa, a nymph turning into a clear spring flowing beneath the sea to Sicily, papyrus plants and fish in crystal water, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["季","めぐる季節","正しい時の流れ","#8ab06a"],["開","開運","運をひらく","#c99a00"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "掟の女神テミスとゼウスの娘たちで、季節の移り変わりと、人間の社会の秩序を守ります。ヘシオドスは、エウノミア（よい秩序）、ディケー（正義）、エイレーネー（平和）の三柱をあげています。英語の「アワー（時間）」の語源とされます。",
-"secs": [],
+"secs": [["三人の姉妹","ホーライは、ゼウスと女神テミスの娘たちです。ヘシオドスの『神統記』では、エウノミア（秩序）、ディケー（正義）、エイレーネー（平和）の三人とされ、同じ両親から運命の三女神モイライも生まれたと語られます。"],["季節と門の番人","ホーライは季節の移り変わりを導き、『イリアス』では、天の門を守って雲を開け閉めする役割をもつ女神たちとして登場します。のちには、春、夏、冬など季節ごとの女神として描かれることもありました。"]],
 "rel": [["ゆかりの存在",[["テミス","母","themis"],["ゼウス","父","zeus"],["アストライア","同じく正義の女神","astraea"],["エウノミア","世界の神話","eunomia"],["ディケ","世界の神話","dike"],["エイレーネー","世界の神話","eirene"]]]],
 "src": "ヘシオドス『神統記』、ホメロス『イリアス』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, the Horae, three graceful goddesses of the seasons and order holding flowers, a scale and an olive branch, dancing in a ring, original design not based on any manga, anime, film or game, no text. --ar 3:4",

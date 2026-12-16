@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "人の判断を迷わせ、愚かな行いと破滅に導く女神です。『イリアス』では、ゼウスの娘で、すべての神や人の心を惑わす力をもつとされ、ヘラに味方してゼウスをあざむいたため、ゼウスに怒って天から地上へ投げ落とされたと語られます。足が柔らかいため、人の頭の上を歩いてあたりを惑わします。のちの悲劇では、その惑いに対する償いが主題になります。",
-"secs": [],
+"secs": [["迷いの女神","アーテーは、人を愚かな行いへ誘う迷いと破滅を神格化した女神です。ホメロスの『イリアス』第19巻では、アガメムノンが、ゼウスの娘であるアーテーが神々の王すら惑わせたと語っています。"],["天から落とされた","同じ場面では、ゼウスが怒ってアーテーの髪をつかみ、天から人の世へ投げ落としたとされます。以来アーテーは、人の頭上を歩いて人々を迷わせるのだと語られます。判断を誤って破滅する人の姿を、神話は一人の女神として描きました。"]],
 "rel": [["ゆかりの存在",[["ゼウス","父とされる神","zeus"],["エリス","母とされる女神","eris"]]]],
 "src": "ホメロス『イリアス』19歌、日本語版Wikipedia「アーテー」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Greek mythological painting with gold accents, dignified and luminous, Ate, a pale goddess of delusion walking lightly over men's heads in a shadowy battlefield mist, veiled in grey, ominous, original design not based on any manga, anime, film or game, no text. --ar 3:4",

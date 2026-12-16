@@ -16,7 +16,7 @@
 "cards": [["賢","賢く礼儀","ささやかな加護","#6a8ab0"],["縁","縁結び","よい出会い","#d6489a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "スノッリ『散文のエッダ』「ギュルヴィたぶらかし」35章は、アース神族の女神を列挙しています。スノトラはその一柱で、賢く礼儀正しい女神。伝わることは多くありません。",
-"secs": [],
+"secs": [["賢く慎み深い女神","スノトラは、北欧神話の女神で、スノッリの『ギュルヴィたぶらかし』には、「賢く行儀がよく、慎み深い」とされます。男女を問わず、知恵と礼儀をそなえた人を「スノトラのような」と呼ぶようになったと記されています。"],["アースガルズの女神たち","『ギュルヴィたぶらかし』には、主神オーディンの妻フリッグを筆頭に、女神が列挙される中に、スノトラの名があります。個別の神話はほとんど伝わっていませんが、人の徳を神の姿で表した女神として、名を残しています。"]],
 "rel": [["ゆかりの存在",[["フリッグ","アース神族の女神の長","frigg"],["エイル","同じく列挙される女神","eir"]]]],
 "src": "スノッリ『散文のエッダ』「ギュルヴィたぶらかし」35章。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Epic Nordic mythological scene, Snotra, a Norse goddess of the Aesir in a simple woven gown, quiet dignified presence, northern light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

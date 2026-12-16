@@ -16,7 +16,7 @@
 "cards": [["破","星を","古い神の力","#6a5a8a"],["学","学業","知恵と学び","#2f6fd6"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ティターン神族クレイオスの子で、「破壊者」を意味する名をもちます。知恵にすぐれた神とされ、アステリアとのあいだに魔術と夜の女神ヘカテをもうけました。",
-"secs": [],
+"secs": [["星々の兄弟","ペルセスは、ティターン神クリオスとエウリュビアーの子です。『神統記』は、この神が知恵で抜きんでていたと伝えています。兄弟には星の神アストライオスとパラースがいます。"],["ヘカテの父","ペルセスは、同じティターンの女神アステリアを妻とし、娘ヘカテをもうけました。ヘカテはゼウスに特別に重んじられ、のちに魔術や分かれ道、夜の女神として広く信仰されました。"]],
 "rel": [["ゆかりの存在",[["アステリア","妻","asteria"],["ヘカテ","子","hecate"],["クリオス","父","crius"]]]],
 "src": "ヘシオドス『神統記』、アポロドーロス『ビブリオテーケー』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, a wise stern Titan god with a dark mantle studded with stars, original design not based on any manga, anime, film or game, no text. --ar 3:4",

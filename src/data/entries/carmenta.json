@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "名前は「歌」「予言の詩」を意味するカルメンに由来するとされます。アルカディアから息子のエウアンドロスとともにイタリアに来て、のちのローマの地に住んだ予言者で、文字を伝えたとも語られました。出産を守る女神として女性たちに崇められ、1月の祭りではお産の無事が祈られました。",
-"secs": [],
+"secs": [["出産と予言の女神","カルメンタは、ローマで出産と予言をつかさどる古い女神です。名はラテン語で「歌」「呪文」を意味する語につながります。オウィディウスの『祭暦』第1巻では、アルカディアのニンフで、予言者として知られたと語られます。"],["エウァンドロスの母","カルメンタの息子エウァンドロスは、ローマの建設以前に、ギリシャからパラティヌスの丘に移り住んだと伝わります。カルメンタは、ローマ人が使うラテン文字を、息子とともにイタリアへ伝えたとも語られます。祭りのカルメンタリアは、1月11日と15日に行われました。"]],
 "rel": [["ゆかりの存在",[["ユートゥルナ","同じ日に祭りがあった女神","juturna"]]]],
 "src": "オウィディウス『祭暦』第1巻、ヒュギヌス『神話集』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Roman fresco style painting, Carmenta, a wise prophetess goddess singing an oracle beside the Tiber, inscribed letters glowing on a tablet, original design not based on any manga, anime, film or game, no text. --ar 3:4",
