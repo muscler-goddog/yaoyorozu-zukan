@@ -18,7 +18,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"ENGNOTE"},
 "lead": "口をとがらせた滑稽な男の面で、かまどの火を竹筒で吹く「火男」がなまってひょっとこになったという説があります。岩手県には、へそをつつくと金の粒を出す不思議な童「ヒョウトク」の昔話が伝わり、その顔の面をかまどの前にかけると家が栄えるとされました。祭りでは、お多福と組になって人々を笑わせます。",
-"secs": [],
+"secs": [["火男","ひょっとこは、口を、とがらせた男の面です。竈の火を、竹筒で吹く「火男（ひおとこ）」が、名の由来とされます。"],["神楽","神楽や、民間の芸能では、ひょっとこの面は、おかめの面と、対になって、おどけた踊りを、見せます。福をもたらす、愛嬌のある存在として、親しまれてきました。"]],
 "rel": [["ゆかりの存在",[["お多福","対になる女の面","okame"],["竈神","かまどの神","kamadogami"]]]],
 "src": "佐々木喜善の昔話集など東北の昔話、里神楽の資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, a Hyottoko mask with pursed lips blowing into a bamboo fire tube beside a glowing hearth, playful and warm, original design not based on any manga, anime, film or game, no text. --ar 3:4",
