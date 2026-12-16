@@ -3674,6 +3674,11 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "hippalektryon":()=>kz("hippalektryon","#0c0a08","#3a2c1c","#f8ecd8","馬"),
 "skinfaxi":()=>kz("skinfaxi","#0c0a08","#3a2c1c","#f8ecd8","昼"),
 "hrimfaxi":()=>kz("hrimfaxi","#0c0a08","#3a2c1c","#f8ecd8","夜"),
-"amphiptere":()=>kz("amphiptere","#0c0a08","#3a2c1c","#f8ecd8","翼")
+"amphiptere":()=>kz("amphiptere","#0c0a08","#3a2c1c","#f8ecd8","翼"),
+"buraq":()=>kz("buraq","#0c0a08","#3a2c1c","#f8ecd8","馬"),
+"karkadann":()=>kz("karkadann","#0c0a08","#3a2c1c","#f8ecd8","角"),
+"anqa":()=>kz("anqa","#0c0a08","#3a2c1c","#f8ecd8","翼"),
+"huma":()=>kz("huma","#0c0a08","#3a2c1c","#f8ecd8","運"),
+"jackalope":()=>kz("jackalope","#0c0a08","#3a2c1c","#f8ecd8","兎")
 };
 
