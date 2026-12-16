@@ -3632,6 +3632,12 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "perchta":()=>kz("perchta","#060a0a","#1a2a2a","#e0ece8","冬"),
 "pishtaco":()=>kz("pishtaco","#060a0a","#1a2a2a","#e0ece8","脂"),
 "tatzelwurm":()=>kz("tatzelwurm","#060a0a","#1a2a2a","#e0ece8","蜥"),
-"draugr":()=>kz("draugr","#060a0a","#1a2a2a","#e0ece8","墓")
+"draugr":()=>kz("draugr","#060a0a","#1a2a2a","#e0ece8","墓"),
+"kui":()=>kz("kui","#060a0a","#1a2a2a","#e0ece8","雷"),
+"wuzhiqi":()=>kz("wuzhiqi","#060a0a","#1a2a2a","#e0ece8","猿"),
+"pocong":()=>kz("pocong","#060a0a","#1a2a2a","#e0ece8","白"),
+"leyak":()=>kz("leyak","#060a0a","#1a2a2a","#e0ece8","首"),
+"yakshini":()=>kz("yakshini","#060a0a","#1a2a2a","#e0ece8","樹"),
+"brahmarakshasa":()=>kz("brahmarakshasa","#060a0a","#1a2a2a","#e0ece8","罰")
 };
 
