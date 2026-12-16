@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "ユダヤ教の伝承に登場する、空を覆うほど巨大な鳥です。名前は「動くもの」を意味し、『詩篇』にも名前が出てきます。ラビ文献『タルムード』では、広げた翼が太陽を隠すほど大きく、陸の怪獣ベヘモット、海の怪獣レヴィアタンとともに、世界の三大怪獣の一つとされています。終末のメシアの時代に、その肉が義人たちの食事になるとも語られます。",
-"secs": [],
+"secs": [["天をおおう鳥","ジズは、ユダヤの、伝承に、現れる、巨大な、鳥です。翼を、広げると、太陽を、おおい隠すと、語られます。"],["三大怪物","陸の、ベヘモト、海の、レヴィアタンと、並んで、空の、怪物とされます。『バビロニア・タルムード』などに、記述が、見えます。"],["心に寄せて","空を覆うほど、大きな、鳥の話は、自分より、はるかに、大きな、ものを、前にした時の、畏れを、思い出させます。"]],
 "rel": [["ゆかりの存在",[["ベヘモット","並ぶ陸の怪獣","behemoth"],["レヴィアタン","並ぶ海の怪獣","leviathan"]]]],
 "src": "『詩篇』50・80篇、『タルムード』、日本語版Wikipedia「ジズ」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, a colossal griffin-like bird whose spread wings darken the sun above a mountain range, golden light at its edges, awe-inspiring, original design not based on any manga, anime, film or game, no text. --ar 3:4",

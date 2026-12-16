@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "オーストラリアの先住民に伝わる、沼や川、湖にすむ怪物です。姿は語り手によって異なり、犬、牛、アザラシ、鳥などに似たものとして語られます。夜に不気味な声で鳴き、水辺に近づいた人を襲うとされ、子どもたちを水辺の危険から守るための教えでもあったといわれます。のちに、ヨーロッパ人の入植者の間でも怪獣として広く知られました。",
-"secs": [],
+"secs": [["水辺の怪物","バニップは、オーストラリアの、先住民の、伝承に、現れる、水辺に、住む、怪物です。川、沼、水たまりに、住み、夜に、人を、襲うと、いわれます。"],["19世紀の報告","19世紀に、入植者が、記録して、広まりました。姿の、描写は、一定せず、アザラシや、牛に、似ていたと、語られます。"],["心に寄せて","暗い水辺の、見えない存在は、わからないものへの、不安を、形にしたものかもしれません。名前を、つけると、少し、怖さが和らぎます。"]],
 "rel": [],
 "src": "アボリジニの口承、日本語版Wikipedia「バニップ」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, a shaggy dark creature rising from a moonlit Australian billabong with reeds and eucalyptus trees, mysterious, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "アルカディアのステュムパーロス湖に住んでいた、青銅のくちばしと爪、羽根をもつ鳥の群れです。羽根を矢のように放って人や家畜を襲い、作物を荒らしました。ヘラクレスは、女神アテナから授かった青銅の鳴り物（カスタネット）で鳥を驚かせて飛び立たせ、毒矢で射て追い払ったとされ、これは英雄の十二の功業の第6にあたります。",
-"secs": [],
+"secs": [["青銅の鳥","ステュムパーロスの鳥は、アルカディアの、ステュムパーロス湖に、群れた、人を、食う、鳥です。青銅の、くちばしや、羽を、持つとされます。"],["六番目の功業","ヘラクレスは、アテナが、授けた、青銅の、ガラガラで、鳥を、驚かせて、飛び立たせ、矢で、射落としました。"],["心に寄せて","数に圧倒される時は、まず、驚かせて、散らすという工夫が、あります。ひとつずつ、片づける、勇気を、もらえます。"]],
 "rel": [["ゆかりの存在",[["ヘラクレス","退治した英雄","heracles"],["アテナ","鳴り物を授けた女神","athena"],["アレス","飼い主ともされる軍神","ares"]]]],
 "src": "アポロドーロス『ギリシア神話』、パウサニアス『ギリシア案内記』、日本語版Wikipedia「ステュムパーロスの鳥」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Classical Greek mythological painting with gold accents, a flock of bronze-feathered man-eating birds rising from a marsh lake as Heracles shoots arrows, dramatic dark sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",

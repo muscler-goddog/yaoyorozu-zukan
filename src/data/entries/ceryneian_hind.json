@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "黄金の角と青銅のひづめをもつ、足の速い雌鹿です。月と狩りの女神アルテミスの聖獣とされ、傷つけることは許されませんでした。ヘラクレスは、エウリュステウス王に命じられた第3の功業として、1年にわたって追いかけ、ついに疲れたところを生け捕りにしました。アルテミスとアポロンが現れて怒りましたが、ヘラクレスは王の命令だと説明して許されたと語られます。",
-"secs": [],
+"secs": [["黄金の角の牝鹿","ケリュネイアの牝鹿は、黄金の角を、持つ、アルテミスの、聖獣です。ヘラクレスの、十二の功業の、三番目に、数えられます。"],["追跡","ヘラクレスは、1年間、追い続けて、生け捕りに、しました。女神の、怒りを、避けるため、事情を、説明して、許されたと、いわれます。"],["心に寄せて","追いかけ続けた先で、ヘラクレスは、力ではなく、誠実さで、許されました。急がず、まっすぐ、向き合う大切さを、感じます。"]],
 "rel": [["ゆかりの存在",[["ヘラクレス","捕らえた英雄","heracles"],["アルテミス","聖獣とした女神","artemis"]]]],
 "src": "アポロドーロス『ギリシア神話』、ピンダロス『オリュンピア祝勝歌』、日本語版Wikipedia「ケリュネイアの鹿」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Classical Greek mythological painting with gold accents, a graceful golden-antlered deer with bronze hooves bounding through a moonlit forest, Artemis watching from the trees, luminous, original design not based on any manga, anime, film or game, no text. --ar 3:4",

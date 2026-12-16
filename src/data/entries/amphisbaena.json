@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "体の両端に頭をもつ蛇の怪物で、名前は「両方向に進む者」を意味します。古代ローマのプリニウスの『博物誌』にも登場し、どちらの頭からでも前に進むことができ、毒をもつとされました。ルカヌスの詩では、メドゥーサの血が落ちた砂漠から生まれたと語られます。のちの中世の動物誌でも、よく知られる幻獣になりました。",
-"secs": [],
+"secs": [["頭が二つある蛇","アンフィスバエナは、両端に、頭を、持つ、蛇です。名は、ギリシャ語で、「両方に、進む」を、意味します。"],["古代の記録","ローマの、詩人ルカヌス『内乱（ファルサリア）』や、プリニウス『博物誌』に、登場します。前後、どちらにも、進むことが、できると、語られました。"],["心に寄せて","前にも、後ろにも、進める、姿は、迷っている自分を、責めなくてよいと、伝えているようです。"]],
 "rel": [],
 "src": "プリニウス『博物誌』8巻、ルカヌス『内乱』9巻、日本語版Wikipedia「アンフィスバエナ」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, a two-headed snake with a head at each end slithering across desert sand under a harsh sun, medieval bestiary style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

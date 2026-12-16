@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "北欧神話の歌に登場する雄鶏です。賢者の樹ミーマメイズの梢にとまり、光り輝くとされます。この鶏を倒せるのは、魔女シンモラが守る武器レーヴァテインだけだと歌われています。謎の多い存在で、世界樹の頂にいる鳥の一つとして語られます。",
-"secs": [],
+"secs": [["黄金の鶏","ヴィゾーヴニルは、北欧の、詩『フィヨルスヴィンスの歌』に、登場する、鶏で、巨大な、木、ミーマメイズの、頂に、止まる、鳥です。この鶏を、倒せるのは、ただ一つ、レーヴァテインという、武器だけと、語られます。"],["心に寄せて","遠い、木の梢に、止まる、鶏の話は、手の届かないところに、見守ってくれる存在が、いるかもしれないと、思わせます。"]],
 "rel": [["ゆかりの存在",[["ユグドラシル","とまる世界樹","yggdrasil"]]]],
 "src": "『フィヨルスヴィンスの歌』、日本語版Wikipedia「ヴィゾーヴニル」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, Vidopnir, a radiant golden rooster perched at the crown of the great world tree, shining like a lamp in the dusk, Norse illumination, original design not based on any manga, anime, film or game, no text. --ar 3:4",

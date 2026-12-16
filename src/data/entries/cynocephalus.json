@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "人間の体に犬の頭をもつ種族で、古代ギリシャ・ローマの旅行記や博物誌に、インドやエチオピアに住む異形の人々として登場します。クテシアスやプリニウスは、犬のように吠えて話し、獣の皮をまとって暮らすと記しました。のちのキリスト教の伝承では、犬の頭をもつ聖人クリストフォロスの姿とも結びつきます。",
-"secs": [],
+"secs": [["犬の頭の人","キュノケファロスは、ギリシャ語で「犬の頭」を意味し、犬の頭を、持つ、人間とされた、種族です。"],["古代と中世","プリニウス『博物誌』は、インドの、山地に、住み、吠えて、言葉を、話せないと、記します。中世には、東方の、不思議の、住人として、地図や、写本に、描かれました。"],["心に寄せて","姿が違っても、物語の中では、世界の、住人として、描かれました。違いを、面白がる、心を、大切にしたいと、感じます。"]],
 "rel": [["ゆかりの存在",[["アヌビス","犬の頭をもつエジプトの神","anubis"]]]],
 "src": "クテシアス『インド誌』、プリニウス『博物誌』、日本語版Wikipedia「キュノケファロス」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting, a dog-headed human figure in animal skins standing on a distant desert shore as an old traveler's sketch, ink and mineral pigments, original design not based on any manga, anime, film or game, no text. --ar 3:4",

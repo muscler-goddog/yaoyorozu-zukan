@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "ドイツやスカンジナビア、アルプス地方の伝承に登場する、翼のない竜です。名前は古い言葉で「蛇（リント）」と「竜・虫（ヴルム）」を合わせたものです。細長い蛇のような体に、二本の前足をもつものも語られます。人や家畜を襲って恐れられましたが、英雄や聖人に倒されるという話が各地に伝わります。",
-"secs": [],
+"secs": [["翼のない竜","リントヴルムは、北欧や、ドイツ語圏の、伝承に、現れる、竜に、似た、怪物です。名は、「蛇、竜」を、意味する語に、由来します。"],["姿","翼が、なく、脚が、二本、あるいは、まったく、ない、蛇のような、姿で、描かれます。紋章にも、用いられます。"],["心に寄せて","翼を、持たない、竜でも、強く、恐れられました。持っていないものを、数えるより、あるものに、目を向けたくなります。"]],
 "rel": [["ゆかりの存在",[["ドラゴン","竜の仲間","dragon"],["タッツェルヴルム","UMA","tatzelwurm"],["アンフィプテレ","日本の神","amphiptere"]]]],
 "src": "ドイツ・スカンジナビアの民間伝承、日本語版Wikipedia「リンドヴルム」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, a long wingless serpentine dragon with two clawed forelegs coiling around a rocky alpine valley under a pale sky, medieval illustration, original design not based on any manga, anime, film or game, no text. --ar 3:4",

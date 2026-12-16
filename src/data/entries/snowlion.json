@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "チベットの雪山に住むとされる、白い毛並みの獅子です。たてがみと尾は青緑色で、雪山の頂を軽やかに駆けると語られます。恐れのなさ、喜び、仏法を守る力の象徴で、チベット仏教の美術や旗、かつての国旗などに描かれてきました。",
-"secs": [],
+"secs": [["チベットの象徴","スノー・ライオンは、チベットの、白い、獅子で、緑の、たてがみを、持つ姿で、描かれます。雪山に、住み、恐れを、知らない、象徴と、されます。"],["旗","チベットの、旗の、両側に、一対が、描かれ、仏法と、世俗の、統治を、象徴すると、説明されます。"],["心に寄せて","雪山で、恐れを、知らず、立つ姿は、怖さを、感じながらも、一歩を、踏み出す、勇気に、重なります。"]],
 "rel": [],
 "src": "チベット仏教の伝承・美術、日本語版Wikipedia「スノー・ライオン」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, a white snow lion with a turquoise mane bounding across a high Himalayan peak with prayer flags fluttering, Tibetan thangka style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

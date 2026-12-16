@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "クレタ島の王ミノスが、王位を証明するために海の神ポセイドンに願い、海から現れた白い雄牛です。ミノスは約束を破ってこの牛を生贄にしなかったため、怒ったポセイドンは王妃パーシパエーに牛への恋心を抱かせ、のちに牛頭人身の怪物ミノタウロスが生まれたとされます。この牛はヘラクレスの第7の功業で生け捕りにされ、のちにアテナイでテーセウスに退治されたともいわれます。",
-"secs": [],
+"secs": [["クレタの牡牛","クレータの牡牛は、ポセイドンが、ミノス王に、贈った、牡牛です。王が、生贄に、しなかったため、暴れ、島を、荒らしました。"],["ミノタウロスの父","王妃パシパエが、この牡牛と、結ばれ、ミノタウロスが、生まれたと、語られます。ヘラクレスの、七番目の功業で、生け捕りに、されました。"],["心に寄せて","約束を、果たさなかったことが、大きな、混乱に、つながりました。小さな誠実さが、のちの安心を、守ると、考えさせられます。"]],
 "rel": [["ゆかりの存在",[["ポセイドン","送った海の神","poseidon"],["ヘラクレス","捕らえた英雄","heracles"],["ミノタウロス","生まれた怪物の父とされる","minotaur"]]]],
 "src": "アポロドーロス『ギリシア神話』、日本語版Wikipedia「クレータの牡牛」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Classical Greek mythological painting with gold accents, a great white bull rising from a stormy sea toward the Cretan shore, Poseidon's trident glinting in the waves, dramatic, original design not based on any manga, anime, film or game, no text. --ar 3:4",

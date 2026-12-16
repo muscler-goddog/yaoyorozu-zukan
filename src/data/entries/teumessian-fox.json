@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "ギリシャ神話に登場する、大きな狐です。テーバイ近くのテウメーソスに現れ、子どもをさらうなどして町を悩ませました。この狐は絶対に捕まらない運命にあり、一方で、必ず獲物を捕らえる猟犬ライラプスが追いかけることになります。矛盾する二つの運命がぶつかり、ゼウスが両方を石に変えて決着をつけたと語られます。",
-"secs": [],
+"secs": [["捕まらない狐","テウメーッソスの狐は、テーバイを、荒らした、決して、捕まらない、狐です。必ず、獲物を、捕える、猟犬ライラプスが、これを、追いました。矛盾を、解決するため、ゼウスが、二匹を、石に、変えたと、アポロドロスは、伝えます。"],["心に寄せて","終わりの見えない追いかけっこは、誰にでも、あります。決着が、つかなくても、そのまま、手放していい時があると、思えてきます。"]],
 "rel": [["ゆかりの存在",[["ゼウス","石に変えた神","zeus"]]]],
 "src": "アポロドーロス『ギリシャ神話』、日本語版Wikipedia「テウメッソスの狐」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, the Teumessian fox, a huge swift fox racing across a rocky Greek hillside chased by a hound, both frozen mid-leap into stone, ancient vase painting style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

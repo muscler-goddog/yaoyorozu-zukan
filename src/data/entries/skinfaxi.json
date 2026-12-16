@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "北欧神話で、昼の神ダグの戦車を引く馬です。名前は「輝くたてがみ」を意味し、毎日、ダグの戦車を引いて空を渡ります。そのたてがみが、空とその下の地上を照らすとされます。夜の女神ノートの馬、フリームファクシと対になる存在です。",
-"secs": [],
+"secs": [["昼の馬","スキンファクシは、北欧神話で、昼の神ダグが、乗る、馬です。名は、「輝く、たてがみ」を、意味します。"],["光","その、たてがみから、輝きが、放たれ、空と、大地を、照らすと、『ギュルヴィたぶらかし』に、記されています。"],["心に寄せて","馬の、たてがみの、光が、昼を、照らすという、話は、小さな、明かりが、周りを、照らす、力を、思わせます。"]],
 "rel": [["ゆかりの存在",[["フリームファクシ","対となる夜の馬","hrimfaxi"],["ノート","北欧神話の女神","nott"],["ダグ","北欧神話の神","dagr"]]]],
 "src": "『エッダ』、英語版Wikipedia「Skinfaxi and Hrimfaxi」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, a shining white horse with a radiant mane pulling a day-god's chariot across a bright sky, Norse manuscript style, , original design not based on any manga, anime, film or game, no text. --ar 3:4",
