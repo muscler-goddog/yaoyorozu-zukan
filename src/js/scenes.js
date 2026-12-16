@@ -3778,6 +3778,11 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "gwydion":()=>kz("gwydion","#0c0a08","#3a2c1c","#f8ecd8","術"),
 "gwynapnudd":()=>kz("gwynapnudd","#0c0a08","#3a2c1c","#f8ecd8","狩"),
 "branwen":()=>kz("branwen","#0c0a08","#3a2c1c","#f8ecd8","鳥"),
-"bran":()=>kz("bran","#0c0a08","#3a2c1c","#f8ecd8","巨")
+"bran":()=>kz("bran","#0c0a08","#3a2c1c","#f8ecd8","巨"),
+"boann":()=>kz("boann","#0c0a08","#3a2c1c","#f8ecd8","河"),
+"nemain":()=>kz("nemain","#0c0a08","#3a2c1c","#f8ecd8","戦"),
+"etain":()=>kz("etain","#0c0a08","#3a2c1c","#f8ecd8","蝶"),
+"sirona":()=>kz("sirona","#0c0a08","#3a2c1c","#f8ecd8","蛇"),
+"ogmios":()=>kz("ogmios","#0c0a08","#3a2c1c","#f8ecd8","舌")
 };
 
