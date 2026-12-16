@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "「ヘカ」はエジプト語で魔術の力を表す言葉で、それ自体が神とされました。創造神が世界をつくる前から存在した力で、神々も人もこの力によって守られると考えられました。医術とも深く結びつき、医師や神官はヘカの力で病を治そうとしました。",
 "secs": [["魔法の力そのもの","ヘカは、エジプト語で「魔法」を意味する言葉でもあり、創造神が世界をつくるときに使った力とされます。神々も、ヘカの力で世界を保っていると、『コフィン・テキスト』などに記されています。"],["医師の知恵","古代エジプトでは、医者と魔術師は区別されませんでした。薬と、呪文とを合わせた治療が、ヘカの技とされました。"]],
-"rel": [["ゆかりの存在",[["トート","魔術と知恵の神","thoth"],["イシス","魔術にすぐれた女神","isis"],["ラー","守る太陽神","ra"],["ウェレト・ヘカウ","世界の神話","werethekau"]]]],
+"rel": [["ゆかりの存在",[["トート","魔術と知恵の神","thoth"],["イシス","魔術にすぐれた女神","isis"],["ラー","守る太陽神","ra"],["ウェレト・ヘカウ","世界の神話","werethekau"],["フー","エジプト神話の神","hu"]]]],
 "src": "棺柩文、新王国時代の神殿の浮き彫り。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Egyptian tomb painting style with gold leaf and lapis blue, Heka, a god of magic holding two intertwined serpents, hieroglyphs glowing with power around him, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","癒やし"],["執着"]],
