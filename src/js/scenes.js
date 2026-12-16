@@ -3748,6 +3748,13 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "shitala":()=>kz("shitala","#040e08","#1a4a2a","#c8f0d8","冷"),
 "dattatreya":()=>kz("dattatreya","#040e08","#1a4a2a","#c8f0d8","導"),
 "jatayu":()=>kz("jatayu","#040e08","#1a4a2a","#c8f0d8","鷲"),
-"jambavan":()=>kz("jambavan","#040e08","#1a4a2a","#c8f0d8","熊")
+"jambavan":()=>kz("jambavan","#040e08","#1a4a2a","#c8f0d8","熊"),
+"tripurasundari":()=>kz("tripurasundari","#040e08","#1a4a2a","#c8f0d8","美"),
+"bhuvaneshvari":()=>kz("bhuvaneshvari","#040e08","#1a4a2a","#c8f0d8","界"),
+"bhairavi":()=>kz("bhairavi","#040e08","#1a4a2a","#c8f0d8","炎"),
+"chinnamasta":()=>kz("chinnamasta","#040e08","#1a4a2a","#c8f0d8","首"),
+"dhumavati":()=>kz("dhumavati","#040e08","#1a4a2a","#c8f0d8","煙"),
+"bagalamukhi":()=>kz("bagalamukhi","#040e08","#1a4a2a","#c8f0d8","黄"),
+"matangi":()=>kz("matangi","#040e08","#1a4a2a","#c8f0d8","楽")
 };
 
