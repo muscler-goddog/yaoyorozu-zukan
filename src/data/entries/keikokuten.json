@@ -16,7 +16,7 @@
 "cards": [["熒","熒惑天の守り","仏法を守る","#7a5a3a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "金剛界曼荼羅の外側の区画には、仏法を守る二十の天（金剛界二十天）が描かれます。熒惑天はその一尊です。中国で火星を「熒惑（けいこく）」と呼んだことによる名前で、火星の神です。九曜では火曜星にあたります。",
-"secs": [],
+"secs": [["火星の天","熒惑は、中国の、天文で、火星を、指す、名です。赤く、光り、位置が、不規則に、動くことから、戦乱や、災いの、前兆と、考えられました。"],["九曜","仏教や、陰陽道の、九曜星の、中では、火曜星に、当たります。熒惑天として、星の神に、数えられます。"]],
 "rel": [["金剛界曼荼羅のほとけ",{"$ref":"RKONGO"}],["ゆかりの存在",[["金剛界二十天","二十天のグループ","nijutten"],["金剛界曼荼羅","描かれる曼荼羅","kongokai"],["九曜","星の神々","kuyo"],["マンガラ","インドの火星の神","mangala"],["火星","惑星","mars"]]]],
 "src": "『金剛頂経』系の儀軌、現図金剛界曼荼羅（成身会）の尊名。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf, 熒惑天, a guardian deva of the outer court of the Vajradhatu mandala, dignified, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "東スラヴの民話で、不運そのものを人の姿にした精霊です。アファナーシエフの民話集には、旅の鍛冶屋と仕立屋がリホの家にたどり着き、仕立屋は食べられ、鍛冶屋は焼けた串でリホの目をつぶして、羊の毛皮をかぶって逃げ出す話があります。「眠っているリホを起こすな」ということわざは、わざわざ災いを招くなという意味で今も使われます。",
-"secs": [],
+"secs": [["一つ目の災い","リホは、ロシアの、民話で、不運や、災いを、擬人化した、一つ目の、存在です。「リーホ」は、ロシア語で、不幸を、意味します。"],["昔話","人の、肩に、のしかかり、離れない、災いとして、描かれ、一つ目の、巨人の、姿で、語られる、昔話も、あります。"]],
 "rel": [["ゆかりの存在",[["バーバ・ヤーガ","スラヴの森の老婆","babayaga"],["キュクロプス","一つ目の巨人","cyclops"]]]],
 "src": "スラヴの民間伝承、A. アファナーシエフ『ロシア民話集』、民俗誌資料。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Slavic folk art painting with rich embroidery colors, eerie but warm, Likho, a gaunt one-eyed old woman in a dark hut by a forest path, a blacksmith escaping under a sheepskin, original design not based on any manga, anime, film or game, no text. --ar 3:4",

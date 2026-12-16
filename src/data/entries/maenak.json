@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "タイで最もよく知られる幽霊伝説で、19世紀のラーマ4世の時代の話とされます。ナークは出産で子とともに亡くなりますが、兵役で負傷した夫のマークのもとに戻り、共に暮らします。落とした柑橘を、腕を不可能な長さに伸ばして拾ったため、マークは妻が幽霊だと気づき、逃げ出します。幽霊が恐れるというブルメアの茂みに隠れ、幽霊が入れない寺院ワット・マハブットに逃げ込み、僧がナークの魂を壺に封じて、プラカノン運河に投げ込んだといいます。別の説では、僧が魂を腰帯に結んだ、来世での再会を約束したともいいます。バンコクのワット・マハブットの祠には、ナークと赤子の像があり、安産や夫の徴兵免除を願う人が参り、色布、果物、蓮、おもちゃ、服などを供えます。多くの映画やドラマになっています。",
-"secs": [],
+"secs": [["ナークの悲恋","メー・ナークは、タイの、バンコクの、プラカノン地区に、伝わる、幽霊です。戦に、出た、夫の、帰りを、待ち、出産で、亡くなりましたが、幽霊と、なって、夫と、暮らしたと、いわれます。"],["祠","バンコクの、ワット・マハブットに、祠が、あり、今も、多くの、参拝者が、訪れます。"]],
 "rel": [["ゆかりの存在",[["クラスー","同じタイの幽霊","krasue"]]]],
 "src": "英語版Wikipedia「Mae Nak Phra Khanong」、K・S・R・クラープ（1899年）、バンコク・ポスト。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Victorian storybook illustration style, eerie but not gory, a ghostly woman with an impossibly long arm reaching down for a lime under a Thai stilt house beside a canal at night, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

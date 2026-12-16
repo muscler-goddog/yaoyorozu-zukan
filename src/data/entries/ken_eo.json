@@ -16,7 +16,7 @@
 "cards": [["量","罪を量る","行いをふりかえる","#6a5a4a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "『十王経』によれば、三途の川を渡ってきた死者の衣を奪衣婆がはぎ取り、懸衣翁がそれを衣領樹の枝にかけます。罪が重いほど枝が深くしなるとされ、その結果が初江王に報告されるといいます。奪衣婆ほど像は多くありません。",
-"secs": [],
+"secs": [["衣を懸ける老人","懸衣翁は、冥界の、三途の川の、ほとりにいる、老人の、鬼です。『地蔵菩薩発心因縁十王経』に、基づく、とされます。"],["奪衣婆とともに","奪衣婆が、死者の衣を、剥ぎ取り、懸衣翁が、それを、木の枝に、懸けます。枝の、しなり具合で、生前の、罪の重さが、量られると、いいます。"]],
 "rel": [["ゆかりの存在",[["奪衣婆","相棒の老婆","datsueba"],["初江王","報告を受ける王","shokoo"],["十王","冥界の王たち","juo"],["三途の川","狭間・境界領域","sanzu"]]]],
 "src": "『地蔵菩薩発心因縁十王経』、十三仏信仰の資料、各寺院の十王図。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Ken'eo, an old man under a great tree by a misty underworld river hanging robes on branches to weigh sins, solemn and quiet, original design not based on any manga, anime, film or game, no text. --ar 3:4",

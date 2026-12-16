@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "夏の真昼、畑に現れる白い衣の乙女です。昼の休みに働き続けている人に近づいて難しい問いを出し、答えられないと頭痛を起こしたり、命を奪ったりするといわれました。暑い日に昼休みをとらずに働くことのいましめ、日射病の言い伝えとも考えられています。",
-"secs": [],
+"secs": [["真昼の乙女","ポルーニツァは、スラヴの、民間伝承の、真昼の、精霊です。名は、「真昼」を、意味する、語に、由来します。"],["畑の危険","白い、衣の、若い女の姿で、夏の、真昼に、畑に、現れ、働く人に、問いかけて、答えられないと、病や、日射病に、したと、語られます。"]],
 "rel": [["ゆかりの存在",[["ポレヴィク","同じく畑の精霊","polevik"],["ルサールカ","スラヴの水の精霊","rusalka"]]]],
 "src": "スラヴの民間伝承、A. アファナーシエフ『ロシア民話集』、民俗誌資料。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Slavic folk art painting with rich embroidery colors, eerie but warm, Poludnitsa, a tall maiden in white with a sickle in a blazing midday wheat field, heat shimmer, original design not based on any manga, anime, film or game, no text. --ar 3:4",

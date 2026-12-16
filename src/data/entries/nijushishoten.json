@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "中国仏教で仏法を守る神々（護法善神）として、二十四の天部をまとめて呼ぶ名です。梵天や帝釈天などインドから来た神々に、道教の紫微大帝・東岳大帝・雷神が加わっています。中国の寺では本堂（大雄宝殿）の両わきにまつられることが多く、日本では静岡県の宝林寺に一例があるだけといわれます。",
-"secs": [],
+"secs": [["寺を護る諸天","二十四諸天は、中国の仏教で、仏法と、信者を守る、諸天として、まとめられた、二十四の護法神です。寺院の、大雄宝殿などに、祀られることがあります。"],["顔ぶれ","梵天、帝釈天、四天王、韋駄天、鬼子母神、摩利支天、日天子、月天子などの、インド由来の神々が、含まれます。日本でも、江戸時代の黄檗宗の寺院などで、見られます。"]],
 "rel": [["ゆかりの存在",[["大自在天","一員","daijizaiten"],["梵天","一員","bonten"],["帝釈天","一員","taishaku"],["吉祥天","一員","kichijoten"],["弁財天","一員（弁才天）","benzaiten"],["毘沙門天","一員（四天王の多聞天）","bishamon"],["持国天","一員（四天王）","jikoku"],["増長天","一員（四天王）","zocho"],["広目天","一員（四天王）","komoku"],["日天","一員","nitten"],["月天","一員","gatten"],["密迹金剛","一員","misshaku"],["散脂大将","一員","sanshi"],["韋駄天","一員","idaten"],["地天","一員（堅牢地神）","chiten"],["鬼子母神","一員","kishimojin"],["摩利支天","一員","marishiten"],["緊那羅","一員（緊那羅王）","kinnara"],["閻魔大王","一員（閻摩羅王）","enma"],["雷公","一員（雷神）","raiko"],["二十八部衆","よく比べられる護法神の集まり","nijuhachibushu"]]]],
 "src": "『金光明経』、天台大師智顗にはじまる供天の儀礼、二階堂善弘「二十四諸天と二十八部衆」（『東アジア文化交渉研究』6号、2013年）。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Twenty-four guardian deities of Chinese Buddhism standing in two rows along the walls of a temple main hall, kings, goddesses and warriors, incense smoke and gold light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "『維摩経』香積仏品に登場する仏です。食事の時間を気にする舎利弗たちのために、維摩居士は神通力で上方の「衆香国」に分身を送り、そこの仏である香積如来から、香りに満ちたご飯を一鉢もらってきました。その香りは町じゅうに広がり、ご飯はいくら食べても尽きなかったと語られます。この話から、禅寺では台所を「香積」と呼び、食事を作ることを大切な修行としてきました。",
-"secs": [],
+"secs": [["香りの国の如来","香積如来は、『維摩経』の、香積仏品に、登場する、仏です。上方の、衆香国に、あり、その、世界は、すべて、香りで、満ちていると、説かれます。"],["香飯","維摩居士が、化身の、菩薩を、遣わして、この如来の、飯を、もらってきました。わずかな、香飯が、大勢の、人々に、行き渡る、奇跡が、描かれます。"]],
 "rel": [["ゆかりの存在",[["維摩詰","香りのご飯を求めた居士","yuima"],["維摩経","登場するお経","yuimakyo"]]]],
 "src": "『維摩経』（鳩摩羅什訳『維摩詰所説経』）香積仏品、禅宗の清規。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist painting with gold leaf and mineral pigments, Koshaku Nyorai, a serene Buddha seated in a heavenly realm filled with fragrant incense clouds, offering a golden bowl of luminous rice, original design not based on any manga, anime, film or game, no text. --ar 3:4",

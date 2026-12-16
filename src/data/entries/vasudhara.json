@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"],["開","開運","運をひらく","#c99a00"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "サンスクリット語で「富や財宝を持つ者」という意味の名前をもつ、富・繁栄・豊かな実りを表す菩薩です。日本では持世菩薩とされます。左手に稲穂や宝の瓶を持ち、右手で願いをかなえる印（与願印）を結ぶ姿で表されます。ネパールのカトマンズ盆地のネワール人の仏教では、特に篤く信仰されています。",
-"secs": [],
+"secs": [["大地の女神","ヴァスダーラーは、インドの、大地と、富の、女神で、仏教では、持世菩薩として、信仰されました。名は、「財を、保つ者」を、意味します。"],["ネパールとチベット","ネパールや、チベットの、仏教で、人気があり、金色の、体に、麦の穂や、宝の壺を、持つ姿で、表されます。"]],
 "rel": [["ゆかりの存在",[["プリトヴィー","似た姿で比べられる大地の女神","prithvi"]]]],
 "src": "ネパール仏教の信仰、Sudan Shakya「VasundharaとVasudhara」（『印度學佛教學研究』59巻2号）、Pratapaditya Pal『Art of Nepal』。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Vasudhara, a golden bodhisattva goddess of abundance holding ears of rice and a treasure vase, right hand in a giving gesture, Nepalese temple light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

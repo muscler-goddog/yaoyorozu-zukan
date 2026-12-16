@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "イロカノの民間伝承に出てくる、復讐心の強い悪霊です。「バティバット」はイロカノ語で「悪夢」を意味し、タガログの伝承では、バンゲゴットと呼ばれます。非常に年を取った、異様に太った、木に住む女の霊の姿で、木が切り倒されて、家の柱になるときに、人と出会います。残った木に移り住み、その柱のそばで人が寝ることを許しません。寝た人を窒息させ、夢に入り込んで、金縛りと覚めたままの悪夢を起こします。この攻撃から目覚めるには、親指を噛むか、足の指を動かせばよいとされます。",
-"secs": [],
+"secs": [["寝苦しさの精","バティバットは、フィリピンの、イロカノ人などの、伝承に、現れる、精霊です。大きな、木に、住み、眠る人の、胸に、のしかかる、とされます。"],["悪夢の説明","金縛りや、悪夢の、原因として、語られ、バングンゴットと、呼ばれる、突然死との、関わりも、語られます。"]],
 "rel": [],
 "src": "英語版Wikipedia「Batibat」、M・D・ラモス『フィリピン低級神話の生き物』（1971年）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Victorian storybook illustration style, eerie but not gory, a grotesquely obese old woman spirit emerging from a wooden house post above a sleeping man in a Philippine hut at night, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

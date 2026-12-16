@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "アルプスの民間伝承に出てくる、トカゲのような怪物です。オーストリア、バイエルン、フランス、イタリア、スイスのアルプスで語られ、ベルナーアルプスでは、シュトレンヴルムやシュトルヴルムと呼ばれます。猫のような顔と、蛇のような胴体をもつとされ、脚の数は、前脚2本、短い4本、6本などと証言が分かれます。毒をもつ、あるいは毒の息を吐くといい、オーストリアやバイエルンでは、その息が致命的ともいわれます。叫び声や口笛のような音、シュッという音を出します。スイスには、牛の乳房を吸ったという話があります。蒸し暑い天気や、急な天候の変化のあとに現れたといい、ヨハン・ヤコブ・ヴァーグナー（1680年）、ショイヒツァー（1723年）らが記録しています。",
-"secs": [],
+"secs": [["アルプスの怪獣","タッツェルヴルムは、アルプス地方で、報告された、幻の、生き物です。短い脚を、持つ、トカゲとも、蛇ともつかぬ、姿とされます。"],["目撃談","スイスや、オーストリア、ドイツ南部で、19世紀を中心に、目撃談が、語られました。ただし、実在は、確認されていません。"]],
 "rel": [["ゆかりの存在",[["リンドヴルム","近い蛇竜","lindworm"]]]],
 "src": "英語版Wikipedia「Tatzelwurm」、J・J・ショイヒツァー（1723年）ほか。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Victorian storybook illustration style, eerie but not gory, a cat-faced lizard-serpent with short legs hissing on a rocky Alpine slope after a storm, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

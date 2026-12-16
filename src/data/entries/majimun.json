@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "沖縄で、悪霊や妖怪の総称として使われる言葉です。いろいろな姿のマジムンがいて、赤ん坊の死霊で四つんばいで人の股をくぐろうとするアカングワーマジムン、片脚のないアヒルのアフィラーマジムン、牛や豚の姿のもの、道の辻で人を迷わせる幽霊のヒチマジムンなどが知られます。龕（棺桶を担ぐ葬具）やしゃもじ、杓子が化けたものもあります。動物の姿のマジムンに股をくぐられると死ぬとされ、奄美群島では、ハブをマジムンと呼ぶ地域もあり、実在する唯一のマジムンとされます。",
-"secs": [],
+"secs": [["沖縄のばけもの","マジムンは、沖縄の、方言で、化け物や、妖怪を、指す、言葉です。人に、化けたり、動物の、姿で、現れたりします。"],["魔除け","魔物は、夜道に、現れると、いわれ、ススキの、葉を、結んだ、サンや、魔除けの、風習で、防ぐと、信じられました。"]],
 "rel": [["ゆかりの存在",[["キジムナー","沖縄の精霊","kijimuna"],["ケンムン","奄美の妖怪","kenmun"]]]],
 "src": "金城朝永「琉球妖怪変化種目」、今野圓輔編『日本怪談集 妖怪篇』、日本語版Wikipedia「マジムン」。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Japanese yokai painting in the style of Edo-period ukiyo-e and Toriyama Sekien, ink and muted mineral colors, eerie but gentle, Majimun, assorted Okinawan spirits at a night crossroads: a ghost baby crawling, a one-legged duck, a floating ladle, ukiyo-e style, eerie but gentle, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "タイの民間伝承に出てくる、男の精霊です。夜の幽霊で、不死者の一種とされ、女の精霊クラスーと同じ地域に現れるため、よく並べて語られます。腰布をつけた上半身裸の男の姿で、夜に、二つの大きな脱穀籠（クラドン）で飛び、長い杵に乗っていることが多いといいます。翼と、雷光のように光る目をもつ姿の描写もあります。クラスーと同じく、昼は普通の村人として暮らしています。人里離れた場所を、夜に一人で歩く人を害する、悪霊ともいわれます。人類学者のルンロート・ピロマヌクンは、アユタヤ時代の三印法典にクラハンが出てこないことから、名前が後に記録されたものだと考えています。",
-"secs": [],
+"secs": [["米つきの怪","クラハンは、タイの民話に現れる、男の幽霊です。米を扱う道具を、翼のように、使って、夜の空を、飛ぶと、いわれます。"],["クラスーとの対","女の幽霊、クラスーと、対に、語られ、どちらも、人に、害を、及ぼす、ものとして、知られます。"]],
 "rel": [["ゆかりの存在",[["クラスー","女の対となる精霊","krasue"]]]],
 "src": "英語版Wikipedia「Krahang」、王立学士院辞典。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Victorian storybook illustration style, eerie but not gory, a shirtless man in a loincloth flying at night on two large winnowing baskets above a Thai rice field, , original design not based on any manga, anime, film or game, no text. --ar 3:4",
