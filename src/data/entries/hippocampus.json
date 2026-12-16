@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "ギリシア・ローマなどの神話に現れる、馬の上半身と魚の下半身をもつ海の獣です。エトルリアの図像では、翼をもつ姿もあります。海神ポセイドンと深く結びつき、その海の戦車を引いたり、水中で付き従ったりします。ローマの浴場やモザイクを飾り、エトルリアの墓の美術では、あの世へ海を渡る航海の信仰を映すともいわれます。紋章学でも使われ、「海馬」は、馬の頭と首、魚の尾、水かきのある前脚の姿です。古代ギリシアには、海水が地下を通って陸に戻り、淡水の泉になるという見方があり、それと結びつけられます。",
-"secs": [],
+"secs": [["海の馬","ヒッポカンポスは、前半身が、馬、後半身が、魚の、尾を、持つ、海の、生き物です。ポセイドンの、戦車を、引くと、語られます。"],["名と図像","名は、ギリシャ語の、馬と、海の怪物を、合わせた、語です。古代の、モザイクや、陶器に、よく、描かれます。タツノオトシゴの、属名にも、使われています。"],["心に寄せて","陸と、海の、二つの性質を、併せ持つ姿は、ひとつに、決めなくてもいい、という、心の余裕を、くれるようです。"]],
 "rel": [["ゆかりの存在",[["ポセイドン","海の戦車を引かせる神","poseidon"]]]],
 "src": "英語版Wikipedia「Hippocampus (mythology)」、リュディアの金のヒッポカンポス（前6世紀）ほか。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, a horse-fronted sea creature with a fish tail pulling a sea-god's chariot over waves, Roman mosaic style, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

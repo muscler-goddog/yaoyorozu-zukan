@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "ポーランドのクラクフ、ヴァヴェルの丘の洞窟にいたとされる竜です。町の家畜や娘を要求して人々を苦しめましたが、クラク王の時代に、靴屋の見習いが硫黄を詰めた羊を食べさせ、竜が水を飲み続けて破裂したとされます。ヴァヴェル城のふもとには、火を吹く竜の像があります。",
-"secs": [],
+"secs": [["クラクフの竜","ヴァヴェルの竜は、ポーランドの、クラクフの、ヴァヴェルの丘の、洞窟に、住んだと、される、竜です。ポーランド語で、スモク・ヴァヴェルスキと、呼ばれます。"],["退治","羊や、家畜を、襲い、人々を、苦しめましたが、靴屋の、若者が、硫黄を、詰めた、羊を、与えて、渇きに、苦しんだ、竜が、ヴィスワ川の、水を、飲み続け、破裂したと、語られます。"],["心に寄せて","力ではなく、知恵で、大きな困難を、解いた物語です。行き詰まった時は、別の角度から、考えてみる、勇気を、くれます。"]],
 "rel": [["ゆかりの存在",[["ドラゴン","竜の仲間","dragon"]]]],
 "src": "ポーランドの民間伝承、日本語版Wikipedia「ヴァヴェルの竜」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, a green dragon emerging from a cave under Wawel castle in Krakow breathing smoke, a shoemaker's apprentice with a stuffed sheep nearby, folk illustration style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

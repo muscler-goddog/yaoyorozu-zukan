@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "北欧神話の世界樹ユグドラシルのてっぺんにとまる、鷹の名前です。梢にいる名のない大きな鷲の両目の間にとまっているとされます。世界樹の根元にはニーズヘッグ、幹をリスのラタトスクが上り下りしており、樹の上から下までがさまざまな生き物で結ばれています。語られる話は少なく、はっきりしない部分が多い存在です。",
-"secs": [],
+"secs": [["世界樹の鷹","ヴェズルフェルニルは、北欧神話の、世界樹ユグドラシルの、頂に、止まる、鷹です。『ギュルヴィたぶらかし』によれば、鷲の、両目の間に、とまります。名は、「風で、色あせた」といった、意味に、解されています。"],["心に寄せて","世界樹の、高みから、見渡す鷹は、少し、離れて、全体を、眺める、視点の、大切さを、教えてくれます。"]],
 "rel": [["ゆかりの存在",[["ユグドラシル","とまっている世界樹","yggdrasil"]]]],
 "src": "スノッリ『散文エッダ』、日本語版Wikipedia「ヴェズルフェルニル」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, Vedrfolnir, a hawk perched between the eyes of a great eagle at the crown of the world tree Yggdrasil, windswept clouds, Norse illumination, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "北欧神話の神ヘイムダルが乗る馬です。名前は「金のたてがみ」を意味します。ヘイムダルは神々の世界の見張り役で、この馬と共に、虹の橋ビフレストを見守ります。バルドルの葬送の場面で、神々が馬に乗って集まる様子も語られます。",
-"secs": [],
+"secs": [["ヘイムダルの馬","グルトップルは、北欧神話の、神ヘイムダルの、馬です。名は、「黄金の、たてがみ」を、意味します。"],["アースガルズの馬","『ギュルヴィたぶらかし』には、アース神族の、馬の、一頭として、記されます。バルドルの、葬儀にも、ヘイムダルが、乗って、駆けつけたと、語られます。"],["心に寄せて","金の、たてがみの、馬は、見守る者に、寄り添って、駆ける、姿が、頼もしく、感じられます。"]],
 "rel": [["ゆかりの存在",[["ヘイムダル","乗り手の神","heimdall"]]]],
 "src": "『ギュルヴィたぶらかし』、日本語版Wikipedia「グルトップ」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, Gulltoppr, a magnificent horse with a golden mane carrying the watchman god Heimdall across the rainbow bridge Bifrost, Norse illustration, original design not based on any manga, anime, film or game, no text. --ar 3:4",

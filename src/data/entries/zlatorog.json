@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "スロベニアのユリアン・アルプスにそびえる、トリグラフ山に伝わる白いカモシカです。金色の角をもち、山の宝を守っていると言われます。傷つけた猟師には恐ろしい報いを与えますが、傷口から流れた血から咲いた花を食べて、よみがえるとされます。この花は「トリグラフのバラ」と呼ばれ、山の守りとして語られます。",
-"secs": [],
+"secs": [["黄金の角のカモシカ","ズラトロクは、スロベニアの、ユリア・アルプスの、トリグラウ山に、住む、白い、カモシカで、金色の、角を、持つと、語られます。"],["伝説","狩人に、傷つけられた、ズラトロクの、血から、トリグラウの、バラが、咲いたと、伝えられます。怒って、山の、庭を、荒らし、岩山に、変えたとも、語られます。"],["心に寄せて","傷ついた、命から、花が、咲いたという、伝説は、悲しみの中にも、美しいものが、残ると、教えてくれるようです。"]],
 "rel": [],
 "src": "スロベニアの民話、日本語版Wikipedia「ズラトロク」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, Zlatorog, a white chamois with shining golden horns on a snowy ridge of Mount Triglav, red alpine roses at its hooves, Slovene folk illustration, original design not based on any manga, anime, film or game, no text. --ar 3:4",

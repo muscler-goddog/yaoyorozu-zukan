@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "北アメリカ西部の民話に出てくる、ジャックラビット（野ウサギ）にアンテロープの角が生えた動物です。名前も「ジャックラビット」と「アンテロープ」を合わせたものです。剥製の多くは、シカの角を使います。アメリカでの姿の起源は、1930年代にさかのぼり、ワイオミングの猟師で剥製師でもあったダグラス・ヘリックと兄弟が、野ウサギに角を付けて、ダグラス市のホテルに売ったことだとされます。ほら話の動物「恐るべき獣（フィアサム・クリッターズ）」の一つで、人の声をまね、雷雨のときだけ交尾できるといわれます。角のあるウサギの話は、ショープ乳頭腫ウイルスに感染して、角のような腫瘍ができたウサギが元だという研究者もいます。ワイオミング州議会は、州の神話的動物に指定する法案を何度も検討しています。",
-"secs": [],
+"secs": [["アメリカの角ウサギ","ジャッカロープは、アメリカの、ほら話に、登場する、角を、生やした、ウサギです。名は、ジャックラビットと、アンテロープを、合わせた、造語と、いわれます。"],["起源","1930年代に、ワイオミング州の、ダグラスで、ヘリック兄弟が、剥製を、作ったのが、始まりと、語られます。実在の動物では、ありません。"],["心に寄せて","ありえない、組み合わせを、楽しむ、ほら話です。肩の力を、抜いて、笑い飛ばす、余裕を、与えてくれます。"]],
 "rel": [["ゆかりの存在",[["ヴォルペルティンガー","似た寄せ集めの獣","wolpertinger"]]]],
 "src": "英語版Wikipedia「Jackalope」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, a jackrabbit with antelope horns standing on a Wyoming prairie under a stormy sky, American folk art style, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

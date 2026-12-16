@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "北欧神話で、夜の女神ノートの戦車を引く馬です。名前は「霜のたてがみ」を意味します。そのくつわから落ちる泡が、地上に落ちて、露になるとされます。昼の神ダグの馬、スキンファクシと対になる存在です。",
-"secs": [],
+"secs": [["夜の馬","フリームファクシは、北欧神話で、夜の女神ノートの、馬です。『ギュルヴィたぶらかし』によれば、毎朝、馬が、噛む、はみから、泡が、したたり、大地に、露を、降らせます。名は、「霜の、たてがみ」を、意味します。"],["心に寄せて","夜の馬の、口から、こぼれる泡が、朝露に、なるという、話は、静かな夜にも、次の朝への、準備が、進んでいると、感じさせます。"]],
 "rel": [["ゆかりの存在",[["スキンファクシ","対となる昼の馬","skinfaxi"],["ノート","北欧神話の女神","nott"]]]],
 "src": "『エッダ』、英語版Wikipedia「Skinfaxi and Hrimfaxi」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, a dark horse with a frosty mane pulling a night-goddess's chariot while foam from its bit falls as dew, Norse manuscript style, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

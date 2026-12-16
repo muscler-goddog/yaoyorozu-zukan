@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "古代の博物誌に登場する、牛やヌー（ウシカモシカ）に似た幻獣です。名前は「下を見るもの」という意味で、頭が重すぎるため、いつも地面に垂れています。プリニウスの『博物誌』によると、その目を見た者は死ぬとされ、エチオピアのナイル川の源流近くに生息すると語られました。のちの中世の動物誌でも、よく知られる怪物となります。",
-"secs": [],
+"secs": [["下を向く怪物","カトブレパスは、古代の、博物誌に、記された、エチオピアの、獣です。頭が、重すぎて、いつも、下を向いていると、いわれます。"],["死の視線","プリニウス『博物誌』や、その後の、著作では、見た人を、殺す、視線を、持つと、語られます。"],["心に寄せて","重い頭を、持ち上げられない姿は、疲れて、うつむく日が、あるのも、自然だと、思わせてくれます。"]],
 "rel": [],
 "src": "プリニウス『博物誌』8巻、日本語版Wikipedia「カトブレパス」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, a heavy-headed ox-like beast with a mane and drooping head grazing near a river source in Ethiopia, medieval bestiary illustration style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

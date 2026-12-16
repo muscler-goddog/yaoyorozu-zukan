@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "古代ローマや中世の動物誌に登場する、白い鳥です。病人のそばに連れて行くと、治る人のことはじっと見つめて病を吸い取り、飛び去って空で消し去るとされます。死ぬ運命の人からは目をそむけると語られます。キリスト教では、人の罪を引き受けるキリストの象徴にもされました。",
-"secs": [],
+"secs": [["病を見抜く鳥","カラドリウスは、白い、鳥で、中世の、動物誌（ベスティアリ）に、描かれます。病人の、枕元に、飛来し、その人を、見つめて、病を、吸い取ると、信じられました。"],["死の予兆","病人が、助からない時は、顔を、背けるといわれ、鳥が、見つめるか、どうかで、生死を、占う、説話に、なりました。"],["心に寄せて","そっと、寄り添って、見つめてくれる存在は、それだけで、心強いものです。誰かのそばに、いてあげる優しさを、思い出します。"]],
 "rel": [],
 "src": "『フィシオログス』、日本語版Wikipedia「カラドリウス」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, Caladrius, a pure white bird perched at a sick man's bedside gazing at him and drawing out his illness, medieval bestiary illumination, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "チェコとポーランドの境にある巨人山地（リーゼンゲビルゲ）に伝わる、山の精霊です。ひげを生やした老人や巨人、動物などさまざまな姿に化け、旅人を助けることもあれば、いたずらで困らせることもあります。気まぐれで、礼儀正しい人には贈り物を、無礼な人には仕返しをする、と語られています。",
-"secs": [],
+"secs": [["山の精霊","リューベツァールは、ポーランドと、チェコの、国境の、巨人山地（リーゼンゲビルゲ）に、住む、山の精です。ドイツ語の、伝承に、現れます。"],["気まぐれな主","人の姿や、動物の、姿に、化け、旅人を、助けたり、いたずらを、したり、する、気まぐれな、存在として、語られます。"],["心に寄せて","気まぐれで、時に優しく、時に厳しい、山の精は、自然の前で、謙虚で、いる大切さを、思い出させます。"]],
 "rel": [],
 "src": "ドイツ・ボヘミアの民間伝承、日本語版Wikipedia「リューベツァール」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, Rubezahl, a bearded mountain spirit with a staff and wild hair emerging from a misty Giant Mountains forest, German folk illustration, original design not based on any manga, anime, film or game, no text. --ar 3:4",

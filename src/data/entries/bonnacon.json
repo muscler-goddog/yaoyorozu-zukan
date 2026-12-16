@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "大プリニウスの『博物誌』が、最初に記した獣です。牛に似た姿で、内側や自分のほうへ曲がった角と、馬のようなたてがみをもつとされ、中世の動物寓意譚には、赤褐色や黒の毛で描かれます。角が戦いの役に立たないので、敵に追われると逃げ出し、焼けつくような糞を放って追手を焼き、逃げ切ります。プリニウスは、その糞が3スタディオンにも及ぶと記しています。中世にはアバディーン動物寓意譚に載り、13世紀の『黄金伝説』の聖マルタの生涯にも登場します。",
-"secs": [],
+"secs": [["糞を放つ獣","ボナコンは、プリニウス『博物誌』に、記された、パイオニア（マケドニア北方）の、獣です。馬の、たてがみと、牛の、体を、持ち、曲がった、角を、持つといわれます。"],["防御","追われると、熱い、糞を、広い範囲に、まき散らして、追手を、焼くと、語られ、中世の、動物誌にも、受け継がれました。"],["心に寄せて","身を守る手段は、一つではありません。追い詰められた時に、自分を守る工夫を、持つことの、大切さを、思わせます。"]],
 "rel": [],
 "src": "大プリニウス『博物誌』、アバディーン動物寓意譚、『黄金伝説』、英語版Wikipedia「Bonnacon」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, a bull-like beast with inward-curving horns and a horse's mane fleeing while scattering smoking dung behind it, medieval bestiary illumination, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

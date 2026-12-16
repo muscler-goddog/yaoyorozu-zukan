@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "アルカディアのエリュマントス山に住んでいた、巨大で凶暴な猪です。ヘラクレスの第4の功業の相手で、王に生け捕りにして連れてくるよう命じられました。ヘラクレスは、深い雪の中へ追い込んで疲れさせ、網でとらえてエウリュステウス王のもとへ運びました。王は恐れて、青銅の壺に隠れたと語られます。",
-"secs": [],
+"secs": [["エリュマントスの猪","エリュマントスの猪は、アルカディアの、エリュマントス山に、住んだ、巨大な猪です。ヘラクレスの、十二の功業の、四番目に、数えられます。"],["捕獲","ヘラクレスは、深い、雪の中に、追い込んで、網で、捕えたと、語られます。この途中で、ケンタウロスの、ポロスの、洞窟に、立ち寄り、争いが、起きました。"],["心に寄せて","手に負えない相手も、時間をかけ、状況を、整えることで、向き合えることが、あります。焦らない、工夫を、教えてくれます。"]],
 "rel": [["ゆかりの存在",[["ヘラクレス","捕らえた英雄","heracles"],["ケンタウロス","道中で出会った種族","centaur"]]]],
 "src": "アポロドーロス『ギリシア神話』、日本語版Wikipedia「エリュマントスの猪」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Classical Greek mythological painting with gold accents, a gigantic wild boar charging through deep snow on a mountain slope as Heracles pursues with a net, cold blue light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
