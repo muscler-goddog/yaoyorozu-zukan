@@ -3727,6 +3727,11 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "geryon":()=>kz("geryon","#0c0a08","#3a2c1c","#f8ecd8","牛"),
 "ananke":()=>kz("ananke","#0c0a08","#3a2c1c","#f8ecd8","運"),
 "keres":()=>kz("keres","#0c0a08","#3a2c1c","#f8ecd8","影"),
-"silenus":()=>kz("silenus","#0c0a08","#3a2c1c","#f8ecd8","酒")
+"silenus":()=>kz("silenus","#0c0a08","#3a2c1c","#f8ecd8","酒"),
+"himeros":()=>kz("himeros","#0c0a08","#3a2c1c","#f8ecd8","慕"),
+"pothos":()=>kz("pothos","#0c0a08","#3a2c1c","#f8ecd8","思"),
+"geras":()=>kz("geras","#0c0a08","#3a2c1c","#f8ecd8","老"),
+"hybris":()=>kz("hybris","#0c0a08","#3a2c1c","#f8ecd8","傲"),
+"oizys":()=>kz("oizys","#0c0a08","#3a2c1c","#f8ecd8","悲")
 };
 
