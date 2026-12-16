@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "シュメールのラガシュ地方の女神で、泉や魚の守り神です。『ナンシェ讃歌』では孤児や未亡人を守り、正しい量りを守らせる女神として歌われます。グデア王は神殿を建てる夢を見たとき、ナンシェのもとへ行って夢の意味を解き明かしてもらったといいます。",
-"secs": [],
+"secs": [["夢を解く女神","ナンシェは、シュメールの都市ラガシュ周辺で信仰された女神で、泉や魚、夢の解釈、弱い者への正義と結びつけられます。知恵の神エンキの娘で、ラガシュの主神ニンギルスの姉妹とされます。"],["グデアの夢","ラガシュの王グデアは、神殿を建てるよう神に命じられる夢を見ますが、意味がわからず、ナンシェに夢の解釈を求めます。この話は、グデア円筒碑文に記されています。また、『ナンシェ讃歌』では、孤児や寡婦を守り、正義を行う女神として歌われます。"]],
 "rel": [["ゆかりの存在",[["エンキ","父","enki"],["ニサバ","グデアの夢に関わる女神","nisaba"]]]],
 "src": "『ナンシェ讃歌』、グデア王の円筒碑文。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Mesopotamian relief and cylinder seal style painting with lapis lazuli and gold, Nanshe, a gentle goddess beside a sacred spring filled with fish, a dreaming king kneeling before her, original design not based on any manga, anime, film or game, no text. --ar 3:4",

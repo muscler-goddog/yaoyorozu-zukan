@@ -16,7 +16,7 @@
 "cards": [["波","豊漁","水の恵み","#3a8a9a"],["健","健康","心と体","#3f9b3a"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "水の神アハティの妻で、名前は「波打つ・うねる」という意味のことばに由来するといわれます。叙事詩『カレワラ』では「水の女主人」として登場し、漁師たちは豊漁を願ってアハティとヴェッラモに祈りました。",
-"secs": [],
+"secs": [["海と波の女神","ヴェッラモは、フィンランドの『カレワラ』に登場する、海と湖の女神です。水の神アハティ（アハト）の妻とされ、波や水の力を治めると語られます。"]],
 "rel": [["ゆかりの存在",[["アハティ","夫","ahti"],["ワイナミョイネン","カレワラの英雄","vainamoinen"],["タピオ","森の神","tapio"]]]],
 "src": "エリアス・リョンロート編『カレワラ』、フィンランドの民間信仰の資料。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Vellamo, a Finnish water goddess with long silver-blue hair rising from a northern lake, crown of water lilies, waves curling around her, misty pine shore, original design not based on any manga, anime, film or game, no text. --ar 3:4",

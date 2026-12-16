@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "エトルリアの戦いの神で、ローマのマールスやギリシャのアレスにあたります。鎧をまとい、槍を持つ若者の姿で表されます。ピアチェンツァで見つかった青銅の肝臓模型（占いの道具）にも名前が刻まれ、エトルリアの鏡に描かれた図像からも知られます。",
-"secs": [],
+"secs": [["エトルリアの軍神","ララン（ララーン）は、エトルリアの戦いの神で、ギリシャのアレス、ローマのマルスにあたる神です。ピアチェンツァの青銅の肝臓の模型にも、ラランの名が刻まれています。"]],
 "rel": [["ゆかりの存在",[["マルス","ローマで対応する神","mars"],["アレス","ギリシャで対応する神","ares"]]]],
 "src": "ピアチェンツァの肝臓模型、エトルリアの鏡の碑文、日本語版Wikipedia「ララン」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Etruscan tomb painting style with gold accents, Laran, a youthful warrior god in armor with a spear and a plumed helmet, earthy red and black tones, original design not based on any manga, anime, film or game, no text. --ar 3:4",

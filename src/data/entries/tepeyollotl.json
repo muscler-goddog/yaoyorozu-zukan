@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アステカの神で、名前は「山の心臓」という意味です。ジャガーの姿、または斑点のある皮をまとった姿で表され、洞窟の奥やこだま、地震を司ります。テスカトリポカが夜の姿で現れるときの名前とも考えられています。",
-"secs": [],
+"secs": [["山の心臓","テペヨロトルは、アステカの神で、名は「山の心臓」を意味します。ジャガーの姿で描かれ、洞窟や山の奥、地震、こだまと結びつけられる神です。アステカでは、ジャガーは大地の奥や夜のイメージをもつ動物でした。"]],
 "rel": [["ゆかりの存在",[["テスカトリポカ","同一視される神","tezcatlipoca"]]]],
 "src": "『フィレンツェ写本』、日本語版Wikipedia「テペヨロトル」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Aztec codex-inspired mythological painting with gold and turquoise accents, Tepeyollotl, a jaguar god in a deep cave with echoing sound waves and shaking rocks, glowing eyes in the dark, dramatic, original design not based on any manga, anime, film or game, no text. --ar 3:4",

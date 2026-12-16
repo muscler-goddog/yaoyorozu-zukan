@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アステカ神話で、第五の太陽になった神です。名前は「膿だらけの者」という意味で、貧しく、体におできのある神でした。神々が新しい太陽を作るため、火の中に飛び込む者を求めたとき、ためらうテクシステカトルに代わり、ためらわず炎に飛び込んだため、太陽として天に昇ったと語られます。自分を犠牲にすることで世界に光をもたらした神として、敬われました。",
-"secs": [],
+"secs": [["おできだらけの神","ナナワトズィンは、アステカ神話で、第五の太陽になった神です。名は「おできのある者」を意味します。『フィレンツェ文書』は、神々がテオティワカンに集まったとき、世界に光をもたらすため、自ら火に身を投じる者を求めたと語ります。"],["炎に飛び込む","豊かな神テクシステカトルが四度ためらうなか、貧しく病んだナナワトズィンは、一度で炎に飛び込みました。それを見て、テクシステカトルも続きます。そして、ナナワトズィンは太陽として、テクシステカトルは月として、天に昇りました。"]],
 "rel": [["ゆかりの存在",[["テクシステカトル","月になった神","tecciztecatl"],["トナティウ","太陽神","tonatiuh"]]]],
 "src": "『フィレンツェ写本』、日本語版Wikipedia「ナナワトズィン」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Aztec codex-inspired mythological painting with gold and turquoise accents, Nanahuatzin, a humble sore-covered god leaping into a great sacred fire at Teotihuacan, a radiant sun rising from the flames, dramatic gold and orange, original design not based on any manga, anime, film or game, no text. --ar 3:4",

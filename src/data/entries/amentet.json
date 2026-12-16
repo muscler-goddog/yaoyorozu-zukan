@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "エジプトでは太陽が沈む西があの世とされました。アメンテトは「西の女」という意味で、墓の壁画では西のしるしを頭にのせ、亡くなった人を迎え、あの世で生きるための食べ物と飲み物を与える姿で描かれます。ハトホルやイシスの一つの姿ともされました。",
-"secs": [],
+"secs": [["西の女神","アメンテトは、エジプトの「西」を神格化した女神で、名は「西の女」を意味します。頭に、西を表す象形文字を載せた姿で描かれます。エジプトでは、太陽が沈む西は、死者の国の方角でした。"],["死者を迎える","『死者の書』などでは、死者が西の国に着くとき、アメンテトが迎えるとされます。パンや水を与え、死者の旅を助けるおだやかな女神として描かれます。"]],
 "rel": [["ゆかりの存在",[["ハトホル","同じ姿とされる女神","hathor"],["オシリス","冥界の王","osiris"],["アヌビス","死者を導く神","anubis"]]]],
 "src": "テーベの王墓・貴族墓の壁画、『死者の書』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Egyptian tomb painting style with gold and lapis blue, Amentet, a gentle goddess with a western emblem on her head welcoming a soul at the edge of the sunset desert, offering bread and water, original design not based on any manga, anime, film or game, no text. --ar 3:4",

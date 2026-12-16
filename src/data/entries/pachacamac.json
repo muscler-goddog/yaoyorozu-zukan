@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["変","はじまり","世界をつくる","#8a6a3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ペルーの海岸地方で、インカ帝国より前から信仰された創造の神です。リマ近くのパチャカマク神殿には神託を求めて多くの人々が巡礼し、怒ると地震を起こすと恐れられました。",
-"secs": [],
+"secs": [["世界を動かす者","パチャカマクは、ペルー中部の海岸地方で信仰された創造神です。名は「大地（世界）を動かす者」を意味し、地震を起こす神ともされます。リマの南のルリン谷にあるパチャカマク遺跡は、この神の神託所として栄えました。"],["征服者が訪れた","パチャカマクの神殿は、インカ帝国の時代にも尊重され、インカの太陽神殿が併せて建てられました。1533年、スペインのエルナンド・ピサロが神殿を訪れ、財宝を奪いました。"]],
 "rel": [["ゆかりの存在",[["ヴィラコチャ","アンデスの創造神","viracocha"],["インティ","インカの太陽神","inti"]]]],
 "src": "スペイン人年代記（シエサ・デ・レオンほか）、パチャカマク遺跡。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Pachacamac, an Andean creator deity carved as a two-faced wooden idol at a sacred adobe temple by the Pacific, original design not based on any manga, anime, film or game, no text. --ar 3:4",

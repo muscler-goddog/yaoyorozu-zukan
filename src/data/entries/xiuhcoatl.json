@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アステカ神話に登場する「火の蛇」です。戦いの神ウィツィロポチトリが生まれたとき、姉コヨルシャウキと兄弟たちを倒すために使った武器で、燃える蛇の姿で描かれます。火や太陽の力を象徴する存在でもあります。",
-"secs": [],
+"secs": [["火の蛇","シウコアトルは、アステカ神話の「火の蛇」で、太陽や火の神々が持つ武器とされます。名はナワトル語で、シウイトル（トルコ石、年、火）とコアトル（蛇）を合わせた言葉です。"],["ウィツィロポチトリの武器","フィレンツェ文書によれば、戦いの神ウィツィロポチトリは、母コアトリクエがコアテペク山で身ごもったとき、姉コヨルシャウキと四百人の兄弟に殺されそうになりました。生まれた神は、シウコアトルを手にしてコヨルシャウキを討ち、その体を山から投げ落としたと語られます。"]],
 "rel": [["ゆかりの存在",[["ウィツィロポチトリ","武器の持ち主","huitzilopochtli"]]]],
 "src": "『フィレンツェ写本』、日本語版Wikipedia「シウコアトル」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Aztec codex-inspired mythological painting with gold and turquoise accents, Xiuhcoatl, a blazing turquoise fire serpent with flame-like scales coiling around a warrior god, Aztec codex style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

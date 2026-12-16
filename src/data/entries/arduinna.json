@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ガリア（現在のフランス・ベルギー付近）のアルデンヌの森の女神です。猪にまたがる狩りの女神の姿で表され、地名のアルデンヌの由来にもなったとされます。ローマ人は、彼女を狩りの女神ディアーナと同じ神として扱いました。",
-"secs": [],
+"secs": [["アルデンヌの森の女神","アルデュイナは、アルデンヌ（現在のベルギー、フランス、ルクセンブルクにまたがる森）の守護女神です。ローマ時代には、狩猟の女神ディアーナと結びつけられ、「ディアーナ・アルデュイナ」と刻まれた碑文があります。"],["猪にまたがる","ガロ・ローマ時代の青銅の小像には、猪にまたがる女性の姿のものがあり、アルデュイナを表すと考えられています。森と獣を治める女神として、地域の人びとに敬われました。"]],
 "rel": [["ゆかりの存在",[["アルテミス","ギリシャで近い女神","artemis"]]]],
 "src": "ガリアの碑文・小像、日本語版Wikipedia「アルドゥインナ」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Celtic mythological painting in the style of the Irish revival, rich greens and gold, Arduinna, a Gaulish forest goddess riding a wild boar through the misty Ardennes with a hunting spear, deep green light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["家","家庭","家の火を守る","#d0602a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "リトアニアの伝承で、家のかまどの火を守る女神です。夜には火を灰でおおって守り、パンや塩をそなえて家の安全を願ったといわれます。",
-"secs": [],
+"secs": [["かまどの火の女神","ガビヤは、リトアニアの民間信仰で、家庭の火を守る女神です。火は神聖なものとされ、火に唾を吐いたり、ごみを投げ入れたりしてはならないと伝えられました。"],["夜の火","夜、家族が眠る前には、かまどの火を灰で覆って残し、翌朝、再び火をおこす習わしがありました。パンと塩を火に供えることもあり、火に敬意を払うことが、家庭の安全につながると考えられていました。"]],
 "rel": [["ゆかりの存在",[["サウレ","太陽の女神","saule"],["アペフチカムイ","火の女神（アイヌ）","apefuchi"]]]],
 "src": "リトアニアの民間信仰の記録。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Gabija, a Lithuanian hearth goddess kneeling by a glowing household fire, offering bread and salt, warm rustic interior, original design not based on any manga, anime, film or game, no text. --ar 3:4",

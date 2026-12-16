@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アイルランド神話で、戦場に姿を現す鴉の戦の女神です。名前は「鴉」を意味します。戦場の上空を舞って兵士を奮い立たせ、また戦死を予言する存在とされ、しばしばモリガンやマッハと並べられて三女神とみなされます。『クー・フーリン物語』では、主人公の死の前に現れて不吉な予言をします。",
-"secs": [],
+"secs": [["戦場の鴉","バイヴ（バッヴ・カハ）は、アイルランド神話の戦いの女神で、鴉の姿で戦場の上を舞い、人びとを恐れさせます。運命の女神モリガンらとともに、戦いの女神として語られます。"],["モイトゥラの戦い","『モイトゥラの戦い』の物語では、バイヴとモリガンらは、ダーナ神族が勝利を収める戦いの場で、叫び声を上げ、敵を恐怖に陥れます。戦いの終わりには、勝利を知らせる役も務めたとされます。"]],
 "rel": [["ゆかりの存在",[["モリガン","同じ戦の女神","morrigan"],["マッハ","同じ戦の女神","macha"]]]],
 "src": "『マグ・トゥレドの戦い』、『トーイン・ボー・クアルンゲ』、日本語版Wikipedia「バズヴ」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Celtic mythological painting in the style of the Irish revival, rich greens and gold, Badb, a battle goddess in the form of a black crow wheeling over a twilit battlefield, a hooded old woman screaming below, ominous, original design not based on any manga, anime, film or game, no text. --ar 3:4",

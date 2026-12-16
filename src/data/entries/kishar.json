@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["豊","豊かさ","大地の広がり","#7a6a3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "バビロニアの創世神話『エヌマ・エリシュ』で、地の全体をあらわす女神です。夫アンシャルとの間に天空神アヌをもうけました。",
-"secs": [],
+"secs": [["地の全体","キシャルは、バビロニアの創世叙事詩『エヌマ・エリシュ』に登場する、アンシャルの妻の女神です。アンシャルは「天の全体」、キシャルは「地の全体」という意味の名をもちます。"],["神々の系譜","『エヌマ・エリシュ』では、真水のアプスーと海水のティアマトから、ラフムとラハムが生まれ、その子がアンシャルとキシャルです。この二人の子が、天空神アヌです。神々の系譜が、混沌から天地へとつながっていく流れを示す存在です。"]],
 "rel": [["ゆかりの存在",[["アンシャル","夫","anshar"],["アヌ","子","anu"]]]],
 "src": "『エヌマ・エリシュ』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Kishar, an ancient Mesopotamian earth goddess crowned with horns, the wide horizon of the earth behind her, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "古代ペルシャの『アヴェスター』に登場する、神が与える光り輝く栄光です。ふさわしい王や英雄に宿り、勝利と繁栄をもたらすと考えられました。王が偽りを行うとこの光は去ってしまい、伝説の王ジャムシードも、傲慢になったときにこの光を失ったと語られます。神として擬人化されることもあります。",
-"secs": [],
+"secs": [["王に宿る光","フワルナフ（フワルナ）は、ゾロアスター教の『アヴェスター』に登場する、神から授かる栄光と幸運の光です。正しい王や英雄に宿るもので、「ザムヤド・ヤシュト」で詳しく語られます。"],["去ってしまう栄光","『ザムヤド・ヤシュト』では、理想の王ジャムシード（イマ）が、嘘をついて傲慢になったとき、フワルナフは鳥の姿で彼を離れ、ミスラやスラエータオナに移ったと語られます。栄光は、正しさを失った王から去る、という王権の思想が表されています。"]],
 "rel": [],
 "src": "『アヴェスター』、日本語版Wikipedia「フワルナ」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Persian miniature painting with gold leaf and rich lapis colors, Khvarenah, a radiant halo of divine glory descending as golden light upon a Persian king on his throne, lapis and gold leaf, original design not based on any manga, anime, film or game, no text. --ar 3:4",

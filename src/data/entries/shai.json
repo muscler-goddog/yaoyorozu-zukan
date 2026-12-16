@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "古代エジプトで、人に与えられた寿命や運命をあらわす神です。『アニの死者の書』の心臓をはかる審判の場面にも描かれ、死者の生前の行いを見届ける存在とされます。",
-"secs": [],
+"secs": [["運命を表す神","シャイは、古代エジプトで、人が生まれたときに定まる運命、とくに寿命を表す神です。名は「定められたもの」を意味します。人格神としても描かれ、人に付き添う存在と考えられました。"],["死者の審判","『アニのパピルス』のような『死者の書』では、死者の心臓を秤にかける審判の場面に、運命の女神メスケネトやレネヌテトとともに、シャイが立ち会います。人の一生と、その結末に向き合う神として描かれます。"]],
 "rel": [["ゆかりの存在",[["アヌビス","審判の神","anubis"],["トート","審判を記録する神","thoth"],["マアト","真理の女神","maat"]]]],
 "src": "『アニの死者の書』ほか古代エジプトの文献。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Shai, an Egyptian god of fate standing beside the scales of judgment in a papyrus-style scene, original design not based on any manga, anime, film or game, no text. --ar 3:4",

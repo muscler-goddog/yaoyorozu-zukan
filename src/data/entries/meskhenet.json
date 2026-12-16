@@ -16,7 +16,7 @@
 "cards": [["誕","出産のれんが","古代エジプトの祈り","#c08a5a"],["健","健康","心と体","#3f9b3a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "古代エジプトでは、母親はれんがの上にしゃがんで出産しました。そのれんがを神格化した女神で、生まれた子の運命を定めるとされました。死者の書では、死者の魂の審判の場にも立ち会います。",
-"secs": [],
+"secs": [["誕生のれんが","メスケネトは、エジプトで出産を守り、生まれる子の運命を定める女神です。出産のとき、女性がしゃがんで座ったと考えられる、れんが（出産用れんが）と結びつけられました。"],["王の三つ子","古代エジプトの『ウェストカー・パピルス』には、のちに第5王朝の最初の三人の王となる三つ子の誕生の物語があります。イシス、ネフティス、メスケネト、ヘケト、クヌムが、踊り子に扮して出産を助けます。メスケネトは、子が王になると予言しました。"]],
 "rel": [["ゆかりの存在",[["ヘケト","出産の女神","heqet"],["タウエレト","出産を守る女神","taweret"]]]],
 "src": "古代エジプトの神殿碑文・『死者の書』、大英博物館・メトロポリタン美術館の収蔵品解説。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Egyptian art style painting with gold and lapis, Meskhenet, an Egyptian goddess of childbirth with a uterus-shaped headdress, beside a birth brick, original design not based on any manga, anime, film or game, no text. --ar 3:4",

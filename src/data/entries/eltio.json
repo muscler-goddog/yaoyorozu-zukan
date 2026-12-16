@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ボリビアのポトシなどの鉱山で信仰される、鉱山の主とされる存在です。スペイン語で「おじさん」を意味する呼び名のとおり、角のある赤い顔の像が坑道の中に置かれ、坑夫たちはコカの葉やアルコール、たばこを供えます。地上のキリスト教の神ではなく、地下の世界を治めるのはこの存在だと考え、事故なく働けるよう祈ります。",
-"secs": [],
+"secs": [["鉱山のおじさん","エル・ティオは、ボリビアのポトシなどの鉱山で、働く人びとが供え物をする、鉱山の主を表す像です。「ティオ」はスペイン語で「おじさん」を意味し、坑道の中に、角のある赤い顔の像が置かれています。"],["供え物","鉱夫たちは、坑道のなかでエル・ティオに、コカの葉、たばこ、強い酒などを供え、坑内での安全と、よい鉱脈に出会うことを祈ります。キリスト教の神は地上を治め、地下はティオが治めると考えられています。"]],
 "rel": [],
 "src": "ボリビアの鉱山民俗、日本語版Wikipedia「エル・ティオ」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical mythological painting with gold accents, dignified and luminous, El Tio, a red horned clay statue in a dim mine tunnel offered coca leaves and cigarettes by miners, warm lantern light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アルタイの伝承で、天の高い層にすむ善き創造神です。水の上で大地をつくろうとしたとき、エルリクが海の底から土を取ってきたという話があります。シャマンは馬を捧げる儀式で天の層を一つずつ昇り、ウルゲンのもとへ人々の願いを届けたと記録されています。",
-"secs": [],
+"secs": [["善き創造神","ウルゲンは、アルタイ地方のトルコ系の人びとの神話で、天の上にいる善き神です。人間と世界を創った存在とされ、地下の王エルリクと、対になって語られます。"],["シャマンの旅","アルタイのシャマンは、儀式で馬を生贄に捧げ、その魂とともに、天の層を昇り、ウルゲンのもとへ旅をするといわれます。19世紀のラドロフらの調査で、その様子が記録されています。"]],
 "rel": [["ゆかりの存在",[["エルリク","対になる地下の王","erlik"],["テングリ","天の神","tengri"]]]],
 "src": "W. ラドロフ『シベリアより』、アルタイの口承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Painting inspired by Central Asian steppe art and shamanic traditions, Ulgen, a radiant benevolent creator god seated on a golden mountain above layered skies, a shaman ascending a birch tree, original design not based on any manga, anime, film or game, no text. --ar 3:4",

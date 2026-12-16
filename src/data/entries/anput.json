@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アヌビスの妻とされる、ジャッカルの女神です。ジャッカルの頭をもつ女性、あるいは雌のジャッカルの姿で表され、ミイラ作りと墓の守護を司りました。娘のケベヘトは、死者に冷たい水をふるまう女神です。名前はアヌビスの女性形にあたります。",
-"secs": [],
+"secs": [["アヌビスの妻","アンプトは、エジプト神話で、ジャッカルの神アヌビスの女性形ともいえる女神です。アヌビスの妻とされ、ジャッカルの姿や、ジャッカルの頭の女性で描かれます。"],["ミイラ作りとともに","アヌビスは、ミイラ作りと墓地の守り神でした。そのためアンプトも、死者を守る女神として、葬儀や埋葬にかかわる神々のなかで語られます。"]],
 "rel": [["ゆかりの存在",[["アヌビス","夫","anubis"]]]],
 "src": "『ピラミッド・テキスト』、日本語版Wikipedia「アンプト」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Egyptian tomb painting style with gold accents, Anput, a jackal-headed goddess standing by the embalming table in a quiet tomb chamber, lapis and gold tones, original design not based on any manga, anime, film or game, no text. --ar 3:4",
