@@ -16,7 +16,7 @@
 "cards": [["花","節度","花言葉","#e04a8a"],["健","健康","心と体","#3f9b3a"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": "花の意味や花言葉は、神話・宗教・民間の言い伝えや、のちの時代に広まった解釈によるもので、地域や資料によって異なります。",
 "lead": "躑躅は春に咲く花です。日本各地の庭や公園で親しまれ、蜜を吸う遊びも知られる。花言葉は「節度、慎み」などといわれますが、花言葉は国や資料によってさまざまです。",
-"secs": [],
+"secs": [["羊躑躅","躑躅の字は、羊がこの花を食べて、足踏みして倒れたという中国の話にちなむとされます。レンゲツツジなど、毒をもつ種類があります。"],["日本の春の花","日本には、山に自生するものから、庭に植えるものまで、多くの種類があり、群生地の景色が、春の風物詩になっています。"]],
 "rel": [],
 "src": "植物図鑑、各地の民間の言い伝え。",
 "prompt": "Delicate botanical watercolor painting with soft light, hillside covered with vivid pink and red azalea blossoms, original design not based on any manga, anime, film or game, no text. --ar 3:4",

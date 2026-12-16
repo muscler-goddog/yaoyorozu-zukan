@@ -16,7 +16,7 @@
 "cards": [["花","新しい恋","花言葉","#e03a3a"],["縁","縁結び","よい出会い","#d6489a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": "花の意味や花言葉は、神話・宗教・民間の言い伝えや、のちの時代に広まった解釈によるもので、地域や資料によって異なります。",
 "lead": "ハイビスカスは夏に咲く花です。ハワイ州の州花。南国を代表する花。花言葉は「新しい恋、勇敢」などといわれますが、花言葉は国や資料によってさまざまです。",
-"secs": [],
+"secs": [["マレーシアの国花","ハイビスカス（ブッソウゲ）は、マレーシアの国花で、「ブンガ・ラヤ（大きな花）」と呼ばれます。1960年に国花に定められました。"],["一日花","ハイビスカスの花は、朝に開いて夕方にしぼむ、一日花です。沖縄や南の島々では、一年中、次々と咲きます。"]],
 "rel": [],
 "src": "植物図鑑、各地の民間の言い伝え。",
 "prompt": "Delicate botanical watercolor painting with soft light, bright red tropical hibiscus flower with a long stamen, original design not based on any manga, anime, film or game, no text. --ar 3:4",

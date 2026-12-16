@@ -16,7 +16,7 @@
 "cards": [["花","希望","花言葉","#f06a4a"],["未","未来","これからを照らす","#4a6fb5"],["開","開運","運をひらく","#c99a00"]],
 "gnote": "花の意味や花言葉は、神話・宗教・民間の言い伝えや、のちの時代に広まった解釈によるもので、地域や資料によって異なります。",
 "lead": "ガーベラは春〜秋に咲く花です。南アフリカ原産。明るい色の大きな花。花言葉は「希望、前進」などといわれますが、花言葉は国や資料によってさまざまです。",
-"secs": [],
+"secs": [["ドイツの医師の名","ガーベラの名は、ドイツの医師で植物学者のトラウゴット・ゲルバーにちなんで名づけられました。南アフリカ原産で、キクの仲間です。"]],
 "rel": [],
 "src": "植物図鑑、各地の民間の言い伝え。",
 "prompt": "Delicate botanical watercolor painting with soft light, bright cheerful gerbera daisies in orange, pink and yellow, original design not based on any manga, anime, film or game, no text. --ar 3:4",

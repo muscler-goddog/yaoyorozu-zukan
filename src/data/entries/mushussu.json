@@ -16,7 +16,7 @@
 "cards": [["守","都の守り","聖なる竜","#3a6ab0"],["厄","厄除け","災いを遠ざける","#5a6a8a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "名前は「恐ろしい蛇」の意味です。紀元前6世紀にネブカドネザル2世が建てたバビロンのイシュタル門には、青い彩釉れんがに牡牛と並んでムシュフシュの姿がくり返し描かれ、都の守り神とされました。",
-"secs": [],
+"secs": [["イシュタル門","紀元前575年ごろ、バビロンのイシュタル門は、青い彩釉れんがで飾られ、ムシュフシュと牡牛、ライオンが行列のように並びます。ドイツのペルガモン博物館に、復元された門があります。"],["竜の姿","ムシュフシュは、蛇の頭と体、ライオンの前足、鷲の後ろ足という、複数の動物の組み合わせです。もとはマルドゥクの従者でした。"]],
 "rel": [["ゆかりの存在",[["マルドゥク","仕える神","marduk"],["ティアマト","マルドゥクが倒した海の女神","tiamat"]]]],
 "src": "ペルガモン博物館（イシュタル門）の資料、新バビロニアの碑文。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, ancient Mesopotamian glazed brick relief style, Mushhushshu, a slender dragon with serpent head, lion forelegs, eagle hind legs and scorpion tail on deep blue tiles, original design not based on any manga, anime, film or game, no text. --ar 3:4",

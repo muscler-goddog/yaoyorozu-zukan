@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "中世ヨーロッパのゴシック様式の教会で、屋根の雨水を口から遠くへ吐き出すために彫られた怪物の像です。名前は「のど」を意味するフランス語に由来します。悪いものを寄せつけない魔除けともいわれ、フランスのルーアンには、聖ロマヌスが竜ガルグイユを退治し、その首を城壁にかかげたのが始まりという伝説があります。",
-"secs": [],
+"secs": [["雨どいの怪物","ガーゴイルは、雨水を口から遠くへ吐き出す雨どいの役目をもつ彫刻です。英語の「gargle（うがいをする）」も、同じ語源のフランス語「のど」に由来します。"],["ノートルダムのキメラ","パリのノートルダム大聖堂にある、有名な怪物たちの像は、雨どいではないため、正確には「キメラ」と呼ばれます。多くは19世紀に、ヴィオレ・ル・デュクの修復で加えられたものです。"]],
 "rel": [["ゆかりの存在",[["ゴーレム","守りの人造の怪物","golem"]]]],
 "src": "中世ゴシック建築、ルーアンの聖ロマヌスの伝説。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Classical European bestiary engraving style with muted colors, Gargoyle, a winged stone creature spouting rainwater from the roof of a Gothic cathedral in the rain, original design not based on any manga, anime, film or game, no text. --ar 3:4",

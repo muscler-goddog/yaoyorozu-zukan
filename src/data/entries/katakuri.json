@@ -16,7 +16,7 @@
 "cards": [["花","初恋","花言葉","#c08ad0"],["縁","縁結び","よい出会い","#d6489a"],["健","健康","心と体","#3f9b3a"]],
 "gnote": "花の意味や花言葉は、神話・宗教・民間の言い伝えや、のちの時代に広まった解釈によるもので、地域や資料によって異なります。",
 "lead": "片栗は早春に咲く花です。花が咲くまで7〜8年かかる。昔は根から片栗粉をとった。花言葉は「初恋、寂しさに耐える」などといわれますが、花言葉は国や資料によってさまざまです。",
-"secs": [],
+"secs": [["花が咲くまで","種から花が咲くまで、7〜8年かかります。春の短い間に咲いて、夏には地上から姿を消す「スプリング・エフェメラル（春の妖精）」の一つです。"]],
 "rel": [],
 "src": "植物図鑑、各地の民間の言い伝え。",
 "prompt": "Delicate botanical watercolor painting with soft light, nodding pink-purple dogtooth violet flowers on a spring forest floor, original design not based on any manga, anime, film or game, no text. --ar 3:4",

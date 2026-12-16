@@ -16,7 +16,7 @@
 "cards": [["花","返礼","花言葉","#f0b0c0"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": "花の意味や花言葉は、神話・宗教・民間の言い伝えや、のちの時代に広まった解釈によるもので、地域や資料によって異なります。",
 "lead": "花水木は春に咲く花です。1915年、東京からアメリカに贈った桜の返礼として日本に贈られた。花言葉は「返礼、私の想いを受けてください」などといわれますが、花言葉は国や資料によってさまざまです。",
-"secs": [],
+"secs": [["桜の返礼","1912年、東京市長の尾崎行雄が、3,020本の桜を、アメリカのワシントンに贈りました。その返礼として、1915年に、アメリカから花水木が贈られました。"],["苞の花","花水木の白やピンクの花びらに見える部分は、苞（ほう）です。中心の小さな部分が、本当の花です。"]],
 "rel": [],
 "src": "植物図鑑、各地の民間の言い伝え。",
 "prompt": "Delicate botanical watercolor painting with soft light, flowering dogwood tree with pink and white bracts in spring, original design not based on any manga, anime, film or game, no text. --ar 3:4",

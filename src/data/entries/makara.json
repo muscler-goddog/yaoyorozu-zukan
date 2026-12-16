@@ -16,7 +16,7 @@
 "cards": [["水","水の守り","川と海","#3a8a9a"],["守","厄除け","門の魔除け","#5a6a8a"],["運","運ぶ力","女神の乗り物","#c99a00"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "インドの神話に登場する水の聖獣で、ワニや魚の体に、象の鼻のような口をもつ姿などで表されます。聖なる川の女神ガンガーや、水の神ヴァルナの乗り物とされ、寺院の門や装飾に魔除けとして刻まれてきました。",
-"secs": [],
+"secs": [["山羊座とマカラ","インドの占星術では、山羊座を「マカラ」と呼びます。1月14日ごろのマカラ・サンクランティは、太陽が山羊座に入る日として、各地で祝われます。"],["日本のしゃちほこ","日本の城の屋根を飾る「しゃちほこ」は、マカラのイメージに由来するという説があります。火災から建物を守る魔除けとして、屋根に飾られました。"]],
 "rel": [["ゆかりの存在",[["ガンガー","マカラに乗る女神","ganga"],["ヴァルナ","水の神","varuna"]]]],
 "src": "インドの神話、寺院の彫刻。",
 "prompt": "Medieval bestiary illumination style with gold leaf, Makara, an Indian mythical sea creature with crocodile body and elephant-like snout carrying the river goddess, temple carving style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

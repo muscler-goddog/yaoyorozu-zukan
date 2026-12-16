@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","望みをかなえる","#c99a00"],["豊","豊かさ","尽きない乳","#3f9b3a"],["慈","慈しみ","与える心","#d6489a"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "ヒンドゥー教の神話に登場する聖なる雌牛で、名前は「願いをかなえる雌牛」を意味します。神々と魔族が乳の海をかき回した「乳海攪拌」のときに海から現れたとされ、すべての神々が宿る存在として、牛を大切にするインドの信仰の象徴になっています。",
-"secs": [],
+"secs": [["願いを叶える牛","カーマデーヌは、乳海攪拌のときに生まれたとされる、願いを何でもかなえる聖なる牛です。ヒンドゥー教では牛を神聖な動物として尊び、すべての神が体の中に宿るとされます。"],["ヴァシシュタの牛","『ラーマーヤナ』では、ヴィシュヴァーミトラがヴァシシュタの牛を奪おうとしたとき、牛は体から多くの兵士を生み出して、王の軍勢を退けました。"]],
 "rel": [["ゆかりの存在",[["ラクシュミー","乳海攪拌から現れた女神","lakshmi"],["インドラ","インドの神","indra"]]]],
 "src": "インドの神話（プラーナ文献）。",
 "prompt": "Medieval bestiary illumination style with gold leaf, Kamadhenu, a sacred white cow with a crowned woman's face and peacock tail, Hindu deities within her body, Indian miniature style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["勇","勇気","強さを身にまとう","#c89a3a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "ペロポネソス半島のネメアの谷で人々を襲った獅子で、矢も剣も通しませんでした。ヘラクレスは洞窟に追いこんで素手で締め倒し、その爪で皮をはいで鎧として身につけました。ライオンの毛皮をかぶったヘラクレスの姿はここから来ています。",
-"secs": [],
+"secs": [["不死身の毛皮","ネメアの獅子の毛皮は、矢も剣も通さず、ヘラクレスは素手で首を絞めて倒しました。毛皮は、自分の刃で剝がしたあと、ヘラクレスの鎧になりました。"],["しし座","ネメアの獅子は、ゼウスによって星座に上げられ、しし座になったと語られます。ヘラクレスの十二の功業の、最初の戦いです。"]],
 "rel": [["ゆかりの存在",[["ヘラクレス","倒した英雄","heracles"],["獅子座","空に上げられた星座","leo"],["オルトロス","父とする伝承","orthrus"]]]],
 "src": "ヘシオドス『神統記』、アポロドーロス『ビブリオテーケー』。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, ancient Greek mythological figure, the Nemean Lion, a colossal golden lion with an impenetrable shining hide standing at a cave mouth in a rocky Greek valley, original design not based on any manga, anime, film or game, no text. --ar 3:4",
