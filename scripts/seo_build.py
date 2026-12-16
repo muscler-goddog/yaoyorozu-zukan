@@ -159,3 +159,10 @@ def build_seo(out, html, entries, imgs):
                           + '</urlset>\n').encode('utf-8')
     out['robots.txt'] = f'User-agent: *\nAllow: /\n\nSitemap: {base}sitemap.xml\n'.encode()
     return seo_index(html, base, len(entries) + 78)
+
+
+def add_pages_to_sitemap(out, names):
+    """法務ページなど、後から作るページを sitemap.xml に足す"""
+    base = site_url()
+    extra = ''.join(f'<url><loc>{escape(base + quote(n))}</loc></url>\n' for n in names)
+    out['sitemap.xml'] = out['sitemap.xml'].decode('utf-8').replace('</urlset>', extra + '</urlset>').encode('utf-8')

@@ -26,7 +26,7 @@ import subprocess
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from seo_build import build_seo
+from seo_build import add_pages_to_sitemap, build_seo
 
 ROOT = Path(__file__).resolve().parent.parent
 ENTRY = 'src/amaterasu.html'
@@ -333,6 +333,7 @@ def build_site(r=None, img_cache=None, with_db=False, secret_page=None):
     html = build_seo(out, html, entries, imgs)
     out['index.html'] = html.encode('utf-8')
     out.update(build_pages(r, h(out['style.css'])))
+    add_pages_to_sitemap(out, PAGES)
     if secret_page and not with_db:
         out.update(build_secret_page(r, img_cache, secret_page, out))
     return out
