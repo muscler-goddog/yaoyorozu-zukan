@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "フィリピンの山や熱帯雨林に住むとされる怪物です。16世紀のスペイン人の記録では「山の幽霊」と呼ばれ、ビサヤでは「ウングロ」といいます。背が高く痩せた人型で、馬の頭と蹄をもち、手足が非常に長く、しゃがむと膝が頭より上にくるといいます。スペイン到来以前の記録には馬の姿は明記されておらず、馬が来てから加わったものとされます。タガログのリサール州では、大きなバレテ（榕樹）などの聖なる木を守るとされました。旅人を脅かして迷わせ、どれだけ歩いても同じ道に戻してしまうといい、「晴れた空に降る雨は、ティクバランの結婚式」という言い伝えがあります。シャツを裏返しに着ると、その悪戯に対抗でき、通らせてほしいと声に出して頼むのもよいとされます。",
-"secs": [],
+"secs": [["馬の頭の怪物","ティクバランは、フィリピンの民間伝承に出てくる、馬の頭と蹄をもつ、背の高い怪物です。山や森で、旅人を、迷わせるといわれます。"],["道に迷ったら","フィリピンの民話では、道に迷ったとき、衣服を、裏返しに着ると、ティクバランの術が解けるといわれます。馬の首に、金色の毛が、あれば、それを抜くと、従えられるという話もあります。"]],
 "rel": [],
 "src": "英語版Wikipedia「Tikbalang」、D・ユージニオ『フィリピン民間文学』（2008年）、J・デ・プラセンシア『タガログ人の習俗』（1589年）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Victorian storybook illustration style, eerie but not gory, a tall bony horse-headed creature with long limbs crouching beneath a giant balete tree in a Philippine forest at dusk, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["争","争いを見つめる","ほこりと対立","#8a3a3a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"DNOTE"},
 "lead": "『リグ・ヴェーダ』の古い時代には、ヴァルナなど力ある神々を呼ぶ称号でもありましたが、しだいに神々と敵対する一族を指す言葉になりました。乳海攪拌では神々と力を合わせて海をかき混ぜましたが、出てきた不死の甘露を奪い合って争います。ペルシャの最高神アフラ・マズダーの「アフラ」も同じ語源とされます。",
-"secs": [],
+"secs": [["神々と争う者","アスラは、インド神話の、神族で、デーヴァ（神々）と、争い続けます。『リグ・ヴェーダ』では、はじめ、ヴァルナなどの、神を指す、尊称でしたが、のちに、悪神を、意味するようになりました。"],["阿修羅","仏教では、阿修羅（あしゅら）として、六道（天、人、阿修羅、畜生、餓鬼、地獄）の、一つに、数えられます。争いを好む世界の住人とされ、奈良の興福寺の、阿修羅像が、日本でも、有名です。"]],
 "rel": [["ゆかりの存在",[["阿修羅","仏教での姿","ashura"],["ダイティヤ","アスラの一族","daitya"],["アフラ・マズダー","同じ語源とされる神","ahuramazda"],["インドラ","争った神","indra"]]]],
 "src": "『リグ・ヴェーダ』、『マハーバーラタ』、プラーナ文献。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Asuras, a proud powerful race of dark-skinned titans with golden crowns churning the ocean of milk opposite the gods, original design not based on any manga, anime, film or game, no text. --ar 3:4",

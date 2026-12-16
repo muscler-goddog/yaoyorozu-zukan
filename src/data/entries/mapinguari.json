@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "ブラジルのアマゾンの森に伝わる怪物です。名前は、トゥピ・グアラニー語の「曲がった足、後ろ向きの足をもつもの」に由来するとされます。毛深いサルのような巨人で、足が後ろ向きについており、鉤爪のような爪をもち、口は顔から腹まで大きく裂けているといいます。一つ目の姿でも語られます。密な毛のためにほぼ弾を通さず、弱いのは、へその辺りだけです。人を襲って、頭から食べるといい、大きな叫び声をあげ、圧倒的な悪臭を放ちます。日曜や祝日に人を狙うともいわれます。デイヴィッド・オレンとグレン・シェパードは、絶滅した地上性ナマケモノが元になったと考えています。",
-"secs": [],
+"secs": [["アマゾンの毛深い巨人","マピングアリは、ブラジルのアマゾンの、先住民や、ゴム採取者の間で、語られる、毛深い、巨大な怪物です。一つ目、後ろ向きの足、腹にある口などの、特徴が伝わります。"],["未確認動物","絶滅した、大型のナマケモノ（地上性ナマケモノ）が、生き残ったものではないか、という説がありますが、科学的な証拠は、見つかっていません。"]],
 "rel": [["ゆかりの存在",[["クルピラ","同じ南米の森の怪物","curupira"]]]],
 "src": "英語版Wikipedia「Mapinguari」、カマラ・カスクード、D・オレン、G・シェパードの研究。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Victorian storybook illustration style, eerie but not gory, a hairy giant with backward-facing feet and one eye striding through the Amazon rainforest at dusk, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

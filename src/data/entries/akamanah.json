@@ -16,7 +16,7 @@
 "cards": [],
 "gnote": {"$ref":"DNOTE"},
 "lead": "「悪しき思考」を意味する悪魔で、善き思考を表すウォフ・マナフ（アムシャ・スプンタの一柱）と対立します。中世ペルシャ語の書物では、アンラ・マンユがはじめにつくり出した大悪魔の一人とされます。",
-"secs": [],
+"secs": [["悪しき思考","アカ・マナフは、ゾロアスター教の、悪の主アンラ・マンユ（アーリマン）に、仕える悪魔で、名は「悪しき思考」を意味します。善の側の、ウォフ・マナフ（善き思考）と、対立します。"],["アヴェスター","古い聖典『アヴェスター』の、ガーサー（讃歌）に、すでに、この名が見えます。人びとが、善の道か、悪の道かを、選ぶ、というゾロアスターの教えが、これらの名に、表れています。"]],
 "rel": [["ゆかりの存在",[["アーリマン","つくり出した悪の主","ahriman"],["ダエーワ","悪魔たちの総称","daeva"],["ウォフ・マナフ","ゾロアスター教","vohumanah"]]]],
 "src": "ゾロアスター教の聖典『アヴェスター』、中世ペルシャ語文献（『ブンダヒシュン』）。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Persian miniature style, Aka Manah, a brooding demon of evil thought whose head is wrapped in dark coils of smoke, original design not based on any manga, anime, film or game, no text. --ar 3:4",

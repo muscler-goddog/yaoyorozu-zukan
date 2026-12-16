@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "江戸時代の終わり、安政5年（1858年）ごろにコレラが大流行し、あっという間に命を落とすことから「コロリ」と呼ばれました。この病を虎・狼・狸を合わせたような獣の姿の妖怪として表したのが虎狼狸です。当時の瓦版や記録に描かれ、人々はお札やまじないで病を退けようとしました。",
-"secs": [],
+"secs": [["コレラを表した妖怪","虎狼狸（ころり）は、江戸時代の終わりに流行した、コレラを、獣の姿の妖怪として表したものです。安政5年（1858年）に、コレラが大流行して、多くの死者が出ました。"],["かかるとすぐ死ぬ","病にかかると、すぐに倒れる様子から、「コロリ」と呼ばれました。「虎狼狸」の字は、虎、狼、狸（狐）の三つの獣の、名を当てたもので、当時の瓦版などに、絵が残っています。"]],
 "rel": [["ゆかりの存在",[["アマビエ","疫病除けの妖怪","amabie"],["件","疫病を予言する妖怪","kudan"]]]],
 "src": "江戸時代末期の瓦版・記録（『安政箇労痢流行記』ほか）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Ukiyo-e inspired yokai painting with muted colors, eerie but not gory, Korori, a fearsome beast combining tiger, wolf and tanuki features prowling an Edo town under a sickly moon, talismans on doors, original design not based on any manga, anime, film or game, no text. --ar 3:4",

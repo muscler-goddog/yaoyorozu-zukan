@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "中国の『山海経』に出てくる、一本足の怪獣です。『山海経』では、牛に似て角がなく、脚が一本で、体は蒼色とされます。水に出入りすると必ず風雨を伴い、光は日月のように強く、声は雷のようだといい、降雨に関わる自然神だったと考えられています。黄帝がその皮で太鼓を作り、雷獣の骨で叩くと、音が500里に響いたと伝わり、『黄帝内伝』では、この太鼓が蚩尤との戦いに使われたとされます。『書経』の舜典には、舜の配下で音楽をつかさどる人物としても現れます。日本では、山梨県笛吹市の山梨岡神社に一本脚の神像が伝わり、雷除け・魔除けの神として信仰され、江戸時代には神札が広く流通しました。",
-"secs": [],
+"secs": [["一本足の怪獣","夔は、『山海経』大荒東経に出てくる、一本足の怪獣です。東海の流波山に棲み、水に出入りするときは、風雨が起こるとされます。"],["雷の太鼓","『山海経』によれば、黄帝は、夔の皮で、太鼓を作り、雷獣の骨で、その太鼓を叩いたところ、音が、五百里（約200km）にも響き、天下を、恐れさせたと伝えられます。"]],
 "rel": [["ゆかりの存在",[["雷獣","雷にまつわる獣","raiju"]]]],
 "src": "『山海経』『説文解字』『史記』、日本語版Wikipedia「夔」。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Traditional East Asian painting style with ink and mineral pigments, mythic and eerie but gentle, a one-legged ox-like beast with a blue-gray body rising from the sea amid wind, rain and lightning, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

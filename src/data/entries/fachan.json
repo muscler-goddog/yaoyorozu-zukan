@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "スコットランドのゲール語の民話に出てくる怪物で、体の真ん中から一つの目、一本の手、一本の脚が生えています。J. F. キャンベルの『西ハイランドの民話』に記録され、荒れ野で旅人を襲うものとして語られます。半分しかない体を表す怪物はアイルランドなど各地の伝承にも見られます。",
-"secs": [],
+"secs": [["一つ目一本足","ファハンは、スコットランド高地やヘブリディーズ諸島の、伝承に出てくる、怪物です。一つ目、一本足で、胸の真ん中から、一本の腕が生え、体は、羽毛やとげで、覆われていると語られます。"],["荒野の恐怖","ファハンは、荒野や山に、棲んで、人を襲う、恐ろしい存在とされます。ゲール語の伝承の中で、荒涼とした土地への、畏れが、怪物の形になったと、考えられます。"]],
 "rel": [["ゆかりの存在",[["ケット・シー","スコットランドの妖精","caitsith"],["一本だたら","日本の一本足の妖怪","ipponndatara"]]]],
 "src": "J. F. キャンベル『西ハイランドの民話』。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Victorian fairy painting style, Fachan, a strange one-eyed one-legged creature hopping across a stormy Highland moor, a single arm from its chest, eerie, original design not based on any manga, anime, film or game, no text. --ar 3:4",

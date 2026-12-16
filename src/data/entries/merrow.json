@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "アイルランドの伝承の人魚で、魔法の赤い帽子をかぶって海の底と陸を行き来します。女性のメロウは美しく、帽子を隠されて人間の妻になったという話がいくつも残ります。男性のメロウは緑の髪に赤い鼻のずんぐりした姿で、T. C. クローカーの民話集には、おぼれた船乗りの魂をかごに入れて集めるメロウの話があります。",
-"secs": [],
+"secs": [["アイルランドの人魚","メロウは、アイルランドの人魚で、男性は醜く、女性は美しいと伝えられます。赤い帽子（コホリン・ドルイ）を、かぶり、これで、海の中を、行き来できるとされます。"],["帽子を失うと","19世紀のクロフトン・クローカーが、収集した伝承では、人間の男が、メロウの帽子を、隠すと、メロウは、海に帰れなくなり、人間の妻になる、という話が、語られます。海と陸の、境界に、いる存在です。"]],
 "rel": [["ゆかりの存在",[["人魚","日本の人魚","ningyo"],["セルキー","アザラシの妖精","selkie"]]]],
 "src": "T. C. クローカー『南アイルランドの妖精伝説と伝承』、イェイツ編『アイルランドの妖精物語と民話』。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Victorian fairy painting style, Merrow, an Irish mermaid with a red feathered cap sitting on a rock by a stormy Atlantic shore, original design not based on any manga, anime, film or game, no text. --ar 3:4",

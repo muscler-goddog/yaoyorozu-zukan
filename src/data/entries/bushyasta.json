@@ -16,7 +16,7 @@
 "cards": [],
 "gnote": {"$ref":"DNOTE"},
 "lead": "ゾロアスター教で、人を眠らせ、朝の祈りや仕事を怠けさせる悪魔です。長い手で人を再び眠りに引きこむとされました。夜明けを告げる雄鶏は神スラオシャの鳥とされ、その鳴き声がブシュヤンスターを追い払って人々を起こすと考えられました。",
-"secs": [],
+"secs": [["朝寝坊の悪魔","ブシュヤンスターは、ゾロアスター教で、人を、眠らせて、朝の祈りや仕事を、怠けさせる、悪魔です。長い手をもち、黄色い姿で、描かれます。"],["夜明けに","『ウィーデーウダード』に、悪魔の名として、登場します。夜明けの祈りを、重んじる、教えの裏返しとして、語られます。"]],
 "rel": [["ゆかりの存在",[["スラオシャ","雄鶏で追い払う神","sraosha"],["アーリマン","悪の霊","ahriman"]]]],
 "src": "『アヴェスター』ヴィーデーヴダード第18章。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Bushyasta, a yellow long-armed demoness of sloth pulling a sleeper back into bed, a rooster crowing at dawn, original design not based on any manga, anime, film or game, no text. --ar 3:4",

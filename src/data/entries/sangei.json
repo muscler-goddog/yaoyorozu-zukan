@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "中国で、竜が産んだとされる九匹の子「龍生九子」の一つです。獅子の姿で、煙を好むとされ、香炉に飾られます。楊慎の記録では、金猊の名でも挙げられます。龍生九子は、それぞれ姿や性格が違い、性格に合った場所を飾るとされますが、九子の顔ぶれや順は、書物によって異なります。",
-"secs": [],
+"secs": [["獅子の姿","狻猊（さんげい）は、龍生九子の一匹で、獅子に似た姿とされます。座ることや、煙や香りを、好むとされ、香炉の足や、仏像の台座に、飾られます。"]],
 "rel": [],
 "src": "楊慎『升庵外集』、英語版Wikipedia「Nine sons of the dragon」、日本語版Wikipedia「竜生九子」。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Traditional East Asian painting style with ink and mineral pigments, mythic and eerie but gentle, a lion-shaped dragon child sitting on an incense burner amid curling smoke, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

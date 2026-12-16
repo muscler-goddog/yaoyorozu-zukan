@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "『山海経』の東山経に記される獣です。姑逢の山に住み、姿は狐に似ていて、翼があり、鳴き声は大きな雁のようだといいます。この獣が現れると、天下が大干ばつになるといわれ、見ることが干ばつの前兆とされました。",
-"secs": [],
+"secs": [["旱魃をもたらす獣","獙獙は、中国の古い地理書『山海経』に出てくる、獣です。姿は、狐のようで、翼があり、鳴き声は雁（がん）に似ています。この獣が現れると、天下は、大干ばつになると、記されます。"]],
 "rel": [],
 "src": "『山海経』東山経、日本語版Wikipedia「獙獙」。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Traditional East Asian painting style with ink and mineral pigments, mythic and eerie but gentle, a winged fox-like beast with a goose-like cry flying over a parched landscape, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

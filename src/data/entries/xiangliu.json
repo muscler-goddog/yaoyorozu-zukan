@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "古代中国の神話に出てくる、九つの人間の頭をもつ大蛇です。共工に仕え、体から毒水を出して、周囲の大地を汚し、天下を困らせました。九つの頭で、九つの山の生き物を食べ尽くし、通ったあとは谷や沢に変わったともいわれます。英雄の禹に退治されましたが、血が非常に生臭く、流れ出た大量の血が広い土地を汚染して、農業などができなくなったと伝えられます。日本では、江戸時代の絵巻『怪奇鳥獣図巻』や『唐土訓蒙図彙』（1802年）に描かれました。「そうよく」という読みは、「柳」を「抑」と読み誤ったことによると考えられています。",
-"secs": [],
+"secs": [["九つの頭の大蛇","相柳は、『山海経』に出てくる、九つの頭をもつ大蛇です。水神、共工の臣下で、九つの頭で、九つの山の食べ物を、食らうとされます。"],["禹に倒される","相柳が、吐いた毒は、沼になり、獣も、住めなくなりました。禹は、相柳を殺しましたが、その血は臭く、五穀が育たない土地となりました。そこで禹は、土を積み上げて、神々のための、台を築いたと語られます。"]],
 "rel": [],
 "src": "『山海経』、日本語版Wikipedia「相柳」、『唐土訓蒙図彙』。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Traditional East Asian painting style with ink and mineral pigments, mythic and eerie but gentle, a giant nine-headed serpent spewing poisonous water over a ruined valley, a hero with a spear approaching, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

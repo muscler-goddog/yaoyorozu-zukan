@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "明代の神怪小説『封神演義』に登場する女性で、正体は九つの頭をもつ雉の妖怪・九頭雉鶏精です。女媧の命を受けた三妖の一人として、義姉の妲己とともに殷の紂王をまどわしました。仲間の狐たちを焼き殺されたうらみから、妲己と計って比干の心臓を紂王にささげさせ、美しい女道士に化けて王宮に入ったと語られます。",
-"secs": [],
+"secs": [["九つの頭の雉","胡喜媚は、明代の小説『封神演義』に登場する、九つの頭をもつ、雉の精です。妲己の義理の妹として、紂王を惑わします。"],["物語の中の悪役","『封神演義』は、殷の滅亡と、周の建国を題材に、神仙や妖怪が、入り乱れて戦う物語です。胡喜媚は、そのなかで、悪役の一人として、描かれます。"]],
 "rel": [["ゆかりの存在",[["九頭鳥","原型とされる九つの頭の鳥","kyutocho"],["女媧","遣わした女神","joka"],["狐狸精","義姉・妲己の正体の仲間","korisei"]]]],
 "src": "許仲琳『封神演義』（明代）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Hu Ximei, an alluring Daoist priestess in flowing robes whose shadow shows a nine-headed pheasant, an ancient Shang dynasty palace at dusk, original design not based on any manga, anime, film or game, no text. --ar 3:4",

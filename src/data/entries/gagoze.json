@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "飛鳥時代、奈良の元興寺の鐘楼で童子たちが毎晩のように死ぬ事件が続き、鬼のしわざとうわさされました。雷神の申し子とされる怪力の童子が鬼退治を名のり出て、夜明けまで鬼の髪をつかんで引きずり回すと、鬼は頭の毛をはがされて逃げました。血のあとをたどると、寺で働いていた無頼な下男の墓に行き着いたと『日本霊異記』は語ります。",
-"secs": [],
+"secs": [["元興寺の鬼","ガゴゼ（元興寺）は、奈良の元興寺の鐘楼に現れて、人を襲ったと伝わる鬼です。平安時代初期の仏教説話集『日本霊異記』に、その物語が見えます。"],["道場法師","『日本霊異記』によれば、雷の子として生まれた道場法師は、怪力をもっていました。元興寺の鐘楼に出る鬼を、夜に待ち伏せ、鬼の髪を引きちぎって、退治しました。鬼の髪は、寺の宝になったと語られます。"]],
 "rel": [["ゆかりの存在",[["雷神","童子を授けた神","raijin"],["鬼","鬼の仲間","oni"]]]],
 "src": "景戒『日本霊異記』（平安時代初期）、『本朝文粋』、鳥山石燕『画図百鬼夜行』（1776年）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Gagoze, a gaunt demon in tattered monk robes lurking in a temple bell tower at night, a strong boy gripping its hair, flickering lanterns, original design not based on any manga, anime, film or game, no text. --ar 3:4",

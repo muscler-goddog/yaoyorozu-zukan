@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "江戸時代後期から明治時代にかけての絵入りの刷り物や新聞記事に記録された妖怪で、主に海から現れ、自分の名前と、人々の多くが死ぬことや豊作・疫病の流行を告げ、「自分の姿を写した者は難を逃れる」と言って去ったとされます。三本足の猿のような姿が多く、現存する資料は10点以上あります。",
-"secs": [],
+"secs": [["海から来た予言","アマビコは、江戸時代後期の弘化3年（1846年）に、肥後国（熊本県）の海に現れたと、瓦版に伝えられる妖怪です。夜の海が光り、そこから現れて、「今年から六年は豊作が続くが、疫病も流行る。私の姿を写して見せれば、難を逃れられる」と告げたと語られます。"],["姿を写す","瓦版には、長い髪にくちばしをもち、三本の足で立つ姿が、描かれました。この絵を見たり、写したりすることで、病を避けられるとされ、疫病除けのお守りとして、広まりました。のちに、アマビエの名で、知られるようになった妖怪と、関わりが深いと考えられています。"]],
 "rel": [["ゆかりの存在",[["アマビエ","同じ系統の予言する妖怪","amabie"]]]],
 "src": "江戸後期〜明治中期の肉筆画・摺物、明治時代の新聞記事。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Amabiko, a shaggy three-legged ape-like creature rising from a dark sea at night with a faint glow, delivering a prophecy to a startled fisherman, original design not based on any manga, anime, film or game, no text. --ar 3:4",

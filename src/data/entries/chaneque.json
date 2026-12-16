@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "メキシコの伝承に出てくる、小さな精霊です。ナワトル語で「危険な場所に住むもの」「家の主」を意味するとされ、アステカの人々もこの名で呼んでいました。背が低く、裸の姿とされ、現代の伝説では、老人の顔をした子供の姿で現れます。森、川、洞窟に住み、大地と水に結びつく、自然の守り手です。動物と話ができ、子供は大人より見つけやすいといわれます。人を数日間迷わせて記憶を失わせ、ミクトランへ連れていくといい、その入り口は枯れたカポックの木にあるそうです。人を脅かして、魂を体から離れさせることもあり、儀式で魂を戻さなければ、病気や死に至るとされます。人々は供物を捧げて、畑や家の守りを頼み、森を歩くときは、服を裏返しに着て身を守りました。",
-"secs": [],
+"secs": [["メキシコの自然の守り手","チャネケは、メキシコの、民間伝承に出てくる、森や川、洞窟に棲む、小さな守り手です。自然を、侵す人間を、迷わせたり、魂を、奪うといわれます。"],["魂を奪う","民間信仰では、チャネケに、驚かされると、魂が、体から離れて、病気になるとされます。治すには、チャネケが、住む場所に戻り、供え物をして、魂を、取り戻す儀式が行われます。"]],
 "rel": [["ゆかりの存在",[["アルクス","マヤの近い精霊","alux"]]]],
 "src": "英語版Wikipedia「Chaneque」、D・ボウルズ『メキシコの幻獣誌』（2012年）ほか。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Victorian storybook illustration style, eerie but not gory, a small naked sprite-like being in a wide-brimmed sombrero hopping at the edge of a Mexican forest river near a kapok tree, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

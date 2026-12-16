@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "中国の神話に伝わる、九つの頭をもつ怪物です。鳴き声は赤ん坊のようだといい、北方の川、凶水に住んで、水と火の両方を噴き出して、人々を苦しめました。堯の命を受けた羿に退治されたとされ、羿が帰り道で、奚禄山の崩落から玉の扳指を得ると、その弓の威力がさらに高まったといいます。",
-"secs": [],
+"secs": [["羿に倒された怪物","九嬰は、中国の古い書物『淮南子』に出てくる、水と火を噴く、九つの頭をもつ怪物です。凶水という場所に棲み、人びとを苦しめました。"],["十個の太陽","弓の名手、羿は、堯帝の時代に、十個の太陽が、同時に出て、苦しんだとき、九つを射落とした英雄です。ほかにも、九嬰や大風など、六つの怪物を、退治したと伝えられます。"]],
 "rel": [],
 "src": "日本語版Wikipedia「九嬰」。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Traditional East Asian painting style with ink and mineral pigments, mythic and eerie but gentle, a nine-headed monster with a baby's cry spewing water and fire by a northern river, an archer taking aim, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

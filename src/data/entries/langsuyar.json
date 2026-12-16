@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "マレー語圏のマレー諸島の神話に出てくる女の幽霊で、マレーシア、インドネシア、シンガポールで記録されています。名前はマレー語の「鷲（ヘラン）」に由来するとされ、妊娠中または出産中に亡くなった女の霊で、吸血鬼の一種です。ふつうは、足首まで届く長い黒髪の美女の姿をし、内臓や脊柱を垂らした浮かぶ頭の姿で現れることもあります。新生児の血を、特に男の子を好んで吸い、スキートの記録では、髪が首の後ろの穴を隠していて、そこから血を吸います。襲うときに、屋根にフクロウかヨタカがとまるといわれ、フクロウの鳴き声は、失った子を呼ぶ女の声ともされます。死んだ女がランスイヤルになるのを防ぐには、口にガラス玉、脇の下に鶏卵、手のひらに針を入れます。",
-"secs": [],
+"secs": [["出産で亡くなった女","ランスイヤルは、マレーシアなどの、伝承に出てくる、女の幽霊です。出産で、亡くなった女性が、変じたものといわれ、長い髪、長い爪をもち、新生児の血を、求めるとされます。"],["ポンティアナック","同じような幽霊は、ポンティアナックの名で、東南アジアに広く知られます。出産の危険が、大きかった時代の、女性の死への、恐れを映した、伝承と考えられます。"]],
 "rel": [["ゆかりの存在",[["ポンティアナック","似たマレーの女の霊","pontianak"],["プナンガラン","同じ飛ぶ頭の怪異","penanggalan"]]]],
 "src": "英語版Wikipedia「Langsuyar」、スキート『マレーの魔術』（1900年）ほか。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Victorian storybook illustration style, eerie but not gory, a beautiful woman with floor-length black hair perched on a Malay house roof beside an owl at night, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

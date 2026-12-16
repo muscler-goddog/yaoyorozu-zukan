@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "朝鮮の神話で、死者をあの世へ導く、「冥土の使者」を意味する存在です。もとは仏教の神で、朝鮮のシャーマニズムに取り入れられ、のちに、仏教にない信仰が加わりました。朝鮮では、死者の導き手を指す総称としても使われます。シャーマニズムの伝統では兵士の姿ですが、テレビドラマ『伝説の故郷』が描いた、黒いトゥルマギ（外套）と笠、青白い化粧の不気味な姿が、いまは最もよく知られています。閻羅大王に仕える、厳しく冷酷な官吏として、善人も悪人も、この世からあの世へ連れていきます。代表格のガンニム・ドリョンは、死者の名を記した赤い布の名簿「チョクペジ」を持ち、名を三度呼ぶと、魂が体を離れて、彼に従うといいます。",
-"secs": [],
+"secs": [["冥土の使者","ジョスンサジャは、朝鮮の神話で、死者を、あの世へ導く使者です。閻羅大王（閻魔大王）に仕え、黒い衣と笠を、身につけた姿で表されます。"],["三人の使者","死者のもとへ、三人で来るとされ、死者に、冥途の旅への食事や、お金を、渡すように、求めるという話があります。そのため、死者の枕元に、供え物を置く、習俗があります。"]],
 "rel": [["ゆかりの存在",[["閻魔","仕える冥界の王","enma"]]]],
 "src": "英語版Wikipedia「Jeoseung saja」、金徳黙（1995年）、『韓国民族文化大百科』。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Victorian storybook illustration style, eerie but not gory, a stern figure in a black durumagi and wide-brimmed gat with pale makeup holding a red-cloth list of names at a doorway at dusk, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "中国で、竜が産んだとされる九匹の子「龍生九子」の一つです。竜の姿で、遠くを眺めるのを好むとされ、屋根の角に飾られます。龍生九子は、それぞれ姿や性格が違い、性格に合った場所を飾るとされますが、九子の顔ぶれや順は、書物によって異なります。",
-"secs": [],
+"secs": [["龍生九子","螭吻（ちふん）は、中国で、竜が生んだ九匹の子の一匹とされる、想像上の生き物です。九匹の子は、それぞれ好みが異なり、明代の文献に、名前と、飾られる場所が、挙げられています。"],["屋根の守り","螭吻は、遠くを眺めるのを好むとされ、屋根の棟の角に、飾られます。火災を防ぐ、魔除けとされ、宮殿の屋根にも、置かれています。"]],
 "rel": [],
 "src": "楊慎『升庵外集』、英語版Wikipedia「Nine sons of the dragon」、日本語版Wikipedia「竜生九子」。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Traditional East Asian painting style with ink and mineral pigments, mythic and eerie but gentle, a dragon child gazing into the distance from the corner of a tiled roof, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [],
 "gnote": {"$ref":"DNOTE"},
 "lead": "ゾロアスター教で死をもたらす悪魔で、名前は「骨をほどく者」を意味します。人が生まれたときから首に見えない輪をかけていて、時が来ると引いて連れ去るとされました。ただし、善い行いをした人の魂は輪から解かれ、裁きの橋チンワトを渡って天へ向かうと考えられました。",
-"secs": [],
+"secs": [["死の悪魔","アストー・ウィーザートゥは、ゾロアスター教の、死の悪魔で、名は「骨を解く者」を意味します。死んだ人の、魂を、首に、輪をかけて、連れて行くと、語られます。"],["『ウィーデーウダード』","『ウィーデーウダード』などに、見える名です。死ぬ人の、魂が、この悪魔に、捕らえられるが、善人は、解放されるとされます。"]],
 "rel": [["ゆかりの存在",[["アーリマン","悪の霊","ahriman"],["ドゥルジ","うその悪魔","druj"]]]],
 "src": "『アヴェスター』ヴィーデーヴダード、パフラヴィー語文献『ブンダヒシュン』。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Asto Vidatu, a shadowy demon of death holding an invisible noose, a soul crossing a bridge of light beyond, original design not based on any manga, anime, film or game, no text. --ar 3:4",

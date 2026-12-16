@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "関東地方で、事八日と呼ばれる12月8日と2月8日の夜に家々を回るという一つ目の老婆の妖怪です。この夜は箕（み）や道具を借りに来る、あるいは火を求めて来るといわれ、人々は早く戸を閉めて家にこもりました。軒先に目の多い目籠を掲げておくと、一つ目の婆は目の多さを恐れて逃げていくとされます。",
-"secs": [],
+"secs": [["目籠を嫌う一つ目","箕借り婆は、事八日（12月8日と2月8日）の夜に、家々を訪れる、一つ目の老婆の妖怪です。関東地方などに伝わります。"],["竿の上の目籠","この日、人びとは、竿の先に、目籠（竹で編んだかご）を、掲げて、魔除けにしました。目の多い籠を、嫌って、妖怪は、近づけないとされます。年の初めと終わりの、境の日に、厄を避ける行事の名残です。"]],
 "rel": [["ゆかりの存在",[["一つ目小僧","同じ事八日に来る妖怪","hitotsume"]]]],
 "src": "関東地方の事八日の民俗資料。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Ukiyo-e inspired yokai painting with muted colors, eerie but not gory, Mikari-baba, a one-eyed old woman wandering a winter village at night, bamboo baskets hung high on poles at the eaves, original design not based on any manga, anime, film or game, no text. --ar 3:4",
