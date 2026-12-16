@@ -14,6 +14,3 @@ body.doc-page{min-height:100vh;display:flex;flex-direction:column}
 body.doc-page>footer{letter-spacing:normal}
 body.doc-page>footer .copy{margin:10px 0 0}
 
-/* ヘッダーの「図鑑へ戻る」は TOP の「境内を歩く」と同じ見た目（下線なし） */
-body.doc-page nav .visit-link{text-decoration:none}
-body.doc-page nav .visit-link:hover{text-decoration:underline}
