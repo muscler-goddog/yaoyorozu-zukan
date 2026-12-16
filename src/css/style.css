@@ -2272,6 +2272,7 @@ body.vd-fav #nyrow{padding-top:14px}
 }
 .catalog-loading h1{font-size:clamp(34px,6vw,64px);letter-spacing:.15em;margin:0 0 8px}
 .catalog-loading p{margin:6px 0}
+.catalog-loading [role=status]{color:var(--mut);font-size:14px}
 body:has(.catalog-loading)::before,body:has(.catalog-loading)::after,
 body:has(.catalog-loading)>footer{display:none}
 
