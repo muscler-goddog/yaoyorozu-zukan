@@ -20,7 +20,7 @@ const amzMarkup=e=>{const l=(AMZ_BY_ID[e&&e.id]||AMZ_ITEMS).filter(it=>it&&(it.u
    url は楽天アフィリエイトの商品リンク、img は同じ広告コードの画像（240x240）。 */
 const NAME_AFF_BY_ID={manekineko:{name:"小判猫 招き猫 6号 右手（常滑焼・森茂製）",url:"https://hb.afl.rakuten.co.jp/ichiba/5b0dd6ba.b8b7be22.5b0dd6bb.e40bac6e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmorisige%2Ft-06koban%2F&link_type=pict&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",img:"https://hbb.afl.rakuten.co.jp/hgb/5b0dd6ba.b8b7be22.5b0dd6bb.e40bac6e/?me_id=1209137&item_id=10004035&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fmorisige%2Fcabinet%2F01256182%2Fimg56885125.jpg%3F_ex%3D240x240&s=240x240&t=pict"}};
 const nameAffMarkup=e=>{const a=NAME_AFF_BY_ID[e&&e.id];if(!a)return"";const nm=esc(a.name);
- return `<a class="name-aff" href="${esc(a.url)}" target="_blank" rel="nofollow sponsored noopener" aria-label="${nm}（楽天市場・広告）"><img src="${esc(a.img)}" alt="${nm}" width="240" height="240" loading="lazy" decoding="async" onerror="this.parentNode.remove()"><small>PR</small></a>`};
+ return `<img class="name-aff-bg" src="${esc(a.img)}" alt="" aria-hidden="true" decoding="async" onerror="this.remove()"><a class="name-aff" href="${esc(a.url)}" target="_blank" rel="nofollow sponsored noopener" aria-label="${nm}（楽天市場・広告）"><img src="${esc(a.img)}" alt="${nm}" width="240" height="240" loading="lazy" decoding="async" onerror="this.parentNode.remove()"><small>PR</small></a>`};
 
 /* ---------- data ---------- */
 /* 共有の一覧・注記（RJP・MNOTE など）は src/data/shared.json に移した（js/data.js が読み込む） */
