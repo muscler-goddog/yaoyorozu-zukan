@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『古事記』の国生みで、伊予之二名島（四国）の四つの顔のうち、讃岐国の顔の名とされる神です。讃岐国の国魂（くにたま）の神とされ、讃岐富士とも呼ばれる飯野山の飯神社にまつられています。『播磨国風土記』には、妻の飯盛大刀自が播磨に渡り住み、飯盛山の名の由来になったとあります。",
-"secs": [],
+"secs": [["讃岐の国の名","飯依比古は、『古事記』の、国生みの、段で、四国の、四つの、国の、うち、讃岐国（現在の、香川県）の、名と、される、神です。"],["四国の四面","『古事記』では、四国の、身体を、一つの、身に、四つの、顔が、ある、ものとして、伊予国は、愛比売、讃岐国は、飯依比古、粟国は、大宜都比売、土左国は、建依別と、呼ばれます。"],["心に寄せて","土地そのものに、名前と、顔を、与えて、親しんだ、古代の、人々の、まなざしは、住んでいる、場所への、愛着を、育てます。"]],
 "rel": [["ゆかりの神",[["伊邪那岐命","国を生んだ神","izanagi"],["伊邪那美命","国を生んだ神","izanami"]]]],
 "src": "『古事記』（712年）、『播磨国風土記』。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Iiyorihiko, a benevolent deity of Sanuki standing on a cone-shaped mountain like a heap of rice, fertile fields of Shikoku below, original design not based on any manga, anime, film or game, no text. --ar 3:4",

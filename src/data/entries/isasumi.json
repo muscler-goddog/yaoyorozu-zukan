@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "会津の総鎮守・伊佐須美神社にまつられる神々で、伊弉諾尊・伊弉冉尊と、大毘古命・建沼河別命の親子の四柱をあわせて伊佐須美大神と呼びます。『古事記』には、崇神天皇の命で北陸道を進んだ大毘古命と、東海道を進んだ子の建沼河別命が出会った場所を「相津」と呼んだと記され、これが会津の地名の由来とされます。神社の伝えでは、二人がこの地に国土を開いた伊弉諾尊・伊弉冉尊をまつったのが始まりとされます。",
-"secs": [],
+"secs": [["会津の総鎮守","伊佐須美大神は、福島県会津美里町の、伊佐須美神社に、祀られる、神です。『古事記』『日本書紀』に、記される、大毘古命と、その子、建沼河別命が、東西から、進んで、会った、土地が、「相津（会津）」の、名の、由来と、語られます。会津地方の、総鎮守として、古くから、信仰されてきました。異なる、方向から、来た、二人が、出会う、物語は、縁の、不思議さを、思わせます。"]],
 "rel": [["ゆかりの存在",[["伊邪那岐命","まつられる神","izanagi"],["伊邪那美命","まつられる神","izanami"]]]],
 "src": "『古事記』崇神天皇記、伊佐須美神社の由緒、『延喜式』神名帳。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, two ancient generals, father and son, meeting and embracing on a road in the mountains of Aizu, a divine couple in the clouds above, original design not based on any manga, anime, film or game, no text. --ar 3:4",

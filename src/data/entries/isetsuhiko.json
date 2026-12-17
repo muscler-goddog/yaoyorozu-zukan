@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『伊勢国風土記』の逸文に登場する国津神で、風の神とされます。神武天皇が遣わした天日別命に国をゆずるよう求められ、長く住んできたことを理由にことわりましたが、最後には「強い風を起こし、波に乗って東へ去る」と誓い、夜のうちに去りました。天皇はこの神の名をとって、その国を伊勢と名づけたと伝わります。",
-"secs": [],
+"secs": [["風とともに去る神","伊勢津彦神は、『伊勢国風土記』の、逸文に、登場する、神です。伊勢の、地に、住んでいたが、天日別命に、国を、譲るよう、命じられ、「波の、風を、起こし、光り輝いて、海を、照らし、日の、ように、東へ、去ろう」と、語った、と、伝えられます。のちに、信濃国に、移り住んだ、と、される、伝承が、あります。"],["心に寄せて","争わずに、土地を、譲り、新しい、場所へ、向かう、物語は、手放すことの、潔さを、思わせます。"]],
 "rel": [],
 "src": "『伊勢国風土記』逸文、『播磨国風土記』、『新撰姓氏録』（815年）。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Isetsuhiko, a wind god departing eastward over towering waves in a great night storm, moonlit sea of Ise, flowing robes, original design not based on any manga, anime, film or game, no text. --ar 3:4",
