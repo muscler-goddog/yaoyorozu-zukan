@@ -129,12 +129,12 @@ const page=e=>{if(!HERO_IMAGE_IDS.has(e.id)&&(e.img||e.real||e.realbg))e={...e,i
  if(/^url\(/.test(sceneFill)){const gid=sceneFill.match(/#([^)"']+)/)?.[1],gm=gid&&scene.match(new RegExp(`<(linear|radial)Gradient[^>]*id="${gid}"[^>]*>([\\s\\S]*?)</\\1Gradient>`)),st=gm?[...gm[2].matchAll(/stop-color="([^"]+)"/g)].map(m=>m[1]):[];
   if(gm&&gm[1]==="linear"&&st.length>1){sceneDefs=`<defs><linearGradient id="esg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${st[0]}"/><stop offset="1" stop-color="${st[st.length-1]}"/></linearGradient></defs>`;sceneFill="url(#esg)"}
   else sceneFill=st.length?st[st.length-1]:"#181510"}
- $("app").innerHTML=`<header class="entry-heading${customScene?" has-scene":""}" data-entry="${esc(e.id)}" style="--tone:${categoryColor(e)}">
+ $("app").innerHTML=`<header class="entry-heading${customScene?" has-scene":""}${NAME_AFF_BY_ID[e.id]?" has-aff":""}" data-entry="${esc(e.id)}" style="--tone:${categoryColor(e)}">
  ${customScene?`<svg class="entry-scene" aria-hidden="true">${sceneDefs}<rect width="100%" height="100%" fill="${esc(sceneFill)}"/><svg class="entry-scene-art" x="30%" width="70%" height="100%" overflow="visible" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid meet"><defs><radialGradient id="entrySceneFadeG" cx="50%" cy="50%" r="50%"><stop offset="0.62" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient><mask id="entrySceneFade" maskUnits="userSpaceOnUse" x="-60" y="-40" width="1320" height="640"><rect x="-60" y="-40" width="1320" height="640" fill="url(#entrySceneFadeG)"/></mask></defs><g mask="url(#entrySceneFade)">${scene}</g></svg></svg>`:""}
  ${catalogSymbol(e)}
- <div class="entry-heading-copy">${heroKicker(e)}<div class="name-row"><h1>${esc(e.name)}</h1>${nameAffMarkup(e)}</div><p>${esc(e.yomi)}</p>
+ <div class="entry-heading-copy">${heroKicker(e)}<h1>${esc(e.name)}</h1><p>${esc(e.yomi)}</p>
  <div class="tags">${e.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div></div>
- ${vdFavButton(e)}</header>
+ ${nameAffMarkup(e)}${vdFavButton(e)}</header>
 <main class="band"><div class="wrap">
 <div>
 ${refImgMarkup(e)}
