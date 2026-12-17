@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "『マハーバーラタ』の、クル族の長老です。シャンタヌ王と、河の女神ガンガーの子で、父の再婚のため、王位と結婚を捨てる固い誓いを立てました。この誓いが、ビーシュマ（恐ろしい誓いをなす者）という名の由来です。死の時を選ぶ恩恵を持ち、戦で、シカンディンを前に立てたアルジュナの矢に倒されて、矢の床で、ユディシュティラにダルマを説いてから死にました。",
 "secs": [],
-"rel": [["ゆかりの存在",[["ガンガー","母","ganga"],["アルジュナ","矢で倒した戦士","arjuna"],["ユディシュティラ","教えを受けた王","yudhishthira"]]]],
+"rel": [["ゆかりの存在",[["ガンガー","母","ganga"],["アルジュナ","矢で倒した戦士","arjuna"],["ユディシュティラ","教えを受けた王","yudhishthira"],["シカンディン","神","shikhandi"]]]],
 "src": "『マハーバーラタ』、英語版Wikipedia「Bhishma」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style of the Mahabharata with saturated vermilion, indigo and gold leaf, Bhishma, the aged Kuru patriarch lying on a bed of arrows at sunset while the Pandavas kneel around him, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","知恵"],["執着"]],
