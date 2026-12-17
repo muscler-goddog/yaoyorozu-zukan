@@ -260,9 +260,9 @@ const renderTabs=()=>{document.body&&document.body.dataset&&(document.body.datas
    }
    filters.append(line);
   };
-  row(grp,["すべて",...group[1]],"c",tab);
+  row(grp,group[1],"c",tab);
   const children=curTab()[2];
-  if(tab!=="すべて"&&children.length)row(tab+"の分類",["",...children.map(x=>x[0])],"s",sub);
+  if(tab!=="すべて"&&children.length)row(tab+"の分類",children.map(x=>x[0]),"s",sub);
  }
  renderSide();typeof paintTop==="function"&&paintTop();keepSel();};
 /* PC：左サイドバーのカテゴリ（大分類 › 中分類 › 小分類 のツリー。▸で開閉、選択中の枝は自動で開く） */
