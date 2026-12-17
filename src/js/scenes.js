@@ -3852,6 +3852,13 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "valmiki":()=>kz("valmiki","#040e08","#1a4a2a","#c8f0d8","詩"),
 "urvashi":()=>kz("urvashi","#040e08","#1a4a2a","#c8f0d8","舞"),
 "shakuntala":()=>kz("shakuntala","#040e08","#1a4a2a","#c8f0d8","指"),
-"manu":()=>kz("manu","#040e08","#1a4a2a","#c8f0d8","人")
+"manu":()=>kz("manu","#040e08","#1a4a2a","#c8f0d8","人"),
+"achilles":()=>kz("achilles","#0c0a08","#3a2c1c","#f8ecd8","盾"),
+"odysseus":()=>kz("odysseus","#0c0a08","#3a2c1c","#f8ecd8","知"),
+"theseus":()=>kz("theseus","#0c0a08","#3a2c1c","#f8ecd8","糸"),
+"orpheus":()=>kz("orpheus","#0c0a08","#3a2c1c","#f8ecd8","琴"),
+"medea":()=>kz("medea","#0c0a08","#3a2c1c","#f8ecd8","毒"),
+"jason":()=>kz("jason","#0c0a08","#3a2c1c","#f8ecd8","羊"),
+"daedalus":()=>kz("daedalus","#0c0a08","#3a2c1c","#f8ecd8","翼")
 };
 
