@@ -2500,3 +2500,10 @@ footer p.copy{margin:6px 0 16px;text-align:center;font-size:12px;color:var(--mut
 [data-theme="light"] .amz .box h3{color:#2b241a}
 [data-theme="light"] .amz .amz-card{background:#fff}
 @media(max-width:600px){.amz .amz-card{width:calc(50% - 7px)}}
+
+/* 名前の横の商品画像（楽天アフィリエイト・試験表示）。名前の行の右に小さく置き、「PR」を添える */
+.entry-heading .name-row{display:flex;align-items:center;gap:clamp(8px,1.4vw,14px);min-width:0}
+.entry-heading .name-row h1{min-width:0}
+.entry-heading .name-aff{position:relative;flex:none;display:block;width:clamp(52px,6vw,76px);aspect-ratio:1/1;border-radius:8px;overflow:hidden;background:#fff;border:1px solid color-mix(in srgb,var(--tone) 55%,var(--line))}
+.entry-heading .name-aff img{width:100%;height:100%;object-fit:cover;display:block}
+.entry-heading .name-aff small{position:absolute;right:0;bottom:0;padding:0 5px;font:700 10px/1.5 "Noto Sans JP",sans-serif;letter-spacing:.06em;color:#fff;background:rgba(0,0,0,.62);border-top-left-radius:6px}
