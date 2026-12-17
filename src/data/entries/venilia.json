@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ローマの女神で、寄せる波や海風を表すとされます。『アエネーイス』では、英雄トゥルヌスの母として登場します。ヤヌスの妻、あるいはネプトゥーヌスと結びつけられる存在としても語られますが、はっきりしない部分が多い女神です。",
-"secs": [],
+"secs": [["波の女神","ウェニーリア（ウェニリア）は、ローマの、女神で、波を、司る、ニンフです。ウェルギリウスの、『アエネーイス』では、トゥルヌスの、母として、登場します。海の、神ネプトゥヌスの、妻とも、される、伝承が、あります。寄せては、返す、波の、リズムは、心を、落ち着ける、ひとときを、運んでくれます。"]],
 "rel": [["ゆかりの存在",[["ネプトゥーヌス","結びつけられる海の神","neptune"]]]],
 "src": "ウェルギリウス『アエネーイス』、日本語版Wikipedia「ウェニリア」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Roman fresco style mythological painting with warm gold accents, dignified, Venilia, a Roman sea nymph riding a gentle incoming wave with foam and a conch, pale turquoise and gold, original design not based on any manga, anime, film or game, no text. --ar 3:4",

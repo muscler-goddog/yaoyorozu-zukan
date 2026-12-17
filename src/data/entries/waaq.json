@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "東アフリカのオロモ人やソマリ人などに古くから伝わる、空の最高神です。オロモ語で、神を意味する古い言葉でもあります。天にいる唯一の創造神とされ、雨や大地の実りをもたらし、人々を守る存在として祈られてきました。オロモ人の伝統信仰（ワーケッファンナ）では、雨を願う祈りや収穫の感謝の祭りが営まれてきました。",
-"secs": [],
+"secs": [["天の神","ワーカ（ワーカ）は、東アフリカ、エチオピアの、オロモ人が、信仰する、天の、神です。唯一神的な、性格を、持ち、天、雨、豊穣を、司ります。今も、オロモの、伝統的な、信仰に、残り、儀礼で、祈りが、捧げられます。空を、見上げて、祈る、気持ちは、人の、共通の、心の、動きです。"]],
 "rel": [],
 "src": "日本語版Wikipedia「ワーカ」、オロモ人の伝統信仰の資料。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Traditional African sky god painting in warm earth tones with gold accents, an expanse of sky over the Ethiopian highlands with rain clouds gathering, a shepherd lifting his hands in prayer, luminous, original design not based on any manga, anime, film or game, no text. --ar 3:4",

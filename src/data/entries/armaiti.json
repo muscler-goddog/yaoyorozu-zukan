@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "六柱のアムシャ・スプンタの一柱で、「聖なる献身」を表し、大地を守る女神とされます。アフラ・マズダーの娘とも呼ばれ、大地を汚さず耕すことが彼女を敬うことと考えられました。イラン暦の最後の月エスファンドは彼女の名に由来し、その月には女性と大地をたたえる祭りがあります。",
-"secs": [],
+"secs": [["大地と献身","スプンタ・アールマティは、ゾロアスター教の、聖典『アヴェスター』に、登場する、アムシャ・スプンタ（聖なる、不滅者）の、一柱です。大地と、献身、敬虔を、象徴します。名は、「聖なる、思い（献身）」といった、意味に、解されます。"],["心に寄せて","足もとの、大地に、感謝し、誠実に、向き合う、心は、日々を、穏やかに、整えてくれます。"]],
 "rel": [["ゆかりの存在",[["アフラ・マズダー","仕える最高神","ahuramazda"],["アシャ","同じアムシャ・スプンタ","asha"]]]],
 "src": "『アヴェスター』（ガーサー、ヤスナ）、パフラヴィー語文献『ブンダヒシュン』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Persian Achaemenid relief style painting with gold and lapis, Spenta Armaiti, a gentle earth goddess in green robes kneeling on fertile fields, wheat growing around her, original design not based on any manga, anime, film or game, no text. --ar 3:4",

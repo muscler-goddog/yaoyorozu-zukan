@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ルウィ人の天候神で、主神です。名前は「征服する者」を意味し、戦い、山、空、稲妻、葡萄畑と結びつきます。鉄器時代の浮彫では、斧で敵を討つ姿が描かれ、イヴリズの浮彫では、葡萄と麦を持つ豊穣の神として表されます。ヒッタイトのタルフンナ、フルリのテシュブと、深く関わります。",
-"secs": [],
+"secs": [["嵐の神","ターフンツ（タルフンナ）は、ヒッタイトなどの、アナトリアの、嵐の神です。雷、雨、豊穣を、司り、国の、主神の、一柱でした。イルルヤンカシュ（蛇）と、戦う、神話が、粘土板に、残されています。"],["心に寄せて","恵みの、雨も、激しい、雷も、同じ、神の、働きと、見る、感覚は、自然の、二つの、顔を、受け止める、姿勢です。"]],
 "rel": [["ゆかりの存在",[["テシュブ","近縁の天候神","teshub"]]]],
 "src": "ルウィ語の碑文、イヴリズの浮彫、英語版Wikipedia「Tarhunt」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Near Eastern relief style with warm stone, bronze and lapis accents, dignified, Tarhunz, the Luwian storm god raising an axe with grapes and wheat at an Iron Age relief in Anatolian mountains, original design not based on any manga, anime, film or game, no text. --ar 3:4",

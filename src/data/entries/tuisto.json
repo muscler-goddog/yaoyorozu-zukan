@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ゲルマン人が祖先と考えた神です。ローマの歴史家タキトゥスの『ゲルマーニア』に、大地から生まれた神として記されています。その子マンヌスが人間の祖で、マンヌスの三人の息子から、いくつかのゲルマンの民が始まったとされます。名前は「二つに分かれたもの」を意味するとも言われます。",
-"secs": [],
+"secs": [["大地から生まれた神","トゥイストーは、タキトゥス『ゲルマニア』に、登場する、大地から、生まれた、神で、ゲルマンの、人々の、祖先の、神です。名は、「二つ」あるいは、「両性」を、意味する、語と、解されます。子の、マンヌスが、人々の、始祖と、された、と、語られます。大地を、祖先と、呼ぶ、感覚は、足もとの、世界との、つながりを、思い出させます。"]],
 "rel": [["ゆかりの存在",[["マンヌス","息子","mannus"]]]],
 "src": "タキトゥス『ゲルマーニア』、日本語版Wikipedia「トゥイスト」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Norse mythological painting in the style of 19th-century Nordic romanticism, Tuisto, an ancient earth-born god rising from a mossy forest floor, a bearded figure crowned with oak leaves, primeval Germanic forest, original design not based on any manga, anime, film or game, no text. --ar 3:4",

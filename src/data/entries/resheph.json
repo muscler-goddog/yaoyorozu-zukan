@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "西セム系の人々に信仰された、疫病と戦いの神です。矢を放って疫病を広める神、あるいは疫病を癒やす神として恐れられました。弓矢を持ち、ガゼルの頭飾りをつけた戦士の姿で表されます。エジプトでは新王国時代に外来の神として受け入れられ、キプロスではギリシャのアポロンと同一視されました。",
-"secs": [],
+"secs": [["疫病の神","レシェフは、シリアや、カナンで、信仰された、疫病と、戦争の、神です。エジプトの、新王国時代にも、受け入れられ、戦士の、姿で、描かれました。"],["聖書","ヘブライ語の、聖書で、「レシェフ」は、疫病や、熱病を、指す、言葉として、登場します。"],["心に寄せて","疫病を、恐れた、人々が、神に、祈った、歴史は、今に、通じる、健康への、願いです。"]],
 "rel": [["ゆかりの存在",[["アポロン","同一視された神","apollo"],["バアル","同じカナンの神","baal"]]]],
 "src": "ウガリット文書、エジプト新王国の碑文、日本語版Wikipedia「レシェフ」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical mythological painting with gold accents, dignified and luminous, Resheph, a bronze age warrior god with a gazelle-horn crown and a bow, shooting arrows from a stormy sky over a desert city, ominous, original design not based on any manga, anime, film or game, no text. --ar 3:4",

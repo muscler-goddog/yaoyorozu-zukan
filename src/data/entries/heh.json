@@ -16,7 +16,7 @@
 "cards": [["永","ヤシの葉の枝","古代エジプトの祈り","#c0a05a"],["健","健康","心と体","#3f9b3a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ヤシの葉の枝をもってひざまずく姿の神で、その姿は数字の「100万」を表す象形文字としても使われました。「何百万年も」という永遠の命の願いをこめて、王の装飾品や護符に好んで表されました。",
-"secs": [],
+"secs": [["永遠の神","ヘフは、古代エジプトの、「無限」「永遠」を、擬人化した、神です。ヘルモポリスの、八柱の、神々の、一柱で、「八柱神」の、男神の、一人です。"],["姿","しゃがんだ、姿で、両手に、ヤシの、茎の、ような、ものを、持ち、「百万年」を、象徴する、姿で、描かれます。"],["心に寄せて","永遠を、数えるような、想像は、いまの、悩みを、少し、小さく、見せてくれるかもしれません。"]],
 "rel": [["ゆかりの存在",[["シュー","天を支える神","shu"],["ヌト","天空の女神","nut"]]]],
 "src": "古代エジプトの神殿碑文・『死者の書』、大英博物館・メトロポリタン美術館の収蔵品解説。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Egyptian art style painting with gold and lapis, Heh, a kneeling Egyptian god holding notched palm ribs symbolizing millions of years, golden jewelry style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "フルリの最高位の女神で、名前は「偉大な者」を意味します。愛、戦い、呪い、癒しを司ります。両親はアヌとクマルビ（またはクシュフとされる場合も）で、テシュブとタシュミスの姉妹にあたります。主な中心地はニネヴェで、メソポタミアのイナンナ/イシュタル、アシュタルトと同一視されました。",
-"secs": [],
+"secs": [["フルリ人の女神","シャウシュカは、フルリ人や、ヒッタイトで、信仰された、愛と、戦いの、女神です。メソポタミアの、イシュタルと、同一視されました。"],["ヒッタイトの王妃","ヒッタイトの、王ハットゥシリ3世が、シャウシュカを、守護神と、したことが、知られます。愛と、戦いを、一人の、女神に、見る、考えは、情熱の、二面性を、思わせます。"]],
 "rel": [["ゆかりの存在",[["イナンナ","同一視される女神","inanna"],["テシュブ","兄弟","teshub"]]]],
 "src": "フルリ語の儀礼文書、英語版Wikipedia「Shaushka」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Near Eastern relief style with warm stone, bronze and lapis accents, dignified, Shaushka, the great Hurrian goddess of love and war with a lion and winged attributes at Nineveh, original design not based on any manga, anime, film or game, no text. --ar 3:4",

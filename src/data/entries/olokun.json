@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ヨルバの宗教のオリシャで、大きな水域と、海の底をつかさどります。共同体により、女性、男性、両性具有とされ、海岸では男性、内陸では女性の姿が多く見られます。大いなる富のオリシャ、アジェの親とされ、交易、豊穣、ビーズと結びつきます。大祭司はイレ・イフェにいて、その森の発掘で、ガラスビーズ製造の遺跡が見つかりました。ベニンのウルホニグベも、主な崇拝地です。カンドンブレでは、イエマンジャの母とされます。",
-"secs": [],
+"secs": [["海の主","オロクンは、ヨルバの、信仰の、海の、神です。西アフリカの、ヨルバと、ベニンで、祀られ、深い、海の、富を、司ります。"],["性別","性別は、地域や、伝承で、異なり、女性として、語られる、ことも、男性として、語られる、ことも、あります。"],["心に寄せて","深い、海に、豊かさと、神秘を、見る、感覚は、広い、世界への、畏れを、思わせます。"]],
 "rel": [["ゆかりの存在",[["イェマヤ","カンドンブレで子とされる女神","yemaya"]]]],
 "src": "クラーク『サンテリア』（2007年）、英語版Wikipedia「Olokun」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, African textile and carved wood style with earthy ochre, indigo and cowrie-white accents, Olokun, the Yoruba orisha of the ocean depths with glass beads and coral under the sea, original design not based on any manga, anime, film or game, no text. --ar 3:4",

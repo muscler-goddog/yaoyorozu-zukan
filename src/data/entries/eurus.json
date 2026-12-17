@@ -16,7 +16,7 @@
 "cards": [["東","風の導き","東風が運ぶもの","#c08a6a"],["開","開運","運をひらく","#c99a00"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "不吉とされることもあった東風（南東の風）の神です。ほかの三柱と比べて伝承は少なく、ホメロスの叙事詩などに名前が出てきます。",
-"secs": [],
+"secs": [["東風","エウロスは、ギリシャ神話の、東風を、擬人化した、神で、四方の、風の、一柱です。ホメロスの、詩にも、登場します。北風ボレアス、西風ゼピュロス、南風ノトスと、並べて、語られます。風の、名前を、知ると、季節の、移ろいが、少し、親しく、感じられます。"]],
 "rel": [["ゆかりの存在",[["エオス","母","eos"],["アイオロス","風を治める者","aeolus"]]]],
 "src": "ヘシオドス『神統記』、ホメロス『イリアス』『オデュッセイア』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, a winged god of the east wind, cloak billowing, dawn clouds behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",

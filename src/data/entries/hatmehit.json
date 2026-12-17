@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "エジプト神話の女神で、ナイルデルタのメンデス（ジェデト）の神です。名前は、ふつう「魚の筆頭」と訳されますが、語根が「氾濫」も意味するため、「氾濫の筆頭」とも読まれます。象徴は魚です。夫はバネブジェデトで、ハルポクラテスとともに、三柱を成します。最古の証拠は古王国で、官人ヘテピの称号や、サフラー王の葬祭施設の浮彫に見えます。第三中間期以降は、しだいにイシスと同一視され、ハトホルとの結びつきを説く研究者もいます。",
-"secs": [],
+"secs": [["魚の女神","ハトメヒトは、古代エジプトの、デルタ地帯の、都市メンデスの、女神で、「魚の、先頭に、立つ者」を、意味する、名を、持ちます。魚の、姿、あるいは、頭に、魚を、載せた、姿で、描かれます。バネブジェデトと、並べて、祀られました。"],["心に寄せて","魚や、水の、恵みに、感謝する、気持ちは、川と、暮らした、古代の、人々と、私たちを、つなぎます。"]],
 "rel": [["ゆかりの存在",[["バネブジェデト","夫","banebdjedet"],["イシス","同一視された女神","isis"],["ハトホル","結びつける説のある女神","hathor"]]]],
 "src": "レッドフォードの発掘報告、英語版Wikipedia「Hatmehit」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Egyptian tomb painting style with lapis, gold and sandstone tones, dignified, Hatmehit, the Egyptian fish goddess of Mendes with a fish emblem on her head by the Nile, original design not based on any manga, anime, film or game, no text. --ar 3:4",

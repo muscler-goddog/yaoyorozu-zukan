@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アンモン人の国神です。名前は、「治める」を意味するmlkに由来し、「彼らの王」とも読めます。ヘブライ語聖書に現れるほか、アンモンの印章には、雄牛の図像が見られ、アンマン城塞碑文には、神託が刻まれています。",
-"secs": [],
+"secs": [["アンモン人の神","ミルコムは、旧約聖書に、登場する、アンモン人の、神です。『列王記』上11章に、ソロモン王が、この、神を、拝んだ、と、記されます。モレクと、同じ、神、あるいは、近い、存在と、論じられます。"],["心に寄せて","聖書に、名が、残る、他の、民の、神に、目を、向けると、古代の、世界の、広がりが、見えてきます。"]],
 "rel": [["ゆかりの存在",[["モロク","混同されることがある名","moloch"]]]],
 "src": "ヘブライ語聖書、アンマン城塞碑文、英語版Wikipedia「Milcom」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Near Eastern relief style with warm stone, bronze and lapis accents, dignified, Milcom, the Ammonite national god with a bull emblem at the Amman Citadel, original design not based on any manga, anime, film or game, no text. --ar 3:4",
