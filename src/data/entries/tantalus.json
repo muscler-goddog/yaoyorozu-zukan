@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ゼウスの子で、ペロプスとニオベの父です。神々の食べ物を盗んだ、あるいは息子ペロプスを料理して神々に出したと伝わります。罰として冥界で、水に立ちながら、飲もうとすると水が引き、頭上の果実に手を伸ばすと枝が遠ざかる苦しみを受けました。英語の「タンタライズ」の語源です。",
 "secs": [],
-"rel": [["ゆかりの存在",[["ゼウス","父","zeus"],["ニオベ","娘","niobe"],["タルタロス","罰を受けた場所","tartarus"],["デメテル","肩を食べた女神","demeter"]]]],
+"rel": [["ゆかりの存在",[["ゼウス","父","zeus"],["ニオベ","娘","niobe"],["タルタロス","罰を受けた場所","tartarus"],["デメテル","肩を食べた女神","demeter"],["ペロプス","子","pelops"]]]],
 "src": "ホメロス『オデュッセイア』、ピンダロス、英語版Wikipedia「Tantalus」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Tantalus, the bearded king standing in a pool of water with a fruit branch just out of reach above him, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵"],["欲","執着","試練"]],

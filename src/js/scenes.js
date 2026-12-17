@@ -3891,6 +3891,13 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "cadmus":()=>kz("cadmus","#0c0a08","#3a2c1c","#f8ecd8","竜"),
 "laocoon":()=>kz("laocoon","#0c0a08","#3a2c1c","#f8ecd8","蛇"),
 "menelaus":()=>kz("menelaus","#0c0a08","#3a2c1c","#f8ecd8","槍"),
-"danae":()=>kz("danae","#0c0a08","#3a2c1c","#f8ecd8","雨")
+"danae":()=>kz("danae","#0c0a08","#3a2c1c","#f8ecd8","雨"),
+"priam":()=>kz("priam","#0c0a08","#3a2c1c","#f8ecd8","王"),
+"hecuba":()=>kz("hecuba","#0c0a08","#3a2c1c","#f8ecd8","嘆"),
+"andromache":()=>kz("andromache","#0c0a08","#3a2c1c","#f8ecd8","子"),
+"philoctetes":()=>kz("philoctetes","#0c0a08","#3a2c1c","#f8ecd8","弓"),
+"ajax_telamon":()=>kz("ajax_telamon","#0c0a08","#3a2c1c","#f8ecd8","盾"),
+"pelops":()=>kz("pelops","#0c0a08","#3a2c1c","#f8ecd8","肩"),
+"romulus_remus":()=>kz("romulus_remus","#0c0a08","#3a2c1c","#f8ecd8","狼")
 };
 
