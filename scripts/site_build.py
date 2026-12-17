@@ -311,18 +311,25 @@ def build_site(r=None, img_cache=None, with_db=False, secret_page=None):
         if not route:
             raise ValueError('router.js にデータベース画面のルートが見つかりません')
         body = body[:route.start()] + body[route.end():]
+    startup_data = ('data/shared.json', 'data/index.json')
     app = ('/* 八百万大百科 app.js：scripts/build.py が src/ から作るファイル。直接編集しない */\n'
            '(()=>{\n'
            f'const DATA_VER={dumps(ver)};\n'
            f'const IMGS={dumps(imgs)};\n'
            'const dataFetch=p=>fetch(p+(DATA_VER[p]?"?v="+DATA_VER[p]:""),{priority:"high"}).then(r=>{if(!r.ok)throw new Error(p+" "+r.status);return r.json()});\n'
-           'Promise.all([dataFetch("data/shared.json"),dataFetch("data/index.json")]).then(([DATA_SHARED_RAW,DATA_INDEX])=>{\n'
+           f'Promise.all({dumps(startup_data)}.map(dataFetch)).then(([DATA_SHARED_RAW,DATA_INDEX])=>{{\n'
            '{\n' + body + '\n}\n'
            '},err=>{console.error(err);const a=document.getElementById("app");'
            'if(a)a.innerHTML=\'<main class="wrap"><p>データを読み込めませんでした。ページを再読み込みしてください。</p></main>\'});\n'
            '})();\n')
     out['app.js'] = app.encode('utf-8')
     html = html[:m.start()] + f'<script src="app.js?v={h(out["app.js"])}"></script>' + html[m.end():]
+    # app.js の取得・実行と並行して起動データを読み、同じバージョン付きURLの fetch で再利用する。
+    preload = '\n'.join(
+        f'<link rel="preload" as="fetch" href="{path}?v={ver[path]}" crossorigin>'
+        for path in startup_data
+    )
+    html = html.replace('<title>', preload + '\n<title>', 1)
     if not with_db:
         link = '<li><a href="#data">データベース</a></li>'
         if link not in html:
