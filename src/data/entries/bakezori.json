@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "長く使われながら大切にされなかった草履が化けた付喪神です。夜になると目と口のある草履が「カラリン、コロリン、カンコロリン、まなぐ三つに歯二枚」と歌いながら家の中を駆け回ったといいます。物を粗末にすると化けて出るという戒めとして語られました。",
-"secs": [],
+"secs": [["履物を粗末にすると","化け草履は、古くなって、粗末に、捨てられた、草履が、化けた、ものとされる、妖怪で、夜に、歌い出した、などと、解説されます。昭和・平成以降の、妖怪図鑑に、掲載される、妖怪です。"],["もとになった昔話","水木しげるの、図鑑では、履き物を、粗末にする者の、家で、夜に、「カラリン、コロリン、カンコロリン、まなぐ三つに、歯二枚」と、歌い出した、と、解説されます。これは、佐々木喜善が、岩手県で、採集して、『聴耳草紙』に、収めた、昔話「履物の化物」を、紹介した、ものです。"],["教訓の昔話","村上健司は、履物の、化物は、「履物を、粗末にしては、いけない」という、教訓を、含む、昔話の中に、登場する、存在で、実際の、遭遇譚として、民間に、伝承されたわけでは、ないと、しています。"],["心に寄せて","身の回りの、ものに、感謝して、大切に、使う、心は、日々の、暮らしを、やさしく、整えてくれます。"]],
 "rel": [["ゆかりの存在",[["付喪神","道具の妖怪","tsukumogami"],["唐傘お化け","同じく道具の妖怪","karakasa"]]]],
 "src": "日本の昔話・民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Ukiyo-e inspired yokai painting with muted colors, eerie but not gory, Bake-zori, a worn straw sandal with one eye and a mouth hopping and singing across a wooden floor at night, original design not based on any manga, anime, film or game, no text. --ar 3:4",
