@@ -15,6 +15,13 @@ const amzImg=it=>it.img||(it.asin?`https://ws-fe.amazon-adsystem.com/widgets/q?_
 const amzMarkup=e=>{const l=(AMZ_BY_ID[e&&e.id]||AMZ_ITEMS).filter(it=>it&&(it.url||it.asin));if(!l.length)return"";
  return `<section class="band amz"><div class="wrap"><div class="box"><h3><span>関連商品</span></h3><ul>${l.map(it=>{const u=esc(amzUrl(it)),im=amzImg(it),nm=esc(it.name||"Amazonで見る");return `<li class="amz-card">${im?`<a class="amz-img" href="${u}" target="_blank" rel="sponsored noopener"><img src="${esc(im)}" alt="${nm}" loading="lazy" onerror="this.parentNode.remove()"></a>`:""}<a class="amz-name" href="${u}" target="_blank" rel="sponsored noopener">${nm}</a><a class="amz-btn" href="${u}" target="_blank" rel="sponsored noopener">Amazonで見る</a></li>`}).join("")}</ul><p class="note">当サイトはAmazonアソシエイト・プログラムの参加者です。Amazon.co.jpを宣伝しリンクすることによって紹介料を獲得しています。</p></div></div></section>`};
 
+/* ---------- 名前の横の商品画像（楽天アフィリエイト・試験表示） ----------
+   詳細ページ上部の名前の横に、商品画像（リンク付き）と「PR」表示を出す。NAME_AFF_BY_ID[存在ID] に書いた存在だけ。今は試験で招き猫の1件だけ。
+   url は楽天アフィリエイトの商品リンク、img は同じ広告コードの画像（240x240）。 */
+const NAME_AFF_BY_ID={manekineko:{name:"小判猫 招き猫 6号 右手（常滑焼・森茂製）",url:"https://hb.afl.rakuten.co.jp/ichiba/5b0dd6ba.b8b7be22.5b0dd6bb.e40bac6e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmorisige%2Ft-06koban%2F&link_type=pict&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",img:"https://hbb.afl.rakuten.co.jp/hgb/5b0dd6ba.b8b7be22.5b0dd6bb.e40bac6e/?me_id=1209137&item_id=10004035&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fmorisige%2Fcabinet%2F01256182%2Fimg56885125.jpg%3F_ex%3D240x240&s=240x240&t=pict"}};
+const nameAffMarkup=e=>{const a=NAME_AFF_BY_ID[e&&e.id];if(!a)return"";const nm=esc(a.name);
+ return `<a class="name-aff" href="${esc(a.url)}" target="_blank" rel="nofollow sponsored noopener" aria-label="${nm}（楽天市場・広告）"><img src="${esc(a.img)}" alt="${nm}" width="240" height="240" loading="lazy" decoding="async" onerror="this.parentNode.remove()"><small>PR</small></a>`};
+
 /* ---------- data ---------- */
 /* 共有の一覧・注記（RJP・MNOTE など）は src/data/shared.json に移した（js/data.js が読み込む） */
 const U=p=>{const k=String(p).split("?")[0];return (typeof IMGS!=="undefined"&&IMGS[k])||p};
