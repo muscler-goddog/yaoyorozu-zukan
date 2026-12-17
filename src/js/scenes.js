@@ -3866,6 +3866,13 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "midas":()=>kz("midas","#0c0a08","#3a2c1c","#f8ecd8","金"),
 "arachne":()=>kz("arachne","#0c0a08","#3a2c1c","#f8ecd8","蜘"),
 "niobe":()=>kz("niobe","#0c0a08","#3a2c1c","#f8ecd8","涙"),
-"actaeon":()=>kz("actaeon","#0c0a08","#3a2c1c","#f8ecd8","鹿")
+"actaeon":()=>kz("actaeon","#0c0a08","#3a2c1c","#f8ecd8","鹿"),
+"oedipus":()=>kz("oedipus","#0c0a08","#3a2c1c","#f8ecd8","謎"),
+"cassandra":()=>kz("cassandra","#0c0a08","#3a2c1c","#f8ecd8","予"),
+"atalanta":()=>kz("atalanta","#0c0a08","#3a2c1c","#f8ecd8","弓"),
+"bellerophon":()=>kz("bellerophon","#0c0a08","#3a2c1c","#f8ecd8","天馬"),
+"ariadne":()=>kz("ariadne","#0c0a08","#3a2c1c","#f8ecd8","糸"),
+"icarus":()=>kz("icarus","#0c0a08","#3a2c1c","#f8ecd8","蠟"),
+"hector":()=>kz("hector","#0c0a08","#3a2c1c","#f8ecd8","盾")
 };
 
