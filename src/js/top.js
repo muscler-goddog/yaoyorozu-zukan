@@ -451,11 +451,16 @@ const bindKinshipZoom=()=>{
   setZoom(step===100?100:zoom+step);
  });
 };
+/* Ko-fi の公式ウィジェット（Widget_2.js）。ページは書き換えて表示するので、公式の書き方（draw＝その場に書き出す）ではなく、読み込んだあとに getHTML() で返る HTML を枠に入れる。スクリプトは一度だけ、トップを開いたときに読み込む */
+let kofiLoading=false;
+const kofiDraw=()=>{const slot=$("kofi-slot");if(!slot||typeof kofiwidget2==="undefined")return;try{kofiwidget2.init("Donate","#000000","S0K72CLDUK");slot.innerHTML=kofiwidget2.getHTML()}catch(err){}};
+const kofiMount=()=>{if(typeof kofiwidget2!=="undefined"){kofiDraw();return}
+ if(kofiLoading)return;kofiLoading=true;const sc=document.createElement("script");sc.src="https://storage.ko-fi.com/cdn/widget/Widget_2.js";sc.async=true;sc.onload=kofiDraw;sc.onerror=()=>{kofiLoading=false};document.head.appendChild(sc)};
 const top=(showKinship=false)=>{
  const d=new Date(),td=E[(d.getFullYear()*372+d.getMonth()*31+d.getDate())%E.length];
  $("app").innerHTML=`<div class="morning">
 <canvas id="mountains" aria-hidden="true"></canvas>
-<a class="kofi-link" href="https://ko-fi.com/yaoyorozuwiki" target="_blank" rel="noopener" aria-label="Ko-fiで八百万大百科を応援する（外部サイトが開きます）"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2C4.5 7.4 6.6 5.5 9 5.5c1.3 0 2.5.7 3 1.7.5-1 1.7-1.7 3-1.7 2.4 0 4.5 1.9 4.5 4.8 0 5.6-7.5 10.2-7.5 10.2z"/></svg><span>応援はこちら</span></a>
+<div class="kofi-slot" id="kofi-slot"></div>
 <p class="zukan-total" id="zukan-total" aria-label="登録数 ${E.length.toLocaleString()} 件"><span class="zt-label">登録数</span><b class="zt-num">${E.length.toLocaleString()}</b><span class="zt-unit">件</span></p>
 <button type="button" id="mood-random" class="goen-btn"><span class="goen-glow" aria-hidden="true"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></svg><span>今日のご縁</span></button>
 <div class="morning-copy">
@@ -481,6 +486,7 @@ const top=(showKinship=false)=>{
 <div class="cards" id="cards"></div>
 <button type="button" id="cards-more" aria-controls="cards" hidden>さらに表示</button>
 </div></div></div>${showKinship?kinshipMarkup():""}`;
+ kofiMount();
  renderTabs();
  paintLandscape();
  $("side").addEventListener("click",e=>{let b=e.target.closest("button");if(!b)return;
