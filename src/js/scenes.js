@@ -3917,6 +3917,12 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "lycaon":()=>kz("lycaon","#0c0a08","#3a2c1c","#f8ecd8","狼"),
 "tithonus":()=>kz("tithonus","#0c0a08","#3a2c1c","#f8ecd8","老"),
 "pyramus_thisbe":()=>kz("pyramus_thisbe","#0c0a08","#3a2c1c","#f8ecd8","桑"),
-"philomela":()=>kz("philomela","#0c0a08","#3a2c1c","#f8ecd8","織")
+"philomela":()=>kz("philomela","#0c0a08","#3a2c1c","#f8ecd8","織"),
+"deucalion":()=>kz("deucalion","#0c0a08","#3a2c1c","#f8ecd8","石"),
+"cecrops":()=>kz("cecrops","#0c0a08","#3a2c1c","#f8ecd8","蛇"),
+"erichthonius":()=>kz("erichthonius","#0c0a08","#3a2c1c","#f8ecd8","箱"),
+"amphiaraus":()=>kz("amphiaraus","#0c0a08","#3a2c1c","#f8ecd8","地"),
+"polynices":()=>kz("polynices","#0c0a08","#3a2c1c","#f8ecd8","弟"),
+"hylas":()=>kz("hylas","#0c0a08","#3a2c1c","#f8ecd8","泉")
 };
 
