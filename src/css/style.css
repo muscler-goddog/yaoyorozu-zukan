@@ -2539,3 +2539,11 @@ footer p.copy{margin:6px 0 16px;text-align:center;font-size:12px;color:var(--mut
  .entry-heading.has-art .entry-heading-copy .tags{padding-right:96px;min-height:118px}
  .entry-heading .name-aff.art{width:84px;height:112px;right:16px}
 }
+
+/* 応援リンク（Ko-fi）：トップの背景パネルの左上。登録数・今日のご縁と同じ硝子の見た目で、小さく控えめに */
+#app .morning .kofi-link{position:absolute;left:max(16px,calc((100% - 1140px)/2 + 8px));top:18px;z-index:3;display:inline-flex;align-items:center;gap:.5em;padding:7px 14px 7px 12px;font:500 12px/1 var(--book-font);letter-spacing:.14em;color:#fbe9bd;text-decoration:none;
+ background:color-mix(in srgb,#0b1c1a 55%,transparent);border:1px solid #e3bd7455;border-radius:999px;backdrop-filter:blur(4px);box-shadow:0 2px 10px #0004;text-shadow:0 1px 6px #0008}
+#app .morning .kofi-link svg{width:13px;height:13px;fill:#f0b9a0;flex:none}
+#app .morning .kofi-link:is(:hover,:focus-visible){border-color:#f3d995;color:#fff6dc;background:color-mix(in srgb,#0b1c1a 78%,transparent)}
+#app .morning .kofi-link:focus-visible{outline:2px solid #f3d995;outline-offset:3px}
+@media(max-width:767px){#app .morning .kofi-link{left:14px;top:12px;font-size:11px;padding:6px 11px 6px 10px}}
