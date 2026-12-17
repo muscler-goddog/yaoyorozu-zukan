@@ -1,6 +1,6 @@
 /* 八百万大百科 app.js：scripts/build.py が src/ から作るファイル。直接編集しない */
 (()=>{
-const DATA_VER={"data/shared.json":"ef97bc79f7","data/index.json":"4a6bc43038","data/db.json":"67cef3640d","data/d/G000.json":"3badb1fade","data/d/G001.json":"bcc42d1c83","data/d/G002.json":"d845623f5b","data/d/G003.json":"76be1d2060","data/d/G004.json":"f665ba2101","data/d/G005.json":"3ddc5864bd","data/d/G006.json":"36fcda9462","data/d/G007.json":"e35e4adecf","data/d/G008.json":"ce0ac1092f","data/d/G009.json":"d93b1fcc89","data/d/G010.json":"3defdc9d93","data/d/G011.json":"a7267114c2","data/d/G012.json":"29f760f322","data/d/G013.json":"a3fa7ff551","data/d/G025.json":"d2773efcf4","data/d/G026.json":"63f5ad22d0","data/d/G027.json":"7d6ce1181a","data/d/G028.json":"40be676edf","data/d/G029.json":"21a78c759e","data/d/G047.json":"8ba895b63d","data/d/G050.json":"f92bb23aad","data/d/G051.json":"65bd0fac4c","data/d/G052.json":"bd7c025952","data/d/G053.json":"7c5fcdc832","data/d/G075.json":"433855bcb8","data/d/G076.json":"b62a8b23de","data/d/G077.json":"1574372930","data/d/G078.json":"9abe23e36a","data/d/G100.json":"43bb4d69f5","data/d/G101.json":"35f1bedbfa","data/d/G102.json":"d9d72c692f","data/d/G103.json":"dc0ca24222","data/d/G104.json":"7dad56cf09","data/d/G105.json":"e9e3a01747","data/d/G125.json":"ba20625550","data/d/G126.json":"7b86ad5f02","data/d/G150.json":"3e1fc34efa","data/d/G151.json":"197f692a1b","data/d/G152.json":"305ae45452","data/d/G153.json":"6f8b9cb75c","data/d/G175.json":"7c8c5d9b51","data/d/G176.json":"d1db2f4927","data/d/G200.json":"d2fc97702d","data/d/G201.json":"efa0bf129a","data/d/G202.json":"ef63e59cec","data/d/G225.json":"4e41576888","data/d/G226.json":"077ba9b043","data/d/G227.json":"eacc370869","data/d/G228.json":"d47714a95b","data/d/G230.json":"72888ffa4f","data/d/G250.json":"66a333b23e","data/d/G255.json":"35c08f1c20","data/d/G275.json":"4872eaed2f","data/d/G300.json":"2c679b4c0f","data/d/G325.json":"914c071010","data/d/G326.json":"34f6067770","data/d/G327.json":"518202c4b3","data/d/G350.json":"62db8a364a","data/d/G351.json":"870c53484e","data/d/G352.json":"2f6a393b17","data/d/G353.json":"8a5c9e640d","data/d/G375.json":"2555d6c029","data/d/G376.json":"06393ba252","data/d/G400.json":"5b5f111e2b","data/d/G401.json":"3982f9bd45","data/d/B000.json":"ddea7834b4","data/d/B001.json":"fc594a2a3f","data/d/B002.json":"51f1cc3b96","data/d/B003.json":"1c778cc0fa","data/d/B025.json":"f15fa5603e","data/d/B026.json":"8efb3c7c5a","data/d/B027.json":"4472c4c836","data/d/B028.json":"95d5dd9cf4","data/d/B029.json":"003f552bdf","data/d/B030.json":"022c8f3280","data/d/B031.json":"60f04bce6f","data/d/B032.json":"64bfeb9cab","data/d/B033.json":"14dbbf7b05","data/d/B050.json":"eb2ae895ea","data/d/B075.json":"5f1ca11293","data/d/B076.json":"7a2b50a760","data/d/B077.json":"1d9684192c","data/d/B078.json":"d2caafe5d6","data/d/B079.json":"e9892f3a65","data/d/B100.json":"1c74e43d6d","data/d/B101.json":"d16a9dadb9","data/d/B125.json":"3e763e93d9","data/d/B126.json":"ddcebdb1e9","data/d/B150.json":"22f9bb0a17","data/d/B151.json":"1648007814","data/d/B152.json":"00a7fdf9b4","data/d/B175.json":"22445eaf38","data/d/A000.json":"29f429d502","data/d/A001.json":"f453167722","data/d/A002.json":"e5030728ca","data/d/A003.json":"a9c2d2176a","data/d/A004.json":"8dbdd93696","data/d/A005.json":"d64704aa21","data/d/A006.json":"a5896f1673","data/d/A007.json":"affea68c95","data/d/D000.json":"1e7db8f854","data/d/D001.json":"be68869407","data/d/D025.json":"29dc2a99a9","data/d/D026.json":"06ce0a127c","data/d/D050.json":"7f9909df19","data/d/D051.json":"d90a8e2e21","data/d/D052.json":"a86768a363","data/d/D053.json":"18860c61a3","data/d/D075.json":"2910500284","data/d/D100.json":"ac646985cb","data/d/D101.json":"0ff19fe052","data/d/D102.json":"556f605709","data/d/D103.json":"d4447b4d03","data/d/D150.json":"57100c54b4","data/d/D151.json":"3fe49b9af6","data/d/Y000.json":"c66c740734","data/d/Y001.json":"211501110d","data/d/Y002.json":"69c3d31310","data/d/Y003.json":"7d75681938","data/d/Y004.json":"49b9d252b0","data/d/Y005.json":"69aaab7ff4","data/d/Y006.json":"2f7663273c","data/d/Y007.json":"03188cfd1c","data/d/Y008.json":"d0049bc469","data/d/Y009.json":"5b68782e60","data/d/Y010.json":"bed167c2cd","data/d/Y011.json":"3619fcb6fd","data/d/Y012.json":"b1871372c0","data/d/Y013.json":"98e32328fd","data/d/Y014.json":"91ca118b1b","data/d/Y025.json":"8b69b20ff3","data/d/Y050.json":"9c645f0ff6","data/d/Y051.json":"afe06fb0b9","data/d/Y075.json":"d09b524db1","data/d/Y100.json":"614dd20fcc","data/d/Y101.json":"06614bff89","data/d/Y125.json":"305f2b3ffb","data/d/Y126.json":"c2bcc5b333","data/d/M000.json":"417c64d3f4","data/d/M001.json":"0a6778aa77","data/d/M002.json":"1b5061d413","data/d/M003.json":"e37a1f203c","data/d/M004.json":"14e6104859","data/d/K000.json":"74b65a2632","data/d/K001.json":"012899f802","data/d/F000.json":"2f594f549f","data/d/F001.json":"4d125d574f","data/d/F002.json":"fed024c73c","data/d/F003.json":"00428eabd1","data/d/F004.json":"14142c055c","data/d/U000.json":"3baca1f1bb","data/d/U025.json":"3235506023","data/d/U050.json":"dbf1676bd4","data/d/U051.json":"56ef518d3f","data/d/U052.json":"f8c317996b","data/d/U053.json":"67af4bd69a","data/d/U054.json":"80e7a062b1","data/d/U055.json":"cafcf4c119","data/d/U056.json":"fd4a00d0a2","data/d/U057.json":"57eb054f6c","data/d/P000.json":"4f0e760759","data/d/P001.json":"4245db7749","data/d/P005.json":"3c833ef851","data/d/P006.json":"a20bcfcf38","data/d/P007.json":"57fd0f8f6a","data/d/C000.json":"f884b1d1af","data/d/C005.json":"74453da61b","data/d/C006.json":"cda5212ac6","data/d/C007.json":"43dc3ddc11","data/d/C008.json":"97958648b2","data/d/S000.json":"d3f4efe446","data/d/S001.json":"b218fe7a38","data/d/S002.json":"dfce835e8c","data/d/S003.json":"e8170a2f3f","data/d/S004.json":"72bb932864","data/d/S005.json":"353f46ff35","data/d/S006.json":"5b7982af13","data/d/S007.json":"d8178b6f7f","data/d/N000.json":"d0b62db63a","data/d/N001.json":"abd2923630","data/d/V000.json":"52c99d11bd","data/d/W000.json":"e80907cac6","data/d/Q000.json":"103c1a95f0","data/d/Z000.json":"aafe3c9277","data/d/H000.json":"954d8ab6cb","data/d/H001.json":"7225eb127a","data/d/E000.json":"16c3250312","data/d/E001.json":"a4e86c6e5a","data/d/L000.json":"8cd1a2825f","data/d/L001.json":"ba8310d9d4","data/d/L002.json":"ff86a7c12a","data/d/R000.json":"527dd191fa","data/d/R001.json":"e851d8d5aa","data/d/O000.json":"deba0b734f","data/d/O001.json":"a01667de7e","data/d/T000.json":"b365c1197d","data/d/T001.json":"4480c1c349","data/d/I000.json":"aa3bffa172","data/d/J000.json":"2adb73a615","data/d/J001.json":"7cc17a0d86","data/d/J002.json":"42dfc63a12","data/d/X000.json":"5da867a4d3","data/d/X001.json":"6567d922b3"};
+const DATA_VER={"data/shared.json":"d5caf6707e","data/index.json":"edf99922c6","data/d/G000.json":"f8582a4517","data/d/G001.json":"e98f6a3e08","data/d/G002.json":"60926fa176","data/d/G003.json":"c9531bb285","data/d/G004.json":"b2f171532e","data/d/G005.json":"412d8930da","data/d/G006.json":"30faa10021","data/d/G007.json":"e35e4adecf","data/d/G008.json":"353e7da4e2","data/d/G009.json":"8ddaff4cec","data/d/G010.json":"0eb08a9228","data/d/G011.json":"ebf924a4f1","data/d/G012.json":"42dd490022","data/d/G013.json":"863c9fb283","data/d/G014.json":"1fb1a7b6c4","data/d/G025.json":"df785cac0f","data/d/G026.json":"d13b04a325","data/d/G027.json":"a9005d4298","data/d/G028.json":"0831010195","data/d/G029.json":"56ad830a33","data/d/G030.json":"d0d45c5508","data/d/G031.json":"c2f3ea2a6e","data/d/G032.json":"60f85f693f","data/d/G047.json":"bdba3395b9","data/d/G050.json":"62c4545c0c","data/d/G051.json":"1dbae6ddc3","data/d/G052.json":"c20d169dfd","data/d/G053.json":"a442b8a607","data/d/G054.json":"828837c9ed","data/d/G075.json":"12acba5c9b","data/d/G076.json":"80f84723da","data/d/G077.json":"64558c2672","data/d/G078.json":"3a811f796d","data/d/G100.json":"f09f64da07","data/d/G101.json":"21e17c20e9","data/d/G102.json":"e71f938491","data/d/G103.json":"3301956662","data/d/G104.json":"af2f6ba83d","data/d/G105.json":"84207ba801","data/d/G106.json":"ae6d5ca1b3","data/d/G107.json":"2f325d9f82","data/d/G108.json":"d420bb05a0","data/d/G125.json":"b75f05f067","data/d/G126.json":"16c6ae1041","data/d/G127.json":"dc40c69425","data/d/G128.json":"c942180698","data/d/G150.json":"bb92bedc87","data/d/G151.json":"197f692a1b","data/d/G152.json":"3cf4e80bda","data/d/G153.json":"c3c31033dd","data/d/G175.json":"64e41e8b17","data/d/G176.json":"4584edfeb1","data/d/G177.json":"974421dbc7","data/d/G178.json":"2e3e01767d","data/d/G200.json":"6c485657a4","data/d/G201.json":"159bd9eef8","data/d/G202.json":"9c88ac561f","data/d/G203.json":"706da77941","data/d/G225.json":"39126edde3","data/d/G226.json":"5affd7a628","data/d/G227.json":"9d2c333065","data/d/G228.json":"2eb4e26b34","data/d/G230.json":"b975637196","data/d/G231.json":"dfae46e462","data/d/G250.json":"dc2f24b867","data/d/G251.json":"98b88c22bc","data/d/G255.json":"f2315a4ec9","data/d/G275.json":"ab3da7c31e","data/d/G300.json":"4080a6d7fb","data/d/G325.json":"8606080851","data/d/G326.json":"2b6c29727b","data/d/G327.json":"3653843ae2","data/d/G350.json":"26e8cb1211","data/d/G351.json":"9ac93bd6fa","data/d/G352.json":"8b9113e955","data/d/G353.json":"2e1e77d131","data/d/G354.json":"2528aae437","data/d/G375.json":"88a1431dcc","data/d/G376.json":"e2d74caabd","data/d/G400.json":"cecc78d235","data/d/G401.json":"ec03f6e640","data/d/B000.json":"0e0a5e5ff4","data/d/B001.json":"fc594a2a3f","data/d/B002.json":"d8a0dbc5d3","data/d/B003.json":"270a2fa7b5","data/d/B025.json":"f15fa5603e","data/d/B026.json":"8efb3c7c5a","data/d/B027.json":"4472c4c836","data/d/B028.json":"95d5dd9cf4","data/d/B029.json":"003f552bdf","data/d/B030.json":"022c8f3280","data/d/B031.json":"3bb3c41ad2","data/d/B032.json":"be597f7f80","data/d/B033.json":"39bcb7c876","data/d/B050.json":"dba5657159","data/d/B075.json":"c8d4b721dd","data/d/B076.json":"a2c6304779","data/d/B077.json":"1d9684192c","data/d/B078.json":"90d362b778","data/d/B079.json":"b55c3cef10","data/d/B100.json":"1c74e43d6d","data/d/B101.json":"27170f4e37","data/d/B125.json":"3e763e93d9","data/d/B126.json":"ddcebdb1e9","data/d/B150.json":"22f9bb0a17","data/d/B151.json":"1648007814","data/d/B152.json":"00a7fdf9b4","data/d/B175.json":"22445eaf38","data/d/A000.json":"8cf5b376ff","data/d/A001.json":"4ba024be0a","data/d/A002.json":"50484970a9","data/d/A003.json":"6b44727c4a","data/d/A004.json":"8dbdd93696","data/d/A005.json":"d64704aa21","data/d/A006.json":"a5896f1673","data/d/A007.json":"f51c9d184f","data/d/D000.json":"7ebcd858bd","data/d/D001.json":"88baedee70","data/d/D025.json":"816e1403a7","data/d/D026.json":"7187cdd3fc","data/d/D050.json":"56be466163","data/d/D051.json":"d90a8e2e21","data/d/D052.json":"6583378cc7","data/d/D053.json":"18860c61a3","data/d/D075.json":"cc75f37fba","data/d/D100.json":"da8c73c97c","data/d/D101.json":"5fc0864f7e","data/d/D102.json":"cffe28cfc8","data/d/D103.json":"1c3691c6cc","data/d/D104.json":"8631253828","data/d/D150.json":"e14fb63572","data/d/D151.json":"7fb82eb239","data/d/Y000.json":"d60737ca03","data/d/Y001.json":"be6ac73742","data/d/Y002.json":"58c156b8bd","data/d/Y003.json":"82302d102f","data/d/Y004.json":"49b9d252b0","data/d/Y005.json":"a26e0b4e1f","data/d/Y006.json":"2f7663273c","data/d/Y007.json":"03188cfd1c","data/d/Y008.json":"d0eb428adc","data/d/Y009.json":"df473a1bb4","data/d/Y010.json":"22e7206a55","data/d/Y011.json":"551dc160e8","data/d/Y012.json":"60e3eab82e","data/d/Y013.json":"e795032116","data/d/Y014.json":"857e8a340a","data/d/Y015.json":"83014e9afa","data/d/Y016.json":"b583ff9583","data/d/Y025.json":"927620b609","data/d/Y050.json":"b1cf97c1af","data/d/Y051.json":"2a3dd3997d","data/d/Y075.json":"d09b524db1","data/d/Y100.json":"7262ace3b3","data/d/Y101.json":"c45810e880","data/d/Y125.json":"31198e4cf7","data/d/Y126.json":"fa005f3cc7","data/d/Y127.json":"a3de335713","data/d/M000.json":"9793c59e09","data/d/M001.json":"2f11efb09b","data/d/M002.json":"06a7c6e379","data/d/M003.json":"dada97ac50","data/d/M004.json":"402b1c6116","data/d/M005.json":"607edba46f","data/d/M006.json":"8b213fa0b8","data/d/M007.json":"33d1d91866","data/d/K000.json":"74b65a2632","data/d/K001.json":"67580d62eb","data/d/F000.json":"0d13c62927","data/d/F001.json":"3cce0bbe7c","data/d/F002.json":"16609b9e96","data/d/F003.json":"6a5a36e8d2","data/d/F004.json":"421b4531eb","data/d/U000.json":"3baca1f1bb","data/d/U025.json":"3235506023","data/d/U050.json":"1b6d352698","data/d/U051.json":"dc3aac52e8","data/d/U052.json":"abd39fdb60","data/d/U053.json":"54b7ce9b2d","data/d/U054.json":"e373350e01","data/d/U055.json":"7872748c61","data/d/U056.json":"f2a2fde1f8","data/d/U057.json":"aa56e4d2da","data/d/P000.json":"f963fae966","data/d/P001.json":"4245db7749","data/d/P005.json":"dcece69c58","data/d/P006.json":"a20bcfcf38","data/d/P007.json":"57fd0f8f6a","data/d/C000.json":"f884b1d1af","data/d/C005.json":"74453da61b","data/d/C006.json":"d4b4fa991e","data/d/C007.json":"12e20f8fc2","data/d/C008.json":"4cd2d12282","data/d/S000.json":"d3f4efe446","data/d/S001.json":"b218fe7a38","data/d/S002.json":"0823dc24a5","data/d/S003.json":"0add909ad4","data/d/S004.json":"d536719ae7","data/d/S005.json":"05a0c2ff1f","data/d/S006.json":"3134e89f0d","data/d/S007.json":"725614757a","data/d/N000.json":"e0d61ca96b","data/d/N001.json":"6c254cff61","data/d/V000.json":"73435459d3","data/d/W000.json":"4af3c5a38d","data/d/Q000.json":"527f72f01e","data/d/Z000.json":"118651ea85","data/d/H000.json":"a14074a842","data/d/H001.json":"9acdb8fc9e","data/d/E000.json":"9d5ab3651e","data/d/E001.json":"8e60ef499e","data/d/L000.json":"84188686fb","data/d/L001.json":"2fd2e35141","data/d/L002.json":"212f648d35","data/d/R000.json":"83cdf5ad90","data/d/R001.json":"1612edd7b7","data/d/O000.json":"1a3af0ab14","data/d/O001.json":"7b5162e728","data/d/T000.json":"3bd6272174","data/d/T001.json":"2d78c27650","data/d/I000.json":"3ac8ef7c80","data/d/J000.json":"2adb73a615","data/d/J001.json":"7cc17a0d86","data/d/J002.json":"42dfc63a12","data/d/X000.json":"d9f8464f71","data/d/X001.json":"b440a05f7d","data/d/X002.json":"f0c9685465"};
 const IMGS={"img/amaterasu_card_s.webp":"img/amaterasu_card_s.webp?v=f3564ee0bd","img/amaterasu_card_l.webp":"img/amaterasu_card_l.webp?v=d8de554464","img/amaterasu_normal_card_s.webp":"img/amaterasu_normal_card_s.webp?v=5f4b806b4b","img/amaterasu_normal_card_l.webp":"img/amaterasu_normal_card_l.webp?v=8059d5be11","img/amaterasu_real_l.webp":"img/amaterasu_real_l.webp?v=5aba994e06","img/amenominakanushi_real_l.webp":"img/amenominakanushi_real_l.webp?v=73c3dd8550","img/amenotokotachi_real_l.webp":"img/amenotokotachi_real_l.webp?v=f6b2231637","img/amida_real_l.webp":"img/amida_real_l.webp?v=bd018e5b0b","img/arcturus_real_l.webp":"img/arcturus_real_l.webp?v=c4a657061f","img/ashuku_real_l.webp":"img/ashuku_real_l.webp?v=69cc99551b","img/batou_real_l.webp":"img/batou_real_l.webp?v=aadc9596e7","img/beelzebub_real_l.webp":"img/beelzebub_real_l.webp?v=c9154a668c","img/benzaiten_real_l.webp":"img/benzaiten_real_l.webp?v=77d3964bff","img/bishamon_real_l.webp":"img/bishamon_real_l.webp?v=2a2f1f5f7c","img/daigensui_real_l.webp":"img/daigensui_real_l.webp?v=88f4005123","img/daikoku_real_l.webp":"img/daikoku_real_l.webp?v=1be2707e3f","img/dainichi_real_l.webp":"img/dainichi_real_l.webp?v=8f2f1933fd","img/ebisu_real_l.webp":"img/ebisu_real_l.webp?v=4f394cfbe3","img/fudo_real_l.webp":"img/fudo_real_l.webp?v=474d50cdc8","img/fukujoju_real_l.webp":"img/fukujoju_real_l.webp?v=d8d19ffc1c","img/fukukenjaku_real_l.webp":"img/fukukenjaku_real_l.webp?v=b690c4bbce","img/fukurokuju_real_l.webp":"img/fukurokuju_real_l.webp?v=942bddda1c","img/gabriel_real_l.webp":"img/gabriel_real_l.webp?v=d6a910490a","img/ganesha_real_l.webp":"img/ganesha_real_l.webp?v=ea90b1f45a","img/gyoran_real_l.webp":"img/gyoran_real_l.webp?v=52e75b25c5","img/hodo_real_l.webp":"img/hodo_real_l.webp?v=9d86af9754","img/hosho_real_l.webp":"img/hosho_real_l.webp?v=70338a1b82","img/hotei_real_l.webp":"img/hotei_real_l.webp?v=20717bf20b","img/issaichiin_real_l.webp":"img/issaichiin_real_l.webp?v=077f86c430","img/iwanaga_real_l.webp":"img/iwanaga_real_l.webp?v=984a201c87","img/izanagi_real_l.webp":"img/izanagi_real_l.webp?v=2fdf0348af","img/izanami_real_l.webp":"img/izanami_real_l.webp?v=03ea6896e3","img/jofukyo_real_l.webp":"img/jofukyo_real_l.webp?v=5bb595cc56","img/juichimen_real_l.webp":"img/juichimen_real_l.webp?v=03d745cc9b","img/juntei_real_l.webp":"img/juntei_real_l.webp?v=40632d3342","img/jurojin_real_l.webp":"img/jurojin_real_l.webp?v=19c5485857","img/kaifuke_real_l.webp":"img/kaifuke_real_l.webp?v=f98b4bf51f","img/kamimusubi_real_l.webp":"img/kamimusubi_real_l.webp?v=e95ce232b5","img/kichijoten_real_l.webp":"img/kichijoten_real_l.webp?v=fb336afe64","img/konohana_real_l.webp":"img/konohana_real_l.webp?v=61ff57ff43","img/kuninotokotachi_real_l.webp":"img/kuninotokotachi_real_l.webp?v=8c47ab0edc","img/leviathan_real_l.webp":"img/leviathan_real_l.webp?v=abedcb0b7c","img/michael_real_l.webp":"img/michael_real_l.webp?v=d526171916","img/miroku_real_l.webp":"img/miroku_real_l.webp?v=aca861dc38","img/myoken_real_l.webp":"img/myoken_real_l.webp?v=5cf67142cc","img/nyoirin_real_l.webp":"img/nyoirin_real_l.webp?v=a0ac569c23","img/parvati_real_l.webp":"img/parvati_real_l.webp?v=38d31b4b8b","img/pleiades_real_l.webp":"img/pleiades_real_l.webp?v=84949af039","img/rushana_real_l.webp":"img/rushana_real_l.webp?v=4da5db60b9","img/ryujin_real_l.webp":"img/ryujin_real_l.webp?v=9dfcc40271","img/satan_real_l.webp":"img/satan_real_l.webp?v=d8d61fced3","img/sekhmet_real_l.webp":"img/sekhmet_real_l.webp?v=6e12127041","img/senju_real_l.webp":"img/senju_real_l.webp?v=c75677ebee","img/seoritsu_real_l.webp":"img/seoritsu_real_l.webp?v=0961c413bd","img/seraphim_real_l.webp":"img/seraphim_real_l.webp?v=264d4772e3","img/shaka_real_l.webp":"img/shaka_real_l.webp?v=1efb6ddf4d","img/shogunjizo_real_l.webp":"img/shogunjizo_real_l.webp?v=5792bd19e7","img/shokannon_real_l.webp":"img/shokannon_real_l.webp?v=5466149f72","img/sirius_real_l.webp":"img/sirius_real_l.webp?v=c03c2dd74a","img/suigetsu_real_l.webp":"img/suigetsu_real_l.webp?v=5be78c461c","img/taho_real_l.webp":"img/taho_real_l.webp?v=4047cd9989","img/takamimusubi_real_l.webp":"img/takamimusubi_real_l.webp?v=c8f1b2df4e","img/tamayori_real_l.webp":"img/tamayori_real_l.webp?v=5cf48e7a5a","img/tarot-emperor_l.webp":"img/tarot-emperor_l.webp?v=2c70d3e69d","img/tarot-empress_l.webp":"img/tarot-empress_l.webp?v=38ab0eabd5","img/tarot-fool_l.webp":"img/tarot-fool_l.webp?v=2fcdc10591","img/tarot-hierophant_l.webp":"img/tarot-hierophant_l.webp?v=7ebdbe055a","img/tarot-high-priestess_l.webp":"img/tarot-high-priestess_l.webp?v=b4dfdb0d68","img/tarot-lovers_l.webp":"img/tarot-lovers_l.webp?v=2f7c9a9f5f","img/tarot-magician_l.webp":"img/tarot-magician_l.webp?v=54465de1f3","img/tenkurai_real_l.webp":"img/tenkurai_real_l.webp?v=e910840ae7","img/toyotamahime_real_l.webp":"img/toyotamahime_real_l.webp?v=b741af437c","img/umashiashikabi_real_l.webp":"img/umashiashikabi_real_l.webp?v=26752f5e7a","img/utsurobune_real_l.webp":"img/utsurobune_real_l.webp?v=76b2faee79","img/watatsumi_real_l.webp":"img/watatsumi_real_l.webp?v=d1ed9fff55","img/yakuo_real_l.webp":"img/yakuo_real_l.webp?v=a240d86e95","img/yakushi_real_l.webp":"img/yakushi_real_l.webp?v=ee4537f358","img/yoryu_real_l.webp":"img/yoryu_real_l.webp?v=78192554fa"};
 const dataFetch=p=>fetch(p+(DATA_VER[p]?"?v="+DATA_VER[p]:""),{priority:"high"}).then(r=>{if(!r.ok)throw new Error(p+" "+r.status);return r.json()});
 Promise.all([dataFetch("data/shared.json"),dataFetch("data/index.json")]).then(([DATA_SHARED_RAW,DATA_INDEX])=>{
@@ -8,6 +8,19 @@ Promise.all([dataFetch("data/shared.json"),dataFetch("data/index.json")]).then((
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $=id=>document.getElementById(id);
 const myth=a=>`<div class="myth">${a.map(([h,p])=>`<div><h3>${h}</h3><p>${p}</p></div>`).join("")}</div>`;
+
+/* ---------- Amazonアソシエイト（関連商品） ----------
+   トラッキングIDはここ1か所だけ。変えると、長いURL形式（asin指定）のリンクすべてに反映される。
+   短縮リンク（link.amazon）は作成時のアカウントに結び付いているため、url指定の商品はIDを変えても変わらない。
+   商品は asin（長い形式：AMZ_TAG が付く）か url（短縮リンクをそのまま使う）のどちらかで書く。
+   AMZ_ITEMS は全存在ページに出す共通の商品（今は空）。存在ごとの商品は AMZ_BY_ID[存在ID] に同じ形式の配列で書く。どちらにも無いページには枠を出さない。 */
+const AMZ_TAG="yaoyorozu01-22";
+const AMZ_ITEMS=[];
+const AMZ_BY_ID={manekineko:[{name:"小判猫 招き猫 6号 右手（常滑焼）",asin:"B00DRRRJOS"}]};
+const amzUrl=it=>it.url||`https://www.amazon.co.jp/dp/${encodeURIComponent(it.asin)}?tag=${encodeURIComponent(AMZ_TAG)}`;
+const amzImg=it=>it.img||(it.asin?`https://ws-fe.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=${encodeURIComponent(it.asin)}&Format=_SL250_&ID=AsinImage&MarketPlace=JP&ServiceVersion=20070822&WS=1&tag=${encodeURIComponent(AMZ_TAG)}&language=ja_JP`:"");
+const amzMarkup=e=>{const l=(AMZ_BY_ID[e&&e.id]||AMZ_ITEMS).filter(it=>it&&(it.url||it.asin));if(!l.length)return"";
+ return `<section class="band amz"><div class="wrap"><div class="box"><h3><span>関連商品</span></h3><ul>${l.map(it=>{const u=esc(amzUrl(it)),im=amzImg(it),nm=esc(it.name||"Amazonで見る");return `<li class="amz-card">${im?`<a class="amz-img" href="${u}" target="_blank" rel="sponsored noopener"><img src="${esc(im)}" alt="${nm}" loading="lazy" onerror="this.parentNode.remove()"></a>`:""}<a class="amz-name" href="${u}" target="_blank" rel="sponsored noopener">${nm}</a><a class="amz-btn" href="${u}" target="_blank" rel="sponsored noopener">Amazonで見る</a></li>`}).join("")}</ul><p class="note">当サイトはAmazonアソシエイト・プログラムの参加者です。Amazon.co.jpを宣伝しリンクすることによって紹介料を獲得しています。</p></div></div></section>`};
 
 /* ---------- data ---------- */
 /* 共有の一覧・注記（RJP・MNOTE など）は src/data/shared.json に移した（js/data.js が読み込む） */
@@ -184,7 +197,7 @@ const fortuneEntries=()=>FE_CACHE||(FE_CACHE=(()=>{const seen=new Set(E.map(e=>e
 const allEntries=()=>ALL_CACHE||(ALL_CACHE=[...E,...fortuneEntries()]);
 const fortuneSub2=(cat,s)=>{const src=FORTUNE_SOURCES.find(x=>x.cat===cat),f=src&&src.sub2&&src.sub2[s];return f?f().map(([n,p])=>[n,e=>!!e.fortune&&p(e.fortune.item)]):[]};
 const IKAI=["天界・神域", "浄土・仏国土", "冥界・死後世界", "地獄・刑罰世界", "理想郷・楽園", "魔境・精霊界", "狭間・境界領域", "宇宙・世界構造"];
-const GROUPS=[["神・仏",["神","仏"],"神","#c98a1a"],["神獣・神使",["神獣・霊獣","神使"],"獣","#2f9a6a"],["霊",["天使","悪魔","妖怪"],"霊","#8a5ab0"],["宇宙",["宇宙的存在","惑星"],"宙","#3a6ad8"],["自然",["花","パワーストーン"],"然","#3f9b3a"],["神秘",["図形","神具・法具","縁起物","文字","曼荼羅"],"秘","#9a6ad0"],["異界",IKAI,"界","#9a8ad8"],["概念",["感情","時間・運命","心・意識","人生・価値","人生・運命"],"概","#ae8957"],["哲学",["思想・智慧","哲学者"],"哲","#558da3"],["エネルギー",["音・周波数","チャクラ","気・オーラ"],"気","#2a9aa0"],["科学",[],"科","#4a8ad8"],["占い",["星座","数字","ルーン文字"],"占","#d07a1a"]].map(([n,cats,ic,col])=>[n,[...cats,...FORTUNE_SOURCES.filter(x=>x.group===n).map(x=>x.cat)],ic,col]).filter(g=>g[1].length);
+const GROUPS=[["神・仏",["神","仏"],"神","#c98a1a"],["神獣・神使",["神獣・霊獣","神使"],"獣","#2f9a6a"],["霊",["天使","悪魔","妖怪"],"霊","#8a5ab0"],["宇宙",["宇宙的存在","惑星"],"宙","#3a6ad8"],["自然",["花","パワーストーン"],"然","#3f9b3a"],["神秘",["図形","神具・法具","縁起物","文字","曼荼羅"],"秘","#9a6ad0"],["異界",IKAI,"界","#9a8ad8"],["概念",["感情","時間・運命","心・意識","人生・価値"],"概","#ae8957"],["哲学",["思想・智慧","哲学者"],"哲","#558da3"],["エネルギー",["音・周波数","チャクラ","気・オーラ"],"気","#2a9aa0"],["科学",[],"科","#4a8ad8"],["占い",["星座","数字","ルーン文字"],"占","#d07a1a"]].map(([n,cats,ic,col])=>[n,[...cats,...FORTUNE_SOURCES.filter(x=>x.group===n).map(x=>x.cat)],ic,col]).filter(g=>g[1].length);
 const isMandala=e=>e.kind==="仏"&&!!e.facts[0]&&e.facts[0][1].startsWith("仏（曼荼羅");
 const kindOf=e=>e.kind==="世界の神話"?"神":isMandala(e)?"曼荼羅":e.kind;
 const grpOf=c=>(GROUPS.find(g=>g[1].includes(c))||["すべて"])[0];
@@ -2255,6 +2268,10 @@ hexagram:()=>kz("hexagram","#050d14","#143048","#bdd8ef","六"),
 taijitu:()=>kz("taijitu","#040404","#0e0e0e","#b8b8b8","陰"),
 manji:()=>kz("manji","#140c02","#462a09","#ecd2b2","卍"),
 ouroboros:()=>kz("ouroboros","#060e09","#16321f","#bfd9c8","環"),
+fruitoflife:()=>kz("fruitoflife","#120f05","#403812","#ebe0b0","実"),
+eggoflife:()=>kz("eggoflife","#110f08","#3e3a1c","#e8e2c0","卵"),
+merkaba:()=>kz("merkaba","#050a14","#142a4b","#bdd2f2","車"),
+torus:()=>kz("torus","#040f0e","#123a35","#b8e0da","環"),
 yatanokagami:()=>kz("yatanokagami","#131414","#434648","#eaecef","鏡"),
 yasakani:()=>kz("yasakani","#060f0a","#163625","#bfddcd","玉"),
 kusanagi:()=>kz("kusanagi","#0c0d10","#2a3038","#d2d8df","剣"),
@@ -3530,9 +3547,634 @@ monjumandara:()=>kz("monjumandara","#0c0a06","#3a2a18","#f8ecd0","文"),
 kokuzomandara:()=>kz("kokuzomandara","#0c0a06","#3a2a18","#f8ecd0","蔵"),
 hachifukurinmandara:()=>kz("hachifukurinmandara","#0c0a06","#3a2a18","#f8ecd0","輪"),
 gorinmandara:()=>kz("gorinmandara","#0c0a06","#3a2a18","#f8ecd0","五"),
-hokkaimandara:()=>kz("hokkaimandara","#0c0a06","#3a2a18","#f8ecd0","界")
+hokkaimandara:()=>kz("hokkaimandara","#0c0a06","#3a2a18","#f8ecd0","界"),
+akabeko:()=>kz("akabeko","#0c0a08","#3a2c1c","#f8ecd8","牛"),
+okiagari:()=>kz("okiagari","#0c0a08","#3a2c1c","#f8ecd8","起"),
+sarubobo:()=>kz("sarubobo","#0c0a08","#3a2c1c","#f8ecd8","猿"),
+inuhariko:()=>kz("inuhariko","#0c0a08","#3a2c1c","#f8ecd8","犬"),
+shochikubai:()=>kz("shochikubai","#0c0a08","#3a2c1c","#f8ecd8","松"),
+rokuhyotan:()=>kz("rokuhyotan","#0c0a08","#3a2c1c","#f8ecd8","瓢"),
+senryobako:()=>kz("senryobako","#0c0a08","#3a2c1c","#f8ecd8","両"),
+oiribukuro:()=>kz("oiribukuro","#0c0a08","#3a2c1c","#f8ecd8","入"),
+fukusuke:()=>kz("fukusuke","#0c0a08","#3a2c1c","#f8ecd8","福"),
+kibori_kuma:()=>kz("kibori_kuma","#0c0a08","#3a2c1c","#f8ecd8","熊"),
+kokeshi:()=>kz("kokeshi","#0c0a08","#3a2c1c","#f8ecd8","芥"),
+mayudama:()=>kz("mayudama","#0c0a08","#3a2c1c","#f8ecd8","繭"),
+dreamcatcher:()=>kz("dreamcatcher","#0c0a08","#3a2c1c","#f8ecd8","夢"),
+matryoshka:()=>kz("matryoshka","#0c0a08","#3a2c1c","#f8ecd8","露"),
+rabbitfoot:()=>kz("rabbitfoot","#0c0a08","#3a2c1c","#f8ecd8","足"),
+scarab:()=>kz("scarab","#0c0a08","#3a2c1c","#f8ecd8","甲"),
+udjat:()=>kz("udjat","#0c0a08","#3a2c1c","#f8ecd8","眼"),
+ekeko:()=>kz("ekeko","#0c0a08","#3a2c1c","#f8ecd8","願"),
+fusuisen:()=>kz("fusuisen","#0c0a08","#3a2c1c","#f8ecd8","銭"),
+jinchan:()=>kz("jinchan","#0c0a08","#3a2c1c","#f8ecd8","蟾"),
+ichthys:()=>kz("ichthys","#0c0a08","#3a2c1c","#f8ecd8","魚"),
+yahweh:()=>kz("yahweh","#0c0a08","#3a2c1c","#f8ecd8","聖"),
+adonis:()=>kz("adonis","#0c0a08","#3a2c1c","#f8ecd8","花"),
+santamuerte:()=>kz("santamuerte","#0c0a08","#3a2c1c","#f8ecd8","骸"),
+ridwan:()=>kz("ridwan","#0a0c14","#2a3450","#eef2ff","楽"),
+nephilim:()=>kz("nephilim","#060406","#2a1a2a","#e8d0e8","巨"),
+putana:()=>kz("putana","#060406","#2a1a2a","#e8d0e8","乳"),
+legion:()=>kz("legion","#060406","#2a1a2a","#e8d0e8","軍"),
+utukku:()=>kz("utukku","#060406","#2a1a2a","#e8d0e8","霊"),
+nuckelavee:()=>kz("nuckelavee","#060406","#2a1a2a","#e8d0e8","馬"),
+shinigami:()=>kz("shinigami","#0c0a08","#3a2c1c","#f8ecd8","死"),
+shikigami:()=>kz("shikigami","#0c0a08","#3a2c1c","#f8ecd8","式"),
+ujigami:()=>kz("ujigami","#0c0a08","#3a2c1c","#f8ecd8","氏"),
+suijin:()=>kz("suijin","#0c0a08","#3a2c1c","#f8ecd8","水"),
+gongen:()=>kz("gongen","#0c0a08","#3a2c1c","#f8ecd8","権"),
+gorgon:()=>kz("gorgon","#0c0a08","#3a2c1c","#f8ecd8","蛇"),
+enyo:()=>kz("enyo","#0c0a08","#3a2c1c","#f8ecd8","戦"),
+aglaia:()=>kz("aglaia","#0c0a08","#3a2c1c","#f8ecd8","輝"),
+euphrosyne:()=>kz("euphrosyne","#0c0a08","#3a2c1c","#f8ecd8","喜"),
+eurybia:()=>kz("eurybia","#0c0a08","#3a2c1c","#f8ecd8","海"),
+pallas:()=>kz("pallas","#0c0a08","#3a2c1c","#f8ecd8","星"),
+silvanus:()=>kz("silvanus","#0c0a08","#3a2c1c","#f8ecd8","森"),
+ninurta:()=>kz("ninurta","#0c0a08","#3a2c1c","#f8ecd8","棍"),
+pabilsag:()=>kz("pabilsag","#0c0a08","#3a2c1c","#f8ecd8","蠍"),
+yam:()=>kz("yam","#0c0a08","#3a2c1c","#f8ecd8","海"),
+waaq:()=>kz("waaq","#0c0a08","#3a2c1c","#f8ecd8","空"),
+hiranyakashipu:()=>kz("hiranyakashipu","#040e08","#1a4a2a","#c8f0d8","金"),
+hiranyaksha:()=>kz("hiranyaksha","#040e08","#1a4a2a","#c8f0d8","金"),
+takshaka:()=>kz("takshaka","#040e08","#1a4a2a","#c8f0d8","蛇"),
+chamunda:()=>kz("chamunda","#040e08","#1a4a2a","#c8f0d8","髑"),
+chhaya:()=>kz("chhaya","#040e08","#1a4a2a","#c8f0d8","影"),
+sagara:()=>kz("sagara","#0c0a06","#3a2a18","#f8ecd0","海"),
+harae_okami:()=>kz("harae_okami","#0c0a08","#3a2c1c","#f8ecd8","祓"),
+kuraokami:()=>kz("kuraokami","#0c0a08","#3a2c1c","#f8ecd8","龗"),
+hermaphroditus:()=>kz("hermaphroditus","#0c0a08","#3a2c1c","#f8ecd8","両"),
+priapus:()=>kz("priapus","#0c0a08","#3a2c1c","#f8ecd8","豊"),
+serapis:()=>kz("serapis","#0c0a08","#3a2c1c","#f8ecd8","聖"),
+maia:()=>kz("maia","#0c0a08","#3a2c1c","#f8ecd8","昴"),
+eileithyia:()=>kz("eileithyia","#0c0a08","#3a2c1c","#f8ecd8","産"),
+plutus:()=>kz("plutus","#0c0a08","#3a2c1c","#f8ecd8","富"),
+ino:()=>kz("ino","#0c0a08","#3a2c1c","#f8ecd8","波"),
+achelous:()=>kz("achelous","#0c0a08","#3a2c1c","#f8ecd8","川"),
+aristaeus:()=>kz("aristaeus","#0c0a08","#3a2c1c","#f8ecd8","蜂"),
+hymenaios:()=>kz("hymenaios","#0c0a08","#3a2c1c","#f8ecd8","婚"),
+momus:()=>kz("momus","#0c0a08","#3a2c1c","#f8ecd8","嘲"),
+nessus:()=>kz("nessus","#0c0a08","#3a2c1c","#f8ecd8","弓"),
+thalassa:()=>kz("thalassa","#0c0a08","#3a2c1c","#f8ecd8","海"),
+marsyas:()=>kz("marsyas","#0c0a08","#3a2c1c","#f8ecd8","笛"),
+anteros:()=>kz("anteros","#0c0a08","#3a2c1c","#f8ecd8","報"),
+ate:()=>kz("ate","#0c0a08","#3a2c1c","#f8ecd8","惑"),
+peitho:()=>kz("peitho","#0c0a08","#3a2c1c","#f8ecd8","説"),
+nephele:()=>kz("nephele","#0c0a08","#3a2c1c","#f8ecd8","雲"),
+apate:()=>kz("apate","#0c0a08","#3a2c1c","#f8ecd8","欺"),
+hesperus:()=>kz("hesperus","#0c0a08","#3a2c1c","#f8ecd8","宵"),
+sol_invictus:()=>kz("sol_invictus","#0c0a08","#3a2c1c","#f8ecd8","日"),
+quirinus:()=>kz("quirinus","#0c0a08","#3a2c1c","#f8ecd8","槍"),
+genius:()=>kz("genius","#0c0a08","#3a2c1c","#f8ecd8","守"),
+penates:()=>kz("penates","#0c0a08","#3a2c1c","#f8ecd8","炉"),
+orcus:()=>kz("orcus","#0c0a08","#3a2c1c","#f8ecd8","冥"),
+amunet:()=>kz("amunet","#0c0a08","#3a2c1c","#f8ecd8","隠"),
+harpocrates:()=>kz("harpocrates","#0c0a08","#3a2c1c","#f8ecd8","子"),
+sopdu:()=>kz("sopdu","#0c0a08","#3a2c1c","#f8ecd8","東"),
+skoll:()=>kz("skoll","#0c0a08","#3a2c1c","#f8ecd8","狼"),
+kvasir:()=>kz("kvasir","#0c0a08","#3a2c1c","#f8ecd8","蜜"),
+fulla:()=>kz("fulla","#0c0a08","#3a2c1c","#f8ecd8","侍"),
+ninsun:()=>kz("ninsun","#0c0a08","#3a2c1c","#f8ecd8","牛"),
+stymphalian:()=>kz("stymphalian","#0c0a08","#3a2c1c","#f8ecd8","鳥"),
+ceryneian_hind:()=>kz("ceryneian_hind","#0c0a08","#3a2c1c","#f8ecd8","鹿"),
+cretan_bull:()=>kz("cretan_bull","#0c0a08","#3a2c1c","#f8ecd8","牛"),
+erymanthian_boar:()=>kz("erymanthian_boar","#0c0a08","#3a2c1c","#f8ecd8","猪"),
+calydonian_boar:()=>kz("calydonian_boar","#0c0a08","#3a2c1c","#f8ecd8","牙"),
+cynocephalus:()=>kz("cynocephalus","#0c0a08","#3a2c1c","#f8ecd8","犬"),
+empusa:()=>kz("empusa","#0c0a08","#3a2c1c","#f8ecd8","脚"),
+oneiroi:()=>kz("oneiroi","#0c0a08","#3a2c1c","#f8ecd8","夢"),
+phlegethon:()=>kz("phlegethon","#0c0a08","#3a2c1c","#f8ecd8","炎"),
+scamander:()=>kz("scamander","#0c0a08","#3a2c1c","#f8ecd8","川"),
+peneus:()=>kz("peneus","#0c0a08","#3a2c1c","#f8ecd8","谷"),
+neilos:()=>kz("neilos","#0c0a08","#3a2c1c","#f8ecd8","河"),
+korybantes:()=>kz("korybantes","#0c0a08","#3a2c1c","#f8ecd8","舞"),
+pheme:()=>kz("pheme","#0c0a08","#3a2c1c","#f8ecd8","噂"),
+zagreus:()=>kz("zagreus","#0c0a08","#3a2c1c","#f8ecd8","秘"),
+terminus:()=>kz("terminus","#0c0a08","#3a2c1c","#f8ecd8","境"),
+vertumnus:()=>kz("vertumnus","#0c0a08","#3a2c1c","#f8ecd8","変"),
+pales:()=>kz("pales","#0c0a08","#3a2c1c","#f8ecd8","牧"),
+veritas:()=>kz("veritas","#0c0a08","#3a2c1c","#f8ecd8","真"),
+portunus:()=>kz("portunus","#0c0a08","#3a2c1c","#f8ecd8","港"),
+mater_matuta:()=>kz("mater_matuta","#0c0a08","#3a2c1c","#f8ecd8","暁"),
+iuventas:()=>kz("iuventas","#0c0a08","#3a2c1c","#f8ecd8","青"),
+bergelmir:()=>kz("bergelmir","#0c0a08","#3a2c1c","#f8ecd8","霜"),
+dellingr:()=>kz("dellingr","#0c0a08","#3a2c1c","#f8ecd8","暁"),
+macha:()=>kz("macha","#0c0a08","#3a2c1c","#f8ecd8","馬"),
+balor:()=>kz("balor","#0c0a08","#3a2c1c","#f8ecd8","眼"),
+badb:()=>kz("badb","#0c0a08","#3a2c1c","#f8ecd8","鴉"),
+xochipilli:()=>kz("xochipilli","#0c0a08","#3a2c1c","#f8ecd8","花"),
+tonatiuh:()=>kz("tonatiuh","#0c0a08","#3a2c1c","#f8ecd8","太"),
+ehecatl:()=>kz("ehecatl","#0c0a08","#3a2c1c","#f8ecd8","風"),
+mixcoatl:()=>kz("mixcoatl","#0c0a08","#3a2c1c","#f8ecd8","雲"),
+xiuhtecuhtli:()=>kz("xiuhtecuhtli","#0c0a08","#3a2c1c","#f8ecd8","火"),
+centeotl:()=>kz("centeotl","#0c0a08","#3a2c1c","#f8ecd8","穂"),
+camazotz:()=>kz("camazotz","#0c0a08","#3a2c1c","#f8ecd8","蝙"),
+ningal:()=>kz("ningal","#0c0a08","#3a2c1c","#f8ecd8","月"),
+zababa:()=>kz("zababa","#0c0a08","#3a2c1c","#f8ecd8","戦"),
+kingu:()=>kz("kingu","#0c0a08","#3a2c1c","#f8ecd8","軍"),
+anput:()=>kz("anput","#0c0a08","#3a2c1c","#f8ecd8","墓"),
+heryshaf:()=>kz("heryshaf","#0c0a08","#3a2c1c","#f8ecd8","羊"),
+resheph:()=>kz("resheph","#0c0a08","#3a2c1c","#f8ecd8","矢"),
+harihara:()=>kz("harihara","#040e08","#1a4a2a","#c8f0d8","半"),
+kumbhakarna:()=>kz("kumbhakarna","#040e08","#1a4a2a","#c8f0d8","眠"),
+vasus:()=>kz("vasus","#040e08","#1a4a2a","#c8f0d8","八"),
+parjanya:()=>kz("parjanya","#040e08","#1a4a2a","#c8f0d8","雨"),
+tarasque:()=>kz("tarasque","#0c0a08","#3a2c1c","#f8ecd8","竜"),
+amphisbaena:()=>kz("amphisbaena","#0c0a08","#3a2c1c","#f8ecd8","蛇"),
+ziz:()=>kz("ziz","#0c0a08","#3a2c1c","#f8ecd8","鳥"),
+bunyip:()=>kz("bunyip","#0c0a08","#3a2c1c","#f8ecd8","水"),
+wawel_dragon:()=>kz("wawel_dragon","#0c0a08","#3a2c1c","#f8ecd8","竜"),
+chantico:()=>kz("chantico","#0c0a08","#3a2c1c","#f8ecd8","炉"),
+tlaltecuhtli:()=>kz("tlaltecuhtli","#0c0a08","#3a2c1c","#f8ecd8","地"),
+tepeyollotl:()=>kz("tepeyollotl","#0c0a08","#3a2c1c","#f8ecd8","洞"),
+huehuecoyotl:()=>kz("huehuecoyotl","#0c0a08","#3a2c1c","#f8ecd8","狼"),
+tecciztecatl:()=>kz("tecciztecatl","#0c0a08","#3a2c1c","#f8ecd8","月"),
+nanahuatzin:()=>kz("nanahuatzin","#0c0a08","#3a2c1c","#f8ecd8","日"),
+itzpapalotl:()=>kz("itzpapalotl","#0c0a08","#3a2c1c","#f8ecd8","蝶"),
+patecatl:()=>kz("patecatl","#0c0a08","#3a2c1c","#f8ecd8","酒"),
+tonacatecuhtli:()=>kz("tonacatecuhtli","#0c0a08","#3a2c1c","#f8ecd8","創"),
+ixtab:()=>kz("ixtab","#0c0a08","#3a2c1c","#f8ecd8","縄"),
+kinich_ahau:()=>kz("kinich_ahau","#0c0a08","#3a2c1c","#f8ecd8","日"),
+yum_kaax:()=>kz("yum_kaax","#0c0a08","#3a2c1c","#f8ecd8","森"),
+narakasura:()=>kz("narakasura","#040e08","#1a4a2a","#c8f0d8","地"),
+holika:()=>kz("holika","#040e08","#1a4a2a","#c8f0d8","火"),
+andhaka:()=>kz("andhaka","#040e08","#1a4a2a","#c8f0d8","盲"),
+kaliya:()=>kz("kaliya","#040e08","#1a4a2a","#c8f0d8","蛇"),
+uchchaihshravas:()=>kz("uchchaihshravas","#040e08","#1a4a2a","#c8f0d8","馬"),
+haoma:()=>kz("haoma","#0c0a08","#3a2c1c","#f8ecd8","酒"),
+apam_napat:()=>kz("apam_napat","#0c0a08","#3a2c1c","#f8ecd8","水"),
+tsovinar:()=>kz("tsovinar","#0c0a08","#3a2c1c","#f8ecd8","雨"),
+mummu:()=>kz("mummu","#0c0a08","#3a2c1c","#f8ecd8","匠"),
+ullikummi:()=>kz("ullikummi","#0c0a08","#3a2c1c","#f8ecd8","岩"),
+ashnan:()=>kz("ashnan","#0c0a08","#3a2c1c","#f8ecd8","穀"),
+shapshu:()=>kz("shapshu","#0c0a08","#3a2c1c","#f8ecd8","陽"),
+achlys:()=>kz("achlys","#0c0a08","#3a2c1c","#f8ecd8","霧"),
+melinoe:()=>kz("melinoe","#0c0a08","#3a2c1c","#f8ecd8","幽"),
+agathodaemon:()=>kz("agathodaemon","#0c0a08","#3a2c1c","#f8ecd8","蛇"),
+podarge:()=>kz("podarge","#0c0a08","#3a2c1c","#f8ecd8","嵐"),
+delphyne:()=>kz("delphyne","#0c0a08","#3a2c1c","#f8ecd8","蛇"),
+laran:()=>kz("laran","#0c0a08","#3a2c1c","#f8ecd8","槍"),
+voltumna:()=>kz("voltumna","#0c0a08","#3a2c1c","#f8ecd8","聖"),
+sindri:()=>kz("sindri","#0c0a08","#3a2c1c","#f8ecd8","槌"),
+grani:()=>kz("grani","#0c0a08","#3a2c1c","#f8ecd8","馬"),
+fylgja:()=>kz("fylgja","#0c0a08","#3a2c1c","#f8ecd8","影"),
+eikthyrnir:()=>kz("eikthyrnir","#0c0a08","#3a2c1c","#f8ecd8","鹿"),
+nodens:()=>kz("nodens","#0c0a08","#3a2c1c","#f8ecd8","癒"),
+arduinna:()=>kz("arduinna","#0c0a08","#3a2c1c","#f8ecd8","猪"),
+lindworm:()=>kz("lindworm","#0c0a08","#3a2c1c","#f8ecd8","竜"),
+zilant:()=>kz("zilant","#0c0a08","#3a2c1c","#f8ecd8","龍"),
+ajatar:()=>kz("ajatar","#0c0a08","#3a2c1c","#f8ecd8","蛇"),
+asena:()=>kz("asena","#0c0a08","#3a2c1c","#f8ecd8","狼"),
+sanzokuu:()=>kz("sanzokuu","#0c0a08","#3a2c1c","#f8ecd8","烏"),
+klabautermann:()=>kz("klabautermann","#0c0a08","#3a2c1c","#f8ecd8","船"),
+catoblepas:()=>kz("catoblepas","#0c0a08","#3a2c1c","#f8ecd8","牛"),
+bayard:()=>kz("bayard","#0c0a08","#3a2c1c","#f8ecd8","馬"),
+penanggalan:()=>kz("penanggalan","#0c0a08","#3a2c1c","#f8ecd8","首"),
+snowlion:()=>kz("snowlion","#0c0a08","#3a2c1c","#f8ecd8","獅"),
+enipeus:()=>kz("enipeus","#0c0a08","#3a2c1c","#f8ecd8","川"),
+summanus:()=>kz("summanus","#0c0a08","#3a2c1c","#f8ecd8","雷"),
+februus:()=>kz("februus","#0c0a08","#3a2c1c","#f8ecd8","清"),
+"teumessian-fox":()=>kz("teumessian-fox","#0c0a08","#3a2c1c","#f8ecd8","狐"),
+regin:()=>kz("regin","#0c0a08","#3a2c1c","#f8ecd8","鍛"),
+vedrfolnir:()=>kz("vedrfolnir","#0c0a08","#3a2c1c","#f8ecd8","鷹"),
+gullinkambi:()=>kz("gullinkambi","#0c0a08","#3a2c1c","#f8ecd8","鶏"),
+hildisvini:()=>kz("hildisvini","#0c0a08","#3a2c1c","#f8ecd8","猪"),
+tuisto:()=>kz("tuisto","#0c0a08","#3a2c1c","#f8ecd8","地"),
+mannus:()=>kz("mannus","#0c0a08","#3a2c1c","#f8ecd8","人"),
+nehalennia:()=>kz("nehalennia","#0c0a08","#3a2c1c","#f8ecd8","船"),
+mantus:()=>kz("mantus","#0c0a08","#3a2c1c","#f8ecd8","冥"),
+thalna:()=>kz("thalna","#0c0a08","#3a2c1c","#f8ecd8","産"),
+furrina:()=>kz("furrina","#0c0a08","#3a2c1c","#f8ecd8","泉"),
+yacatecuhtli:()=>kz("yacatecuhtli","#0c0a08","#3a2c1c","#f8ecd8","商"),
+opochtli:()=>kz("opochtli","#0c0a08","#3a2c1c","#f8ecd8","漁"),
+huixtocihuatl:()=>kz("huixtocihuatl","#0c0a08","#3a2c1c","#f8ecd8","塩"),
+citlalicue:()=>kz("citlalicue","#0c0a08","#3a2c1c","#f8ecd8","星"),
+tlahuizcalpantecuhtli:()=>kz("tlahuizcalpantecuhtli","#0c0a08","#3a2c1c","#f8ecd8","星"),
+tataka:()=>kz("tataka","#040e08","#1a4a2a","#c8f0d8","鬼"),
+trijata:()=>kz("trijata","#040e08","#1a4a2a","#c8f0d8","慰"),
+apasmara:()=>kz("apasmara","#040e08","#1a4a2a","#c8f0d8","侏"),
+santoshi:()=>kz("santoshi","#040e08","#1a4a2a","#c8f0d8","満"),
+banasura:()=>kz("banasura","#040e08","#1a4a2a","#c8f0d8","千"),
+attar:()=>kz("attar","#0c0a08","#3a2c1c","#f8ecd8","星"),
+supay:()=>kz("supay","#0c0a08","#3a2c1c","#f8ecd8","冥"),
+eltio:()=>kz("eltio","#0c0a08","#3a2c1c","#f8ecd8","鉱"),
+petsuchos:()=>kz("petsuchos","#0c0a08","#3a2c1c","#f8ecd8","鰐"),
+zlatorog:()=>kz("zlatorog","#0c0a08","#3a2c1c","#f8ecd8","羚"),
+cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
+"voluptas":()=>kz("voluptas","#0c0a08","#3a2c1c","#f8ecd8","悦"),
+"nerio":()=>kz("nerio","#0c0a08","#3a2c1c","#f8ecd8","武"),
+"robigus":()=>kz("robigus","#0c0a08","#3a2c1c","#f8ecd8","麦"),
+"rumina":()=>kz("rumina","#0c0a08","#3a2c1c","#f8ecd8","乳"),
+"maiandros":()=>kz("maiandros","#0c0a08","#3a2c1c","#f8ecd8","川"),
+"hrym":()=>kz("hrym","#0c0a08","#3a2c1c","#f8ecd8","巨"),
+"gulltoppr":()=>kz("gulltoppr","#0c0a08","#3a2c1c","#f8ecd8","馬"),
+"managarmr":()=>kz("managarmr","#0c0a08","#3a2c1c","#f8ecd8","狼"),
+"vidopnir":()=>kz("vidopnir","#0c0a08","#3a2c1c","#f8ecd8","鶏"),
+"chalchiuhtotolin":()=>kz("chalchiuhtotolin","#0c0a08","#3a2c1c","#f8ecd8","七"),
+"tzitzimitl":()=>kz("tzitzimitl","#0c0a08","#3a2c1c","#f8ecd8","星"),
+"itztlacoliuhqui":()=>kz("itztlacoliuhqui","#0c0a08","#3a2c1c","#f8ecd8","刃"),
+"chimalma":()=>kz("chimalma","#0c0a08","#3a2c1c","#f8ecd8","盾"),
+"kawiil":()=>kz("kawiil","#0c0a08","#3a2c1c","#f8ecd8","雷"),
+"xiuhcoatl":()=>kz("xiuhcoatl","#0c0a08","#3a2c1c","#f8ecd8","蛇"),
+"khvarenah":()=>kz("khvarenah","#0c0a08","#3a2c1c","#f8ecd8","栄"),
+"vivasvat":()=>kz("vivasvat","#040e08","#1a4a2a","#c8f0d8","陽"),
+"sarama":()=>kz("sarama","#040e08","#1a4a2a","#c8f0d8","犬"),
+"akupara":()=>kz("akupara","#040e08","#1a4a2a","#c8f0d8","亀"),
+"aitvaras":()=>kz("aitvaras","#0c0a08","#3a2c1c","#f8ecd8","炎"),
+"balaur":()=>kz("balaur","#0c0a08","#3a2c1c","#f8ecd8","竜"),
+"afanc":()=>kz("afanc","#0c0a08","#3a2c1c","#f8ecd8","湖"),
+"cromcruach":()=>kz("cromcruach","#0c0a08","#3a2c1c","#f8ecd8","石"),
+"twrchtrwyth":()=>kz("twrchtrwyth","#0c0a08","#3a2c1c","#f8ecd8","猪"),
+"cathpalug":()=>kz("cathpalug","#0c0a08","#3a2c1c","#f8ecd8","猫"),
+"kujata":()=>kz("kujata","#0c0a08","#3a2c1c","#f8ecd8","牛"),
+"hafgufa":()=>kz("hafgufa","#0c0a08","#3a2c1c","#f8ecd8","海"),
+"alicanto":()=>kz("alicanto","#0c0a08","#3a2c1c","#f8ecd8","鳥"),
+"caladrius":()=>kz("caladrius","#0c0a08","#3a2c1c","#f8ecd8","鳥"),
+"rubezahl":()=>kz("rubezahl","#0c0a08","#3a2c1c","#f8ecd8","山"),
+"akkorokamui":()=>kz("akkorokamui","#0c0a08","#3a2c1c","#f8ecd8","蛸"),
+"zhen":()=>kz("zhen","#0c0a08","#3a2c1c","#f8ecd8","毒"),
+"zhulong":()=>kz("zhulong","#0c0a08","#3a2c1c","#f8ecd8","燭"),
+"tououfu":()=>kz("tououfu","#0c0a08","#3a2c1c","#f8ecd8","仙"),
+"kokunrouso":()=>kz("kokunrouso","#0c0a08","#3a2c1c","#f8ecd8","道"),
+"hoseitaitei":()=>kz("hoseitaitei","#0c0a08","#3a2c1c","#f8ecd8","薬"),
+"venilia":()=>kz("venilia","#0c0a08","#3a2c1c","#f8ecd8","波"),
+"lelwani":()=>kz("lelwani","#0c0a08","#3a2c1c","#f8ecd8","冥"),
+"tohil":()=>kz("tohil","#0c0a08","#3a2c1c","#f8ecd8","火"),
+"cabrakan":()=>kz("cabrakan","#0c0a08","#3a2c1c","#f8ecd8","震"),
+"virochana":()=>kz("virochana","#040e08","#1a4a2a","#c8f0d8","魔"),
+"manyu":()=>kz("manyu","#040e08","#1a4a2a","#c8f0d8","怒"),
+"shahar":()=>kz("shahar","#0c0a08","#3a2c1c","#f8ecd8","暁"),
+"auseklis":()=>kz("auseklis","#0c0a08","#3a2c1c","#f8ecd8","星"),
+"potrimpus":()=>kz("potrimpus","#0c0a08","#3a2c1c","#f8ecd8","穀"),
+"hylonome":()=>kz("hylonome","#0c0a08","#3a2c1c","#f8ecd8","愛"),
+"cyllarus":()=>kz("cyllarus","#0c0a08","#3a2c1c","#f8ecd8","美"),
+"nebethetepet":()=>kz("nebethetepet","#0c0a08","#3a2c1c","#f8ecd8","手"),
+"strymon":()=>kz("strymon","#0c0a08","#3a2c1c","#f8ecd8","川"),
+"zmeu":()=>kz("zmeu","#0c0a08","#3a2c1c","#f8ecd8","竜"),
+"lambtonworm":()=>kz("lambtonworm","#0c0a08","#3a2c1c","#f8ecd8","虫"),
+"guivre":()=>kz("guivre","#0c0a08","#3a2c1c","#f8ecd8","蛇"),
+"bakunawa":()=>kz("bakunawa","#0c0a08","#3a2c1c","#f8ecd8","月"),
+"herensuge":()=>kz("herensuge","#0c0a08","#3a2c1c","#f8ecd8","竜"),
+"tsukitatsufunado":()=>kz("tsukitatsufunado","#0c0a08","#3a2c1c","#f8ecd8","杖"),
+"michinonagachiha":()=>kz("michinonagachiha","#0c0a08","#3a2c1c","#f8ecd8","帯"),
+"tokihakashi":()=>kz("tokihakashi","#0c0a08","#3a2c1c","#f8ecd8","時"),
+"wazurahinoushi":()=>kz("wazurahinoushi","#0c0a08","#3a2c1c","#f8ecd8","煩"),
+"chimatanokami":()=>kz("chimatanokami","#0c0a08","#3a2c1c","#f8ecd8","辻"),
+"akiguhinoushi":()=>kz("akiguhinoushi","#0c0a08","#3a2c1c","#f8ecd8","冠"),
+"kanayago":()=>kz("kanayago","#0c0a08","#3a2c1c","#f8ecd8","鍛"),
+"chinoouya":()=>kz("chinoouya","#060a0a","#1a2a2a","#e0ece8","乳"),
+"tearaioni":()=>kz("tearaioni","#060a0a","#1a2a2a","#e0ece8","巨"),
+"kawaonago":()=>kz("kawaonago","#060a0a","#1a2a2a","#e0ece8","橋"),
+"kawauba":()=>kz("kawauba","#060a0a","#1a2a2a","#e0ece8","老"),
+"takireio":()=>kz("takireio","#060a0a","#1a2a2a","#e0ece8","滝"),
+"sebozu":()=>kz("sebozu","#060a0a","#1a2a2a","#e0ece8","川"),
+"katashijoro":()=>kz("katashijoro","#060a0a","#1a2a2a","#e0ece8","脚"),
+"chokuboron":()=>kz("chokuboron","#060a0a","#1a2a2a","#e0ece8","猪"),
+"zenfusho":()=>kz("zenfusho","#060a0a","#1a2a2a","#e0ece8","釜"),
+"nandobaba":()=>kz("nandobaba","#060a0a","#1a2a2a","#e0ece8","納"),
+"kaifukibo":()=>kz("kaifukibo","#060a0a","#1a2a2a","#e0ece8","貝"),
+"odorikubi":()=>kz("odorikubi","#060a0a","#1a2a2a","#e0ece8","首"),
+"toriakuma":()=>kz("toriakuma","#060a0a","#1a2a2a","#e0ece8","風"),
+"suzuhikohime":()=>kz("suzuhikohime","#060a0a","#1a2a2a","#e0ece8","鈴"),
+"umanoashi":()=>kz("umanoashi","#060a0a","#1a2a2a","#e0ece8","足"),
+"kamionii":()=>kz("kamionii","#060a0a","#1a2a2a","#e0ece8","髪"),
+"burabura":()=>kz("burabura","#060a0a","#1a2a2a","#e0ece8","提"),
+"gotaimen":()=>kz("gotaimen","#060a0a","#1a2a2a","#e0ece8","顔"),
+"tsukehimokozo":()=>kz("tsukehimokozo","#060a0a","#1a2a2a","#e0ece8","紐"),
+"yanagionna":()=>kz("yanagionna","#060a0a","#1a2a2a","#e0ece8","柳"),
+"kinutanuki":()=>kz("kinutanuki","#060a0a","#1a2a2a","#e0ece8","絹"),
+"fukuromujina":()=>kz("fukuromujina","#060a0a","#1a2a2a","#e0ece8","袋"),
+"eritategoromo":()=>kz("eritategoromo","#060a0a","#1a2a2a","#e0ece8","衣"),
+"uba_amami":()=>kz("uba_amami","#060a0a","#1a2a2a","#e0ece8","皿"),
+"kosamebo":()=>kz("kosamebo","#060a0a","#1a2a2a","#e0ece8","雨"),
+"kawazaru":()=>kz("kawazaru","#060a0a","#1a2a2a","#e0ece8","猿"),
+"nadezato":()=>kz("nadezato","#060a0a","#1a2a2a","#e0ece8","座"),
+"uminarikobozu":()=>kz("uminarikobozu","#060a0a","#1a2a2a","#e0ece8","海"),
+"akagantaa":()=>kz("akagantaa","#060a0a","#1a2a2a","#e0ece8","赤"),
+"iwaetunnay":()=>kz("iwaetunnay","#060a0a","#1a2a2a","#e0ece8","眼"),
+"okkeruipe":()=>kz("okkeruipe","#060a0a","#1a2a2a","#e0ece8","屁"),
+"chabukuro":()=>kz("chabukuro","#060a0a","#1a2a2a","#e0ece8","袋"),
+"ardatlili":()=>kz("ardatlili","#060406","#2a1a2a","#e8d0e8","風"),
+"xaphan":()=>kz("xaphan","#060406","#2a1a2a","#e8d0e8","炎"),
+"choronzon":()=>kz("choronzon","#060406","#2a1a2a","#e8d0e8","淵"),
+"titivillus":()=>kz("titivillus","#060406","#2a1a2a","#e8d0e8","誤"),
+"ziminiar":()=>kz("ziminiar","#060406","#2a1a2a","#e8d0e8","北"),
+"zabaniya":()=>kz("zabaniya","#0a0c14","#2a3450","#eef2ff","炎"),
+"recordingangel":()=>kz("recordingangel","#0a0c14","#2a3450","#eef2ff","書"),
+"moroni":()=>kz("moroni","#0a0c14","#2a3450","#eef2ff","板"),
+"nojukubi":()=>kz("nojukubi","#060a0a","#1a2a2a","#e0ece8","火"),
+"nebutori":()=>kz("nebutori","#060a0a","#1a2a2a","#e0ece8","寝"),
+"shussebora":()=>kz("shussebora","#060a0a","#1a2a2a","#e0ece8","螺"),
+"mizoidashi":()=>kz("mizoidashi","#060a0a","#1a2a2a","#e0ece8","骨"),
+"teoihebi":()=>kz("teoihebi","#060a0a","#1a2a2a","#e0ece8","蛇"),
+"katsuraotoko":()=>kz("katsuraotoko","#060a0a","#1a2a2a","#e0ece8","月"),
+"suiko":()=>kz("suiko","#060a0a","#1a2a2a","#e0ece8","虎"),
+"okamuro":()=>kz("okamuro","#060a0a","#1a2a2a","#e0ece8","禿"),
+"takanyudo":()=>kz("takanyudo","#060a0a","#1a2a2a","#e0ece8","高"),
+"obozu":()=>kz("obozu","#060a0a","#1a2a2a","#e0ece8","坊"),
+"hitotsumenyudo":()=>kz("hitotsumenyudo","#060a0a","#1a2a2a","#e0ece8","眼"),
+"atooikozo":()=>kz("atooikozo","#060a0a","#1a2a2a","#e0ece8","影"),
+"sankioni":()=>kz("sankioni","#060a0a","#1a2a2a","#e0ece8","酒"),
+"shogoro":()=>kz("shogoro","#060a0a","#1a2a2a","#e0ece8","鉦"),
+"bakotsu":()=>kz("bakotsu","#060a0a","#1a2a2a","#e0ece8","馬"),
+"domen":()=>kz("domen","#060a0a","#1a2a2a","#e0ece8","面"),
+"pruflas":()=>kz("pruflas","#060406","#2a1a2a","#e8d0e8","梟"),
+"shedim":()=>kz("shedim","#060406","#2a1a2a","#e8d0e8","霊"),
+"ahhazu":()=>kz("ahhazu","#060406","#2a1a2a","#e8d0e8","熱"),
+"kawahime":()=>kz("kawahime","#060a0a","#1a2a2a","#e0ece8","姫"),
+"shirobozu":()=>kz("shirobozu","#060a0a","#1a2a2a","#e0ece8","白"),
+"bunagaya":()=>kz("bunagaya","#060a0a","#1a2a2a","#e0ece8","火"),
+"notsugo":()=>kz("notsugo","#060a0a","#1a2a2a","#e0ece8","足"),
+"yanboshi":()=>kz("yanboshi","#060a0a","#1a2a2a","#e0ece8","影"),
+"tobyo":()=>kz("tobyo","#060a0a","#1a2a2a","#e0ece8","蛇"),
+"shibaten":()=>kz("shibaten","#060a0a","#1a2a2a","#e0ece8","相"),
+"yato":()=>kz("yato","#060a0a","#1a2a2a","#e0ece8","蛇"),
+"hizama":()=>kz("hizama","#060a0a","#1a2a2a","#e0ece8","火"),
+"majimun":()=>kz("majimun","#060a0a","#1a2a2a","#e0ece8","魔"),
+"namtar":()=>kz("namtar","#060406","#2a1a2a","#e8d0e8","運"),
+"rabisu":()=>kz("rabisu","#060406","#2a1a2a","#e8d0e8","潜"),
+"agratbatmahlat":()=>kz("agratbatmahlat","#060406","#2a1a2a","#e8d0e8","夜"),
+"eishetzenunim":()=>kz("eishetzenunim","#060406","#2a1a2a","#e8d0e8","誘"),
+"naamahdemon":()=>kz("naamahdemon","#060406","#2a1a2a","#e8d0e8","夢"),
+"puriel":()=>kz("puriel","#0a0c14","#2a3450","#eef2ff","火"),
+"angelofpresence":()=>kz("angelofpresence","#0a0c14","#2a3450","#eef2ff","顔"),
+"batriel":()=>kz("batriel","#0a0c14","#2a3450","#eef2ff","雨"),
+"wildhunt":()=>kz("wildhunt","#060a0a","#1a2a2a","#e0ece8","狩"),
+"wolpertinger":()=>kz("wolpertinger","#060a0a","#1a2a2a","#e0ece8","混"),
+"mapinguari":()=>kz("mapinguari","#060a0a","#1a2a2a","#e0ece8","毛"),
+"nachzehrer":()=>kz("nachzehrer","#060a0a","#1a2a2a","#e0ece8","屍"),
+"perchta":()=>kz("perchta","#060a0a","#1a2a2a","#e0ece8","冬"),
+"pishtaco":()=>kz("pishtaco","#060a0a","#1a2a2a","#e0ece8","脂"),
+"tatzelwurm":()=>kz("tatzelwurm","#060a0a","#1a2a2a","#e0ece8","蜥"),
+"draugr":()=>kz("draugr","#060a0a","#1a2a2a","#e0ece8","墓"),
+"kui":()=>kz("kui","#060a0a","#1a2a2a","#e0ece8","雷"),
+"wuzhiqi":()=>kz("wuzhiqi","#060a0a","#1a2a2a","#e0ece8","猿"),
+"pocong":()=>kz("pocong","#060a0a","#1a2a2a","#e0ece8","白"),
+"leyak":()=>kz("leyak","#060a0a","#1a2a2a","#e0ece8","首"),
+"yakshini":()=>kz("yakshini","#060a0a","#1a2a2a","#e0ece8","樹"),
+"brahmarakshasa":()=>kz("brahmarakshasa","#060a0a","#1a2a2a","#e0ece8","罰"),
+"sasabonsam":()=>kz("sasabonsam","#060a0a","#1a2a2a","#e0ece8","翼"),
+"chaneque":()=>kz("chaneque","#060a0a","#1a2a2a","#e0ece8","小"),
+"nasnas":()=>kz("nasnas","#060a0a","#1a2a2a","#e0ece8","半"),
+"shiqq":()=>kz("shiqq","#060a0a","#1a2a2a","#e0ece8","半"),
+"cadejo":()=>kz("cadejo","#060a0a","#1a2a2a","#e0ece8","犬"),
+"mokelembembe":()=>kz("mokelembembe","#060a0a","#1a2a2a","#e0ece8","河"),
+"tikbalang":()=>kz("tikbalang","#060a0a","#1a2a2a","#e0ece8","馬"),
+"kapre":()=>kz("kapre","#060a0a","#1a2a2a","#e0ece8","木"),
+"nunosapunso":()=>kz("nunosapunso","#060a0a","#1a2a2a","#e0ece8","塚"),
+"sigbin":()=>kz("sigbin","#060a0a","#1a2a2a","#e0ece8","影"),
+"tiyanak":()=>kz("tiyanak","#060a0a","#1a2a2a","#e0ece8","赤"),
+"batibat":()=>kz("batibat","#060a0a","#1a2a2a","#e0ece8","柱"),
+"langsuyar":()=>kz("langsuyar","#060a0a","#1a2a2a","#e0ece8","髪"),
+"wewegombel":()=>kz("wewegombel","#060a0a","#1a2a2a","#e0ece8","巣"),
+"pelesit":()=>kz("pelesit","#060a0a","#1a2a2a","#e0ece8","蟋"),
+"krahang":()=>kz("krahang","#060a0a","#1a2a2a","#e0ece8","籠"),
+"maenak":()=>kz("maenak","#060a0a","#1a2a2a","#e0ece8","井"),
+"phipop":()=>kz("phipop","#060a0a","#1a2a2a","#e0ece8","腹"),
+"jeoseungsaja":()=>kz("jeoseungsaja","#060a0a","#1a2a2a","#e0ece8","使"),
+"gaisai":()=>kz("gaisai","#060a0a","#1a2a2a","#e0ece8","戦"),
+"chifun":()=>kz("chifun","#060a0a","#1a2a2a","#e0ece8","屋"),
+"shoto":()=>kz("shoto","#060a0a","#1a2a2a","#e0ece8","貝"),
+"horo":()=>kz("horo","#060a0a","#1a2a2a","#e0ece8","鐘"),
+"heikan":()=>kz("heikan","#060a0a","#1a2a2a","#e0ece8","獄"),
+"sangei":()=>kz("sangei","#060a0a","#1a2a2a","#e0ece8","香"),
+"xiangliu":()=>kz("xiangliu","#060a0a","#1a2a2a","#e0ece8","蛇"),
+"kyuuei":()=>kz("kyuuei","#060a0a","#1a2a2a","#e0ece8","九"),
+"heihei":()=>kz("heihei","#060a0a","#1a2a2a","#e0ece8","旱"),
+"bonnacon":()=>kz("bonnacon","#0c0a08","#3a2c1c","#f8ecd8","牛"),
+"leucrocotta":()=>kz("leucrocotta","#0c0a08","#3a2c1c","#f8ecd8","声"),
+"aspidochelone":()=>kz("aspidochelone","#0c0a08","#3a2c1c","#f8ecd8","亀"),
+"hippocampus":()=>kz("hippocampus","#0c0a08","#3a2c1c","#f8ecd8","海"),
+"hippalektryon":()=>kz("hippalektryon","#0c0a08","#3a2c1c","#f8ecd8","馬"),
+"skinfaxi":()=>kz("skinfaxi","#0c0a08","#3a2c1c","#f8ecd8","昼"),
+"hrimfaxi":()=>kz("hrimfaxi","#0c0a08","#3a2c1c","#f8ecd8","夜"),
+"amphiptere":()=>kz("amphiptere","#0c0a08","#3a2c1c","#f8ecd8","翼"),
+"buraq":()=>kz("buraq","#0c0a08","#3a2c1c","#f8ecd8","馬"),
+"karkadann":()=>kz("karkadann","#0c0a08","#3a2c1c","#f8ecd8","角"),
+"anqa":()=>kz("anqa","#0c0a08","#3a2c1c","#f8ecd8","翼"),
+"huma":()=>kz("huma","#0c0a08","#3a2c1c","#f8ecd8","運"),
+"jackalope":()=>kz("jackalope","#0c0a08","#3a2c1c","#f8ecd8","兎"),
+"teutates":()=>kz("teutates","#0c0a08","#3a2c1c","#f8ecd8","部"),
+"rosmerta":()=>kz("rosmerta","#0c0a08","#3a2c1c","#f8ecd8","豊"),
+"sucellus":()=>kz("sucellus","#0c0a08","#3a2c1c","#f8ecd8","槌"),
+"sulis":()=>kz("sulis","#0c0a08","#3a2c1c","#f8ecd8","泉"),
+"pwyll":()=>kz("pwyll","#0c0a08","#3a2c1c","#f8ecd8","智"),
+"maponos":()=>kz("maponos","#0c0a08","#3a2c1c","#f8ecd8","若"),
+"smertrios":()=>kz("smertrios","#0c0a08","#3a2c1c","#f8ecd8","蛇"),
+"ninkasi":()=>kz("ninkasi","#0c0a08","#3a2c1c","#f8ecd8","麦"),
+"ningishzida":()=>kz("ningishzida","#0c0a08","#3a2c1c","#f8ecd8","樹"),
+"damkina":()=>kz("damkina","#0c0a08","#3a2c1c","#f8ecd8","妻"),
+"ishtaran":()=>kz("ishtaran","#0c0a08","#3a2c1c","#f8ecd8","裁"),
+"nuska":()=>kz("nuska","#0c0a08","#3a2c1c","#f8ecd8","灯"),
+"gibil":()=>kz("gibil","#0c0a08","#3a2c1c","#f8ecd8","火"),
+"lahmu":()=>kz("lahmu","#0c0a08","#3a2c1c","#f8ecd8","毛"),
+"chemosh":()=>kz("chemosh","#0c0a08","#3a2c1c","#f8ecd8","戦"),
+"kotharwakhasis":()=>kz("kotharwakhasis","#0c0a08","#3a2c1c","#f8ecd8","匠"),
+"yarikh":()=>kz("yarikh","#0c0a08","#3a2c1c","#f8ecd8","月"),
+"nikkal":()=>kz("nikkal","#0c0a08","#3a2c1c","#f8ecd8","果"),
+"tarhunz":()=>kz("tarhunz","#0c0a08","#3a2c1c","#f8ecd8","雷"),
+"kamrushepa":()=>kz("kamrushepa","#0c0a08","#3a2c1c","#f8ecd8","癒"),
+"shaushka":()=>kz("shaushka","#0c0a08","#3a2c1c","#f8ecd8","愛"),
+"milkom":()=>kz("milkom","#0c0a08","#3a2c1c","#f8ecd8","王"),
+"verethragna":()=>kz("verethragna","#0c0a08","#3a2c1c","#f8ecd8","勝"),
+"rashnu":()=>kz("rashnu","#0c0a08","#3a2c1c","#f8ecd8","秤"),
+"atar":()=>kz("atar","#0c0a08","#3a2c1c","#f8ecd8","火"),
+"ashivanguhi":()=>kz("ashivanguhi","#0c0a08","#3a2c1c","#f8ecd8","報"),
+"mashyamashyana":()=>kz("mashyamashyana","#0c0a08","#3a2c1c","#f8ecd8","始"),
+"daena":()=>kz("daena","#0c0a08","#3a2c1c","#f8ecd8","娘"),
+"simargl":()=>kz("simargl","#0c0a08","#3a2c1c","#f8ecd8","犬"),
+"dodola":()=>kz("dodola","#0c0a08","#3a2c1c","#f8ecd8","雨"),
+"pikuolis":()=>kz("pikuolis","#0c0a08","#3a2c1c","#f8ecd8","闇"),
+"jumis":()=>kz("jumis","#0c0a08","#3a2c1c","#f8ecd8","穂"),
+"usins":()=>kz("usins","#0c0a08","#3a2c1c","#f8ecd8","馬"),
+"ningirsu":()=>kz("ningirsu","#0c0a08","#3a2c1c","#f8ecd8","鳥"),
+"bau":()=>kz("bau","#0c0a08","#3a2c1c","#f8ecd8","癒"),
+"ninazu":()=>kz("ninazu","#0c0a08","#3a2c1c","#f8ecd8","蛇"),
+"ninisina":()=>kz("ninisina","#0c0a08","#3a2c1c","#f8ecd8","犬"),
+"hannahanna":()=>kz("hannahanna","#0c0a08","#3a2c1c","#f8ecd8","祖"),
+"cybele":()=>kz("cybele","#0c0a08","#3a2c1c","#f8ecd8","母"),
+"attis":()=>kz("attis","#0c0a08","#3a2c1c","#f8ecd8","松"),
+"geryon":()=>kz("geryon","#0c0a08","#3a2c1c","#f8ecd8","牛"),
+"ananke":()=>kz("ananke","#0c0a08","#3a2c1c","#f8ecd8","運"),
+"keres":()=>kz("keres","#0c0a08","#3a2c1c","#f8ecd8","影"),
+"silenus":()=>kz("silenus","#0c0a08","#3a2c1c","#f8ecd8","酒"),
+"himeros":()=>kz("himeros","#0c0a08","#3a2c1c","#f8ecd8","慕"),
+"pothos":()=>kz("pothos","#0c0a08","#3a2c1c","#f8ecd8","思"),
+"geras":()=>kz("geras","#0c0a08","#3a2c1c","#f8ecd8","老"),
+"hybris":()=>kz("hybris","#0c0a08","#3a2c1c","#f8ecd8","傲"),
+"oizys":()=>kz("oizys","#0c0a08","#3a2c1c","#f8ecd8","悲"),
+"nott":()=>kz("nott","#0c0a08","#3a2c1c","#f8ecd8","夜"),
+"dagr":()=>kz("dagr","#0c0a08","#3a2c1c","#f8ecd8","昼"),
+"gullinbursti":()=>kz("gullinbursti","#0c0a08","#3a2c1c","#f8ecd8","猪"),
+"svadilfari":()=>kz("svadilfari","#0c0a08","#3a2c1c","#f8ecd8","馬"),
+"hyrrokkin":()=>kz("hyrrokkin","#0c0a08","#3a2c1c","#f8ecd8","舟"),
+"hu":()=>kz("hu","#0c0a08","#3a2c1c","#f8ecd8","言"),
+"nehebkau":()=>kz("nehebkau","#0c0a08","#3a2c1c","#f8ecd8","蛇"),
+"mehen":()=>kz("mehen","#0c0a08","#3a2c1c","#f8ecd8","環"),
+"aker":()=>kz("aker","#0c0a08","#3a2c1c","#f8ecd8","獅"),
+"banebdjedet":()=>kz("banebdjedet","#0c0a08","#3a2c1c","#f8ecd8","羊"),
+"hatmehit":()=>kz("hatmehit","#0c0a08","#3a2c1c","#f8ecd8","魚"),
+"virabhadra":()=>kz("virabhadra","#040e08","#1a4a2a","#c8f0d8","怒"),
+"shitala":()=>kz("shitala","#040e08","#1a4a2a","#c8f0d8","冷"),
+"dattatreya":()=>kz("dattatreya","#040e08","#1a4a2a","#c8f0d8","導"),
+"jatayu":()=>kz("jatayu","#040e08","#1a4a2a","#c8f0d8","鷲"),
+"jambavan":()=>kz("jambavan","#040e08","#1a4a2a","#c8f0d8","熊"),
+"tripurasundari":()=>kz("tripurasundari","#040e08","#1a4a2a","#c8f0d8","美"),
+"bhuvaneshvari":()=>kz("bhuvaneshvari","#040e08","#1a4a2a","#c8f0d8","界"),
+"bhairavi":()=>kz("bhairavi","#040e08","#1a4a2a","#c8f0d8","炎"),
+"chinnamasta":()=>kz("chinnamasta","#040e08","#1a4a2a","#c8f0d8","首"),
+"dhumavati":()=>kz("dhumavati","#040e08","#1a4a2a","#c8f0d8","煙"),
+"bagalamukhi":()=>kz("bagalamukhi","#040e08","#1a4a2a","#c8f0d8","黄"),
+"matangi":()=>kz("matangi","#040e08","#1a4a2a","#c8f0d8","楽"),
+"menshen":()=>kz("menshen","#0c0a08","#3a2c1c","#f8ecd8","門"),
+"zhubajie":()=>kz("zhubajie","#0c0a08","#3a2c1c","#f8ecd8","豚"),
+"shawujing":()=>kz("shawujing","#0c0a08","#3a2c1c","#f8ecd8","河"),
+"gyumao":()=>kz("gyumao","#0c0a08","#3a2c1c","#f8ecd8","牛"),
+"seolmundae":()=>kz("seolmundae","#0c0a08","#3a2c1c","#f8ecd8","巨"),
+"jowangsin":()=>kz("jowangsin","#0c0a08","#3a2c1c","#f8ecd8","竈"),
+"seonangsin":()=>kz("seonangsin","#0c0a08","#3a2c1c","#f8ecd8","境"),
+"herotwins":()=>kz("herotwins","#0c0a08","#3a2c1c","#f8ecd8","双"),
+"hunhunahpu":()=>kz("hunhunahpu","#0c0a08","#3a2c1c","#f8ecd8","父"),
+"illapa":()=>kz("illapa","#0c0a08","#3a2c1c","#f8ecd8","雷"),
+"olokun":()=>kz("olokun","#0c0a08","#3a2c1c","#f8ecd8","海"),
+"papalegba":()=>kz("papalegba","#0c0a08","#3a2c1c","#f8ecd8","路"),
+"baronsamedi":()=>kz("baronsamedi","#0c0a08","#3a2c1c","#f8ecd8","墓"),
+"unkulunkulu":()=>kz("unkulunkulu","#0c0a08","#3a2c1c","#f8ecd8","葦"),
+"mwari":()=>kz("mwari","#0c0a08","#3a2c1c","#f8ecd8","雨"),
+"amadioha":()=>kz("amadioha","#0c0a08","#3a2c1c","#f8ecd8","雷"),
+"skywoman":()=>kz("skywoman","#0c0a08","#3a2c1c","#f8ecd8","空"),
+"mishipeshu":()=>kz("mishipeshu","#0c0a08","#3a2c1c","#f8ecd8","豹"),
+"arawn":()=>kz("arawn","#0c0a08","#3a2c1c","#f8ecd8","冥"),
+"gwydion":()=>kz("gwydion","#0c0a08","#3a2c1c","#f8ecd8","術"),
+"gwynapnudd":()=>kz("gwynapnudd","#0c0a08","#3a2c1c","#f8ecd8","狩"),
+"branwen":()=>kz("branwen","#0c0a08","#3a2c1c","#f8ecd8","鳥"),
+"bran":()=>kz("bran","#0c0a08","#3a2c1c","#f8ecd8","巨"),
+"boann":()=>kz("boann","#0c0a08","#3a2c1c","#f8ecd8","河"),
+"nemain":()=>kz("nemain","#0c0a08","#3a2c1c","#f8ecd8","戦"),
+"etain":()=>kz("etain","#0c0a08","#3a2c1c","#f8ecd8","蝶"),
+"sirona":()=>kz("sirona","#0c0a08","#3a2c1c","#f8ecd8","蛇"),
+"ogmios":()=>kz("ogmios","#0c0a08","#3a2c1c","#f8ecd8","舌"),
+"nane":()=>kz("nane","#0c0a08","#3a2c1c","#f8ecd8","盾"),
+"spandaramet":()=>kz("spandaramet","#0c0a08","#3a2c1c","#f8ecd8","地"),
+"hayk":()=>kz("hayk","#0c0a08","#3a2c1c","#f8ecd8","弓"),
+"vishap":()=>kz("vishap","#0c0a08","#3a2c1c","#f8ecd8","龍"),
+"hiisi":()=>kz("hiisi","#0c0a08","#3a2c1c","#f8ecd8","森"),
+"tuonetar":()=>kz("tuonetar","#0c0a08","#3a2c1c","#f8ecd8","闇"),
+"kivutar":()=>kz("kivutar","#0c0a08","#3a2c1c","#f8ecd8","痛"),
+"tabiti":()=>kz("tabiti","#0c0a08","#3a2c1c","#f8ecd8","火"),
+"akana":()=>kz("akana","#0c0a08","#3a2c1c","#f8ecd8","水"),
+"tepegoz":()=>kz("tepegoz","#0c0a08","#3a2c1c","#f8ecd8","眼"),
+"tulpar":()=>kz("tulpar","#0c0a08","#3a2c1c","#f8ecd8","馬"),
+"jord":()=>kz("jord","#0c0a08","#3a2c1c","#f8ecd8","地"),
+"heidrun":()=>kz("heidrun","#0c0a08","#3a2c1c","#f8ecd8","山"),
+"volundr":()=>kz("volundr","#0c0a08","#3a2c1c","#f8ecd8","鍛"),
+"fufluns":()=>kz("fufluns","#0c0a08","#3a2c1c","#f8ecd8","葡"),
+"turms":()=>kz("turms","#0c0a08","#3a2c1c","#f8ecd8","使"),
+"charun":()=>kz("charun","#0c0a08","#3a2c1c","#f8ecd8","槌"),
+"tages":()=>kz("tages","#0c0a08","#3a2c1c","#f8ecd8","畝"),
+"aita":()=>kz("aita","#0c0a08","#3a2c1c","#f8ecd8","冥"),
+"xolotl":()=>kz("xolotl","#0c0a08","#3a2c1c","#f8ecd8","犬"),
+"ometeotl":()=>kz("ometeotl","#0c0a08","#3a2c1c","#f8ecd8","双"),
+"tonantzin":()=>kz("tonantzin","#0c0a08","#3a2c1c","#f8ecd8","母"),
+"yhi":()=>kz("yhi","#0c0a08","#3a2c1c","#f8ecd8","陽"),
+"eingana":()=>kz("eingana","#0c0a08","#3a2c1c","#f8ecd8","蛇"),
+"tiddalik":()=>kz("tiddalik","#0c0a08","#3a2c1c","#f8ecd8","蛙"),
+"yowie":()=>kz("yowie","#0c0a08","#3a2c1c","#f8ecd8","毛"),
+"sugriva":()=>kz("sugriva","#040e08","#1a4a2a","#c8f0d8","猿"),
+"vibhishana":()=>kz("vibhishana","#040e08","#1a4a2a","#c8f0d8","信"),
+"indrajit":()=>kz("indrajit","#040e08","#1a4a2a","#c8f0d8","雷"),
+"shurpanakha":()=>kz("shurpanakha","#040e08","#1a4a2a","#c8f0d8","鼻"),
+"mandodari":()=>kz("mandodari","#040e08","#1a4a2a","#c8f0d8","后"),
+"ahalya":()=>kz("ahalya","#040e08","#1a4a2a","#c8f0d8","石"),
+"shabari":()=>kz("shabari","#040e08","#1a4a2a","#c8f0d8","実"),
+"bhima":()=>kz("bhima","#040e08","#1a4a2a","#c8f0d8","力"),
+"yudhishthira":()=>kz("yudhishthira","#040e08","#1a4a2a","#c8f0d8","法"),
+"draupadi":()=>kz("draupadi","#040e08","#1a4a2a","#c8f0d8","火"),
+"bhishma":()=>kz("bhishma","#040e08","#1a4a2a","#c8f0d8","誓"),
+"ghatotkacha":()=>kz("ghatotkacha","#040e08","#1a4a2a","#c8f0d8","巨"),
+"barbarika":()=>kz("barbarika","#040e08","#1a4a2a","#c8f0d8","矢"),
+"kunti":()=>kz("kunti","#040e08","#1a4a2a","#c8f0d8","母"),
+"duryodhana":()=>kz("duryodhana","#040e08","#1a4a2a","#c8f0d8","争"),
+"gandhari":()=>kz("gandhari","#040e08","#1a4a2a","#c8f0d8","目"),
+"drona":()=>kz("drona","#040e08","#1a4a2a","#c8f0d8","師"),
+"abhimanyu":()=>kz("abhimanyu","#040e08","#1a4a2a","#c8f0d8","陣"),
+"ashvatthama":()=>kz("ashvatthama","#040e08","#1a4a2a","#c8f0d8","額"),
+"shikhandi":()=>kz("shikhandi","#040e08","#1a4a2a","#c8f0d8","転"),
+"vyasa":()=>kz("vyasa","#040e08","#1a4a2a","#c8f0d8","筆"),
+"kamsa":()=>kz("kamsa","#040e08","#1a4a2a","#c8f0d8","暴"),
+"rukmini":()=>kz("rukmini","#040e08","#1a4a2a","#c8f0d8","文"),
+"prahlada":()=>kz("prahlada","#040e08","#1a4a2a","#c8f0d8","信"),
+"dhruva":()=>kz("dhruva","#040e08","#1a4a2a","#c8f0d8","星"),
+"dhanvantari":()=>kz("dhanvantari","#040e08","#1a4a2a","#c8f0d8","薬"),
+"mohini":()=>kz("mohini","#040e08","#1a4a2a","#c8f0d8","幻"),
+"rostam":()=>kz("rostam","#0c0a08","#3a2c1c","#f8ecd8","剛"),
+"rakhsh":()=>kz("rakhsh","#0c0a08","#3a2c1c","#f8ecd8","馬"),
+"fereydun":()=>kz("fereydun","#0c0a08","#3a2c1c","#f8ecd8","勝"),
+"garshasp":()=>kz("garshasp","#0c0a08","#3a2c1c","#f8ecd8","竜"),
+"vithoba":()=>kz("vithoba","#040e08","#1a4a2a","#c8f0d8","煉"),
+"venkateswara":()=>kz("venkateswara","#040e08","#1a4a2a","#c8f0d8","丘"),
+"kamakshi":()=>kz("kamakshi","#040e08","#1a4a2a","#c8f0d8","眼"),
+"gayatri":()=>kz("gayatri","#040e08","#1a4a2a","#c8f0d8","詩"),
+"khandoba":()=>kz("khandoba","#040e08","#1a4a2a","#c8f0d8","剣"),
+"durvasa":()=>kz("durvasa","#040e08","#1a4a2a","#c8f0d8","怒"),
+"dadhichi":()=>kz("dadhichi","#040e08","#1a4a2a","#c8f0d8","骨"),
+"markandeya":()=>kz("markandeya","#040e08","#1a4a2a","#c8f0d8","寿"),
+"valmiki":()=>kz("valmiki","#040e08","#1a4a2a","#c8f0d8","詩"),
+"urvashi":()=>kz("urvashi","#040e08","#1a4a2a","#c8f0d8","舞"),
+"shakuntala":()=>kz("shakuntala","#040e08","#1a4a2a","#c8f0d8","指"),
+"manu":()=>kz("manu","#040e08","#1a4a2a","#c8f0d8","人")
 };
 
+/* 龍体文字の筆文字（マッスラーさんがGPTで作った絵を、1字ずつ切り出して輪郭にしたもの）。五十音48字。[viewBox, path] */
+const ryutaiOutlines={
+ "あ": ["0 0 200 200","M51.5 144l-2.5 0-2-0.5-1.5-0.5-3-1-2.5-2-1.5-2-0.5-1.5-2-2 0-2.5-1-1.5-0.5-2.5-1-3-2-2-4-6-3.5-4 0.5-1 1 0 2 1.5 3 2.5 4 1 3.5 2 4 4 2 0.5 3 3 2.5-1 2-2 4-2 5.5-5 3.5-6 0-0.5-0.5-0.5-8.5 0-2-1-3.5-3.5-0.5-1.5-2-3 0-4.5-1-2-0.5-2-1-1.5 0-4-1-1.5-1.5-4-2-3 0-1 0.5-0.5 0.5 0 1 0 3 3 2 1 3 0.5 3.5 3.5 3 5.5 0 6.5 0 1.5 1.5 0 9.5 0 1-0.5 0.5-0.5 0-7-0.5-1.5 0.5-2 0-8 1-3.5-1-1-3 0-2-1-2.5-0.5-2.5-1.5-3.5-2-1-1-0.5-0.5 3-1.5 2-0.5 2-1 5.5 0 2-1 2 0 2-1 5 0 2.5-1 7.5-0.5 2-1 7.5 0 3.5-1 21.5 0 3.5-1 3 0 6.5 0 5 2 5.5 0 2.5 1 3.5 0.5 2 1 3 0 2 1.5 0 1.5-1.5 0.5-6-2-3 0-1 0.5-0.5 1-2.5 0.5-2 2-0.5 0.5 0.5 1 4.5 0.5-1.5 1 2 2.5-8.5 9-0.5 2.5 0 1 1.5 1.5 4.5 1.5 4 2 2 0.5 2.5 1.5 3.5 2 2 1.5 4.5 3 1.5 3 6 6.5 0.5 1.5 4 6 0.5 1.5 1 2 0 3 0 1.5-1 2-0.5 2.5-2.5 1.5-2.5 2-4 2.5-4 0.5-6.5 3-13.5 0-5.5-2.5-2-2-1.5-0.5-2-1.5-2-1-3-3-1.5-4-2-2-0.5-2-0.5-0.5-1 2-0.5 1.5-2 2-1.5 4-2 2-1.5 2.5-2.5 2.5-2.5 1-4 1-5.5-2-4.5-3-1.5-0.5-3.5-3-4-4-1-1.5-2-2-1.5-4-1.5-2-1 1-2 5-3 4.5-1.5 3.5-1 1.5-8.5 8-1.5 0.5-4.5 3-3 0.5zM145 126.5l2-0.5 2.5-0.5 2.5-1 1.5-1.5 3-3.5 0-4.5-3.5-6-4.5-5-1.5-1-1.5-0.5-2-1.5-3.5-2-3.5-2-4.5-4.5-1-2-3.5-4.5-2-2.5 0.5-5 2-4 2-2 0-0.5-23.5 0-3 1-11 0-3 1-7 0-1 0.5 0 0.5 1.5 2 2.5 4 0 3.5-1 2 0 8.5-1 1.5 1 1 0.5 0.5 1.5-1 4 0 1.5-1 3-0.5 1-0.5 2-4.5 0-2 2-3.5-3-6.5 0-0.5 0.5-0.5 1 0 1 0.5 1 1 0.5 1.5 5 4 3.5 3.5 1.5 2.5 0 3-1 2.5-0.5 8-0.5 1-1.5 1-2 0.5-1.5 1-5 0-2 1-3.5 0-2 1-4 0.5-0.5 0.5 0 1 3 3 2.5 3.5 0.5 2 4.5 4 2.5 1.5 1.5 0 2-2.5 1.5-2.5 3.5-4.5 4-2.5 1.5-1 3.5-3.5 1 0 0.5 1-1 3.5 0.5 0.5 1.5-1 1 0.5 0 1-0.5 1 0.5 1 3 0 2.5 1.5 3.5 3 3 0 1 0.5 1.5 2.5 2.5 1.5 2 0.5 2 1z"],
+ "い": ["0 0 200 200","M141.5 150l-2-0.5-2.5-1.5-2-3-4.5-5-1.5-2.5-1.5-3-0.5-2.5-1-1.5 0-4.5-1-1.5-0.5-3-1-2 0-5.5-1-4 1-3.5-0.5-3.5-1-2.5 1-2.5-0.5-2 1-3 0-7.5-0.5-2 0.5-2 0-12.5 2.5-4 0.5-2.5 3-4 4-3.5 1-2 3-1.5 1.5 0 2 0 2.5 1 2.5 0.5 1.5 0.5 3 0.5 5 2.5 2.5 2.5 2 0.5 5.5 5.5 1 1 1 2 3 3.5 2.5 5.5 0.5 5 1 1.5 0.5 2.5 1 1.5 0 1 0 10-2.5 5 0 5-1.5 2.5 0 4.5-2 3.5-6 12-3.5 3.5-0.5 2-2 2-0.5 2-7 6.5-4 2.5-2.5 0zM49.5 152.5l-2-0.5-1-1.5-0.5-4-3.5-6.5-2-8-2-4-0.5-2.5-1-1.5-0.5-2.5-1-1.5 0-2.5-1-1.5-0.5-2.5-1-2 0-5.5-1.5-1.5 0-2.5-1-2-0.5-3.5-1-2 0-3-1.5-2 0-4.5-1-2.5-0.5-3-1-2 0-3-1-2 0-2 1.5-2.5 3-4 1.5-4 0.5-7 2-1.5 1.5 0 2.5 3 1 4 1.5 2.5 1 2 5.5 5.5 2.5 4.5 2 3 0 6-1 1.5-1.5 5 0 16.5 1 2.5 0.5 8.5-0.5 1.5-1 1.5 0 1.5 1.5 3-0.5 6 0.5 16 1 3.5zM100.5 107.5l-1 0.5-1-1-1.5-5-1-1.5 0-3.5-1.5-2 0-2.5-1-2-0.5-4-1-2 0-3.5-1.5-2.5 0-4-1-2.5 0-6 1.5-3.5 0.5-1.5 0.5-2.5 3-3 1.5-1 1.5 1 3.5 3.5 3.5 2 1.5 1.5 1.5 3.5 0 8.5-1.5 2.5 0 3-1 2.5-0.5 4-1 2-0.5 3-1 1.5 0 7-1 3.5 0 3.5zM69.5 108.5l-1 0 0-0.5-0.5-2-1-1.5 0-2.5-2.5-4-0.5-3-2-5.5-0.5-4.5-1-2 0-4.5-1.5-3 0.5-10 2-3 1-3 2-2.5 1-0.5 1.5 0.5 2 1.5 1.5 1 1.5 1 1 2.5 3 3 1.5 4.5 0 2.5-1 1.5-0.5 2.5-1 1.5 0 4.5-1 2.5-0.5 4-1 2.5 0 4.5-1.5 2 0 5.5-1 2zM144 126l8-8 0.5-2 2-2.5 2-4 1-1 0-2.5 1-2 0.5-3 1-2.5 0-4.5 1.5-3 0-6.5-0.5-6-0.5-1.5-3.5-7-2.5-2.5-6-3-2.5 0.5-3.5 3.5-2 4.5-2 4-0.5 3.5-1 2-0.5 3.5-1 1.5-0.5 2-0.5 0.5-1.5-1.5-1 2.5 0 2-2 8 0.5 1.5 2 2.5-1 3 1 2.5 0.5 3 0.5 0.5 0.5-0.5 0-3.5 0.5-0.5 0.5 0.5 1.5 2.5 0.5 3.5 1 1.5 1.5 4 2 2.5 1 1.5zM70.5 146.5l-3-1-8-7.5-1.5-3.5-0.5-2.5-1-2 0-1.5 0-6 1-2 0.5-3 1.5-3 3.5-2.5 3-0.5 2.5 1.5 1-0.5 0.5-1.5 0.5 0 5 2 4.5 2.5 0.5 2 2 2.5 3.5 7 0.5 1 0.5 1-0.5 3-2 2.5-0.5 1.5-3 4.5-2.5 2.5-5.5 2.5zM102.5 146l-2 0-3-2-5.5-5-1.5-4.5-1-1-1.5-4 0-4.5 4.5-9 3-1 4-3.5 5.5 0 1 0.5 3.5 3 2 1 4 3 1.5 3 0 3 1.5 2 0 3-3 6.5-5.5 5-1.5 1.5-1.5 0.5-3 2zM102.5 134l2-1.5 2-3.5-0.5-3.5-2-2-1 0.5-1.5 1-2 4 1 3.5 1 1.5zM70.5 135l4-4 0.5-1 0-3-1.5-1.5-1-0.5-2.5 0.5-2.5 2.5 0 0.5 0 4.5 2.5 1.5z"],
+ "う": ["0 0 200 200","M158.5 144.5l-3 0-0.5-2-2-0.5-1-1-0.5-2-2-2.5-0.5-2-1-1.5 0-1 1-1.5 0-10.5 1.5-3 0-3.5 0-8-1-2.5-0.5-3.5-0.5-0.5-10 0-2.5-1-1.5 1-0.5 1 0 9 0.5 2-0.5 2 0 11-1 3.5 0 4.5-1.5 3-1.5 1-3-1.5-1-1-0.5-2.5-0.5-0.5-0.5 0.5 0 2-1 2-1 0-1-1.5-1-1.5-1.5-2 0.5-1.5-1-1.5 0.5-5.5-0.5-13.5-1-2.5 0-7-1-4-0.5-8-1-2 0-3.5-1-2.5 0-3.5-1-1-3 0-3 0-18.5 0-3 1.5-16.5 0-2.5 2-4.5 2.5-2 0.5-3 1.5-2.5 0.5-3.5 3-2.5 0.5-8 8-4 8 0 2-1 1.5 0 5.5 1 1.5 0 3 1.5 3 4.5 4.5 3 0.5 5.5 3.5 2.5 3 0.5 2-1 1.5 0 3 1 2.5-0.5 1-2.5 1-5.5 0-2-1.5-2.5-2.5-3-2-3-2.5-1.5-3-2.5-2-5-8-0.5-2.5-1-1.5 0-2-1-2 0-1.5 0-8 1-2 0-4.5 1-2 0.5-2 2-2.5 0.5-2.5 1.5-2.5 1-1.5 7-7 3.5-2.5 1.5-0.5 1-1 0-0.5-1.5-1-1-2 0.5-1.5 5.5-3 2.5-0.5 2-1 7 0 2-0.5 3.5-0.5 12 0 2-0.5 2 0.5 2.5-1 30.5 0 2.5-1.5 1.5 0 4.5 1.5 3.5 2 4 0.5 1.5 0.5 2 0.5 2 1 3-1 11 0 3 0 1.5 1 2-0.5 2 0.5 2.5-1 3.5 0 1.5 0 1.5 1 4.5 0 2.5 1.5 2.5 2.5 0.5 2-0.5 1-5 0-2.5-1-6 0-3-1-0.5 0.5-0.5 0.5 0.5 0.5 6.5 6.5 0.5 1 0 9-1.5 3 0 9.5-0.5 1-2 0.5-0.5 1 0.5 1.5 2.5 1.5 0 3 1 2-0.5 2-0.5 3.5 1.5 3 0 10 0 4-1 2-0.5 3-1.5 3-2 2-2 1zM92.5 66.5l0.5-0.5-0.5-1-1.5 0-0.5 0.5 0 0.5 0.5 0.5zM160 68l0.5-0.5-1-0.5-4 0-1 0.5 1 0.5zM139.5 71.5l2.5-1 0-0.5-1.5-1-3.5 2 0 0 0.5 0.5zM147.5 91l0.5-0.5-1-2.5 0-8-1.5-5.5-1-0.5-6.5 0.5-0.5 1 0 7-2 5 0 1 1 0.5 3.5 0.5 1.5 0.5 1.5 0zM81 123.5l-7 0-4.5-1.5-4.5-4.5-1.5-2-1-2.5-0.5-4-1-1.5 0-5 2.5-6 5-5 1 0 2 0 3.5-2 5 0 3 2 2.5 0 2.5 1.5 8 8.5 1.5 2.5 0.5 2.5 1 2-0.5 1.5-1.5 2.5-3 3.5-2 1-4.5 4zM152.5 105l1.5-1.5 0-1.5-0.5-0.5-0.5 0.5-1 2 0 1zM78.5 111.5l2.5-1.5 3.5-3.5-0.5-1.5-2-2.5-1 0-2 1-2 0-2.5 2-0.5 2-1 1.5 0 1 3 1.5zM126.5 111.5l0.5-6.5-0.5-1-0.5 1 0 5.5 0 1zM128.5 118l0.5-1 0-1.5-1-2.5-0.5 0-0.5 0.5 0 3 0.5 1zM156 122l0.5-2-0.5-0.5-0.5 0 0 1 0 1zM126.5 126.5l0.5-5-0.5-1.5-1 1.5 0.5 4z"],
+ "え": ["0 0 200 200","M156 154.5l-8.5 0-4.5-1.5-1-1-3-0.5-2.5-1.5-1.5-2-4.5-5 0.5-1 2.5 0 0.5-0.5-2-2.5-0.5-2-0.5-1 0.5-2.5-1-3.5 0.5-1 3 1 2.5 2 5.5 4 6 3 2.5 0 4-2.5 1.5-0.5 1-1.5 2-3.5 0-7-1-2.5-0.5-3.5-1-1.5-2-4.5-3-3.5-1.5-2.5-1-1-2-0.5-3.5-3.5-5.5-2-2-1-5.5 0-2.5-1.5-4 0-3-2-3-2.5-0.5-0.5 0.5-10 2.5-5 2-1.5 2-1 4.5-5 3.5-2 2.5-2.5 0-1-14 0-4-0.5-7 0.5-22.5 0-3 1.5-8 0-3.5 1-10.5 0.5-3 1-8 0-3.5 1.5-4-1.5-3.5-2-5-5.5-0.5-1 0.5-1 4-1.5 7 0 3.5-1.5 9 0 3-1.5 12 0 3-1 8.5-0.5 3-1 11.5-0.5 3-1 6.5 0 3-1 20.5-0.5 3-1.5 15 0 2.5-1 2.5 1 4.5 0.5 9.5 4.5 1.5 1.5 1.5 2.5 0 5 1.5 2.5-0.5 1.5-1.5 1.5-3 2.5-3.5 1.5-3 0.5-5 2.5-2.5 0.5-7 4-3.5 3.5-3 0.5-4 3-3 3 0.5 0.5 5 1.5 1.5 1 2.5 0.5 3 1.5 3 1.5 2.5 2 2 1 7.5 7 3.5 2.5 3 4.5 4 8.5 0.5 2.5 1 2.5 0 2.5 1.5 3 0 4-1.5 2 0 2.5-2.5 2.5-0.5 2-3.5 3.5-0.5 2-1.5 1.5-2.5 1.5-2 0.5-4.5 2.5zM91 56l0-0.5-1 0-7-0.5-1 0.5 0.5 0.5 1 0.5zM98 61.5l3-1 6.5 0 0.5-0.5-1.5-0.5-11 0-7.5 1.5 1 0.5zM67.5 132l-1-0.5-3.5-3-3-0.5-2.5-1-0.5 0.5 0 2.5-0.5 1-1.5 0-3-1.5-2-2-2-1-2.5-2-1.5-0.5-1.5-1.5-13.5-13-2.5-2-2.5-4 0-6 0.5-2 1.5-0.5 4 0 4.5-3 2.5-2.5 3-2 3.5-3 2-1 2.5-2 2-1 1.5-1.5 1.5-3 3.5-1.5 1 0 3.5 1.5 2 2 3 2 1.5 1.5 1 2-0.5 8-0.5 1-3 1.5-4 3-2.5 3.5-1.5 0.5-2.5 2-2 1-4 2.5-0.5 1.5 0.5 0.5 2 1 6 5.5 2 1.5 3 2.5 0.5 1.5 2.5 2.5 0.5 3 3.5 4 0 1.5z"],
+ "お": ["0 0 200 200","M159 154l-0.5 0-2.5-1-2-1.5-1.5-2-2-3-2.5-3-0.5-3-1-2 0-6 0-1.5 2-5 0-0.5-1-1-3-1-3-2-4.5-2-3-2.5-2 1-2 0-0.5 0.5-0.5 8.5-2.5 5-0.5 1.5-9.5 9-2.5 0.5-1.5 1-4 1.5-7.5 0.5-1.5 1-2 0.5-3.5-1-2.5 1-1.5-0.5-0.5-1 0-4-1.5-1.5-1 0.5 0 2-0.5 1-1 0-2.5-1.5-2-1.5-2-5-2-3-2-3.5 0-3.5-1.5-2 0-3.5-1-2 1-3.5 0-14.5-0.5-1-1-0.5-1 1 0 1 0 36-2.5 5-1 2.5-2 3.5-1 2.5-0.5 0.5-1.5-1-3-3-2-4 0-3.5-2-3.5-1 0.5-4.5 4.5-1.5 0.5-2 1.5-3.5 0-2 1-2 0.5-2-0.5-2-1-3-0.5-2.5-2-3-2-1-1 0-2.5-1.5-3 0.5-8 2-3.5 1-2.5 5-5 0.5-1.5 3-4.5 5.5-5.5 0.5-1.5 2-4.5 0.5-1.5 1.5-1.5 0-1.5-0.5-1.5-2-0.5-4 2-3 2-1.5 0-3.5-3.5 0-7 3.5-3.5 3-0.5 1.5-1 7.5-0.5 1 0.5 3.5 2 1.5 1 1.5 3 1 0.5 0.5 0 0-20.5 1.5-2 0.5-3.5 2-3 1-2 4.5-4.5 4.5-0.5 3-2.5 2 0 9.5 4.5 3 1.5 1 2 2.5 2.5 1.5 3.5 0.5 4.5-0.5 2.5-2.5 2.5-2 5-1 1.5-3 1-3.5 3.5-2 0.5-4 3-2.5 2-0.5 1 0.5 0.5 2.5 0.5 1.5 1 4.5 2 4.5 4.5 1.5 3.5 0.5 12.5-0.5 1.5-1 3 0 14.5 1.5 2 0 3 2 1.5 3 3 1.5 0.5 2 1.5 1.5 0 7-3.5 1.5-1.5 2-3.5 2-2 0.5-2 1-1.5 0.5-2.5 1-1.5 0.5-4-0.5-1-1 0-3 1-4.5 0-5-3-1.5-1.5-2-3.5-0.5-3-1-2.5 0-6 2-3.5 3-3 2-1 0.5-0.5-1-1.5-4.5 0-4-1.5-4-2.5-0.5-1.5 6.5-4.5 13.5-0.5 1 0 1-1 0-1-1-1.5 0-2.5-1-3-0.5-5 1.5-3.5 0-10.5 2-3 0.5-0.5 2.5 2 2 1 1.5 1 5.5 6 1 2 2.5 3 0 1.5 0 4 0 1.5-1 2.5 0 2 0 0.5 5 0.5 1.5 0.5 3 2.5 1 2.5 1.5 1.5 1.5 0 2.5-2.5 3-0.5 1.5-1 1.5-0.5 0.5-1.5 0-4-1-3-0.5-3.5-1-1.5-0.5-2-3.5-3.5-2.5-5-3.5-4 0.5-1.5 3.5-3.5 1 0 1.5 1 2.5 0.5 3 2 2 1 6 5.5 1.5 3 0.5 2 1 2.5 0.5 16.5 0.5 0.5 2.5 0 3 2 4 3.5 2 1 2 3 0.5 1.5 2.5 5 0 9-1 2.5-0.5 2.5-3 4.5-6.5 7-0.5 3.5-1 2-0.5 2-1 1.5-0.5 2.5-1 2-0.5 4.5 0 2 1.5 2 0.5 1.5 2 2.5 0.5 1-0.5 1-2 1zM71.5 71l2-1.5 0.5-2 4-4 0-3.5-1-1-1 0-2 1.5-1.5 1.5-1.5 2.5 0 5.5 0 0.5zM149.5 114.5l4-1.5 7-7 0.5-2 1-1.5 0-7-1.5-3-3-1.5-2 0-3-1-4 1-6 5.5-0.5 2-1 1.5-0.5 4.5 0.5 4 4 4.5 3 1.5zM129.5 109l0.5-1 0.5-1.5-1.5-3.5 0-5.5 1-2 1.5-4-1-1-4.5 0-1 0.5 0 1 0 5.5 0 2.5 0 2 0 3 0 1 3 2.5zM111.5 95l-0.5-2.5-0.5-0.5-6 0-1 0.5 3.5 2zM45.5 128l6-4 1.5 0 2 1 1-0.5 0-23.5-0.5-1.5-0.5 0.5-5.5 5.5-2 3-2.5 3-0.5 3-1 1.5-0.5 2.5-2.5 5 0 3 0.5 1 1 0.5zM112 109l1-1 0-1-0.5-2.5-0.5-0.5-4 0-2 2-0.5 2 1 1z"],
+ "か": ["0 0 200 200","M163.5 156l-1.5-0.5-2.5-2-5-2-2-2-2 0-4-1-3-1.5-2.5-2-2-1-9.5-9.5-1-2-2.5-3-2.5-4-3-6-0.5-2.5-1-2.5 0-1.5 0-3 1-2 0.5-4 2.5-4 0.5-1.5 2.5-4.5 2-2 3-1.5 2-2 1-1-0.5-0.5-14.5-0.5-2.5 1-6 0.5-2 0-2-1.5-10 0-6.5 1.5-23 0-4.5 1.5-16.5 0-5-2-5-3-2-1.5 0-1.5 1-0.5 2.5-0.5 2-1 7.5-0.5 2-1 4-0.5 2-1 6.5 0 2-1.5 10.5 0 2-1.5 3.5 0 0-1-1-0.5-1.5-1.5-1.5-1.5-1.5-2-0.5-2.5-1-2 0-3.5 3-6 4-4.5 2-1.5 6-3 1 0 8 0 2 1 2.5 0.5 3.5 1.5 3.5 3.5 2 1 1.5 1 2 2 2.5 4 1.5 3.5 0 3-2 5 0.5 0.5 20 0 3.5-1 7.5 0 1 0 4.5 2.5 2.5 0.5 5 4.5 0.5 2.5 1 3 0 2.5-1.5 3 0 27-1 4.5 0 1.5 0 2 0.5 3-0.5 2.5 1 2.5 0.5 8 0.5 1 4 0 3.5 2 5 5.5 1.5 3-1 2-3 2-3.5 0-2 1zM94.5 73.5l3.5-1.5 2-1.5 1.5-2.5 0.5-2 1-2 0.5-4.5-0.5-1-5.5-2.5-5 2-2.5 0.5-1.5 1.5-0.5 1 0 6 2.5 4.5 0.5 1.5 1 0.5zM90 146l-1.5 0-1.5-1.5-5 0-3.5-1.5-1.5-1.5-3-3.5-0.5-4-0.5-1.5 0.5-2.5-0.5-0.5-1.5 1.5-1 2-5 5-4 2.5-5 0-2 1-2.5 0.5-2.5 1-4.5 0.5-2 0.5-3-0.5-6.5-0.5-1.5-1-2.5-0.5-1-0.5-1.5-1.5 0-4.5 0-1.5 1.5-1.5 2.5-1 3.5-3 2.5-1 1 0 1.5 1.5 4.5 0 9.5-4.5 5.5-5.5 1.5-2.5 0.5-2-0.5-1.5-4-4-3-1-2.5-1-5 0-3 3-1.5 2-4 1.5-1 0-3-2-2-1-3-2.5-0.5-2-2-2.5-1-3 0.5-1.5 2.5-2.5 1-2 4.5-3.5 10.5 0 2.5 1.5 5 0 9 4.5 4 3.5 4.5 3.5 1.5 2 0.5 1.5 4 7.5 0.5 3.5-0.5 2.5 0.5 4 6-4 2.5-0.5 2.5-1 5 0 1.5 1 2.5 0.5 4.5 2.5 2.5 0 0.5-0.5 0.5-2.5 1-2 0.5-2 1-2 0-3.5-0.5-1-4-4.5-3.5-1.5-4.5 0-1 0.5-2.5 2-1.5 2-1 2-1.5 2-1.5 0-3.5-1.5-1.5-2-0.5-1.5-1-1.5 0-1 0.5-1 4.5-4.5 1.5-1 3-0.5 1.5-1 5-0.5 3-1 3 0 2 0 8 4.5 1 2 2 2.5 2 4.5 1 1 0.5 3 1 2.5 0 4-1 2-0.5 3-1 1.5-1 2.5 0 1 3 2.5 4 2 3 2 2 1 2.5 3 0.5 1.5 0 1.5-2.5 2-2 0-2-1-4-0.5-1.5-1-3-0.5-3-1.5-2.5-2-1-0.5-3.5 1.5-2.5 2.5-2 1.5-2.5 0.5-1.5 1-2.5 0.5-1.5 1zM146.5 131.5l0-1-0.5-2.5-0.5-16-1-3 0-2 0-10.5-0.5-1-1-0.5-5 3-4.5 4.5-1.5 3.5 0 8.5 1 2.5 0.5 2.5 2.5 2.5 0.5 2.5 4.5 4 4 3zM91.5 135.5l1-1 2-0.5 1-1 1-1-0.5-1-4.5-2-1.5 0.5-1.5 1-2 2 0.5 1.5 1.5 1.5z"],
+ "き": ["0 0 200 200","M141 146.5l-7.5-0.5-5-2.5-2-1.5-1.5-1-1.5-1.5-2.5-3.5-0.5-2.5-1-1.5 0-3 1-1 1 0 1 1.5 0.5 0 0-5 0.5-1 1 0.5 3 2.5 10.5 5 2-1 2 0 1.5-1 2-0.5 6-4 1.5-3.5 0-3.5-3.5-6-8.5-8.5-10-5-1.5-0.5-2-1-2 0-3-1.5-2.5-1.5-1.5-1.5-1-4 1-5.5 2.5-2.5 2.5-1 10-10 0-1-0.5-1-4.5-0.5-2.5-1-11-0.5-3 0-1 0 0 1 1.5 0.5 2.5 2.5 1.5 3.5-0.5 5.5-1 2 0 2.5-1 2-0.5 2.5-0.5 1.5-0.5 3 0.5 1 5.5 5.5 0.5 4-1 0.5-4 0-2.5-1-2-0.5-1.5 0.5-0.5 3-3.5 7-2.5 3.5-2 2.5-1.5 2.5-6 6.5-1.5 0.5-2 0-1.5 1-1.5 2-1.5 0.5-0.5 0 0-0.5 1.5-2 0-2-5 5-0.5 0-0.5-1 0.5-1 2.5-3 0.5-1.5 2-2 2-4 1.5-2 8.5-17.5 1-3.5-1-1-2-1-2-2.5-1 0-0.5 0.5 0 2.5-1 1.5-0.5 2.5-1 2.5-2.5 5-2 2-0.5 1.5-2.5 4-8.5 8.5-0.5 0-0.5-1 0-1 1-1-4.5 4-2 1-1.5 1.5-1 0.5-1.5-1-1 0-1.5 2-1.5 4.5-2 0-1.5 1-1-0.5 0.5-1 3-3.5 0.5-1.5 3-3 0.5-1.5 2-2.5 1.5-2.5 2-2 0.5-1.5 3-4.5 4-7.5 0-2 2.5-4 0-2.5 1-3.5 1-1.5 0.5-6.5 1-2 0-4 1-2 0-3.5 1-2-1-1-2 0.5-7 0-1 0.5-0.5 1 2 2 1.5 3 0 3-1 2-1 3-0.5 3-2.5 5-2 2-1.5 4-3 3-0.5 1.5-3 3-2 3-8.5 8.5-3 2-3 3-2 1-3 2.5-5.5 3-1-0.5 0-0.5 3-3 0.5-2 4-4 0-1-1.5 0.5-4 3.5-2 0-1.5 0.5-1.5 0.5-3.5 2-0.5 0 0-0.5 2-2.5 2-1 1-1 13-13 1-2 5.5-7 5-9.5 0-2.5 2-3.5 0.5-3.5 1-1.5 0-2 1-1.5 0.5-1.5-0.5-1-0.5-0.5-4.5 0-3.5 1.5-4 2-3 0.5-2 1-4 0-2.5 0.5-4-2-2.5-2.5-0.5-1.5-2-2.5 0-1.5 3.5-3.5 2.5-0.5 2-1 3 1 15.5 0 6.5-1 20.5 0 3.5-1.5 10 0 3.5-1 15.5 0 3-1 2.5-0.5 15.5 0 3.5-1 9 0 2 1 2.5 0.5 7.5 3.5 1.5 2.5 0.5 1 0 4.5-1.5 2.5-3.5 3.5-2 1-3 3-3 1.5-2 2-4 2-3 2.5-0.5 1 0.5 0.5 2 0 2 1 2 0.5 2 0.5 2 0.5 6.5 3.5 2 2 2 1 3 2.5 1.5 1 1.5 1 2 2.5 1 2 3 3 1.5 4 2 2 1.5 5 2.5 3 0 4-1.5 3-2 2-1.5 2.5-6 6-2 1.5-2.5 0.5-5.5 3.5-3 0-2.5 1-6.5 0zM100 87l1.5-1.5 0-6 1.5-2 0-9.5 0.5-2-0.5-1.5 1.5-2-1-0.5-2.5 0.5-2-0.5-6.5 0.5-0.5 0.5 0 1 2.5 4 1.5 5.5-0.5 4-1 2 0 3-1 2 0 1.5 0.5 0.5 2-0.5 2.5 1zM114 64.5l4-1.5 5.5 0 0.5-0.5-1-0.5-12 0-0.5 0.5 0.5 0.5 2 1zM81 65.5l1-1.5-0.5-0.5-4.5 0-1.5 1 0 0.5 1 0.5zM37.5 120.5l2-2.5-2.5 1.5 0 1zM67.5 120.5l1.5-1.5-0.5-1-0.5 0-1.5 1.5 0.5 1zM126 135.5l0.5-1-0.5-1-1.5-0.5-1 0.5-0.5 0.5 1 1z"],
+ "く": ["0 0 200 200","M92 154.5l-12.5 0-1-1 0-1.5 1.5-3 2.5-1.5 0.5-5.5 1.5-2.5 3-3 1-2.5 0.5-2 3-4.5 0-2.5 1.5-2 0.5-2 1-1.5 0.5-2.5 2.5-3.5 0.5-4.5 1-1.5 0.5-2.5 1-2 0.5-5 1-2.5 0.5-3.5 1-2.5 0.5-3 1.5-2.5 0-5 1-2 0.5-2.5 1.5-2.5 0.5-3-0.5-1.5-1-0.5-2.5-0.5-2.5 0.5-6 0-5.5 2-0.5 0.5 1 2.5 0.5 3-3 5-0.5 2-1 2.5-0.5 3-1 1.5-0.5 2-2 2-1.5 0.5-1.5-1.5-0.5 0-2 3.5 0 5 1 3-0.5 2-2 3-0.5 5 1 6 1.5 0 1.5 1 2 4-2 2-1.5 0-0.5-0.5 0-0.5 1.5-1 0-0.5-0.5-1-0.5 0-3.5 3 0 1 0 7.5-1.5 2.5-0.5 2.5-1 2-0.5 3-2.5 3-2 5-1 0-1.5-1-2.5 0-1-0.5-2-5-1-1.5-0.5-1.5-1-1.5-0.5-8 1-2.5 0-0.5-1.5-0.5-8.5 0-2.5-1.5-3-0.5-7-6.5-4.5-7.5-1.5-5 0-8.5 3-5 0.5-2 1-1.5 0.5-1.5 1-1.5 0-4 1.5-2 0.5-3.5 1-1.5 0.5-4-0.5-0.5-3-0.5-2.5-1.5-6-6.5-1-2-1-1.5 0-3.5 2.5-1 2.5-2 1.5-0.5 4.5 0 3 1.5 6.5 0 3.5 1.5 8 0 2.5-0.5 2 0 6-2.5 10 0 2.5-1.5 1.5 0 11.5 0 3 0 1.5-0.5 2.5-1 8.5-0.5 3-1 6-0.5 3.5-1 7.5-0.5 4-1.5 10 0 4-1.5 3.5 0.5 5 2.5 5 2 3 3.5 1 2 2.5 2.5 2.5 5 0.5 2 0.5 5.5 1.5 2.5 0 23 1.5 3 0 10.5 0.5 2.5-0.5 2.5 0 4.5 1.5 3.5 0 4.5 1 2.5 0.5 5.5-0.5 5.5-3 7-2.5 1.5-1.5 2-1 0.5-1.5-0.5-5.5-4.5-3-7.5-0.5-5 1.5-3.5-1-3-0.5-3 2-3.5 0-3.5 0.5-0.5 0.5 0.5 0.5 2 1 1.5 3 1 1 0 1-1 0-4-1.5-2.5 0-1.5 0-4 0.5-3-1-1.5-0.5 0-0.5 1 0 11 0.5 2 0 0.5-1-0.5-1-1.5-0.5-16 1.5-3-1-3-0.5 0-0.5 0.5-1 9.5-0.5 0.5-0.5 0-1.5-1.5-0.5-8.5-1.5-3 0-7.5-1.5-3.5 0-10-1.5-4-1.5-0.5-7.5 0-4.5-0.5-9.5 0.5-6-1.5-1 0.5 0 1.5 7 8 0.5 4 1 2 0.5 4 1 2 0.5 3.5 1 2 0.5 2 1 1.5 0.5 2 1 2.5 0.5 3 1.5 2 0 3 1.5 2 0 2.5 3 5 0.5 3 1 2.5 0 3 1.5 2 0.5 3 2.5 5 0.5 2.5 1 2.5 0 1-1 1-2-1-2.5-4.5-1-3-0.5 0-0.5 0.5 0 1.5 1.5 2 0.5 3.5 1 2 0 4-0.5 0.5-0.5 0-2.5-2.5-2-0.5-2-1.5-0.5-1.5 0.5-2.5 2 0.5 0.5-0.5 0-0.5-1-3.5-0.5-2-1-1.5-0.5-2.5-1-2-0.5-3-0.5 0-0.5 0 0 2.5 1 2.5 0.5 3.5 1.5 2.5-0.5 3-0.5 0-0.5-0.5-0.5-3-1.5-2.5-1 0-1 1-0.5-0.5-1.5-2.5-0.5-3-1.5-1.5 0-1.5-1.5-1.5-0.5-1.5-1-2-0.5-2.5-1-2-0.5-2.5-1-2-0.5-3-1-1.5-2-5.5-0.5-0.5-2 4.5 0 3-1.5 2 0 2.5-1.5 2-0.5 4-1.5 5-2.5 4.5-0.5 2-1 1.5-0.5 3-2 4-2 3.5-0.5 1.5-2.5 3.5-1.5 1.5-2 1-3.5 3.5zM97.5 55.5l0 0 0-0.5-1.5-0.5-1 0-0.5 0.5 0.5 0.5zM62.5 66.5l0.5-1 0-1.5 2-1.5 0.5-1-1-0.5-3.5-0.5-2.5 0.5 0.5 1 2.5 0 1 1 0 0.5-1.5 1-0.5 1 0.5 1zM64 109l0.5-0.5 0-4 1-1.5 0.5-3 1.5-2.5 0-12.5 1.5-4 0-9.5-0.5-1-1-0.5-7.5 0-1 0.5-0.5 0.5 0 5.5-1.5 2-0.5 1.5-2.5 3-0.5 2-4 4-1.5 3-0.5 3.5-2.5 6 3.5 3.5 2.5 0.5 2.5 1 3.5 0.5 2 1 2.5 0.5zM45 91l1-1.5-0.5-0.5-0.5 0-1 0.5-0.5 1 0.5 0.5zM168.5 108l0.5-1 0-3-0.5-1-0.5 0-1.5 1-1 2zM107 107.5l1.5-3-0.5 0-1.5 1.5 0 1zM72 112l0-4 0-0.5-0.5 0-0.5 0.5-0.5 3 0.5 1zM168.5 117l0.5-1 0-4.5-0.5-1-0.5 0 0 1 0 4.5 0 0.5z"],
+ "け": ["0 0 200 200","M172.5 149.5l-3.5 0-1.5-1-2 0-1.5-1-2 1-1 0-6.5-3.5-1.5-1.5-4-1.5-2.5-3-3.5-1.5-12-11.5-1.5-2.5-1.5-2-1.5-3.5-2-2-4.5-8.5-2-6-1-5 0-17 1-1.5 0-2.5 1-1.5 0-1.5 2.5-4.5 1.5-2.5 0-1-40 0-2.5 1-7.5 0-2 1-6.5 0-2.5 1-9 0-4 1-6 0-2 1-3 0-2 1-3 0-5.5-2-3-3.5-1.5-2.5 0-5.5 2-0.5 1-2.5 2-1.5 3-1 2.5 1 5 0 3 1 37 0 2.5-1 3.5 0 2.5 0 2 1 5 0 7-1 26.5 0 2.5-1 3-0.5 2-0.5 2-0.5 4 2 2 0.5 4.5 2 1.5 3.5 0 1.5-1 1.5 0 3.5-6 6.5-2.5 3-2 4.5 0 3-1 2-0.5 10.5 3.5 7 0 2 3 4.5 0.5 2 2 3.5 4 4 1.5 2.5 6 6 5 3 6 5.5 2.5 2 10 5 0 4-2-0.5-3-0.5-1.5-1-2 0.5-1 0.5-2 0-0.5-0.5 0.5 0 1.5-0.5-0.5-1.5-1-0.5-4 0-1.5-0.5 0 0.5 5.5 5 1.5 0.5 3 2 0 0.5zM123.5 86l1-0.5 1.5 0 1.5-1.5 0-3.5-0.5-1 0 0.5-0.5 4-1 0.5-2-0.5-0.5 2zM48 128l-1 0-2-1-5.5-3-3.5-5-0.5-3-0.5-1 0-1.5 1.5-4 0.5-2 1.5-1.5 8-3.5 3.5 0 3-1 11 0 0.5-0.5 1-3.5 0-1-2-0.5-4.5 0.5-3.5 2-4 1-1.5 1-1.5 0-2 1-3.5 0-2.5-1.5-4.5-4.5 0-1 0-1 3.5-2.5 10.5-5.5 2.5 0 1.5-1 1.5-0.5 1.5-0.5 2-0.5 3.5-2 2 1 1.5 0.5 1.5 0.5 3 0.5 5.5 4 1.5 0.5 4 5.5 0.5 3.5-2 4-0.5 2-2.5 3.5 1.5 0 2-0.5 6-1.5 1.5-0.5 1.5 0-2 1.5-3.5 0.5 0 1 0.5 1.5-2 2 0 0.5 1 0 2.5-1.5 0.5-1.5 1.5-1 2-1 2-0.5 4.5-2.5 1.5-0.5 1 0.5-2 1.5 0 1 0 0.5 0 1-2 0.5-1.5-0.5-2 0.5-1 1 0.5 0.5 3.5-1 0 0.5-1 1.5-2.5 2-5.5 2.5-2 2-1.5 0-3.5 2-2.5 0.5-1 0.5-2.5 0.5-4 2-2 0-1.5 1-2 0-1 1-3 0-1.5 1-2 0-1 1-3 0.5zM139.5 124.5l0-0.5-1.5-2.5-1-1-1-2.5-3.5-4.5 0-2-1 0.5-1-1 0-0.5 1-1 0-1-1-2-1.5-0.5 0.5-2.5-2-1.5-1-2.5 0-2.5-2-3.5-0.5 0-1.5 3 0 1.5 1 1.5 0 1.5-0.5 0.5-1.5-0.5 0 1 1.5 1.5 1.5-1.5 1 0-0.5 2.5-1.5 0.5 0 1.5 0.5 0 1-1 1.5 0.5 0.5 2.5 2.5 4 0.5 2.5 1.5 1.5 2 3.5 5 4.5zM125 111.5l0.5-2.5-0.5-0.5-0.5 2.5zM58 110.5l1.5-0.5 2.5 0 0-0.5-3-0.5-1.5 1 0 0.5zM142.5 117l1.5-1 0-0.5-4-4-1-0.5-0.5 0.5 1 2.5 1.5 1.5 1 1.5zM129 117.5l0-1-1-1 0 1.5zM146.5 120.5l0-1 0-0.5-1.5 0 0 0.5zM135 124.5l-2-3.5-1-0.5-0.5 1 0.5 1zM157.5 129.5l-0.5-2-1.5-0.5-2.5-2.5-1.5-1-2-0.5 0.5 1 3.5 3.5 3 2.5zM152.5 137l0.5-0.5 0-1-2.5-0.5-1 0 1 2z"],
+ "こ": ["0 0 200 200","M33.5 83l-1.5 0-5.5-3-1.5-1.5-1.5-2.5 0-1.5 1-2.5 0.5-5.5 0-1 6.5-6.5 3-0.5 2.5-1 4.5 0 2 1 1 0.5 57 0 4-1.5 18 0 3-1 22 0 2-1.5 2 0 5 1.5 1.5 1 5.5 0.5 1.5 1.5 1 3.5 0 1-2 2-2.5 1-2.5 2.5 0 2 0.5 2-1 0.5-33.5 0-1.5 0-2-1-1.5 0-3.5 0.5-2-0.5-18.5 0-4.5 1-3-1-2.5 1-5.5 0-2.5 1-2 0.5-8 0-2.5 1-6.5 0-2.5 1.5-5 0-2.5 1-3 0.5-1.5 1-6 0-4.5 2.5zM111.5 65.5l2-0.5 0.5-0.5-0.5-0.5-12-0.5-4 0.5-8 0-1 0.5 0 0.5 1 0zM96 71l2.5-1 1.5-1 5 0 1-0.5-0.5-0.5-6-0.5-3.5-1-3.5 0-2.5 1-3 0.5-11.5 0-1 0.5 0 0.5 0.5 0 6 0 7 0 2.5 0.5 1.5-0.5 2 2zM84.5 71.5l1.5-0.5-0.5-0.5-4 0-0.5 0.5 0.5 0.5zM147.5 138l-4.5-1-5.5-2.5-5-5.5-1.5-3-0.5-3.5-2-4.5-0.5-9-2-2-2 1-3 0.5-6.5 7 0 7 2 2 2 1 1.5 0.5 0.5 0.5 0 2.5-0.5 2.5 0 1.5 0 0.5-1.5 1-2.5 0-3.5-1.5-4-2.5-2.5-2.5-4.5-8.5 0-2.5-0.5-2 0.5-2 0-3 1.5-4 2-3 3.5-3.5 1.5-0.5 5-3.5 2.5-0.5 1.5-1 5.5 0 2 1 2.5 0.5 2 2 2 0.5 7.5 6 1.5 3.5 0 5-1 2.5 0 2.5-1 1.5-0.5 3.5-1 1.5 0 1 2 1.5 4 0.5 6-3 1-1 2-3 3.5-3.5 2.5-6 0-7-1-1-0.5-1.5-1-1.5-3-2.5-3-2-0.5-1.5 0.5-1 1.5-2 2 0 2.5 1 6 0 3 2 7 7 2 3.5 0 2 1 2 0 3.5 0 1.5-1 3.5-3.5 4.5-0.5 2-6.5 6-4 2-2.5 2-1.5 0.5-2.5 2-2.5 1.5zM55.5 144.5l-3.5 0-5.5-2.5-2.5-2.5-2.5-4-2.5-5.5-1.5-6-1-1.5-0.5-2.5-2-3.5-1.5-3.5 0-7.5-1.5-2 0-2 1.5-3 2.5-2.5 3-1 2.5-1.5 3 2 5.5 0 2.5-1.5 11.5 0 3-1 3.5-0.5 1.5-1 1 0 7 6.5 1.5 3 0.5 4-1.5 1.5 0 2 0.5 1 1.5 2.5 1.5 0.5 5.5 1 2 3 0 17.5-3 3-3.5 1.5-4 0-2.5 1-2.5 0.5-2 1-4.5 0-1.5 1-3.5 0.5-2 1-3.5 0zM51.5 126.5l1.5-1 5 0 2.5-1 4 0 2-1.5 7 0 0.5-3 1-2 0-11 0-1-1-0.5-4 0.5-1.5 1-3.5 0-2 1-3 0.5-2 1-2 0-1.5 1-2.5 0.5-0.5 1 0 9.5-1 4 0 1z"],
+ "さ": ["0 0 200 200","M172.5 140l-4.5-2.5-1.5-1.5-1-1.5-1.5-3.5-1-1.5-1 0-1 0-1 0-7-7-1-1.5-1-1.5-1.5-2-0.5-1.5-3-4-1.5 1.5-5 8.5-2.5 2.5-0.5 1.5-2.5 2.5-1.5 0.5-6.5 5-1.5 0-1-0.5 0-0.5 1-2-0.5-0.5 0 0-3.5 2.5-1.5 0.5-1 1.5-2 0.5-3 3-0.5-0.5-5-4.5-2-3-1-1-0.5 0-3.5 2-7 0-1.5-0.5-4-3.5-1-2-1.5-2.5-0.5-2-0.5 0-1.5 1-0.5 3.5-1 2-0.5 3.5-3.5 4-2.5 0-3-1.5-3-3 0-7 1-1.5 1-3-2 0-5.5-2.5-3-3-1-2-0.5-4-0.5-2 0.5-2.5 0-2-2 4.5 0.5 3-0.5 2 0 8.5 0.5 1.5-0.5 1.5 2 2.5 0.5 2.5 1.5 1.5 1.5 1 0.5 1 0 6-1.5 3-1 0.5-3-0.5-1-2-2.5-2-1.5-3-1-1-0.5 0.5-4.5 4-3.5 1.5-4.5 0-3.5-1.5-7.5-7.5-4-8 0-4 0-1.5 1-1.5 0.5-3 2-2 0.5-1.5 1.5-2 2.5-2 2.5-0.5 1.5-1 4 0 6.5 3.5 0.5-0.5 0.5-2-1.5-2.5 0-4.5-1-2-0.5 0-1.5 1-2 0-3 2-1 0-3-1-2-2.5-0.5-1.5 1.5-3 3-2.5 2-0.5 4.5-2 2.5-0.5 3 0.5 5 2.5 4 4 2.5 5.5 0.5 4 0.5 0.5 4.5-9 2-2 1.5-4 1.5-0.5 2 0.5 3.5 3.5 0.5 4.5-0.5 1-2 2-1 3-0.5 2-1 1.5 0 2-1 2 0 2.5 0.5 1 3.5 0.5 1.5-1 0.5-3 2-4 0-2.5 1.5-1.5 0-3 2-3 1.5-3.5 0-4 1-0.5 1 0 5.5 5.5 1 1.5 0.5 1.5 0 2-2.5 4-0.5 2-0.5 1.5-0.5 3-1 1.5 0 2.5-1 1.5 0 1 0.5 0 1-1 2.5-4 1-1.5 1.5-0.5 3.5-3 1.5-0.5 5 0 0.5-4.5 1.5-3.5 7-7.5 1 0 4.5 2.5 1.5 1 1.5 2 0 2-2 3-2.5 4-0.5 2-1 1 0 2-1 2-0.5 4 0.5 2.5 0 6.5 1 2 0 3 1.5 3 1 0.5 5.5-5.5 5-7.5 0.5-1.5 2-2 0.5-2 2-2 1-1.5 1.5-2 1.5-4 1-1 0.5-4 3-3 1.5-3 0-2.5 1-1 0.5-2.5 1-1.5 0-3 1-2-1-1-1.5-0.5-33.5 0-3 0.5-2.5-0.5-3 1-14 0.5-2.5 1-3 0-1.5 1-3.5 0.5-3.5 1-7.5 0-2.5 1-25 0-1-0.5-4-2.5-1.5-4.5 0-5 1-2 0.5-3 1.5-2 5-2.5 2.5-0.5 2.5-1 1.5 0.5 0.5 1.5 2 1-1 2.5 0 1 0.5 1 3 0 2.5 1 8.5 0.5 4 1 20 0 4-1 5-0.5 1.5-0.5 10-0.5 2.5-1 10-0.5 3-1 9.5 0 3-1 9-0.5 5-2 1 0 2 2 2 0.5 3 1 4 4.5 0.5 1 2 4 0.5 4-2.5 4.5-0.5 2.5-2 2.5-1 2.5-0.5 2-3.5 5.5 0 3 4.5 7 0.5 2 3 3.5 1 3 2 3.5 2 2 2 4 2 2-0.5 2 2 2 1 2 0.5 2 2.5 3.5 0 1-1.5 0zM99 121l2-1.5 1-4 0-3-1.5-1.5-4 2.5-2 2-0.5 1 0 3.5 0.5 1 1 0.5zM41.5 124l3.5-0.5 1.5-1 0.5-1-0.5-6.5-2-2.5-1-0.5-3 0-3 1.5-1.5 1 0 2-1 2 0 1 1.5 2.5 3 1.5z"],
+ "し": ["0 0 200 200","M99.5 166.5l-3 0-3.5-3-4-1-7.5-1-14-3.5-11.5-5-5-3.5-8-5.5-5.5-5-5.5-8-3-6-2.5-6-2.5-10 0-2.5 0.5-6 1-3 3-5 7-9.5 7-6 6.5-1.5 1.5-0.5 4.5 1 7 0.5 5 1 2.5 0.5 5.5-0.5 1-0.5 0.5-1-0.5-2.5-3-7-0.5-8-0.5-2-2.5-1-10-0.5-4-1-5-2.5-2-2-1.5-2.5 0.5-2 2-2.5 3.5-2 14-4 14.5-0.5 7-1.5 14.5 0 7-1.5 8.5 0 5 1 3 0.5 14.5 0 6-1 11.5 3.5 3 2 7 5 3.5 3 2.5 5 0.5 4.5-0.5 2.5-2 5.5-2 6.5-0.5 4.5 1 3.5 0 2-2 4-2.5 10.5-2.5 5.5-1 5-2 5-3.5 3-3 4.5-2 5 0 2.5 2 4.5-1 3-2.5 4.5-6 8-2 1.5-5.5 4-9 4.5-6.5 2-12 3.5-6 1-1.5 1-1.5 2zM110.5 76l1.5 0 1.5-1 0.5-1 0-1-1.5-9.5 0-5.5-1.5-4.5-2-1.5-3.5 0-9 2-1 1-0.5 1 0 8.5-2.5 7-0.5 2 0.5 1 1.5 1 2 0.5zM136.5 71l4.5-1.5 6 0 2-1.5 1-2-0.5-9-0.5-1.5-1-1.5-4-1.5-3-0.5-4.5 0-2 1.5-0.5 2 0 5.5-2.5 6.5 0 1.5 0.5 1 1 1zM111 143.5l9.5-2 5-0.5 1 0 5.5-6.5 5-2 4.5-4.5 1-1.5 2-8 3-5 2-6 0-15.5-0.5-1.5-0.5-1.5-1-1-2-0.5-6.5-1-5-1-11-0.5-5-1-3.5-0.5-20 0-8.5 2.5-7-0.5-7.5 2-1 1 0 1 2.5 4.5 0 3-1 3-3.5 4.5-2.5 5-0.5 2.5-0.5 3 0.5 4.5 1.5 4.5 4 7 2.5 2.5 5.5 3 4 3.5 2 1 8 1.5 11 0.5 5 0.5zM111 136.5l-3.5 0.5-3-0.5-5-1.5-2.5-1.5-2.5-2.5-1.5-2.5-2.5-5.5-1-3.5 0-3 0.5-2.5 4-8 6-5.5 5-3.5 3-0.5 2.5 0 5.5 2 3 1.5 2.5 2 3.5 3.5 2 2.5 1 3 2 6-0.5 2-0.5 2-4 7.5-2 2.5-2.5 2zM80 152l1.5-0.5 0-0.5-3.5-3-4-1.5-1 0-1 0.5 0 2 1.5 1.5 4 1.5z"],
+ "す": ["0 0 200 200","M62.5 161l-6-0.5-2.5-1-3.5-0.5-3.5-2.5-2-1-4-3.5-2.5-1-1.5-1.5-3-3-5-8 0-3-1.5-2 0-4-1.5-2-1-3 0.5-0.5 1 0 4.5 2.5 3.5 0.5 3 1.5 2 2 1 2 3 3 7 3.5 4-0.5 3.5-3.5 0-10.5 0.5-3-0.5-2 0-5.5-1-0.5-2 1-1.5 0-6.5 0-3.5-2-1.5-1.5-4.5-4.5-1-1.5 0.5-3.5 3.5-4 14.5 0 1-0.5 0.5-0.5 0-2.5-1-2.5-0.5-6-0.5-1-3-2-3.5-0.5-1-1-5-2-3-2.5-3-2-1-1.5 0.5-1 0.5-0.5 6-0.5 2-1 4-0.5 2.5-1 5-0.5 2-1.5 0-1-1-2 0-2.5 0.5-1.5 1-1.5 0-1-4-4.5-0.5-3.5-1.5-1.5 0-6.5 0.5-1.5 1.5-0.5 1 0.5 0.5 4.5 0.5 1 4 0 2.5 1.5 3.5 0.5 2.5 1.5 8 7.5 1.5 2 0.5 1.5 0 4 0.5 1 4.5 2 7 0 4-1.5 12.5 0 1.5-0.5 0.5-0.5 0-2.5 1.5-2.5 0-4.5-1-1-4.5 0-3.5 1.5-4.5 2.5-5.5 0-1-0.5-0.5-0.5 3-5 3.5-2.5 2-2 3.5-0.5 2-1 3-1.5 1.5 0 3 1 4.5 0.5 3 2.5 2.5 1 4.5 4.5 0.5 2 2.5 2.5 0.5 2 2 3.5 6.5 0 3 1.5 2.5 0.5 4.5 2.5 2.5 0.5 2.5 2.5 1.5 1 2 1 2 5.5 3 4.5 0 5-0.5 1-4 4.5 0 3-0.5 1-4.5 4.5-4 1.5-1.5 0-2.5-1-1.5 2.5-1.5 0-1-0.5-1-2-2-1-1-1.5 1-3.5 1-1 2-5 1-1.5 0.5-3 1-1.5 0-0.5-1.5-2.5-1.5-0.5-6-0.5-1.5 0.5-1 0.5 0 1.5 0.5 2-0.5 3 0 9.5-1 3.5 1 0.5 2.5 1.5 0.5 1.5-0.5 1.5-2.5 1.5-1.5 1 0 1 1 3 0.5 11 1 3-1 3 0 3.5 1 2.5 0.5 2.5 0.5 0.5 5 2 9 0 6.5-3.5 7-7 3.5-1 1.5-1.5 2.5-5 1.5-2 0.5 0 0.5 1.5 0.5 5.5 4 8 0.5 2.5-2.5 3.5-3.5 3-2.5 5-4 4.5-8.5 4-1.5 1-3.5 0.5-2 1-2 0-1.5 0-2-1-3-0.5-4.5-2.5-2.5-0.5-2.5-1.5-4.5-5-1-2-2.5-2.5-0.5-3-3-4-5.5-10.5-0.5-3-1.5-2.5 0-12-0.5-2-1.5-1-2.5 0-2-1.5-3-0.5-1-0.5 0-1.5-0.5-1-2-1-2 0-0.5 0-0.5 0.5 3.5 1 1 1.5-1 1-1.5 0.5-2.5-0.5-1.5 0-5.5 3-6 0.5-3 1.5-5 0-1 0.5-1 1-0.5 2.5 0 4 1.5 2 0 3 0.5 2.5 1 2 0.5 3 1.5 2 0 3 1.5 2.5 0 9-1.5 2-0.5 3.5-1.5 1.5-3 3-2.5 2-2.5 0.5-1.5 1zM109 101l1.5-1.5 0.5-2.5-0.5-14.5-0.5-1-1-0.5-7.5 0-4 1.5-14 0-2.5 0.5-2 0-2 2.5 0 3.5-1.5 2-0.5 2-1 2.5 0 1 1 1 5 0 3 1.5 21.5 0 1.5 0.5 1.5 1.5zM69 125l0.5-7-0.5-3.5-1-2-1-0.5-1 1 0 3.5-1 2-0.5 1 2 4 1.5 1.5z"],
+ "せ": ["0 0 200 200","M88 154.5l-28.5 0-1 0-2-1.5-3-0.5-4.5-2.5-3.5-2.5-3-1-12.5-13-1-2.5-1.5-2-0.5-3.5-1.5-2.5 0-1.5 1.5-4 0-13 2-6 0-5.5 2-3.5 0-7 1.5-2.5 0.5-2.5 1.5-2.5 0.5-2.5 3.5-4 0-3.5 1.5-2 0.5-3.5 1.5-2.5 0.5-4 1.5-3 0.5-2.5 0.5-0.5 0.5 0 2 2 1 3 1.5 1.5 0.5 2.5 3 3 0.5 5.5 1.5 2.5 0.5 6.5 0 54 0 1.5 1.5 0.5 4 0.5 3.5 1.5 20.5 0 7.5 1 4 1 2.5 0 0.5-1-0.5-1-1.5-1-2-0.5-3.5-2.5-4.5-3.5-2-2-1-2.5-3-3.5 0-4.5 0.5-2 2.5-1 3.5 1 3.5 3 2.5 1 3.5 2.5 3.5 1 2.5 1.5 6.5 0 3.5-1.5 2.5-0.5 2.5-1.5 2-0.5 5-3 2.5-1 4-4 0-2 0-1.5-2.5-2.5-6-4-10 0-1 0-2.5 1.5-3 0.5-2 1.5-3.5 0.5-6 3-3.5 0.5-2.5 1.5-8 0.5-2.5 1-1.5 0.5-5.5 0-1.5-0.5-2-2.5-0.5-5 3.5-6 0.5-2 1-1 2.5-1.5 4-2 3-1 1.5-1 6-2.5 1.5-1.5 2.5-0.5 2.5-1 3-0.5 2.5-1.5 3-0.5 2-1.5 3-1 3 0 1-1 0.5-1-0.5-0.5-1.5 0-33-0.5-3-1.5-5-0.5-2.5-2-0.5-0.5 0.5-1 4-3.5 2.5-1 2.5-1 6-0.5 3.5-1.5 9.5-0.5 4.5-1.5 14 0 3.5-2 6.5 0 3-1.5 2.5-0.5 11 0 2.5 0.5 3.5 3 3 1 3.5 4 1 2.5 1.5 2.5 0 2-0.5 1.5-3 1-5 4.5-4 1-1.5 1-2.5 1-2 1-3 0.5-2 1.5-2.5 0.5-2 1.5-3 0.5-2.5 1.5-3.5 0.5-1.5 0.5-0.5 1.5 0.5 0.5 1 0 2.5-1 2.5 1 4 0.5 2.5 1.5 4 0.5 2 1.5 2.5 0.5 6.5 5 3 1 3.5 3.5 1 2.5 3 3.5 0.5 1.5 0 6-2.5 2.5-8 8-6.5 4-3 0.5-1.5 1-2.5 1-2 1-3 0.5-0.5 1 1.5 0.5 12 0 1 0.5 0 0.5-1 1.5 0 0.5 1 0.5 7 0.5 1.5-0.5 1.5-1.5 1.5 0 2.5 1.5 4.5 0.5 3 1.5 7 0.5 2.5 2 0 1-3 1.5-0.5 2.5-1.5 0.5-6.5 0-4-1.5-3 1-1 0-3-0.5-2-1.5-3 0.5-13.5 0-4.5 2-7.5 0-4 1.5-7 0.5-4 1.5-12.5 0.5-3 1.5zM150 145.5l1-0.5 0-1-1-0.5-1.5 0.5 0 1 1 0.5z"],
+ "そ": ["0 0 200 200","M47.5 142l-8-0.5-6-2.5-3-3.5-3-4-0.5-2.5-2-4-0.5-2.5-1-2 0-1.5 1-0.5 1 1.5 1.5 2 0.5 0 1.5-1 2.5 1 4.5 5.5 4.5 1.5 2-1 2.5 0 1.5-1.5 1.5-1.5 1.5-5-0.5-1-2-2.5-1.5-2.5-2.5-2.5-2.5-0.5-4-2-2.5-0.5-1-0.5-1.5-1.5-4.5-4.5-2-4-1.5-3.5 0-4.5 2.5-6 4.5-3.5 2-0.5 4.5-2.5 3.5-0.5-0.5 0-3-0.5-1.5-1-2.5 1-2.5-3-1.5-1-1.5-3 0-1 1.5-1.5 5.5-2.5 2-0.5 2-1 19.5 0 6-1 4.5 0 3 1 3.5-1.5 15 0 4.5-1 21.5 0 3.5-1.5 15 0 2.5-1 2.5 0 4 1 2-1 5 0 4 2 2.5 0.5 3 1.5 1 1.5 0.5 1.5-2.5 2.5 0 2 0.5 1.5 0 0.5-3 3.5-2.5 1-1 1 13.5 14 2 0.5 3.5 3 2 0.5 0.5 0.5 0.5 1.5-0.5 1.5-1.5 0-3.5 0.5-1.5 2-3.5 0-2.5-1-2.5 0-5-3-7-6.5-2-1.5-2-2.5-7.5-7.5-2-4.5-6-0.5-0.5 1 19 19 0.5 2 3 3 1 2 4.5 4.5 1.5 2.5 3 3.5 0.5 1.5 2 2.5 5.5 4.5 1.5 1.5 2.5 0.5 2.5 1.5 1 1.5 0 0.5-3 0-4-2-3.5-0.5-2.5-2-3 0-2-1-0.5 0.5 0.5 0.5 2 1.5 2.5 2.5-1 1-2.5 0-1.5-1-2.5-0.5-7.5-5-9.5-10-2.5-4.5-5.5-5.5-2-3-17-17-1.5-1-1-1.5-2-2.5-2.5-1.5-2.5 0-2.5-1-3 1-15 0-4.5 1-9.5 0-3.5 1.5-11 0-2.5 1-6 0-1 0.5 3.5 0.5 1.5 1 2.5 0.5 6.5 4 1 2 3 3 1 2.5 0.5 2.5 1 1.5-0.5 1-4.5 3.5-1.5 0-2 1-1 0-2.5-2.5-0.5-2-1.5-1 0.5-2.5-0.5-1.5-3.5-1.5-2.5 0-2 1-2 0.5-2.5 2.5-0.5 1 0 2.5 2 2.5 2 2 4 1.5 2.5 2 2 0.5 4.5 2.5 4.5 5 1 1.5 2 3 0.5 4.5-0.5 1.5 0 4.5-2.5 5-4 5.5-5 3.5zM98 70l0.5-1 0-1-2.5 0-1.5 0.5 2 1.5zM85.5 71.5l0.5-0.5-1-0.5-3 0.5 0.5 0.5zM97 139l-1.5 0-4-3-1.5-2-2.5-6 0-5-1-3.5 1-2.5 0-12-0.5-1-1.5-1.5-2.5 0.5-5 5-1.5 3 0 5-1 2.5 0 5.5-2.5 3.5-0.5 3-1 1-1-0.5-0.5-3-1-2 0-4.5 0.5-1 0.5 0 2 1.5 0.5-0.5 0-1-1.5-3.5-3.5 0-1-1 0-21-1-3 0-6-1.5-3 0.5-1 1.5-2.5 2-2.5 1 0.5 3 2.5 2 0.5 3.5 4 0.5 1.5 0 8.5 0.5 0 3-2 5.5 0 2.5 1.5 1.5 1 5 5 1.5 3 1 2.5 0.5 2.5 1 1 0 4 0 1-1 1.5-0.5 4-1 2-0.5 4.5 0.5 2.5 1.5 2 2.5 0 1 1-0.5 1-3 2-0.5 3zM163.5 120.5l0-1-0.5-1-1.5 0-3-2.5-1.5 0.5 0.5 0.5 1 1 2.5 0.5 2 2z"],
+ "た": ["0 0 200 200","M25 145.5l-1.5-0.5 0.5-1 9-9 5-7.5 2.5-4.5 2-2 2.5-7 2-3 0.5-2 0.5-1.5 1.5-3.5-0.5-3-9-9.5-0.5-1.5 0-1.5 1-2 0.5-2 1-2.5 1-1 4 1.5 2 0.5 3.5 3 0.5 0 0.5-0.5 0.5-6-3-2.5-2.5-3-1-3 0.5-3 0.5-3.5 0.5-2-0.5-2.5 0-4 0.5-1 1 0.5 0.5 0.5 0.5 3.5 3.5 1.5 2 2 1.5 0.5 3 2.5 2.5 2 8 7.5 1 0.5 11 0 2.5-0.5 10-0.5 3.5-1 11.5 0 2.5-1 16 0 4.5-1 12 0 3.5-1 7.5 0 7 2 2.5 1.5 1.5 2 0 3.5 2 2 1 3-1 1-2.5 1-5-1.5-5-0.5-0.5 1.5 1 1.5 0 2.5 0 1.5-1 1.5 0 4 0.5 0.5 3.5 1.5 2 2 2 0.5 5 3 2.5 2.5 0 4.5 3 1 1 1 0 1-1 1-4.5 0-1.5 1-1.5 0-2-1-2-0.5-6.5-3.5-0.5 0 0 9 1 2.5-1 4.5-3.5 4-1.5 0.5-2 4-1-0.5 0-3.5-2-1-2-0.5-1.5-2 0-19.5-1-2.5 0-3.5-1-3 0.5-5-0.5-2.5-0.5-8.5-0.5-0.5-3.5 0-2-1-1.5 0-0.5 0.5 0 1 2 2.5 0 6-2 3 0 2.5-1 1.5-0.5 2.5-0.5 2-0.5 5.5-0.5 0.5-1-0.5 0-1.5-1 0.5-1-0.5-0.5 0.5 1 5 1 1.5-1 4 1.5 1.5 1.5 0 5-5 0-1-0.5-1.5 1-1 1 0 2.5 3 1.5 0.5 1.5 3 0 3.5-1 3-4.5 4.5-2.5 0.5-2 0.5-2.5-1.5-4.5-3-2.5-3.5-1-2.5-0.5-3-1-4 0-13-1-2.5 0-4.5-1-3 0-6-1.5-0.5-10.5 0-0.5 0.5 0 0.5 2.5 5 2.5 6 0.5 2.5-0.5 2 0.5 2 0 2 1.5 3 1.5 4.5 2 4.5 3 4 0.5 1.5 2.5 3 2 3.5 1.5 2 2.5 3 1 3-0.5 1-1 0-3.5-1.5-4.5-2-1-1 0.5-2.5-2-2-1.5-1-0.5 0 0 1 1.5 2 0 0.5-0.5 0-1.5-1-2.5-3.5-2-3.5-1.5-2.5-1.5-4-1-1.5 0-2-2-3-1.5-4.5-2-4-0.5-0.5-1 1-1 1.5-1.5 2-0.5 1.5-1.5 1.5-1.5 2.5 3 4 1.5 3.5 1.5 2 1.5 2.5 0 2 1 1.5 0.5 2 1.5 1 0.5 4.5-0.5 1.5-1.5 1-2.5 0.5-6.5-6-1.5-3 0-4-1-1.5 0-1.5-1-1.5 0-2-0.5 0-0.5 1.5-2 1.5-0.5 1.5-2.5 3-1.5 2.5-3.5 3.5-2 0.5-2.5 3-2.5 0-1.5 1-1.5 0-4.5 4.5-1.5 0 0-1 3.5-5 3-5.5 6-9 0.5-2 1.5-2 1.5-3-0.5-0.5-2-1.5-1 0-1.5 1-0.5-0.5-3-3-1.5-2.5 0-2-1-1.5 0-5-0.5-1-1.5 2.5 0 2.5-1.5 2.5-1.5 2-2.5 4.5-0.5 1.5-6 10.5-1.5 1-0.5-1.5-1-0.5-1 1-0.5-0.5 1-1 0-1-1 0-1 0-1 1.5 0 2-0.5 2-1.5 1-0.5 2-1 0-2-1-1 0-1 1.5-1 2.5-1 1-1.5 0.5-2 2.5-1.5 2.5 0.5 1 1.5 1-1 2.5-5 2.5-3 0zM81 107.5l1-1 3.5-6 1.5-4 0.5-1 0.5-2 2-4.5 3-4.5 0.5-1 1.5-2.5 0-1-1.5-1 0.5-1-0.5-0.5-1.5 0.5 0 1.5-0.5 1-1 1-4 0.5-1.5 1.5 0 0.5 2 0.5-1 1 0 0.5 1 2-0.5 3.5-4.5 6.5-2 2.5-1.5 0.5-1.5 1.5 0.5 2 1.5 0.5 0.5 2zM89.5 79l0-0.5 0-1-2.5 0.5 1 1zM107 83l3.5-0.5 0.5-1-1-0.5-2 0.5-3.5-1-1 0.5 0.5 0.5 1.5 1.5zM69.5 92.5l3-4.5-0.5-1.5-0.5 0-0.5 0.5-0.5 2-1 1 0 2zM51 117.5l0.5-0.5 0-2-1 0.5-0.5 1 0.5 1zM76.5 131l0.5-1-0.5-1-1.5 1.5 0.5 0.5z"],
+ "ち": ["0 0 200 200","M33.5 136l-2.5-0.5-0.5-2.5-2 0.5-1.5 0-2 1.5-1 0 0-0.5 3-3.5 1.5-0.5 4-2.5 2-2.5 0.5-1-1 0-4.5 3.5-1.5 1-1.5 2-3-0.5-0.5-0.5 0-1 3.5-3.5 2 0 1-1.5 0.5-1.5 2.5-4.5 3.5-5.5 0.5-2 3-5.5 1.5-4.5 0.5-1 0.5-2.5 1-2 0-4 1-2 0-3.5 0.5-2-0.5-2.5 1-2-1-2.5 0-1.5 3-4 0.5-1.5 2.5-1.5 2.5-0.5 1.5 0.5 8.5 0 2.5 1 12 0 2 1 2.5 0 2.5-1 5.5 0 2-1 10 0 2.5-1.5 9 0 3.5-1 11.5 0 2.5-1 6.5 0 2-1 4.5 0 2 1 2.5 0 1.5 1 2 0 7 3.5 6 6 0 2 1 2-1 1.5 0 2-1.5 2-3.5 0-1 1-0.5 1.5 0 4.5 2 5 0.5 3 4.5 9 4 5.5 4 2.5 3.5 3.5-0.5 1.5 0.5 1-0.5 0.5-3-1-2.5-1.5-2-1.5-2.5-0.5-2-1.5 2 4.5 1.5 1 1.5 2.5-0.5 1-1 0.5-3-2-4-1.5-3-3-2.5-1.5-3.5-3-0.5-2-5-7.5-2-5.5 0-1 1.5-3.5-2 0-1-1-0.5-3.5-1-3 0.5-1 0.5-1.5 0-2-0.5-2-0.5-2-0.5-1-12 0-4-2-4 1-12 0 0 1 2 3 0.5 3-1 6.5-0.5 1.5-0.5 2-2 3.5-3.5 3.5-3.5 1-2 0-2.5-1-1.5-1-2.5 1.5-1 0 0-1 3-3 1-3.5-0.5-1.5 1-2 0-2.5-1-2-0.5-8 0-1-1 0-2 0.5-5 0.5-2 1-4.5 0-1.5 1-4.5 0.5-2 1-4.5 0-1 0 1 2.5 0 3-1 2.5-0.5 2-1 1.5 0 2.5-1 2 0 2-2 3.5-0.5 2-1.5 3.5-0.5 1.5-1 3-2 2-2.5 5.5-2.5 3.5-2 2-2 1-4 4-3 2-2.5 0.5zM89 73l1-1-0.5-0.5-1 0-2 1 0.5 1zM111 73l0-0.5-1 0-5 0-1 0.5 1 0.5zM109.5 76.5l1-1-0.5-0.5-3.5-0.5-1 0.5 0.5 0.5 2.5 1zM145.5 83l0.5-2.5-0.5-0.5-1.5 0.5-0.5 0.5 0.5 1 0.5 1zM152.5 96l0.5-1 0.5-4-1-2-0.5-2-1-1-1 3 0.5 5.5 0.5 1 1 0.5zM148.5 97l0.5-2-1-1.5-0.5-1.5 0-0.5-0.5 1 0 2.5 1 2zM151.5 107.5l1-1-0.5-2.5-1-2.5-1.5-0.5-2 1.5 0.5 1.5 0 2 1.5 1.5zM158 109.5l-0.5-1.5-2-3-0.5 0-0.5 0.5 1 1.5 0.5 2 0.5 0.5zM31.5 132.5l3-2.5 0.5-1-1.5 0-1 1-1.5 2.5 0 0.5z"],
+ "つ": ["0 0 200 200","M134.5 112.5l-2 0-2.5-1-6-0.5-2-1-3 0-3.5-1.5-1.5-1-2.5 0-5-3-2-2-3-1.5-5.5-5.5-2-1-1-2-4-4-2-3.5-4.5-4-0.5-2-6-6-3-1.5-5.5-1.5-11.5 0-2 1-2 0.5-1.5 1-2.5 0-3 1.5-6 6-1.5 4 0 7 0.5 2-1.5 1 0 1 0 1 3.5 6.5-0.5 1-1 0-3.5-1.5-3.5-3.5-1.5-1.5-2.5-5-1.5-3 0-2-1-1.5-0.5-4.5-1-2.5 0-1.5 1-2 0.5-2.5 3-5 7.5-7.5 5-2.5 3-0.5 2-1 3.5 0 2.5-1 8 0 3.5 2 3.5 0.5 4 2 2.5 0.5 8 4 4 4 2 1 2 1.5 5.5 5.5 1 2.5 4.5 4.5 2 1 3 3 6.5 5 4 1.5 3.5 0 2 1 9 0 2-1 2.5 0 3.5-2 6-3 4.5-4 1-3 0-2-2.5-5.5-3.5-3.5-0.5-2.5 0.5-3.5 2.5-4 1.5-1.5 5 1 6 2.5 2 2 2 1 5 5 2 1 1.5 1 2 4.5 3 3.5 0 7.5-7 7-1.5 3-2.5 1-3 3.5-7.5 3.5-5 1.5-4 2.5-4.5 0-2 1-3.5 0.5zM83 69.5l0-0.5-0.5-1-5-2-2-2-1.5 0-1 0 0.5 0.5 4 1.5 1.5 2 2 1.5zM73 68.5l0-1-2-1.5-2-0.5-1 0.5 0 1 2 0.5 2 1zM48.5 145l-2.5 0-4-2-2 0.5-2-0.5-5-6-3-5 0-1.5 0-6 1-2 0-3 1.5-3 6.5-6.5 2.5-1.5 2.5 0 4-2 1 0 1.5 2 4.5 0 3 1.5 2 2-0.5 2.5-7.5 8-0.5 0.5 1 0.5 3 0 5-2.5 5-3.5 7.5-3 0.5 0.5 0 0.5-2 1-3.5 4 1.5 1-0.5 1.5 0.5 0.5 1 0 1.5-1 2 0 5-3.5 4.5-1 0-5.5 0.5-1 1-0.5 4.5 0 6.5 3 5 5 0.5 3 0.5 2 0 5 0.5 0.5 1.5 0.5 10 0 1.5 1 3-2.5 1 0.5 0.5 0.5-1.5 2-1.5 2-4.5 2-2 2.5-2 1.5-3.5 1.5-1 0-3.5-1.5-2.5-1.5-1.5-1-2.5-2-3-5.5-1-3.5-0.5-1.5-2-2.5-1.5-0.5-2.5 0-3 2-3 2-5.5 5.5-3 1.5-2 2.5-7.5 5-10 5zM111.5 133.5l0.5-1-0.5-1-1 0.5-0.5 1 0.5 0.5z"],
+ "て": ["0 0 200 200","M49.5 138.5l-3 0-3-1.5-2-1.5-2-2-0.5-4-2-2.5-0.5-2.5-1-2 0-2.5-1-2-0.5-9-1-0.5-4.5 0-2-1.5-1.5-1.5-1.5-3.5 0-1 1-1.5 0-2.5 0.5-0.5 2 0 2 0.5 2-0.5 4-0.5 0.5-4 1-2.5 0.5-2.5 1.5-3-0.5-0.5-2.5-0.5-3.5-1.5-2.5-2.5-2.5-5-0.5-5 3.5-4.5 5 2.5 3.5 0.5 4-1.5 23 0 3.5-1 19.5 0 3.5-1.5 18 0 4-1 12 0 2-1 2.5 0 17.5 0 5.5 0 1.5 0 2.5 2 4 1.5 2 2 5 1.5 2.5 1.5 1.5 1.5 0.5 1.5 2 2.5 1.5 4.5 0 1-1.5 3-6 6-5.5 3.5-1.5 0.5-5.5 0-2.5-1-1.5 1-4.5 1-7 2.5-5.5 0-2 0.5-0.5-0.5 0.5-1.5 5.5-3 2.5 0 2 2 1 0 0.5-1 0-1-1-1-0.5-2 1.5-3 2-2 0.5-2 1-1.5 0-6-1-0.5-3.5-0.5-2.5-1-46 0-3.5 1-8.5 0.5-2.5 1-5 0-2.5 1-5 0-2 1.5-5 0-2 1-5 0-2 1-4 0.5-1.5 1-2 0-0.5 1 0.5 0.5 2.5 1 3.5 4 0.5 2.5-1 2 0 0.5 10.5 0.5 5.5 2.5 1.5 1.5-1 2 1 2-0.5 1.5-2.5 1-2.5 0.5-2 1-5 0-1.5 1-2 0.5-1.5 1-0.5 1.5 0 10 0.5 1 2.5 0.5 6.5-3.5 2-0.5 3.5-1 2.5 0.5 2-0.5 2.5-4.5 4.5 0 3 1.5 3 2.5 1 3 0.5 5.5 0.5 0.5 1.5 0 1-0.5 3.5-3.5 1.5-2.5 0.5-3.5 0.5 0 1 0.5 0.5 1.5 0 1.5-1 2-0.5 9-5 5-5.5 0.5-5-3-2-2.5-1.5-2.5 0-2.5-1-1.5-0.5-3-1.5-1.5-0.5 0.5-0.5 2-1.5 1-2 4-9.5 10-1.5 1-3.5 0.5-1.5 1zM100 72l1.5-0.5 2.5-0.5 10 0 2.5-1.5 0.5-0.5-1 0-4.5 0-3 0.5-4 0.5-11.5 0-3 1-3 0.5-0.5 0 0.5 0.5zM114.5 138.5l-1.5-0.5-3-2.5-1-1.5-0.5-2-1-2 1-3 0.5-3.5 1-1.5 0-1 0-16.5-1-3 0-13.5-1-2 2-2 0.5-2 1 0 1.5 0 2.5 1.5 4.5 4 2 1 0.5 2.5 1 2-1 3 0 8 1 0 3-2.5 2-0.5 2-1 1.5 0 2 1 3 0 1.5 1 2 0.5 4 2.5 1.5 2.5 0.5 1.5 2 2.5 0 1.5 0 5 0 2-2 2-0.5 2-2.5 2-2 1-1 1-0.5 1.5-1.5 1.5-5 2.5-2 0.5-1.5 1-1.5 0-4.5-1.5-3-3-0.5 0-1 3-3 3-0.5 1.5zM127.5 125l1.5 0 1-1.5 1-1.5 1.5-2 1.5-3 0-1-2.5-2.5-2 0-1 0.5-1 1-1 1.5-3 3-1 2.5 0.5 0.5 2 2.5z"],
+ "と": ["0 0 200 200","M57.5 167.5l-4-3-1-1.5-1-2.5-3.5-4.5-1.5-1-2-3.5-2-2-1.5-3-2-1.5-1-2.5-2-2.5-1.5-4.5-2-4-0.5-4.5 1.5-6.5 0-5.5 3.5-6 0.5 0 0.5 1 0.5 3.5 0 3.5-1 3.5 0.5 3 1.5 2.5 4 4.5 3.5 2.5 1-0.5 0.5-2 0-9.5-0.5-1.5-2-2.5-1.5-4-2-3 0-2-1-3-0.5-8.5-1-0.5-4-1-1-0.5-4.5-4-2.5-2-2-2.5-1.5-2.5-2-2.5-0.5-2 0-2.5 0.5-1 3-3.5 1.5-1 6 2 3 2.5 4 2.5 1 0 0-0.5 0-11-1-1-7-3-4.5-4.5-2.5-4.5 0.5-3 2-2.5 1-2 3-3 1.5-0.5 4 2.5 9 0 5-2 5 0 5.5-1 8.5-1 6-2 7 0 4.5-1 3 0 5-2 7.5-0.5 3-1 3.5-0.5 36.5 0 4-1.5 2.5 0 2.5 0 2 0.5 1.5 1.5 3 1.5 1.5 1.5 5 1.5 5.5 4 1.5 2 0.5 2.5 1.5 2.5 0 2-0.5 1.5-3 5-2.5 2.5-1 1-4 0.5-6.5 0-1.5 1-3 7 0 2-1 4-0.5 3.5-2.5 7-2 2-2 5-2 2-1 4.5-2.5 3.5 0 4.5 1 1.5 2 2.5 3 4.5 0.5 3.5 0 6.5-0.5 5-2 2.5-1.5 3.5-2.5 3-6 3.5-5.5 0-2-0.5-1.5-0.5 0-3 0.5-0.5 3.5-1.5 2-2 2.5-1.5 2.5-2.5 0.5-1.5 0-1.5-0.5-2.5-1.5-1-2 0.5-4.5 3.5-0.5 1-1 3-2.5 1.5-2 2.5-4 2-3 1-3.5 1.5-2.5 0-1.5 0.5-3.5 5-2.5 1-2.5 0.5-13.5 0-7-1.5-2-1.5-4-1.5-3-1.5-3.5-1.5-3.5-3-4.5-1.5-0.5 0.5-1 2.5 0.5 3.5 2 2.5 1.5 4.5-1 2.5 0 3.5-2 3-1.5 5.5zM87 52.5l4-2 0-0.5-1-0.5-3.5-1-1 0.5-5 0-1 0.5 0.5 1.5 1 0.5 3 1zM104 136l3-0.5 1.5-1.5-3-3-1-2-1.5-1.5-1.5-6.5 0-3 1-5.5 3.5-6 2-1.5 1.5-2.5 2-1 2-2 2.5-1 4.5-1 3 0 7 1.5 1.5-1.5 1.5-7-4.5-4.5-0.5-1.5 0-17.5 0.5-6.5-1-1-1.5-1-36.5 0-8 1.5-5.5 0.5-3.5 1.5-2 0-3 1-0.5 1 0.5 3.5-1.5 2-1 4.5-0.5 6.5-2 3.5-1 6 0 4.5-2 4.5-0.5 2.5 0 2.5 2.5 3.5 1.5 7 2 3 2.5 2.5 1.5 1.5 3.5 3 2 1 2.5 2.5 3.5 1 5 2.5 1.5 1 3 0 3 2.5 1.5 0.5 2.5 0.5zM97.5 93l-4.5 0-2.5-0.5-2-2-2.5-3.5-0.5-3.5-3.5-6-1-3.5-1.5-3 0-1 2-3.5 3-4 3.5 0.5 2 1.5 3.5 1 2 1 5.5 4.5 2.5 1.5 1.5 2.5 2 5.5-1 4.5-1.5 2.5-3.5 4zM137.5 102.5l0.5-0.5 0-2-0.5-0.5-0.5-0.5-1 1 0 1 0.5 1zM124.5 128.5l2-0.5 1-1 3-3 1-3 0.5-0.5-1-1.5-3.5-3.5-4 0-2.5 1-1 1-1.5 2.5 0 3.5 1.5 3 1 1.5z"],
+ "な": ["0 0 200 200","M162 139l-9 0-1.5-0.5-6.5-5-3-2.5-1-1.5-1.5-3-0.5-3-1-2 0-4.5 2.5-5 3-4 1-1 4-2 2-1.5 0-5-0.5-1.5-9.5 0-2-1-4-0.5-2-1-4-0.5-2.5-0.5-39.5-0.5-3.5-1.5-1-1 0-1 0.5 0 3.5-0.5 2.5-1 15 0 2.5-1 2 0 16.5 0 5-1.5 8.5 0 3-1 6 0 1.5 0.5 0.5-0.5 0-3-1.5-3-3.5-3-2.5 0.5-5 0-2 0-4-1-45 0-6.5 1-11.5 0 0 1 1.5 0 6 3 2.5 2.5 1.5 1.5 0 4.5 1 2-1 2-0.5 2.5-3.5 5-8 5-2 0.5-3 2 1.5 0 9 0.5 4 4 0 2.5-2 2-2 0.5-2 1-3 0-2 1-4 0-2.5 1.5-9.5 0-6-3-2.5-2.5-1.5-2.5 0-4 1.5-1.5 1.5-0.5 1.5 0 2 1.5 9.5 0 1.5-0.5 0.5-0.5-0.5-0.5-0.5-0.5-2-1-3.5-3.5-3.5-5.5-2 0-1.5 1-2.5 0-1.5 1-2 0.5-1.5 1-2 0-6-3-4.5-6-0.5-1 1-1 3-0.5 2-1 5.5 0 1.5-0.5 2 0.5 9 0 0.5-0.5 0.5-2.5 2-2.5 0.5-1.5 1-1.5 2-0.5 1-1.5-4-1-8.5 0.5-5-2.5-4-3-1.5-1.5-0.5-3 0-1 2-2.5 1.5-0.5 66 0 2.5-0.5 7-0.5 17.5 0 3-1 4 0 1.5 0 2.5 1.5 3 3 3.5 0.5 3 1 4.5 4.5 2 0.5 2.5 2.5 2.5 2.5 1.5 3 0 2.5 1 1.5 0.5 4.5 1.5 2.5 1.5 2.5-1 3.5 0.5 10 0.5 1 5 4.5 1 2 3 3.5 0 2.5 1 2.5 0.5 5.5-0.5 1-1.5 1.5-1.5 0.5-2 3-2.5 2.5-2 1.5zM62.5 95.5l2.5-1.5 2.5-2.5 0-3-1-1-2.5-1-2 1-2 1-1.5 3-0.5 2.5 0.5 1 1 0.5zM69.5 140l-1.5-0.5 0-1 0-2 2-2-0.5-0.5-2.5 0-2 1-3.5 0-1.5 1-3.5 0.5-2 1-2 0-3 1-3 0-2.5-1-2.5 0-10-5.5-1-1.5-2-2-1-3-0.5-2.5 0.5-1.5 2-2 1-0.5 3.5 2 5.5 0.5 2 1 5 0 2.5 1 29 0 3.5-3 2-1 2-2.5 4-4.5 1-2 1.5-2 0.5-1.5 2-2 2-2.5 2-1.5 1.5-1.5 3.5-1.5 4.5 0 10 5 1 1.5 5 5 1 2 3 3 0.5 1.5 4.5 4.5 1.5 3 2.5 2 1.5 3 2 2.5 0 1-0.5 0.5-2.5-1-2 0.5-1-0.5 0-2-1 0-1.5-1.5-1 0 0 1 0 1.5 1.5 2.5 2 2.5-0.5 1-1 0-3.5-3-20.5-20.5-1-1-3.5 3-2 1-5.5 5-5 0.5-2.5 1.5-1 2-1.5 2-0.5 1.5-1.5 2.5-3 0.5-2.5 2-2.5 0.5-3.5 3.5zM156 126.5l4-2 1-1 0.5-1.5 1-1.5 0-1 0-1-1.5-1.5-8-0.5-1 0.5-1.5 3 0 4.5 2 1.5z"],
+ "に": ["0 0 200 200","M120.5 143.5l-4.5-0.5-1.5-0.5-2.5 0-2-1.5-4.5 0-2-2-3-1-2.5-2.5-2.5-5.5-0.5-1.5 0.5-7 1-3 0-5.5 1-2 0-3.5-1.5-4.5-3.5-4-2.5-1-1-0.5-1.5 1-3 0.5-1 0.5 0 13-1 2.5-0.5 2.5-1 2 0 10-2.5 4-0.5 2.5-2 4-0.5 2.5-0.5 1-1-0.5-1-1.5-0.5-1.5-1-1-0.5-2.5-1-2 0-25-0.5-1-7 4.5-7 0-4.5-2-4.5 2-3 0.5-3 1-11.5 0-6.5-3.5-1-1 0.5-0.5 2.5-1.5 3.5-1.5 8 0 2.5-1.5 7.5 0 1-0.5-0.5-2 0.5-2-0.5-0.5-1 0-2 1-4.5 0.5-6 0-2.5-1.5-3 1-4-1-1-1 0.5-1.5 3.5-1.5 3-0.5 1.5-1 4 0 2-1 3.5-0.5 2-0.5 5 1 2 0.5 4-3.5 5.5-0.5 3.5 1 4.5 3 2 2.5 1 0 0-22.5 1-2.5-0.5-1-1-0.5-3 1-7 0-2.5 0.5-2.5-0.5-5 0-4-1.5-5-3-0.5-0.5 1.5-1.5 1.5-1.5 3-0.5 2.5-1 3.5 0 3-1.5 12.5 0 2.5-1 4-0.5 2-0.5 2 0.5 2.5-0.5 3 1 15.5 0 2.5 1 1.5 0 5.5-1 39.5-0.5 1 0 2.5-2 1-0.5 4.5 0.5 6.5 3.5 1.5 2 1.5 1.5 0 2.5-1.5 3.5-3.5 2 0 2.5-2.5 3.5-0.5 2 2 1.5 3 0.5 5.5 2.5 2.5 2.5 2.5 0.5 1 1 0.5 1-1.5 0.5-16 0-1.5-0.5-1-0.5-1.5 0-0.5 0.5 0.5 1.5 2.5 1 2.5 0.5 3 1.5 1.5 1 4.5 4.5 0 3-1 0.5-8.5 0-2.5 1.5-1.5-0.5-5-2-1 0.5-1 1 0.5 0.5 2 1.5 2.5 0 6 3 1.5 1.5 2.5 5.5 0 1.5-1 0.5-2-1-3.5-0.5-2-1-2.5 0-1.5-1-2-0.5-4.5-2-1 0-0.5 0.5 0 1 4.5 5 1.5 3 0.5 3.5-0.5 1.5-6 4-4.5 4-2 1.5-3.5 3zM122 66.5l0.5-0.5-1-0.5-3 0.5 0.5 0.5zM114 66.5l0.5-0.5-1.5-0.5-8 0-1.5 0.5 1.5 0.5zM108.5 133l0.5-1-0.5-1.5-0.5-4.5 0.5-4 2.5-4.5 0-2.5 2.5-2.5 2-4.5 1.5-1.5 1.5 0 7 0 2 1 2.5 0.5 1.5 0.5 1.5-1-0.5-0.5-3-0.5-5.5-3.5-2-0.5-5-4.5-0.5-1 0-0.5 2-2 6 0 4 1.5 4.5 2 1.5 0.5 1-0.5 0-0.5-1.5-1-2.5-0.5-3-1.5-2-2-2-1-1.5-1.5 0-2 0.5-1 1-0.5 5 0 4.5 1.5 2 1 3.5 0-0.5-1-6-2.5-2.5-2-2-1.5 0-1 4.5-8.5 2.5-0.5 4 2.5 3 1 1.5-4.5-0.5-1-21-0.5-4-1-18.5 0-1.5 0-2 1-9 0-1 0.5 0 0.5 2 5.5-1 2 0 3.5-1.5 2 0 2.5-1 1.5-0.5 5 1 0.5 3 0.5 2 1 4 0 8.5 4.5 5.5 5 1 5-1 2 0 2.5-1 1.5-0.5 3-1 1.5 0 3.5-2.5 3 0 2.5 0 1.5 1.5 1zM60 105l2.5-2 0.5-1-2-2.5-1-0.5-2.5 1.5-1.5 3 0.5 0.5 1 1zM122.5 132.5l3.5-3.5 3-1.5 3.5-3.5 4.5-2 0-0.5 0-1-3-2-3 0-3.5-2.5-2 0-1.5-1-0.5 0-0.5 2.5-1 2-0.5 2-1 2.5 0 7.5 0.5 1z"],
+ "ぬ": ["0 0 200 200","M162 161.5l-1.5 0-1-1 0-8.5-2-4-1-0.5-2 1-2-0.5-0.5-1 0-3-1.5-2.5 0-2.5 1-2.5-1-2.5 0-1.5 1.5-3 0-1.5-1.5-3.5-0.5-11-1.5-3 0-6.5-2-3 0-8.5-2.5-4-5-0.5-2-1.5-1.5 0-26.5-0.5-2.5 0-2.5-1-1 0.5 0 7.5 0.5 1.5 1.5 0.5 5 0 3.5-1.5 2.5 0 4 1.5 5 0.5 2 1 2.5 0.5 2 2 1 3 3 3 0.5 3.5-1 1.5-3 3-1.5 0.5-13.5 0.5-5-0.5-7.5 0.5-1 0.5-0.5 1 0 10-1 6 1 4-0.5 7.5-2 4.5-3 2-0.5 5.5-2.5 4.5-1 0-1 0-3.5-3-2.5-1-2-5-0.5-4-2-3.5 0-27.5-0.5-1.5-1-0.5-18 0.5-1.5 0-2 1.5-6 0-1 0.5-0.5 1.5-0.5 10.5-2 5-1 1.5-0.5 2.5-1.5 2-0.5 4.5-1.5 3 0 8.5-0.5 0.5-1 0.5-2-0.5-1-2.5-1-1.5-1-2-2.5-3-1-2.5-1-1.5-0.5-2-1.5-2-0.5-5-1.5-2.5-0.5-3.5-1.5-3.5 0-7-1.5-4-0.5-6.5 0.5-1.5 2-2 1-0.5 14 0 3.5-1.5 5.5-0.5 2-1.5 6.5-2 11.5 0 4-1.5 4 0.5 2-1 0.5-1.5 0-6-0.5-1-1.5-1-4.5 0.5-21 0.5-3 1.5-2 0-3-1.5-2-0.5-2-1.5-2.5-0.5-3-1.5-4-4.5 0-1 0.5-1 1.5-2 1.5-1 6 0 4-1.5 7-0.5 4-1.5 12-0.5 3-1.5 6 0 1.5-1 0.5-1.5 0-10-0.5-1-0.5-0.5-2-0.5-1.5 0.5-5.5 4.5-3 3.5-1 0.5-3.5 0-4.5-4-0.5-2.5-1.5-2 0-8 1-1.5 5-5.5 1.5-0.5 4 0 2.5 1.5 5 0.5 2.5 1.5 5 0.5 2 1.5 2.5 0.5 3 3 4.5 2.5 2 2.5 3.5 5 0.5 2.5 1.5 1.5 0.5 3.5 0.5 1 38.5 0.5 5 4.5 4.5 3 3 2.5 3 1.5 5.5 5.5 2.5 4 5 5.5 0.5 2 1.5 2 0.5 4.5 1.5 2.5 0 2.5-0.5 1.5-1 1.5-0.5 2.5-1.5 4 0 8 1 3 0.5 3 0 10-1.5 2.5-0.5 2-1.5 2-0.5 4-2 2-2 0.5-1 1-0.5 6.5 0 0.5z"],
+ "ね": ["0 0 200 200","M147 142l-8-0.5-3.5-1-5-2.5-3.5-3-1-1.5-3-3-2.5-4 0-1 0-7 3-5.5 4-2 2-2 2.5-0.5 4-2 3 0 1-1 0-2 2-4 0.5-2 2-2.5 1-2.5 0.5-2 1-1.5 0-2 1-2 0-3-1-2.5-4-4-5-0.5-5-1-25.5 0-3.5 1-9.5 0.5-0.5 0.5 0 3.5-1.5 1.5-7.5 3.5-3 0.5-2 2-2 0.5-2.5 3-3 2-2 2-3 0-4 2.5-2 0-4.5-2.5-3.5 0-5.5-4-2.5-2.5-0.5-1.5-2-2-3-6.5-10-0.5-1.5-0.5-2.5-2.5-0.5-1.5-2-3.5 0-1.5 0-1 4-3.5 1-0.5 3.5 1 17 0 2.5-1 2 0 15 0 2-1 1.5-0.5 20.5 0 2.5-0.5 9.5-0.5 24.5 0 2-1 2-0.5 1.5-1 1.5 0 8 0 1.5 1 5 1.5 6 3.5 2 0 5.5 3 2 1.5 1.5 0.5 2 2 1.5 0.5 3.5 3.5 0.5 1 0 3 1.5 2 0 1.5-2.5 4 0 2.5-0.5 0.5-1.5 1-2.5 1.5-2.5 0.5-3.5 2.5-8.5 8-1.5 2.5-1.5 5 3.5 5 2.5 5.5 0.5 2 1 1 0 4.5-2.5 4 0 2-0.5 1-3.5 3.5zM65.5 85.5l7.5-7.5 1-1-0.5-0.5-6.5 0-3 1-6 0-1.5 0.5 0 4 0.5 1 5 2.5zM74 88.5l0.5-0.5 0.5-0.5-1 0-1 0-0.5 1zM97 137l-1.5 0-5-3-0.5-4.5-1-3 0-4.5-0.5-0.5-0.5 0.5-0.5 1-0.5 0-3-0.5-4.5 0-2.5 1-3 0.5-1 0.5-1.5 0.5 0 0.5 0.5 0 0.5 0 1-1 3 0 4.5 0.5 0.5 0 0 0.5-5 0.5-1.5 1-2.5 0.5-1.5 1-2 0-2 1-4 0.5-2 1-4 0-2.5 1-6 0-2 1.5-6 0-4.5-1.5-6-3-1.5-2.5-0.5-5.5-0.5-2 3.5-3.5 2.5-0.5 2-1 2 0 1.5 1 2 0 1.5 1 3.5 0.5 2 1 24 0 3.5-1.5 5.5 0 4-2.5 1-2 3 0 2 1 3 0 5.5 2.5 3 3 0 5.5 1 2.5 0 4-1.5 3zM141.5 128l3-2.5 0-2-0.5-1-4-3.5-0.5 0-1.5 1-2.5 0.5-1.5 1 0 1-0.5 1.5 0.5 1.5 2 1.5 2 0 1.5 1z"],
+ "の": ["0 0 200 200","M134.5 82l-4-0.5-3.5-1.5 0.5-1 2-0.5 3.5-3 1.5-1 0-0.5-0.5 0-84.5 0-8.5-1.5-2-1.5-3.5 0-2-1-4.5-0.5-3.5-1.5-0.5-1.5 1-1 5 0 2-1.5 6 0 2-1 6-0.5 3.5-1 13.5 0 5-1.5 18 0 3-1 4.5 0 22-0.5 4-1 20 0 5-1.5 11.5 0 1 0.5 2 2 2 0.5 1.5 2 0.5 7-0.5 1.5-5.5 5-3 2-5.5 1.5-4.5 2.5-6 0-2 1zM74.5 123.5l-4 0-1.5-1-2-0.5-4.5-2.5-2-0.5-5-5.5-3.5-6 0-11.5 0.5-1.5 2-2.5 0.5-2 2.5-2.5 3.5-1.5 2.5-0.5 2-1 7 0 4.5 2.5 3 0.5 3.5 3 2 1 3 2.5 1 2.5 0.5 2 2.5 4.5 0 6-3 6-5.5 5.5-3.5 1.5-3 0.5-1.5 1zM144 143.5l-15 0-2.5-1-5 0-2.5-1.5-3 0-5.5-3-3-1.5-2.5-2.5-3-4.5-0.5-2.5-1-2.5 0-5.5 2.5-4.5 5-4.5 4.5-1.5 5-0.5 3 0.5 3.5 1.5 1.5 1 2.5 0.5 3 1.5 1.5 1 8 8.5 0.5 3.5 1.5 2 0 2.5 0.5 0.5 1.5-1 2.5 0 8-4.5 3-4 0.5-3 1-2.5-3-5.5-3.5-4.5-3.5-2.5-2.5-1.5-3 0-1.5-1-4.5-0.5-2-1-8.5 0-2.5 1-4.5 0.5-2 1-5 0-2.5 1.5-4.5-0.5-3-1.5-2.5-2.5-0.5-1 0.5-2.5 4-4 6-3 4.5 0 2.5-1.5 10.5 0 2.5-1 2 1 2.5-1 3.5 1 4.5 0 2.5 1 3.5 0.5 1.5 1 3 0.5 6.5 4.5 6 5 1.5 3 2.5 2.5 0.5 1.5 0.5 1.5 0.5 2.5 2.5 3 0 3.5 1.5 2 0 2.5-2.5 5.5-0.5 3.5-4 3.5-2 0.5-2 2-8.5 4.5-2.5 0-2 1.5-5 0-1.5 1zM73 111l3-1.5 1-1 3-5 0-1.5-4-3.5-1-0.5-2 0-5.5 3-0.5 3-1 2 0 3 1.5 2 1 0zM129.5 132.5l0.5-0.5-0.5-1.5-2-2.5-2-3-2.5-2.5-2.5-1.5-1.5 0-1.5 0-1.5 1.5-0.5 1 0 2.5 0.5 3.5 4.5 0.5 2 1 3.5 0.5 2 1z"],
+ "は": ["0 0 200 200","M42 142l-9.5 0-2.5-1.5-1.5-3.5 0-1.5 0-7 1-3 0-2.5 1-0.5 1.5 0 1 1.5 2 4 4 1.5 2.5-1.5 6-6 0.5-1.5 3-5-1 0-2.5 1-3.5 0-2 1-5.5 0-2.5-2-2-0.5-2-1-2.5-3-0.5-1.5-2-3-0.5-4-0.5-2 0.5-2 0.5-3 1-3 5-7.5 2.5-2.5 2-1.5 7.5-1 2 0.5 2.5 0.5 2 2 5 2-0.5-2.5-2-2-1-1.5-2-2.5-2-0.5-1.5-1.5 0-4 1.5-1.5 2.5-0.5 2-1 16 0 4.5-1.5 28 0 3-1 2.5 0 36.5 0 0.5-0.5-0.5-2 0-4 0.5-0.5 1.5-0.5 6 3 5 3 1.5 0.5 7 7.5 0.5 1.5 0 3.5-3.5 4-0.5 2-1.5 2.5-3 6.5-1 1-0.5 4.5-1 3-2.5 1-2 2-2 0-0.5-0.5-1-1.5-1-2.5-1-0.5-5.5 3-2 2 0 0.5 3 0.5 2.5 1.5 19.5-0.5 1-0.5 0-5.5 0.5-1 1 0 1.5 1 2.5 0.5 5 2.5 2 4 2 3 0.5 1-0.5 1-3 3-0.5 2-1.5 1.5-2 1.5-1-0.5-1-1-4-3.5-0.5-2-1-0.5-5.5 0-2 1-2.5 0.5-4.5 2-2 0.5-2.5 1-7.5 0-2-1-0.5 1 0 1.5 1 1.5 0.5 2.5 1.5 1.5 5 2.5 5.5 0 3-1.5 3.5-3 1.5-0.5 1 0.5 2 4 2 2.5 0 4 0 1-1 1.5-2 0.5-2.5 2-5.5 2.5-8.5 0-2 0-5-2.5-4-4-2.5-2-4.5-5.5-2.5-4.5-0.5-2.5-1-2 0-5.5-3-5.5 0-1 1-1 3-1 2-2 2-4.5 5-5 2-0.5 2.5-2 2-0.5 1.5-1 6 0 1.5-0.5 0-1 0-6.5-0.5-1.5-1 0-12 0-4.5-1.5-20 0.5-0.5 0.5 1 1.5 0 7-1.5 3.5-1 1.5 0 3.5-1 1-1 0.5-2.5-2.5-1-2-1.5-2-1.5-2.5-0.5-4.5-1-2 0-3.5-2.5-1 0-1-0.5-0.5-4 0-1 0-1 1.5-0.5 0-3-0.5-1.5 1-2.5 0.5-1.5 1-4 0-2 1-8.5 0-1.5 0.5 0 1.5 0 3.5 1 0.5 2.5 0.5 1 1.5 0.5 3 1 2 0.5 3.5 0.5 1 0.5 2 2 4 0 1.5-1 2 0 4-1 1.5 0 3-1 2-0.5 2-1 1.5-1.5 5.5-5.5 8-5.5 5-5.5 2.5zM62 91l0.5-0.5 0-1.5-1.5-3-0.5 0.5 0 1 1 1.5 0 2zM44 106.5l9.5-5.5 0-2.5-2-2.5-3-1.5-5.5 0-3 1.5-1.5 1.5-0.5 1.5-2 2 0 2.5 1.5 1.5 2 0.5 2 1z"],
+ "ひ": ["0 0 200 200","M159.5 143l-0.5 0 0-1-0.5-5.5-3-3-3-6.5 0.5-14.5 0-3.5 1.5-4.5-0.5-2.5 0-5 1-4 0-15.5 0-1-1-1.5 0-3.5-1.5-1-0.5 0-1.5 1 0 2.5-3 4-21 21.5-1 2-1.5 0.5-1 1-1 2-5 6.5-2.5 2-2 1-3 6.5-2.5 2.5-1.5 1-2.5 2-2.5 0-2.5 2-1 0-0.5-1-1 0.5-2.5 1.5-0.5 1.5-0.5 0.5-4.5 1-2.5-1.5-2.5 2-1-0.5 0-1 3.5-3.5-1-1-1-2-1.5-4.5-0.5-49-1-0.5-4 0-1 0.5-0.5 0.5 0 0.5 1 2 0 8-1 2.5-0.5 2.5-1 1.5 0 4.5-1.5 3 0 5.5-1 2 0 17.5-3 4.5-2 1 0 3.5-1 0.5-1-1.5 0-2.5-1.5-2.5-0.5-2.5-1-2.5 0-2 1-2-1-2.5 0-6.5-1-2 1-3.5 0-1.5-1.5-4 0-8.5-0.5-2.5-0.5-5 0-7.5-0.5-0.5-2 0.5-4 0-5.5-2.5-1.5-1.5 0-1.5 3-2.5 3-1 4.5-0.5 5.5-0.5 3-1 12 0 3.5-1 7.5-0.5 2.5-0.5 3-0.5 18 0 2-1 3 0 21.5 0 2.5-1.5 2.5 0 4.5 1.5 2.5 1.5 3.5 3 2.5 0.5 5 2.5 8.5 5.5 1.5 1 5.5 5 0 2.5 1 3 0.5 6.5-1.5 1.5 0 3-1 2.5-0.5 4-2 4.5 1 3-2.5 4.5 0 19.5-1.5 2.5-1.5 1.5-1.5 1-2.5 0.5-1 1zM111 98.5l3.5-4.5 0.5-2 2-2 0-1.5 2.5-3.5 3.5-3.5 0.5-1.5 2-2 0.5-2 3-3 0.5-1-0.5-0.5-13.5-0.5-3.5-1-0.5 0.5-0.5 1 2.5 4 0 2.5 0 1.5-1.5 3.5-1 1 0 6.5-1 2.5 0 5 0.5 0.5zM89.5 123.5l3.5-3.5 1-2 3-3 1.5-3 0.5-4 0.5-2.5 0.5-15-1-2.5-0.5-3 0-12.5-0.5-1-0.5-0.5-4.5 0-0.5 0.5 0.5 1.5 2 2.5 0 4.5-1 1.5 0 3.5-1.5 2.5 0 3.5-1.5 3-1.5-0.5-0.5 0.5-1.5 2.5 0.5 2 1.5 0 0.5 1 0 7.5-0.5 1.5-1 1-0.5 0-0.5-1-0.5 0-0.5 3 0.5 0.5 2-0.5 1 1 0 4-1 2.5 0 4zM34.5 115.5l-6.5-0.5-3-2.5-1.5-2.5 0-6 1-1.5 0.5-2.5 1-2.5 1.5-3 3-3 2-3 1-1.5 2-0.5 3-3 2-0.5 9.5 0.5 6.5 6 1.5 3 0 8.5-2 2.5-1.5 1-4 4.5-2 0.5-3.5 3-2.5 0.5-1.5 1-4 0.5zM41.5 102.5l2.5-2.5 0.5-1-1.5-1.5-1.5-0.5-1.5 0-2.5 1.5-1 2.5 1.5 1.5zM83.5 106l0-3-0.5-0.5-0.5 1 0.5 2zM158.5 117l0.5-3-0.5-0.5-0.5 0.5 0 2.5 0 0.5zM87 127.5l1.5-3 0-0.5-1.5-0.5-0.5 0 0 2-1 2z"],
+ "ふ": ["0 0 200 200","M142 153l-1 0 0-1 1-2 0-2.5 1-1.5 0.5-3 4.5-10.5 2-2 1.5-3 0.5-8.5 2-5.5 0.5-6 1-3 0-8.5-1.5-3.5 0-8-1-2 0-2-1-2-0.5-2-5-8.5-5-5-1 0-2 0-2.5 1-6.5 0-2 0-2.5-1-3.5 0-3.5 1-20 0-4.5 1.5 0 1-0.5 6-1 2 0 4-1 2.5 1 6 0 2-1 2 0 23-4 8-0.5 0-0.5-0.5-0.5-4-0.5-0.5-1.5 2.5-0.5 3.5-1 0.5-0.5-0.5-3-4.5-1-3-0.5-2 0-6.5 1-2-0.5-2-0.5-5 0-10-1-3 0-7-1-2-0.5-4-1-1.5 0-3.5-0.5-1-1.5-1-6.5 0.5-3.5 1-4 0-2.5 1-4 0.5-2 0.5-3 0.5-1.5 1-2 0-1.5 1-10 0-2-1-4-4-1.5-3 0-1 2-2.5 1.5-2.5 1-0.5 2-0.5 1-1.5 1-0.5 2 1 4 0 2.5-1 12.5 0 2.5-1 10-0.5 4.5-1 29 0 3-1 2.5 0 20.5 0 2.5-1 2.5-0.5 2-1 3.5 1.5 3.5 2.5 2.5 2 4.5 2 2 1 0 0.5-1.5 0.5 0 1 4.5 3.5 5.5 2.5 1-0.5-0.5-1.5 1.5-0.5 2.5 2 1.5 1 5 5 2.5 3.5 1.5 4 1 1 0.5 2.5 1.5 4 0.5 5.5 1.5 2.5 0 6.5-1.5 2.5 0 3.5-0.5 1-1.5 0-0.5 0.5 0.5 1 1.5 0.5 0 0.5-0.5 2 0 3.5-1.5 2.5 0 3-5 9-2.5 2.5-3.5 0.5-2.5-2-1 0-0.5 2-1.5 3-2 5-2 1-2 1.5-2 1-3.5 3.5-1 2-0.5 2.5zM121 122.5l-5.5 0-2.5-1.5-2-2-3-6-0.5-3-1-2.5 0-5-1-2.5-0.5-4.5-1-2.5 0-4-1-2 0-10 0.5-1 3.5-3.5 2.5-0.5 1.5-1 2 0 1.5 1 2 0.5 1.5 1 2 0 3 1.5 12.5 6 6.5 6.5 2.5 6 0 7.5-4 8-2 2-0.5 1-2 1-5.5 5.5-5 2zM166 90l2.5-3.5 0.5-2-2.5-4.5 0-1 0.5-1.5-2.5-2.5-0.5-2.5-1-1-1 3 2 0.5 0.5 1.5 1.5 1.5-1 2.5 0.5 2 1 2-1 2.5-0.5 1.5 0.5 1.5zM44.5 123.5l-2 0-2.5-2.5-0.5-0.5-0.5-3.5-2.5-1-1.5-1-2.5-4.5-1.5-2.5-0.5-2.5-1-1.5 0-4-1-1.5 0-3-1.5-2.5 0-5 1-1.5 0.5-3 1.5-3.5 5-5 2.5-1.5 3.5-0.5 4.5 1 2 0.5 2 0.5 5.5 2.5 2 2 3 0.5 2.5 2.5 2 4.5 2 2 2 1 1.5 3.5 0 5-2 3.5-0.5 1.5-2.5 4-1.5 1.5-3 2-4.5 4-6.5 3-1 1.5-1 1.5zM119.5 109l1.5-1 2.5-0.5 4.5-5 1.5-2.5 0.5-3.5 0.5-1.5-1-2.5-1-1.5-5.5-2.5-3.5-1-0.5 0.5 0 5-1 2-0.5 13 0.5 1zM43 109.5l2-1 7.5-7 1.5-3 0-2 1-1.5 0-3 0-1-5.5-2.5-2.5 0.5-4.5 4.5-0.5 0.5 0 2-1 2 0 8.5 1 3zM164.5 101.5l0.5-1-0.5-1-1 0.5 0 1 0 0.5z"],
+ "へ": ["0 0 200 200","M122 133.5l-1.5 0-5.5-2.5-4.5-3-6-3-1.5-2-2-1-2-1-6-5-1 1-1 1.5-2 2-1.5 3-3.5 2-3 3-6.5 0.5-4.5-0.5-1.5-1.5-3 0.5-1 1-1.5 0-3.5-3.5-1.5-2 0-2 1.5-3 0.5 0 1 0 3 2 2.5-1 2-0.5 2-2 2-0.5 2.5-2.5 4-7-0.5-1-2.5-1-4-0.5-2-2-2-0.5-2-2.5-0.5-0.5 2-1.5 3.5-0.5 4-2 2-0.5 1.5-1 4-0.5 1-5 0.5-4.5 1-2 0-1.5-0.5-0.5-0.5-0.5-13 0-1.5 0-2.5 1-7 0-1.5-1-2-0.5-5.5-3.5-0.5-1.5 0-2 0.5-1 2-1.5 7.5 0 3-1.5 9.5 0 2-0.5 4.5-0.5 12 0 4-1 12-0.5 4.5-1 15 0 2.5-1 4 0 2.5 2 2 0.5 4.5 5 3 5.5-0.5 1.5-1.5 1.5-1.5 0.5-1 1-2 5-1 1.5 0 2 0.5 0.5 5-4.5 4.5-2.5 2 1 3 0.5 2 1 3.5 3.5 1 0 1.5-1.5 0.5-1.5 1-1 0-2.5 1-2 0.5-5-1.5-2 0.5-1 1-0.5 2.5 0 3.5 1.5 3.5 3.5 1.5 3.5 0 6.5 1 2.5-1 2 0 5-0.5 1-1.5 1.5-2.5 1.5-3.5-1.5-1.5 0.5-1.5 1-1.5 0-6.5-3-3.5-3-1.5 0-1.5 1.5-0.5 1.5-4 5-5 5-5.5 4-1.5-0.5-6-6.5 0-1.5 0.5-2-1.5-2.5-0.5-2.5-1-2 0-12.5-0.5-0.5-1-0.5-8 0-3-1-19 0 0 0.5 1.5 1 1.5 1.5 1.5 2.5 0 2.5 1 2 0 2.5 0.5 0.5 8 0.5 2-1 2.5 1 3 1.5 5 5 0 2.5-2 2-7 0-3 1-5.5 0.5-1 0 0 1 4 5.5 5 5 3 2 5 4.5 0 0.5 0 0.5-1.5-0.5-1 0-0.5 2-3 0-0.5 0.5 0 1 1 0.5 3 1.5 2.5 0.5 1 0 1.5-1.5 1 0.5 1 1-0.5 2 1 1.5 0 0.5zM25.5 137.5l-1 0-0.5-0.5-0.5-0.5 0.5-1 2.5-1.5 2-0.5 2-2 2-1 2-2.5 0-1-0.5 0-3.5 3-2.5 1-2.5-0.5 0.5-2 3.5-4 2-4 1.5-2 0.5-1.5 3.5-5 4-11 1-1 0-2.5 2.5-4 0-3 1-2.5 0.5-10.5 1-1 1-0.5 3.5 1 5 3 2.5 4 1.5 3 0 11-1 2 0 3-1 2-0.5 2.5-5 9.5-2 2.5-2 4-9.5 10-5.5 2.5-0.5-1.5 1-2.5 0-0.5-1-0.5-2 2.5zM108 123.5l0.5-0.5-0.5-1-0.5-0.5-1 0.5-0.5 0.5 0.5 1 0.5 0z"],
+ "ほ": ["0 0 200 200","M21 140.5l-1 0 0-2.5 2-0.5 2.5-1 2.5-2 2-0.5 0.5 0 2.5 1 1.5 0.5 4.5-4.5 1.5-2-0.5-0.5-1.5 0.5-3 1-0.5-0.5 0-1 3.5-3.5 2.5-3 0.5-1.5 4.5-4.5 0.5-2 3-4.5 3-6.5 1-1.5 0.5-2 1-1.5 0-3 1-2 0.5-4 1-2.5 0.5-15 1.5-3 2.5-2.5 2.5-1.5 21.5-0.5 4-1 5 0 2-0.5 2 0.5 7.5-1.5 8.5 0 5.5-1 23.5 0 2.5-1 4 1 2.5-1 2.5-0.5 14.5 0.5 4 1 3 3 0 0.5-1.5 2.5-4.5 3.5-0.5 2.5-0.5 0.5-4.5 0.5-2 1-2 0-10.5 0-1 0.5 0.5 2-1 2.5 0 4 0 0.5 1 0.5 5.5 0 8 4.5 6.5 6 2 4.5 2 2 1 4-1 3-2 2.5-1 2.5-1 1.5-2 0.5-2.5 2-3.5 0.5-2 1-4.5 0.5-1.5-0.5-2.5 0-3.5-2.5-1.5 0-0.5 1.5 0 11.5-2 4-1 2.5-4 3-1 0.5-0.5-1-0.5-2.5-0.5-1-3-1.5-2.5-5.5 0-14.5 1-3 0-2 1.5-2.5-1-2-0.5-3 0-11.5-1-2-0.5-3-0.5-2 0.5-3-1-2.5 0-3-1-0.5-7.5-0.5-2.5-0.5-3.5 0.5-0.5 1-0.5 4-2 1-7.5 7-5 7-2.5 3.5-0.5 3-1.5 1.5-1.5 0.5-0.5 0.5 0 1 0.5 0 5-2 5 0 5 3.5 2 1 3 3 3 2 3 4 0 6-0.5 2-3 3-0.5 2-2.5 2.5-2 1-2 2-3.5 1-4.5 1-4.5-1-3.5-1.5-4-3.5-0.5-3-2-2.5-0.5-1.5-3-4.5-0.5-1.5-1-1.5-0.5-1 0.5-2.5 1-2.5 0-12.5 1-2 0.5-3.5 1-1.5 0-2 1-2 0.5-2.5 7-10-0.5-0.5-4 0-2.5 1-5.5 0.5-2.5 1-3.5 0-1 0.5 0 1.5 1 2 0 10.5-2.5 6.5 0 6-1 1.5-0.5 2.5-2 4-1.5 5-1.5 2.5-2 2.5-0.5 2-4.5 4.5-3 4-3.5 2-4.5 4.5-3 1.5-3.5 0-0.5-1 0.5-1-1-0.5-5 3.5-1 0-0.5-2-2 1-3 0-2 2-2.5-0.5-1.5 1zM120 70.5l1-1 0-1-0.5 0-3.5 0-1 0.5 0 1 1 0.5zM128.5 70.5l0.5-1-1-1-3 0-1 0.5 0 1 1 0.5zM91.5 70.5l0.5-1-1-0.5-3 0.5-0.5 0.5 1 0.5zM135.5 95.5l0-1.5-0.5-1.5-0.5 0.5 0 1.5 0 1zM154 108.5l2.5-1.5 2.5-4 0.5-3 1-1.5 0-1-1.5-1-2.5-0.5-2-1-4 0-2 1-2 0.5-0.5 1 1 3-0.5 3.5 6 4.5zM137.5 110l0-1-1-1-0.5 0-0.5 0.5 0.5 1 1 0.5zM100 124l1-0.5 6-6.5 0.5-3.5-2-2-3.5 0-2.5 1.5-1.5 1.5-1.5 1-4 4 0 1.5 1.5 1.5 3 1.5zM137.5 114.5l0.5-2-1-0.5 0 2 0 1zM44.5 129l0-1-1-0.5 0-1.5-1.5 1 0 0.5 1 1.5zM39.5 134l0.5-1 0-1-0.5 0-1 0.5-0.5 0.5 0.5 1z"],
+ "ま": ["0 0 200 200","M156 138l-5.5-0.5-1.5-0.5-2.5-0.5-2.5-2-1.5-0.5-3.5-3.5-1-2-3-3.5-1.5-2.5-1.5-4 0.5-5.5 2.5-5.5 4.5-4.5 0-2.5-2-2-1-2-0.5 0-3 0-1.5 1-2 0-1.5 1-1.5 0-2.5-2.5-0.5-2 0.5-1 1-1.5 4-2.5 6-0.5 0.5-0.5 0-2-1-1.5-10.5-0.5-3-1-14.5 0-4 1-10.5 0-3 1.5-9.5 0-3.5 1-5 0-2 1-4 0.5-2 1-2 0-2 1-5 0.5-2 0-6-3-1.5-1.5-1.5-2 0.5-3 2-3 3-1.5 2.5 0 2.5-1 7 0 4-1.5 14 0 5.5-1 16.5 0 4.5-1.5 17.5 0 3-1 9.5 0 3.5-0.5 5 0.5 10.5 0 0.5-0.5 0-0.5-2 0-1.5-1-3.5-0.5-3-1.5 0-1 0-2.5 0.5-0.5 0.5-0.5 11 0 2 1 2.5 0.5 2.5 1 8 8 2 1 2.5 5 0 3.5-0.5 0.5-1.5 1-1 3.5-0.5 3-2 3.5-0.5 3-1 1.5 0 2.5-4 8-1.5 1-1 0-3.5-3-1.5-0.5-1.5 0.5-1.5 1-3.5 0-6 6.5-0.5 7 0.5 0.5 1.5 1.5 2 0 1.5 1 2.5 0.5 1.5 0.5 2-0.5 2.5-0.5 1.5-1 3.5 0 1-2 2-2.5 3-0.5 1.5-1.5 0.5-1.5 1.5-1 0.5 0.5 0.5 1-1 2-0.5 2 1.5 2 0 3-3 5.5-3.5 3.5-5.5 3-2.5 0.5zM159 99l0.5-9 0.5-2.5 0-1.5-0.5-1-2-1-11.5 0-1 0.5-0.5 1.5 2 2 1.5 3.5-2 4 0 1.5 1 0.5 9 0 2 1.5zM109 134l-2 0-1.5-1-1-1.5-1.5-3 0-4.5 2-4 0-0.5-2.5 0-1.5 1-2 0.5-2 1-2.5 0-3.5-1.5-3.5-2.5-2.5-4-1-2.5-2.5 1-1.5 1.5-0.5 1.5-2.5 2.5-5 4-3.5 0-1.5 1-2.5 0.5-5 2-0.5-0.5 0-1 1-2 0.5-3.5 2-1 2-2 1-2 2.5-2.5 0-1-5.5 0-2.5 1-5 0-2 1-5 0.5-2.5 1-5.5 0-0.5 0.5 0.5 1.5 5 5.5 0.5 0.5-0.5 1.5-2 1-1 0.5-5.5 0-1.5-1-5-1.5-2-2-1.5-1-1.5-1.5-0.5-2-1-1.5 0-3 3-4.5 2.5-1.5 1.5-0.5 1-1 1-2 5-5.5 1-1.5 1-0.5 3-0.5 2-1 2 0.5 2 2 0.5 0.5-3 3.5-0.5 2-1.5 1.5-0.5 0.5 0.5 0.5 12.5 0 3.5-1 8-0.5 0-0.5 0-0.5-2.5-3-2.5-1-0.5-1.5 1.5-0.5 5.5 0 1 0 2.5 1.5 5 3.5 3.5 3 3.5 2 1.5-0.5 1-2 7.5-7.5 3-1.5 5.5 0.5 3 1 4.5 4 1 2 3 3 1.5 3 0 5-5 10 0 2.5 1 1.5 1 3-1 2.5-2.5 2.5zM98.5 112l1.5-1 2.5-0.5 1.5-1.5 0-3.5-2-1.5-1.5-0.5-1 0.5-3.5 3.5-1.5 3 0 1 1 0.5z"],
+ "み": ["0 0 200 200","M161 97.5l-2.5 0-2-1.5-3.5 0-2-1.5-2.5-0.5-2-1-6.5-0.5-6.5-1.5-5 0.5-2.5 1-1.5 0-27.5 0.5-3.5-0.5-6.5-1-10.5-0.5-1.5 0.5-2.5 1.5-11 0-4 1.5-7 0-4.5-2-5-3-1.5-2.5-0.5-1 1-1.5 5.5-3 10 0 6.5-2 0.5-1-4-4.5-0.5-3-1-2 0-1.5 1-1.5 0-3 4-6.5 3.5-2 1.5-0.5 1.5-1 4-2 2 0 2 1.5 2.5 0.5 4 1.5 2.5 2 4.5 4.5 2 4 0 2.5 1.5 3-2.5 6 0 1 0 0.5 2 0 22 0 7-7 0.5-4.5-0.5-2-1-1.5-2-0.5-3.5 0-3.5 3-0.5 1.5 1 3 0 4-0.5 1-4.5 2-1.5-0.5-1-0.5-1.5-1.5-1.5-1.5-2-3.5 0-4.5 1-2 0.5-3.5 5-5 2-1.5 4.5-2 7.5 0 4.5 2 6.5 6.5 2.5 5 1 1.5 1 3.5-1 3.5-1.5 1.5 0.5 1.5 1.5 0.5 9 0 5-1.5 4.5 0 8 3.5 4.5 4.5 0.5 1.5 0.5 4 1 2.5 0 2.5-2 2-4 2zM72 79.5l1.5-1 1.5-0.5 1.5-1.5 1-2.5 3-3.5 0-4.5-1.5-1.5-2.5-2-2 0.5-4 4-1 1.5 0 5 0.5 2.5-0.5 2.5 1 1zM65 149l-13.5 0-2-1.5-2.5-0.5-3.5-2-3.5-2-2-1-3-2.5-3.5-2.5-5-5-0.5-1.5-1.5-2 0-1.5 0-9.5 0.5-2.5 1-2.5 0-6 1.5-2 0.5-3.5 1.5-4.5 2.5-3.5 1-4 1.5-0.5 0.5 0 1 1 0.5 4 7 7.5 2 4 0 4-1.5 4.5 0 2 1 4-1 3 0 3.5 0.5 1.5 3 1.5 7.5 0.5 3.5 1.5 10.5 0 1-0.5 0.5-0.5-0.5-0.5-8-8-1-2 0-1 0.5-1 1.5-2 1.5-0.5 3 0 1.5 0.5 3.5 3 1 2.5 3 1.5 2.5 0.5 1.5-0.5 2.5-3 0-1-2-1.5-4.5-0.5-1.5-1-2-0.5-4.5-3.5-2.5-4 0-4.5 2.5-3.5 5.5-3.5 13 0 6 3 2 2.5 1.5 4 0 1-2 1.5-3 2-1 0-3-3-1-2.5-1.5-1.5-1-0.5-4 0-1.5 1.5-2 0.5-0.5 1 0.5 1 3 1.5 3.5 0.5 5 3 3 0.5 5 3 0.5 1 1 3-2 3-0.5 2.5-3.5 3-5 2.5 0 0.5 0 0 70.5 0.5 4.5 2 3 2.5 2 0.5 4.5 3 3.5 3.5 0.5 1-0.5 2-2 0.5-1.5 1-1 0-2 0-2-1.5-3 0-1.5-1-1-0.5-44 0-1.5 0-4 1.5-21 0-4.5 1.5-14.5 0.5-3.5 1zM142 140.5l0.5-1-1.5 0-8.5 0-1.5 0 0 1 1.5 0z"],
+ "む": ["0 0 200 200","M148 135.5l-1.5 0-3.5-2-4.5-1.5-4.5 0-0.5-0.5-0.5-0.5 0.5-1 2.5-1.5 2.5-1 2.5-0.5 2-2 2-0.5 2-1 4.5-5 1.5-2.5 0-2-0.5 0-1.5 0.5-4.5 0-3.5-1.5-3-2.5-2-1-2-2-1-2-3-3-1-2.5-0.5-2.5 0.5-1.5 2.5-5.5 3.5-4 5.5-2.5 6 0 1.5 0.5-1-3.5-1.5-1.5-10 0-2.5-1-7.5-0.5-3-0.5-10 0-3 1-3.5 0 0 0.5 0.5 2 0 1.5-1 3.5-1 1 0 2-1 2 1.5 1 1.5 0.5 2 1 3 3 2 0.5 1 1 2.5 7 0 2-2.5 6-3.5 3.5-6 4-3 1-3 0-2.5 1-4.5-1-1.5-1-2 0-3-1.5-5.5-6-1.5-2.5 0-2.5-1-2.5 0-2 1-1.5 0-2 2-2 0.5-2 1-1 3-2.5 1.5-0.5 3-2 3 0 1-0.5 0-1-2-4.5 0-2.5 0.5-2.5-1-0.5-13 0-3 1-5 0.5-1 1.5-1 1.5-3 1.5-2 2-1.5 0.5-2 1.5-2 1-2 2-1 3-0.5 4.5 0.5 10 1 1.5 0 2 1 1.5 0.5 2.5 2 2 2 1.5 2.5 4.5 0 2 1 1.5 0 2.5-1.5 1.5-1 0-4 0-2-1-9.5-9.5-2-4-2-2.5-2.5-6.5 0-2.5-1-1.5-1 0-2 1-5.5-0.5-5-2.5-1-1-2-2.5-1-3.5 0-6.5 2.5-5 0.5-0.5 6.5 5 7 3.5 1.5 0 2-5 1.5-2.5 5-6 0-1-1-1-4-2-1.5-1 0-0.5 0-1 4-3 4 0 2.5-1.5 3 0.5 2.5 1 2-0.5 1.5-1 2 1 1.5-0.5 2.5 1 11 0 3.5-1 25.5-0.5 3.5-1 45 0 2 0 4-2 2 0.5 3 0.5 1.5 1 2 0 3 1.5 1.5 2-0.5 1-1.5 2-1.5 2 0 3-2 1.5-2 0-2 1-2 0-1 1 0.5 1.5 0.5 2 1 1.5 0 3 1.5 2.5 3 3 1.5 2.5 2 2.5 1.5 2.5-0.5 3-0.5 0.5-3.5 2-1.5 1 0 9.5-2.5 4-3 3-5.5 5-7.5 3.5-2 0.5zM146.5 105l4.5-2 2.5-0.5 1-1 0.5-1-1.5-3-1.5-0.5-3 0-2.5 1.5-2.5 1.5-1 2 0 1 2.5 2zM101 112l2.5-1.5 1-1 3-5 0-1-2-2.5-3-0.5-2-1-2.5 0-3 1.5-2.5 2.5-1 3.5 0 2 0.5 0.5 4.5 2.5z"],
+ "め": ["0 0 200 200","M159 142.5l-1.5-0.5-0.5-2 2-3 1.5-1 0.5-1-3.5-2.5-0.5-2-2-2-0.5-1 0-7.5 1.5-2.5 0-13 1-2 0-4-1-2.5 1-2.5-1-2.5 0-4-1.5-2 0-3-2.5-4 0-2.5-1-2-0.5-2-1.5-3-3 0-2.5-1-3-0.5-1 0.5 1 1.5-0.5 1.5-0.5 2 1.5 3 0 3.5-1 2.5-0.5 4-1 2.5 0 4-1.5 3.5-1 0.5-2.5 0.5-1 0 0 1 2 2-0.5 1.5-1 0.5-3-0.5-1-2-1.5 0.5-2.5 0.5-2 1-4 0.5-4.5 2-2.5 0.5-1 0-0.5 8.5-2 4.5-0.5 2.5-1 1.5 0 2.5-1 2.5-0.5 3-0.5 0.5-1 0-0.5-0.5-0.5-2-1-1-0.5-1.5-2-2.5-0.5-2.5-1-2 0-19 1-2 0-3-1-2.5 0-5-1.5-2 0-4.5-1-2 0-2.5 0-1.5 1-2.5 0-3 1-1 1.5-0.5 0-1-0.5-0.5-2.5-0.5-1-0.5-1 0.5 0.5 0.5-0.5 0.5-1-1.5-2 0-1.5-0.5-2 1-2 1.5-6.5 0-0.5 0.5 0.5 0.5 4 0.5 6 0 1 0.5 0.5 1-1.5 0.5-7.5 0.5-0.5 0.5 0.5 2 0.5 4.5-0.5 1-1 1.5 0 6-1.5 3 0.5 7.5 1 2.5-1 2.5-0.5 9.5 0.5 1.5 1 2 0.5 5.5-0.5 2.5-2 3-0.5 2-1.5 3-1.5 1-1 0.5-1.5-0.5-1.5-1-3-2.5-1.5-3.5-0.5-2-1-1.5 0-14 0-1-1-0.5-11.5 0-4 3.5-2 1-1 1-0.5 2.5-1 1.5 0.5 2.5-0.5 2.5-3.5 3 0 0.5 1 2-0.5 1.5-2.5 0-4 2.5-1 0-1.5-1-3-0.5-4-4.5-1.5-2.5 0-9 0-2 1.5-2 0-5 3-6 4-4.5 1-2 1-1 1.5-0.5 17.5 0 1.5 0 1.5 1 5.5 0 2 1 0.5-1 0-11-1-2-1-2.5-4.5-0.5-2.5 1-5 0.5-2 1-2 0-2.5 1.5-2.5 0-1.5-1.5-2.5 0-2-1.5-1-3.5 0-7 0.5-0.5 4-0.5 2-1 6 0 4-1 40-0.5 4-1 14.5 0 2-0.5 1.5 0 3-1 10 0 2-1 2.5 0 4 1 6 0.5 2.5 2 6.5 3 2.5 2 6.5 3 2.5 2 2.5 2 2.5 2.5 5.5 6.5 0.5 1.5 2 3 0.5 6 2 5 0 1.5 0 18-1 2 0 2.5-1 1.5-0.5 3-1 1.5 0 2.5-9 9-3 0.5-1 3zM114 67l0-0.5-1-0.5-5 0-1 1 1 0zM128 97l0.5-1-1.5-1.5-1.5-3.5 0-8.5-1-3-0.5-9-1-0.5-7.5-0.5-3-1-3.5 1.5-0.5 0.5 2 2 1.5 3.5 0 7-1.5 3 0.5 5.5 1 0.5 5.5 0 5 0.5 1.5 1.5-0.5 1.5 0.5 0.5 2.5 1z"],
+ "も": ["0 0 200 200","M144.5 141l-2.5-0.5-6.5 0-2.5-1-2.5-0.5-3.5-1.5-4.5-4.5-3-6 0-3.5-0.5-0.5-1 0-2 2-14 7-1 0-2-1-5 0-4-2-1-1.5 1-2-0.5-1-3.5-2.5-0.5-1 0.5-1 1-0.5 1 0.5 2.5 2 3 1.5 3 0 5.5-4.5 4.5-7.5 0-1-1-1.5-0.5-1.5-1-2.5-3-3.5-3 0-4 1.5-0.5 1-1 2.5-1.5 2-3 1.5-2.5 2.5-3 0.5-2 1-9 0-1.5 0-3.5-3-1.5-4 0.5-1 0.5 0 3 3 2 0.5 2-1 2.5-0.5 4.5-3.5-0.5-1-3.5 0.5-4-1.5-2.5-3-1-2-3.5-3.5-1-3 1-4.5 3.5-4.5 2.5-2 4 0 2-1 1.5 0 2.5 1 2.5 0.5 3.5 1.5 3.5 3.5 2 1 1.5 2.5 0.5 3 0.5 0.5 1.5 0.5 7 0 6 3 3.5 3.5 2 0.5 1 2.5 3.5 2 3 6 0 3.5 0.5 0.5 0.5 0 2-2 3.5-2 3.5-3 2-1 1.5-1.5 0-0.5-3-0.5-3-1.5-2-1.5-1.5-3.5 0-7 0-1.5 1-1 2-4.5 7-7.5 0.5-0.5 0-0.5-29.5-0.5-5-1-18 0-5 1-27.5 0.5-1 0-0.5 2-0.5 0.5-5.5 0-2.5 1.5-2.5 3.5 0.5 5.5 3.5 4 2 2 2 0.5 4 3.5 2 1 4 4 2 4.5 1 1.5 0.5 2.5 1 2.5 0 3-1 2-0.5 3-4.5 6.5-4.5 3.5-2 0.5-6-0.5-6.5-3-4.5-4.5-1-2-1-2.5-2-2-1-2.5-2-2-1-4.5 1-0.5 1 0 6 4.5 5.5 6 2 1.5 1.5 0.5 1.5-0.5 1.5-1.5 2-5 0-3-0.5-1-4-4-3.5-2-3.5-3.5-2-1-1.5-1-1.5-2-3-5.5-1.5-4.5 0-7 0-1.5 1-1.5 0.5-1.5 3-4 2-1 1.5-1.5 0-2 1-1.5 4-0.5 2-1 3.5-0.5 2-1 2 0 37.5 0 5-1.5 23.5 0 5.5-1.5 25 0 2.5-1 1.5-0.5 1.5 0.5 1.5 1 2.5 0.5 5.5 2.5 2 2.5 0.5 3.5 1 2 0.5 4-0.5 1-3.5 2.5-4.5 2-3.5 3.5-2 0.5-3.5 3.5-2 0.5-2.5 2.5-2 0.5-3 3 0 2.5 1 1 10 0 1-0.5 0.5-2.5 0.5-0.5 2.5-0.5 1 0.5 0.5 1.5 1 1.5 1 0 1.5 0 0.5 1 0 4.5-2 3-3 2.5-1 2.5-1 2-5 4.5-4.5 3.5-1.5 1.5 0 1 0.5 1 5 0.5 4.5-0.5 3-1.5 4.5-4 0.5-2 1-1.5 0-2-0.5-2 1-2 1.5-1.5 1 0 1.5 0 2.5 1 2.5-2.5 0.5 0.5 1.5 2 2.5 0.5 3 4.5 0.5 1.5-0.5 4-1.5 3.5-2 2.5-1 2-6.5 6.5-3.5 3-6 3-3.5 0.5-2.5 1-3 0.5zM79.5 96l4-0.5 2-2 0-1-1.5-2-2-1.5-1 0-3 1.5-3 3 0 1 0.5 1z"],
+ "や": ["0 0 200 200","M169 141.5l-4 0-2-1-2.5-0.5-4.5-4-1.5-3-1.5-3.5 0-3-1.5-2 0-1.5 0-5.5 1.5-2.5 0-4.5 1-2.5 0-5.5 0-1-3-2.5-4 1-1.5 1-1 0-1.5-0.5-0.5 0.5 1 4.5 0 25 0 1-2.5 4-2 3-1.5 0-1.5-1.5-1-2-4.5-4.5-0.5-3-1.5-1.5 0-2.5 0.5-2 1-2.5 0-7 1-2 0.5-3 0-13.5-1.5-5 0-6-1-3 0.5-3-1-1.5-1.5-0.5-5 0-1 0.5 0 0.5 1 3 0 7 0 2-1 2.5 0 10-1 3 0.5 2 0.5 7.5 1 2 0 12-1 2.5-0.5 2-1 2 0 1.5-2 2.5-0.5 0-2.5-2.5-3-4-0.5-3-1-2 0-4.5 1-2.5 0.5-10-0.5-4-1-2.5 0-8.5-1-1-1 0.5-1.5 2-1 2-3.5 4-1.5 0.5-2.5 0-1.5-0.5-2.5-3 0-1.5 1-1.5-0.5-1.5-3-0.5-1.5-1.5-1 0 1 3-0.5 1.5-1 2.5 0 22.5 0.5 1.5 1 2-0.5 1-0.5 2-2 5.5-1 1.5-0.5 2-0.5 0.5-1 0.5-1.5 0-4.5-4.5-1.5-2-0.5-2.5-1-2 0-4-1-2 1-3 0-13-1.5-4.5 0-23-1.5-2-1.5-0.5-1.5 0-2 1-6 0.5 0 0.5 1.5 2 0.5 1.5 0 5.5-2 2-8-2.5-3-2.5-2 0-2 0.5-3.5 3-1 1.5 0 3 0.5 1 2.5 0.5 4.5 2 2.5 0.5 5.5 3 2 2 2.5 1 2.5 4 0.5 1.5 2.5 4 0 3.5 1 2.5-1 2 0 2.5-1 1.5-0.5 2-1.5 3.5-1.5 1.5-1.5 1.5-2 1-3 3-5.5 3-5.5 0-2-1-5-0.5-3-1.5-3-2.5-3-4.5-3.5-4-0.5-3-1-2.5 0-7 1 0 1 1.5 1 3 1 1 0.5 0.5 2-0.5 2.5 1.5 4.5 3 6 0 5.5-3 1.5-1 0-1.5 0-5-1.5-2-1.5-1.5-3-1.5-2-0.5-3-2-3.5-1-9-9-2-3.5 0-6 1.5-2 0-2.5 3.5-4 3.5-3 2-0.5 0.5-1-0.5-1-1-1.5 0-3 1-2 1-3 1.5-2 4 0 6 3 3.5 2.5 2.5 2.5 1.5 0 17 0 3-1 10.5 0 3-1.5 6.5 0 2.5-1.5 12 0 2.5-1 2.5 1 2-1 1.5 0 11 0 3 1 1.5 0 15 0 2.5-1 1.5 0 6 2.5 4.5 4.5 1.5 1.5 0.5 2 4.5 4.5 0.5 0.5-0.5 1-1 2-1 0.5-8.5 0-1.5-0.5-4.5-3.5-9 0-1 1.5 0.5 3-0.5 2 0 9 1 1 4.5-2 2.5 0 1.5 0 3.5 1.5 1.5 1.5 1 2 1 1 1.5 1.5 2 1 2.5 4 1.5 5-1 2 0 2.5-1 1.5-1.5 5.5 0 9 1.5 2 1.5 0.5 2.5-0.5 4-2 1-0.5 1 1 0.5 1.5 0 8-5 3zM98.5 86l2.5-4.5 1.5-2 1-2 1.5-2 0-1-6 0-2.5 1-4 0.5-0.5 0 0 1 1.5 2 0.5 1.5 2.5 2 0.5 2.5 1 1z"],
+ "ゆ": ["0 0 200 200","M145.5 133.5l-0.5-0.5-1-1-0.5-5.5-3.5-2-2.5-3.5 0-2 1-1.5 0-5.5 0-7-1-3-0.5-0.5-2 0.5-4.5 0-1.5 1-4 0.5-2 0.5-4.5 0.5-4.5 2-1-0.5 0-1.5-0.5-0.5-4 0.5-4 1-3.5 2-3 0-1.5 1-2 0.5-1.5 0.5-2 0.5-2 1-2-1-2.5 1-5 0-1.5-1-2-0.5-1-0.5-2-0.5-1.5-1-2 0-0.5 0.5-0.5 2.5-4 4.5-7.5 3.5-4.5 0-1.5 1-1.5 0-2-1-2.5 0-2-1-1.5-0.5-5-2-2-1.5-3.5-2-1.5-1.5-3-1.5-1-1-1-2.5-0.5-2.5-1-2 0-1.5 1-2 0.5-2 1-2.5 4.5-4.5 3.5-1 8.5 0 2.5 1 3 0 1.5 1 2 0 10 5 4 0.5 1 2 2.5 2 4.5 2.5 2 0 1 1 2 0 1.5 1 2.5 0.5 4 1.5 9.5 0 1-0.5 2.5-0.5 2.5-2 5-1 1-1 4.5-1.5 1-0.5 2-0.5 1.5-1 2 0 3-1 2.5-2 2-0.5 1.5-1.5 3.5-0.5 2-1 3 0 0-1 0-1.5-0.5-2-0.5-4-0.5-1-52.5 0-3 1-10 0-3 1-11.5 0-3 1-4.5 0-3-1-2.5-3-1.5-1-0.5-1 0-3.5 0.5-1 3-3 1-0.5 2.5 0 2 1 44 0 3-1 15.5 0 3.5-1 10-0.5 2-0.5 3.5-0.5 1.5-1 1 0 5.5 3 4.5 1.5 2 1.5 2.5 2 2.5 2 1 3 0 2 1 2 0.5 6.5 2 0.5 1.5 1 4 0 7 3.5 4 4 1.5 0.5 1 1 0.5 3.5 3 3.5-0.5 0.5-1 0.5-1.5-0.5-7 0-9-6.5-5.5 0.5-0.5 2 1 1.5 0.5 2.5 0 12.5-1 1-1 3.5-2 1.5-2 0-0.5 0.5 0 6zM48 106l6.5-3 0-1.5-1-0.5-6-0.5-4.5 1-1.5 1 0.5 1.5 2.5 1z"],
+ "よ": ["0 0 200 200","M163 141.5l-8 0-1.5-1.5-2-0.5-5-2.5-2-2-2-1-2-1-7.5-8-1.5-2.5-1-2.5-3.5-6.5 0-3-1.5-2.5 0-5-0.5-2.5-0.5-3 1-3.5 0-6 1-2 0.5-2.5 1-2 0.5-2 1-1.5 0.5-2-0.5-1-6 0-3-1.5-16 0-2.5-1-2-0.5-4.5 1.5-16.5 0-3 1.5-9 0-2.5 1-2.5 0-2-1-2 0-2.5 1-5 0.5-2.5 1-7.5 0-4-1.5-2-2-2-1-1.5-1-1.5-3 0-3 3-3 3-1.5 1-0.5 4.5 0 3.5 1.5 45.5 0 5-1.5 19.5 0 3.5-1 18.5-0.5 3-1 2 1 2.5 0.5 6 5.5 1 2.5 1 3.5-0.5 4-1 1.5-2 6-1 2 0 3.5-1.5 2 0 5.5-1 3 0 5.5 1 2.5 0 3.5 1.5 2 0 2 1 1.5 3.5 7 7 7 9 0.5 4.5 2.5 3.5 0 1 0.5-0.5 1-2.5 0.5-3 1-1 1.5-2-0.5-2.5 0.5 0 0.5 1.5 0.5 0 1-3 1.5zM97.5 134l-2.5-0.5-2.5-0.5-3-1.5-3-3-1.5-2-1-3.5 1-3 2.5-4 0.5-2 1-2 0-1.5-0.5-1.5-2-1.5-8 0-3-1.5-2.5 0.5-6 6-2 0.5-1.5 1.5-4.5 4.5-2 1-2.5 2.5-3 1.5-2.5 2-1.5 0.5-2 2.5-3 1.5-3 0-1.5 1.5-4 0-7-3-1-2-2-1 0.5-1 1-1 2-1.5 4-0.5 2.5-2 4.5-2 2-2.5 2-0.5 6-6 3.5-2 1-1.5-0.5-0.5-4 0-2.5 0.5-2.5-0.5-2.5-0.5-3-1.5-4-2.5-7-7.5-1.5-3.5 1.5-3.5 5.5-5.5 2.5-0.5 6 3 2 1.5 1 2 0.5 1.5 0 2-2.5 3 0.5 0.5 1 1.5 7.5 0 3-1 3.5-0.5 4.5 0 2.5 0.5 2-0.5 1.5-1 12.5-6 0.5-1 0-3.5 3-3 3 0 3 1.5 4 4 2 3 0 1.5-2 2-4.5 2-2.5 2-2.5 2-0.5 0.5 0 1 0.5 0.5 2.5 0.5 3 1.5 2.5 2 1.5 0.5 4 4 1.5 2 0.5 2 0 4.5-4 7 0.5 1.5 1.5 1.5 2 0.5 2 1 6 0 1 0.5 0 1-1 1-2.5 1.5-3 1.5-3 0.5zM139 116.5l0.5-1.5-0.5-4-1.5-3 0-8 0 0-0.5 0-0.5 2.5-1 1.5-1.5-3-0.5-2-0.5-0.5-0.5 2.5-1.5 2 0.5 9 1.5 1.5 0.5-1-1-2.5 0-1 0-2.5 0.5-1 1 2.5 2 0 0.5 0.5 0.5 3 1 2 0 2zM144.5 127l0-1-1-2-0.5-2.5-1.5-1.5-1.5-0.5-0.5 1 1 2.5 1 1 1.5 2.5 1 0.5zM140 127l0.5-1-0.5-1.5-1-0.5-1-0.5 0 2.5 1.5 1z"],
+ "ら": ["0 0 200 200","M154.5 135l-1.5 0-4-1-2-1-2.5 0-2.5-1.5-7.5-7.5-2-3 0-4.5 1.5-3.5 2.5-3 2-1.5 4-4-0.5-1-4-0.5-3-2.5-1-1-0.5-2.5-1-2.5 0-3 1.5-3 3-3.5 3-2.5 0-1-0.5-0.5-20 0-4.5-1.5-34 0-2 0-2 1-2 0.5-16 0 0 0.5 2 3 0 2.5-3 6-1 1-2 1-2 1.5-4 2-1 2-3 3 0.5 0.5 2 2 4.5 2.5 6 6 1.5 1.5 0 1 0 6.5-2.5 5-4 4-2.5 0.5-2.5 1-1.5 0-5-2.5-1.5-1.5-0.5-1.5-2-2-1.5-3 0-4.5 0-0.5 1-0.5 7 4.5 3.5 0 0.5 0 1.5-1.5 0-4-1.5-1.5-5-2.5-3.5 0-3-2.5-2 0-5.5-4-3-4-2.5-5.5 0-5.5 2-3.5 2-2 3-1.5 3-1 2.5-0.5 6 3-1.5 3-3 3.5 0 4 0.5 1 1 0.5 3.5-1.5 2.5-2 1.5-0.5 1.5-1 1.5-3 0-1.5-2.5-4.5-2-2.5-1-2-4-4-1.5-3.5 1.5-3.5 5.5-2.5 4.5 2 4.5 0 2.5 1.5 12 0.5 18-0.5 3.5-1.5 11.5 0 2.5-1 43 0 4.5-2.5 1 0 5.5 2.5 3.5 4 0.5 1 0 3.5-1.5 3.5-3 3-2 3-4 3-1.5 0.5-6.5 6.5 0 1 1 1.5 3.5 1.5 1 0 2.5-2 1 0 0.5 0.5 0.5 1.5 1 1 1 0 1-0.5 0.5 1 0 2-1 1.5-0.5 4.5-4 3.5-1 2-3 3 0 1 0 1.5 2.5 2 3 0 6-2.5 1.5-1.5 0.5-2 2-2 1-1.5 0.5-3.5 3-3 3.5 0 2-1 1 0 0.5 1 0 4 1 1.5 0.5 1-0.5 6-2 3-2 5-10.5 6.5-2 0.5-1.5 1-2 0zM84 121.5l-3.5 0-3-2-1.5-0.5-1-1.5-2-3 0-7 4-8 2-2 0-3.5-0.5-0.5-1 0-2.5 1-2 2-3.5 1.5-2 0-1.5-2 0-1.5 2.5-2.5 3-2 2-1.5 3-1.5 4.5 0 3.5 1.5 3.5 4 0.5 4 0.5 1 2.5-2.5 1-1.5 3.5-4 4-2.5 2.5-1.5 4-0.5 3 0.5 5.5 2.5 1.5 1.5 3.5 4 1.5 3.5 0 5.5-4.5 8.5 0 1.5 1.5 0.5 1.5-0.5 4.5-4 2-2 3-5.5 0.5 0 1 1 1 2 1.5 2-1 2.5-0.5 1.5-1 2.5-6 6-3 2-5 0-2.5-1.5-2.5-2.5-3-5.5 0-2 1-2 0.5-2 2-4 0.5-4-0.5-1-2.5-2.5-2.5 0-6.5 3.5-3.5 4-3 5-1.5 5.5-2.5 6-2.5 2.5zM82.5 111.5l1.5-1.5 1.5-3 0-2 1-1.5 0-1-1 0-0.5 1-2 4-2 3 0.5 1z"],
+ "り": ["0 0 200 200","M123 148.5l-3 0-2.5-1.5-3.5 0-2-1.5-3 0-0.5-1 1-1 5 0 2-1.5 4.5 0 0.5-1-0.5-1.5 1-1.5 7-7.5 1-1.5 1-2 0-1.5-1-0.5-4.5 0-1 0.5-2.5 1-6 0-2.5-1-3-0.5-3-2-3-2-3-5 0-1.5 0-5.5 1.5-4 2.5-2.5 1-2.5 2-1.5 5-2 3-3 6-0.5 4.5 0.5 5 3 1.5-0.5 0.5-1 0-4.5-0.5-1-1-1.5-1 0-3 1-7-0.5-5 0.5-7.5-0.5-6 0.5-25 0-2 0-2-1-7.5 6.5-3.5 2-8 4-2 1.5 0 0.5 0.5 0 9.5 0.5 1.5-0.5 2.5-1 11 0 3-1.5 4.5-0.5 1 0.5 5 3 5 5 0.5 1.5-0.5 2.5-8 8-3.5 0.5-1.5 1.5-1.5 0-3-2-1-1.5 0-1 2.5-2.5 0.5-2 1.5-1.5 0-2-0.5-1-1-0.5-3 0-3.5 1.5-5.5 0-1 0.5-0.5 0.5 2 3 0.5 2 0 9-1 3 0 1.5 1 1 9.5-0.5 3.5 1.5 1.5 0 2 0 2-1 2-0.5 11 0 1 1 0 2 2 1 1 1 0.5 1-1 0.5-1.5 1-2 0.5-17.5 0-5 3-3.5 0.5-2.5 1-5 0.5-2.5 1.5-6.5 0-2.5 1.5-4 0-2.5 1-2 0-2.5-1-3-0.5-6.5-3-1.5-1.5-2-2-0.5-2-1-1 0-2.5 0.5-1.5 1.5-0.5 19 0 1.5-0.5 0.5-1-1.5-3 0-7.5 0.5-1 1-2 0-2.5-0.5-0.5-1.5 1-3 0.5-2.5 1-5 0.5-5.5 2.5-2.5 0-2.5-1.5-1.5-2.5-0.5-8 0.5-1.5 1.5-1.5 2.5-1 4.5-3 4-4 2.5-1 4-4 0.5-1-1.5-0.5-14.5 0-4-4-2.5-1.5-2-3.5 0-2 0.5-1.5 2-1.5 7-0.5 3.5-1.5 5 0.5 5.5-0.5 12.5 0 1-0.5 0.5-1 0-5-1.5-3-1-1-1.5 0.5-5.5 5.5-2 1-2-1-2-2.5 0-4 1-2 1-2 6-6.5 1.5-0.5 4 0.5 1.5 1 5 2 2.5 2.5 2 1 2 1.5 3 3 2.5 5 1 1.5 0 1.5-1 2 0.5 1 23.5-0.5 1.5-0.5 0.5-1 0.5-5.5-0.5-1.5-0.5-0.5-2 0.5-4.5 3-2.5 2.5-2 0-1.5 0-1-0.5-1.5-2-0.5-2.5 0-1.5 1.5-2 1-2.5 4.5-4 3.5-2 1-0.5 3.5 0 2 1.5 3 0.5 3.5 2 6 5 3.5 6 0.5 4.5 1 1 6 0.5 3 1 1-1 0.5-1-1-2.5 0.5-4 1-2.5 1-3 0.5-1 1-0.5 4 2 4.5 5 1 1.5 1 1.5 1 3-0.5 2 1.5 1.5 3.5 1 2 1 2.5 0.5 2 1 2 0 1 0 0-0.5-1-4 1.5-3-1.5-2.5-0.5-2.5 0.5-1 1.5 0.5 3 3 4.5 4.5 2 4 0.5 9 0.5 1 2 2 0.5 1 0 6.5-0.5 1.5-1 1-2 0.5-1 0-2-1.5-5.5 0-4-2.5 0-5.5-1-1-8-0.5-1.5 0.5-0.5 1.5 0 16 0 2.5 0.5 1 4 4 1.5 2.5 0.5 1.5 0 2.5-1 1-4.5 0-1.5 1-1 1.5 0 5-1.5 2.5 0 1.5-1.5 1.5-0.5 2.5-4.5 4.5-5.5 2-1.5 1.5-1.5 0.5-1.5 1-3 0-1.5 1.5zM124 113.5l2-1 3-0.5 4.5-2.5 0.5-1-2-3.5-3-0.5-2-1-3.5-0.5-4 2-3 2.5-2 2.5-0.5 2.5 0.5 1 1.5 0.5z"],
+ "る": ["0 0 200 200","M86.5 145.5l-3.5-1-1.5-1-0.5-2-2.5-0.5-1.5-1 0-1 0-2 4-3.5 1.5-1 3.5-0.5 0.5-0.5-2.5-0.5-1-1.5 2-1.5 1.5-0.5 0-0.5-7-0.5-1.5-1.5 0-1 1.5-0.5 1.5 0.5 1 0.5 2-1 3-0.5 0.5 0-0.5-2.5 0.5-2.5-2.5-2.5-2.5-6 0-17-0.5-1-5-0.5-2.5-2-1-0.5-1 0.5 0 1.5-1.5 1.5-4.5 0.5-1.5 1 0 1-0.5 7-1 3 0 4.5-1.5 3-1.5 2 0 4.5-1 1-0.5-1 0-4.5-1.5-2.5-1-0.5-1.5 0.5 0 1-0.5 0.5-1.5-0.5-0.5-1-0.5-2 0-2-0.5-1.5-0.5-4-1-2 0-6.5-0.5-1-3 1-8 0 0 0.5 0.5 2-0.5 1.5-3 2-3 1.5-1 0-3.5-2.5-1-1-1-2-1.5-1.5-1-3.5 1-3.5 1.5-2.5 6.5-6.5 2.5-1.5 3 0 1.5-1 2-0.5 3 3 0 1-0.5 1-1 1-4 1.5-1.5 2 0 0.5 3 0 2-1 6.5 0 2.5-1 0.5-0.5 0-4-0.5-2-0.5-5.5 0-1-5.5 0-2 1-3 0-3.5-1.5-3.5-2.5 0-3 2-3 0.5-3 2-0.5 33.5 0 6 0 4 0 13 0 7.5-1.5 18.5 0 3-0.5 10.5-0.5 7 0 1.5 1 3 0.5 3 1 2 2.5 1.5 3 0 4-2 2-2.5 6 0 10.5-1 2 1 2.5 0 3.5 1 1.5 0.5 3.5 3.5 6.5 8.5 10 3 1.5 3 0.5 5.5 3 3 0 0.5 1-1 0.5-4.5 0-2.5 1-2-0.5-1.5-0.5-2 0-0.5 0.5 1 2-1.5 1.5-0.5 0-3-1-2.5 0-4-2-3-3-2-1-2-2-2-2.5-3.5-4.5-1.5-2.5-0.5-2-1.5-3.5-0.5-2-1-1.5 0-4-1-1.5 0-3-1-2.5-0.5-0.5-2 0-2-1-5 0-0.5 0 2.5 2.5 3 5 0 13-1 3-0.5 8-1.5 2-1 0-0.5-0.5-4.5-7-0.5-3.5-0.5 0.5 0 2-1 1-0.5 2.5-1.5 2.5-1.5 0-2-2.5-2.5-4.5-0.5-6.5-1-2 0-4.5-1-2.5 0-3.5-1-0.5-6 0-1.5 1.5-0.5 6.5-2 4 0 8-1.5 3-2 3 0 2.5-1 1.5 0.5 1 2.5 1.5 0.5 1-0.5 1.5-2.5 2 0 1 1.5 1 2-1 3 0 1 0.5 0 2-2 1.5-2-1.5-1 0-1.5 0-1 1.5 0.5 1 1 0.5 5.5 0 1.5 0.5 2 2 1 2.5 0 3-2 2.5-1 0.5-1.5-1.5 0-4.5-1.5-2-1.5-0.5-5 0-3.5 3-1 0.5-0.5 1 0.5 0.5 1 0 4.5-0.5 1 1 0.5 0.5-3 2.5zM102 65l0.5-0.5-0.5-0.5-2-1-5 0.5 3 1.5zM72.5 82l0.5-0.5 0-0.5-2.5-2.5-1.5-3.5 0.5-1 3.5-3 0.5 0.5 1.5 1 4 2 1 1.5 2 3 3.5-2 0.5-1 0-6.5-1-2.5-0.5-0.5-0.5-0.5-8 0.5-2.5 1-8 0-1.5 1 0 0.5 1 2 0 5.5-0.5 2-1 2 0.5 1 1 0.5zM114 82l11 0 3-1 3.5 1 1-0.5 0.5-0.5 0-8 1-2.5-0.5-1.5-1-0.5-11.5 0-4 0-2-1-9 0-4.5-1-5 0-1 0.5 0.5 2 0 4 0.5 1 1 0 2.5-2 2-0.5 1.5-0.5 2 0 2.5 1.5 3 3.5-0.5 1-3.5 4-0.5 0.5 1 0.5zM137.5 91.5l1.5-0.5 0.5-0.5-0.5-3.5 0-0.5-1 0.5-1.5 2.5 0 1.5zM116.5 91.5l0.5-0.5 0-1.5-0.5-0.5-1 0-0.5 0.5 0.5 1 0.5 1zM142 105l1.5-1 0.5-1-1-1.5 0-2-0.5-0.5-1-0.5-1 1.5-0.5 0-0.5-2.5 1.5-1 0.5-0.5-1-0.5-1.5 0-0.5-0.5 0-1.5-0.5 0-0.5 1 0.5 3.5-0.5 2 0 1.5 1.5 1.5 1.5 0.5 0.5 1.5zM82 139l1-2.5 0-0.5-1 0-1 2 0 1z"],
+ "れ": ["0 0 200 200","M158 138l-1.5-0.5-1.5-0.5-3-0.5-2.5-1-4.5-2.5-5-3-6.5-7-0.5-1.5-1.5-2-1-1.5-2.5-4-2.5-5-0.5-2-0.5-1-0.5-3-1-2 0-5.5-1-2.5 1-3 0-7 1-1.5 0.5-3 1-1.5-0.5-1.5-45 0-3 1-8.5 0-3 1-6.5 0.5-2.5 1-8 0-2 1-3 0-2-1-3-0.5-2-1-3-3.5-0.5-3 1-2-0.5-1.5 0-0.5 1-1.5 1 0 3.5 1 1.5 0 1.5-1 6 0 3.5 0 2.5 1 4.5 0 3-1 19.5 0 4.5-1 29-0.5 3.5-1 10.5 0 2-1 1.5 0.5 5 3.5 3.5 2 2.5 2.5 0.5 4 0.5 2-0.5 2.5 0 22 1 2.5 0 2.5 2.5 5.5 2.5 3 1 2 6.5 6.5 10 5 1.5 0.5 5.5 0.5 2 1.5-0.5 0.5-3.5 0-2 1-3 1-3.5-0.5-2 0 0 0.5 2 2 2 0.5 0.5 1-1 0-3.5 0zM100.5 128.5l-4.5-1-2.5-1.5-4.5-4-0.5-1.5-2-2-1-3 0-2.5 2-4.5 0-17-1-2.5 0-3 1.5-2.5 4.5-1.5 4-2 4 2 2 0 1.5 1 2.5 0.5 2 1 2.5 2.5 1 2.5 0 5-1 3-3.5 3.5-0.5 0.5 2.5 2 5 4.5 1 1.5 1 3.5 0 2-3.5 7-6 4.5zM61.5 127l-1.5-0.5-1.5-4-2-2-1-2.5 0-26.5-0.5-2.5 1.5-4 1.5-1.5 5.5-0.5 3-1 3 0 7 3.5 5.5 6 1.5 2.5 0 5-1.5 3-2.5 2-3 2-1.5 1.5-2.5 1-4 0.5-2-2-1 0.5 0 11.5-3 4.5-0.5 3zM100.5 97.5l3-3 0.5-1 0-2.5-2.5-2-3 1-0.5 1 1 2 0 4 0.5 0.5zM36.5 118l-4-0.5-4.5-2-2.5-2.5-2-4.5-0.5-1.5 0-5 2-4 1-2.5 4.5-4 4.5-1.5 1.5 0 2 1 2.5 0 2 1 2 0 2 2 1.5 0.5 2.5 2.5 0.5 1.5 1.5 2.5 1.5 3.5 0 1.5-2 2.5-5.5 6-4.5 2-4 0zM70.5 99.5l1.5-1 2-5-2.5-2-3-0.5-0.5 0.5-1 2.5-0.5 5 1 1zM38.5 108.5l2-1.5 2.5-3.5 0-2-1.5-1.5-3 0-2.5 1.5-2.5 2.5 0 2.5 0 1 3 1zM140.5 108.5l0.5-0.5 0-2-2-2-0.5-1.5-1.5-1 0 0.5 0.5 2-0.5 2 2 2.5zM100.5 117.5l3.5-2.5 1-1.5 0.5-2.5-1.5-2-1 0-1 0.5-2.5 3-1.5 2.5 0 1 0.5 1 1 0.5zM136 116l0.5-1-1.5-3.5-1-0.5-0.5 0.5 0 1 2 3.5zM145.5 123l0-1.5-1-0.5-1.5-1.5-0.5-0.5 0 1.5 1.5 0.5 0.5 1.5z"],
+ "ろ": ["0 0 200 200","M46.5 82.5l-7.5 0-6.5-4-2-2.5-2-3-0.5-2 0.5-1 1-1 4.5-0.5 2-0.5 22-0.5 38.5 0 5.5-1 5 0 5 0.5 4.5-0.5 21 0 3.5-1 2 0.5 2.5 0.5 4 2 5 1.5 1 2 2 1 1 1 1.5 3.5 0 1-2 1.5-5 0-2.5-1-6 0-3-1.5-13 0-7 0-2.5-1-18 0-1-0.5 0.5-1.5-1.5-0.5-3 1.5-0.5-1-1 0 0 0.5 1 0.5-0.5 1.5-1 0.5-19.5 0-2.5 1.5-8.5 0-2.5 1-7 0-2 1-3 0.5-1.5 1zM98.5 72.5l3.5-1 2.5 1 4-1 4.5 0 2-0.5 0-0.5-1.5 0-14.5 0-2 1-3 0-1.5 0.5 0.5 0.5zM118.5 71.5l2-0.5 0.5-0.5-0.5 0-3 0-1 0.5zM155 134.5l-6.5 0-2.5-2-4-2-3-2.5-3-5-4 3.5-0.5 1.5-1.5 1.5-1.5 0.5-2.5 2.5-1.5 0.5-3.5-1-3-2.5-1.5-3-2-2-0.5-3-1-0.5-5 0-2.5 1-4.5 0.5-2.5 1-4.5 0-2.5-1.5-8.5-10.5 0-3-1-1.5-1-3.5 0.5-2 0.5-2.5 0-3 0-3 2-2 2.5 0 2-1 3.5 0 2.5-1.5 15.5 0 2.5-0.5 5 2.5 6.5 6 0.5 3 1 2 0 6.5-1.5 3.5 1 3.5-0.5 1.5-0.5 2.5-1 2 0.5 0.5 0.5 0.5 1-0.5 7.5-7 0.5-1.5-0.5-2.5 1.5-2.5 1-0.5 3.5 1.5 4 3.5 0.5 3 1 1 0.5 1.5 3.5 3.5 0.5 0 5-2 1-1.5 0.5-1.5 2.5-3.5 0-2.5 1-1.5 1.5-3.5 0-3-1.5-2.5 0.5-3.5 2-2.5 2-0.5 3.5 0 3 1.5 5 5 1.5 3 0 10.5-1 2-2 2.5-2 3.5-1.5 2.5-1.5 1.5-2 3-3 1.5-3.5 3-2 0.5zM48 127.5l-10-0.5-1.5-1-2-0.5-2.5-1.5-2-0.5-4-4-2.5-6.5 0-8.5 2.5-4 0.5-3 4-3.5 2-0.5 2 1 2 0.5 4.5 4 1 3 0.5 2.5-1.5 2.5 0 2.5-1 3.5 0.5 1 1 0.5 12 0 3-1.5 0.5-1 0-5 2.5-3.5-1-3 2-3 2.5 0 1 0 3.5 3 2 2.5 1.5 3.5 1 1.5 1 3.5-4 8-2.5 2.5-3.5 1.5-2.5 0-1.5 1-2.5 0.5-2 1-4 0zM102 115l2-0.5 6.5 0 1.5-0.5-0.5-3.5-1-3 0-3 0.5-1.5 0-0.5-10.5 0-2 1-3 0.5-0.5 2-1.5 3.5 0 3.5 0.5 0.5 2.5 0 2.5 1z"],
+ "わ": ["0 0 200 200","M146.5 139l-3 0-1.5-1-3.5-0.5-8-4-2-3-2.5-2.5-3.5-8 0-12.5 2-2.5 2-3 5.5-6-1-2 0-7.5-0.5-2 0.5-3-1-2.5-0.5-5-0.5-0.5-2.5 0-3.5 0-1.5-1.5 0.5-1.5-1-0.5-1 0.5-1 1.5-1.5 0.5-12 0-1 0.5-0.5 0.5 0.5 1.5 1.5 2.5 0 7.5-0.5 1-2 4 0 2 0.5 0.5 4 2 3.5 2.5 1 1.5 3 3.5 0.5 1.5-0.5 8-2.5 4-3 3.5-1 1.5-5 3-2.5 0.5-1.5 1-6.5 0-1 0-4-2.5-1.5-0.5-2.5-2.5-1-2-2-2-2.5-5.5-0.5-3.5 1.5-4 1.5-3 6.5-6.5 2-0.5 2.5-1.5 0-2.5-1-3.5 0-9-1.5-1-9.5 0-3 1-7.5 0.5-1 0.5 1 1.5 0 5.5-0.5 2.5-1 2.5 0.5 5.5 1.5 2 2 0.5 3.5 1.5 2.5 2.5 0.5 2-0.5 1-0.5 0.5-2 0-2.5-1.5-4 0-1 1 0 15.5 1.5 3 0 2.5-1 3-0.5 2.5-1.5 3-2.5 2.5-1 0-1.5-1.5-2-1-1.5-1-3.5-4-1.5-1.5-0.5-1.5 0-2.5-1-2.5-0.5-13.5 0-1-1 0-3 0-1.5 1-2 0-0.5 0.5-0.5 18-3.5 3.5-0.5 2-1.5 1-1.5 0.5-1.5 0-3-3-1.5-2-1-5-0.5-5.5-1-2 0-3.5-1-2.5-0.5-3.5-1-1.5-1-3 3-3 2.5-0.5 7.5 0.5 1.5-1 2.5-1.5 2.5-0.5 3-1 3.5 0 0.5-0.5 0.5-1-0.5-15.5-1.5-0.5-6.5-0.5-4-2.5-2-4 0-3 1.5-1.5 1.5-0.5 54.5 0 6-1 18.5 0 3.5-1.5 29.5 0 2.5-1 1-0.5 1.5 0.5 2 2 7 3.5 1.5 1.5 2.5 4 0.5 1.5-0.5 12-1 4 0 7 1 2.5-1 3.5-1 0.5-2 0.5-3 1.5-5-2-8.5 0.5-2 1-3.5 0-3 2-2.5 1-2.5 2.5-1.5 3 0 4 1 2 0.5 3 2.5 2.5 10 0 2-1 2.5 0 2.5-1.5 2.5-2 2.5-2 1-2 4-3.5 1-0.5 1.5 1 1 0 3-2 1.5-0.5 1.5 1-1 1.5 0 3 2.5 4.5 0 1-2.5 4.5-5 4.5-2 1-2.5 2-1.5 0.5-2.5 2-3.5 0.5-2.5 1-5 0.5-1.5 1zM155 92.5l0.5-1 0-2.5-1-2-0.5-2 0-10.5-1.5-0.5-7.5 0-0.5 0.5 2 4.5 0 5-1 2.5 0 4.5 1 0.5 4 0 2 1zM46.5 101l0.5-0.5 0-1 0-1-1-0.5-0.5 0.5-0.5 1.5 0.5 0.5zM95 115.5l1-1 3-0.5 3.5-3.5 1.5-3 0-1-1.5-3-1-1.5-1.5-0.5-2.5 0.5-3 1.5-2.5 3-1 5 2.5 3.5 0.5 0.5z"],
+ "ゐ": ["0 0 200 200","M169 141.5l-1.5-0.5-3-3.5-0.5-1.5-1-1-4.5-2.5-1.5-2-0.5-1.5 0-6 1-2.5 0.5-3 1-2.5 0-6-1-1.5-0.5-2.5-1-2 0-2-2.5-4 0-2-3-4-2.5-3-5.5-2.5-2.5 1-0.5 0.5 0 5-1 1.5-0.5 2-1 2 0 5.5-1.5 2.5 0 5.5-1 2-0.5 2.5-1 1.5 0 3-1 2-0.5 2.5-1 1.5 0 2-2 2-3 0.5-1 2-0.5 0-1.5-1.5 0-2.5-1-1.5-1-4 0.5-1.5 0.5-4.5 1-2 0-10.5-1-3.5-0.5-6-1-2.5 0-6.5-1-0.5-5.5-0.5-2 1.5-7 0-2 1-4.5 0.5-3 1-5 0-2.5 1-6.5 0.5-3 1-7 0-1 1-0.5 4.5-1 2 0.5 1 1.5 0.5 4.5-2.5 3-0.5 2-1 4 0 6 3 2.5 2.5 0.5 1 0 4.5-3.5 7-0.5 4-1 2.5 0 2 1.5 1.5 2 0.5 2.5-1 3-0.5 2-1 1 0 1.5 0.5 1 1.5-1 1.5-6 6.5-1 0.5-3.5 0.5-5-1-2-1.5-5-5-0.5-4-1-2 0-3.5 0-1 1-1.5 0-4 1.5-2.5 0-1-0.5-0.5-4.5 2-2.5 0.5-4 2 0 9.5-1 2.5-0.5 9.5-3 5.5-1 0.5-0.5-0.5-1.5-1-1-2-2.5-0.5-2-2 0-4.5-1-1.5-0.5-1.5 0-3.5 1.5-2.5 0-5-0.5-1-1 0-6.5 0-2.5 1-5.5 0-1.5 1-5 2-7 6.5-1 0.5-0.5-1 0-9-1.5-3 0-4 2-3 5-5 2-1 2.5-2 5-2 1-1-0.5-1-3.5 0-4-4 0-1.5 1-1.5 3-1.5 5-3 3-0.5 2.5-1 6 0 1-0.5 0-5.5-0.5-1-2.5 1-5 4.5-2.5 1.5-1-0.5-1-1.5-0.5-4 2-4.5 4-3.5 2.5-0.5 3-1.5 2-4 0.5-0.5 3 0 2 2 2 1 3.5 3.5 2 3 2 2.5 0.5 6.5 0.5 1 2.5 0 3.5 1 4-1.5 11.5 0 3-1 9.5 0 3.5-1.5 7 0 2.5-1 4.5-0.5 2.5-1.5 3.5 0.5 2 1 2.5 0.5 2.5 1 3.5 0 1.5 1.5 2.5 0 1.5 1 2.5 0.5 3 1.5 3.5 2.5 7.5 7 1.5 1 1 1.5 4.5 5 0.5 2.5 2 2.5 0.5 1.5 2 2.5 0.5 2.5 1 1.5 0.5 12.5 0.5 2.5-0.5 2-0.5 6-1.5 3-2 2-1.5 4.5zM49.5 106.5l4.5-1 1.5-1.5 0.5-1 0-3-0.5-1.5-1.5-0.5-3.5 2.5-1.5 0.5-2.5 2-2 0.5-2 2.5 0 0.5 0.5 0.5z"],
+ "ゑ": ["0 0 200 200","M124.5 139l-8 0-4.5-2.5-2.5-0.5-2-1.5-2.5-3-0.5-2.5-1-1.5-0.5-1.5 2-3 3-1.5 5.5 3 5 4.5 1 0 2-1 3-0.5 4-4 0-1 0-1-2-1-4-0.5-2.5-1-4-0.5-1.5-1-2.5 0-1.5-1-2-0.5-2.5-1.5-4-4.5 0-5.5 0-1.5 2-2.5 2.5-2 0-0.5-1-0.5-1.5 1-5 1.5-6-1.5-3-3-2-4.5-3-3.5-1-2-2-2-1-2-3.5-3.5-1 0-0.5 1.5-1 1-2.5 1-4.5 4.5-3 1-7 4-0.5 0.5 0 2-0.5 1-3 1.5-3.5 0-2.5 1.5-1-1-0.5-2.5-0.5-1-2 0-2-1-2 0-2-1.5-3 0-3-1.5-3.5-4-1-2-2-2.5-1.5-3 0-3 3.5-4 3-0.5 2-1 4-0.5 2-1 3.5 0 2-1.5 4.5 0 3.5-1 11-0.5 2.5-1 3.5 0 3-1.5 19 0 2-0.5 1.5 0.5 2.5-1 6.5-0.5 4-1 1.5 0 2 1 2 0.5 2 1 3.5 0 2.5 1.5 11 0 3.5 1.5 14.5 0 4 1 12 0 7 3 3 3.5-1 2 0 2-1 4-2.5 2-2 0.5-2 2-3.5 2-3.5 3.5-1.5 0.5-3 2-1 0 0-0.5 1.5-2.5-0.5-0.5-0.5 0-3.5 2-2.5 0.5-2 2-1 0-5-2.5-4-2.5-5.5-4-6.5-6-1 0.5-3 3-1 2.5-8.5 8.5 0 0.5 1 0.5 3-0.5 2 0.5 6 0 2.5 1 2.5 0.5 3.5 1.5 6.5 3.5 4.5 5 0 1.5-1 1.5 0 2-1.5 1-2.5-1-4 0.5-3.5-3-6-3-7 0-1 0.5-1 1 0 0.5 2.5 1.5 2.5 0.5 5.5 2 4 0.5 2 1 2.5 0.5 4 2.5 3.5 3.5 0 5-1.5 1.5-0.5 2-1.5 2.5-2.5 3-11 5.5zM98.5 85l6-6.5 1-0.5-0.5-0.5-7-1-7.5 1 0.5 1 5.5 6 1 0.5zM148 86.5l2-2 2.5-4 0.5-1-0.5-0.5-1-0.5-11 0-3.5-1.5-1 0.5 0.5 1.5 6 5.5 3.5 2zM49.5 86l1-1 4-0.5 2.5-4.5-13.5 0 0 0.5 1 1.5 3.5 3.5zM76 140.5l-7.5 0-3.5-1.5-1.5-1-2.5-1-4.5-4-3-4-1.5-3.5 0-11.5 1.5-4.5 4-4.5 4.5-3.5 3.5-1.5 5.5-1.5 8.5 0 5.5 3 1.5 2 3 3.5 1.5 3 0 1-1 1.5-1 1-6 0-2.5-1.5-2.5-3-1-0.5-3 2-2.5 0.5-3.5 3.5-2 0.5-1.5 3 0 3.5 1 2 3 1.5 2 0.5 1.5 1 1.5 0 5-1.5 4-2 1.5-0.5 4.5-2.5 4.5 0 2 1.5 0.5 1-0.5 2.5-2 2.5-2 4.5-4 4-2 0.5-3 2-3.5 0.5z"],
+ "を": ["0 0 200 200","M51 152.5l-8 0-5.5-4.5-2-3.5-0.5-2-3-3-0.5-11 0.5-1.5 3.5-5 5.5-5.5 4-2.5 5.5-5.5 1.5-2 0-1.5-1-0.5-2.5 0-3.5 3-2 0.5-5 3-7 0-2 0-1.5-2-2.5-4.5 0-4.5 3-3.5 1.5-2 6.5-5.5 2.5-1 4-4 2.5-1 2-2 1.5-3 0-1-1.5-1-2-1-2 0.5-5 3-1.5 0-1-0.5-0.5-1.5 0.5-4 3.5-4 2.5-1 4.5-3 1 0.5 1.5 1 3 0.5 2 1 2 1 3.5 3 2 5-0.5 2-1 4-2 2.5-2 2-7 4.5-3.5 2-2.5 1-5 5 0.5 1 0.5 0 2.5 0 3.5-3 2-0.5 1.5-1.5 2-0.5 2-1 2.5-0.5 3 0.5 3 1.5 1 1 1.5 3 0 5-1.5 2.5-0.5 2-13 13-3.5 5-2 4 0 3.5 0 1.5 2 2 2.5 1 5-1 11.5-11.5 1.5-3 2.5-3 2.5-5.5 1-1.5 0.5-4.5 1.5-3 0.5-8.5-0.5-8.5-1.5-1.5-2.5-1.5-1-2 0-3 2-2.5 6-3.5 17.5-0.5 3.5-1.5 9.5 0 3-1.5 8.5-0.5 3-1.5 5 0 1-1 2-2.5 1-2.5 3-3 2.5-4 5-5 3-2 2.5-1 2.5-1 4.5 0 2 1 2 0.5 1.5 1.5 3.5 0.5 2 2 2 2 2 5 0 3.5-1.5 2-1 2.5-5 5-2 0.5-1.5 1.5-2 0.5-2 1-3.5 0.5-2 1.5-4.5 0-1.5 1.5-2 0.5-0.5 1 0 2.5 1.5 3.5 2 2 2 2 2 0.5 1.5 1.5 5.5 0.5 4 1.5 3-0.5 3-1 1.5 0 1 0.5 0 2.5-0.5 2-2 1.5-2 1-2.5 2.5-2 0.5-1 0.5 0.5 2 2.5 2 0.5 2.5-1.5 2.5-1 2-2.5 2.5-0.5 2-1.5 2 0 3-1.5 2.5 0 4 0.5 1 1.5 2.5 2 1 3 0.5 4-0.5 1.5-1 2-1 1.5-1.5 1-2.5 3-3.5 1.5-3 0.5-2 3.5-3.5 1-0.5 2 1.5 0 17.5-1 1-0.5 2-3 2.5-1 2.5-3.5 2-2 0.5-2.5 1.5-4 0.5-2.5-0.5-5.5 0-5-2.5-6.5-6.5-1-2.5-1.5-2 0.5-9 1-2.5 0.5-3.5 1.5-1.5 2-5.5 4-5 2.5-1.5 0-2-1-0.5-6-0.5-7.5-3.5-9.5-9-1.5-3.5-0.5-4-1 0-2-0.5-5 2-9 0-3.5 1.5-10 0-2.5 1.5-3.5 1-0.5 1-0.5 9-1 2-0.5 3.5-1.5 2-0.5 2.5-1 2.5-0.5 3-5 9-3 3-2.5 4.5-3 2.5-0.5 2.5-2.5 3-3 4-6.5 7zM145.5 67.5l1.5-1 2.5-0.5 2-1.5 2-0.5 2-2 0-1.5-1.5-1-2 0-4.5 2.5-3.5 4 0 1.5zM101.5 151l-5-0.5-5.5-3-1.5-0.5-2-1.5-2-2-1-2.5-2.5-4-0.5-2.5 0.5-3 1.5-3 2-1.5 6-3.5 2-0.5 5 0 1-0.5 0.5-0.5-1-2 0-5 0.5-1.5 1-1.5 0.5-3.5 1-1.5 1-2.5 4.5-5 4.5-2.5 6.5 0.5 2 1 2.5 1 8 8 1 1.5 0 2.5-1.5 1-2.5 0.5-2 1.5-1.5 0-1.5-0.5-5-5.5-1 0-5 3-1 2.5-1.5 1.5 0 1 0 5.5 1.5 2 0.5 2 4.5 4 1.5 0.5 2.5-0.5 6-4 6-6 1-0.5 1.5 0.5 2 2 0.5 2 0 1.5-6.5 7-0.5 3.5-2.5 4-2 1-1.5 1-1.5 0-2.5 0-3-1.5-2 0-6.5 6.5-5.5 3.5zM101.5 138l2-1.5 0.5-1-0.5-1.5-2-2-1 0-3.5 0-1.5 0.5-1 1-0.5 3 0 1 1 0.5 3.5 0.5z"],
+ "ん": ["0 0 200 200","M85 147l-2-0.5-1.5-1.5-0.5-1.5-1.5-2 0-4-1-2-1-2.5-3 1-2 1-5 0-3 1-4-1-4.5-4.5-0.5-1 0-4.5 1-1.5 5.5-6.5 3 0 0.5-1-0.5-0.5-2.5 0.5-1 1-3.5 0-2.5-2-1-2 0-1 2-2 2.5-0.5 2-1.5 1 0 8 0 3 2 1.5 1.5 2 2 0.5 1.5 0 3.5-0.5 1.5-5 4.5-6 0.5-0.5 1 0.5 1 1 0.5 4.5 0 2 1 3 0.5 1.5 1 1-0.5 1-1.5 0-43.5-0.5-1.5-4.5-1.5-1.5 0-1.5 1-2 0.5-3-1.5-7.5 0-2.5-1-5.5 5-2.5 0.5-3 2-4 4 0 0.5 0.5 0.5 10 0 3 1.5 2.5 3.5 0 5.5-2 4-2.5 2.5-0.5 2-6.5 5-2 2.5-2.5 5.5 1 2 0 2.5 1 1.5 2 5 2 1.5 4 0.5 1 0.5 0.5 1-0.5 2.5-1 1.5-2 3-1.5 0.5-6.5-3-5-5-3.5-7.5-1-1.5-0.5-1.5 0.5-9 1-1.5 0.5-2 2.5-2.5 0-1.5-0.5-0.5-5-2-4.5-5-0.5-3-1-2.5 0-3 1.5-5.5 7.5-7.5 1.5-1.5 2-1 5.5-3.5 2-1 2-1.5 0-4-1-1-2.5 0-5.5 3.5-1-0.5-1-1-1-1.5 0.5-2 3.5-5.5 4-3.5 4-2 1 0.5 3 2.5 2 0.5 6 6.5 1.5 4-2 6 0 1 1.5 0 11.5 0 3-1.5 5.5 0 1-0.5 0.5-1 0-6.5 1.5-3 0.5-6 4.5-5 2.5-2 1 0.5 2.5 1 13.5 0 1.5 0 2.5-1 3-0.5 4 2 2 2 0 2.5-1.5 2-2 1 0 0.5 2 1 3 3.5 0 1.5-1.5 2.5 0.5 0.5 0.5 0.5 17.5 0 0.5-1-1-2.5 0-3 1.5-3 0-3 1-0.5 1 0 2 1 1.5 0.5 4.5 3 2 1.5 1 2.5 1 4 3 1 3.5 1.5 3 3 0.5 1 0 1.5-1.5 2.5 0.5 1.5 3 3 5 2.5 1.5 1.5 1.5 2.5 2 3.5 0 16-1.5 3-0.5 7.5-2.5 5.5 0 6.5-2 4.5-1.5 1-2 1-0.5 2-1 0-5-4.5-1.5-4.5 0-1.5 1.5-2.5 0-4 1-3 0.5-6 1.5-3.5-0.5-16.5-2-3-4-3.5-0.5-0.5-0.5 0.5 0 4-1.5 5.5 0 2 0.5 2-0.5 2 0 11-1.5 4 0 9.5-2.5 5-0.5 3-5 4.5-1.5 0.5-1-0.5-0.5-1.5-1-1.5 0-3-1.5-3.5 0-7 1-3 0-2 0.5-2 0-3-1-2.5 1-2 0-5.5-0.5-1.5-0.5-2 0.5-2 0.5-4-1-2.5-0.5-9-1-1-1.5-0.5-18.5 0-4 1-12 0.5-1.5 0.5-0.5 7-1 2-0.5 3-1 1.5-0.5 5.5-1 2-0.5 4.5-1 3-0.5 11-2.5 4-0.5 3.5-1 2.5-0.5 3-2 1.5-0.5 1-0.5 4.5zM110 73.5l0-0.5-1-0.5-4 0-1 0.5 0.5 0.5 0.5 0zM43 104.5l1.5-3-1-1.5-3-0.5-2.5 0-1 0.5-0.5 1.5 0.5 1.5 3 2z"]
+};
 /* Noto Sans Siddham, Runic, Ogham and Noto Serif Hebrew — static glyph outlines.
    SIL Open Font License 1.1, see docs/work_1212/Noto-LICENSE.txt.
    Complete syllables are shaped together to preserve conjuncts and vowel marks. */
@@ -3882,20 +4524,27 @@ const letterOutlines={
   "M151 -210 77 -281H0V-314H77L151 -386L222 -315L295 -386L366 -315L439 -386L510 -315L583 -386L654 -315L727 -386L800 -314H911V-281H800L727 -210L654 -279L583 -210L510 -279L439 -210L366 -279L295 -210L222 -279Z"
  ]
 };
+/* 文字の輪郭を返す。龍体文字は仮名1字ごとの自作アウトライン、ヲシテ文字は対象外（従来の絵のまま）。 */
+const letterGlyph=e=>{
+ if(!e.scriptType)return null;
+ if(e.scriptType==="kana")return /龍体文字/.test(e.name)&&Object.hasOwn(ryutaiOutlines,e.ch)?ryutaiOutlines[e.ch]:null;/* ヲシテ文字は対象外 */
+ return Object.hasOwn(letterOutlines,e.ch)?letterOutlines[e.ch]:null;
+};
 const letterArt=e=>{
- if(!e.scriptType||!Object.hasOwn(letterOutlines,e.ch))return "";
- const [viewBox,path]=letterOutlines[e.ch];
+ const g=letterGlyph(e);if(!g)return "";
+ const [viewBox,path]=g;
  return `<svg class="letter-art" role="img" aria-label="${esc(e.translit)}" viewBox="${viewBox}"><path d="${path}"/></svg>`;
 };
 
 /* 文字ごとの透かし。オガムの樹枝、ルーンの菱形、梵字の蓮弁、ヘブライ文字の星形。 */
 const letterScene=e=>{
- const ink=esc(e.col),glyph=letterOutlines[e.ch],id="aura"+e.id;
+ const ink=esc(e.col),glyph=letterGlyph(e),id="aura"+e.id;
  const motifs={
   siddham:'M0 -110 Q-43 -147 0 -189 Q43 -147 0 -110Z',
   runic:'M0 -117 L-18 -152 L0 -192 L18 -152Z M0 -132V-179',
   ogham:'M0 -121V-185 M0 -145Q-28 -146 -22 -170Q-3 -163 0 -145 M0 -156Q24 -160 19 -181Q4 -177 0 -156',
-  hebrew:'M-26 -150 L0 -190 L26 -150 L0 -111Z M-23 -141H23'
+  hebrew:'M-26 -150 L0 -190 L26 -150 L0 -111Z M-23 -141H23',
+  kana:'M0 -118 Q-26 -150 0 -190 Q26 -150 0 -118Z M0 -132V-180'
  };
  const count=e.scriptType==="hebrew"?12:16;
  const band=Array.from({length:count},(_,i)=>`<path transform="rotate(${i*360/count})" d="${motifs[e.scriptType]}"/>`).join("");
@@ -3969,7 +4618,7 @@ const splitOther=(eligible,groups)=>{
  const byName=new Map(Object.entries(groups).flatMap(([group,names])=>names.map(name=>[name,group])));
  return [...Object.keys(groups),"そのほか"].map(group=>[group,e=>eligible(e)&&(byName.get(e.name)||"そのほか")===group]);
 };
-const extraKinds={"感情":["感情"],"時間・運命":["存在の流れ"],"心・意識":["意識の働き"],"人生・価値":["価値・原理"],"人生・運命":["存在の流れ"],"思想・智慧":["東洋哲学","西洋哲学","深層心理・象徴"],"哲学者":["古代ギリシャ・西洋","近代・現代西洋","東洋思想","神秘思想・錬金術"],"文字":["梵字（種子）","神代文字","ヘブライ文字","オガム文字"],"ルーン文字":["フレイのアエッティル","ヘイムダルのアエッティル","テュールのアエッティル"]};
+const extraKinds={"感情":["感情"],"時間・運命":["存在の流れ"],"心・意識":["意識の働き"],"人生・価値":["価値・原理"],"思想・智慧":["東洋哲学","西洋哲学","深層心理・象徴"],"哲学者":["古代ギリシャ・西洋","近代・現代西洋","東洋思想","神秘思想・錬金術"],"文字":["梵字（種子）","神代文字","ヘブライ文字","オガム文字"],"ルーン文字":["フレイのアエッティル","ヘイムダルのアエッティル","テュールのアエッティル"]};
 const MSUB=e=>{const t=e.tags;return ["ryokaimandara","kongokai","taizokai","taizokyusonmandara","nihonmikkyomandara"].includes(e.id)?"両界曼荼羅":t.includes("四種曼荼羅")||e.id==="rittaimandara"?"四種曼荼羅":t.includes("別尊曼荼羅")||["hoshimandara","shakamandara","kokuzomandara"].includes(e.id)?"別尊曼荼羅":t.includes("浄土曼荼羅")||e.id==="amidamandara"?"浄土曼荼羅":t.includes("垂迹曼荼羅")?"垂迹曼荼羅":t.includes("チベット仏教")?"チベット仏教":"そのほか"};
 const TABS=[
  ["すべて",e=>true,[]],
@@ -4181,7 +4830,8 @@ const renderTabs=()=>{document.body&&document.body.dataset&&(document.body.datas
    const line=document.createElement("div");
    line.setAttribute("role","group");
    line.setAttribute("aria-label",title);
-   line.innerHTML=`<span${attr==="c"?' class="category-type-label"':""}>${esc(title)}</span><div>`+names.map(name=>
+   line.className=attr==="c"?"crow":"srow";
+   line.innerHTML=`<span${attr==="c"?' class="category-type-label"':""}>${attr==="c"?"中分類":"小分類"}</span><div>`+names.map(name=>
     `<button type="button" data-${attr}="${esc(name)}" aria-pressed="${name===value}">${esc(name||"すべて")}</button>`
    ).join("")+"</div>";
    if(names.length>6){
@@ -4397,6 +5047,7 @@ const top=(showKinship=false)=>{
  const d=new Date(),td=E[(d.getFullYear()*372+d.getMonth()*31+d.getDate())%E.length];
  $("app").innerHTML=`<div class="morning">
 <canvas id="mountains" aria-hidden="true"></canvas>
+<p class="zukan-total" id="zukan-total" aria-label="登録数 ${E.length.toLocaleString()} 件"><span class="zt-label">登録数</span><b class="zt-num">${E.length.toLocaleString()}</b><span class="zt-unit">件</span></p>
 <button type="button" id="mood-random" class="goen-btn"><span class="goen-glow" aria-hidden="true"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></svg><span>今日のご縁</span></button>
 <div class="morning-copy">
 <small>YAOYOROZU　/　ENCYCLOPEDIA</small>
@@ -4409,7 +5060,7 @@ const top=(showKinship=false)=>{
  <div class="art-heading"><h2>お気に入り</h2><button type="button" data-spnav="zukan">図鑑に戻る →</button></div>
  <div class="art-row"></div>
 </section>
-<div class="catalog-title"><h2>図鑑一覧</h2></div>
+<div class="catalog-title" aria-hidden="true"></div>
 
 <div class="tabbar"><div class="wrap"><div class="tabs" id="tabs" role="tablist" aria-label="種類"></div></div></div>
 <div class="band listtop" style="padding-top:0" ${showKinship?"hidden":""}><div class="wrap fl lgrid">
@@ -4520,7 +5171,11 @@ const symArt=(()=>{
   return circ(110,104,70,".06")+`<g stroke-width="${w}" stroke-linecap="square" stroke-linejoin="miter" opacity=".9">${g}</g>`};
  const ouro=()=>{const r=50;let sc="";for(let i=0;i<26;i++){const a=-70+i*12.4;const p1=P(r-7,a),p2=P(r,a+5),p3=P(r+7,a);sc+=`M${p1.join(" ")}L${p2.join(" ")}L${p3.join(" ")}`}
   const hd=P(r,-90);return `<path d="M${P(r+9,-62).join(" ")}A${r+9} ${r+9} 0 1 1 ${P(r+9,-104).join(" ")}" stroke-width="1.4"/><path d="M${P(r-9,-62).join(" ")}A${r-9} ${r-9} 0 1 1 ${P(r-9,-104).join(" ")}" stroke-width="1.4"/><path d="${sc}" stroke-width=".8" opacity=".7"/><path d="M${hd[0]-30} ${hd[1]-6}Q${hd[0]-14} ${hd[1]-22} ${hd[0]+16} ${hd[1]-12}Q${hd[0]+30} ${hd[1]-6} ${hd[0]+26} ${hd[1]+2}L${hd[0]+8} ${hd[1]+1}L${hd[0]+24} ${hd[1]+10}Q${hd[0]+10} ${hd[1]+20} ${hd[0]-30} ${hd[1]+10}Z" fill="currentColor" fill-opacity=".3"/>${circ(hd[0]+6,hd[1]-8,2.4,"1")}`};
- return {floweroflife:flower,seedoflife:seed,vesicapiscis:vesica,metatroncube:metatron,platonicsolids:platonic,goldenratio:golden,treeoflife:tree,sriyantra:yantra,pentagram,hexagram,taijitu:taiji,manji,ouroboros:ouro};
+ const fruit=()=>{const d=29,pts=[[110,104],...hex(d),...hex(2*d)];return `<g stroke-width="2">${pts.map(([x,y])=>circ(x,y,d/2)).join("")}</g>`};
+ const egg=()=>{const r=22,pts=[...hex(2*r),[110,f(104-9)],[110,f(104+9)]];return `<g stroke-width="2">${pts.map(([x,y])=>circ(x,y,r)).join("")}</g>`+circ(110,104,70)};
+ const merkaba=()=>{const a=[0,1,2].map(i=>P(62,-90+i*120)),b=[0,1,2].map(i=>P(62,90+i*120)),v=[...a,...b];return circ(110,104,68)+poly(a,".12")+poly(b,".12")+`<path d="${v.map(x=>line([110,104],x)).join("")}" stroke-width="1" stroke-dasharray="2 2" opacity=".7"/>`+circ(110,104,3,"1")};
+ const torus=()=>{const rx=70,ry=34;return `<ellipse cx="110" cy="104" rx="${rx}" ry="${ry}" fill="currentColor" fill-opacity=".08" stroke-width="2.2"/><ellipse cx="110" cy="104" rx="26" ry="10" stroke-width="2"/><path d="M110 ${104-ry}C140 ${104-ry} 164 ${104-12} 164 104C164 ${104+12} 140 ${104+ry} 110 ${104+ry}C80 ${104+ry} 56 ${104+12} 56 104C56 ${104-12} 80 ${104-ry} 110 ${104-ry}Z" stroke-width="1" opacity=".6"/><path d="M110 28V180" stroke-width="1" stroke-dasharray="3 3" opacity=".6"/>`};
+ return {floweroflife:flower,seedoflife:seed,vesicapiscis:vesica,metatroncube:metatron,platonicsolids:platonic,goldenratio:golden,treeoflife:tree,sriyantra:yantra,pentagram,hexagram,taijitu:taiji,manji,ouroboros:ouro,fruitoflife:fruit,eggoflife:egg,merkaba,torus};
 })();
 /* 一覧カードの印として登録（如来のシンボルと同じ表示を使う） */
 Object.entries(symArt).forEach(([id,fn])=>{if(!Object.hasOwn(sevenBuddhaSeals,id))sevenBuddhaSeals[id]={ink:"#e8d3a0",wash:"#6a548a66",art:fn(),sym:true}});
@@ -4757,9 +5412,22 @@ const entSymKey=e=>{if(esCache.has(e.id))return esCache.get(e.id);const k=e.kind
  if(!v&&k==="仏"){for(const[i,re]of ES_BUDDHA)if(re.test(e.name+e.tags.join(" "))){v=i;break}}
  if(!v){const t=[...e.tags,e.short||""].join(" ");for(const[i,re]of ES_RULES)if(re.test(t)){v=i;break}}
  v=v||own||"star";esCache.set(e.id,v);return v};
+/* 概念：ライト背景で薄く見えないよう、種類ごとの色を濃く鮮やかにしたもの（ダークは従来どおり） */
+const ES_IDEA_INK={"感情":"#c8405e","心・意識":"#7a56c8","時間・運命":"#b06d0c","人生・価値":"#b06d0c"};
+/* 概念：存在ごとの色（ライト背景で見分けやすい中濃度。意味に近い色相：怒り=赤、悲しみ=青、嫉妬=緑 など） */
+const ES_IDEA_ID={notionlove:"#d63a5c",notionjealousy:"#2f9468",notionanxiety:"#5b6fc0",notionanger:"#d9341c",
+notionsadness:"#2b72b8",notionjoy:"#ee6a24",notionsolitude:"#4a58a6",notionhope:"#d99700",
+notiontime:"#9a6a18",notionfate:"#b8318c",notiondeath:"#5d6872",notionlife:"#6fa31f",
+notionbirth:"#e8604c",notionrebirth:"#1f9e8a",notionaging:"#85705a",notionfuture:"#1c8fd0",
+notionpast:"#a65f2b",notioneternity:"#5a4bc6",notionchance:"#b8860b",notionchaos:"#8e44ad",
+notionmemory:"#3f6fd1",notionforgetting:"#7b84ab",notiondreaming:"#7b4fd6",notionconsciousness:"#0d8fa6",
+notionunconscious:"#4b3f9e",notionintuition:"#c42d9c",notionsoul:"#3b82c4",notionfreedom:"#00a37a",
+notionhappiness:"#e6508a",notionjustice:"#2a5db0",notioneffort:"#c8512a",notiongrowth:"#3f9f35",
+notiontruth:"#1f4fa0",notionresponsibility:"#6a4c93",notionorder:"#3d6b8e",notionharmony:"#2fa39a"};
 const entSym=e=>{const seal=e.id!=="dainichi"&&Object.hasOwn(sevenBuddhaSeals,e.id)?sevenBuddhaSeals[e.id]:null;
  if(seal)return `<span class="esym seal" aria-hidden="true" style="--ec:${seal.ink}"><svg viewBox="22 16 176 176" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="5">${seal.art}</g></svg></span>`;
- return `<span class="esym" aria-hidden="true" style="--ec:${e.col||"#c9a24a"}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${ES_ICON[entSymKey(e)]}</svg></span>`};
+ const ink=ES_IDEA_ID[e.id]||ES_IDEA_INK[e.kind];
+ return `<span class="esym${ink?" idea":""}" aria-hidden="true" style="--ec:${e.col||"#c9a24a"}${ink?`;--ei:${ink}`:""}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${ES_ICON[entSymKey(e)]}</svg></span>`};
 /* ---------- 詳細ページ上部の絵（専用の絵がない項目） ----------
    scenes.js の kz() から呼ぶ。カテゴリごとの背景（atmo）と、中央の紋章（漢字、図形はシンボル）を描く。
    座標は 1200×560、紋章の中心は (820,270)。乱数は id から作るので、同じ項目はいつも同じ絵になる。 */
@@ -5182,11 +5850,11 @@ const realPrompt=e=>{const strip=x=>String(x).replace(/<[^>]+>/g,"");
 
 const relItem=([n,s,id])=>id&&byId[id]?`<a href="#${id}">${esc(n)} →<small>${esc(s)}</small></a>`:`<span>${esc(n)}<small>${esc(s)}</small></span>`;
 /* 詳細ページ上部のタイトル：カテゴリ名の行、印（図形はシンボル）。図鑑番号は表示しない */
-const heroKicker=e=>`<p class="kicker"><span class="ks">${esc(e.kind)}</span></p>`;
+const heroKicker=e=>`<p class="kicker"><span class="ks">${esc(isMandala(e)?"曼荼羅":e.kind)}</span></p>`;
 const heroStamp=e=>letterArt(e)|| (Object.hasOwn(symArt,e.id)?`<svg viewBox="30 24 160 160" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${symArt[e.id]()}</svg>`:esc(e.ch));
 const motifMask=k=>`url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 28 28" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${cardDesign.glyph(k)}"/></svg>`)}")`;
 const hexMix=(c1,c2,t)=>{const h=c=>{c=String(c||"#c9a24a").replace("#","");if(c.length===3)c=[...c].map(x=>x+x).join("");return [0,2,4].map(i=>parseInt(c.slice(i,i+2),16)||0)};const A=h(c1),B=h(c2);return "#"+A.map((v,i)=>Math.round(v*(1-t)+B[i]*t).toString(16).padStart(2,"0")).join("")};
-const heroScene=e=>kd(e)==="縁起物"?"":e.scriptType&&Object.hasOwn(letterOutlines,e.ch)?letterScene(e):typeof SC[e.id]==="function"?SC[e.id]():kz(e.id,"#100e12","#302533","#e7cb91",esc(e.ch||e.name[0]));
+const heroScene=e=>kd(e)==="縁起物"?"":letterGlyph(e)?letterScene(e):typeof SC[e.id]==="function"?SC[e.id]():kz(e.id,"#100e12","#302533","#e7cb91",esc(e.ch||e.name[0]));
 /* 詳細ページでは登録画像（ちび・リアル）を表示せず、仮イラストを出す（大日如来は専用の絵のまま） */
 /* 参考画像（API で見つけた写真・美術品。手作りの画像ではないので、出典とライセンスを必ず添える） */
 const refImgMarkup=e=>{const r=e.refimg;if(!r||!r.file)return"";const src=(typeof IMGS!=="undefined"&&IMGS[r.file])||r.file;const lic=r.license_url?`<a href="${esc(r.license_url)}" target="_blank" rel="noopener">${esc(r.license)}</a>`:esc(r.license||"");
@@ -5210,7 +5878,7 @@ const page=e=>{if(!HERO_IMAGE_IDS.has(e.id)&&(e.img||e.real||e.realbg))e={...e,i
   if(gm&&gm[1]==="linear"&&st.length>1){sceneDefs=`<defs><linearGradient id="esg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${st[0]}"/><stop offset="1" stop-color="${st[st.length-1]}"/></linearGradient></defs>`;sceneFill="url(#esg)"}
   else sceneFill=st.length?st[st.length-1]:"#181510"}
  $("app").innerHTML=`<header class="entry-heading${customScene?" has-scene":""}" data-entry="${esc(e.id)}" style="--tone:${categoryColor(e)}">
- ${customScene?`<svg class="entry-scene" aria-hidden="true">${sceneDefs}<rect width="100%" height="100%" fill="${esc(sceneFill)}"/><svg class="entry-scene-art" x="30%" width="70%" height="100%" overflow="visible" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid meet">${scene}</svg></svg>`:""}
+ ${customScene?`<svg class="entry-scene" aria-hidden="true">${sceneDefs}<rect width="100%" height="100%" fill="${esc(sceneFill)}"/><svg class="entry-scene-art" x="30%" width="70%" height="100%" overflow="visible" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid meet"><defs><radialGradient id="entrySceneFadeG" cx="50%" cy="50%" r="50%"><stop offset="0.62" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient><mask id="entrySceneFade" maskUnits="userSpaceOnUse" x="-60" y="-40" width="1320" height="640"><rect x="-60" y="-40" width="1320" height="640" fill="url(#entrySceneFadeG)"/></mask></defs><g mask="url(#entrySceneFade)">${scene}</g></svg></svg>`:""}
  ${catalogSymbol(e)}
  <div class="entry-heading-copy">${heroKicker(e)}<h1>${esc(e.name)}</h1><p>${esc(e.yomi)}</p>
  <div class="tags">${e.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div></div>
@@ -5232,6 +5900,7 @@ ${SHOWMORE?e.secs.map(([h,b])=>`<section><h2>${h}</h2><div>${b}</div></section>`
 ${SHOWMORE?`<section><h2>つながり</h2>${e.rel.map(([h,a])=>`<h3 class="sub2">${h}</h3><div class="rel">${a.map(relItem).join("")}</div>`).join("")}</section>
 <section><h2>出典</h2><p style="font-size:15px">${e.src}</p></section>`:""}
 </div></div></main>
+${amzMarkup(e)}
 <section class="dev band" style="margin:0"><div class="wrap"><div class="box"><h3><span>画像生成プロンプト</span><button id="copy">コピー</button></h3><pre id="prompt"></pre></div></div></section>`;
  document.querySelector(".facts.prof").addEventListener("click",ev=>{const aa=ev.target.closest("a[data-goa]");if(aa){ev.preventDefault();setA([aa.dataset.goa]);setG([]);grp="すべて";tab="すべて";sub="";q="";save();location.hash="";setTimeout(()=>{const t=document.querySelector(".tabbar");t&&t.scrollIntoView()},60);return}
  const a=ev.target.closest("a[data-go]");if(!a)return;ev.preventDefault();setA([]);setG([a.dataset.go]);grp="すべて";tab="すべて";sub="";q="";save();location.hash="";setTimeout(()=>{const t=document.querySelector(".tabbar");t&&t.scrollIntoView()},60)});
@@ -5338,7 +6007,7 @@ const dbLoad=()=>DB_META?Promise.resolve(DB_META):dataFetch("data/db.json").then
 const dbRowsBuild=()=>{const M=DB_META||{s:{},r:{},f:{}};
  return allEntries().map((e,i)=>{let grp,kind,sub,region="",src="",date="",sho="",sym="";
   if(e.fortune){grp=e.fortune.src.group;kind=e.fortune.src.cat;sub=e.fsub||"";date=(M.f||{})[e.fsub]||"";sho=e.fortune.item.theme||"";sym=e.fortune.item.motif||""}
-  else{kind=kd(e);grp=grpOf(kind);const T=TABS.find(t=>t[0]===kind),S=T&&T[2].find(x=>x[1](e));sub=S?S[0]:"";
+  else{kind=isMandala(e)?"曼荼羅":kd(e);grp=grpOf(kind);const T=TABS.find(t=>t[0]===kind),S=T&&T[2].find(x=>x[1](e));sub=S?S[0]:"";
    region=entryRegion(e)||((DB_REGION_SUB[kind]||{})[sub])||"";
    src=M.s[e.id]||"";date=M.r[e.id]||"";sho=(M.y||{})[e.id]||"";sym=dbSym(e,(M.m||{})[e.id]||"")}
   const alias=e.fortune?"":((e.facts.find(f=>f[0]==="別名")||[])[1]||"");
@@ -6124,7 +6793,6 @@ const route=()=>{seoSync();{const m=$("smodal");if(m&&m.parentNode!==document.bo
  if(tarotItem){$("app").innerHTML=tarotDetailMarkup(tarotItem);entrySteps(id);document.title=tarotItem.name+"｜八百万大百科";window.scrollTo(0,0);return}
  if(id==="tarot"){$("app").innerHTML=tarotMarkup();bindTarotGroups();document.title="タロットカード｜八百万大百科";window.scrollTo(0,0);return}
  if(id==="uranai"||id==="uranai-tarot"){vdLeaveFav();grp="占い";tab=id==="uranai-tarot"?"タロットカード":"すべて";sub="";sub2="";save()}
- if(id==="data"){const y=dataPage();document.title="データベース｜八百万大百科";window.scrollTo(0,y||0);return}
 
  let lp=null;
  if(e){page(e);arrangeEntry(e);entrySteps(id);placeTitle();document.fonts&&document.fonts.ready.then(placeTitle);document.title="八百万大百科 "+e.name}else{lp=listPos&&listPos.sig===listSig()?listPos:null;listPos=null;listMinNext=lp?lp.n:0;top();paintTop();document.title="八百万大百科"}

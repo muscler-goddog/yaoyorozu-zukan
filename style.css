@@ -1646,6 +1646,7 @@ nav .navr{display:flex;align-items:center;gap:14px}
  .card.vc .esym.seal{top:4px;right:4px;width:50px;height:50px}
  [data-theme="light"] .card.vc .esym{color:color-mix(in srgb,var(--ec) 85%,#000)}
 }
+[data-theme="light"] .card.vc:not(.has-art) .esym.idea{color:var(--ei)}
 
 /* ===== 2026-12-09 PC：シンボルを上の中央、名前をその下の中央に ===== */
 @media(min-width:768px){
@@ -1992,6 +1993,12 @@ body.vd-fav .morning,body.vd-fav #app .catalog-title{display:none}
 .mood-story span{font-size:15px;line-height:1.9;color:var(--ink)}
 /* 今日のご縁：トップの背景パネルの右下。存在からのメッセージがある存在へランダムに移る */
 #mood-random{position:absolute;right:max(16px,calc((100% - 1140px)/2 + 8px));bottom:22px;z-index:3;display:inline-flex;align-items:center;gap:.55em;font:500 15px/1 var(--book-font);letter-spacing:.14em;color:#fbe9bd;background:color-mix(in srgb,#0b1c1a 62%,transparent);border:1px solid #e3bd7488;border-radius:999px;padding:12px 20px 12px 16px;cursor:pointer;backdrop-filter:blur(4px);overflow:hidden;box-shadow:0 0 0 0 #e3bd7455,0 4px 18px #0006}
+/* 登録数：トップの背景パネルの左下（今日のご縁と同じ硝子のような見た目） */
+#app .morning .zukan-total{position:absolute;left:max(16px,calc((100% - 1140px)/2 + 8px));bottom:22px;z-index:3;margin:0;display:inline-flex;align-items:baseline;gap:.5em;padding:9px 20px 9px 18px;color:#fbe9bd;background:color-mix(in srgb,#0b1c1a 62%,transparent);border:1px solid #e3bd7466;border-radius:999px;backdrop-filter:blur(4px);box-shadow:0 4px 18px #0006;letter-spacing:.12em;line-height:1;font-family:var(--book-font);text-shadow:0 1px 6px #0008}
+#app .morning .zukan-total .zt-label{font-size:12px;letter-spacing:.2em;color:#e3cf9f}
+#app .morning .zukan-total .zt-num{font-size:24px;font-weight:600;letter-spacing:.06em;color:#fff1cc;font-variant-numeric:tabular-nums}
+#app .morning .zukan-total .zt-unit{font-size:12px;letter-spacing:.1em;color:#e3cf9f}
+@media(max-width:767px){#app .morning .zukan-total{left:14px;bottom:18px;padding:7px 14px 7px 13px}#app .morning .zukan-total .zt-num{font-size:19px}}
 #mood-random svg{width:17px;height:17px;fill:currentColor;position:relative}
 #mood-random span:not(.goen-glow){position:relative}
 #mood-random .goen-glow{position:absolute;inset:0;background:radial-gradient(circle at 20% 50%,#ffe7a866,transparent 70%);opacity:.6}
@@ -2163,6 +2170,7 @@ body.vd-fav .art-row b{font-size:21px}
 #app #tabs .category-mark,#app #cards .leaf-card>span,#collection .art-print .esym{
  color:color-mix(in srgb,var(--tone) 71%,var(--ink))
 }
+[data-theme="light"] #app #cards .leaf-card>span.idea{color:var(--ei)}
 #app #cards .leaf-card b,#collection .art-row b,#app #tabs button[aria-selected=true]{
  color:color-mix(in srgb,var(--tone) 49%,var(--ink))
 }
@@ -2294,13 +2302,14 @@ body #nsearch{display:none}
 body.header-search-visible #nsearch{display:flex;align-items:center;gap:8px}
 #nsearch :is(.spq,.spgo,.spcond){margin:0}
 @media(max-width:767px){
- body.header-search-visible #nsearch{order:3;width:100%;flex-basis:100%}
- #nsearch .spq{flex:1;min-width:0;height:40px}
- #nsearch .spgo{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 11px;background:var(--ink);color:var(--bg);border:0;border-radius:4px}
- #nsearch .spcond{display:none}
+ body.header-search-visible #nsearch{order:3;flex:1 1 0;width:auto;min-width:0}
+ body>nav .navr{flex:none}
+ /* スマホはヘッダーの検索窓・検索ボタンを出さず、詳細検索ボタンだけにする（ページ上部の検索窓は残す） */
+ #nsearch .spq,#nsearch .spgo{display:none}
+ #nsearch .spcond{display:inline-flex;justify-content:center;flex:1;height:40px;padding:0 12px;font-size:14px;white-space:nowrap}
 }
 .entry-heading .entry-scene{inset:0;width:100%;height:100%;overflow:hidden}
-.entry-scene-art{mask-image:linear-gradient(90deg,transparent,#000 20%,#000 82%,transparent)}
+
 .entry-heading h1{
  color:#e8cb8b;background:linear-gradient(180deg,#fff5d5 10%,#ecd194 45%,#c09a5c 95%);
  background-clip:text;-webkit-text-fill-color:transparent
@@ -2395,3 +2404,99 @@ footer .flinks a:hover{color:var(--ver);text-decoration:underline}
 [data-theme="light"] .dev pre{color:#4a4030}
 [data-theme="light"] .dev .box button{border-color:#b8903a;color:#6e521c}
 @media(max-width:600px){nav a.logo .lt b{white-space:nowrap;font-size:16px;letter-spacing:.06em}}
+
+/* 本文の改行：語句の途中で切れないようにする（「ので／す。」のような途切れを防ぐ） */
+#app p,.entry-body p{word-break:auto-phrase;line-break:strict;text-wrap:pretty}
+/* 一覧の中分類：分類の色で示し、小分類は薄く */
+.side .sub-lv,.side .lv3,.side [data-level="3"]{opacity:.62}
+/* フッターの著作表示（トップも詳細ページと同じ） */
+footer p.copy{margin:6px 0 16px;text-align:center;font-size:12px;color:var(--mut);opacity:.85}
+
+/* 中分類の段：見出し文字は出さず、枠の幅だけ残す（消すと、ボタンが縦に並ぶため） */
+
+/* トップの検索：右隣りに「詳細検索」を置く（検索欄と同じ高さ） */
+#app .morning #spsearch .wrap{align-items:center}
+#app #spcond{display:inline-flex;align-items:center;gap:6px;flex:none;height:44px;padding:0 16px;border:1px solid rgba(122,94,44,.35);border-radius:3px;background:var(--panel);color:var(--gold2);font:500 14px var(--book-font);letter-spacing:.06em;cursor:pointer;box-shadow:none}
+#app #spcond:hover{border-color:var(--gold)}
+#app #spcond small{min-width:18px;height:18px;border-radius:9px;background:var(--gold);color:#120e0a;font:700 11px/18px "Noto Sans JP",sans-serif;text-align:center}
+#app #spcond small:empty{display:none}
+#app #spcond .spc-pc{display:inline}
+#app #spcond .spc-sp{display:none}
+@media(max-width:600px){#app #spcond{height:40px;padding:0 10px;font-size:13px;white-space:nowrap}#app #spcond .spc-pc{display:inline}#app #spcond .spc-sp{display:none}}
+
+/* 携帯のヘッダー：文字のタイトルは出さず、印だけにする */
+@media(max-width:600px){nav a.logo .lt{display:none}}
+
+/* 一覧の上の段：大分類（中分類）は四角、小分類は小さなピル型。左揃えにして、境目に細い線を入れる */
+#app #subtabs{gap:0}
+/* 中分類（四角）と小分類（小さいピル）の大きさを、はっきり変える */
+
+/* 中分類（四角・濃い塗り）／小分類（小さなピル・淡い塗り）。左揃え・見出し付き（参考デザイン準拠） */
+#app #subtabs div.crow,#app #subtabs div.srow,#app #subtabs div.crow:has(>.category-type-label){display:grid!important;margin-inline:0;padding-inline:0;overflow:visible;-webkit-mask-image:none;mask-image:none;grid-template-columns:64px minmax(0,1fr)!important;align-items:start;column-gap:10px;justify-content:start;text-align:left}
+#app #subtabs div.srow{margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+#app #subtabs div.crow>span,#app #subtabs div.srow>span{display:block;padding:0;margin:0;font:600 12px/32px var(--book-font);letter-spacing:.08em;color:var(--mut);white-space:nowrap}
+#app #subtabs div.crow>span{line-height:40px}
+#app #subtabs div.crow>div,#app #subtabs div.srow>div{display:flex;flex-wrap:wrap!important;justify-content:flex-start;align-items:center;gap:8px}
+#app #subtabs div.crow button{position:relative;height:40px;min-height:40px;padding:0 18px 0 40px;border-radius:8px;font-size:15px;box-shadow:none;border:1px solid var(--line);background:transparent;color:var(--ink)}
+#app #subtabs div.crow button[aria-pressed=true]{background:#4a3526;color:#fff5e0;border-color:#4a3526;outline:0;box-shadow:none}
+#app #subtabs div.srow button{height:30px;min-height:30px;padding:0 13px;border-radius:999px;font-size:12.5px;box-shadow:none;border:1px solid var(--line);background:transparent;color:var(--mut)}
+#app #subtabs div.srow button[aria-pressed=true]{background:color-mix(in srgb,var(--gold) 22%,transparent);color:var(--ink);border-color:var(--gold);font-weight:700;outline:0}
+[data-theme="light"] #app #subtabs div.srow button[aria-pressed=true]{background:#f3e6cc;color:#5a3a0c;border-color:#b8903a}
+#app #subtabs div.crow button:focus-visible,#app #subtabs div.srow button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+#app #subtabs div.crow .more-types,#app #subtabs div.srow .more-types{border:0;background:none;height:30px;padding:0 6px;border-radius:0;color:var(--gold2);font-size:12.5px;text-decoration:underline;text-underline-offset:3px}
+[data-theme="light"] #app #subtabs div.crow .more-types,[data-theme="light"] #app #subtabs div.srow .more-types{color:#7a5a22}
+@media(max-width:600px){#app #subtabs div.crow,#app #subtabs div.srow,#app #subtabs div.crow:has(>.category-type-label){grid-template-columns:1fr!important;row-gap:6px}#app #subtabs div.crow>span,#app #subtabs div.srow>span{line-height:1.2}#app #subtabs div.crow button{height:36px;min-height:36px;padding:0 13px 0 34px;font-size:14px}#app #subtabs div.crow button::before{left:10px}#app #subtabs div.crow button,#app #subtabs div.srow button{white-space:nowrap}}
+/* 詳細検索ボタン：金色で目立たせる */
+#app #spcond{background:linear-gradient(180deg,#d9b25a,#b8903a);border-color:#9a7424;color:#1a1208;font-weight:700}
+#app #spcond:hover{filter:brightness(1.07);border-color:#7a5a22}
+#app #spcond small{background:#1a1208;color:#f1d58e}
+/* 中分類のアイコン：背景に埋もれない濃さ・色に */
+#app #subtabs div.crow button::before{opacity:.95}
+[data-theme="light"] #app #subtabs div.crow button::before{opacity:1;filter:brightness(.38) saturate(2) contrast(1.2)}
+[data-theme="light"] #app #subtabs div.crow button[aria-pressed=true]::before{filter:brightness(1.6) saturate(1.2)}
+#app #subtabs div.crow button[aria-pressed=true]::before{filter:brightness(1.15)}
+/* 中分類アイコン（不足分）。色は分類ごと */
+#subtabs .crow button[data-c="ルーン文字"]{--mc:#e8a048;--mot:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2040%2040'%20fill='none'%20stroke='%23e8a048'%20stroke-width='1.6'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M13%205v30M13%2013l14-8M13%2023l14-8'/%3E%3C/svg%3E")}
+#subtabs .crow button[data-c="人生・価値"]{--mc:#d4b070;--mot:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2040%2040'%20fill='none'%20stroke='%23d4b070'%20stroke-width='1.6'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M7%2015l5-7h16l5%207-13%2019zM7%2015h26M15%2015l5%2019%205-19M16%208l4%207%204-7'/%3E%3C/svg%3E")}
+#subtabs .crow button[data-c="人生・運命"]{--mc:#d4b070;--mot:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2040%2040'%20fill='none'%20stroke='%23d4b070'%20stroke-width='1.6'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M5%2032c9-1%207-9%2015-9s6-9%2015-15'/%3E%3Ccircle%20cx='34'%20cy='8'%20r='3'/%3E%3Ccircle%20cx='6'%20cy='32'%20r='2'/%3E%3C/svg%3E")}
+#subtabs .crow button[data-c="哲学者"]{--mc:#8cc0d8;--mot:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2040%2040'%20fill='none'%20stroke='%238cc0d8'%20stroke-width='1.6'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Ccircle%20cx='20'%20cy='12'%20r='6'/%3E%3Cpath%20d='M8%2035c0-9%205-13%2012-13s12%204%2012%2013M15%2017c1%206%209%206%2010%200'/%3E%3C/svg%3E")}
+#subtabs .crow button[data-c="心・意識"]{--mc:#8cc0d8;--mot:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2040%2040'%20fill='none'%20stroke='%238cc0d8'%20stroke-width='1.6'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M3%2020c6-10%2028-10%2034%200-6%2010-28%2010-34%200z'/%3E%3Ccircle%20cx='20'%20cy='20'%20r='5'/%3E%3Ccircle%20cx='20'%20cy='20'%20r='1.6'/%3E%3C/svg%3E")}
+#subtabs .crow button[data-c="思想・智慧"]{--mc:#8cc0d8;--mot:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2040%2040'%20fill='none'%20stroke='%238cc0d8'%20stroke-width='1.6'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M20%204a11%2011%200%200%200-6%2020v4h12v-4a11%2011%200%200%200-6-20zM15%2032h10M17%2036h6'/%3E%3C/svg%3E")}
+#subtabs .crow button[data-c="感情"]{--mc:#d4b070;--mot:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2040%2040'%20fill='none'%20stroke='%23d4b070'%20stroke-width='1.6'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M20%2034C5%2024%205%209%2013%208c4%200%207%203%207%206%200-3%203-6%207-6%208%201%208%2016-7%2026z'/%3E%3C/svg%3E")}
+#subtabs .crow button[data-c="文字"]{--mc:#c8a8f4;--mot:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2040%2040'%20fill='none'%20stroke='%23c8a8f4'%20stroke-width='1.6'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M31%205C17%207%2010%2019%208%2035c6-2%209-5%2011-9M19%2026c7%200%2011-7%2012-21M12%2031l8-9'/%3E%3C/svg%3E")}
+#subtabs .crow button[data-c="時間・運命"]{--mc:#d4b070;--mot:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2040%2040'%20fill='none'%20stroke='%23d4b070'%20stroke-width='1.6'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M11%205h18M11%2035h18M12%205c0%208%208%2010%208%2015s-8%207-8%2015M28%205c0%208-8%2010-8%2015s8%207%208%2015'/%3E%3C/svg%3E")}
+#subtabs .crow button[data-c="曼荼羅"]{--mc:#d9b45a;--mot:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2040%2040'%20fill='none'%20stroke='%23d9b45a'%20stroke-width='1.6'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Ccircle%20cx='20'%20cy='20'%20r='15'/%3E%3Cpath%20d='M20%206l14%2014-14%2014L6%2020z'/%3E%3Ccircle%20cx='20'%20cy='20'%20r='4'/%3E%3C/svg%3E")}
+/* 文字を大きく見やすく */
+#app #subtabs div.crow>span,#app #subtabs div.srow>span{font-size:14px;font-weight:700;color:var(--ink);opacity:.8}
+#app #subtabs div.crow{grid-template-columns:76px minmax(0,1fr)!important}
+#app #subtabs div.srow{grid-template-columns:76px minmax(0,1fr)!important}
+#app #subtabs div.crow button{height:46px;min-height:46px;font-size:17px;font-weight:600;color:var(--ink)}
+#app #subtabs div.srow button{height:36px;min-height:36px;padding:0 16px;font-size:15px;font-weight:500;color:var(--ink)}
+#app #subtabs div.crow>span{line-height:46px}#app #subtabs div.srow>span{line-height:36px}
+#app #subtabs div.crow .more-types,#app #subtabs div.srow .more-types{height:36px;font-size:15px}
+#app #subtabs div.crow button::before{width:24px;height:24px;margin-top:-12px;left:12px}
+#app #subtabs div.crow button{padding-left:46px}
+@media(max-width:600px){#app #subtabs div.crow button{height:42px;min-height:42px;font-size:16px;padding:0 14px 0 42px}#app #subtabs div.crow button::before{left:11px}#app #subtabs div.srow button{height:34px;font-size:14.5px;padding:0 14px}#app #subtabs div.crow>span,#app #subtabs div.srow>span{line-height:1.2}}
+/* 大分類カードの文字：中分類より大きく・濃く */
+#app #tabs button .ln{font-size:19px;font-weight:800;letter-spacing:.05em;color:var(--ink);line-height:1.3}
+#app #tabs button[aria-selected=true] .ln{color:var(--ink)}
+[data-theme="light"] #app #tabs button .ln{color:#1c1812}
+@container(max-width:620px){#app #tabs button .ln{font-size:17px}}
+@container(max-width:440px){#app #tabs button .ln{font-size:15px;letter-spacing:.02em}}
+/* 「中分類」「小分類」の見出し語は出さず、ボタンの段だけにする */
+#app #subtabs div.crow>span,#app #subtabs div.srow>span{display:none!important}
+#app #subtabs div.crow,#app #subtabs div.srow,#app #subtabs div.crow:has(>.category-type-label){grid-template-columns:minmax(0,1fr)!important}
+
+/* 関連商品（Amazonアソシエイト）：画像生成プロンプトの線の上。商品カード（画像・名前・ボタン） */
+.amz{padding-top:0;padding-bottom:28px}
+.amz .box ul{margin:0 0 12px;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:14px}
+.amz .amz-card{width:200px;display:flex;flex-direction:column;gap:10px;padding:12px;border:1px solid var(--line);border-radius:8px;background:rgba(255,255,255,.04)}
+.amz .amz-img{display:block;aspect-ratio:1/1;background:#fff;border-radius:6px;overflow:hidden}
+.amz .amz-img img{width:100%;height:100%;object-fit:contain;display:block}
+.amz .amz-name{font-size:14px;line-height:1.5;color:inherit;text-decoration:none}
+.amz .amz-btn{margin-top:auto;text-align:center;text-decoration:none;font:600 13px "Noto Sans JP",sans-serif;padding:9px 12px;border-radius:999px;background:#ffd814;color:#111}
+.amz .box .note{margin:0;font-size:12px}
+[data-theme="light"] .amz .box{background:#fffdf8;border-color:rgba(122,94,44,.35)}
+[data-theme="light"] .amz .box h3{color:#2b241a}
+[data-theme="light"] .amz .amz-card{background:#fff}
+@media(max-width:600px){.amz .amz-card{width:calc(50% - 7px)}}
