@@ -3810,6 +3810,13 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "yhi":()=>kz("yhi","#0c0a08","#3a2c1c","#f8ecd8","陽"),
 "eingana":()=>kz("eingana","#0c0a08","#3a2c1c","#f8ecd8","蛇"),
 "tiddalik":()=>kz("tiddalik","#0c0a08","#3a2c1c","#f8ecd8","蛙"),
-"yowie":()=>kz("yowie","#0c0a08","#3a2c1c","#f8ecd8","毛")
+"yowie":()=>kz("yowie","#0c0a08","#3a2c1c","#f8ecd8","毛"),
+"sugriva":()=>kz("sugriva","#040e08","#1a4a2a","#c8f0d8","猿"),
+"vibhishana":()=>kz("vibhishana","#040e08","#1a4a2a","#c8f0d8","信"),
+"indrajit":()=>kz("indrajit","#040e08","#1a4a2a","#c8f0d8","雷"),
+"shurpanakha":()=>kz("shurpanakha","#040e08","#1a4a2a","#c8f0d8","鼻"),
+"mandodari":()=>kz("mandodari","#040e08","#1a4a2a","#c8f0d8","后"),
+"ahalya":()=>kz("ahalya","#040e08","#1a4a2a","#c8f0d8","石"),
+"shabari":()=>kz("shabari","#040e08","#1a4a2a","#c8f0d8","実")
 };
 
