@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "スパルタ王ティンダレオスとレダの娘で、ヘレネの異父姉妹にあたり、ミュケナイ王アガメムノンの妃です。娘イピゲネイアの犠牲に怒り、トロイアから戻った夫と、連れ帰られたカッサンドラを殺しました。のちに、息子オレステスに討たれ、彼はエリニュスに追われます。",
 "secs": [],
-"rel": [["ゆかりの存在",[["アガメムノン","夫","agamemnon"],["カッサンドラ","共に殺した王女","cassandra"],["トロイアのヘレネ","異父姉妹","helen_troy"]]]],
+"rel": [["ゆかりの存在",[["アガメムノン","夫","agamemnon"],["カッサンドラ","共に殺した王女","cassandra"],["トロイアのヘレネ","異父姉妹","helen_troy"],["イピゲネイア","子","iphigenia"]]]],
 "src": "アイスキュロス『オレステイア』、英語版Wikipedia「Clytemnestra」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Clytemnestra, the queen of Mycenae holding a double axe beside a bath draped with a purple net, torchlight and shadow, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["怒り","おごり","嫉妬"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ゼウスとレダの娘とされるスパルタの王妃で、メネラオスの妻です。アフロディテの約束により、パリスがヘレネを得て、トロイアへ向かったことが、トロイア戦争の直接のきっかけになりました。ステシコロスらは、実際にはエジプトにいて、トロイアへ行ったのは幻影だったとも語りました。",
 "secs": [],
-"rel": [["ゆかりの存在",[["ゼウス","父とされる神","zeus"],["アフロディテ","パリスに約束した女神","aphrodite"],["パリス","共に去った王子","paris_troy"],["クリュタイメストラ","異父姉妹","clytemnestra"],["アキレウス","戦争の英雄","achilles"]]]],
+"rel": [["ゆかりの存在",[["ゼウス","父とされる神","zeus"],["アフロディテ","パリスに約束した女神","aphrodite"],["パリス","共に去った王子","paris_troy"],["クリュタイメストラ","異父姉妹","clytemnestra"],["アキレウス","戦争の英雄","achilles"],["メネラオス","夫","menelaus"]]]],
 "src": "ホメロス『イリアス』、ヘロドトス、英語版Wikipedia「Helen of Troy」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Helen of Sparta, the veiled beauty on the walls of Troy gazing at the battlefield below, a golden apple at her side, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁"],["試練","迷い"]],

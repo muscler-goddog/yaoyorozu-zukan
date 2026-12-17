@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "トロイア王プリアモスの子で、ヘクトルの弟です。「国を滅ぼす子」と予言され、イダ山に捨てられ、牧人に育てられました。ヘラ、アテナ、アフロディテの美を競う審判で、アフロディテを選び、ヘレネを連れ去って、トロイア戦争を招きます。のちにアキレウスを討ったとされる出典もあります。",
 "secs": [],
-"rel": [["ゆかりの存在",[["ヘクトル","兄","hector"],["アフロディテ","選んだ女神","aphrodite"],["ヘラ","選ばれなかった女神","hera"],["アテナ","選ばれなかった女神","athena"],["エリス","黄金のリンゴを投げた女神","eris"],["トロイアのヘレネ","連れ去った王妃","helen_troy"],["アキレウス","討ったとされる英雄","achilles"]]]],
+"rel": [["ゆかりの存在",[["ヘクトル","兄","hector"],["アフロディテ","選んだ女神","aphrodite"],["ヘラ","選ばれなかった女神","hera"],["アテナ","選ばれなかった女神","athena"],["エリス","黄金のリンゴを投げた女神","eris"],["トロイアのヘレネ","連れ去った王妃","helen_troy"],["アキレウス","討ったとされる英雄","achilles"],["メネラオス","ギリシャの人物","menelaus"]]]],
 "src": "ホメロス『イリアス』、ヒュギヌス『ファブラエ』、英語版Wikipedia「Paris (mythology)」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Paris, the young Trojan shepherd prince in a Phrygian cap holding a golden apple before three goddesses on Mount Ida, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁"],["迷い","欲","試練"]],

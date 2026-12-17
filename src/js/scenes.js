@@ -3886,6 +3886,12 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "pygmalion":()=>kz("pygmalion","#0c0a08","#3a2c1c","#f8ecd8","像"),
 "phaethon":()=>kz("phaethon","#0c0a08","#3a2c1c","#f8ecd8","車"),
 "endymion":()=>kz("endymion","#0c0a08","#3a2c1c","#f8ecd8","眠"),
-"semele":()=>kz("semele","#0c0a08","#3a2c1c","#f8ecd8","雷")
+"semele":()=>kz("semele","#0c0a08","#3a2c1c","#f8ecd8","雷"),
+"iphigenia":()=>kz("iphigenia","#0c0a08","#3a2c1c","#f8ecd8","鹿"),
+"tiresias":()=>kz("tiresias","#0c0a08","#3a2c1c","#f8ecd8","杖"),
+"cadmus":()=>kz("cadmus","#0c0a08","#3a2c1c","#f8ecd8","竜"),
+"laocoon":()=>kz("laocoon","#0c0a08","#3a2c1c","#f8ecd8","蛇"),
+"menelaus":()=>kz("menelaus","#0c0a08","#3a2c1c","#f8ecd8","槍"),
+"danae":()=>kz("danae","#0c0a08","#3a2c1c","#f8ecd8","雨")
 };
 
