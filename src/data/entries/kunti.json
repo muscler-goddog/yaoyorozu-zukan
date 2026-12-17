@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "『マハーバーラタ』の、パーンダヴァの母です。少女のころ、聖仙ドゥルヴァーサから、呼んだ神を従わせる真言を授かり、太陽神スーリヤを呼んで、結婚前にカルナを産みました。のちにパーンドゥ王の妻になり、ダルマ、ヴァーユ、インドラの力で、ユディシュティラ、ビーマ、アルジュナを産みます。五人の乙女の一人に数えられます。",
 "secs": [],
-"rel": [["ゆかりの存在",[["カルナ","最初の子","karna"],["アルジュナ","子","arjuna"],["スーリヤ","カルナの父神","surya"]]]],
+"rel": [["ゆかりの存在",[["カルナ","最初の子","karna"],["アルジュナ","子","arjuna"],["スーリヤ","カルナの父神","surya"],["ドゥルヴァーサ","神","durvasa"]]]],
 "src": "『マハーバーラタ』、英語版Wikipedia「Kunti」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style of the Mahabharata with saturated vermilion, indigo and gold leaf, Kunti, the Pandava mother in a white sari chanting a mantra by a river as a radiant sun god descends, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","守護"],["悲しみ"]],

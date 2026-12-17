@@ -3845,6 +3845,13 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "venkateswara":()=>kz("venkateswara","#040e08","#1a4a2a","#c8f0d8","丘"),
 "kamakshi":()=>kz("kamakshi","#040e08","#1a4a2a","#c8f0d8","眼"),
 "gayatri":()=>kz("gayatri","#040e08","#1a4a2a","#c8f0d8","詩"),
-"khandoba":()=>kz("khandoba","#040e08","#1a4a2a","#c8f0d8","剣")
+"khandoba":()=>kz("khandoba","#040e08","#1a4a2a","#c8f0d8","剣"),
+"durvasa":()=>kz("durvasa","#040e08","#1a4a2a","#c8f0d8","怒"),
+"dadhichi":()=>kz("dadhichi","#040e08","#1a4a2a","#c8f0d8","骨"),
+"markandeya":()=>kz("markandeya","#040e08","#1a4a2a","#c8f0d8","寿"),
+"valmiki":()=>kz("valmiki","#040e08","#1a4a2a","#c8f0d8","詩"),
+"urvashi":()=>kz("urvashi","#040e08","#1a4a2a","#c8f0d8","舞"),
+"shakuntala":()=>kz("shakuntala","#040e08","#1a4a2a","#c8f0d8","指"),
+"manu":()=>kz("manu","#040e08","#1a4a2a","#c8f0d8","人")
 };
 
