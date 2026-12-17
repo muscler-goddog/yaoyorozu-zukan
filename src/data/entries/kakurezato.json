@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "穴に落ちた爺さんがねずみの国へ行き、宝を持ち帰る「ねずみ浄土」や、山の中で見つけた無人の立派な家から宝を持ち帰る「マヨイガ」などの話があります。別世界への入口はたいてい小さな穴や洞窟、迷いの末の偶然です。",
-"secs": [],
+"secs": [["隠れ里の昔話","隠れ里は、日本の、昔話や、伝説に、登場する、人里離れた、不思議な、場所です。『おむすびころりん』の、鼠の、浄土や、『遠野物語』の、マヨイガなども、この、系統の、話として、語られます。"],["物語の特徴","迷い込んだ、人が、里で、もてなされ、土産を、もらうが、のちに、二度と、行けない、という、型が、多くあります。"],["心に寄せて","たどり着けない、場所への、憧れは、日々の、疲れを、癒す、物語の、役目を、果たして、きたのかもしれません。"]],
 "rel": [["ゆかりの存在",[["マヨイガ","遠野の隠れ里","mayoiga"]]]],
 "src": "柳田国男『遠野物語』、日本の昔話。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a hidden mountain village glimpsed through mist and a small cave, warm light in windows, Japanese folk tale, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["群","仲間","ともに回る","#8a9a8a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "ヒマリアと似た軌道を回る、ヒマリア群の小さな衛星です。名前はギリシャ神話でゼウスに愛された女性の一人の名からとられています。",
-"secs": [],
+"secs": [["木星の衛星","リシテアは、木星の、衛星の、一つで、1938年に、アメリカの、天文学者、セス・ニコルソンが、発見しました。"],["名の由来","名は、ギリシャ神話で、ゼウスに、愛された、リシテアに、ちなみ、1975年に、国際天文学連合が、正式に、命名しました。"],["心に寄せて","夜空の、小さな、星にも、神話の、名前が、与えられている、ことは、空を、見上げる、楽しさを、教えてくれます。"]],
 "rel": [["ゆかりの存在",[["木星","まわりを回る天体","jupiter"],["ヒマリア","同じ群の衛星","himalia_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, a small gray moon Lysithea in the darkness beyond Jupiter, original design not based on any manga, anime, film or game, no text. --ar 3:4",

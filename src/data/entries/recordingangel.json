@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"ANG"},
 "lead": "人間の行いや祈りを書き留める神の使者とされる天使です。ユダヤ教では、ガブリエルが主要な記録天使と考えられています。旧約聖書のマラキ書3章16節には、主を畏れ、その名を思う者のために、神の前で記録の書が書き記された、という言葉があります。イスラム教にも、人の善い行いと悪い行いを書き留める天使への信仰があり、最後の審判で、その記録が示されると信じられています。",
-"secs": [],
+"secs": [["記録する天使","記録天使は、イスラームで、キラーマン・カーティビーン（尊い、記録者たち）と、呼ばれる、天使たちです。『コーラン』第82章10〜12節に、人の、行いを、記す、尊い、書記が、いると、述べられます。"],["二人","一人は、右の、肩で、善行を、もう一人は、左の、肩で、悪行を、記すと、伝えられます。"],["心に寄せて","見られている、と、思うと、気が、重く、なるかもしれませんが、小さな、善行も、見逃されない、とも、受け取れます。"]],
 "rel": [["天使たち",{"$ref":"RANG"}],["ゆかりの存在",[["ガブリエル","主要な記録天使とされる大天使","gabriel"]]]],
 "src": "マラキ書3章16節、日本語版Wikipedia「記録天使」、イスラム教の伝承。",
 "prompt": "Renaissance oil painting with luminous light, reverent and serene, Renaissance oil painting with luminous light, a serene angel writing in a great luminous book with a golden quill amid soft clouds, rows of glowing pages, radiant light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

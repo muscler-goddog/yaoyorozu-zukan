@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": "神使は、神さまの使いとして大切にされてきた動物です。どの動物がどの神の使いかは、神社ごとの由緒や言い伝えによります。",
 "lead": "栃木と茨城の県境にある鷲子山上神社では、梟が神の使いとされ、境内には大きな金色の梟の像があります。梟は「不苦労（ふくろう）」に通じるとして縁起物にもされています。",
-"secs": [],
+"secs": [["鷲子山上神社の梟","梟は、栃木県と、茨城県の、県境に、ある、鷲子山上神社の、神使です。梟は、「不苦労」「福来朗」と、当てられ、縁起の、良い、鳥と、されます。"],["大きな梟像","境内には、日本一と、される、大きな、梟の、像が、あり、参拝者の、人気を、集めています。"],["心に寄せて","苦労が、なく、福が、来ますように、という、語呂の、願いには、人の、素朴な、やさしさが、込められています。"]],
 "rel": [["ゆかりの存在",[["鳩","鳥の神使","hato_shinshi"],["八咫烏","導きの鳥","yatagarasu"]]]],
 "src": "玄松子「神使－神のつかわしめ－」、鷲子山上神社の由緒。",
 "prompt": "sacred messenger animal of a Japanese shrine, gold leaf nihonga painting, a wise owl with golden eyes perched on a sacred cedar at night, moonlight, original design not based on any manga, anime, film or game, no text. --ar 3:4",

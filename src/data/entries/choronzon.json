@@ -16,7 +16,7 @@
 "cards": [],
 "gnote": {"$ref":"DNOTE"},
 "lead": "20世紀初頭の魔術師アレイスター・クロウリーが、自らの体に降ろしたとされる悪魔です。邪悪な意識の集合体で、知識の本質に近づこうとする者を、さまざまな方法で誘惑し、阻むといわれます。名前はギリシア語の「不能」「怠惰」を意味し、離散と矛盾の性質をもつとされます。1909年にアルジェリア南部の砂漠で、弟子のヴィクター・ニューバーグの協力を得て儀式を行い、魔法陣の中の弟子を誘惑して外へ出ようとしましたが、テトラグラマトンを呼び出されて三角陣に戻され、鳩の血が尽きると立ち去ったと伝えられます。",
-"secs": [],
+"secs": [["深淵の番人","コロンゾンは、20世紀の、魔術師アレイスター・クロウリーが、記録した、『ヴィジョンと声』（Liber 418）に、登場する、存在です。「深淵（アビス）の、住人」と、呼ばれます。"],["エノク語","クロウリーが、1909年、アルジェリアで、行った、エノク語の、召喚の、記録で、知られ、のちの、神秘主義に、影響を、与えました。自分の、内側の、不安や、迷いに、向き合う、象徴として、読むことも、できます。"]],
 "rel": [["悪魔たち",{"$ref":"RDEM"}]],
 "src": "アレイスター・クロウリーの記録、日本語版Wikipedia「コロンゾン」。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, a shapeless swirling shadow shifting between many faces within a desert triangle at night under stars, a magus inside, no seals or sigils, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"ANG"},
 "lead": "ヘブライ語で「マラク・ハ＝パニーム」、つまり「顔の天使」と呼ばれる存在です。『イザヤ書』63章9節では、イスラエルを救う者として現れ、『ヨベル書』では、モーセにイスラエルの歴史を語り聞かせます。『ルカによる福音書』では、ガブリエルが、神の前に立つ者だと述べ、高い位にあると読まれます。天使の一人とする見方のほか、神自身との同一とする見方もあります。『エノク書』や『トビト記』などにも関連する記述があります。",
-"secs": [],
+"secs": [["御前の天使","「顔の天使」は、「御前の、使い」とも、呼ばれ、神の、御前に、仕える、天使を、指します。『イザヤ書』63章9節に、「その、御前の、使いが、彼らを、救った」とあります。"],["伝承","ユダヤの、外典や、後の、伝承では、メタトロンなどの、天使と、結びつけて、語られます。"],["心に寄せて","苦しい、時に、そばに、いて、救ってくれる、存在、という、イメージは、人の、祈りの、深い、願いを、映します。"]],
 "rel": [["天使たち",{"$ref":"RANG"}],["ゆかりの存在",[["ガブリエル","神の前に立つと語る天使","gabriel"]]]],
 "src": "『イザヤ書』『ヨベル書』『ルカ福音書』、英語版Wikipedia「Angel of the Presence」。",
 "prompt": "Renaissance oil painting with luminous light, reverent and serene, Renaissance oil painting with luminous light, a radiant angel standing before the face of God, a veil of light, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

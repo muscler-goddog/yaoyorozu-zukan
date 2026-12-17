@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"ANG"},
 "lead": "末日聖徒イエス・キリスト教会（モルモン教）の伝承で、ジョセフ・スミス・ジュニアの前に何度も現れたとされる天使です。1823年にスミスの前に現れ、『モルモン書』のもとになった金版のある場所へ導いたと語られます。モロナイは、『モルモン書』の中で、金版に記録を残した古代の預言者でもあるとされます。多くの神殿の尖塔の上には、ラッパを持つこの天使の像が置かれています。",
-"secs": [],
+"secs": [["モルモン書の天使","モロナイは、末日聖徒イエス・キリスト教会（モルモン教）の、聖典、『モルモン書』に、登場する、人物で、のちに、天使として、現れたと、される、存在です。"],["ジョセフ・スミス","教会の、伝承では、1823年に、ジョセフ・スミスの、もとに、現れ、金の板の、場所を、告げたとされます。"],["心に寄せて","信じる、人々にとって、大切な、物語が、あることを、静かに、受け止める、姿勢を、大切にしたいと、感じます。"]],
 "rel": [["天使たち",{"$ref":"RANG"}]],
 "src": "日本語版Wikipedia「モロナイ」、末日聖徒イエス・キリスト教会の伝承。",
 "prompt": "Renaissance oil painting with luminous light, reverent and serene, Renaissance oil painting with luminous light, an angel in white robes holding a golden trumpet at dawn above a hill with a hidden stone box of golden plates, radiant light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
