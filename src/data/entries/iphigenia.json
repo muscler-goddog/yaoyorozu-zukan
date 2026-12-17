@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "アガメムノンとクリュタイメストラの娘です。トロイア遠征の艦隊がアウリスで風を止められたとき、予言者カルカスの助言で、犠牲に捧げられることになりました。伝承により、死んだとも、アルテミスが身代わりの鹿を置いて救ったともされ、救われた場合は、タウリスの巫女になりました。",
 "secs": [],
-"rel": [["ゆかりの存在",[["アガメムノン","父","agamemnon"],["アルテミス","犠牲を求め、救った女神","artemis"],["クリュタイメストラ","母","clytemnestra"]]]],
+"rel": [["ゆかりの存在",[["アガメムノン","父","agamemnon"],["アルテミス","犠牲を求め、救った女神","artemis"],["クリュタイメストラ","母","clytemnestra"],["エレクトラ","ギリシャの人物","electra_myth"],["オレステス","ギリシャの人物","orestes"]]]],
 "src": "エウリピデス『アウリスのイピゲネイア』『タウリケのイピゲネイア』、英語版Wikipedia「Iphigenia」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Iphigenia, the young princess at an altar at Aulis with a deer appearing beside her as Artemis's cloud descends, Greek ships on the shore, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","変化・再生"],["試練","悲しみ"]],
