@@ -3898,6 +3898,12 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "philoctetes":()=>kz("philoctetes","#0c0a08","#3a2c1c","#f8ecd8","弓"),
 "ajax_telamon":()=>kz("ajax_telamon","#0c0a08","#3a2c1c","#f8ecd8","盾"),
 "pelops":()=>kz("pelops","#0c0a08","#3a2c1c","#f8ecd8","肩"),
-"romulus_remus":()=>kz("romulus_remus","#0c0a08","#3a2c1c","#f8ecd8","狼")
+"romulus_remus":()=>kz("romulus_remus","#0c0a08","#3a2c1c","#f8ecd8","狼"),
+"phaedra":()=>kz("phaedra","#0c0a08","#3a2c1c","#f8ecd8","恋"),
+"alcestis":()=>kz("alcestis","#0c0a08","#3a2c1c","#f8ecd8","身"),
+"ganymede_myth":()=>kz("ganymede_myth","#0c0a08","#3a2c1c","#f8ecd8","鷲"),
+"lavinia":()=>kz("lavinia","#0c0a08","#3a2c1c","#f8ecd8","炎"),
+"numa":()=>kz("numa","#0c0a08","#3a2c1c","#f8ecd8","法"),
+"neoptolemus":()=>kz("neoptolemus","#0c0a08","#3a2c1c","#f8ecd8","若")
 };
 

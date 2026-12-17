@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ヘクトルの妻で、子アステュアナクスの母です。トロイア陥落のあと、子を殺され、ネオプトレモスの妾にされ、のちにヘクトルの弟ヘレノスの妻になり、エペイロスの王妃になりました。『イリアス』の、城壁でヘクトルと別れる場面でも知られます。",
 "secs": [],
-"rel": [["ゆかりの存在",[["ヘクトル","夫","hector"],["アキレウス","兄弟を殺した英雄","achilles"],["オデュッセウス","子の死を提案した王","odysseus"],["テティス","行く末を告げた女神","thetis"]]]],
+"rel": [["ゆかりの存在",[["ヘクトル","夫","hector"],["アキレウス","兄弟を殺した英雄","achilles"],["オデュッセウス","子の死を提案した王","odysseus"],["テティス","行く末を告げた女神","thetis"],["ネオプトレモス","ギリシャの人物","neoptolemus"]]]],
 "src": "ホメロス『イリアス』、エウリピデス『アンドロマケ』、英語版Wikipedia「Andromache」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Andromache holding her infant son Astyanax on the walls of Troy as Hector in a crested helmet reaches for the child, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","守護"],["悲しみ","孤独"]],

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "トロイア戦争で最強のギリシャの英雄で、ネレイスのテティスと、プティアの王ペレウスの子です。ホメロスの『イリアス』は、彼の怒りを描きます。友パトロクロスを殺したヘクトルを倒しますが、のちにパリスの矢で殺されたとされます。母が冥界の川に浸したので、踵だけが弱点という話は、のちの伝承です。",
 "secs": [],
-"rel": [["ゆかりの存在",[["テティス","母","thetis"],["アポロン","矢を導いたとされる神","apollo"],["ヘラクレス","同じく英雄","heracles"],["ヘクトル","ギリシャの人物","hector"],["アガメムノン","ギリシャの人物","agamemnon"],["トロイアのヘレネ","ギリシャの人物","helen_troy"],["パリス","ギリシャの人物","paris_troy"],["プリアモス","ギリシャの人物","priam"],["アンドロマケ","ギリシャの人物","andromache"],["アイアス","ギリシャの人物","ajax_telamon"]]]],
+"rel": [["ゆかりの存在",[["テティス","母","thetis"],["アポロン","矢を導いたとされる神","apollo"],["ヘラクレス","同じく英雄","heracles"],["ヘクトル","ギリシャの人物","hector"],["アガメムノン","ギリシャの人物","agamemnon"],["トロイアのヘレネ","ギリシャの人物","helen_troy"],["パリス","ギリシャの人物","paris_troy"],["プリアモス","ギリシャの人物","priam"],["アンドロマケ","ギリシャの人物","andromache"],["アイアス","ギリシャの人物","ajax_telamon"],["ネオプトレモス","子","neoptolemus"]]]],
 "src": "ホメロス『イリアス』、スタティウス『アキレイス』、英語版Wikipedia「Achilles」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Achilles, the Greek hero in a crested helmet with a round shield and spear in a chariot dragging Hector's body before Troy, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["怒り","おごり"]],
