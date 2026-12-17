@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "江戸時代の絵巻に描かれた妖怪で、首から上がなく、胴体に顔がある姿をしています。名前は、尾田郷澄の『百鬼夜行絵巻』（1832年）に示されたもので、絵巻には名前と絵があるだけで、解説文はなく、詳細は不明です。『百物語化絵絵巻』には、同じデザインの妖怪が「あかはだか」という名前で描かれています。胸や腹に顔がある存在は、中国、ヨーロッパ、インドなど、ユーラシア大陸各地に広く見られます。日本の絵画では類型が少なく、海外の類似した存在の影響を受けたと考えられ、具体的な手本は、『山海経』の絵図を通じて知られた刑天などと見られています。",
-"secs": [],
+"secs": [["胴に顔がある妖怪","胴面（どうのつら）は、妖怪絵巻に、描かれた、妖怪で、首から、上が、なく、代わりに、胴体に、顔が、ある、姿をしています。尾田郷澄の、『百鬼夜行絵巻』（1832年）に、この名が、示されますが、名前と、絵が、あるのみで、解説文は、なく、詳細は、不明です。"],["ほかの絵巻","『百物語化絵絵巻』にも、同様の、デザインの、妖怪が、「あかはだか」の、名で、描かれています。"],["言い回しの解釈","妖怪研究者の、多田克己は、平気な、様子で、人前に、出る、という、「面（つら）を、下げる」の、言い回しに、注目し、首の、ない、この、妖怪は、生活苦で、首が、回らなくなる、ことも、悪事で、首を、切られる、ことも、面倒な、ことに、首を、突っ込む、ことも、なく、それでも、平気な、様子を、見せている、と、解釈しています。"],["心に寄せて","絵の、意味が、わからなくても、言葉の、洒落を、探して、楽しむ、人の、遊び心は、窮屈な、日々を、少し、軽くしてくれます。"]],
 "rel": [],
 "src": "尾田郷澄『百鬼夜行絵巻』、日本語版Wikipedia「胴面」。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Japanese yokai painting in the style of Edo-period ukiyo-e and Toriyama Sekien, ink and muted mineral colors, eerie but gentle, Domen, a headless yokai with a face on its chest and belly walking in a hyakki yagyo scroll procession, Edo-period emaki style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

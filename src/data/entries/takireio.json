@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "江戸時代の絵師・鳥山石燕の妖怪画集『今昔百鬼拾遺』に描かれた妖怪です。滝の中に不動明王が現れた姿で描かれ、解説文には、各地の滝壺に現れ、あらゆる鬼や魔性の障りを抑える、と書かれています。詳細は不明で、実は妖怪ではなく不動明王そのものを描いたという説もあります。また、滋賀県の葛川息障明王院に、滝壺から引き揚げた霊木で不動明王像を彫ったという開祖・相応和尚の伝説があり、これをモデルに描いたとする解釈もあります。",
-"secs": [],
+"secs": [["滝の中の不動明王","滝霊王（たきれいおう）は、鳥山石燕の、妖怪画集『今昔百鬼拾遺』に、ある、妖怪です。滝の中に、不動明王が、現れた、姿で、描かれます。"],["石燕の解説","解説文には、「諸国の、滝つぼより、あらはるると、云。青竜疏に、一切の、鬼魅諸障を、伏すと、云々」と、あります。詳細は、不明で、実際には、妖怪ではなく、不動明王そのものを、描いた、との、説も、あります。"],["葛川明王院の伝説","滋賀県の、天台宗の、寺院、葛川息障明王院には、開祖の、相応和尚が、滝壺から、引き揚げた、霊木で、不動明王像を、彫って、本尊とした、という、伝説が、あり、これを、モデルに、した、との、解釈も、あります。"],["心に寄せて","滝に、打たれて、心を、鎮める、修行の、姿は、騒がしい、日々の、中でも、静けさを、取り戻す、ことが、できると、教えてくれます。"]],
 "rel": [["ゆかりの存在",[["不動明王","姿の元になった明王","fudo"]]]],
 "src": "鳥山石燕『今昔百鬼拾遺』、日本語版Wikipedia「滝霊王」。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Japanese yokai painting in the style of Edo-period ukiyo-e and Toriyama Sekien, ink and muted mineral colors, eerie but gentle, Taki-reio, a fierce Fudo Myoo with flames and a sword appearing within a waterfall pool, Toriyama Sekien style woodblock print, ink and indigo, original design not based on any manga, anime, film or game, no text. --ar 3:4",
