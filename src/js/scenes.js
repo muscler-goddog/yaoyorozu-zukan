@@ -3794,6 +3794,10 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "tabiti":()=>kz("tabiti","#0c0a08","#3a2c1c","#f8ecd8","火"),
 "akana":()=>kz("akana","#0c0a08","#3a2c1c","#f8ecd8","水"),
 "tepegoz":()=>kz("tepegoz","#0c0a08","#3a2c1c","#f8ecd8","眼"),
-"tulpar":()=>kz("tulpar","#0c0a08","#3a2c1c","#f8ecd8","馬")
+"tulpar":()=>kz("tulpar","#0c0a08","#3a2c1c","#f8ecd8","馬"),
+"thjazi":()=>kz("thjazi","#0c0a08","#3a2c1c","#f8ecd8","鷲"),
+"jord":()=>kz("jord","#0c0a08","#3a2c1c","#f8ecd8","地"),
+"heidrun":()=>kz("heidrun","#0c0a08","#3a2c1c","#f8ecd8","山"),
+"volundr":()=>kz("volundr","#0c0a08","#3a2c1c","#f8ecd8","鍛")
 };
 
