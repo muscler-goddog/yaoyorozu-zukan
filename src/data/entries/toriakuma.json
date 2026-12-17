@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "気持ちがぼんやりしている人に取り憑いて、心を乱すとされる妖怪です。『世事百談』や『古今雑談思出草紙』などの江戸時代の随筆に見られ、通り者、通り魔ともいいます。その姿には諸説あり、白い襦袢をまとい、槍を振りかざす白髪の奇怪な老人とも、無数の甲冑姿の者たちともいいます。これを見て心を乱すと必ず災いがあるため、打ち勝つには心を落ち着けることが肝心だとされました。現代でも、理由もなく人を殺す人を「通り魔」と呼びますが、かつてはこの通り者が原因と考えられていました。",
-"secs": [],
+"secs": [["心を乱す悪魔","通り悪魔（通り者、通り魔）は、気持ちが、ぼんやりしている、人間に、憑依して、その、人の、心を、乱す、とされる、日本の、妖怪です。『世事百談』『古今雑談思出草紙』などの、江戸時代の、随筆に、見られます。"],["姿","通り者を、見て、心を、乱すと、必ず、思いがけない、災いが、伴うので、打ち勝つには、心を、落ち着けることが、肝心だ、と、いいます。姿は、諸説あり、『世事百談』『古今雑談思出草紙』では、白い襦袢を、着て、槍を、振りかざした、奇怪な、白髪の、老人と、され、後者では、無数の、甲冑姿の、者たちとも、いいます。"],["「通り魔」の語","現代でも、理由なく、人を、傷つける、人を、「通り魔」と、呼びますが、かつては、そのような、行いは、この、通り者が、原因と、されていました。"],["心に寄せて","心が、ぼんやりして、しまう、ときには、深呼吸を、して、気持ちを、整える。江戸の、人々が、大切にした、知恵は、今も、変わらず、役に立ちます。"]],
 "rel": [],
 "src": "『世事百談』『古今雑談思出草紙』、日本語版Wikipedia「通り悪魔」。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Japanese yokai painting in the style of Edo-period ukiyo-e and Toriyama Sekien, ink and muted mineral colors, eerie but gentle, Toori-akuma, a white-haired old man in a white robe brandishing a spear gliding along a dusk road past a dazed traveler, ukiyo-e style, original design not based on any manga, anime, film or game, no text. --ar 3:4",
