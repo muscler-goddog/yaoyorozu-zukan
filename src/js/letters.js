@@ -350,7 +350,7 @@ const letterOutlines={
 /* 文字の輪郭を返す。龍体文字は仮名1字ごとの自作アウトライン、ヲシテ文字は対象外（従来の絵のまま）。 */
 const letterGlyph=e=>{
  if(!e.scriptType)return null;
- if(e.scriptType==="kana")return null;/* 龍体文字・ヲシテ文字は字形が定まるまで従来の絵（src/js/ryutai.js は読み込まない） */
+ if(e.scriptType==="kana")return /龍体文字/.test(e.name)&&Object.hasOwn(ryutaiOutlines,e.ch)?ryutaiOutlines[e.ch]:null;/* ヲシテ文字は対象外 */
  return Object.hasOwn(letterOutlines,e.ch)?letterOutlines[e.ch]:null;
 };
 const letterArt=e=>{
