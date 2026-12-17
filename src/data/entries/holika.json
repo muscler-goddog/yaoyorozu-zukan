@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "ヒンドゥーの神話に登場する魔女で、アスラ王ヒラニヤカシプの妹です。炎に焼かれない神聖な布をもっていました。兄の命で、信仰深い甥プラフラーダを抱いて燃える火の中に座りましたが、ヴィシュヌの助けで風が布を吹き飛ばし、ホリカだけが焼け、プラフラーダは無事でした。この話にちなむ焚き火が、春の祭りホーリーの前夜に焚かれ、悪に善が勝つことを祝います。",
 "secs": [["ホーリーの由来","ホリカは、ヒラニヤカシプの妹とされる魔女で、火に焼かれない力をもっていました。ヒンドゥーの祭り、ホーリーの由来となる神話に登場します。"],["プラフラーダを焼こうとして","ヒラニヤカシプは、ヴィシュヌを信仰する息子プラフラーダを殺そうと、ホリカに命じます。ホリカは、プラフラーダを膝に抱いて、火の中に座りますが、火に焼かれたのは、ホリカのほうでした。ホーリーの前夜に焚かれる「ホリカ・ダハン」の火は、善が悪に勝つことを象徴します。"]],
-"rel": [["ゆかりの存在",[["ヒラニヤカシプ","兄","hiranyakashipu"],["ヴィシュヌ","救った神","vishnu"]]]],
+"rel": [["ゆかりの存在",[["ヒラニヤカシプ","兄","hiranyakashipu"],["ヴィシュヌ","救った神","vishnu"],["プラフラーダ","神","prahlada"]]]],
 "src": "『バーガヴァタ・プラーナ』『ヴィシュヌ・プラーナ』、日本語版Wikipedia「ホリカ」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Holika, a demoness seated amid a great bonfire with a protective shawl blown away by wind while a devout boy sits unharmed, holi fire festival night, dramatic orange, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化"],["おごり"]],
