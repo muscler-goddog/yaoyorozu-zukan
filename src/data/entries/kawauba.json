@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "青森県の津軽地方に伝わる、川の老婆の妖怪です。幕末の弘前の郷士・平尾魯遷が津軽の怪談を集めた『谷の響』に記録があります。1847年の8月のある夜、岩木川上流の雌野沢の木こりたちの小屋に、「うちの子どもらが世話になってありがたい、礼を言いに来た」という老婆の声がしたといいます。姿はなく、寂しげな声の余韻だけが残りました。河媼は番館村の河童灣という淵に住み、礼を言いに現れるだけで、人に害はないとされます。木こりたちは、その淵を避けて仕掛けを造る風習を守りました。",
-"secs": [],
+"secs": [["礼を言いに来る老婆","河媼（かわうば）は、青森県中津軽郡西目屋村に、伝わる、妖怪です。安政時代の、津軽弘前の、郷士、平尾魯遷の、著書『谷の響』に、記述が、あります。"],["弘化4年の夜","1847年（弘化4年）8月の、ある夜、番館村（現在の、弘前市）で、岩木川上流の、雌野沢の、木こりたちが、小屋に、いたところ、「おらの、子供らが、いつも、世話に、なって、ありがたい。礼を、言いに、来た」という、老婆の、声が、しました。驚いた、木こりたちが、辺りを、見回しても、誰もいなかった、と、語られます。"],["河童灣の淵","里の、古老によれば、河媼は、番館村の、河童灣（かっぱとろ）と、いう、淵に、住み、礼を、述べに、現れるだけで、人に、危害を、加えず、50〜60年前までは、人里にも、現れた、といいます。"],["心に寄せて","姿が、見えなくても、「ありがとう」と、伝えに、来る、存在の、話は、感謝を、言葉に、する、大切さを、思い出させます。"]],
 "rel": [["ゆかりの存在",[["河童","性格が近いとされる水の妖怪","kappa"]]]],
 "src": "平尾魯遷『谷の響』、日本語版Wikipedia「河媼」。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Japanese yokai painting in the style of Edo-period ukiyo-e and Toriyama Sekien, ink and muted mineral colors, eerie but gentle, Kawa-uba, an old woman's voice from the dark beside a river near a woodcutters' hut at night, firelight and misty river, gentle and eerie, ukiyo-e style, original design not based on any manga, anime, film or game, no text. --ar 3:4",
