@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "上半身が人、下半身が馬のケンタウロス族の一人ですが、乱暴な仲間たちとちがい、医術・音楽・狩り・予言にすぐれた賢者でした。医神アスクレピオスや英雄アキレウス、イアソンなどを育てました。ヘラクレスの毒矢で傷つき、不死の身で苦しみ続けたため、不死をプロメテウスにゆずって死を選び、ゼウスによって星座にされたと語られます。",
 "secs": [["英雄たちの師","ケイロンは、アキレウスやイアソン、医神アスクレピオスなど、多くの英雄を育てた賢いケンタウロスです。乱暴なケンタウロスのなかで、ただ一人、知恵と優しさをもつ存在として語られます。"],["不死をゆずる","ヘラクレスの毒矢で傷ついたケイロンは、不死ゆえに死ねず、苦しみ続けました。最後は、プロメテウスのために不死を手放して死に、星座（いて座またはケンタウルス座）になったと伝えられます。"]],
-"rel": [["ゆかりの存在",[["アスクレピオス","弟子","asclepius"],["クロノス","父","cronus"],["プロメテウス","不死をゆずった相手","prometheus"],["ケンタウルス座","星座","centaurus_con"],["ケンタウロス","種族","centaur"],["イアソン","ギリシャの英雄","jason"]]]],
+"rel": [["ゆかりの存在",[["アスクレピオス","弟子","asclepius"],["クロノス","父","cronus"],["プロメテウス","不死をゆずった相手","prometheus"],["ケンタウルス座","星座","centaurus_con"],["ケンタウロス","種族","centaur"],["イアソン","ギリシャの英雄","jason"],["アクタイオン","ギリシャの人物","actaeon"]]]],
 "src": "ヘシオドス『神統記』、アポロドーロス『ビブリオテーケー』ほか。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Chiron, a wise noble centaur with a kind bearded face, holding a lyre and medicinal herbs, a bow on his back, mountain cave of Pelion, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","癒やし"],["悲しみ"]],
