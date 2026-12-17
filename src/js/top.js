@@ -260,9 +260,9 @@ const renderTabs=()=>{document.body&&document.body.dataset&&(document.body.datas
    }
    filters.append(line);
   };
-  row(grp,["すべて",...group[1]],"c",tab);
+  row(grp,group[1],"c",tab);
   const children=curTab()[2];
-  if(tab!=="すべて"&&children.length)row(tab+"の分類",["",...children.map(x=>x[0])],"s",sub);
+  if(tab!=="すべて"&&children.length)row(tab+"の分類",children.map(x=>x[0]),"s",sub);
  }
  renderSide();typeof paintTop==="function"&&paintTop();keepSel();};
 /* PC：左サイドバーのカテゴリ（大分類 › 中分類 › 小分類 のツリー。▸で開閉、選択中の枝は自動で開く） */
@@ -487,15 +487,15 @@ const top=(showKinship=false)=>{
   let tg=b.dataset.tg!==undefined?b:null;
   if(!tg&&b.getAttribute("aria-current")==="true"&&b.dataset.ss===undefined)tg=b.parentNode.querySelector(".stg");
   if(tg){b=tg;const k=b.dataset.tg,o=!sideOpen.has(k);o?sideOpen.add(k):sideOpen.delete(k);const p=b.closest(".sgp,.scp");p&&p.classList.toggle("open",o);b.setAttribute("aria-expanded",o);return}
-  vdLeaveFav();if(b.dataset.sc!==undefined){tab=b.dataset.sc;grp=grpOf(tab);sub=b.dataset.ss||""}else{grp=b.dataset.sg;tab="すべて";sub=""}sub2="";save();if(showKinship){location.hash="";return}renderTabs();list();const c=$("count");c&&c.getBoundingClientRect().top<0&&c.scrollIntoView({block:"start"})});
- $("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.disabled)return;if(KINSHIP_ENABLED&&b.hasAttribute("data-kinship")){location.hash=KINSHIP_HASH;return}vdLeaveFav();grp=b.dataset.g;tab="すべて";sub="";sub2="";save();if(showKinship){location.hash="";return}renderTabs();list()});
+  vdLeaveFav();if(b.dataset.sc!==undefined){const on=b.getAttribute("aria-current")==="true";if(on){tab=b.dataset.ss?b.dataset.sc:"すべて";sub=""}else{tab=b.dataset.sc;grp=grpOf(tab);sub=b.dataset.ss||""}}else{const on=b.getAttribute("aria-current")==="true";grp=on?"すべて":b.dataset.sg;tab="すべて";sub=""}sub2="";save();if(showKinship){location.hash="";return}renderTabs();list();const c=$("count");c&&c.getBoundingClientRect().top<0&&c.scrollIntoView({block:"start"})});
+ $("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.disabled)return;if(KINSHIP_ENABLED&&b.hasAttribute("data-kinship")){location.hash=KINSHIP_HASH;return}vdLeaveFav();grp=b.dataset.g===grp&&tab==="すべて"&&grp!=="すべて"?"すべて":b.dataset.g;tab="すべて";sub="";sub2="";save();if(showKinship){location.hash="";return}renderTabs();list()});
  {let t=0;const sq=$("spq");const run=()=>{clearTimeout(t);if(q===sq.value)return;vdLeaveFav();q=sq.value;list()};
   sq.addEventListener("input",()=>{clearTimeout(t);t=setTimeout(run,250)});
   $("spsearch").addEventListener("submit",ev=>{ev.preventDefault();
    if($("mountains")){
     vdLeaveFav();q=sq.value;grp="すべて";tab="すべて";sub="";sub2="";gn="";setA([]);setG([]);save();renderTabs();list();sq.blur();const c=$("count");c&&c.scrollIntoView({behavior:"smooth",block:"start"});return}
    run();sq.blur()})}
- $("subtabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.classList.contains("more-types"))return;vdLeaveFav();if(b.dataset.c!==undefined){tab=b.dataset.c;sub=""}else sub=b.dataset.s;sub2="";save();renderTabs();list();
+ $("subtabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.classList.contains("more-types"))return;vdLeaveFav();if(b.dataset.c!==undefined){tab=b.dataset.c!==tab?b.dataset.c:"すべて";sub=""}else sub=b.dataset.s&&b.dataset.s!==sub?b.dataset.s:"";sub2="";save();renderTabs();list();
   const attr=b.hasAttribute("data-c")?"data-c":"data-s";
   $("subtabs").querySelector("["+attr+"][aria-pressed=true]")?.focus({preventScroll:true});
  });
