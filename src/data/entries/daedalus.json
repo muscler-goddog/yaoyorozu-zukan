@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ギリシャ神話の名工で、技と知恵の象徴です。ミノス王のために、ミノタウロスを閉じ込める迷宮ラビュリントスを作りました。ミノスに閉じ込められると、羽根を蜜蠟で留めた翼を作って、息子イカロスと空を飛びますが、イカロスは太陽に近づきすぎ、蠟が溶けて海に落ちました。のちにシチリアへ逃れます。",
 "secs": [],
-"rel": [["ゆかりの存在",[["ミノス","仕えた王","minos"],["ミノタウロス","迷宮に閉じ込めた怪物","minotaur"]]]],
+"rel": [["ゆかりの存在",[["ミノス","仕えた王","minos"],["ミノタウロス","迷宮に閉じ込めた怪物","minotaur"],["アリアドネ","ギリシャの人物","ariadne"],["イカロス","子","icarus"]]]],
 "src": "オウィディウス『変身物語』、アポロドロス、英語版Wikipedia「Daedalus」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Daedalus, the old craftsman fitting feathered wings with wax to his son Icarus above the sea of Crete at dawn, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","直感"],["おごり","執着"]],
