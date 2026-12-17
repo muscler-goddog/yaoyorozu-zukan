@@ -2501,12 +2501,13 @@ footer p.copy{margin:6px 0 16px;text-align:center;font-size:12px;color:var(--mut
 [data-theme="light"] .amz .amz-card{background:#fff}
 @media(max-width:600px){.amz .amz-card{width:calc(50% - 7px)}}
 
-/* 名前の横の商品画像（楽天アフィリエイト・試験表示）。天照大御神の絵のように、ヘッダー右側に大きく置く。「PR」を添える */
-.entry-heading .name-aff{position:absolute;z-index:1;top:50%;right:clamp(70px,13%,190px);transform:translateY(-50%);height:82%;max-height:200px;aspect-ratio:1/1;display:block}
-.entry-heading .name-aff img{width:100%;height:100%;object-fit:cover;display:block;border-radius:50%;
- -webkit-mask-image:radial-gradient(circle at 50% 50%,#000 58%,transparent 71%);mask-image:radial-gradient(circle at 50% 50%,#000 58%,transparent 71%)}
-.entry-heading .name-aff small{position:absolute;right:14%;bottom:14%;padding:0 6px;font:700 10px/1.6 "Noto Sans JP",sans-serif;letter-spacing:.06em;color:#fff;background:rgba(0,0,0,.62);border-radius:4px}
+/* 名前の横の商品画像（楽天アフィリエイト・試験表示）。ヘッダー右側に、図鑑のカードと同じ金の二重枠（角は2px）で置く。「PR」を添える */
+.entry-heading .name-aff{position:absolute;z-index:1;top:50%;right:clamp(70px,13%,190px);transform:translateY(-50%);height:82%;max-height:200px;aspect-ratio:1/1;display:block;box-sizing:border-box;padding:5px;
+ background:#0b0907;border:1px solid var(--gold);border-radius:2px;box-shadow:0 0 0 4px rgba(201,162,74,.14),0 4px 14px rgba(0,0,0,.35)}
+.entry-heading .name-aff img{width:100%;height:100%;object-fit:cover;display:block;border-radius:0;outline:1px solid rgba(201,162,74,.45);outline-offset:-1px}
+.entry-heading .name-aff small{position:absolute;right:5px;bottom:5px;padding:0 6px;font:700 10px/1.6 "Noto Sans JP",sans-serif;letter-spacing:.06em;color:#fff;background:rgba(0,0,0,.62);border-radius:2px}
+:root[data-theme=light] .entry-heading .name-aff{background:#fffaf0;box-shadow:0 0 0 4px rgba(163,115,53,.18),0 4px 14px rgba(60,40,10,.18)}
 @media(max-width:600px){
  .entry-heading.has-aff .entry-heading-copy{padding-right:76px}
- .entry-heading .name-aff{right:6px;top:auto;bottom:10px;transform:none;height:auto;width:88px;max-height:none}
+ .entry-heading .name-aff{right:10px;top:auto;bottom:14px;transform:none;height:auto;width:88px;max-height:none}
 }
