@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ゼウスと人間のダナエの子で、ヘラクレスの異母兄とされます。セリポス島の王ポリュデクテスに命じられ、神々の贈り物の助けでメドゥーサの首を取りました。帰りに、海の怪物から王女アンドロメダを救い、妻にします。伝承では、ミュケナイを築いたとも伝わります。",
 "secs": [],
-"rel": [["ゆかりの存在",[["メドゥーサ","首を取った怪物","medusa"],["アンドロメダ","救って妻とした王女","andromeda"],["ヘルメス","サンダルと剣を貸した神","hermes"],["アテナ","盾を貸した女神","athena"],["ハデス","隠れ兜を貸した神","hades"],["ゼウス","父","zeus"],["ヘラクレス","異母弟","heracles"]]]],
+"rel": [["ゆかりの存在",[["メドゥーサ","首を取った怪物","medusa"],["アンドロメダ","救って妻とした王女","andromeda"],["ヘルメス","サンダルと剣を貸した神","hermes"],["アテナ","盾を貸した女神","athena"],["ハデス","隠れ兜を貸した神","hades"],["ゼウス","父","zeus"],["ヘラクレス","異母弟","heracles"],["ダナエ","親","danae"]]]],
 "src": "アポロドロス『ビブリオテケー』、パウサニアス、英語版Wikipedia「Perseus」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Perseus, the hero with winged sandals and a curved sword holding up the severed head of Medusa while looking away, a bronze shield beside him, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["おごり","試練"]],
