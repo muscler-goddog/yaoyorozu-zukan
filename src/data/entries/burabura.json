@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "江戸時代の絵師・鳥山石燕の『百器徒然袋』に描かれた、提灯の妖怪です。竹に結びつけられた提灯が、裂け目を口のように開けて、道に覆いかぶさるように傾く様子が描かれています。解説文には、田に立っている提灯の火のように見えるが、蘭菊の野に隠れ住む狐が起こす火（狐火）なのではないかと夢の中で思った、という趣旨が書かれています。他の文献や民間伝承には「ぶらぶら」という妖怪は見当たらず、石燕が何をもとにしたかは不明です。狐の仕業とみる説もありますが、器物の妖怪として描かれているため、提灯そのものが化けたものとみる意見もあります。",
-"secs": [],
+"secs": [["提灯の妖怪","不落不落（ぶらぶら）は、鳥山石燕の、妖怪画集『百器徒然袋』に、描かれた、提灯の、妖怪です。竹に、結びつけられ、裂け目を、口のように、開いた、提灯が、道に、向かって、覆いかぶさるように、傾く、様子が、描かれます。"],["解説文","解説文には、田に、立っている、提灯の、火のように、見えるが、蘭菊の、野に、隠れ、住む、狐の、起こす、火（狐火）では、ないか、と、夢の中で、思った、とあります。"],["伝承の確認","他の、文献や、民間伝承に、「ぶらぶら」という、妖怪は、確認されて、おらず、石燕が、何に、拠ったかは、不明ですが、俗に、いう、提灯お化けに、相当する、妖怪と、考えられています。"],["心に寄せて","暗い、夜道で、ぼんやり、灯る、提灯は、不安と、安心の、両方を、思わせます。足もとを、照らす、小さな、灯りの、ありがたさを、感じます。"]],
 "rel": [["ゆかりの存在",[["提灯お化け","同じ種類の妖怪","chochinobake"],["狐火","石燕が疑った火","kitsunebi"]]]],
 "src": "鳥山石燕『百器徒然袋』、日本語版Wikipedia「不落不落」。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Japanese yokai painting in the style of Edo-period ukiyo-e and Toriyama Sekien, ink and muted mineral colors, eerie but gentle, Bura-bura, a lantern yokai tied to a bamboo pole leaning over a night road with a torn slit like a mouth, fox fire glowing in the field, Toriyama Sekien style, original design not based on any manga, anime, film or game, no text. --ar 3:4",
