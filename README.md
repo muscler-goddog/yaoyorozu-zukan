@@ -1,15 +1,16 @@
-# 八百万図鑑（yaoyorozu-zukan）
+# 八百万大百科（yaoyorozu-zukan）
 
 神・仏・天使・悪魔・妖怪・神獣・星などを収録した図鑑サイトのデータとソースです。
-docs/ の資料（指示文・引き継ぎ・調査・照合結果など）は非公開リポジトリ `yaoyorozu-zukan-docs` に移しました（2026-12-16）。ここにはフォント等のライセンス文だけ残しています。
+
+[共通ルール](rules.md) · [登録件数と進捗](#登録件数と進捗) · [引き継ぎ資料](#引き継ぎ資料)
 
 ## フォルダ構成
 
 ```
 yaoyorozu-zukan/
 ├── README.md            このファイル
-├── rules.md             共通ルール（正本・Ver.1.7）
-├── data.json            マスターデータの書き出し（図鑑データ1,893件。サイトは読まない）
+├── rules.md             共通ルール（正本）
+├── data.json            マスターデータの書き出し（サイトは読まない）
 ├── src/                 サイトのソース（正本。下記「ソースの構成」）
 │   ├── amaterasu.html   入口（HTMLの骨組み。各ファイルを /*@include*/ で読み込む）
 │   ├── css/  js/
@@ -19,13 +20,10 @@ yaoyorozu-zukan/
 │       ├── shared.json  共有の一覧・注記・辞書
 │       └── details.js   詳細情報の項目定義
 ├── dist/                公開版（scripts/build.py が書き出す。Git 管理外）
-├── img/                 リアル画像（<id>_real_l.webp、67点）、タロット画像（tarot-*_l.webp、3点）
+├── img/                 図鑑・タロットの画像
 │   └── embedded/        デザイン用画像（背景・質感など9点。ビルド時にHTMLへ埋め込む）
 ├── scripts/             生成・追加・検証・ビルド用スクリプト
-├── docs/                プロジェクト指示文・引き継ぎ資料・進捗管理表・作業成果物
-│   ├── phase0/          フェーズ0の成果物
-│   ├── work_1204/       12/4の照合結果・カテゴリ拡張検討（データ未反映）
-│   └── MIGRATION.md     GitHub移行の記録（ファイル対応表・SHA-256）
+├── docs/                フォントのライセンス（work_1212/Noto-LICENSE.txt）
 └── archive/             保管用（現在は使用しないもの）
     ├── img_chibi/       ちびキャラ画像（使用停止、28点）
     ├── rules_2026-12-02.md
@@ -37,20 +35,39 @@ yaoyorozu-zukan/
 
 | 対象 | ファイル |
 |---|---|
-| ルール | `rules.md`（Ver.1.7） |
+| ルール | `rules.md`（Ver.1.12） |
 | データ | `data.json`（図鑑データ） |
-| 占い専用データ | `src/amaterasu.html` 内の `FORTUNE_SOURCES`（タロット78件。図鑑番号なし） |
+| 占い専用データ | `src/js/tarot.js`（登録先は `src/js/fortune.js` の FORTUNE_SOURCES） |
 | サイトのソース | `src/`（入口 `src/amaterasu.html`） |
 | 図鑑データ（サイトが読むもの） | `src/data/entries/<id>.json`・`src/data/shared.json` |
 | 公開版 | `dist/`（ビルドで作る。Git 管理外） |
 
 ルールの詳細（id・図鑑番号を変更しない、データ追加の手順、画像の仕様など）は `rules.md` を参照してください。
 
-## 登録件数（2026-12-10時点・菩薩21件・如来19件・六方段の諸仏35件・調査台帳の未登録候補120件＋133件・関連する存在の未登録25件・追加調査の188件・両界曼荼羅の51件・照合結果の72件・権現・祖師・三十五仏などの96件・天使・悪魔・世界の妖怪などの88件・曼荼羅と関連する存在の21件追加後）
+## 登録件数と進捗
 
-WEB上の登録件数は **2,861件**（図鑑データ2,783件＋占い専用データ〈タロットカード78件：大アルカナ22・小アルカナ56〉）。
-件数は固定値ではなく、登録データから自動集計しています（TOP・分類ボタン・一覧・検索結果・データベースで共通）。
-詳細は `docs/八百万図鑑_引き継ぎ資料.md` の「2026-12-08 タロット統合・件数の共通集計」を参照してください。
+2026-12-18（日本時間）、main の `4c0f887` で集計しました。
+
+| 集計対象 | 件数 | 確認方法 |
+|---|---:|---|
+| 図鑑データ | 3,938 | `src/data/entries/*.json` の一意な id |
+| タロット | 78 | `src/js/tarot.js` の tarotById.size |
+| サイト一覧の合計 | **4,016** | `src/js/fortune.js` の allEntries()。非表示の元素は除外 |
+| 詳細本文が空の項目 | 479 | 図鑑データのうち secs が空または未設定 |
+
+本文の有無は品質評価とは別です。追加・補完後は以下をリポジトリ直下で実行して進捗を確認できます。
+
+```sh
+python3 - <<'PYTHON'
+import json
+from pathlib import Path
+entries = [json.loads(p.read_text(encoding="utf-8")) for p in Path("src/data/entries").glob("*.json")]
+assert len(entries) == len({e["id"] for e in entries})
+print("図鑑", len(entries), "本文未整備", sum(not e.get("secs") for e in entries))
+PYTHON
+```
+
+`data.json` は別時点の書き出し（2,157件）で、サイトの集計には使いません。
 
 ## ソースの構成（2026-12-08 データ・公開版も分離）
 
@@ -76,7 +93,7 @@ HTML・CSS・JavaScript・データ（JSON）・画像を別々のファイル�
 | `src/js/tarot.js` | タロット（データ・表示・3枚引き） | ChatGPT・Claude Code |
 | `src/js/router.js` | 画面の切り替え（詳細データの読み込み待ちを含む） | ChatGPT・Claude Code |
 | `src/js/search.js` | 検索画面・テーマ切替・起動処理 | ChatGPT・Claude Code |
-| `src/data/entries/<id>.json` | 図鑑データ（1件1ファイル、2,783件）。`no` は図鑑番号（変更しない） | Claude Code のみ |
+| `src/data/entries/<id>.json` | 図鑑データ（1件1ファイル）。`no` は図鑑番号（変更しない） | Claude Code のみ |
 | `src/data/shared.json` | 複数の項目で共有する一覧（`RJP` など）・注記（`MNOTE` など）・エネルギーの辞書 | Claude Code のみ |
 | `src/data/details.js` | 詳細情報（アコーディオン）の項目定義と振り分け辞書・個別追記用 `DETAILS` | Claude Code のみ |
 | `img/<id>_real_l.webp` など | 図鑑の画像（ビルドで 480×640 に縮小して公開） | Claude Code |
@@ -155,7 +172,19 @@ HTML・CSS・JavaScript・データ（JSON）・画像を別々のファイル�
 
 ## 注意事項
 
-- `scripts/` のスクリプトは、以前の作業環境のパスを前提にしているため、このリポジトリ内ではそのまま実行できません。パスの修正は別作業で行います。ただし `scripts/check_candidates.py`（未登録候補の照合。使い方は `docs/未登録候補の照合_使い方.md`）と `scripts/wikidata_candidates.py`（Wikidata から未登録候補を集める。使い方は `docs/Wikidataで候補を集める_使い方.md`）はこのリポジトリ内でそのまま実行できます。
+- 旧環境のパスを前提とするスクリプトがあります。候補の照合には `scripts/check_candidates.py`、収集には `scripts/wikidata_candidates.py` を使います。
 - 参考画像・生成IDなど、このリポジトリに含まれない制作資産は別途管理します。
-- 移行元のバックアップ、ファイルの対応表、未確認事項は `docs/MIGRATION.md` に記録しています。
+- 移行記録や未確認事項は、下記の管理資料の参照先で確認してください。
 - 改行コードの自動変換は無効にしています（`.gitattributes`）。移行元とファイル内容を一致させるためです。
+
+## 引き継ぎ資料
+
+2026-12-16 に管理資料を非公開リポジトリ `yaoyorozu-zukan-docs` に移管しました（[PR #145](https://github.com/muscler-goddog/yaoyorozu-zukan/pull/145)）。このリポジトリの `docs/` にはライセンス文のみ残しています。
+
+| 探す資料 | 参照先・検索語 |
+|---|---|
+| 全体方針・作業の続き | 移管先で「プロジェクト指示文」「引き継ぎ」「進捗管理表」を検索 |
+| 調査・候補照合 | 移管先で「未登録候補」「Wikidata」「照合」を検索 |
+| 移行履歴・対応表 | 移管先で MIGRATION.md を検索 |
+
+移管先には閲覧権限が必要です。現在のファイル名・配置は未確認です。作業再開時は main のコミットIDと共通ルールを確認し、上記の集計結果と進捗管理表の基準日を照合してください。

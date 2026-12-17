@@ -42,7 +42,7 @@ JAANUS（Japanese Architecture and Art Net Users System）の [明神鳥居](htt
 * [組物](https://www.aisf.or.jp/~jaanus/deta/t/tokyou.htm)・[懸魚](https://www.aisf.or.jp/~jaanus/deta/g/gegyo.htm)・[蟇股](https://www.aisf.or.jp/~jaanus/deta/k/kaerumata.htm) — 大斗、肘木、巻斗を重ねる配置、棟木端と梁上に置く装飾の位置を参照。
 * [格天井](https://www.aisf.or.jp/~jaanus/deta/g/goutenjou.htm) — 格縁で格間を作る構成と格間の寸法感を参照。
 
-寸法、彫刻、神紋、探索用の内陣、神鏡の配置は八百万図鑑での創作です。個別の文化財の復元や祭式の解説を意図していません。
+寸法、彫刻、神紋、探索用の内陣、神鏡の配置は八百万大百科での創作です。個別の文化財の復元や祭式の解説を意図していません。
 
 ## 社殿改訂版
 
