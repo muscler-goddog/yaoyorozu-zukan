@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "生きているうちに人の物をむさぼるように欲しがった者が、死後も妖怪となって人の家の食べ物などをあさるとされます。『絵本百物語』に描かれ、恐ろしいものを「こわい」というのはこの妖怪の名からきている、という説も紹介されています。欲が過ぎることへの戒めの妖怪です。",
-"secs": [],
+"secs": [["食べ物に執着する亡者","狐者異は、江戸時代の奇談集『絵本百物語』に、あらわれる、妖怪です。生前に、他人の、食べ物まで、食べて、しまうような、者が、死後に、その、執着を、引きずって、なる、といいます。"],["挿絵","挿絵には、涎を、垂らしながら、血眼で、食べ物を、探す、姿が、描かれ、死んだ身でも、店を、襲って、食べ物を、奪い、ごみ箱の、生ごみを、あさり、死肉さえ、口にする、とされます。うどんを、食べようと、している、のは、消化が、よく、食べても、すぐ、空腹に、なる、貪欲さの、象徴だと、妖怪研究者の、多田克己は、唱えています。"],["「怖い」の由来","『絵本百物語』によれば、この「狐者異」の、名が、「怖い」という、ことばの、由来とされます。"],["心に寄せて","「もっと」「もっと」という、気持ちが、止まらない時に、一度、立ち止まって、いま、あるもので、満たされる、ことを、思い出したくなります。"]],
 "rel": [["ゆかりの存在",[["貧乏神","人にとりつく神","binbogami"]]]],
 "src": "竹原春泉斎『絵本百物語』（1841年）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Ukiyo-e inspired yokai painting with muted colors, eerie but not gory, Kowai, a gaunt greedy spirit with burning eyes rummaging through a kitchen at night, overturned rice bowls, original design not based on any manga, anime, film or game, no text. --ar 3:4",

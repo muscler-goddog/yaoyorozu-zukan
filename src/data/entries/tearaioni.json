@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "江戸時代の奇談集『絵本百物語』に描かれた、巨人の妖怪です。本文では、ダイダラボッチの一種とされ、四国の海で、3里もの距離の山々をまたぎ、海で手を洗う巨人だといいます。挿絵の文章では、手を洗う場所を、讃岐（今の香川県）の高松から丸亀へ続く湾としています。妖怪研究家の村上健司の調査では、この本以外に手洗鬼の伝承は見つかっていませんが、香川県には、飯野山と青野山をまたいで瀬戸内海の水を飲んだというオジョモ（化け物の意）の巨人伝説が残っています。",
-"secs": [],
+"secs": [["海で手を洗う巨人","手洗鬼は、江戸時代の奇談集『絵本百物語』に、ある、巨人です。本文では、ダイダラボッチの、一種で、四国の、海で、三里もの、距離の、山々を、またぎ、海で、手を、洗う、と、語られます。"],["讃岐の海","挿絵の、文章には、手を、洗う、場所は、讃岐（現在の、香川県）の、高松から、丸亀へ、続く、湾と、あります。妖怪探訪家の、村上健司は、『絵本百物語』以外には、手洗鬼の、伝承は、確認できなかった、と、しています。"],["香川の巨人伝説","香川県には、巨人の、オジョモが、飯野山と、青野山を、またいで、瀬戸内海の、水を、飲んだ、という、伝説が、あり、飯野山の、山頂には、その足跡が、残るとされます。"],["心に寄せて","山や、海を、またぐ、巨人の、物語は、大きな、自然に、親しみを、込めた、昔の、人の、まなざしを、感じさせます。"]],
 "rel": [["ゆかりの存在",[["ダイダラボッチ","同類とされる巨人","daidarabotchi"]]]],
 "src": "『絵本百物語』、日本語版Wikipedia「手洗鬼」。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Japanese yokai painting in the style of Edo-period ukiyo-e and Toriyama Sekien, ink and muted mineral colors, eerie but gentle, Tearai-oni, a colossal giant straddling the Seto Inland Sea mountains washing his hands in the water, small boats below, ukiyo-e style, original design not based on any manga, anime, film or game, no text. --ar 3:4",
