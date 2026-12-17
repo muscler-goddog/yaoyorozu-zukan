@@ -3836,6 +3836,10 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "prahlada":()=>kz("prahlada","#040e08","#1a4a2a","#c8f0d8","信"),
 "dhruva":()=>kz("dhruva","#040e08","#1a4a2a","#c8f0d8","星"),
 "dhanvantari":()=>kz("dhanvantari","#040e08","#1a4a2a","#c8f0d8","薬"),
-"mohini":()=>kz("mohini","#040e08","#1a4a2a","#c8f0d8","幻")
+"mohini":()=>kz("mohini","#040e08","#1a4a2a","#c8f0d8","幻"),
+"rostam":()=>kz("rostam","#0c0a08","#3a2c1c","#f8ecd8","剛"),
+"rakhsh":()=>kz("rakhsh","#0c0a08","#3a2c1c","#f8ecd8","馬"),
+"fereydun":()=>kz("fereydun","#0c0a08","#3a2c1c","#f8ecd8","勝"),
+"garshasp":()=>kz("garshasp","#0c0a08","#3a2c1c","#f8ecd8","竜")
 };
 
