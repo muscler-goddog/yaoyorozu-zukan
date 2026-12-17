@@ -3910,6 +3910,13 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "turnus":()=>kz("turnus","#0c0a08","#3a2c1c","#f8ecd8","炎"),
 "camilla":()=>kz("camilla","#0c0a08","#3a2c1c","#f8ecd8","槍"),
 "leda_myth":()=>kz("leda_myth","#0c0a08","#3a2c1c","#f8ecd8","卵"),
-"callisto_myth":()=>kz("callisto_myth","#0c0a08","#3a2c1c","#f8ecd8","熊")
+"callisto_myth":()=>kz("callisto_myth","#0c0a08","#3a2c1c","#f8ecd8","熊"),
+"ixion":()=>kz("ixion","#0c0a08","#3a2c1c","#f8ecd8","輪"),
+"baucis_philemon":()=>kz("baucis_philemon","#0c0a08","#3a2c1c","#f8ecd8","樹"),
+"erysichthon":()=>kz("erysichthon","#0c0a08","#3a2c1c","#f8ecd8","飢"),
+"lycaon":()=>kz("lycaon","#0c0a08","#3a2c1c","#f8ecd8","狼"),
+"tithonus":()=>kz("tithonus","#0c0a08","#3a2c1c","#f8ecd8","老"),
+"pyramus_thisbe":()=>kz("pyramus_thisbe","#0c0a08","#3a2c1c","#f8ecd8","桑"),
+"philomela":()=>kz("philomela","#0c0a08","#3a2c1c","#f8ecd8","織")
 };
 
