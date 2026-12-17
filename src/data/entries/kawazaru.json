@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "遠州（静岡県）の榛原郡に伝わる妖怪で、名前のとおり、川辺に住みます。猿という名ですが、猿よりカワウソや河童に近いとされ、体中に魚の臭気があります。子どもの姿になって人を化かすことがあり、馬は川猿に会っただけで倒れて死んでしまうといわれ、馬の疫神として恐れられました。人間から害を加えられると、相手の体中の皮膚や肉をかきむしって重傷を負わせます。弱点は目と股で、ここに矢を受けると、たちまち力が弱まります。本来は臆病な性格ですが、自分を助けてくれた人の顔は忘れないといいます。",
-"secs": [],
+"secs": [["遠州の川辺の妖怪","川猿は、遠州（静岡県）の、榛原郡に、伝わる、川辺に、住む、妖怪です。名は、猿ですが、むしろ、カワウソや、河童に、近い、種と、され、体中に、魚の、臭気が、あります。"],["性質","子どもの、姿に、なって、人を、化かすことが、あり、馬は、川猿に、会うだけで、倒れて、死ぬと、いわれ、馬の、疫神と、して、恐れられました。人に、害を、加えられると、相手の、皮膚や、肉を、かきむしって、重傷を、負わせます。弱点は、目と、股で、矢を、受けると、力が、弱まる、とされます。本来は、臆病で、自分を、助けてくれた、人間の、顔は、忘れない、と、いわれます。"],["心に寄せて","恐れられながらも、恩を、忘れない、という、性格は、荒々しさの、奥に、情が、あることを、思わせます。"]],
 "rel": [["ゆかりの存在",[["河童","近いとされる妖怪","kappa"]]]],
 "src": "日本語版Wikipedia「川猿」、静岡県の民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Japanese yokai painting in the style of Edo-period ukiyo-e and Toriyama Sekien, ink and muted mineral colors, eerie but gentle, Kawa-zaru, a fish-smelling river creature resembling a monkey and an otter crouching on a riverbank at dusk, a horse trembling nearby, ukiyo-e style, original design not based on any manga, anime, film or game, no text. --ar 3:4",
