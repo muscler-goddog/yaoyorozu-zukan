@@ -24,6 +24,7 @@ import json
 import re
 import subprocess
 from datetime import datetime, timedelta, timezone
+from html import escape
 from pathlib import Path
 
 from seo_build import add_pages_to_sitemap, build_seo
@@ -262,12 +263,18 @@ def build_site(r=None, img_cache=None, with_db=False, secret_page=None):
             seen[e['no']] = e['id']
     entries.sort(key=sort_key)
     index, energy, where, shards = [], {}, {}, {}
+    fact_keys = {}
     for e in entries:
         idx, det = {}, {}
         for k, v in e.items():
             if k == 'energy':
                 energy[e['id']] = v
             elif k in DETAIL:
+                det[k] = v
+            elif k == 'facts':
+                idx[k] = [[fact_keys.setdefault(label, len(fact_keys)), value] for label, value in v]
+            elif k == 'cards':
+                idx['cardText'] = [card[1:3] for card in v]
                 det[k] = v
             else:
                 idx[k] = v
@@ -277,7 +284,10 @@ def build_site(r=None, img_cache=None, with_db=False, secret_page=None):
         shards.setdefault(sk, {})[e['id']] = det
     out['data/shared.json'] = r.bytes('src/data/shared.json')
     json.loads(out['data/shared.json'])  # 構文確認
-    out['data/index.json'] = dumps({'e': index, 'x': energy, 'd': where, 'm': [e['id'] for e in entries if e.get('msg')]}).encode()
+    out['data/index.json'] = dumps({
+        'e': index, 'x': energy, 'd': where, 'f': list(fact_keys),
+        'm': [e['id'] for e in entries if e.get('msg')],
+    }).encode()
     # データベース画面用：出典（src）・象徴（shocho）・シンボル（sym）と登録日（git の履歴から）。起動時には読まない
     if with_db:
         reg, freg = registered_dates(getattr(r, 'sha', 'HEAD'))
@@ -311,18 +321,25 @@ def build_site(r=None, img_cache=None, with_db=False, secret_page=None):
         if not route:
             raise ValueError('router.js にデータベース画面のルートが見つかりません')
         body = body[:route.start()] + body[route.end():]
+    startup_data = ('data/shared.json', 'data/index.json')
     app = ('/* 八百万大百科 app.js：scripts/build.py が src/ から作るファイル。直接編集しない */\n'
            '(()=>{\n'
            f'const DATA_VER={dumps(ver)};\n'
            f'const IMGS={dumps(imgs)};\n'
            'const dataFetch=p=>fetch(p+(DATA_VER[p]?"?v="+DATA_VER[p]:""),{priority:"high"}).then(r=>{if(!r.ok)throw new Error(p+" "+r.status);return r.json()});\n'
-           'Promise.all([dataFetch("data/shared.json"),dataFetch("data/index.json")]).then(([DATA_SHARED_RAW,DATA_INDEX])=>{\n'
+           f'Promise.all({dumps(startup_data)}.map(dataFetch)).then(([DATA_SHARED_RAW,DATA_INDEX])=>{{\n'
            '{\n' + body + '\n}\n'
            '},err=>{console.error(err);const a=document.getElementById("app");'
            'if(a)a.innerHTML=\'<main class="wrap"><p>データを読み込めませんでした。ページを再読み込みしてください。</p></main>\'});\n'
            '})();\n')
     out['app.js'] = app.encode('utf-8')
     html = html[:m.start()] + f'<script src="app.js?v={h(out["app.js"])}"></script>' + html[m.end():]
+    # app.js の取得・実行と並行して起動データを読み、同じバージョン付きURLの fetch で再利用する。
+    preload = '\n'.join(
+        f'<link rel="preload" as="fetch" href="{path}?v={ver[path]}" crossorigin>'
+        for path in startup_data
+    )
+    html = html.replace('<title>', preload + '\n<title>', 1)
     if not with_db:
         link = '<li><a href="#data">データベース</a></li>'
         if link not in html:
@@ -330,6 +347,12 @@ def build_site(r=None, img_cache=None, with_db=False, secret_page=None):
         html = html.replace(link, '')
     if '@embed(' in html or '@include' in html:
         raise ValueError(f'{ENTRY} に置き換えられない @embed/@include が残っています')
+    cards = '\n'.join(
+        f'<a href="#{escape(e["id"])}"><span aria-hidden="true">{escape(e.get("ch") or e["name"][0])}</span>'
+        f'<strong>{escape(e["name"])}</strong></a>'
+        for e in entries[:6]
+    )
+    html = html.replace('<!-- catalog-preview-cards -->', cards, 1)
     html = build_seo(out, html, entries, imgs)
     out['index.html'] = html.encode('utf-8')
     out.update(build_pages(r, h(out['style.css'])))

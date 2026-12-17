@@ -38,10 +38,47 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <nav><a class="logo" href="#" aria-label="八百万大百科 トップへ"><span class="seal" aria-hidden="true">八百万</span><span class="lt"><b>八百万大百科</b><small>Find Your Wonder.</small></span></a><form class="nsearch" id="nsearch" role="search" action="#"><label class="spq"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input id="nq" type="search" enterkeyhint="search" autocomplete="off" placeholder="名前・キーワード" aria-label="名前・キーワードで探す"></label><button type="submit" class="spgo">検索</button><button type="button" class="spcond" id="ncond" data-open-s aria-expanded="false" aria-label="カテゴリ・属性・テーマで絞り込む">詳細検索<small></small></button></form><span class="navr"><a class="visit-link" href="img/ui/Visit.html">境内を歩く</a><button type="button" id="color-theme-toggle" aria-label="ライトモード" aria-pressed="false">ダーク</button><button type="button" id="fav-open" class="vd-bookmark" aria-pressed="false" title="お気に入り一覧"><svg viewBox="0 0 24 28" aria-hidden="true"><path d="M5 2H19V25L12 19L5 25Z"/></svg><span>お気に入り</span></button></span></nav>
 <dialog class="smodal" id="smodal" aria-labelledby="stt"><div class="sbox"><header><svg class="sic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><h2 id="stt">エネルギーや条件で探す</h2><output id="search-hit-count" aria-live="polite"></output><button class="sx" data-close-s aria-label="閉じる">×</button></header><div class="sbody" id="sbody"></div><footer><p class="ssel" id="ssel" aria-live="polite"></p><button class="sgo" id="sgo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>検索する</button><button class="sreset" id="sreset">条件をリセット</button></footer></div></dialog>
 <div id="app"><main class="catalog-loading">
- <h1>八百万大百科</h1>
- <p>日本と世界の神々、仏さま、伝承の物語。</p>
- <p role="status">読み込み中…</p>
+ <div class="morning"><div class="morning-copy">
+  <small>YAOYOROZU　/　ENCYCLOPEDIA</small>
+  <h1>八百万大百科</h1>
+  <p>日本と世界の神々、仏さま、伝承の物語。</p>
+  <form class="spsearch" id="spsearch" role="search" action="#"><div class="wrap">
+   <label class="spq"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input id="spq" type="search" enterkeyhint="search" autocomplete="off" placeholder="名前・よみ・キーワード" aria-label="名前・よみ・キーワードで探す"></label>
+   <button type="submit" class="spgo" id="spgo">検索</button>
+  </div></form>
+ </div></div>
+ <div class="tabbar"><div class="wrap catalog-preview-groups" id="catalog-preview-groups" aria-label="種類" role="group">
+  <button type="button">すべて</button><button type="button">神・仏</button><button type="button">神獣・神使</button><button type="button">霊</button><button type="button">宇宙</button><button type="button">自然</button><button type="button">神秘</button><button type="button">異界</button><button type="button">概念</button><button type="button">哲学</button><button type="button">エネルギー</button><button type="button">科学</button><button type="button">占い</button>
+ </div></div>
+ <div class="wrap catalog-preview-cards">
+  <!-- catalog-preview-cards -->
+ </div>
 </main></div>
+<script>
+(() => {
+  const search = document.getElementById("spsearch");
+  const headerSearch = document.getElementById("nsearch");
+  const previewQuery = document.getElementById("spq");
+  const headerQuery = document.getElementById("nq");
+  const queueSearch = event => {
+    if (!search.isConnected) return;
+    event.preventDefault();
+    if (event.currentTarget === headerSearch) previewQuery.value = headerQuery.value;
+    search.dataset.submitted = "true";
+  };
+  search.addEventListener("submit", queueSearch);
+  headerSearch.addEventListener("submit", queueSearch);
+  headerQuery.addEventListener("input", () => {
+    if (search.isConnected) previewQuery.value = headerQuery.value;
+  });
+  document.getElementById("catalog-preview-groups").addEventListener("click", event => {
+    const button = event.target.closest("button");
+    if (!button) return;
+    event.currentTarget.querySelector('[aria-pressed="true"]')?.removeAttribute("aria-pressed");
+    button.setAttribute("aria-pressed", "true");
+  });
+})();
+</script>
 <footer><ul class="flinks"><li><a href="#data">データベース</a></li><li><a href="terms.html">利用規約</a></li><li><a href="privacy.html">プライバシーポリシー</a></li><li><a href="ads.html">広告・アフィリエイトについて</a></li><li><a href="disclaimer.html">免責事項</a></li><li><a href="sources.html">出典</a></li><li><a href="contact.html">お問い合わせ</a></li></ul><p class="copy">© 八百万大百科 | Yaoyorozu Encyclopedia All Rights Reserved.</p></footer>
 
 <div class="spnav" id="spnav" role="navigation" aria-label="メニュー">
@@ -76,7 +113,23 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 /*@include js/landscape.js*/
 /*@include js/router.js*/
 /*@include js/search.js*/
+const previewQuery=$("spq"), previewSearch=$("spsearch");
+const restoreSearchFocus=document.activeElement===previewQuery;
+const previewGroup=$("catalog-preview-groups")?.querySelector('[aria-pressed="true"]')?.textContent;
+const submitPreviewSearch=!location.hash.slice(1)&&previewSearch?.dataset.submitted==="true";
+if(!location.hash.slice(1)){
+ q=previewQuery?.value||$("nq")?.value||"";
+ if(previewGroup&&(previewGroup==="すべて"||GROUPS.some(group=>group[0]===previewGroup))){
+  grp=previewGroup;tab="すべて";sub="";save();
+ }
+}
 route();
+if(submitPreviewSearch)$("spsearch")?.requestSubmit();
+else if(restoreSearchFocus){
+ const activeQuery=$("spq");
+ activeQuery?.focus({preventScroll:true});
+ activeQuery?.setSelectionRange(previewQuery.selectionStart,previewQuery.selectionEnd);
+}
 }
 </script>
 </body>

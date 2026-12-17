@@ -9,6 +9,8 @@ const {LIGHT,SHADOW,KM}=DATA_SHARED;
 // 旧分類名と保存済みの選択を同じ表示名に揃える。
 const displayKind=k=>k==="哲学"?"思想・智慧":k;
 const E=DATA_INDEX.e.map(dataRef);
+// 基本情報の見出しは一覧JSON内で共有し、検索や詳細の処理に渡す前に戻す。
+if(DATA_INDEX.f)for(const e of E)for(const fact of e.facts)fact[0]=DATA_INDEX.f[fact[0]];
 for(const e of E)if(e.kind!==displayKind(e.kind)){
  e.kind=displayKind(e.kind);
  e.tags=e.tags.map(displayKind);
