@@ -16,7 +16,7 @@
 "cards": [["静","静けさ","沈黙の守り","#7a5a3a"],["厄","厄除け","災いを遠ざける","#5a6a8a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "テーベ西岸で王家の谷を見下ろすピラミッドのような峰に宿る女神です。王の墓を荒らす者や悪い行いをした者には毒や盲目の罰を与え、心から悔いた者は許すと信じられ、墓づくりの職人たちが石碑をささげて祈りました。",
-"secs": [],
+"secs": [["沈黙を愛する者","メレトセゲルは、エジプトのテーベの西岸、王家の谷を見下ろす峰（アル・クルン）を神格化した女神です。名は「沈黙を愛する者」を意味し、コブラや、コブラの頭をもつ姿で表されます。"],["職人の村で","王墓を造った職人たちの村デイル・エル＝メディナには、この女神に捧げられた多くの石碑が残ります。職人たちは、罪を犯して罰せられたときや、病に悩むとき、女神に許しを乞い、癒しを願いました。恐れとともに慈悲を求める、民衆の信仰がうかがえます。"]],
 "rel": [["ゆかりの存在",[["ウアジェト","同じコブラの女神","wadjet"],["オシリス","冥界の王","osiris"],["アヌビス","墓の守り神","anubis"]]]],
 "src": "デイル・エル＝メディナ出土の石碑（新王国時代）。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Egyptian tomb painting style with gold leaf and lapis blue, Meretseger, a serene cobra goddess with a woman's face coiled on the pyramid-shaped peak above the Valley of the Kings at dusk, original design not based on any manga, anime, film or game, no text. --ar 3:4",

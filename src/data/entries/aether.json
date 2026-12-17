@@ -16,7 +16,7 @@
 "cards": [["澄","澄んだ心","高い空の光","#a0c8f0"],["未","未来","これからを照らす","#4a6fb5"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "神々が吸う、天の高いところの澄みきった輝く空気を神格化した存在です。地上の人間が吸う空気（アエール）とは区別されました。のちの哲学では、天体をつくる「第五元素（エーテル）」の考え方につながりました。",
-"secs": [],
+"secs": [["輝く空","アイテールは、上空の明るく澄んだ空気を神格化した神です。ヘシオドスの『神統記』では、エレボスとニュクスの子で、昼の女神ヘメラの兄弟にあたります。"],["第五の元素","古代の哲学者アリストテレスは、天体をつくる「第五の元素」として、アイテールを論じました。のちに「エーテル」と呼ばれ、光を伝える媒質と考えられた時代もあります。"]],
 "rel": [["ゆかりの存在",[["ヘメラ","きょうだい","hemera"],["エレボス","父","erebus"],["ニュクス","母","nyx"]]]],
 "src": "ヘシオドス『神統記』、アリストテレス『天体論』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Aether, a radiant primordial god made of shining upper sky light, translucent glowing body among high clouds, original design not based on any manga, anime, film or game, no text. --ar 3:4",

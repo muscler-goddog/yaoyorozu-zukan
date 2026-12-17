@@ -16,7 +16,7 @@
 "cards": [["旅","旅立ち","新しい出会い","#c08a5a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "16世紀の航海者たちが南の海で出会った人々をもとに描いた、矢を持つ人の姿の星座です。アメリカ大陸の先住民とも、東南アジアの人々ともいわれます。16世紀末のオランダの航海者の観測をもとにつくられ、1603年のバイエル『ウラノメトリア』に載った南天の星座です。",
-"secs": [],
+"secs": [["インディアン","インディアン座は、ケイセルとデ・ハウトマンがつくった星座で、17世紀のヨーロッパの人々が、新大陸の先住民を呼んだ名前にちなみます。"]],
 "rel": [["ゆかりの存在",[["くじゃく座","となりの星座","pavo_con"],["つる座","となりの星座","grus_con"]]]],
 "src": "国立天文台「星座名・星座略符一覧」、国際天文学連合（IAU）の88星座。",
 "prompt": "Elegant celestial illustration in the style of an antique star atlas with gold lines on deep blue, a hunter holding arrows outlined in faint southern stars, respectful and dignified, original design not based on any manga, anime, film or game, no text. --ar 3:4",

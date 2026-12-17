@@ -16,7 +16,7 @@
 "cards": [["解","感情の解放","心を軽く","#3f9b8a"],["希","前向きさ","前を向く","#3ab0a0"],["育","育み","やさしく包む","#6a8a2a"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "カルシウム、アルミニウム、鉄をふくむケイ酸塩鉱物で、世界中の変成岩などにふつうに見られます。ピスタチオのような黄緑から深い緑の、すじの入った柱状の結晶が特徴です。オーストリアのアルプスで採れる大きな結晶が有名で、日本でも各地で見つかります。",
-"secs": [],
+"secs": [["増える結晶","緑簾石（エピドート）は、カルシウム、アルミニウム、鉄を含むケイ酸塩鉱物で、名は、ギリシャ語の「増加（epidosis）」に由来します。結晶の底面が、一方向に、長くなっている形を表した名です。"],["黄緑色","特徴的な、ピスタチオのような黄緑色は、鉄の含有によります。モース硬度は6〜7で、変成岩や花崗岩の中に、広く産出します。"]],
 "rel": [["ゆかりの石",[["ユナカイト","緑の部分が緑簾石","unakite"],["プレナイト","黄緑の石","prehnite"]]]],
 "src": "鉱物学の資料（mindat.org、Wikipedia 英語版・日本語版など）。石の意味はパワーストーンとしての言い伝え（クリスタルヒーリングの書籍など）。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a cluster of glossy dark pistachio-green epidote prismatic crystals, original design not based on any manga, anime, film or game, no text. --ar 3:4",

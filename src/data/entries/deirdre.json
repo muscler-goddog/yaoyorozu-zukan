@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アルスター物語群で、生まれる前に「美しいが大きな災いをもたらす」と予言された娘です。コンホヴァル王が妻にしようと育てましたが、デアドラは若者ノイシュと恋に落ちて兄弟とともにスコットランドへ逃れます。だまされて帰国したノイシュたちは殺され、デアドラは悲しみのうちに命を落としました。アイルランドの三大悲話の一つとされます。",
-"secs": [],
+"secs": [["ウシュネの息子たち","『ウシュネの息子たちの流浪』では、予言どおりに生まれたデアドラは、のちにアルスターの王コンホヴァルの妻に定められました。しかし、若者ナオイシと恋に落ち、二人はスコットランドへ逃れます。"],["戯曲の題材に","この悲劇は、イェイツやシングによって、20世紀初めに戯曲となりました。アイルランド文芸復興の中で、国民的な物語として、再び語られるようになりました。"]],
 "rel": [["ゆかりの存在",[["クー・フーリン","同じ物語群の英雄","cuchulainn"]]]],
 "src": "『ウシュナの息子たちの流浪』（アルスター物語群）。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Celtic illuminated manuscript inspired painting with interlace borders, Deirdre, a beautiful sorrowful maiden with long dark hair standing on a Scottish shore looking toward Ireland, ravens in grey sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",

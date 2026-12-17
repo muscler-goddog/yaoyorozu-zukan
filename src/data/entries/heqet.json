@@ -16,7 +16,7 @@
 "cards": [["産","安産","命の誕生","#5a8a3a"],["健","健康","心と体","#3f9b3a"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ナイル川の氾濫のあとに数多く現れるカエルは、命と豊かさのしるしと考えられました。ヘケトは、ろくろで人の体をつくるクヌムのそばで、生まれる子に命の息を吹きこむ女神とされ、出産のお守りにも描かれました。",
-"secs": [],
+"secs": [["カエルの女神","ヘケトは、カエルの頭をもつ女神で、出産を助ける神として信仰されました。ナイル川の増水のあとに、カエルが数多く現れる自然から、新しい命の象徴となりました。"],["クヌムの助け","ヘケトは、創造の神クヌムが粘土で人をつくるのを助けるとされ、命を吹き込む役を担いました。"]],
 "rel": [["ゆかりの存在",[["クヌム","夫とされる創造神","khnum"],["タウエレト","同じく出産を守る女神","taweret"]]]],
 "src": "古代エジプトの神殿碑文・『死者の書』、大英博物館・メトロポリタン美術館の収蔵品解説。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Egyptian art style painting with gold and lapis, Heqet, a gentle Egyptian goddess with the head of a frog holding an ankh beside the Nile, original design not based on any manga, anime, film or game, no text. --ar 3:4",

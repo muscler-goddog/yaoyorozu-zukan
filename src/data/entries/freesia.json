@@ -16,7 +16,7 @@
 "cards": [["花","あどけなさ","花言葉","#f0d040"],["縁","縁結び","よい出会い","#d6489a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": "花の意味や花言葉は、神話・宗教・民間の言い伝えや、のちの時代に広まった解釈によるもので、地域や資料によって異なります。",
 "lead": "フリージアは春に咲く花です。甘い香りが強い。南アフリカ原産。花言葉は「あどけなさ、友情」などといわれますが、花言葉は国や資料によってさまざまです。",
-"secs": [],
+"secs": [["ドイツの医師の名","フリージアの名は、ドイツ人医師のフリードリヒ・フリーゼにちなみます。デンマークの植物学者エクロンが、その友人を記念して名づけたとされます。"]],
 "rel": [],
 "src": "植物図鑑、各地の民間の言い伝え。",
 "prompt": "Delicate botanical watercolor painting with soft light, fragrant freesia flowers in yellow, white and pink on arching stems, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "朝鮮半島で古くから信仰される山の神で、白いひげの老人が虎を連れた姿で描かれます。仏教寺院の境内にも山神閣と呼ばれるお堂があり、仏とともにまつられています。",
 "secs": [["朝鮮の神話","朝鮮の建国神話は、13世紀の『三国遺事』などに記されています。"]],
-"rel": [["ゆかりの存在",[["檀君","山の神になったと伝わる","dangun"],["大山津見神","日本の山の神","oyamatsumi"]]]],
+"rel": [["ゆかりの存在",[["檀君","山の神になったと伝わる","dangun"],["大山津見神","日本の山の神","oyamatsumi"],["ソナンシン","村の守護神","seonangsin"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, 山神, ancient Korean mythological figure, traditional Korean painting, 虎と老人, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","知恵"],[]],

@@ -16,7 +16,7 @@
 "cards": [["整","記憶の整理","考えを整理する","#2f6fd6"],["解","問題解決","道をひらく","#c99a00"],["安","心の安定","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "カルシウムとホウ素をふくむケイ酸塩鉱物で、1806年に名前が付けられました。玄武岩の空洞の中で沸石などとともに見つかります。アメリカ・ミシガン州のスペリオル湖周辺では、銅をふくんで色の帯が入った、こまかい粒の塊として採れます。",
-"secs": [],
+"secs": [["ホウ素の鉱物","ダトー石は、カルシウムとホウ素のケイ酸塩鉱物で、名は、ギリシャ語の「分ける」に由来するとされます。粒状に割れやすい性質に、ちなむものです。モース硬度は5〜5.5です。"],["銅の産地","アメリカ・ミシガン州のキーウィノー半島では、銅とともに、ダトー石が見つかり、「ダトライトの結節」が有名です。玄武岩の空洞に結晶することが、多くあります。"]],
 "rel": [],
 "src": "鉱物学の資料（mindat.org、Wikipedia 英語版・日本語版など）。石の意味はパワーストーンとしての言い伝え（クリスタルヒーリングの書籍など）。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a pale yellow-green glassy datolite crystal cluster, clean soft light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

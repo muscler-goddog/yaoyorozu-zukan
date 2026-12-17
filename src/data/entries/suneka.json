@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "大船渡市吉浜に伝わる来訪神で、小正月の夜、恐ろしい面をつけ蓑をまとって家々を訪れます。囲炉裏にあたってばかりいる怠け者のすねの火だこをはぎ取ると言われ、子どもたちをいましめます。家の人は餅などでもてなし、スネカは豊作や大漁を願って帰ります。",
-"secs": [],
+"secs": [["岩手の来訪神","スネカは、岩手県大船渡市の、吉浜地区に、伝わる、来訪神です。小正月の、頃、鬼のような、面と、藁の、衣装で、家々を、訪れ、子どもたちを、戒めます。"],["遺産","「来訪神：仮面・仮装の、神々」の、一つとして、2018年に、ユネスコの、無形文化遺産に、登録されました。"],["心に寄せて","怖い、神の、訪れは、家族で、新しい年を、迎える、大切な、時間を、作ります。怖さの、中にも、愛情が、ある、行事です。"]],
 "rel": [["ゆかりの存在",[["なまはげ","同じ考え方の来訪神","namahage"],["アマメハギ","同じ考え方の来訪神","amamehagi"]]]],
 "src": "吉浜のスネカの伝承、文化庁の資料。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Suneka, a masked visiting deity in a straw raincoat with a rice bale on its back knocking at a snowy Sanriku farmhouse on Little New Year's night, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["浄","浄化","すっきりさせる","#7ab0d0"],["和","光と影の統合","二つの色","#7a9a6a"],["閃","気づき","ひらめき","#8e3fa8"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "水晶（石英）と同じ二酸化ケイ素でできていますが、高い温度でできる別の結晶の形をもつ鉱物です。火山岩の中の小さな白い球として見つかることが多く、黒い黒曜石の中に白い雪の結晶のような模様が散らばる「スノーフレークオブシディアン」の白い部分も、この鉱物の集まりです。",
-"secs": [],
+"secs": [["雪の結晶の模様","クリストバライト（方珪石）は、二酸化ケイ素の鉱物で、石英と同じ成分ですが、高温で生じる別の結晶構造をもちます。黒曜石の中に、白い花のような模様として現れたものは、「スノーフレーク・オブシディアン」と呼ばれます。"],["名の由来","名は、メキシコのパチューカ近郊にある、サン・クリストバル山にちなみます。1887年に、この山の火山岩から報告されました。"]],
 "rel": [["ゆかりの石",[["黒曜石","白い模様をつくる石","obsidian"],["水晶","同じ成分の鉱物","crystal"]]]],
 "src": "鉱物学の資料（mindat.org、Wikipedia 英語版・日本語版など）。石の意味はパワーストーンとしての言い伝え（クリスタルヒーリングの書籍など）。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, polished black snowflake obsidian showing white cristobalite flower-like spots, original design not based on any manga, anime, film or game, no text. --ar 3:4",

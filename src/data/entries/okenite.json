@@ -16,7 +16,7 @@
 "cards": [["優","優しさ","やわらかな心","#d6489a"],["浄","浄化","心を清める","#7ab0d0"],["癒","過去の癒やし","心の傷に","#3f9b8a"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "細い針のような結晶が放射状に集まり、白い綿毛の玉のように見える鉱物です。玄武岩の空洞の中で、沸石の仲間とともに見つかります。最初はグリーンランドで記載されましたが、よく知られる標本はインドのデカン高原の玄武岩から採れたものです。",
-"secs": [],
+"secs": [["ふわふわの繊維","オーケン石は、カルシウムのケイ酸塩の水和鉱物で、細い繊維状の結晶が、綿毛のように集まった姿が、特徴です。モース硬度は4.5〜5と柔らかく、触れると、壊れやすい石です。"],["博物学者の名","名は、ドイツの博物学者ロレンツ・オーケンにちなんで、1828年に、命名されました。インドのデカン高原で、玄武岩の空洞から、産出するものがよく知られます。"]],
 "rel": [["ゆかりの石",[["アポフィライト","インドの玄武岩で一緒に見つかる石","apophyllite"],["カバンシ石（カバンサイト）","同じインドの玄武岩の石","cavansite"]]]],
 "src": "鉱物学の資料（mindat.org、Wikipedia 英語版・日本語版など）。石の意味はパワーストーンとしての言い伝え（クリスタルヒーリングの書籍など）。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, fluffy white okenite puffballs resting in a basalt geode cavity, soft light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

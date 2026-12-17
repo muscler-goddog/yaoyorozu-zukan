@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "八大地獄に対をなす、寒さの地獄です。名前のいくつかは、寒さで声が出なくなるさまや、体の裂け目が青い蓮・赤い蓮に見えるさまから来ています。",
-"secs": [],
+"secs": [["八つの寒い地獄","八寒地獄は、仏教の、地獄のうち、極寒の苦しみを、受ける、八つの地獄です。頞部陀（あぶだ）、尼剌部陀、頞哳吒（あたた）、臛臛婆（かかば）、虎虎婆、嗢鉢羅（うはつら）、鉢特摩（はどま）、摩訶鉢特摩の八つとされます。"],["名の由来","名の多くは、寒さで、体に、できた、水ぶくれや、裂け目の様子、あるいは、寒さで、出る声を、音写したものと、説明されます。"]],
 "rel": [["ゆかりの存在",[["八大地獄","対をなす熱い地獄","hachidai"]]]],
 "src": "『倶舎論』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a frozen valley of blue ice and lotus-like cracks under a pale sky, Buddhist hell, original design not based on any manga, anime, film or game, no text. --ar 3:4",

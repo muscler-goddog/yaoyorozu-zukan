@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "火の神を産んで亡くなった伊邪那美命を、伊邪那岐命が訪ねます。しかし変わり果てた姿を見てしまい、黄泉醜女や八つの雷神に追われて逃げ帰りました。入口を大岩（千引の石）でふさいで、二神は離縁します。",
-"secs": [],
+"secs": [["黄泉の国","黄泉の国は、日本神話で、死者が行く、地下の世界です。『古事記』には、イザナギが、亡くなった妻イザナミを、迎えに、訪れる話が、あります。イザナミは「黄泉の国の食べ物を、食べてしまった」ため、地上に戻れないと語ります。"],["見てはいけない","「私の姿を、見ないで」と、言われながら、イザナギは、火を灯して、見てしまい、腐ったイザナミと、雷神たちを、見ます。イザナギは、逃げ出し、黄泉比良坂を、大岩でふさぎました。"]],
 "rel": [["ゆかりの存在",[["伊邪那美命","黄泉の国の主","izanami"],["伊邪那岐命","訪ねた夫","izanagi"],["黄泉醜女","追っ手","yomotsushikome"],["黄泉比良坂","現世との境","yomotsuhirasaka"],["根の国","同一視される説もある","nenokuni"]]]],
 "src": "『古事記』『日本書紀』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a dim underground hall with faint violet mist and a great boulder sealing the entrance, Japanese mythology, original design not based on any manga, anime, film or game, no text. --ar 3:4",

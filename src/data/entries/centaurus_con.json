@@ -16,7 +16,7 @@
 "cards": [["教","教え","師のやさしさ","#8ab0a0"],["学","学業","知恵と学び","#2f6fd6"],["健","健康","心と体","#3f9b3a"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "上半身が人、下半身が馬のケンタウロスの姿とされる星座で、英雄たちに医術や音楽を教えた賢者ケイロンだといわれます。アルファ・ケンタウリは太陽系にいちばん近い恒星系で、約4.3光年の距離にあります。古代ギリシャのプトレマイオスがまとめた48星座の一つです。",
-"secs": [],
+"secs": [["いちばん近い星","ケンタウルス座には、太陽系に最も近い恒星系、アルファ・ケンタウリがあります。約4.4光年のところにあり、そのうちの暗い一つ、プロキシマ・ケンタウリがいちばん近い恒星です。"],["オメガ星団","ケンタウルス座のオメガ星団は、天の川銀河で最大級の球状星団で、肉眼でもぼんやりした星として見えます。"]],
 "rel": [["ゆかりの存在",[["ケンタウロス","半人半馬の種族","centaur"],["アスクレピオス","教えを受けた医神","asclepius"],["おおかみ座","ささげ物の獣","lupus_con"]]]],
 "src": "国立天文台「星座名・星座略符一覧」、国際天文学連合（IAU）の88星座、ギリシャ神話（エラトステネス『星座物語』、ヒュギヌス『天文詩』ほか）。",
 "prompt": "Elegant celestial illustration in the style of an antique star atlas with gold lines on deep blue, a wise centaur holding a spear in the southern sky outlined in stars, Alpha Centauri glowing at his hoof, original design not based on any manga, anime, film or game, no text. --ar 3:4",

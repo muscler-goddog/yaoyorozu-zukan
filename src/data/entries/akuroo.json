@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "鎌倉時代の東国の文献に名が出てくる、陸奥国の伝説上の人物です。『吾妻鏡』では蝦夷（えみし）の首領とされ、赤頭とともに坂上田村麻呂と藤原利仁に征伐されたとあります。のちの御伽草子では鬼として描かれ、江戸時代には奥浄瑠璃『田村三代記』を通じて、岩手・宮城・秋田などに坂上田村麻呂伝説として広まりました。",
-"secs": [],
+"secs": [["蝦夷の首長","悪路王は、坂上田村麻呂の、伝説に、登場する、東北の、首領です。『吾妻鏡』にも、悪路王の名が、見えます。"],["アテルイとの重なり","蝦夷の、指導者、阿弖流為と、同一視する、説が、あり、岩手や、宮城に、悪路王の、伝説が、残ります。"]],
 "rel": [["ゆかりの存在",[["坂上田村麻呂","討ったと伝わる武将","tamuramaro"],["鬼","鬼の仲間","oni"]]]],
 "src": "『鹿島神宮文書』（1233年）、『吾妻鏡』（鎌倉時代）、御伽草子『鈴鹿の物語』『田村の草子』、奥浄瑠璃『田村三代記』。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Akuro-o, a fierce chieftain-demon of the northern mountains in fur and iron armor standing before a cave fortress, snowy forest, ancient Tohoku, original design not based on any manga, anime, film or game, no text. --ar 3:4",

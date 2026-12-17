@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"],["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "『史記』では黄帝の正妃とされます。後世の伝えでは、はじめて蚕を育てて糸を取り、絹を織ることを人々に教えたとされ、「先蚕」として歴代の王朝で皇后が祭りを行いました。木の下でお茶を飲んでいたとき、繭が茶わんに落ちて糸がほどけたのを見て絹を思いついたという民話もあります。",
-"secs": [],
+"secs": [["蚕を育てた妃","嫘祖は、伝説の、帝、黄帝の、正妃と、語られ、養蚕と、絹織りを、始めた人と、されます。のちに、蚕の、神として、祀られ、養蚕に、携わる、人々に、信仰されました。"],["心に寄せて","一本の、糸から、衣を、織る、営みは、日々の、暮らしを、支える、手仕事への、敬意を、思い出させます。"]],
 "rel": [["ゆかりの存在",[["黄帝","夫","koutei"],["おしら様","日本の養蚕の神","oshirasama"]]]],
 "src": "『史記』五帝本紀、北宋『路史』、歴代王朝の先蚕祭。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Traditional Chinese gongbi painting with mineral colors and gold, Leizu, an empress goddess unwinding a silk thread from a cocoon under a mulberry tree, silkworms on green leaves, original design not based on any manga, anime, film or game, no text. --ar 3:4",

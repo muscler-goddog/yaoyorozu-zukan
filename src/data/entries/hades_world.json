@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "死者はヘルメスに導かれ、渡し守カロンの舟で川を渡り、ケルベロスの前を通って冥界へ入ります。生前の行いにより、英雄や善人の野エリュシオン、罪人の奈落タルタロスなどへ振り分けられます。",
-"secs": [],
+"secs": [["死者の国","ハデスの冥界は、ギリシャ神話の、死者の世界です。ホメロスの『オデュッセイア』第11歌では、オデュッセウスが、冥界の入口で、死者の魂と、語り合う場面が、描かれます。"],["三人の裁判官","プラトンの『ゴルギアス』などによれば、死者の魂は、ミノス、ラダマンテュス、アイアコスの、三人の裁判官によって、裁かれます。善人はエリュシオンへ、悪人はタルタロスへ、送られると語られます。"]],
 "rel": [["ゆかりの存在",[["ハデス","王","hades"],["ペルセポネ","女王","persephone"],["ケルベロス","番犬","cerberus"],["ラダマンテュス","裁判官","rhadamanthys"],["タルタロス","奈落","tartarus"],["ステュクス川","冥界の川","styx_river"],["エリュシオン","楽園","elysium"]]]],
 "src": "ホメロス『オデュッセイア』第11歌、ヘシオドス『神統記』、プラトン『ゴルギアス』『パイドン』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a shadowy riverbank of the underworld with pale mist and a black boat, classical Greek mood, original design not based on any manga, anime, film or game, no text. --ar 3:4",

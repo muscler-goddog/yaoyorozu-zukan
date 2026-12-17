@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "18世紀の長い望遠鏡の姿の星座です。天文学者ラカーユは、自分の観測を支えた道具を星座として空に残しました。18世紀にフランスの天文学者ラカーユが南天の観測からつくった星座です。",
-"secs": [],
+"secs": [["ぼうえんきょう座","ぼうえんきょう座は、フランスの天文学者ニコラ・ルイ・ド・ラカイユが、1751〜52年に、南アフリカで、観測して、作った星座の一つです。当時の、新しい科学の道具、望遠鏡を、表しています。"]],
 "rel": [["ゆかりの存在",[["射手座","となりの星座","sagittarius"],["けんびきょう座","同じ観察の道具","microscopium_con"]]]],
 "src": "国立天文台「星座名・星座略符一覧」、国際天文学連合（IAU）の88星座。",
 "prompt": "Elegant celestial illustration in the style of an antique star atlas with gold lines on deep blue, a long 18th-century telescope on a stand outlined by southern summer stars, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["脱","脱皮","古い自分を脱ぐ","#5a8a4a"],["厄","厄除け","災いを遠ざける","#5a6a8a"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "緑の地に黒や白のまだら模様が入り、その見た目が蛇の皮に似ていることから名付けられました。やわらかく彫りやすいため、古くから彫刻や建物の装飾に使われてきました。パワーストーンとしては、蛇の脱皮になぞらえて再生や守りの石といわれます。",
-"secs": [],
+"secs": [["蛇の皮","サーペンティン（蛇紋石）は、マグネシウムのケイ酸塩鉱物の仲間で、名は、ラテン語の「蛇（serpens）」に由来します。蛇の皮を思わせる、緑の模様が、その理由です。"],["三つの種類","主な種類には、アンチゴライト、リザーダイト、クリソタイル（石綿）があります。モース硬度は、2.5〜5.5と幅広く、宝飾品には、アンチゴライトが、使われます。"]],
 "rel": [["ゆかりの存在",[["翡翠","緑の石","kawasemi_shinshi"],["マラカイト","緑の石","malachite"],["ウロボロス","蛇の象徴","ouroboros"]]]],
 "src": "鉱物図鑑・鉱物学の資料。石の意味はパワーストーンとしての言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, polished serpentine stone with deep green and black snakeskin-like mottled patterns, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["驚","ふしぎ","夜の森の伝説","#4a3a3a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "18世紀、リーズという母親が13人目の子を産むとき「悪魔にでもなればいい」と言ったところ、生まれた子が怪物に変わって煙突から飛び去ったという話が伝わります。1909年には目撃談が新聞で騒がれ、町の学校が休みになるほどでした。今ではプロアイスホッケーチームの名前にもなっています。",
-"secs": [],
+"secs": [["リーズ夫人の13番目の子","ジャージー・デビルは、アメリカ・ニュージャージー州のパイン・バレンズで、1735年に、リーズ夫人が13番目の子を産んだとき、悪魔の子となって飛び去ったという伝説です。"],["1909年の1週間","1909年1月の1週間に、ニュージャージー州とペンシルベニア州で数千人が目撃したと、新聞が報じました。この生き物の名は、アイスホッケーチーム「ニュージャージー・デビルズ」の名前の由来になっています。"]],
 "rel": [["ゆかりの存在",[["ドラゴン","翼をもつ怪物","dragon"],["チュパカブラ","都市伝説","chupacabra"],["モスマン","都市伝説","mothman"]]]],
 "src": "ニュージャージー州の民間伝承、1909年の新聞報道。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, a mysterious winged creature with a horse-like head, bat wings, hooves and a forked tail flying over a dark pine forest at night, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",

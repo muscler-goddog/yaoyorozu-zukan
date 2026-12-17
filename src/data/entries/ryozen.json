@@ -18,7 +18,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "実在の山である霊鷲山を、永遠の仏の浄土ととらえる信仰です。『法華経』の如来寿量品は、釈迦は本当は無限の昔から仏であり、いつもこの世で教えを説いていると説きます。日蓮宗などで、娑婆世界そのものを仏の国とみる考えにつながりました。",
-"secs": [],
+"secs": [["釈迦の浄土","霊山浄土は、釈迦如来が、『法華経』を説いた、霊鷲山（りょうじゅせん）の、世界です。『法華経』如来寿量品に、釈迦が、永遠に、霊鷲山で、法を説き続けているという教えが、あります。"],["日蓮","日蓮は、『法華経』を、重んじ、自分が、亡くなったら、霊山浄土へ、赴くことを、願いました。日蓮宗では、霊山浄土を、死後に往く世界として、信じます。"]],
 "rel": [["ゆかりの存在",[["釈迦如来","主","shaka"]]]],
 "src": "『法華経』如来寿量品。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a rocky eagle-shaped peak with golden light and lotus blossoms, an eternal Buddha assembly, painterly, original design not based on any manga, anime, film or game, no text. --ar 3:4",

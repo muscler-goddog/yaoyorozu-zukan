@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『古事記』で、大国主神の母・刺国若比売の親（父）として名前だけが出てくる神です。娘は天之冬衣神とのあいだに大国主神を生みました。名は「国に標（しめ）を刺す＝国を占める親」の意味と考えられています。",
-"secs": [],
+"secs": [["大国主神の祖父","刺国大神は、『古事記』で、大国主神（大穴牟遅神）の母、刺国若比売の父として登場します。大国主神は、この母方の祖父の家系に、生まれたと語られます。"],["母の願い","兄たちの策略で、大穴牟遅神が焼け石に焼かれて死んだとき、母が天に昇って神産巣日神に助けを求め、蚶貝比売と蛤貝比売が遣わされて蘇生しました。刺国大神の家系は、大国主神の命を支えた家でした。"]],
 "rel": [["ゆかりの神",[["刺国若比売","子","sashikuniwakahime"],["大国主命","孫","okuninushi"],["天之冬衣神","娘の夫","amenofuyukinu"]]]],
 "src": "『古事記』（712年）。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Sashikuni Ookami, an ancient elder god planting a sacred marker staff in the earth to claim a land, misty hills, original design not based on any manga, anime, film or game, no text. --ar 3:4",

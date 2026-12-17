@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "『決定毘尼経』などに説かれる三十五仏の第17番目の仏です。三十五仏の名前をとなえて礼拝し、犯した罪を懺悔すれば清められると説かれます。十二天の水天とは別の仏です。お経には名前のほかの説明はほとんどなく、姿や物語の伝承は伝わっていません。",
-"secs": [],
+"secs": [["水天仏とは","水天仏は、三十五仏の、お一人です。水の、天、という、意味に、読める、名です。仏の名は、そのまま、仏の、徳を、示す、ことばとして、唱えられてきました。"],["三十五仏とは","三十五仏は、『決定毘尼経』に、説かれる、仏たちで、その名を、唱えて、礼拝し、これまでの、罪を、悔いる（懺悔する）、行いに、用いられます。日本にも、伝わり、懺悔の、法要で、受け継がれてきました。"],["心に寄せて","過ちを、悔いて、やり直そうとする、気持ちは、誰の、心にも、あります。三十五の、仏の、名を、唱える、静かな、時間は、自分を、責めるのではなく、そっと、見つめ直す、ひとときに、なるかもしれません。"]],
 "rel": [["三十五仏",[["三十五仏","グループ","sanjugobutsu"],["娑留那仏","第16","sharunabutsu"],["堅徳仏","第18","kentokubutsu"]]]],
 "src": "『決定毘尼経』（大正蔵 T325）、『大宝積経』優波離会（T310）、不空訳『三十五仏名礼懺文』（T326）。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist painting with gold leaf and mineral pigments, 水天仏, one of the thirty-five Buddhas of confession, serene Buddha seated on a lotus with radiant halo, original design not based on any manga, anime, film or game, no text. --ar 3:4",

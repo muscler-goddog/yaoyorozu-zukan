@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "神が最初の人間アダムを置いた園で、四つの川が流れ、命の樹と善悪を知る樹があります。人間は禁じられた実を食べて追放され、入口にはケルビムと炎の剣が置かれました。",
-"secs": [],
+"secs": [["最初の園","エデンの園は、『創世記』2〜3章に出てくる、神が最初の人間アダムとエバを、住まわせた園です。園には、生命の木と、善悪の知識の木があり、四つの川（ピション、ギホン、チグリス、ユーフラテス）が、流れ出たと記されます。"],["追放","蛇にそそのかされたエバと、アダムは、禁じられた木の実を食べ、園から追放されます。『創世記』3章24節によれば、神は、園の東に、ケルビムと、回る炎の剣を置いて、生命の木への道を、守らせました。"]],
 "rel": [["ゆかりの存在",[["天国","のちの救い","heaven_christ"],["ミカエル","天使","michael"]]]],
 "src": "『創世記』2〜3章。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a lush garden with four rivers and a tree of life, soft golden dawn, no figures, original design not based on any manga, anime, film or game, no text. --ar 3:4",

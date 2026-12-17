@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "スラヴの麦畑にすむ精霊で、体は土の色、髪は草でできていて、麦の背丈に合わせて大きさが変わるともいわれます。畑を守ってくれる一方、昼間に畑で酔いつぶれて寝ている人などを懲らしめると語られました。畑の溝に卵や雄鶏を供える地域もありました。",
-"secs": [],
+"secs": [["麦畑の精","ポレヴィクは、スラヴの伝承の、野原や麦畑に棲む、精霊です。体が土の色で、髪は草からできている、とされます。畑で働く人を、迷わせることもあります。"]],
 "rel": [["ゆかりの存在",[["ポルーニツァ","同じく畑の精霊","poludnitsa"],["レーシー","森の精霊","leshy"]]]],
 "src": "スラヴの民間伝承、A. アファナーシエフ『ロシア民話集』、民俗誌資料。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Slavic folk art painting with rich embroidery colors, eerie but warm, Polevik, a small earth-colored field spirit with grass for hair standing among tall ripening wheat, original design not based on any manga, anime, film or game, no text. --ar 3:4",

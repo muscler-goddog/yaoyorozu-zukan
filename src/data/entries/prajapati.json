@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "古代インドのヴェーダ文献で、世界と生き物を生みだしたとされる創造主です。とくにブラーフマナ文献で重要な神とされ、のちの時代には創造神ブラフマーと同じ存在と考えられるようになりました。",
-"secs": [],
+"secs": [["生き物の主","プラジャーパティは、「生き物の主」を意味する、ヴェーダ文献の創造神です。『リグ・ヴェーダ』第10巻121の讃歌（ヒラニヤガルバの讃歌）では、「黄金の胎児」として現れた、唯一の主が、天と地を支えたと歌われます。"],["ブラーフマナ文献で","『ブラーフマナ』文献では、プラジャーパティが、自らの体から世界と神々、人間を生み出したと語られ、祭祀によって、疲弊した創造主を再生する、という考えがあります。のちにブラフマーと同一視されます。"]],
 "rel": [["ゆかりの存在",[["ブラフマー","同一視される神","brahma"],["ダクシャ","子孫を生む神","daksha"]]]],
 "src": "『リグ・ヴェーダ』、ブラーフマナ文献。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Prajapati, a golden ancient creator deity with a calm face, giving birth to living beings from light, Indian miniature style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

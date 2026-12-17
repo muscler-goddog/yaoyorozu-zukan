@@ -16,7 +16,7 @@
 "cards": [["導","道しるべ","迷わない","#c0b08a"],["未","未来","これからを照らす","#4a6fb5"],["開","開運","運をひらく","#c99a00"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "北の空にある小さな熊の姿の星座で、しっぽの先の星が北極星（ポラリス）です。小さなひしゃくの形に星が並ぶことから「小北斗」とも呼ばれます。ギリシャ神話では、熊にされたカリストの子アルカスとも語られます。古代ギリシャのプトレマイオスがまとめた48星座の一つです。",
-"secs": [],
+"secs": [["北極星","こぐま座の尾の先にあるポラリスは、現在、天の北極に最も近い星で、2100年ごろ、さらに近づきます。地球の軸は、約2万6千年で向きが変わるため、数千年前の北極星はちがう星でした。"]],
 "rel": [["ゆかりの存在",[["北極星（ポラリス）","しっぽの先の星","polaris"],["おおぐま座","母とされる熊","ursamajor_con"],["りゅう座","取りまく竜","draco_con"]]]],
 "src": "国立天文台「星座名・星座略符一覧」、国際天文学連合（IAU）の88星座、ギリシャ神話（エラトステネス『星座物語』、ヒュギヌス『天文詩』ほか）。",
 "prompt": "Elegant celestial illustration in the style of an antique star atlas with gold lines on deep blue, a small bear of stars with the steady North Star at the tip of its tail, star trails circling around, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["戒","戒め","水辺に用心","#3a6a5a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "スラヴの伝承で、川や池の底にすむ水の主です。名前は「水の者」を意味し、緑のひげをはやした老人や、カエルのような顔の姿で語られます。気まぐれで、怒らせると水車をこわしたり人を水に引きこんだりするため、粉ひきや漁師は供え物をして機嫌をとりました。",
-"secs": [],
+"secs": [["水の主","ヴォジャノーイは、スラヴの伝承に出てくる、川や池の底に棲む、水の精霊です。水車小屋の池などに棲み、人や家畜を、水に引き込むと信じられました。"],["溺れた者","民間伝承では、ヴォジャノーイは、溺れた人の魂を、水の底の家に、住まわせるとされます。水辺での事故を、警告する民話として、語られました。"]],
 "rel": [["ゆかりの存在",[["河童","水に引きこむ日本の妖怪","kappa"],["ルサールカ","スラヴの水の精","rusalka"],["ネック","ゲルマンの水の精","neck"]]]],
 "src": "ロシア・東ヨーロッパの民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Vodyanoy, an old water spirit with a long green beard and frog-like face sitting on a submerged log near a Slavic watermill, murky river light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

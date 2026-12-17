@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "マオリの伝承で、霧のかかる山の森にすむ妖精の民です。昼は霧の中に隠れ、夜や霧の日に出てきて、笛のような楽器を奏でて人を誘い出すといいます。火や料理のにおいを嫌い、人に姿を見られることを嫌がります。人と結ばれた話も伝わります。",
-"secs": [],
+"secs": [["霧の山の妖精","パトゥパイアレヘは、マオリの伝承に出てくる、霧に包まれた山や森に棲む、妖精の民です。肌が白く、髪が淡い色で、笛（プトリノ）を、吹き鳴らして、人を誘うと語られます。"],["太陽を避ける","彼らは、日光を、嫌い、霧が出る時や、夜に現れます。火や、赤い色（オーカー）を、恐れるとされ、人は、これらで、身を守ったと伝えられます。"]],
 "rel": [["ゆかりの存在",[["タニファ","マオリの水の霊","taniwha"],["フェアリー","西洋の妖精","fairy"]]]],
 "src": "マオリの口承、ジェームズ・コーワン『森の妖精』（1925年）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Polynesian-inspired painting with tropical landscapes, Patupaiarehe, pale fairy folk with flutes emerging from misty mountain forests of New Zealand at dusk, original design not based on any manga, anime, film or game, no text. --ar 3:4",

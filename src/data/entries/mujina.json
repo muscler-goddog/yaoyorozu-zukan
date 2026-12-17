@@ -17,7 +17,7 @@
 "gnote": {"$ref":"YNOTE"},
 "lead": "主にアナグマのことですが、時代や地方によってはタヌキやハクビシンを指したり、区別せずにまとめて呼んだりした動物です。民話ではキツネやタヌキと並んで人を化かすものとされ、年をとると背中に十字の毛が生えて化けられるようになるともいわれます。『日本書紀』には、627年に陸奥国で狢が人になって歌ったという記録があります。",
 "secs": [["小泉八雲の「貉」","小泉八雲（ラフカディオ・ハーン）が『怪談』（1904年）に収めた「貉（むじな）」は、東京・赤坂の紀伊国坂で、のっぺらぼうの顔を見せる妖怪の話です。「のっぺらぼう」の正体が貉だったという筋で、日本中に広く知られました。"],["同じ穴の貉","「同じ穴の貉」ということわざは、アナグマが巣穴を共有する習性があるとして、同じ仲間の悪者どうしを指します。"]],
-"rel": [["ゆかりの存在",[["化け狸","同じく人を化かす動物","bakedanuki"],["のっぺらぼう","ムジナが化けるとも語られる妖怪","nopperabo"]]]],
+"rel": [["ゆかりの存在",[["化け狸","同じく人を化かす動物","bakedanuki"],["のっぺらぼう","ムジナが化けるとも語られる妖怪","nopperabo"],["袋狢","石燕の画集","fukuromujina"]]]],
 "src": "『日本書紀』（720年）、各地の民話・目撃談、鳥山石燕『今昔画図続百鬼』（1779年）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, a sly Japanese badger-like mujina sitting on a moonlit country road, a cross of white fur on its back, illusion of a river shimmering across the path, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["遊び心","直感"],["うそ"]],

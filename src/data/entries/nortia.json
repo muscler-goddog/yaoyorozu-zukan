@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["定","定め","時を刻む","#6a5a4a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "エトルリアの町ウォルシニイでまつられた運命の女神です。ローマの歴史家リウィウスは、ウォルシニイのノルティアの神殿で、年の数を記すために毎年釘が打たれたと書いています。",
-"secs": [],
+"secs": [["運命の女神","ノルティアは、エトルリアの、運命、幸運の、女神です。ウォルシニイ（ボルセーナ）の、神殿で、毎年、釘を、打つ、儀式が、あったと、リウィウスは、伝えます。釘は、年の、数を、数え、運命の、動かしがたさを、象徴すると、いわれます。運命の、釘を、数える、儀式は、時が、積み重なる、重みを、静かに、感じさせます。"]],
 "rel": [["ゆかりの存在",[["モイライ","運命の三女神","moirai"]]]],
 "src": "リウィウス『ローマ建国史』7巻ほか。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Nortia, an Etruscan goddess of fate holding a hammer and nail before a temple wall marked with many nails, original design not based on any manga, anime, film or game, no text. --ar 3:4",

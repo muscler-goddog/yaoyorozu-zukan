@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "マオリの伝承で、森の神タネが母なる大地パパの赤い土からかたちをつくり、息を吹きこんで命を与えた最初の女性です。タネはヒネ・アフ・オネを妻とし、娘ヒネ・ティタマが生まれました。ヒネ・ティタマはのちに冥界の女神ヒネ・ヌイ・テ・ポとなります。",
-"secs": [],
+"secs": [["最初の女性","ヒネ・アフ・オネは、マオリ神話で、タネが、大地から、作り出した、最初の女性です。「大地から、作られた、女」を、意味します。"],["娘","のちに、娘ヒネ・ティターマは、夜の、女神ヒネ・ヌイ・テ・ポーに、なったと、語られます。"],["心に寄せて","大地から、生まれたと、語る、物語は、自分が、自然とともに、あると、いう感覚を、やさしく、思い出させます。"]],
 "rel": [["ゆかりの存在",[["タネ","彼女をつくった神","tane"],["ヒネ・ヌイ・テ・ポ","娘","hinenuitepo"],["ランギとパパ","大地の母","rangi"]]]],
 "src": "マオリの口承、ジョージ・グレイ『ポリネシア神話』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Maori-inspired painting with carved patterns and New Zealand landscapes, Hine-ahu-one, the first woman being shaped from red earth on a sacred beach, a forest god breathing life into her, original design not based on any manga, anime, film or game, no text. --ar 3:4",

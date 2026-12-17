@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "花と春の女神で、オウィディウスは、彼女がもとはギリシャのニンフのクロリスで、西風ゼピュロスと結ばれて花の女神になったと語ります。春のフロラリアの祭りでは、人々は花を身につけて劇や踊りを楽しみました。ボッティチェリの絵『春（プリマヴェーラ）』に描かれた花の女神としても知られます。",
-"secs": [],
+"secs": [["花と春の女神","フローラは、花と春、若い盛りをつかさどるローマの女神です。オウィディウスの『祭暦』第5巻では、フローラはもとはクローリスと呼ばれたニンフで、西風ゼピュロスの妻となり、花の力を授けられたと語ります。"],["フロラリア祭","フロラリア祭は、4月28日から5月3日にかけて行われた春の祭りです。人びとは花冠をかぶって祝い、劇や競技が催されました。農作物の花盛りが無事に実ることを祈る行事でした。"]],
 "rel": [["ゆかりの存在",[["ゼピュロス","夫の西風の神","zephyrus"],["ポモナ","ローマの果樹の女神","pomona"],["ペルセポネ","春をもたらす女神","persephone"]]]],
 "src": "オウィディウス『祭暦』第5巻、ラクタンティウス。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Roman fresco style painting, Flora, a radiant spring goddess scattering flowers from her robe in a blossoming meadow, west wind in her hair, original design not based on any manga, anime, film or game, no text. --ar 3:4",

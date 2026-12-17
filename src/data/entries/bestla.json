@@ -16,7 +16,7 @@
 "cards": [["母","はじまり","神々の源","#6a7a8a"],["健","健康","心と体","#3f9b3a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "巨人ボルソルンの娘で、ボルの妻となってオーディンたち三兄弟を生みました。オーディンは母方から巨人の血を受けついでいることになります。賢者ミーミルはベストラの兄弟ともいわれます。",
-"secs": [],
+"secs": [["巨人の娘から","ベストラは、巨人ボルソルンの娘で、神ボルの妻です。オーディン、ヴィリ、ヴェーの母で、神々の世界は、巨人の血を受けた母から始まったことになります。"],["伯父から授かった詩","『ハヴァマール』では、オーディンが「母の兄から九つの力ある歌を学んだ」と述べます。この兄はベストラの兄弟にあたる巨人とされ、神々と巨人は血でつながっていました。"]],
 "rel": [["ゆかりの存在",[["ボル","夫","borr"],["オーディン","子","odin"],["ミーミル","兄弟とされる","mimir"]]]],
 "src": "スノッリ『散文のエッダ』「ギュルヴィたぶらかし」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Epic Nordic mythological scene, Bestla, a dignified giantess mother of Odin in frost-blue robes, wise eyes, original design not based on any manga, anime, film or game, no text. --ar 3:4",

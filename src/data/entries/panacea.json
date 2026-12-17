@@ -16,7 +16,7 @@
 "cards": [["薬","すべてを治す","心身の回復","#3a9a6a"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "医神アスクレピオスの娘たちの一人です。すべての病をいやす薬の女神で、英語の「パナシア（万能薬）」の語源になりました。古代の医師の誓い「ヒポクラテスの誓い」の冒頭で、アポロン、アスクレピオス、ヒュギエイアとともに名前をあげて誓われています。",
-"secs": [],
+"secs": [["万能の癒やし","パナケイアは、医神アスクレピオスの娘で、名は「すべてを癒やす者」を意味します。英語の「panacea（万能薬）」の語源です。"],["ヒポクラテスの誓い","医師の倫理を示す『ヒポクラテスの誓い』は、「医神アポロン、アスクレピオス、ヒュギエイア、パナケイア、そしてすべての神々にかけて」という言葉で始まります。"]],
 "rel": [["ゆかりの存在",[["アスクレピオス","父","asclepius"],["ヒュギエイア","姉妹","hygieia"],["イアソー","姉妹","iaso"]]]],
 "src": "「ヒポクラテスの誓い」、パウサニアス『ギリシア案内記』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Panakeia, a gentle healing goddess daughter of Asclepius holding a bowl of medicine and herbs, soft green light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "北国の深い山中にすむとされる妖怪です。山道を行く人を見つけると、口から蝙蝠のようなものを吹きつけて目や口をふさぎ、気を失わせるといいます。『絵本百物語』に記されたもので、正体はムササビやモモンガなどの獣ではないかとも考えられています。",
-"secs": [],
+"secs": [["『絵本百物語』の妖怪","野鉄砲は、江戸時代の奇談集『絵本百物語』に、載る、妖怪です。姿は、タヌキ、リス、ムササビに、似て、北国の、山中の、谷間や、森の、奥に、住むと、語られます。"],["人を襲う","本文では、夕暮れに、人を、襲って、生き血を、吸い、顔に、覆いかぶさって、目を、ふさぐと、あります。挿絵の、文には、口から、コウモリのような、ものを、放って、人の、顔に、かぶせる、とも、記されます。防ぐには、懐に、巻耳（オナモミ）を、入れておけばよい、と、されます。"],["正体の説","『絵本百物語』は、猯（まみ）が、老いて、化けた、ものと、し、コウモリが、化けた、野衾と、同じものだとも、述べます。妖怪研究者の、多田克己は、これらの、混同から、伝承が、生まれた、という、説を、唱えています。"],["心に寄せて","視界を、奪われる、恐れは、先が、見えない、不安に、重なります。懐に、小さな、お守りを、入れる、昔の、知恵は、心の、備えを、思わせます。"]],
 "rel": [["ゆかりの存在",[["野衾","似た夜の獣の妖怪","nobusuma"]]]],
 "src": "竹原春泉斎『絵本百物語』（1841年）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Ukiyo-e inspired yokai painting with muted colors, eerie but not gory, Nodeppo, a strange flying-squirrel-like beast in a deep snowy mountain forest blowing bat-like shapes at a traveler, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["七","七つの力","願いを重ねる","#8a5a9a"],["開","開運","運をひらく","#c99a00"],["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "鉱物の正式名ではなく、1990年代に広まった流通名です。7種類の鉱物が一つの水晶に入っているとされ、「メロディストーン」とも呼ばれます。実際には一部の鉱物しか含まれていないものも多く、同じ鉱山から採れた石につけられる名前とされています。",
-"secs": [],
+"secs": [["七つの鉱物","スーパーセブンは、水晶の中に、複数の鉱物が、含まれたものに、つけられた流通名です。一般には、アメジスト、スモーキークォーツ、水晶、カコクセナイト、針鉄鉱、鱗鉄鉱、ルチルの七つが、含まれるとされます。"],["ブラジル産","主な産地は、ブラジルです。「メロディ・ストーン」とも呼ばれます。名前の由来は、鉱物学の用語ではなく、市場でつけられた、商品名です。"]],
 "rel": [["ゆかりの存在",[["アメジスト","主となる石","amethyst"],["水晶","同じ石英","crystal"],["ルチルクォーツ","針を含む水晶","rutile"]]]],
 "src": "鉱物図鑑・鉱物学の資料。石の意味はパワーストーンとしての言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a large purple amethyst quartz point with inclusions of red and golden needles and smoky phantoms, original design not based on any manga, anime, film or game, no text. --ar 3:4",

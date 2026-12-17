@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["美","美しさ","かがやく魅力","#d06a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "エトルリアの女神で、愛と美をつかさどります。ギリシャのアフロディテにあたり、鏡の裏の絵などに、翼をもつ若い女性の姿で多く描かれました。",
-"secs": [],
+"secs": [["エトルリアの愛の女神","トゥランは、エトルリアの、愛と、美の、女神で、ギリシャの、アプロディテに、当たります。鏡や、墓の、壁画などに、描かれます。名は、「女主人」に、通じると、いわれます。"],["心に寄せて","愛の、女神が、墓の、絵にも、描かれる、ことは、人の、絆が、死を、越えて、続くよう、願う、気持ちを、感じさせます。"]],
 "rel": [["ゆかりの存在",[["アフロディテ","相当する神","aphrodite"]]]],
 "src": "エトルリアの奉納品・鏡の銘、ピアチェンツァの青銅の肝臓ほか。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Turan, an Etruscan goddess of love with wings holding a dove, in the style of an engraved Etruscan bronze mirror, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -127,9 +127,6 @@ const illus=(id,a,b,g,ch)=>{
  if(k==="花"){const c1=mx("#ffd0e0",.55),c2=mx("#ffd36b",.5);
   return `${sky(u,mx("#3a2a4a",.6),mx("#f8e0e8",.55))}${mount(mx("#5a7a5a",.6),470,.7)}${ground(mx("#3a5a3a",.65))}${petals(26,c1)}
   ${flower5(X,270,170,c1,c2)}<g>${txt(X,270,96,mx("#5a1a2a",.5))}</g>`}
- /* 縁起物：赤と金、青海波、宝の小判 */
- if(k==="縁起物"){const gold=mx("#ffd36b",.75);let w="";for(let j=0;j<8;j++)for(let i=0;i<14;i++){const x=i*96+(j%2?48:0),y=330+j*34;w+=`<path d="M${x-48} ${y}A48 48 0 0 1 ${x+48} ${y}M${x-34} ${y}A34 34 0 0 1 ${x+34} ${y}M${x-20} ${y}A20 20 0 0 1 ${x+20} ${y}" stroke="${gold}" stroke-width="3" fill="${mx("#7a1a14",.7)}"/>`}
-  return `${sky(u,mx("#3a0a0a",.7),mx("#c8402a",.55))}${halo(gold,.22)}${w}<g transform="translate(${X} 250)"><ellipse rx="150" ry="110" fill="${gold}" stroke="#a07a20" stroke-width="8"/><ellipse rx="126" ry="88" fill="none" stroke="#a07a20" stroke-width="3"/>${txt(0,0,120,"#7a3a10")}</g>`}
  /* 神具・法具：三方にのせて */
  if(k==="神具・法具"){const wood=mx("#e8d0a0",.8),c=mx("#ffd36b",.5);
   return `${washi(u,mx("#1a1a2a",.7),mx("#8a7a6a",.55))}<rect y="400" width="1200" height="160" fill="${mx("#5a3a20",.7)}"/><path d="M0 400H1200" stroke="#2a1a0a" stroke-width="6"/>${torii(X,190,1.9,"#c8402a")}

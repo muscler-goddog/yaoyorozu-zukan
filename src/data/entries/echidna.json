@@ -16,7 +16,7 @@
 "cards": [["母","母なる力","多くを生む","#4a6a3a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "ヘシオドスによれば、上半身は美しい目の乙女、下半身はまだらの大蛇の姿で、洞窟にすむ不死の怪物です。テュポンとのあいだに、冥界の番犬ケルベロス、九つの頭のヒュドラ、キマイラなど多くの怪物を生み、「怪物たちの母」と呼ばれます。",
-"secs": [],
+"secs": [["怪物たちの母","ヘシオドスの『神統記』では、エキドナは半分が女で半分が蛇の怪物で、ケルベロス、ヒュドラ、キマイラなどの、多くの怪物の母とされます。"],["ハリモグラの名","オーストラリアの針をもつ動物「ハリモグラ（エキドナ）」は、1792年にイギリスの動物学者ショーが、棘と、哺乳類らしからぬ特徴から、この怪物の名をつけました。"]],
 "rel": [["ゆかりの存在",[["テュポン","夫","typhon"],["ケルベロス","子","cerberus"],["ヒュドラ","子","hydra"],["キマイラ","子","chimera"],["スフィンクス","子とされる","sphinx"],["ケト","ギリシャ神話の神","ceto"],["オルトロス","子","orthrus"]]]],
 "src": "ヘシオドス『神統記』、アポロドーロス『ビブリオテーケー』。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, ancient Greek mythological figure, Echidna, a half-woman half-serpent mother of monsters with beautiful face and great speckled serpent coils in a dark cave, original design not based on any manga, anime, film or game, no text. --ar 3:4",

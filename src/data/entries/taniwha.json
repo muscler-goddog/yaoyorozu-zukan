@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "マオリの伝承で、川や湖、海の深いところにすむ霊的な存在です。部族ごとに守り神のタニファがいて、カヌーの旅を導いたり、危険を知らせたりすると語られます。一方で、怒らせると人を襲う恐ろしい存在ともされました。現代でも道路工事の際に、タニファのすむ場所として配慮が求められたことがあります。",
-"secs": [],
+"secs": [["マオリの守護者","タニファは、ニュージーランドの先住民マオリの伝承に出てくる、川や海の、深い淵に棲む霊的な存在です。部族の守護者として敬われるタニファもいれば、人を襲う、タニファもいると語られます。"],["道路にも","現代でも、道路の建設などで、タニファが棲むとされる場所が、問題になることがあります。マオリの人びとにとって、タニファは、土地や水への、敬意を、表す大切な存在です。"]],
 "rel": [["ゆかりの存在",[["タンガロア","海の神","tangaroa"],["モオ","ハワイの水の霊","moo"]]]],
 "src": "マオリの口承、グレイ『ポリネシア神話』。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Polynesian-inspired painting with tropical landscapes, Taniwha, a great serpentine guardian creature rising from a deep green river pool in New Zealand bush, glowing eyes, original design not based on any manga, anime, film or game, no text. --ar 3:4",

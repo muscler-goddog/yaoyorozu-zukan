@@ -16,7 +16,7 @@
 "cards": [["宙","宇宙","大きな流れにのる","#8a8a98"],["開","開運","運をひらく","#c99a00"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "はるか昔に地球に落ち、アフリカ南部のナミビアで多数見つかった鉄隕石です。切って磨き、酸で処理すると、宇宙空間で何百万年もかけてゆっくり冷えたことでできる格子模様が浮かび上がります。宇宙から来た石として、運命を切りひらく石といわれます。",
-"secs": [],
+"secs": [["落ちてきた鉄","ギベオンは、アフリカ南西部のナミビアで見つかった、鉄隕石です。古くから現地の人びとに知られており、1836年に、ヨーロッパ人が、報告しました。"],["ウィドマンステッテン構造","鉄とニッケルの合金で、切断して酸で磨くと、幾何学的な縞模様が、浮かびます。これは、ウィドマンステッテン構造と呼ばれ、太陽系の初期に、小惑星の核が、数百万年かけてゆっくり冷えたときに、できたものです。"]],
 "rel": [["ゆかりの存在",[["モルダバイト","隕石にかかわる石","moldavite"],["リビアングラス","隕石にかかわる天然ガラス","libyanglass"],["水晶","代表的な鉱物","crystal"]]]],
 "src": "鉱物図鑑・鉱物学の資料。石の意味はパワーストーンとしての言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a polished slice of Gibeon iron meteorite with shimmering geometric Widmanstatten crosshatch patterns, original design not based on any manga, anime, film or game, no text. --ar 3:4",

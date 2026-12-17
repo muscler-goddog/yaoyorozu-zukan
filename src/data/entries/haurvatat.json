@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "六柱のアムシャ・スプンタの一柱で、「完全さ、健やかさ」を表し、水を守ります。いつもアムルタート（不死）と対で唱えられ、二柱はアフラ・マズダーに従う人々への最後の報いともされました。イスラムの伝承でマールートと対で語られるハールートの名は、この二柱に由来するとする説があります。",
-"secs": [],
+"secs": [["完全と健康","ハルワタートは、ゾロアスター教の、アムシャ・スプンタの、一柱で、「完全」「健全」を、意味する、名を、持ちます。水と、結びつけられます。"],["アムルタートとともに","対になる、アムルタート（不死）と、ともに、水と、植物の、守護を、受け持つと、されます。"],["心に寄せて","体と、心が、整うことを、尊ぶ、考えは、日々の、暮らしを、大切にする、気持ちに、つながります。"]],
 "rel": [["ゆかりの存在",[["アフラ・マズダー","仕える最高神","ahuramazda"],["アシャ","同じアムシャ・スプンタ","asha"],["アムルタート","対になる存在","ameretat"]]]],
 "src": "『アヴェスター』（ガーサー、ヤスナ）、パフラヴィー語文献『ブンダヒシュン』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Persian Achaemenid relief style painting with gold and lapis, Haurvatat, a radiant figure of wholeness rising from clear flowing water, droplets of light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "鎌倉時代の説話集『古今著聞集』に登場する鬼です。源頼光の屋敷にとらえられていた鬼童丸は、逃げ出したあと、頼光が鞍馬へ参詣するのを知って牛を殺し、その腹の中に隠れて待ち伏せました。しかし見破られ、矢を射かけられて討たれたといいます。後の時代には、酒呑童子の子だとする話も生まれました。",
-"secs": [],
+"secs": [["頼光に挑んだ鬼","鬼童丸は、平安時代の武将、源頼光に挑んだと語られる、鬼です。『御伽草子』などの物語や、能・浄瑠璃に、その名が、見えます。"],["伝承の広がり","頼光と、その家臣たちの、武勇を、語る、物語の中で、敵役として、登場します。内容は、作品ごとに、異なり、史実では、ありません。"]],
 "rel": [["ゆかりの存在",[["酒呑童子","父とする伝えもある鬼","shutendoji"],["茨木童子","頼光と戦った鬼","ibarakidoji"],["土蜘蛛","頼光が退治した妖怪","tsuchigumo"]]]],
 "src": "橘成季『古今著聞集』（1254年）、のちの御伽草子・浄瑠璃。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Ukiyo-e inspired yokai painting with muted colors, eerie but not gory, Kidomaru, a fierce young oni emerging from the hide of an ox in a misty field near Kurama, an archer aiming from afar, original design not based on any manga, anime, film or game, no text. --ar 3:4",

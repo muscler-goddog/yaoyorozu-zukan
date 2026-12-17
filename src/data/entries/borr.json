@@ -16,7 +16,7 @@
 "cards": [["父","はじまり","神々の源","#8a7a6a"],["健","健康","心と体","#3f9b3a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ブーリの息子で、巨人ボルソルンの娘ベストラを妻とし、オーディン、ヴィリ、ヴェーの三兄弟をもうけました。名前のほかに伝わることはわずかです。",
-"secs": [],
+"secs": [["オーディンの父","ボルは、ブーリの子で、巨人ボルソルンの娘ベストラの夫です。二人の間に、オーディン、ヴィリ、ヴェーの三兄弟が生まれました。"],["世界をつくる兄弟","ボルの息子たちは、巨人ユミルを殺し、その体から大地、海、空をつくりました。ボルは、神々の世界が始まる前の、静かな系譜の中に名を残します。"]],
 "rel": [["ゆかりの存在",[["ブーリ","父","buri"],["ベストラ","妻","bestla"],["オーディン","子","odin"]]]],
 "src": "スノッリ『散文のエッダ』「ギュルヴィたぶらかし」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Epic Nordic mythological scene, Borr, an ancient bearded Norse god, father of Odin, stern and dignified in furs, original design not based on any manga, anime, film or game, no text. --ar 3:4",

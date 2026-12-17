@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "コランダムという鉱物の宝石で、ピンクとオレンジがまじったやわらかな色のサファイアです。名前はサンスクリット語の「パドマ・ランガ（蓮の花の色）」に由来します。もとはスリランカで見つかったもので、とても珍しく、青以外のサファイアの中でもっとも高く評価されます。",
-"secs": [],
+"secs": [["蓮の花の色","パパラチアサファイアは、コランダム（鋼玉）の、ピンクとオレンジの中間の、色をした変種です。名は、シンハラ語の「蓮の花の色（パドマ・ラーガ）」に由来し、スリランカが、最初の産地として知られます。"],["希少性","サファイアは、青色が、よく知られますが、コランダムのうち、赤以外の色は、すべて「サファイア」と呼ばれます。パパラチアは、色の基準があいまいなため、鑑別機関によって、判断が分かれることもあります。"]],
 "rel": [["ゆかりの石",[["サファイア","同じコランダム","sapphire"],["ルビー","同じコランダム","ruby"]]]],
 "src": "宝石学の資料（『Gems & Gemology』1983年、R. W. Hughes『Ruby & Sapphire』など）、民間の言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a faceted padparadscha sapphire glowing in soft lotus pink-orange beside a pink lotus blossom on dark velvet, original design not based on any manga, anime, film or game, no text. --ar 3:4",

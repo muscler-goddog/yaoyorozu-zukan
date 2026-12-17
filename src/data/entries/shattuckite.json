@@ -16,7 +16,7 @@
 "cards": [["話","深い対話","やさしく伝える","#8ab8e0"],["真","真実の伝達","まっすぐな言葉","#1a4ab0"],["和","直感と知性","二つの力をあわせる","#a080c0"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "銅をふくむケイ酸塩鉱物で、1915年にアメリカ・アリゾナ州ビスビーのシャタック鉱山で見つかり、その名が付けられました。銅の鉱床が地表近くで変化してできる鉱物で、深い青色をしています。クリソコラやマラカイトなど、ほかの銅の鉱物と一緒に見つかることがよくあります。",
-"secs": [],
+"secs": [["アリゾナの銅山","シャッタカイトは、銅のケイ酸塩鉱物で、1915年に、アメリカ・アリゾナ州の、シャタック鉱山で、発見されました。名は、この鉱山にちなみます。"],["青い銅の鉱物","銅を含むために、深い青色を示し、繊維状の結晶が、集まった形で、見つかります。モース硬度は3.5です。"]],
 "rel": [["ゆかりの石",[["クリソコラ","同じ銅の鉱物","chrysocolla"],["アズライト","同じ銅の青い鉱物","azurite"],["マラカイト","同じ銅の鉱物","malachite"]]]],
 "src": "鉱物学の資料（mindat.org、Wikipedia 英語版・日本語版など）。石の意味はパワーストーンとしての言い伝え（クリスタルヒーリングの書籍など）。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a polished deep royal-blue shattuckite cabochon with fine mottled pattern, original design not based on any manga, anime, film or game, no text. --ar 3:4",

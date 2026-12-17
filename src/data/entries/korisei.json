@@ -16,7 +16,7 @@
 "cards": [["化","見抜く力","見た目に惑わされない","#c0703a"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "年を経て霊力を得た狐が、人に化けたものです。中国では、狐は五十年で女に、百年で美女に化けるなどと言われ、美しい姿で人を惑わす話が多く語られました。いっぽう清の『聊斎志異』には、人と恋をしたり恩を返したりする情の深い狐の精も多く登場します。",
-"secs": [],
+"secs": [["狐の精","狐狸精（こりせい）は、中国の民間伝承で、年を経た狐が、人に化ける力を、得た存在です。多くは、美しい女性に化けて、男を惑わします。"],["妲己","『封神演義』では、狐の精が、殷の紂王の妃の妲己に、成り代わって、国を乱したと語られます。中国では、美女に化ける、狐の話が、古くから、数多くあります。"]],
 "rel": [["ゆかりの存在",[["九尾の狐","狐の霊獣・妖怪","kyubi"],["九尾狐","朝鮮半島の狐の妖怪","gumiho"],["胡喜媚","中国","kokibi"]]]],
 "src": "晋の郭璞『玄中記』、蒲松齢『聊斎志異』（17世紀）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Huli jing, a graceful fox spirit in flowing Chinese robes with a fox shadow and tail, moonlit courtyard with lanterns, original design not based on any manga, anime, film or game, no text. --ar 3:4",

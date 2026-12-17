@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "キリスト教以前のアルメニアで、母なる女神として最も敬われたとされる女神で、豊穣や出産、癒やしをつかさどりました。ペルシャのアナーヒターに由来するとされますが、アルメニアでは独自の信仰をもっていました。",
 "secs": [["アルメニアの神々","キリスト教以前のアルメニアの神々は、のちの歴史書などに断片的に記録されています。"]],
-"rel": [["ゆかりの存在",[["アナーヒター","由来とされる女神","anahita"],["アラマズド","アルメニアの最高神","aramazd"]]]],
+"rel": [["ゆかりの存在",[["アナーヒター","由来とされる女神","anahita"],["アラマズド","アルメニアの最高神","aramazd"],["ナネ","アルメニア神話の女神","nane"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, アナヒト, ancient Armenian deity, 金の像, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["癒やし","豊かさ"],[]],

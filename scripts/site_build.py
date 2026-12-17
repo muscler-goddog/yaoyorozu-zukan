@@ -1,4 +1,4 @@
-"""八百万図鑑 公開用ファイルの組み立て（build.py と preview.py が使う）。
+"""八百万大百科 公開用ファイルの組み立て（build.py と preview.py が使う）。
 
 src/（HTML・CSS・JS・データJSON）と img/ から、公開用のファイル一式を作る。
 
@@ -25,6 +25,8 @@ import re
 import subprocess
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+
+from seo_build import add_pages_to_sitemap, build_seo
 
 ROOT = Path(__file__).resolve().parent.parent
 ENTRY = 'src/amaterasu.html'
@@ -221,8 +223,14 @@ def make_image(r, p, cache, size=IMG_SIZE, quality=IMG_QUALITY):
     return b.getvalue()
 
 
-def build_site(r=None, img_cache=None):
-    """公開用ファイル一式を {パス: bytes} で返す"""
+def build_site(r=None, img_cache=None, with_db=False, secret_page=None):
+    """公開用ファイル一式を {パス: bytes} で返す。
+
+    with_db=False（公開版）：データベース画面（#data）と data/db.json を含めない。
+    with_db=True（手元用）：データベース画面を含める（build.py --private・preview.py）。
+    secret_page：公開版でも、この名前の専用ページ（<名前>.html#data）でだけデータベース画面を見られる。
+      リンク・sitemap なし・noindex。名前はソースに書かず、環境変数 DB_PAGE_NAME（Actions の secret）で渡す。
+    """
     r = r or LocalReader()
     out = {}
     html = r.text(ENTRY)
@@ -269,16 +277,17 @@ def build_site(r=None, img_cache=None):
         shards.setdefault(sk, {})[e['id']] = det
     out['data/shared.json'] = r.bytes('src/data/shared.json')
     json.loads(out['data/shared.json'])  # 構文確認
-    out['data/index.json'] = dumps({'e': index, 'x': energy, 'd': where}).encode()
+    out['data/index.json'] = dumps({'e': index, 'x': energy, 'd': where, 'm': [e['id'] for e in entries if e.get('msg')]}).encode()
     # データベース画面用：出典（src）・象徴（shocho）・シンボル（sym）と登録日（git の履歴から）。起動時には読まない
-    reg, freg = registered_dates(getattr(r, 'sha', 'HEAD'))
-    out['data/db.json'] = dumps({
-        's': {e['id']: e.get('src') or '' for e in entries},
-        'y': {e['id']: e['shocho'] for e in entries if e.get('shocho')},
-        'm': {e['id']: e['sym'] for e in entries if e.get('sym')},
-        'r': {e['id']: reg[e['id']] for e in entries if e['id'] in reg},
-        'f': freg,
-    }).encode()
+    if with_db:
+        reg, freg = registered_dates(getattr(r, 'sha', 'HEAD'))
+        out['data/db.json'] = dumps({
+            's': {e['id']: e.get('src') or '' for e in entries},
+            'y': {e['id']: e['shocho'] for e in entries if e.get('shocho')},
+            'm': {e['id']: e['sym'] for e in entries if e.get('sym')},
+            'r': {e['id']: reg[e['id']] for e in entries if e['id'] in reg},
+            'f': freg,
+        }).encode()
     for sk, d in shards.items():
         out[f'data/d/{sk}.json'] = dumps(d).encode()
     ver = {p: h(b) for p, b in out.items() if p.startswith('data/')}
@@ -296,7 +305,13 @@ def build_site(r=None, img_cache=None):
     if not m:
         raise ValueError(f'{ENTRY} にスクリプトの読み込み順（<script>{{ … }}</script>）がありません')
     body = EMBED.sub(ui, INCLUDE.sub(inc, m.group(1)))
-    app = ('/* 八百万図鑑 app.js：scripts/build.py が src/ から作るファイル。直接編集しない */\n'
+    if not with_db:
+        # 公開版：データベース画面へのルートとフッターのリンクを外す（データ本体 db.json も書き出さない）
+        route = re.search(r' if\(id==="data"\)\{.*?return\}\n', body)
+        if not route:
+            raise ValueError('router.js にデータベース画面のルートが見つかりません')
+        body = body[:route.start()] + body[route.end():]
+    app = ('/* 八百万大百科 app.js：scripts/build.py が src/ から作るファイル。直接編集しない */\n'
            '(()=>{\n'
            f'const DATA_VER={dumps(ver)};\n'
            f'const IMGS={dumps(imgs)};\n'
@@ -308,9 +323,70 @@ def build_site(r=None, img_cache=None):
            '})();\n')
     out['app.js'] = app.encode('utf-8')
     html = html[:m.start()] + f'<script src="app.js?v={h(out["app.js"])}"></script>' + html[m.end():]
+    if not with_db:
+        link = '<li><a href="#data">データベース</a></li>'
+        if link not in html:
+            raise ValueError(f'{ENTRY} にデータベースへのリンクが見つかりません')
+        html = html.replace(link, '')
     if '@embed(' in html or '@include' in html:
         raise ValueError(f'{ENTRY} に置き換えられない @embed/@include が残っています')
+    html = build_seo(out, html, entries, imgs)
     out['index.html'] = html.encode('utf-8')
+    out.update(build_pages(r, h(out['style.css'])))
+    add_pages_to_sitemap(out, PAGES)
+    # Search Console の所有権確認用ファイル（公開ルートに置く）
+    out['google8268c24e7651c400.html'] = r.bytes('src/static/google8268c24e7651c400.html')
+    if secret_page and not with_db:
+        out.update(build_secret_page(r, img_cache, secret_page, out))
+    return out
+
+
+def build_secret_page(r, img_cache, name, pub):
+    """データベースつきの版を <名前>.html / <名前>.js / data/<名前>.json として書き出す（公開版に足す）"""
+    if not re.fullmatch(r'[A-Za-z0-9_\-]{12,}|[^\s/\\.<>"\'?#]{6,}', name):
+        raise ValueError('DB_PAGE_NAME は6文字以上で、/ . ? # 空白などを含まない名前にしてください')
+    full = build_site(r, img_cache, with_db=True)
+    old_js, old_db = 'data/db.json', f'data/{name}.json'
+    if full['style.css'] != pub['style.css']:
+        raise ValueError('データベース版と公開版で style.css が違います')
+    ver = h(full['data/db.json'])
+    js = full['app.js'].decode('utf-8').replace('"data/db.json"', f'"{old_db}"').replace("'data/db.json'", f"'{old_db}'")
+    js = js.replace('"data/db.json":', f'"{old_db}":')
+    if old_db not in js:
+        raise ValueError('app.js に db.json の参照が見つかりません')
+    jsb = js.encode('utf-8')
+    html = full['index.html'].decode('utf-8')
+    html, n = re.subn(r'app\.js\?v=[0-9a-f]+', f'{name}.js?v={h(jsb)}', html)
+    if n != 1:
+        raise ValueError('index.html に app.js の読み込みが見つかりません')
+    html = html.replace('<head>', '<head>\n<meta name="robots" content="noindex,nofollow,noarchive">', 1)
+    return {f'{name}.html': html.encode('utf-8'), f'{name}.js': jsb, old_db: full['data/db.json']}
+
+
+# 法務ページ（src/pages/*.html を共通レイアウトに流し込む）：ファイル名 -> (見出し, 説明文)
+PAGES = {
+    'terms.html': ('利用規約', '八百万大百科の利用規約です。利用条件、禁止事項、著作権・引用の扱いなどを定めています。'),
+    'privacy.html': ('プライバシーポリシー', '八百万大百科のプライバシーポリシーです。Cookie、広告配信、アクセス解析、個人情報の取り扱いについて説明します。'),
+    'ads.html': ('広告・アフィリエイトについて', '八百万大百科の広告・アフィリエイトの掲載についての説明です。'),
+    'disclaimer.html': ('免責事項', '八百万大百科の掲載内容、占い、画像、外部リンクなどに関する免責事項です。'),
+    'sources.html': ('出典', '八百万大百科で参考にした資料（Wikipedia・Wikidata・古典・仏典・神社の公式サイトなど）の一覧と、それぞれの利用条件・表示です。'),
+    'contact.html': ('お問い合わせ', '八百万大百科へのお問い合わせ方法のご案内です。'),
+}
+
+
+def build_pages(r, css_ver):
+    """法務ページ一式と pages.css を {パス: bytes} で返す"""
+    out = {'pages.css': r.bytes('src/css/pages.css')}
+    layout = r.text('src/pages/_layout.html')
+    links = '<ul class="flinks">' + ''.join(
+        f'<li><a href="{f}">{t}</a></li>' for f, (t, _) in PAGES.items()) + '</ul>'
+    for fname, (title, desc) in PAGES.items():
+        body = r.text('src/pages/' + fname)
+        page = layout
+        for k, v in (('%%TITLE%%', title), ('%%DESC%%', desc), ('%%CSSVER%%', css_ver),
+                     ('%%PAGESVER%%', h(out['pages.css'])), ('%%LINKS%%', links), ('%%BODY%%', body)):
+            page = page.replace(k, v)
+        out[fname] = page.encode('utf-8')
     return out
 
 

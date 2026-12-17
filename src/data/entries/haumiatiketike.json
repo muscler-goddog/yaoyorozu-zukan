@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "マオリの伝承で、天と地の子の一人で、シダの根など自然に生える食べ物の神です。嵐の神タフィリマテアが暴れたとき、ロンゴとともに母なる大地パパの中に隠れましたが、兄弟の戦いの神トゥに、地面から出ていた髪（シダの葉）を見つけられ、引き抜かれて食べ物にされたといいます。",
-"secs": [],
+"secs": [["野の食べ物の神","ハウミア・ティケティケは、マオリ神話の、野生の、食べ物（シダの根など）を、司る、神です。ランギとパパの、子です。"],["兄弟との対立","天と、地を、引き離す、相談の、際、風の神タフィリマテアに、襲われ、パパの、胸に、隠れたと、語られます。"],["心に寄せて","嵐から、身を、隠して、生き延びた、物語は、逃げることも、生きる、知恵の、一つだと、感じさせます。"]],
 "rel": [["ゆかりの存在",[["ランギとパパ","親","rangi"],["ロンゴ","兄弟","rongo"],["トゥ","彼を見つけた兄弟","tu"]]]],
 "src": "マオリの口承、グレイ『ポリネシア神話』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Maori-inspired painting with carved patterns and New Zealand landscapes, Haumia-tiketike, a gentle Maori god of wild food with fern fronds as hair hiding in the earth of a bush clearing, original design not based on any manga, anime, film or game, no text. --ar 3:4",

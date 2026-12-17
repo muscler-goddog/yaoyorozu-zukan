@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "中国の民間信仰で、死者が生まれ変わる前に必ず会う老婆の神です。冥界の奈何橋のたもとで、前世の記憶をすべて忘れさせる「孟婆湯」を飲ませ、新しい命に送り出します。もとは仏教や道教の考えと結びついて明・清の時代に広まった信仰で、閻魔王の十殿の一つに仕えるともされます。",
-"secs": [],
+"secs": [["忘却の湯を、配る婆","孟婆は、中国の、民間信仰で、冥界に、いる、老婆です。転生を、控えた、魂に、前世の、記憶を、忘れる、孟婆湯を、飲ませると、語られます。孟婆湯は、冥界の、奈何橋の、たもとで、振る舞われると、いわれます。"],["心に寄せて","忘れることで、また、新しく、始められる、という、考え方は、つらい記憶を、抱える、人に、すこし、ほっと、するかもしれません。"]],
 "rel": [["ゆかりの存在",[["閻魔大王","仕える冥界の王","enma"],["十王","冥界の十人の王","juo"]]]],
 "src": "『玉暦宝鈔』など明清の善書、中国の民間信仰。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Traditional Chinese gongbi painting with mineral colors and gold, Meng Po, a kind old woman ladling a bowl of soup of forgetfulness at the foot of a misty bridge in the underworld, lanterns glowing, original design not based on any manga, anime, film or game, no text. --ar 3:4",

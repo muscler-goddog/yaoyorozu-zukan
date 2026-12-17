@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "長野県の諏訪地方にもとからいた神で、天から降りてきた諏訪明神（建御名方神）が諏訪に入ろうとしたとき、これを防ごうとしたと伝わります。鎌倉時代の記録では、明神は藤の鎰（かぎ）、守屋大臣（洩矢神）は鉄の鎰を持って引き合い、明神が勝ったと語られます。のちに明神に従い、その子孫の守矢氏は諏訪大社上社の神長官として祭りを受け継いだとされます。",
-"secs": [],
+"secs": [["諏訪の土着神","洩矢神は、諏訪の地に、古くから、いたとされる、土着の、神です。『古事記』などの、建御名方神の、物語と、重なり、のちの、神話の、中で、語られます。"],["守矢氏","諏訪大社の、神官を、務めた、守矢氏が、洩矢神の、子孫と、されます。諏訪の、古い、信仰が、現在も、伝承の、中に、残っています。"],["心に寄せて","新しい、神と、古い、神が、土地を、分かち合った、物語は、異なる、ものと、共に、生きる、道を、考えさせます。"]],
 "rel": [["ゆかりの神",[["建御名方神","争い、のちに従った神","takeminakata"],["守宅神","子","moritaku"],["武居大伴主神","ともに明神に対抗した神","takeiootomonushi"],["矢塚男命","同じ時代の諏訪の神","yatsukao"]]]],
 "src": "『諏訪信重解状』（1249年）、『諏訪大明神画詞』（1356年）、諏訪地方の伝承（『神長守矢氏系譜』など）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Moreya, the indigenous god of the Suwa region, holding an iron ring as he faces a radiant deity holding a wisteria vine across a misty mountain lake, original design not based on any manga, anime, film or game, no text. --ar 3:4",

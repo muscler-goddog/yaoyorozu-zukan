@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "製図に使うコンパス（ぶんまわし）の姿の小さな星座です。となりのじょうぎ座、みなみのさんかく座とともに、製図の道具がならんでいます。18世紀にフランスの天文学者ラカーユが南天の観測からつくった星座です。",
-"secs": [],
+"secs": [["製図用のコンパス","コンパス座は、ラカーユが「製図用のコンパス（円を描く道具）」としてつくった星座です。天の川の中にある、小さな星座です。"],["ケンタウルスのそば","アルファ・ケンタウリのすぐ隣にあり、南天の星座としては、ケンタウルス座との位置関係で見つけられます。"]],
 "rel": [["ゆかりの存在",[["じょうぎ座","となりの製図の道具","norma_con"],["みなみのさんかく座","となりの星座","triangulumaustrale_con"]]]],
 "src": "国立天文台「星座名・星座略符一覧」、国際天文学連合（IAU）の88星座。",
 "prompt": "Elegant celestial illustration in the style of an antique star atlas with gold lines on deep blue, a drafting compass outlined by stars in the southern Milky Way, original design not based on any manga, anime, film or game, no text. --ar 3:4",

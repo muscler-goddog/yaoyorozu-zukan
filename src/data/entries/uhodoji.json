@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "両部神道で、天照大御神が日向に降りたときの姿とされる神です。大日如来が姿を変えて現れたものともいわれます。童子の姿で、右手に金剛宝棒、左手に如意宝珠を持ち、頭の上に五輪塔をのせています。伊勢の金剛證寺の像や、奈良の長谷寺で本尊の左にまつられる像がよく知られています。",
-"secs": [],
+"secs": [["童子の姿","雨宝童子は、天照大神の、化身と、される、童子の姿の、神です。本地垂迹の、考えの、中で、生まれた、姿と、されます。"],["姿","宝冠を、かぶり、右手に、宝棒、左手に、宝珠を、持つ、姿で、表されます。伊勢や、高野山などと、結びつけて、語られます。"],["心に寄せて","幼い、童子の、姿を、とった、神は、素直で、やわらかな、心を、尊ぶ、気持ちを、思い出させます。"]],
 "rel": [["ゆかりの存在",[["天照大御神","下生した姿とされる","amaterasu"],["大日如来","化現とされる","dainichi"],["如意宝珠","左手に持つ宝珠","nyoihoju"],["十一面観音","長谷寺でともにまつられる本尊","juichimen"]]]],
 "src": "金剛證寺・長谷寺の縁起、両部神道の伝承。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Uho Doji, a youthful deity with long hair holding a jeweled staff and a wish-fulfilling jewel, a small five-tiered stupa on the head, gentle rain of jewels and golden light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "ケルトの物語に出てくる、四季をとわず花が咲き、病も老いもない他界です。資料により場所や性格が異なり、ティル・ナ・ノーグなどと重なって語られます。",
-"secs": [],
+"secs": [["喜びの野","マグ・メル（Mag Mell）は、アイルランドの伝承で、「喜びの野」を意味する、海のかなたの異界です。8世紀ごろの航海譚『ブランの航海』には、病も、老いも、死もない、海のかなたの島が、描かれます。"],["ティル・ナ・ノーグ","同じ海の彼方の異界は、「ティル・ナ・ノーグ（常若の国）」とも呼ばれ、さまざまな名で、語られます。ケルトの異界観には、死後世界ではなく、生きたまま、行ける世界という、特徴があります。"]],
 "rel": [["ゆかりの存在",[["ティル・ナ・ノーグ","似た他界","tirnanog"]]]],
 "src": "アイルランドの物語（『ブランの航海』ほか）。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a bright meadow of flowers by the sea with soft golden mist, Celtic art style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

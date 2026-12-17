@@ -16,7 +16,7 @@
 "cards": [["渦","のみこむ力","流れを見きわめる","#2a4a6a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "イチジクの木が生える崖の下にひそみ、一日に三度海の水を飲みこんでは吐き出して巨大な渦をつくる怪物です。英雄オデュッセウスは、すべての船を失うよりはと、スキュラの側を通る道を選びました。",
-"secs": [],
+"secs": [["三度の渦","『オデュッセイア』では、カリュブディスは、一日に三度、海水を吸いこんで吐き出す、巨大な渦です。オデュッセウスは、帰路でこの渦に飲まれかけました。"],["メッシーナ海峡","現実のメッシーナ海峡にも、潮流で渦が起こる場所があり、この物語の背景だと考えられています。"]],
 "rel": [["ゆかりの存在",[["スキュラ","向かいの怪物","scylla"],["ポセイドン","海の神","poseidon"]]]],
 "src": "ホメロス『オデュッセイア』第12歌。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, ancient Greek mythological figure, Charybdis, a colossal whirlpool monster swallowing the sea beneath a fig tree on a cliff, ship in peril, dramatic stormy painting, original design not based on any manga, anime, film or game, no text. --ar 3:4",

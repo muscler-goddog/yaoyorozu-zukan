@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ポリネシアの多くの伝承で最初の人間、または人をつくった神とされます。マオリの一部の伝えでは、タネがつくった最初の男で、ヒネ・アフ・オネと同じく人の祖となりました。人の姿をした彫像もティキと呼ばれ、マオリの緑の石の首飾りヘイ・ティキや、マルケサス諸島の石像などとして、守りのお守りや祖先のしるしとされます。",
-"secs": [],
+"secs": [["最初の人","ティキは、ポリネシアの、神話で、最初の、人間、あるいは、人間を、作った、神と、語られます。地域により、物語が、異なります。"],["像","木や、石で、作られた、人の、形の、像も、ティキと、呼ばれ、守りの、像として、広く、知られます。"],["心に寄せて","人の、姿を、した、守りは、遠い海に、暮らす、人々の、祈りが、込められた、形です。"]],
 "rel": [["ゆかりの存在",[["タネ","彼をつくった神とする伝え","tane"],["ヒネ・アフ・オネ","同じく最初の人間","hineahuone"]]]],
 "src": "マオリ・マルケサスの口承、ベックウィズ『ハワイの神話』、民族誌資料。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Maori-inspired painting with carved patterns and New Zealand landscapes, Tiki, the first man as a carved greenstone figure glowing softly, Polynesian ancestors in the background, original design not based on any manga, anime, film or game, no text. --ar 3:4",

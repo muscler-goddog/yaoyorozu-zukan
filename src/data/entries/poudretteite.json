@@ -16,7 +16,7 @@
 "cards": [["愛","無条件の愛","やさしい心","#f0b8c8"],["癒","ハートの癒やし","心をひらく","#e0a0c0"],["優","優しさ","心をやわらかく","#d6489a"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "カナダ・ケベック州のモン・サン・ティレールの採石場で見つかったホウ素をふくむケイ酸塩鉱物です。はじめは小さな結晶しか知られていませんでしたが、2000年にミャンマーのモゴックで宝石としてカットできる淡いピンクの結晶が見つかり、世界でもっとも希少な宝石の一つに数えられるようになりました。",
-"secs": [],
+"secs": [["ケベックの採石場","ポードレッタイトは、カリウム、ナトリウム、ホウ素を含む、ケイ酸塩鉱物です。1965年に、カナダ・ケベック州のモン・サン＝ティレール採石場で発見され、採石場を所有する、プドレット家にちなんで命名されました。"],["宝石として","2000年ごろ、ミャンマーのモゴックで、宝石質の、ピンクの結晶が見つかり、注目されました。モース硬度は5です。"]],
 "rel": [["ゆかりの石",[["ローズクォーツ","ピンクの愛の石","rosequartz"],["モルガナイト","ピンクの宝石","morganite"]]]],
 "src": "鉱物学の資料（mindat.org、Wikipedia 英語版・日本語版など）。石の意味はパワーストーンとしての言い伝え（クリスタルヒーリングの書籍など）。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a tiny faceted pale pink poudretteite gemstone resting on dark velvet with soft sparkle, original design not based on any manga, anime, film or game, no text. --ar 3:4",

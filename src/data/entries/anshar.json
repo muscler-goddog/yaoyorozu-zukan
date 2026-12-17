@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["守","守護","神々をまとめる","#3a5a9a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "バビロニアの創世神話『エヌマ・エリシュ』で、天の全体をあらわす神です。妻キシャルとの間に天空神アヌをもうけました。ティアマトとの戦いでは、マルドゥクを神々の代表として送りだします。",
-"secs": [],
+"secs": [["天の原理","アンシャルは、バビロニアの創世叙事詩『エヌマ・エリシュ』に、登場する、神です。名は、「天の全体」を、意味すると、解釈されます。ラフムと、ラハムの子で、キシャルと、結ばれ、天の神アヌを、生みました。"]],
 "rel": [["ゆかりの存在",[["キシャル","妻","kishar"],["アヌ","子","anu"],["マルドゥク","戦いに送りだした神","marduk"]]]],
 "src": "『エヌマ・エリシュ』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Anshar, an ancient Mesopotamian sky god enthroned among stars, long beard and horned crown, original design not based on any manga, anime, film or game, no text. --ar 3:4",

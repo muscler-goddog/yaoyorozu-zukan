@@ -16,7 +16,7 @@
 "cards": [["敏","すばやさ","身をかわす","#d0c0b0"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "オリオン座のすぐ南で、狩人の足もとにうずくまるうさぎの姿の星座です。狩人オリオンの獲物、またはおおいぬ座の猟犬に追われるうさぎともいわれます。古代ギリシャのプトレマイオスがまとめた48星座の一つです。",
-"secs": [],
+"secs": [["オリオンの足もとの野うさぎ","うさぎ座は、冬の夜空で、オリオン座の足もとに、野うさぎが追われているように見える星座です。"]],
 "rel": [["ゆかりの存在",[["オリオン座","となりの狩人","orion_con"],["おおいぬ座","追う猟犬","canismajor_con"]]]],
 "src": "国立天文台「星座名・星座略符一覧」、国際天文学連合（IAU）の88星座、ギリシャ神話（エラトステネス『星座物語』、ヒュギヌス『天文詩』ほか）。",
 "prompt": "Elegant celestial illustration in the style of an antique star atlas with gold lines on deep blue, a small hare crouching beneath the feet of a starry hunter in the winter sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",

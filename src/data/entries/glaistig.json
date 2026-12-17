@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "スコットランド高地の伝承で、緑の衣で足を隠した女の妖精です。下半身が山羊の姿ともいわれます。旧家に住みついて牛の番をしてくれる家の守りとして、石のくぼみにミルクを供えられる一方、美しい姿で男を誘って命を奪う恐ろしい話もあります。もとは人間の女性で、妖精になったと語られることもあります。",
-"secs": [],
+"secs": [["半分は山羊の女","グラシュティグは、スコットランド高地の、伝承に出てくる、女の妖精です。緑の長い衣で、足を隠しており、実は、山羊の足をもつと語られます。"],["家畜の守り","グラシュティグは、牛を守る存在として、農家が、乳を、石に注いで、供えました。供え物を怠ると、牛が、病んだり、乳が出なくなると、いわれました。一方で、人を襲う話も、伝わります。"]],
 "rel": [["ゆかりの存在",[["ブラウニー","家の手伝いをする妖精","brownie"],["バンシー","家に結びつく妖精の女","banshee"]]]],
 "src": "J. G. キャンベル『スコットランド高地と島々の迷信』。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Victorian fairy painting style, Glaistig, a pale woman in a long green dress by a Highland river guarding cattle, hidden goat legs, misty dusk, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["健","健康","心と体","#3f9b3a"]],
 "gnote": "神使は、神さまの使いとして大切にされてきた動物です。どの動物がどの神の使いかは、神社ごとの由緒や言い伝えによります。",
 "lead": "佐賀県の與止日女神社（河上神社）では鯰が神の使いとされ、地元では鯰を食べない習わしが伝わります。",
-"secs": [],
+"secs": [["與止日女神社の鯰","鯰は、佐賀県佐賀市の、與止日女神社（淀姫神社）の、神使とされます。川の、神を、祀る、神社で、鯰は、水の、神の、使いと、考えられました。神社は、嘉瀬川の、流れに、近く、水の、恵みと、結びつく、信仰が、あります。"],["心に寄せて","水に、感謝する、気持ちは、暮らしを、支える、見えない、ものへの、敬意を、育てます。"]],
 "rel": [["ゆかりの存在",[["鰻","水の神使","unagi_shinshi"],["亀","水の神使","kame_shinshi"],["大鯰","妖怪","onamazu"]]]],
 "src": "玄松子「神使－神のつかわしめ－」、與止日女神社の由緒。",
 "prompt": "sacred messenger animal of a Japanese shrine, gold leaf nihonga painting, a dignified catfish with long whiskers swimming in a clear river near a shrine, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "『アイルランド来寇の書』に語られる、ダーナ神族の三人の女王の一人です。ダーナ神族の三姉妹の一人で、ミール族を迎えた三女神のうち、詩人アヴァルギンが「この島はあなたの名で呼ばれる」と約束したのがエリウでした。アイルランドの国名エール（Éire）は彼女の名に由来します。三姉妹は土地そのものと王権を表す主権の女神と考えられています。",
-"secs": [],
+"secs": [["島の名の由来","エリウは、アイルランドを人格化した女神で、アイルランドの名前（エール）は、彼女の名に由来するとされます。『アイルランド来寇の書』では、ミレー族が島にたどり着いたとき、島の名を自分に与えるよう願ったと語られます。"],["三姉妹","エリウは、姉妹のバンバ、フォドラとともに、島を象徴する三女神とされます。ミレー族の詩人は、三人に敬意を表し、それぞれの名を島の呼び名に残すことを約束したと伝えられます。"]],
 "rel": [["ゆかりの存在",[["ダグザ","同じダーナ神族の神","dagda"]]]],
 "src": "『アイルランド来寇の書（レボル・ガバーラ・エーレン）』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Celtic illuminated manuscript inspired painting with interlace borders, Ériu, a stately sovereignty goddess of Ireland standing on green hills by the sea, a golden crown and flowing green cloak, original design not based on any manga, anime, film or game, no text. --ar 3:4",

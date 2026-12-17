@@ -16,7 +16,7 @@
 "cards": [["森","森を守る","自然への畏れ","#4a6a3a"],["厄","厄除け","災いを遠ざける","#5a6a8a"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "神々の王エンリルに杉の森の番人を任された恐ろしい守り手で、口から火と死の息を吐くと語られます。『ギルガメシュ叙事詩』では、名声を求めたギルガメシュとエンキドゥが森に入り、太陽神シャマシュの助けを借りてフンババを倒し、杉を切り出しました。この行いは、のちの悲劇の原因にもなります。",
-"secs": [],
+"secs": [["杉の森の番人","『ギルガメシュ叙事詩』で、フンババ（フワワ）は、エンリルの命で、レバノン杉の森を守る怪物です。ギルガメシュと親友エンキドゥは、名を残すために森へ行き、フンババを倒します。"],["腸の顔","古い版の叙事詩では、フンババの顔は、腸のように幾重にも巻いた形で描かれたと伝えられます。実際に、粘土でつくられた顔の像も見つかっています。"]],
 "rel": [["ゆかりの存在",[["ギルガメシュ","倒した英雄","gilgamesh"],["エンキドゥ","ギルガメシュの友","enkidu"],["エンリル","森を任せた神","enlil"]]]],
 "src": "『ギルガメシュ叙事詩』（標準バビロニア版）第2〜5書板。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Mesopotamian art style, Humbaba, a fearsome guardian of a vast cedar forest with a face of coiled entrails-like lines, fire breath, mysterious rather than gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",

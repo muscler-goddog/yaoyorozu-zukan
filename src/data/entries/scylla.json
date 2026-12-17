@@ -16,7 +16,7 @@
 "cards": [["難","難所を越える","選択の知恵","#3a6a6a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "『オデュッセイア』では、海峡の崖の洞窟から六つの首をのばして、通りかかる船から六人の船乗りをさらう怪物です。向かい側には渦を巻くカリュブディスがいて、二つの間を通る難しさから「スキュラとカリュブディスの間」は「進退きわまる」という意味の言い回しになりました。",
-"secs": [],
+"secs": [["オデュッセウスの選択","『オデュッセイア』第12巻で、キルケーは、オデュッセウスに、六つの頭と十二の足をもつスキュラと、渦巻くカリュブディスの間を通るよう告げます。オデュッセウスは、船全体を失うより、六人の部下を失うほうを選びました。"],["スキュラとカリュブディス","「スキュラとカリュブディスの間」は、前門の虎、後門の狼を意味するたとえとして、今も使われます。モデルは、イタリア半島とシチリア島の間のメッシーナ海峡とされます。"]],
 "rel": [["ゆかりの存在",[["カリュブディス","向かいの渦","charybdis"],["ポセイドン","海の神","poseidon"]]]],
 "src": "ホメロス『オデュッセイア』第12歌、オウィディウス『変身物語』。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, ancient Greek mythological figure, Scylla, a sea monster with six dog-like heads emerging from a cliff cave above a narrow strait, crashing waves, dark and dramatic rather than gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",

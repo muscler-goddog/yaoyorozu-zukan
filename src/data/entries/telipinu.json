@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ヒッタイトの豊穣の神で、怒って姿を消したため、作物も家畜も実らなくなったと語られます。神々が探し回り、ミツバチが見つけ出して刺して目覚めさせ、儀式で怒りをしずめると、世界に実りが戻りました。季節のめぐりを表す神話と考えられています。",
 "secs": [["ヒッタイトの神々","ヒッタイトの神話は、トルコのボアズキョイ（ハットゥシャ）から見つかった粘土板などで知られています。"]],
-"rel": [["ゆかりの存在",[["テシュブ","父とされる","teshub"],["ペルセポネ","季節の神話","persephone"]]]],
+"rel": [["ゆかりの存在",[["テシュブ","父とされる","teshub"],["ペルセポネ","季節の神話","persephone"],["カムルシェパ","古代近東","kamrushepa"],["ハンナハンナ","ヒッタイトの女神","hannahanna"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, テリピヌ, ancient Hittite deity, Anatolian relief style, ミツバチ, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["豊かさ","変化・再生"],["怒り"]],

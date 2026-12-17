@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "パウサニアスによると、息子をアルテミスの矢で亡くしたペイレネは泣き続け、その涙が泉になったといいます。コリントスのペイレネの泉は古代から町の水源で、英雄ベレロポンがアテナから授かった黄金の手綱で、泉の水を飲みに来たペガサスをつかまえた場所とされました。",
-"secs": [],
+"secs": [["コリントスの泉","ペイレネは、コリントスの、市街にある、泉の名であり、それを、擬人化した、ニンフです。"],["伝承","パウサニアスによれば、息子の死を、悲しんで、泣き続けた末に、泉になったと、いいます。ピンダロスは、英雄ベレロポンテスが、この泉のほとりで、天馬ペガソスを、捕らえたと、歌います。"]],
 "rel": [["ゆかりの存在",[["ペガサス","泉でつかまえられた天馬","pegasus"],["アテナ","黄金の手綱を授けた女神","athena"],["ニンフ","種族","nymph"]]]],
 "src": "パウサニアス『ギリシア案内記』第2巻、ピンダロス『オリュンピア祝勝歌』第13歌。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Neoclassical oil painting inspired by ancient Greek art, Peirene, a sorrowful water nymph becoming a clear spring in Corinth, a white winged horse drinking at the fountain, original design not based on any manga, anime, film or game, no text. --ar 3:4",

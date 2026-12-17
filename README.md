@@ -1,7 +1,7 @@
 # 八百万図鑑（yaoyorozu-zukan）
 
 神・仏・天使・悪魔・妖怪・神獣・星などを収録した図鑑サイトのデータとソースです。
-このリポジトリは **非公開** で運用します。
+docs/ の資料（指示文・引き継ぎ・調査・照合結果など）は非公開リポジトリ `yaoyorozu-zukan-docs` に移しました（2026-12-16）。ここにはフォント等のライセンス文だけ残しています。
 
 ## フォルダ構成
 
@@ -13,6 +13,7 @@ yaoyorozu-zukan/
 ├── src/                 サイトのソース（正本。下記「ソースの構成」）
 │   ├── amaterasu.html   入口（HTMLの骨組み。各ファイルを /*@include*/ で読み込む）
 │   ├── css/  js/
+│   ├── pages/       法務ページ（利用規約・プライバシーポリシー・広告・免責事項・お問い合わせ）。ビルドで dist/<名前>.html に書き出す
 │   └── data/
 │       ├── entries/     図鑑データ（1件1ファイル：<id>.json）
 │       ├── shared.json  共有の一覧・注記・辞書
@@ -108,6 +109,23 @@ HTML・CSS・JavaScript・データ（JSON）・画像を別々のファイル�
 - ファイル名に付く `?v=…` は内容から作る版番号。変更したファイルだけ新しく読み込まれる。
 - 公開は `dist/` の全ファイルを同じ相対パスで Artifact に送る（rules.md 第5章）。データ登録（`src/data/` の更新と GitHub への push）と公開は別工程。
 - ローカルプレビュー（`preview.bat`）も同じ組み立て方で表示する。データ分離前のコミット（main・chatgpt が古い場合）は従来の1ファイル方式で表示する。
+
+
+### データベース画面（#data）の見せ方（2026-12-16）
+
+- 公開版の通常ページ（`index.html`）にはデータベース画面もリンクもない。
+- 専用ページ：GitHub の Actions secret `DB_PAGE_NAME` に名前を入れると、公開版に `<名前>.html`（データベースつき）が加わる。見るURLは `https://muscler-goddog.github.io/yaoyorozu-zukan/<名前>.html#data`。リンクなし・sitemapなし・noindex。名前はソースに書かない（このリポジトリは public のため）。secret が空なら専用ページは作らない。
+- 手元用：`python scripts/build.py --private`（`dist_private/`）、または `preview.bat`。
+
+### SEO（2026-12-15）
+
+`scripts/seo_build.py` がビルド時に次を作る（`site_build.build_site` から呼ぶ）。
+
+- `index.html` の `<head>`：title・description・canonical・OGP・Twitterカード・JSON-LD（WebSite）
+- `e/<id>.html`：存在ごとの静的ページ（全件）。固有のtitle・description・canonical・OGP・JSON-LD（WebPage・BreadcrumbList）、名前・読み・説明・基本情報・ゆかりの存在へのリンク、図鑑本体（`../#<id>`）へのリンク。検索エンジン向けの入口
+- `sitemap.xml`（トップ＋全存在）・`robots.txt`
+- 図鑑本体（`router.js` の `seoSync`）：画面を切り替えるたびに canonical・description・og を `e/<id>.html` に合わせる
+- 公開URLは環境変数 `SITE_URL`（既定 `https://muscler-goddog.github.io/yaoyorozu-zukan/`）。独自ドメインにしたらこれを変えてビルドする
 
 ## カード絵（2026-12-10）
 

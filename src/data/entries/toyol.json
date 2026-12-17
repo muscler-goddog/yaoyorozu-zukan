@@ -16,7 +16,7 @@
 "cards": [["守","守り","欲に用心","#5a7a4a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "マレーシアやインドネシアの伝承に出てくる、子どものような姿の小鬼です。呪術によってつくられ、主人の命令でほかの家からお金を盗んでくると言われます。トヨルは子どものように遊び好きなので、床に緑豆をまいたり、おもちゃを置いたりすると、気をとられて盗みを忘れると伝わります。",
-"secs": [],
+"secs": [["赤ん坊の姿の精霊","トヨルは、マレーシアなどで、流産した胎児の霊をまじないで使役したものと言われます。主人のために、人の家からお金を盗んでくると語られます。"],["身を守るには","トヨルから家を守るため、ビー玉やまち針を置いておく習慣があります。トヨルは、小さな物を数えずにいられないため、それに気を取られるといいます。"]],
 "rel": [["ゆかりの存在",[["ポンティアナック","マレーの幽霊","pontianak"],["座敷童子","家にいる子どもの妖怪","zashiki"]]]],
 "src": "マレーシア・インドネシアの民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Toyol, a small mischievous child-like spirit with a bald head tiptoeing past scattered green beans and toys in a Malay wooden house at night, original design not based on any manga, anime, film or game, no text. --ar 3:4",

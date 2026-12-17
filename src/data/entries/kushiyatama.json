@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『古事記』の国譲りの場面に登場する神です。大国主神のために多芸志の小浜に宮が造られると、櫛八玉神が膳夫（料理をととのえる役）となり、鵜に姿を変えて海の底の土を取って多くの器を作り、海藻の茎で火きり臼と火きり杵を作って火をおこし、祝いのことばとともにスズキの料理を献上したと語られます。",
-"secs": [],
+"secs": [["鵜になった神","櫛八玉神は、『古事記』の国譲りの場面で、出雲の神が天つ神に国を譲る際、膳夫（料理人）となって、食事を捧げた神です。鵜になって海底に潜り、粘土を持ち帰って、神饌を盛る土器を作ったと語られます。"],["火きり","『古事記』によれば、櫛八玉神は、海藻の茎で火きり臼と杵を作り、火を起こしました。神聖な火を起こす技を、神話の形で伝える場面です。"]],
 "rel": [["ゆかりの神",[["大国主命","料理をととのえた相手","okuninushi"],["建御雷神","国譲りを求めた神","takemikazuchi"]]]],
 "src": "『古事記』（712年）。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Kushiyatama, a sea deity transforming into a cormorant diving for clay on the ocean floor, then kindling sacred fire with seaweed stalks on a beach, original design not based on any manga, anime, film or game, no text. --ar 3:4",

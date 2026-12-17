@@ -16,7 +16,7 @@
 "cards": [["南","風の導き","南風が運ぶもの","#c0a060"],["開","開運","運をひらく","#c99a00"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "晩夏から秋に嵐と雨を運ぶ、湿った南風の神です。作物をだめにする風としておそれられました。",
-"secs": [],
+"secs": [["南風の神","ノトスは、ギリシャの四方の風アネモイの一柱で、南風を表す神です。ヘシオドスの『神統記』では、星々の神アストライオスと暁の女神エオスの子で、ゼピュロス、ボレアスと兄弟とされます。"],["アテナイの風の塔","アテナイには、紀元前1世紀ごろに建てられた八角形の「風の塔」が残っています。八方の風が壁面に浮き彫りにされ、南風ノトスは水がめを傾ける姿で表されています。南風が雨を運ぶと考えられていたことをうかがわせます。"]],
 "rel": [["ゆかりの存在",[["エオス","母","eos"],["アイオロス","風を治める者","aeolus"]]]],
 "src": "ヘシオドス『神統記』、ホメロス『イリアス』『オデュッセイア』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, a winged god of the warm wet south wind pouring rain from an urn, original design not based on any manga, anime, film or game, no text. --ar 3:4",

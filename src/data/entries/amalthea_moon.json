@@ -16,7 +16,7 @@
 "cards": [["育","はぐくみ","育ての親","#c0603a"],["健","健康","心と体","#3f9b3a"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "木星のすぐ内側を回る小さな衛星で、ガリレオ衛星のあとに初めて見つかった木星の衛星です。表面は赤みがかっています。名前は、幼いゼウスに乳を与えて育てたヤギ（またはニンフ）のアマルテイアにちなみます。",
-"secs": [],
+"secs": [["最後の目視発見","アマルテアは、1892年に、アメリカの天文学者バーナードが、リック天文台の望遠鏡で、目で見て発見した木星の衛星です。以後、衛星の発見は、写真や探査機に取って代わられました。"],["赤い衛星","アマルテアは、ジャガイモのようにいびつな形で、太陽系で最も赤い天体の一つです。名前は、ゼウスを乳で育てたヤギ（ニンフ）にちなみます。"]],
 "rel": [["ゆかりの存在",[["木星","まわりを回る天体","jupiter"],["ゼウス","育てた神","zeus"],["ぎょしゃ座","ヤギの星カペラ","auriga_con"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, the small reddish elongated moon Amalthea racing close to Jupiter's cloud tops, original design not based on any manga, anime, film or game, no text. --ar 3:4",

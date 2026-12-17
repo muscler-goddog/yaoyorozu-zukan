@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "釈迦の弟子・阿難に恋をした摩登伽族の娘で、母の呪術を使って阿難を家にひきとめようとしました。釈迦は文殊菩薩を遣わして阿難を連れ戻し、娘には執着の苦しみを説きました。娘はやがて出家して修行にはげみ、悟りを開いたと伝わります。恋の執着が悟りへの道に変わった話として語られます。",
-"secs": [],
+"secs": [["アーナンダを惑わせた女","摩登伽女は、釈迦の弟子アーナンダを、呪文で、惑わせようとした、旃陀羅（身分の低い階層）の女です。『摩登伽経』や、『楞厳経』に、その話が、見えます。"],["救いと出家","釈迦が、文殊菩薩を、遣わして、アーナンダを、助け出し、女も、のちに、教えを聞いて、出家し、悟りを、得たと、伝えられます。"]],
 "rel": [["ゆかりの存在",[["阿難","恋した相手","anan"],["文殊菩薩","阿難を連れ戻した菩薩","monju"]]]],
 "src": "『摩登伽経』『首楞厳経』巻一。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Matanga girl, a young Indian woman with tearful eyes turning into a serene nun with shaved head, lotus petals falling, transformation from longing to peace, original design not based on any manga, anime, film or game, no text. --ar 3:4",

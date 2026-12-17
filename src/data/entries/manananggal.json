@@ -16,7 +16,7 @@
 "cards": [["守","守り","夜道に用心","#6a2a3a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "フィリピンの伝承で、夜になると腰から上だけが体から離れ、こうもりのような翼で飛び回る魔物です。名前はタガログ語で「自分を切り離す者」という意味です。残された下半身に塩やニンニクをかけると上半身が戻れなくなり、朝日を浴びて滅びると言われます。",
-"secs": [],
+"secs": [["上半身がちぎれる","マナナンガルの名は、タガログ語で「分かれる、はずれる」を意味する言葉に由来します。夜になると上半身が胴体から離れ、コウモリのような翼で空を飛び、妊婦をねらうと語られます。"],["下半身に塩","マナナンガルが飛び去ったあと、残された下半身に塩や灰をふりかけておくと、元に戻れず、朝日を浴びて死ぬと言われます。"]],
 "rel": [["ゆかりの存在",[["アスワン","フィリピンの魔物","aswang"],["ろくろ首","首が離れる日本の妖怪","rokurokubi"],["ピー・クラスー","体から離れて飛ぶタイの霊","krasue"]]]],
 "src": "フィリピンの民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Manananggal, a woman's upper body with great bat wings flying over palm trees under a full moon, her lower half standing below, eerie not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",

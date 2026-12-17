@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "名前は「魔力の大いなる者」という意味で、王冠に宿って王を守る女神です。コブラの姿で王の額につき、敵を退けると考えられました。ツタンカーメン王の墓から出た金の小祠には、王と王妃にこの女神が描かれています。のちにはイシスやセクメトの呼び名としても使われました。",
-"secs": [],
+"secs": [["魔力の大いなる者","ウェレト・ヘカウは、名が「魔力（ヘカ）の大いなる者」を意味する女神です。コブラ、またはコブラの頭をもつ女性の姿で表され、王冠のうえのコブラ（ウラエウス）と同じものと考えられました。"],["王を守る蛇","ピラミッド・テキストなどでは、王の冠に宿る蛇が、王を敵から守るとされています。王の頭上に輝く蛇の飾りは、王権を守る呪力の表れとされました。"]],
 "rel": [["ゆかりの存在",[["ヘカ","魔力の神","heka"],["イシス","この名で呼ばれた女神","isis"],["セクメト","この名で呼ばれた女神","sekhmet"]]]],
 "src": "『ピラミッド・テキスト』、ツタンカーメン王墓の金の小祠。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Egyptian tomb painting style with gold and lapis blue, Weret-Hekau, a golden cobra goddess with spread hood coiled around a royal crown, protective magic glowing, original design not based on any manga, anime, film or game, no text. --ar 3:4",

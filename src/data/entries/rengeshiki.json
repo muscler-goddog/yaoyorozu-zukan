@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "青い蓮の花のような肌の美しさから名づけられた女性で、つらい境遇を経て出家し、悟りを開きました。比丘尼（尼僧）の中で神通力が最もすぐれていると釈迦にたたえられ、男性の弟子・目連と並び称されます。忉利天から地上に降りてきた釈迦を、転輪聖王の姿に変じて真っ先に出迎えたという話も伝わります。",
-"secs": [],
+"secs": [["神通第一の比丘尼","蓮華色比丘尼は、ウッパラヴァンナーの、漢訳で、釈迦の、女性の弟子の、一人です。青い蓮華のような、肌の色から、その名が、ついたと、いわれます。"],["神通","弟子たちの中で、神通力が、第一と、称えられ、『テーリーガーター（長老尼偈）』にも、その偈が、収められています。"]],
 "rel": [["ゆかりの存在",[["目連","男性の弟子で神通第一","mokuren"],["摩訶波闍波提","尼僧たちの最初の人","mahapajapati"]]]],
 "src": "『増一阿含経』『賢愚経』、『テーリーガーター』。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Utpalavarna, a serene Buddhist nun with a blue lotus, radiant aura, descending stairway of light in the background, original design not based on any manga, anime, film or game, no text. --ar 3:4",

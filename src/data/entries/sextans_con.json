@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "天体の角度をはかる道具「六分儀」の姿の星座です。つくったヘヴェリウスが観測に使っていた六分儀が、火事で焼けてしまったことを記念したといわれます。17世紀にポーランドの天文学者ヘヴェリウスがつくった星座です。",
-"secs": [],
+"secs": [["ヘヴェリウスの観測器","ろくぶんぎ座は、1687年にヘヴェリウスが、自分が使っていた六分儀にちなんで名づけた星座です。この器械は、1679年の火事で焼けてしまいました。"]],
 "rel": [["ゆかりの存在",[["しし座","となりの星座","leo"],["うみへび座","となりの星座","hydra_con"]]]],
 "src": "国立天文台「星座名・星座略符一覧」、国際天文学連合（IAU）の88星座。",
 "prompt": "Elegant celestial illustration in the style of an antique star atlas with gold lines on deep blue, an antique astronomical sextant outlined by faint spring stars, original design not based on any manga, anime, film or game, no text. --ar 3:4",

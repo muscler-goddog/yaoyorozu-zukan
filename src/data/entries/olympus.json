@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "ギリシャ北部に実在する最高峰の山で、神話ではゼウスらオリュンポスの神々が暮らす場所とされました。ホメロスは、風も雨も雪もなく、いつも光に満ちた場所と歌います。のちの詩では、山というより天上の神々の世界として語られることもあります。",
-"secs": [],
+"secs": [["十二神の山","オリュンポス山は、ギリシャ北部にある、標高2,917メートルの、ギリシャ最高峰です。ギリシャ神話では、ゼウスをはじめとする、十二神が、この山の頂に住んでいるとされました。"],["ホメロス","ホメロスの『イリアス』では、神々は、オリュンポスの宮殿で、宴を開き、人間の戦いを、見下ろす存在として、描かれます。ティタン神族との戦いのあと、ゼウスが、神々の王となりました。"]],
 "rel": [["ゆかりの存在",[["ゼウス","神々の王","zeus"],["ヘラ","ゼウスの妻","hera"],["ポセイドン","海の神","poseidon"],["アポロン","太陽・芸術の神","apollo"],["アテナ","知恵の女神","athena"],["ヘルメス","神々の使い","hermes"],["タルタロス","対をなす奈落","tartarus"]]]],
 "src": "ホメロス『イリアス』『オデュッセイア』、ヘシオドス『神統記』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, the snowy peak of a high mountain crowned with golden palaces among clouds, ancient Greek mood, original design not based on any manga, anime, film or game, no text. --ar 3:4",

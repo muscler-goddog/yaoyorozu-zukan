@@ -16,7 +16,7 @@
 "cards": [],
 "gnote": {"$ref":"DNOTE"},
 "lead": "『真正奥義書』で、公爵シラクに従う霊の一人として名が挙がる悪魔です。どんな種類の錠前でも開ける力をもつとされ、魔術書には呼び出しのための決まりが書かれています。伝わる記述は短く、主にこの力で知られています。",
-"secs": [],
+"secs": [["鍵を開ける悪魔","スルガト（スュルガト）は、魔術書『グリモリウム・ヴェルム』に、登場する、悪魔で、どんな、錠前も、開ける、力を、持つと、されます。"],["魔術書","18世紀頃に、成立したとされる、グリモワールの、一つで、悪魔の、一覧が、載せられています。"],["心に寄せて","閉ざされた、ものを、開く、という、願いは、人の、普遍的な、望みです。自分の、心の、鍵も、少しずつ、緩めてみたくなります。"]],
 "rel": [["ゆかりの存在",[["クラウネヒ","同じ書物の悪魔","clauneck"],["フリモスト","同じ書物の悪魔","frimost"]]]],
 "src": "『真正奥義書（グリモリウム・ウェルム）』。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Surgat, a shadowy demon figure with a ring of ancient keys before a heavy iron-bound door swinging open, original design not based on any manga, anime, film or game, no text. --ar 3:4",

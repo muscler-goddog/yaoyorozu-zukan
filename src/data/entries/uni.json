@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["守","守護","家と女性を守る","#a04a6a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "エトルリアの女神で、主神ティニアの妻とされます。ギリシャのヘラやローマのユノにあたり、港町ピルギの神殿跡では、ウニにささげられた文字を刻んだ金の板が見つかっています。",
-"secs": [],
+"secs": [["エトルリアの主女神","ウニは、エトルリアの、主要な、女神で、ローマの、ユノに、当たります。イタリア中部の、ピルギの、神殿で、フェニキアの、アスタルテと、結びつけられた、碑文が、見つかっています。結婚や、出産、国家を、守る、女神として、信仰されました。"],["心に寄せて","国や、家族を、守る、女神への、祈りは、古今を、問わず、安心を、願う、気持ちの、現れです。"]],
 "rel": [["ゆかりの存在",[["ティニア","夫","tinia"],["ヘラ","相当する神","hera"]]]],
 "src": "ピルギの金板、エトルリアの奉納品・鏡の銘。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Uni, an Etruscan queen goddess with a diadem and mantle, in the style of an Etruscan tomb fresco, original design not based on any manga, anime, film or game, no text. --ar 3:4",

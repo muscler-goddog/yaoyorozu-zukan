@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "ヒンドゥー教ではシヴァと妃パールヴァティーが住む山とされます。仏教（カン・リンポチェ）、ジャイナ教、ボン教でも聖地で、山そのものが世界の中心とみなされてきました。登頂はされず、巡礼者は山の周囲を歩いて巡ります。",
-"secs": [],
+"secs": [["聖なる山","カイラーサ山（カイラス山）は、チベット西部にある、標高6,638メートルの山です。ヒンドゥー教では、シヴァ神の住まい、仏教では、仏の聖地、ジャイナ教やボン教でも、聖地とされます。"],["巡礼","信者は、山のまわりを歩いて巡る「コルラ」を行います。一周は、約52キロメートルです。山頂には、信仰上の理由から、登ることが、禁じられており、まだ誰も、登頂していないとされます。"]],
 "rel": [["ゆかりの存在",[["シヴァ","山に住む神","shiva"],["パールヴァティー","シヴァの妃","parvati"],["ガネーシャ","シヴァの子","ganesha"]]]],
 "src": "『マハーバーラタ』『ラーマーヤナ』、チベットの巡礼の伝統。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a pyramid-shaped snow mountain glowing at dawn in the Himalayas, sacred and still, original design not based on any manga, anime, film or game, no text. --ar 3:4",

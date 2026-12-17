@@ -16,7 +16,7 @@
 "cards": [["育","はぐくみ","やさしく包む","#e8e0f0"],["縁","縁結び","よい出会い","#d6489a"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "アコヤガイやアワビなどの貝殻の内側にある、虹色に光る層です。真珠と同じしくみで、薄い層が何千も重なって光が干渉し、角度によって色が変わります。日本の螺鈿細工にも使われてきました。子を育む貝の母に見立てて、母性や守りの石とされます。",
-"secs": [],
+"secs": [["真珠と同じ層","マザーオブパールは、貝殻の内側にある、真珠層です。真珠と同じ構造で、炭酸カルシウム（アラゴナイト）の薄い板が、たんぱく質（コンキオリン）で、貼り合わされています。"],["虹色の理由","光が薄い層で、干渉して、虹色に見えます。この構造は、割れにくく、強いことで知られます。ボタンや螺鈿細工など、古くから装飾に、使われてきました。"]],
 "rel": [["ゆかりの存在",[["真珠","同じ層でできた宝石","pearl"],["アラゴナイト","層をつくる鉱物","aragonite"],["オパール","遊色をもつ石","opal"]]]],
 "src": "鉱物図鑑・鉱物学の資料。石の意味はパワーストーンとしての言い伝え。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, an iridescent mother of pearl shell interior shimmering with rainbow colors, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "赤く燃える部分がある虹の橋で、火の巨人が神々の世界に来ないように見張りが置かれるとされます。スノッリは、ラグナロクで炎の巨人がここを渡って来るとき、橋が壊れると語ります。",
-"secs": [],
+"secs": [["虹の橋","ビフレストは、北欧神話で、アースガルズと、人間界ミズガルズを、つなぐ、虹の橋です。『ギュルヴィたぶらかし』によれば、橋は、三色で、赤い部分は、火でできており、霜の巨人が、渡れないようにしてあります。"],["ヘイムダル","橋の端には、神ヘイムダルが、守りについています。ラグナロクでは、ムスペルの息子たちが、橋を渡ろうとして、橋が、壊れると、語られます。"]],
 "rel": [["ゆかりの存在",[["ヘイムダル","橋の番人","heimdall"],["アースガルズ","橋の先","asgard"],["ミズガルズ","橋の下の人間界","midgard"]]]],
 "src": "『エッダ』、スノッリ『ギュルヴィたぶらかし』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a rainbow bridge arching from a green earth to a golden city in the clouds, northern mythology, original design not based on any manga, anime, film or game, no text. --ar 3:4",

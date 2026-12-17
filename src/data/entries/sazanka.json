@@ -16,7 +16,7 @@
 "cards": [["守","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": "花の意味や花言葉は、神話・宗教・民間の言い伝えや、のちの時代に広まった解釈によるもので、地域や資料によって異なります。",
 "lead": "秋の終わりから冬にかけて、白や紅色の花を咲かせる日本原産の木です。椿のなかまですが、椿が花ごと落ちるのに対し、山茶花は花びらが一枚ずつ散っていきます。童謡『たきび』にも、冬の情景として歌われています。",
-"secs": [],
+"secs": [["花びらが散る","山茶花は、椿と違って、花びらが一枚ずつ散ります。椿は、花ごと落ちるため、見分ける目印になります。"]],
 "rel": [["ゆかりの存在",[["椿","なかまの花","tsubaki"]]]],
 "src": "各地の神話・伝承、仏典、民間の言い伝え。",
 "prompt": "symbolic sacred flower, elegant botanical painting with gold leaf, pink and white sasanqua camellia flowers in a winter garden with fallen petals on frost, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["天","天文","才能を伸ばす","#3a5ab0"],["学","学業","知恵と学び","#2f6fd6"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "記憶の女神ムネモシュネとゼウスの九人の娘ムーサの一人です。それぞれの受けもちはローマ時代以降に定まったもので、ウラニアは天文をつかさどり、天球儀と指し棒をもつ姿で表されます。",
-"secs": [],
+"secs": [["天界のムーサ","ウラニアは天文学をつかさどるムーサで、名は「天上の者」を意味します。天球儀とコンパスを手にした姿で描かれ、ローマ時代以降の九人の担当が決まる中で、星の学問を受けもちました。"],["星を見上げる心","古代の人々にとって、星の動きは暦や航海の指針でした。ウラニアは、人が夜空を見上げて世界の秩序を知ろうとする心を、象徴する存在です。"]],
 "rel": [["ゆかりの存在",[["ムーサ（ミューズ）","九人のムーサ","muses"],["ムネモシュネ","母","mnemosyne"],["アポロン","ムーサを率いる神","apollo"]]]],
 "src": "ヘシオドス『神統記』、ローマ時代以降の図像。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Ourania, the Muse of 天文, an elegant Greek goddess holding 天球儀と指し棒, laurel wreath, soft classical light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

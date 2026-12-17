@@ -16,7 +16,7 @@
 "cards": [["風","追い風","帆に受ける風","#8aa0c0"],["開","開運","運をひらく","#c99a00"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "英雄イアソンたちが乗ったアルゴ船の帆の部分の星座です。天の川の中にあり、日本からは春の南の低い空に見えます。プトレマイオスの大きなアルゴ船座を、18世紀にラカーユが分けた星座の一つです。",
-"secs": [],
+"secs": [["ベラ超新星残骸","ほ座には、約1万年前に爆発した超新星の残骸と、その中心に高速で自転する中性子星（ほ座パルサー）があります。"]],
 "rel": [["ゆかりの存在",[["りゅうこつ座","アルゴ船の竜骨","carina_con"],["とも座","アルゴ船の船尾","puppis_con"]]]],
 "src": "国立天文台「星座名・星座略符一覧」、国際天文学連合（IAU）の88星座、ギリシャ神話（エラトステネス『星座物語』、ヒュギヌス『天文詩』ほか）。",
 "prompt": "Elegant celestial illustration in the style of an antique star atlas with gold lines on deep blue, the great billowing sails of the ship Argo outlined in southern stars over a dark sea, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"],["技","技術","ものづくり","#8a4a2a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "エトルリアの神で、鍛冶と火をつかさどります。ギリシャのヘパイストスにあたり、鏡の絵などには槌をもつ姿で描かれました。",
-"secs": [],
+"secs": [["鍛冶と火の神","セトランスは、エトルリアの鍛冶と火の神です。ギリシャのヘパイストス、ローマのウルカヌスにあたります。エトルリアの金属細工は、古代地中海世界で高く評価されていました。"],["肝臓の模型","ピアチェンツァで見つかった青銅の肝臓の模型にも、セトランスの名が刻まれています。占いの図の中に、エトルリアの神々の一柱として組み込まれていたことを示します。"]],
 "rel": [["ゆかりの存在",[["ヘパイストス","相当する神","hephaestus"]]]],
 "src": "エトルリアの奉納品・鏡の銘、ピアチェンツァの青銅の肝臓ほか。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Sethlans, an Etruscan smith god with a hammer at a glowing forge, in the style of an Etruscan bronze mirror engraving, original design not based on any manga, anime, film or game, no text. --ar 3:4",

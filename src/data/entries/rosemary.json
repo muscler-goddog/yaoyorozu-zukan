@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"],["健","健康","心と体","#3f9b3a"]],
 "gnote": "花の意味や花言葉は、神話・宗教・民間の言い伝えや、のちの時代に広まった解釈によるもので、地域や資料によって異なります。",
 "lead": "地中海沿岸の海辺に育つハーブで、名前はラテン語の「海のしずく」に由来するといわれます。すっきりとした香りは記憶を助けると考えられ、シェイクスピアの『ハムレット』でも、オフィーリアがローズマリーを「思い出のしるし」として差し出します。",
-"secs": [],
+"secs": [["海のしずく","ローズマリーの名は、ラテン語の「ros marinus（海のしずく）」に由来します。海辺に育つ植物であることにちなみます。"],["思い出の花","シェイクスピアの『ハムレット』で、オフィーリアは「ローズマリーは思い出のため」と語ります。記憶の象徴として、古くから親しまれてきました。"]],
 "rel": [],
 "src": "各地の神話・伝承、仏典、民間の言い伝え。",
 "prompt": "symbolic sacred flower, elegant botanical painting with gold leaf, fragrant rosemary sprigs with tiny pale blue flowers near the Mediterranean sea, original design not based on any manga, anime, film or game, no text. --ar 3:4",

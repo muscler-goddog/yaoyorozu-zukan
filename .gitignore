@@ -14,5 +14,8 @@ desktop.ini
 # 公開版（scripts/build.py が書き出す）
 dist/
 
+# 手元用（データベース画面つき。公開しない。build.py --private）
+dist_private/
+
 # Wikidata 候補収集の出力（scripts/wikidata_candidates.py）
 wikidata_候補_*/

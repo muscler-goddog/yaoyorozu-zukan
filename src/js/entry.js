@@ -102,11 +102,11 @@ const realPrompt=e=>{const strip=x=>String(x).replace(/<[^>]+>/g,"");
 
 const relItem=([n,s,id])=>id&&byId[id]?`<a href="#${id}">${esc(n)} →<small>${esc(s)}</small></a>`:`<span>${esc(n)}<small>${esc(s)}</small></span>`;
 /* 詳細ページ上部のタイトル：カテゴリ名の行、印（図形はシンボル）。図鑑番号は表示しない */
-const heroKicker=e=>`<p class="kicker"><span class="ks">${esc(e.kind)}</span></p>`;
+const heroKicker=e=>`<p class="kicker"><span class="ks">${esc(isMandala(e)?"曼荼羅":e.kind)}</span></p>`;
 const heroStamp=e=>letterArt(e)|| (Object.hasOwn(symArt,e.id)?`<svg viewBox="30 24 160 160" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${symArt[e.id]()}</svg>`:esc(e.ch));
 const motifMask=k=>`url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 28 28" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${cardDesign.glyph(k)}"/></svg>`)}")`;
 const hexMix=(c1,c2,t)=>{const h=c=>{c=String(c||"#c9a24a").replace("#","");if(c.length===3)c=[...c].map(x=>x+x).join("");return [0,2,4].map(i=>parseInt(c.slice(i,i+2),16)||0)};const A=h(c1),B=h(c2);return "#"+A.map((v,i)=>Math.round(v*(1-t)+B[i]*t).toString(16).padStart(2,"0")).join("")};
-const heroScene=e=>e.scriptType&&Object.hasOwn(letterOutlines,e.ch)?letterScene(e):typeof SC[e.id]==="function"?SC[e.id]():kz(e.id,"#100e12","#302533","#e7cb91",esc(e.ch||e.name[0]));
+const heroScene=e=>kd(e)==="縁起物"?"":letterGlyph(e)?letterScene(e):typeof SC[e.id]==="function"?SC[e.id]():kz(e.id,"#100e12","#302533","#e7cb91",esc(e.ch||e.name[0]));
 /* 詳細ページでは登録画像（ちび・リアル）を表示せず、仮イラストを出す（大日如来は専用の絵のまま） */
 /* 参考画像（API で見つけた写真・美術品。手作りの画像ではないので、出典とライセンスを必ず添える） */
 const refImgMarkup=e=>{const r=e.refimg;if(!r||!r.file)return"";const src=(typeof IMGS!=="undefined"&&IMGS[r.file])||r.file;const lic=r.license_url?`<a href="${esc(r.license_url)}" target="_blank" rel="noopener">${esc(r.license)}</a>`:esc(r.license||"");
@@ -130,7 +130,7 @@ const page=e=>{if(!HERO_IMAGE_IDS.has(e.id)&&(e.img||e.real||e.realbg))e={...e,i
   if(gm&&gm[1]==="linear"&&st.length>1){sceneDefs=`<defs><linearGradient id="esg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${st[0]}"/><stop offset="1" stop-color="${st[st.length-1]}"/></linearGradient></defs>`;sceneFill="url(#esg)"}
   else sceneFill=st.length?st[st.length-1]:"#181510"}
  $("app").innerHTML=`<header class="entry-heading${customScene?" has-scene":""}" data-entry="${esc(e.id)}" style="--tone:${categoryColor(e)}">
- ${customScene?`<svg class="entry-scene" aria-hidden="true">${sceneDefs}<rect width="100%" height="100%" fill="${esc(sceneFill)}"/><svg class="entry-scene-art" x="30%" width="70%" height="100%" overflow="visible" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid meet">${scene}</svg></svg>`:""}
+ ${customScene?`<svg class="entry-scene" aria-hidden="true">${sceneDefs}<rect width="100%" height="100%" fill="${esc(sceneFill)}"/><svg class="entry-scene-art" x="30%" width="70%" height="100%" overflow="visible" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid meet"><defs><radialGradient id="entrySceneFadeG" cx="50%" cy="50%" r="50%"><stop offset="0.62" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient><mask id="entrySceneFade" maskUnits="userSpaceOnUse" x="-60" y="-40" width="1320" height="640"><rect x="-60" y="-40" width="1320" height="640" fill="url(#entrySceneFadeG)"/></mask></defs><g mask="url(#entrySceneFade)">${scene}</g></svg></svg>`:""}
  ${catalogSymbol(e)}
  <div class="entry-heading-copy">${heroKicker(e)}<h1>${esc(e.name)}</h1><p>${esc(e.yomi)}</p>
  <div class="tags">${e.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div></div>
@@ -152,6 +152,7 @@ ${SHOWMORE?e.secs.map(([h,b])=>`<section><h2>${h}</h2><div>${b}</div></section>`
 ${SHOWMORE?`<section><h2>つながり</h2>${e.rel.map(([h,a])=>`<h3 class="sub2">${h}</h3><div class="rel">${a.map(relItem).join("")}</div>`).join("")}</section>
 <section><h2>出典</h2><p style="font-size:15px">${e.src}</p></section>`:""}
 </div></div></main>
+${amzMarkup(e)}
 <section class="dev band" style="margin:0"><div class="wrap"><div class="box"><h3><span>画像生成プロンプト</span><button id="copy">コピー</button></h3><pre id="prompt"></pre></div></div></section>`;
  document.querySelector(".facts.prof").addEventListener("click",ev=>{const aa=ev.target.closest("a[data-goa]");if(aa){ev.preventDefault();setA([aa.dataset.goa]);setG([]);grp="すべて";tab="すべて";sub="";q="";save();location.hash="";setTimeout(()=>{const t=document.querySelector(".tabbar");t&&t.scrollIntoView()},60);return}
  const a=ev.target.closest("a[data-go]");if(!a)return;ev.preventDefault();setA([]);setG([a.dataset.go]);grp="すべて";tab="すべて";sub="";q="";save();location.hash="";setTimeout(()=>{const t=document.querySelector(".tabbar");t&&t.scrollIntoView()},60)});
@@ -176,7 +177,7 @@ window.addEventListener("resize",placeTitle);
 window.addEventListener("resize",()=>{clearTimeout(window._rz);window._rz=setTimeout(()=>{if(!location.hash.slice(1)&&tab==="すべて")paintTop()},200)});
 const TH={"すべて":["#f0b43c",""],
 "神":["#f0b43c","日本神話から、ギリシャ・北欧・エジプト・ケルト・<br>インド・メソポタミアまで。世界の神々。"],
-"仏":["#e8a84a","如来・菩薩・明王・天部の仏さまと、両界曼荼羅。<br>七福神の仏さまもここにいます。"],
+"仏":["#e8a84a","如来・菩薩・明王・天部の仏さまたち。<br>七福神の仏さまもここにいます。"],
 "天使":["#cfe0ff","大天使から天使の九階級まで。<br>光の翼をもつ神の使いたち。"],
 "悪魔":["#c0304a","七つの大罪、ソロモン72柱、堕天使。<br>悪魔が象徴するものを知る図鑑です。"],
 "宇宙的存在":["#8a7aff","シリウス、プレアデス、オリオン…。<br>星から来たと語られる存在たち。"],
@@ -189,6 +190,7 @@ const TH={"すべて":["#f0b43c",""],
 "音・周波数":["#5ac8cc","音叉、倍音、鐘、シューマン共振。<br>音と周波数の科学と、語られている説。"],
 "元素":["#7ab0f0","水素からオガネソンまで118の元素。<br>名前の由来と、神話・錬金術とのつながり。"],
 "気・オーラ":["#5ac8a0","気、プラーナ、マナ、オーラ。<br>世界の文化で語られてきた、見えない力。"],
+"曼荼羅":["#d8b070","両界曼荼羅、別尊曼荼羅、浄土曼荼羅。<br>仏の世界を図にあらわした、祈りの絵。"],
 "図形":["#b090f0","フラワーオブライフ、五芒星、生命の樹。<br>形にこめられてきた意味と、形のしくみ。"],
 "神具・法具":["#e0b860","八咫鏡、勾玉、金剛杵、錫杖。<br>神と仏の祭りに使われてきた道具。"],
 "天界・神域":["#e8d28a","高天原、アースガルズ、オリュンポス。<br>神々や超越者が治め、住む聖域。"],"浄土・仏国土":["#f0b8d0","極楽浄土、東方浄瑠璃世界、兜率天。<br>仏や菩薩が教え導く、清らかな世界。"],"冥界・死後世界":["#9a9ad0","黄泉の国、ハデスの冥界、ドゥアト。<br>死者の魂が赴く、世界の裏側。"],"地獄・刑罰世界":["#e07a68","八大地獄、ナラカ、ゲヘナ。<br>罪が裁かれ、罰を受けるとされる場。"],"理想郷・楽園":["#98d8a8","常世の国、ティル・ナ・ノーグ、蓬莱。<br>苦しみも老いもない、あこがれの国。"],"魔境・精霊界":["#88c0b8","根の国、ヨトゥンヘイム、隠れ里。<br>精霊・巨人・妖怪など、人ならぬ者の世界。"],"狭間・境界領域":["#c0b0e0","三途の川、黄泉比良坂、煉獄。<br>この世とあの世の境目。"],"宇宙・世界構造":["#90b0f0","須弥山世界、九つの世界、六道。<br>いくつもの世界を含む、世界のしくみ。"],"縁起物":["#f08a6a","招き猫、だるま、熊手、四つ葉のクローバー。<br>福を招くと言い伝えられてきたもの。"],
@@ -257,7 +259,7 @@ const dbLoad=()=>DB_META?Promise.resolve(DB_META):dataFetch("data/db.json").then
 const dbRowsBuild=()=>{const M=DB_META||{s:{},r:{},f:{}};
  return allEntries().map((e,i)=>{let grp,kind,sub,region="",src="",date="",sho="",sym="";
   if(e.fortune){grp=e.fortune.src.group;kind=e.fortune.src.cat;sub=e.fsub||"";date=(M.f||{})[e.fsub]||"";sho=e.fortune.item.theme||"";sym=e.fortune.item.motif||""}
-  else{kind=kd(e);grp=grpOf(kind);const T=TABS.find(t=>t[0]===kind),S=T&&T[2].find(x=>x[1](e));sub=S?S[0]:"";
+  else{kind=isMandala(e)?"曼荼羅":kd(e);grp=grpOf(kind);const T=TABS.find(t=>t[0]===kind),S=T&&T[2].find(x=>x[1](e));sub=S?S[0]:"";
    region=entryRegion(e)||((DB_REGION_SUB[kind]||{})[sub])||"";
    src=M.s[e.id]||"";date=M.r[e.id]||"";sho=(M.y||{})[e.id]||"";sym=dbSym(e,(M.m||{})[e.id]||"")}
   const alias=e.fortune?"":((e.facts.find(f=>f[0]==="別名")||[])[1]||"");
@@ -312,7 +314,7 @@ const dataPage=()=>{const S=dbState;
  const msg=t=>{$("dmsg").textContent=t;clearTimeout(window._dbm);window._dbm=setTimeout(()=>{const m=$("dmsg");m&&(m.textContent="")},5000)};
  $("dbcsv").addEventListener("click",()=>{const n=(window._dbList||[]).length,d=new Date(),p=x=>String(x).padStart(2,"0");
   const url=URL.createObjectURL(new Blob(["﻿"+dbTable(",")+"\r\n"],{type:"text/csv;charset=utf-8"}));
-  const a=document.createElement("a");a.href=url;a.download=`八百万図鑑_データベース_${d.getFullYear()}${p(d.getMonth()+1)}${p(d.getDate())}.csv`;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),10000);
+  const a=document.createElement("a");a.href=url;a.download=`八百万大百科_データベース_${d.getFullYear()}${p(d.getMonth()+1)}${p(d.getDate())}.csv`;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),10000);
   msg(`表示中の${n.toLocaleString()}件をCSVに書き出しました（保存されない場合は「コピー」で表計算ソフトに貼り付けられます）`)});
  $("dbcopy").addEventListener("click",async()=>{const t=dbTable("\t"),n=(window._dbList||[]).length;
   try{await navigator.clipboard.writeText(t);msg(`表示中の${n.toLocaleString()}件をコピーしました（表計算ソフトに貼り付けられます）`)}

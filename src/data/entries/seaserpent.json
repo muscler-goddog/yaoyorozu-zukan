@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "大航海時代から多くの船乗りが目撃したと記録した巨大な海の蛇です。16世紀のオラウス・マグヌスの『北方民族文化誌』には、ノルウェーの海にすみ船を襲う大海蛇が描かれています。1848年にはイギリス軍艦ディーダラス号が大きな海の生物を見たと報告し、大きな話題になりました。リュウグウノツカイなど実在の生き物の見まちがいとする説もあります。",
-"secs": [],
+"secs": [["海の怪物の記録","スウェーデンの聖職者オラウス・マグヌスの『カルタ・マリナ』（1539年）には、海の怪物たちが描かれました。1555年の著作では、船を巻きつけて襲う大海蛇が記されています。"],["グリーンランドの牧師","1734年には、ノルウェー人の牧師ハンス・エゲデが、グリーンランド沖で長い怪物を見たと書いています。正体として、リュウグウノツカイなどの深海魚が候補に挙げられています。"]],
 "rel": [["ゆかりの存在",[["ヨルムンガンド","北欧神話の大蛇","jormungandr"],["レヴィアタン","聖書の海の怪物","leviathan"]]]],
 "src": "オラウス・マグヌス『北方民族文化誌』、航海記録。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Classical European bestiary engraving style with muted colors, Sea Serpent, a colossal coiling serpent rising from stormy waves beside a 16th-century sailing ship, original design not based on any manga, anime, film or game, no text. --ar 3:4",

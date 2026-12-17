@@ -16,7 +16,7 @@
 "cards": [["光","光","幸いを招く","#e0d8c0"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "12世紀の年代記作者ヘルモルトは、バルト海沿岸のスラヴ人が宴で幸いと災いの神に祈り、災いの神を「黒い神」と呼んだと記しました。ここから、幸いをもたらす「白い神」ベロボーグがいたと考えられるようになりましたが、名前そのものを記した古い記録はほとんどなく、実際に信仰されていたかは研究者のあいだで議論があります。",
-"secs": [],
+"secs": [["白い神","ベロボーグは「白い神」を意味するスラヴの神で、善と光の神として語られます。黒い神チェルノボーグと対をなすとされ、スラヴの二元的な神話の例として知られます。"],["ヘルモルドの年代記","ベロボーグの名は、12世紀のドイツの聖職者ヘルモルドの年代記に、スラヴの人々の信仰として記されたのが、唯一の古い記録です。"]],
 "rel": [["ゆかりの存在",[["チェルノボグ","対になる神","chernobog"],["ペルーン","スラヴの雷神","perun"],["ヴェレス","スラヴの神","veles"]]]],
 "src": "ヘルモルト『スラヴ年代記』（12世紀）、近代以降の研究。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Belobog, a benevolent Slavic god of light in white robes with an elder's beard, holding a glowing lantern in a birch forest, original design not based on any manga, anime, film or game, no text. --ar 3:4",

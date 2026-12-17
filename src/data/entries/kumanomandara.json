@@ -16,7 +16,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "熊野三山の神々は、神仏習合の時代に「熊野権現」として信仰され、上皇から庶民までが熊野詣に向かいました。熊野曼荼羅には、熊野十二所権現を本地仏の姿で並べた本地仏曼荼羅、三山の社殿や那智の滝の景色を描いた宮曼荼羅や那智参詣曼荼羅などがあります。熊野比丘尼と呼ばれる女性たちは「熊野観心十界曼荼羅」を各地で絵解きし、人の一生と地獄・極楽の世界を語って熊野信仰を広めました。",
 "secs": [],
-"rel": [["ゆかりの存在",[["熊野大神（熊野三所権現）","描かれる神々","kumano"],["若一王子","五所王子の筆頭","nyakuichioji"],["阿弥陀如来","本宮の本地","amida"],["薬師如来","新宮の本地","yakushi"],["千手観音","那智の本地","senju"],["十一面観音","若一王子の本地","juichimen"],["八咫烏","熊野の神の使い","yatagarasu"]]]],
+"rel": [["ゆかりの存在",[["熊野大神（熊野三所権現）","描かれる神々","kumano"],["若一王子","五所王子の筆頭","nyakuichioji"],["阿弥陀如来","本宮の本地","amida"],["薬師如来","新宮の本地","yakushi"],["千手観音","那智の本地","senju"],["十一面観音","若一王子の本地","juichimen"],["八咫烏","熊野の神の使い","yatagarasu"]]],["ゆかりの曼荼羅",[["日本密教曼荼羅","密教","nihonmikkyomandara"]]]],
 "src": "JAANUS（日本美術建築用語辞典）「Kumano mandara」、『長秋記』、熊野三山の由緒。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese shrine mandala painting (suijaku mandara) with gold leaf and mineral pigments, the three great shrines of Kumano among deep green mountains, the tall Nachi waterfall, rows of small Buddhas on lotus seats above the shrines representing the twelve avatars, a three-legged crow, mist, deep green and gold, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","浄化"],[]],

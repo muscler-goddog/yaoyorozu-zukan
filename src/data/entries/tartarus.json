@@ -16,7 +16,7 @@
 "cards": [["淵","戒め","深い底の教え","#2a1a2a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ヘシオドスは、天から落とした青銅の金床が9日9夜かかって大地に届き、そこからさらに9日9夜落ちてようやく届く深い奈落と語ります。ゼウスはティターン神族を倒してここに閉じ込めました。原初の神としてガイアとのあいだに怪物テュポンをもうけたとされます。",
-"secs": [],
+"secs": [["青銅の金床","ヘシオドスの『神統記』には、青銅の金床を天から落とすと、九日九夜かけて大地に着き、さらに九日九夜かけてタルタロスに着くと書かれています。それほど深い奈落の底です。"],["ティタンの牢獄","ゼウスとの戦いに敗れたティタン神族は、タルタロスに閉じこめられ、青銅の門と壁で守られました。タルタロスは場所の名であると同時に、神としても語られます。"]],
 "rel": [["ゆかりの存在",[["カオス","同じ原初の神","chaos"],["ガイア","テュポンの母","gaia"],["テュポン","子","typhon"],["ハデス","冥界の王","hades"],["オリュンポス山","天界・神域","olympus"],["ハデスの冥界","冥界・死後世界","hades_world"]]]],
 "src": "ヘシオドス『神統記』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Tartarus, a deep abyss beneath the underworld personified as a shadowy primordial presence, bronze gates, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "湊川の戦いに向かう父・正成と、桜井の駅で別れたという「桜井の別れ」の話で知られます。父の死後、南朝の武将として戦い、1348年の四條畷の戦いで高師直の大軍と戦って、弟の正時とともに亡くなりました。明治時代に四條畷神社が建てられ、まつられています。",
-"secs": [],
+"secs": [["小楠公","楠木正行は、南北朝時代の武将で、楠木正成の長男です。1336年の湊川の戦いの前に、父が大楠公として戦いに向かうとき、桜井の駅で別れた逸話が、『太平記』に語られます。"],["四條畷の戦い","正行は、父の死後、後村上天皇のもとで、北朝方と戦い続けました。1348年、四條畷の戦いで、高師直の軍と戦い、弟とともに自害しました。大阪府の四條畷神社が、正行をまつっています。"]],
 "rel": [["ゆかりの存在",[["楠木正成","父","kusunoki"]]]],
 "src": "『太平記』、四條畷神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, portrait of the historical Japanese figure Kusunoki Masatsura, a young samurai of the Nanboku-cho period in armor with the chrysanthemum-and-water crest, resolute gaze, original design not based on any manga, anime, film or game, no text. --ar 3:4",

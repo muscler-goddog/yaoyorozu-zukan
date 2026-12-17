@@ -16,7 +16,7 @@
 "cards": [["宝","幸運","見つけにくい宝","#c0303a"],["開","開運","運をひらく","#c99a00"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "16世紀に南米を訪れたスペイン人たちが、額に燃える炭のように輝く宝石をもつ小さな生き物の話を書き残しました。宝石を手に入れれば富と幸運を得られるといわれましたが、捕まえた人はいないとされます。記録は少なく、正体ははっきりしません。",
-"secs": [],
+"secs": [["額に宝石を持つ獣","カーバンクルは、南アメリカの、伝承に、由来する、額に、赤い、宝石を、持つ、小さな、獣です。スペインの、記録に、登場します。"],["ヨーロッパへ","宝石の、カーバンクル（ルビーなど）と、混ざり、中世ヨーロッパの、博物誌に、伝わりました。"],["心に寄せて","額に、輝く、宝石を、持つ、小さな、姿は、見えにくい、場所に、輝きが、あることを、思わせます。"]],
 "rel": [["ゆかりの存在",[["ルビー","赤い宝石","ruby"]]]],
 "src": "16世紀のスペイン人の年代記（バルコ・センテネラ『アルゼンチナ』ほか）、ボルヘス『幻獣辞典』。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, a small mysterious furry creature with a glowing red gemstone on its forehead hiding in a misty South American forest, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["西","風の導き","西風が運ぶもの","#8ac08a"],["開","開運","運をひらく","#c99a00"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "春の訪れを告げるおだやかな西風の神です。花の女神クロリス（ローマのフローラ）を妻にしたとされ、ボッティチェリの『ヴィーナスの誕生』では、海から生まれたヴィーナスを岸へ吹き寄せる姿で描かれています。",
-"secs": [],
+"secs": [["やさしい西風","ゼピュロスは西風の神で、春をもたらすやわらかな風です。『イリアス』では、ゼピュロスがハルピュイアのポダルゲと結ばれ、アキレウスの不死の馬クサントスとバリオスが生まれたと語られます。"],["ヒュアキントスの悲劇","後世の伝承では、ゼピュロスは美少年ヒュアキントスをアポロンと争い、嫉妬のあまりアポロンの投げた円盤を風でそらして、ヒュアキントスを死なせたと語られます。その血から咲いた花がヒヤシンスです。"]],
 "rel": [["ゆかりの存在",[["エオス","母","eos"],["アイオロス","風を治める者","aeolus"],["フローラ","世界の神話","flora"]]]],
 "src": "ヘシオドス『神統記』、ホメロス『イリアス』『オデュッセイア』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, a gentle youthful winged god of the west wind scattering spring flowers, original design not based on any manga, anime, film or game, no text. --ar 3:4",

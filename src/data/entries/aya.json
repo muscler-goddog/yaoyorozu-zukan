@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "太陽神シャマシュの妻で、夜明けの光の女神です。シッパルの太陽神殿ではシャマシュとともにまつられ、「花嫁」と呼ばれて愛されました。古バビロニア時代には、女性の名前にもよく使われた身近な女神でした。",
-"secs": [],
+"secs": [["曙の女神","アヤは、メソポタミアの、女神で、太陽神シャマシュの、妻とされます。「花嫁」と呼ばれ、シッパルや、ラルサの、シャマシュ神殿で、ともに、祀られました。"]],
 "rel": [["ゆかりの存在",[["シャマシュ","夫","shamash"]]]],
 "src": "シッパルの神殿文書、バビロニアの祈祷文。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Mesopotamian relief and cylinder seal style painting with lapis lazuli and gold, Aya, a radiant dawn goddess opening the eastern gate of heaven for the sun, rose and gold light over the Euphrates, original design not based on any manga, anime, film or game, no text. --ar 3:4",

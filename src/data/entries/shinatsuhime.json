@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "風の神・志那都比古神と対になる女神とされます。『日本書紀』では、イザナギが国を覆う朝霧を吹き払った息から生まれた風の神の名として「級長戸辺命、またの名は級長津彦命」と記され、もとは一柱の神の二つの名とも読めます。のちの神社の伝えでは男神・志那都比古神と女神・志那都比売神の二柱とされ、龍田大社では天御柱命・国御柱命としてまつられて、作物を風の害から守る龍田の風神祭が行われてきました。",
-"secs": [],
+"secs": [["風の神","志那都比売神は、風を、司る、女神で、志那都比古神と、ともに、風の、神として、祀られます。"],["龍田の風神祭","奈良の、龍田大社では、古くから、風の、神を、祀る、風神祭が、行われ、『日本書紀』にも、風神の、祭の、記録が、あります。祝詞には、天御柱命と、国御柱命の、名で、風の、神が、現れます。風を、神として、敬う、気持ちは、作物の、実りを、願う、素朴な、祈りです。"]],
 "rel": [["ゆかりの存在",[["志那都比古神","対になる風の神","shinatsuhiko"],["伊邪那岐命","息から生まれた","izanagi"]]]],
 "src": "『日本書紀』神代紀、『延喜式』祝詞（龍田風神祭）、龍田大社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, Shinatobe, a graceful wind goddess with flowing scarves and long hair swept by the wind over autumn fields and maple trees of Tatsuta, original design not based on any manga, anime, film or game, no text. --ar 3:4",

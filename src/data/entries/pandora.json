@@ -16,7 +16,7 @@
 "cards": [["望","希望","最後に残るもの","#c08a6a"],["未","未来","これからを照らす","#4a6fb5"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "プロメテウスが人間に火を与えたことに怒ったゼウスが、ヘパイストスに土と水からつくらせた最初の女性です。神々からさまざまな贈りものを授けられ、エピメテウスの妻になりました。開けてはならない壺（のちに「箱」と伝わる）を開けたため、世界に災いが広がり、中には「希望」だけが残ったと語られます。",
-"secs": [],
+"secs": [["壺であって箱ではない","ヘシオドスの『仕事と日』では、最初の女性パンドラが開けたのは「壺（ピトス）」です。「箱」という言い方は、16世紀の人文学者エラスムスの翻訳による誤りから広まったとされます。"],["壺に残ったもの","壺から、あらゆる災いが飛び出したあと、壺の口に「希望（エルピス）」だけが残ったと語られます。希望が災いの一つなのか、慰めなのかは、古くから議論されてきました。"]],
 "rel": [["ゆかりの存在",[["プロメテウス","夫の兄","prometheus"],["ヘパイストス","つくった神","hephaestus"],["ゼウス","命じた神","zeus"],["スペス","世界の神話","spes"]]]],
 "src": "ヘシオドス『仕事と日』『神統記』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Pandora, a beautiful first woman crafted by the gods opening a large ancient jar, troubles flying out as a small light of hope remains inside, original design not based on any manga, anime, film or game, no text. --ar 3:4",

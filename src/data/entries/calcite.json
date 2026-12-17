@@ -16,7 +16,7 @@
 "cards": [["活","活力","元気","#e86a10"],["浄","浄化","すっきりさせる","#2f6fd6"],["集","集中力","勉強の守り","#2f6fd6"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "炭酸カルシウムの鉱物で、石灰岩や大理石の主な成分です。貝殻やサンゴの骨格も同じ成分でできています。透明な結晶を通して見ると物が二重に見える「複屈折」が有名で、アイスランド産の透明なものは光学機器にも使われてきました。モース硬度3の基準になっている鉱物です。",
-"secs": [],
+"secs": [["もっとも身近な鉱物","方解石（カルサイト）は、炭酸カルシウムの鉱物で、石灰岩や大理石の主成分です。モース硬度は3で、塩酸をかけると、泡を出して溶けることでも見分けられます。"],["二重に見える","透明な結晶（アイスランドスパー）は、文字を下に置くと、二重に見える「複屈折」が、はっきり見られます。光の性質の研究にも、歴史的に、使われてきました。"]],
 "rel": [["ゆかりの石",[["アラゴナイト","同じ成分で結晶のしくみが違う","aragonite"],["珊瑚","同じ炭酸カルシウムの骨格","coral"],["真珠","同じ炭酸カルシウムの宝石","pearl"]]]],
 "src": "鉱物学の資料（mindat.org、Wikipedia 英語版・日本語版など）。石の意味はパワーストーンとしての言い伝え（クリスタルヒーリングの書籍など）。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a clear rhombohedral calcite crystal showing double refraction beside orange calcite pieces, original design not based on any manga, anime, film or game, no text. --ar 3:4",

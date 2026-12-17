@@ -16,7 +16,7 @@
 "cards": [["戒","戒め","禁じられたものに近づかない","#5a4a3a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "アメリカ先住民ナバホの伝承で、禁じられた悪しき呪術を使い、コヨーテやオオカミなどの動物に姿を変える者です。ナバホ語では「四つ足で行く者」と呼ばれます。ナバホの人々にとっては今も身近な禁忌で、外の人に軽々しく語るべきではない話とされている点に注意が必要です。",
-"secs": [],
+"secs": [["語られない存在","ナバホの人々のあいだで、スキンウォーカー（イー・ナアルドローシ）は、むやみに話題にしてはならない存在とされています。その名を口にすることをさける人も多く、軽々しく扱うべきではない伝承です。"],["現代のイメージ","アメリカの大衆文化では、1990年代から、スキンウォーカーが怪物として描かれるようになりました。しかしこれは、ナバホの伝承の本来の意味とは異なると、指摘されています。"]],
 "rel": [["ゆかりの存在",[["狼男","動物に変わる者","werewolf"]]]],
 "src": "ナバホの伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, A shadowy figure partially wrapped in a coyote hide silhouetted against a red desert mesa under stars, mysterious and respectful, no religious symbols, original design not based on any manga, anime, film or game, no text. --ar 3:4",

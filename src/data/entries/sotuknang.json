@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ホピの伝承に登場する天の神で、20世紀初めの民族誌にも、雲や雨、稲妻をもたらす天の存在として記録されています。『ホピの書』では、創造主タイオワの命令で世界をつくり、くもの女神に命を吹きこませた甥として語られますが、この部分の語りがどこまで伝統的なものかには議論があります。",
-"secs": [],
+"secs": [["創造の代行者","ソトゥクナンは、ホピの、神話で、創造主タワの、甥と、され、世界の、創造を、実行する、神です。人間が、道を、誤るたびに、世界を、作り直す、物語が、語られます。"],["心に寄せて","やり直す、ことが、許される、物語は、失敗しても、また、始められると、静かに、励ましてくれます。"]],
 "rel": [["ゆかりの存在",[["タワ","同じホピの太陽の精霊","tawa"],["スパイダー・ウーマン","ともに人間をつくったとされる女神","spiderwoman"]]]],
 "src": "A. M. スティーヴン『ホピ日誌』、フランク・ウォーターズ『ホピの書』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Respectful painting inspired by Native American ledger art and natural landscapes, Sotuknang, a sky deity among towering storm clouds and lightning above the Hopi mesas, stars appearing, original design not based on any manga, anime, film or game, no text. --ar 3:4",

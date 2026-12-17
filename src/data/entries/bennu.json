@@ -16,7 +16,7 @@
 "cards": [["再","再生","何度でものぼる日","#c06a3a"],["開","開運","運をひらく","#c99a00"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "世界のはじめ、原初の水から現れた丘に最初にとまった鳥とされ、太陽神の魂とも考えられました。毎朝のぼる太陽のように再生をくり返す鳥で、ヘロドトスが伝えたフェニックスの話のもとになったといわれます。",
-"secs": [],
+"secs": [["再生を象徴する鳥","ベンヌは、古代エジプトの太陽神の町ヘリオポリスの神話に登場します。エジプト語の「昇る」を意味する言葉と結びつき、毎日昇る太陽の再生を表しました。『死者の書』第83章には、死者がベンヌに変身する呪文が記されています。"],["ベンベン石","ヘリオポリスの神殿には、世界の始まりに最初の光が当たった丘を表す「ベンベン石」があり、ベンヌはその上にとまる鳥とされました。のちにピラミッドの先端の形に影響を与えたと考えられています。"]],
 "rel": [["ゆかりの存在",[["フェニックス","のちの不死鳥伝説","phoenix"],["ラー","太陽神","ra"],["アトゥム","創造神","atum"]]]],
 "src": "古代エジプトの神殿碑文・『死者の書』、大英博物館・メトロポリタン美術館の収蔵品解説。ヘロドトス『歴史』巻2。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, ancient Egyptian art style painting with gold and lapis, Bennu, a sacred golden heron with long crest feathers standing on a benben stone at sunrise, original design not based on any manga, anime, film or game, no text. --ar 3:4",

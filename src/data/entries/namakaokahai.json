@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ハワイの伝承で、火の女神ペレの姉にあたる海の女神です。故郷のタヒチからペレを追い、ペレが島々に火口を掘るたびに海水で火を消しました。最後にはマウイ島でペレの体を引き裂き、ペレはハワイ島のキラウエアの神となったと語られます。",
-"secs": [],
+"secs": [["海の女神","ナマカオカハイは、ハワイの、海の女神で、火山の、女神ペレの、姉と、語られます。ペレと、対立する、物語が、知られます。"],["火と海","溶岩が、海に、触れて、冷え固まる、情景は、二人の、女神の、争いと、説明されることが、あります。姉妹の、争いは、近しい、関係でこそ、すれ違う、難しさを、語っているようです。"]],
 "rel": [["ゆかりの存在",[["ペレ","妹","pele"],["ヒイアカ","妹","hiiaka_moon"],["カポ","姉妹","kapo"]]]],
 "src": "ハワイの口承（ペレとヒイアカの物語）、N. B. エマーソン『ペレとヒイアカ』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Hawaiian volcanic landscape painting with tropical light, Namakaokahai, a powerful Hawaiian sea goddess commanding towering waves against glowing lava cliffs, original design not based on any manga, anime, film or game, no text. --ar 3:4",

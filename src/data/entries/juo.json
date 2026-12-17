@@ -16,7 +16,7 @@
 "cards": [["省","ふりかえり","日々の行いを見直す","#8a2a2a"],["厄","厄除け","災いを遠ざける","#5a6a8a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "中国で道教の冥界の考えと仏教が結びついて生まれた信仰で、亡くなった人は初七日から三回忌まで、十人の王の前で順に裁きを受けるとされます。日本では各王に本来の姿（本地仏）があてられ、追善供養の日に十三の仏をまつる「十三仏」の信仰へと広がりました。",
-"secs": [],
+"secs": [["死後の裁き","十王は、死者が冥界で出会うとされる、十人の裁判官の王です。中国で、唐の末ごろから、仏教と道教の考えが重なって整い、日本にも伝わりました。"],["追善供養の日","初七日に秦広王、二七日に初江王、三七日に宋帝王、四七日に五官王、五七日に閻魔王、六七日に変成王、七七日に泰山王が、それぞれ裁くとされます。さらに、百か日は平等王、一周忌は都市王、三回忌は五道転輪王が、受け持つとされ、法要の日取りの由来になりました。"]],
 "rel": [["ゆかりの存在",[["閻魔大王","五番目の王","enma"],["奪衣婆","三途の川の老婆","datsueba"],["十三仏","供養の仏たち","jusanbutsu"],["地蔵菩薩","閻魔王の本地仏","jizo"],["司命・司録","天部","shimyoshiroku"],["倶生神","天部","kushojin"],["孟婆","世界の神話","mouba"],["八大地獄","地獄・刑罰世界","hachidai"],["中有","狭間・境界領域","chuu"]]]],
 "src": "『地蔵菩薩発心因縁十王経』、十三仏信仰の資料、各寺院の十王図。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, ten solemn kings of the underworld in Chinese official robes and caps seated at judgment desks, scrolls and brushes, dignified rather than frightening, original design not based on any manga, anime, film or game, no text. --ar 3:4",

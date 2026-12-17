@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "冥界を流れる川で、その水を飲むと生前の記憶を忘れます。プラトンやウェルギリウスは、生まれ変わる魂がレーテーの水を飲み、前の人生を忘れて再び生まれると語りました。",
-"secs": [],
+"secs": [["忘却の川","レーテー川は、ギリシャ神話の、冥界を流れる川で、その水を飲むと、記憶を失います。プラトンの『国家』第10巻のエルの物語では、生まれ変わる魂が、「アメレスの川」の水を、飲んで、前世を忘れます。"],["ウェルギリウス","ウェルギリウスの『アエネーイス』第6巻でも、新しい生を、受ける魂が、レーテーの水を飲んで、前世を忘れると、語られます。"]],
 "rel": [["ゆかりの存在",[["ステュクス川","同じ冥界の川","styx_river"]]]],
 "src": "プラトン『国家』第10巻、ウェルギリウス『アエネーイス』第6歌。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a gently flowing silver river with soft mist and sleepy light, Greek underworld, original design not based on any manga, anime, film or game, no text. --ar 3:4",

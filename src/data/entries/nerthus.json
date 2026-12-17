@@ -16,7 +16,7 @@
 "cards": [["和","平和","争いをやめる日","#5a7a3a"],["健","健康","心と体","#3f9b3a"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "タキトゥスが伝える、北の海の島の森にまつられた大地の女神です。女神をのせた布で覆われた車が牝牛に引かれて村々をめぐるあいだ、人々は戦をやめ武器をしまって平和を祝いました。祭りのあとに車と女神を湖で洗った奴隷は、湖にのまれたと記されています。名前が北欧神話のニョルズと同じ語源と考えられています。",
-"secs": [],
+"secs": [["ゲルマンの大地の女神","ネルトゥスは、タキトゥスの『ゲルマーニア』第40章に記された、ゲルマン人の女神です。ランゴバルディ人などの諸部族が、「母なる大地（テッルス・マーテル）」として信仰していたと書かれています。"],["湖の儀式","タキトゥスによれば、大洋の島に聖なる森があり、そこに、布で覆われた神の車が置かれていました。神官が女神の訪れを感じとると、牝牛が車を引き、人びとは武器を置いて祝宴を開きます。儀式のあと、車と布、女神自身は秘密の湖で洗い清められました。それを手伝った奴隷は、湖に沈められたと記されます。"]],
 "rel": [["ゆかりの存在",[["ニョルズ","名前のつながる神","njord"],["フレイ","豊穣の神","freyr"],["フレイヤ","豊穣の女神","freyja"]]]],
 "src": "タキトゥス『ゲルマニア』40章。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Epic Nordic mythological scene, Nerthus, an earth mother goddess hidden in a veiled sacred wagon drawn by white cows through a peaceful Germanic forest, original design not based on any manga, anime, film or game, no text. --ar 3:4",

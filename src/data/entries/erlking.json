@@ -16,7 +16,7 @@
 "cards": [["守","守り","大切な人を守る","#3a4a4a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "ゲーテの詩『魔王』に登場する森の王で、嵐の夜に馬で駆ける父の腕の中の子どもに甘い言葉で呼びかけ、連れ去ってしまいます。シューベルトの歌曲で広く知られています。もとはデンマークの民謡の「妖精の王」で、ヘルダーがドイツ語に訳すときに「ハンノキの王」となったと言われます。",
-"secs": [],
+"secs": [["ゲーテの詩","『魔王』（エルケーニッヒ）は、ゲーテが1782年に書いた詩で、父親が馬に乗って、病の子を抱いて夜の森を駆ける物語です。子どもには魔王の誘いが聞こえますが、父親には聞こえません。"],["シューベルトの歌曲","1815年、18歳のシューベルトがこの詩に曲をつけました。語り手、父、子、魔王の四つの声を、一人の歌手が歌い分ける、ドイツ歌曲の代表作です。"]],
 "rel": [["ゆかりの存在",[["エルフ","妖精の王の民","elf"],["デュラハン","夜に駆ける死の使い","dullahan"]]]],
 "src": "ヘルダー『民謡集』（1778年）、ゲーテ『魔王』（1782年）、シューベルト『魔王』（1815年）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Erlking, a pale crowned forest king with a trailing mist-like cloak reaching toward a father on horseback carrying his child through a stormy night forest, original design not based on any manga, anime, film or game, no text. --ar 3:4",

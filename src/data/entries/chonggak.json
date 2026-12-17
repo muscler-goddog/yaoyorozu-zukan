@@ -16,7 +16,7 @@
 "cards": [["慰","慰め","思いを受けとめる","#5a5a7a"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "朝鮮半島では、結婚しないまま亡くなった人は思いを残し、鬼神（クィシン）となって祟ると考えられてきました。未婚の若い男の霊が総角鬼神で、未婚の女の霊（処女鬼神）と並んで恐れられました。そのため、亡くなった者どうしの結婚式をあげて霊を慰める習わしがありました。",
-"secs": [],
+"secs": [["独身の男の霊","チョンガク鬼神は、朝鮮半島の伝承で、結婚しないまま亡くなった、若い男の霊です。「チョンガク」は、結婚前の男性が、髪を、編んで垂らす様子から、独身の男性を、指す言葉です。"],["慰める儀礼","未婚で亡くなった者は、祖先として祀られず、恨みを残す存在とされました。これらを、慰めるために、「死後婚」の儀礼が、行われることもあります。"]],
 "rel": [],
 "src": "朝鮮半島の民間信仰（巫俗）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Chonggak gwisin, a melancholy ghost of a young unmarried Korean man with braided hair in pale clothes beneath a willow at dusk, original design not based on any manga, anime, film or game, no text. --ar 3:4",

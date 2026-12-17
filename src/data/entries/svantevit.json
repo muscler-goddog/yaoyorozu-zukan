@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "12世紀のデンマークの歴史家サクソ・グラマティクスが記録した、リューゲン島アルコナの神殿の神です。四つの頭をもつ大きな像が角の杯を手にしており、毎年その杯の酒がどれだけ減ったかで翌年の実りを占いました。神殿には白い馬が飼われ、戦いの前には槍の間を歩かせて吉凶を占ったといいます。",
-"secs": [],
+"secs": [["アルコナの神殿","ドイツ北部のリューゲン島のアルコナにあった神殿に、四つの頭をもつスヴァントヴィト像がまつられていました。右手には酒の角杯を持ち、毎年の収穫を占う儀式に使われたと、サクソ・グラマティクスが記しています。"],["神殿の最後","1168年、デンマーク王ヴァルデマー1世と司教アブサロンが、アルコナを攻めて神殿を壊しました。スラヴの異教の中心の一つが、この年に姿を消しました。"]],
 "rel": [["ゆかりの存在",[["トリグラフ","西スラヴの多頭の神","triglav"],["ペルーン","スラヴの雷神","perun"]]]],
 "src": "サクソ・グラマティクス『デンマーク人の事績』第14巻。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Slavic folk art painting with rich embroidery colors, Svantevit, a towering four-faced Slavic god statue holding a horn of mead in a wooden temple at Arkona, white horse, original design not based on any manga, anime, film or game, no text. --ar 3:4",

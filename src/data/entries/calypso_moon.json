@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "テティスと同じ軌道上で、テティスの後方を回る小さなトロヤ衛星です。名前はホメロスの『オデュッセイア』で、英雄オデュッセウスを7年間島に引きとめたニンフのカリュプソにちなみます。",
-"secs": [],
+"secs": [["土星の二つの仲間","カリプソは、土星の衛星テティスの軌道上で、60度後ろを回る小さな衛星です。同じ軌道に、60度先を回るテレストもいます。このような位置を、「ラグランジュ点」と呼びます。"],["『オデュッセイア』のニンフ","名前は、ギリシャ神話で、オデュッセウスを7年間ひきとめた島のニンフ、カリュプソにちなみます。"]],
 "rel": [["ゆかりの存在",[["土星","まわりを回る天体","saturn"],["テティス","同じ軌道の衛星","tethys_moon"],["テレスト","対になる衛星","telesto_moon"]]]],
 "src": "NASA「Moons: Facts」、国際天文学連合（IAU）の命名、ギリシャ・ローマ神話ほか。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, a small bright moon Calypso trailing the icy moon Tethys along its orbit around Saturn, original design not based on any manga, anime, film or game, no text. --ar 3:4",

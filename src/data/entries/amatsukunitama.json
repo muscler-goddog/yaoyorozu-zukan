@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "葦原中国（地上の世界）を平定するために高天原から遣わされた天若日子の父神です。『古事記』では、天若日子が亡くなったとき、天にいる父の天津国玉神や妻子が地上に降りて来て、喪屋を作って嘆き悲しんだと語られます。",
-"secs": [],
+"secs": [["天若日子の父","天津国玉神は、『古事記』『日本書紀』の、葦原中国の、平定の、段に、登場する、神です。天若日子（天稚彦）の、父と、されます。"],["天若日子の物語","高天原から、葦原中国に、遣わされた、天若日子は、大国主神の、娘、下照比売と、結ばれ、八年間、報告を、しませんでした。のちに、返し矢に、当たって、亡くなり、父の、天津国玉神が、嘆いて、喪屋を、作った、と、語られます。"],["心に寄せて","子を、亡くした、親の、悲しみは、時代を、問わず、深いもの。喪の、場面に、静かに、寄り添った、古い、物語に、人の、心の、変わらなさを、感じます。"]],
 "rel": [["ゆかりの神",[["天若日子","子","amenowakahiko"],["下照比売","子の妻","shitateru"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Amatsukunitama, a sorrowful heavenly father deity descending through clouds to mourn his son at a mourning hall, birds gathered, original design not based on any manga, anime, film or game, no text. --ar 3:4",

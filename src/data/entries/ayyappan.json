@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "シヴァとヴィシュヌの女性の姿モーヒニーのあいだに生まれたとされる神で、女魔神マヒシーを倒したと語られます。サバリマラ寺院への巡礼には毎年数千万人が訪れ、巡礼者は黒い衣を着て41日間身を清めてから山に登ります。",
 "secs": [["十八の聖なる階段","サバリマラ寺院の本堂へ続く「十八の聖なる階段（パティネッタンパディ）」は、41日間の修行を終え、頭に供物の袋をのせた巡礼者だけが登れます。"],["マカラヴィラック","毎年1月の太陽の祭日マカラ・サンクランティには、サバリマラ近くの山上で、アイヤッパンの出現を示すとされる光「マカラヴィラック」が見られ、多くの巡礼者が集まります。"]],
-"rel": [["ゆかりの存在",[["シヴァ","父","shiva"],["ヴィシュヌ","母（モーヒニー）","vishnu"]]]],
+"rel": [["ゆかりの存在",[["シヴァ","父","shiva"],["ヴィシュヌ","母（モーヒニー）","vishnu"],["モーヒニー","日本の神","mohini"]]]],
 "src": "サバリマラ寺院の伝承、ケーララ州の民間信仰。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Ayyappan, a youthful serene Hindu god seated in a yogic posture with a band around his knees, on a forested mountain shrine, tiger nearby, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","浄化"],[]],

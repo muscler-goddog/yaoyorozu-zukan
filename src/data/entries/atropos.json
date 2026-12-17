@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["安","受けとめる力","終わりを受けいれる","#5a4a7a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "運命の三女神モイライの一人で、命の糸をはさみで断ち切るとされます。名前は「変えることのできない者」という意味で、だれも逃れられない運命の終わりをあらわします。",
-"secs": [],
+"secs": [["変えられない者","アトロポスは、運命の三女神モイライの一人で、名は「変えることのできない者」を意味します。ラケシスが定めた糸の長さに従って、その糸を切り、命を終わらせる役を担います。"],["ヘシオドスの系譜","ヘシオドスの『神統記』には、モイライはゼウスとテミスの娘であるという系譜と、夜の女神ニュクスの娘であるという系譜の、二つが記されています。神々でさえ運命には従うという思想を、この違いが映しています。"]],
 "rel": [["ゆかりの存在",[["モイライ","運命の三女神","moirai"],["クロト","姉妹","clotho"],["ラケシス","姉妹","lachesis"]]]],
 "src": "ヘシオドス『神統記』、プラトン『国家』10巻。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Atropos, a solemn veiled woman of fate holding shears beside a glowing thread, dignified not frightening, original design not based on any manga, anime, film or game, no text. --ar 3:4",

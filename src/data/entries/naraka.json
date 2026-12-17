@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "ヒンドゥー教では、ヤマの使いに連れられた死者が、生前の行いに応じた期間だけ罰を受ける世界とされます。仏教では地獄の語源になりました。罰は永遠ではなく、終われば次の生へ進むとされる点が特徴です。",
-"secs": [],
+"secs": [["インドの地獄","ナラカは、サンスクリット語で、地獄を意味します。ヒンドゥー教、仏教、ジャイナ教などで、悪い行いをした者が、死後に、苦しみを受ける世界とされます。"],["閻魔","ヒンドゥー教では、死者の王ヤマ（閻魔）が、死者の生前の行いを、裁くとされます。仏教の地獄は、中国で、道教や、儒教の影響を、受けて、日本の地獄のイメージに、つながりました。"]],
 "rel": [["ゆかりの存在",[["ヤマ","主","yama"],["閻魔大王","仏教での姿","enma"],["八大地獄","仏教の地獄","hachidai"]]]],
 "src": "プラーナ文献、『マヌ法典』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a dark infernal landscape with iron rivers and fiery pits, Indian miniature painting style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

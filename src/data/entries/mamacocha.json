@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アンデスの海と湖の母神で、インカの時代の記録によると、海岸の人々はママ・コチャに祈って魚がよくとれることや海が荒れないことを願いました。すべての水のもとと考えられ、山の泉や湖ともつながるものとされました。",
-"secs": [],
+"secs": [["海の母","ママ・コチャは、インカの、神話で、海の、女神です。「母なる、湖（海）」を、意味する、名で、漁の、安全や、豊かな、恵みを、祈られました。"],["インカの大地","海岸の、人々が、特に、敬い、太陽神インティ、大地の、母パチャママとともに、語られます。"],["心に寄せて","海を、母と、呼ぶ、まなざしは、与えられるだけでなく、守りたいという、気持ちを、育てます。"]],
 "rel": [["ゆかりの存在",[["パチャママ","大地の母神","pachamama"],["インティ","太陽神","inti"]]]],
 "src": "ガルシラーソ『インカ皇統記』、植民地期の宗教記録。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Andean colonial-era painting style with gold and textile patterns, Mama Qucha, an Andean sea mother goddess rising from the Pacific waves with fish and reed boats, calm blue sea, original design not based on any manga, anime, film or game, no text. --ar 3:4",

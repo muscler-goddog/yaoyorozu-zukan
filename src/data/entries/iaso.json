@@ -16,7 +16,7 @@
 "cards": [["癒","回復","心身の回復","#6ab0a0"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "医神アスクレピオスの娘たちの一人です。病気からの回復をつかさどる女神です。古代の医師の誓い「ヒポクラテスの誓い」の冒頭で、アポロン、アスクレピオス、ヒュギエイアとともに名前をあげて誓われています。",
-"secs": [],
+"secs": [["回復の女神","イアソーは、医神アスクレピオスの娘で、病からの「回復」をつかさどります。姉妹のヒュギエイア（健康）、パナケイア（万能の癒やし）とともに、アスクレピオスの神殿でまつられました。"],["イアソンとの違い","名前の似た英雄イアソンとは別の存在です。イアソーの名は「治す」という言葉に由来し、イアソンの名も同じ語源を持つという説があります。"]],
 "rel": [["ゆかりの存在",[["アスクレピオス","父","asclepius"],["ヒュギエイア","姉妹","hygieia"],["パナケイア","姉妹","panacea"]]]],
 "src": "「ヒポクラテスの誓い」、パウサニアス『ギリシア案内記』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Iasō, a gentle healing goddess daughter of Asclepius holding a bowl of medicine and herbs, soft green light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "久米氏の祖神とされる神です。『古事記』では天孫降臨の場面で、天忍日命と並んで武装し、邇邇芸命の先導をしたと語られます。『日本書紀』の一書では天槵津大来目の名で、天忍日命に率いられたとされます。神武天皇の東征では、子孫の久米部が活躍します。",
-"secs": [],
+"secs": [["久米氏の祖","天津久米命は、『古事記』で、天孫ニニギが高千穂へ降るとき、天忍日命とともに、先頭に立って随行した神です。久米直らの祖先とされます。"],["武装した供","『古事記』によれば、二柱の神は、靫（矢を入れる道具）を背負い、頭槌の太刀を腰に帯び、弓矢を持って、天孫の前に立ちました。軍事を担う氏族の始まりを語る場面です。"]],
 "rel": [["ゆかりの神",[["天忍日命","ともに先導した神","amenooshihi"],["邇邇芸命","先導した天孫","ninigi"]]]],
 "src": "『古事記』（712年）、『日本書紀』（720年）。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Amatsukume, a fierce heavenly guard in ancient armor with bow and sword walking beside another warrior through clouds before the heavenly grandson, original design not based on any manga, anime, film or game, no text. --ar 3:4",

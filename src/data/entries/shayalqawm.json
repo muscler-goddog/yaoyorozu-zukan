@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "名前は「民の伴い手」を意味し、砂漠を行く隊商や兵士を守る神として崇められました。シリアのパルミラで見つかった碑文には「酒を飲まない、よき報いを与える神」と記されています。伝わる話は多くありませんが、碑文から砂漠の民の守り神だったことが分かります。",
-"secs": [],
+"secs": [["隊商の守り神","シャイ・アル・カウム（シャイ・ハ・カウム）は、ナバテアや、シリアの、砂漠で、祀られた、隊商の、守護神です。名は、「民の、導き手」といった、意味に、解されます。碑文に、「ぶどう酒を、飲まない、善き、神」と、記される、と、いわれます。長い、旅の、無事を、願う、気持ちは、時代を、超えて、変わりません。"]],
 "rel": [["ゆかりの存在",[["ドゥシャラ","ナバテアの主神","dushara"]]]],
 "src": "パルミラ・ナバテアの碑文。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Painting inspired by ancient Arabian stone reliefs and desert landscapes, Shay al-Qawm, a guardian god walking beside a desert caravan of camels under starry skies, no wine cup, original design not based on any manga, anime, film or game, no text. --ar 3:4",

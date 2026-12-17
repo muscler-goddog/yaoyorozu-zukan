@@ -16,7 +16,7 @@
 "cards": [["花","どこでも成功","花言葉","#6ab0f0"],["未","未来","これからを照らす","#4a6fb5"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": "花の意味や花言葉は、神話・宗教・民間の言い伝えや、のちの時代に広まった解釈によるもので、地域や資料によって異なります。",
 "lead": "ネモフィラは春に咲く花です。丘一面を青く染める景色で知られる。北アメリカ原産。花言葉は「どこでも成功、可憐」などといわれますが、花言葉は国や資料によってさまざまです。",
-"secs": [],
+"secs": [["森を愛する花","ネモフィラは、ギリシャ語の「森（ネモス）」と「愛する（フィレオ）」を組み合わせた名前で、林のふちの木陰に咲く花に由来します。"]],
 "rel": [],
 "src": "植物図鑑、各地の民間の言い伝え。",
 "prompt": "Delicate botanical watercolor painting with soft light, vast blue nemophila hills under a clear spring sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",

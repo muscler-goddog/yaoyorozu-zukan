@@ -16,7 +16,7 @@
 "cards": [],
 "gnote": {"$ref":"DNOTE"},
 "lead": "18世紀ごろに広まった魔術書『真正奥義書』に出てくる悪魔で、財宝や富を司るとされます。ルシファーに愛されている悪魔で、呼び出した者に富を与え、隠された宝を見つけさせると書かれています。伝わる記述は魔術書の短い説明にほぼかぎられます。",
-"secs": [],
+"secs": [["財宝の悪魔","クラウネヒは、魔術書『グリモリウム・ヴェルム』や、『ファウスト博士の、地獄の、強制』に、名が、挙がる、悪魔で、富や、財宝に、関わる、力を、持つと、されます。"],["伝承","呼び出した、人に、金銭を、もたらす、と、される、一方、代償が、あると、語られます。"],["心に寄せて","お金への、不安は、誰にでも、あります。足りないものより、ある、ものに、目を向ける、余裕を、持ちたくなります。"]],
 "rel": [["ゆかりの存在",[["ルシファー","仕えるとされる堕天使","lucifer"],["マモン","富の悪魔","mammon"]]]],
 "src": "『真正奥義書（グリモリウム・ウェルム）』。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Clauneck, a demon in rich robes uncovering a chest of buried treasure by candlelight in a cellar, original design not based on any manga, anime, film or game, no text. --ar 3:4",

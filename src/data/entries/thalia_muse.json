@@ -16,7 +16,7 @@
 "cards": [["喜","喜劇","才能を伸ばす","#e0a040"],["学","学業","知恵と学び","#2f6fd6"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "記憶の女神ムネモシュネとゼウスの九人の娘ムーサの一人です。それぞれの受けもちはローマ時代以降に定まったもので、タレイアは喜劇をつかさどり、喜劇の仮面をもつ姿で表されます。",
-"secs": [],
+"secs": [["喜劇と牧歌のムーサ","タレイアは喜劇と牧歌をつかさどるムーサで、名は「花ひらく者」を意味します。笑う仮面と、羊飼いの杖、またはツタの冠をもつ姿で表されます。"],["人を笑わせる力","古代ギリシャの喜劇は、アリストファネスの作品に代表されるように、権力者を笑い飛ばす力がありました。笑いもまた、人の暮らしを支える大切な贈り物として、ムーサに結びつけられました。"]],
 "rel": [["ゆかりの存在",[["ムーサ（ミューズ）","九人のムーサ","muses"],["ムネモシュネ","母","mnemosyne"],["アポロン","ムーサを率いる神","apollo"]]]],
 "src": "ヘシオドス『神統記』、ローマ時代以降の図像。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ancient Greek mythological figure, Thaleia, the Muse of 喜劇, an elegant Greek goddess holding 喜劇の仮面, laurel wreath, soft classical light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["和","調和","心をととのえる","#3f9b8a"],["絆","信頼","人と人をつなぐ","#4ab0a8"],["決","穏やかな決断","迷いを断つ","#2f6fd6"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "1902年にマダガスカルで見つかった鉱物で、透明な宝石質のものはとても少なく、希少な宝石の一つです。見る角度によって青、緑、無色と色が変わって見えます。名前はマダガスカルの自然を研究したフランスの博物学者アルフレッド・グランディディエにちなみます。",
-"secs": [],
+"secs": [["マダガスカルの青緑","グランディディエライトは、マグネシウム、アルミニウム、ホウ素を含むケイ酸塩鉱物で、1902年に、フランスの鉱物学者ラクロワが、マダガスカルで発見しました。名は、マダガスカル研究者アルフレッド・グランディディエに由来します。"],["希少な宝石","宝石として使える、透明で、美しい青緑のものは、非常に希少です。モース硬度は7.5ほどです。"]],
 "rel": [["ゆかりの石",[["アクアマリン","青緑の宝石","aquamarine"],["ラリマー","海の色の石","larimar"]]]],
 "src": "鉱物学の資料（mindat.org、Wikipedia 英語版・日本語版など）。石の意味はパワーストーンとしての言い伝え（クリスタルヒーリングの書籍など）。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a translucent blue-green grandidierite cabochon with soft inner glow, original design not based on any manga, anime, film or game, no text. --ar 3:4",

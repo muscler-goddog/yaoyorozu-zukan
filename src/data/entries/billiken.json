@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"ENGNOTE"},
 "lead": "1908年、アメリカの女性美術家フローレンス・プリッツが夢に見た姿をもとにデザインした「物事のあるべき姿の神」で、世界中で幸運のお守りとして流行しました。日本には明治の終わりに伝わり、大阪の通天閣の展望台にまつられた像は、足の裏をなでると願いがかなうとして人気を集めています。神話や宗教に由来する神ではなく、近代に生まれた縁起物です。",
-"secs": [],
+"secs": [["アメリカ生まれの神","ビリケンは、1908年に、アメリカ・シカゴの女性美術家フローレンス・プリッツが、夢で見た姿をもとに、考案した「幸福の神」の像です。とがった頭と、つり上がった目、にこやかな顔をしています。"],["日本へ","明治末に、日本へ伝わり、大阪の遊園地ルナパークに、まつられました。のちに、通天閣の、ビリケン像が、有名になり、足の裏をなでると、福が訪れるといわれて、多くの人が訪れています。"]],
 "rel": [["ゆかりの存在",[["招き猫","商売繁盛の縁起物","manekineko"],["恵比寿","商売繁盛の神","ebisu"]]]],
 "src": "フローレンス・プリッツの意匠登録（1908年）、通天閣の資料。",
 "prompt": "Sacred fantasy painting in Japanese nihonga and watercolor style, Billiken, a smiling seated figure with a pointed head and upturned eyes, golden statue on a pedestal in a nostalgic Osaka tower observatory, original design not based on any manga, anime, film or game, no text. --ar 3:4",

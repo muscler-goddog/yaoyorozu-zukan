@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "葛洪の『神仙伝』に登場する美しい仙女で、「東の海が三度桑畑に変わるのを見た」と語ったことから、「滄海桑田」（世の中の大きな移り変わり）という言葉が生まれました。手には鳥の爪のような長い爪があり、背中をかいてもらいたいと思った人の話が残ります。西王母の誕生祝いに霊芝でつくった酒を献じたという「麻姑献寿」は、女性の長寿祝いの絵として親しまれました。",
-"secs": [],
+"secs": [["蒼海桑田の仙女","麻姑は、中国の、道教の、女の、仙人です。鳥の、爪のように、長い、爪を、持つと、語られます。"],["滄海桑田","『神仙伝』によれば、麻姑は、東の、海が、三度、桑畑に、変わるのを、見たと、語り、これが、「滄海桑田」の、故事に、なりました。時の、流れの、大きさを、思うと、目の前の、悩みが、少し、小さく、見えてきます。"]],
 "rel": [["ゆかりの存在",[["西王母","誕生祝いを捧げた女神","seioubo"]]]],
 "src": "葛洪『神仙伝』、顔真卿「麻姑仙壇記」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Traditional Chinese gongbi painting with mineral colors and gold, Magu, a youthful immortal maiden carrying a jar of lingzhi wine and a peach on a cloud, seas turning into mulberry fields below, original design not based on any manga, anime, film or game, no text. --ar 3:4",

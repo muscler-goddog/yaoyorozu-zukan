@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "『オデュッセイア』は、世界の果てにあるエリュシオンの野には雪も嵐も雨もなく、ラダマンテュスが治めると語ります。のちの詩人たちは、善人の魂が行く冥界の一角としてとらえました。",
-"secs": [],
+"secs": [["世界の果ての野","エリュシオン（エーリュシオン）は、ギリシャ神話で、選ばれた者が、死後に暮らす楽園です。『オデュッセイア』第4歌では、海神プロテウスが、メネラオスに、世界の果てにあるエリュシオンの野は、雪も、嵐もなく、いつも、涼しい西風が、吹くと語ります。"],["幸福者の島","詩人ピンダロスは、正しい生き方をした魂が、「幸福者の島」で、暮らすと歌いました。のちには、エリュシオンは、冥界の一部としても、扱われました。"]],
 "rel": [["ゆかりの存在",[["ラダマンテュス","治める","rhadamanthys"],["ハデスの冥界","冥界の区画","hades_world"]]]],
 "src": "ホメロス『オデュッセイア』第4歌、ピンダロス『オリュンピア祝勝歌』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a peaceful meadow with asphodel flowers and soft golden light at the world's edge, classical Greek mood, original design not based on any manga, anime, film or game, no text. --ar 3:4",

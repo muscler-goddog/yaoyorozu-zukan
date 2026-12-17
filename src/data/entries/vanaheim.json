@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "豊穣と繁栄をつかさどるヴァン神族の国です。アース神族と戦ったのち和解し、ニョルド、フレイ、フレイヤは人質としてアースガルズへ迎えられたと語られます。",
-"secs": [],
+"secs": [["ヴァン神族の国","ヴァナヘイムは、北欧神話で、ヴァン神族が住む世界です。『ギュルヴィたぶらかし』によれば、アース神族との長い戦いのあと、人質を交換して、和解しました。"],["人質","ヴァン神族から、ニョルズと、その子フレイ、フレイヤが、アース神族のもとへ、送られました。フレイとフレイヤは、アース神族の主要な神となりました。"]],
 "rel": [["ゆかりの存在",[["フレイ","ヴァン神族の神","freyr"],["フレイヤ","ヴァン神族の女神","freyja"]]]],
 "src": "『ギュルヴィたぶらかし』『ユングリング・サガ』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a sunlit wet green country of lakes and pastures with golden grain, northern mythology, original design not based on any manga, anime, film or game, no text. --ar 3:4",

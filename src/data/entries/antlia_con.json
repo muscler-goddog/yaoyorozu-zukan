@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "18世紀の科学実験で使われた空気ポンプ（真空ポンプ）の姿の星座です。ラカーユは南天の新しい星座の多くに、科学や芸術の道具の名前をつけました。18世紀にフランスの天文学者ラカーユが南天の観測からつくった星座です。",
-"secs": [],
+"secs": [["空気ポンプ","ポンプ座は、ラカーユが「空気ポンプ」の名で決めた星座です。当時の科学の最新機器を、星座にした例の一つです。"],["ラカーユの星座","ラカーユの南天の星座は、ポンプ座、ちょうこくぐ座、コンパス座、とけい座、テーブルさん座、けんびきょう座、じょうぎ座、はちぶんぎ座、がか座、らしんばん座、レチクル座、ちょうこくしつ座、ぼうえんきょう座、ろ座の14個です。"]],
 "rel": [["ゆかりの存在",[["うみへび座","となりの星座","hydra_con"],["らしんばん座","となりの星座","pyxis_con"]]]],
 "src": "国立天文台「星座名・星座略符一覧」、国際天文学連合（IAU）の88星座。",
 "prompt": "Elegant celestial illustration in the style of an antique star atlas with gold lines on deep blue, an 18th-century air pump apparatus drawn in faint stars in the southern spring sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",

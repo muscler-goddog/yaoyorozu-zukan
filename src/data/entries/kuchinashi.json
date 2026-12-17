@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": "花の意味や花言葉は、神話・宗教・民間の言い伝えや、のちの時代に広まった解釈によるもので、地域や資料によって異なります。",
 "lead": "初夏に白い花を咲かせ、甘く濃い香りを放ちます。秋にできるだいだい色の実は、きんとんやたくあんを黄色く染める染料や、生薬の山梔子として使われてきました。実が熟しても口を開かないことから「口無し」と呼ばれたという説があります。",
-"secs": [],
+"secs": [["口なし","梔子の名は、実が熟しても割れない（口を開かない）ことから、「口なし」に由来するといわれます。"]],
 "rel": [["ゆかりの存在",[["沈丁花","三大芳香木","jinchoge"],["金木犀","三大芳香木","kinmokusei"]]]],
 "src": "各地の神話・伝承、仏典、民間の言い伝え。",
 "prompt": "symbolic sacred flower, elegant botanical painting with gold leaf, pure white gardenia flowers glowing in an early summer evening garden, original design not based on any manga, anime, film or game, no text. --ar 3:4",

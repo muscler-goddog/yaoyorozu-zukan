@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ナバホの伝承で最も敬われる女神です。山の上で見つかった赤ん坊が四日で大人になり、春に若く冬に老い、また若返るという季節のめぐりそのものの女神とされます。太陽とのあいだに双子の英雄を生み、のちにナバホの人々のはじまりとなる氏族を自分の体からつくったと語られます。少女が大人になる儀式キナールダでは、少女はこの女神になぞらえられます。",
-"secs": [],
+"secs": [["ナバホの母神","チェンジング・ウーマンは、ナバホの、神話の、中心的な、女神で、季節とともに、年を、取り、若返る、姿で、語られます。"],["英雄の母","太陽の、父との間に、双子の、英雄、モンスター・スレイヤーと、ボーン・フォー・ウォーターを、産んだと、伝えられます。"],["心に寄せて","年を、重ねて、また、若返る、女神は、変わっていく、自分を、受け入れる、やさしさを、与えてくれます。"]],
 "rel": [["ゆかりの存在",[["モンスター・スレイヤー","子","monsterslayer"],["スパイダー・ウーマン","双子を助けた女神","spiderwoman"]]]],
 "src": "ナバホの口承（祝福の道の儀礼）、民族誌資料。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Respectful painting inspired by Native American ledger art and natural landscapes, Changing Woman, a Navajo goddess shown as both young and elderly across the four seasons, sacred mountains and turquoise sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",

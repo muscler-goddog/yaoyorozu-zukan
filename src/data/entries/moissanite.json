@@ -16,7 +16,7 @@
 "cards": [["宇","宇宙からの輝き","隕石の石","#8e3fa8"],["永","永遠の絆","変わらない絆","#d8e0f0"],["希","希望","明るい未来","#e0a040"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "ケイ素と炭素からなる鉱物で、1893年にフランスの化学者アンリ・モアッサンが、アリゾナ州のメテオール・クレーターに落ちた隕石の中から見つけました。モアッサンははじめダイヤモンドだと考えましたが、のちに炭化ケイ素だとわかりました。天然のものはごく小さな粒しか見つかっておらず、宝石として売られるものは人工的に合成されたものです。",
-"secs": [],
+"secs": [["隕石の中から","モアサナイトは、炭化ケイ素の鉱物です。1893年に、フランスの化学者アンリ・モアッサンが、アメリカ・アリゾナ州の、隕石孔（キャニオン・ディアブロ隕石）の、破片の中から、発見しました。名は、彼にちなみます。"],["ダイヤモンドに次ぐ硬さ","モース硬度は約9.25と、ダイヤモンドに次ぐ硬さです。天然のものは、非常に希少で、市場の製品の大部分は、人工的に作られたものです。"]],
 "rel": [["ゆかりの石",[["ダイヤモンド","よく似た輝きの宝石","diamond"],["ギベオン","隕石","gibeon"]]]],
 "src": "鉱物学の資料（mindat.org、Wikipedia 英語版・日本語版など）。石の意味はパワーストーンとしての言い伝え（クリスタルヒーリングの書籍など）。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a brilliant-cut colorless moissanite with intense rainbow fire beside a small iron meteorite, original design not based on any manga, anime, film or game, no text. --ar 3:4",

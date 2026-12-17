@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "頭にサソリをのせた女性の姿の女神で、サソリや蛇の毒から人々を守り、毒を癒やすとされました。ツタンカーメン王の墓では、内臓をおさめた厨子を守る四女神の一柱として像が見つかっています。",
 "secs": [["エジプト神話","古代エジプトの神々は、地域や時代によって役割や姿が変わりました。"]],
-"rel": [["ゆかりの存在",[["イシス","四女神の一柱","isis"],["ネフティス","四女神の一柱","nephthys"]]]],
+"rel": [["ゆかりの存在",[["イシス","四女神の一柱","isis"],["ネフティス","四女神の一柱","nephthys"],["ネヘブカウ","エジプト神話の神","nehebkau"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, セルケト, ancient Egyptian deity, サソリ, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","癒やし"],["恐れ"]],

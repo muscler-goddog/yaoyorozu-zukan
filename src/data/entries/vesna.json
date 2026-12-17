@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "スラヴの言葉で「春」を意味し、春を呼ぶ歌や行事の中で、若く明るい女性の姿として迎えられてきました。春の初めには冬と死を表すわら人形モレナを燃やしたり川に流したりして、ヴェスナ（春）を迎えます。古代の女神としての記録はほとんどなく、近代になって春の女神として語られるようになった面があります。",
-"secs": [],
+"secs": [["春を迎える","スラヴの春の女神ヴェスナの名は、ロシア語やチェコ語などの「春」を意味する言葉と同じです。冬の女神モレナ（マルザンナ）と対になって語られます。"],["春を迎える祭り","春の訪れをいわう祭りでは、冬の象徴である人形を川に流したり、焼いたりして、春を迎える習慣が東欧各地にあります。ヴェスナは、そうした再生の喜びを表す神です。"]],
 "rel": [["ゆかりの存在",[["ヤロヴィト","春の神","jarovit"],["ラーダ","スラヴの女神","lada"]]]],
 "src": "スラヴ各地の民間行事・歌の記録。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Slavic folk art painting with rich embroidery colors, Vesna, a joyful spring maiden in a flower wreath and embroidered dress, melting snow and blossoming birch trees, original design not based on any manga, anime, film or game, no text. --ar 3:4",

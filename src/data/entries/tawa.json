@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ホピの言葉で太陽を意味し、太陽のカチナとして儀式で仮面の踊り手に表されます。太陽はトウモロコシを育て、命を与えるものとして大切にされてきました。最初の世界をつくった創造神とする話は、フランク・ウォーターズの『ホピの書』で広まったもので、ホピの人々自身の伝承と同じかどうかには議論があります。",
-"secs": [],
+"secs": [["ホピの太陽","タワは、ホピの、神話の、太陽の、精霊で、創造の、神です。世界を、生み出し、人間を、導くと、語られます。"],["ソトゥクナン","タワの、甥、ソトゥクナンが、タワの、意志を、受けて、大地や、空を、整えたと、伝えられます。"],["心に寄せて","毎朝、昇る、太陽を、拝む、気持ちは、一日の、始まりを、大切に、する、心に、つながります。"]],
 "rel": [["ゆかりの存在",[["カチナ","タワ・カチナとして表される精霊","kachina"],["ソトゥクナン","同じ書物で語られる存在","sotuknang"]]]],
 "src": "ホピの儀礼に関する民族誌、フランク・ウォーターズ『ホピの書』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Respectful painting inspired by Native American ledger art and natural landscapes, Tawa, a radiant sun spirit with a circular feathered face rising over Hopi mesas and cornfields, original design not based on any manga, anime, film or game, no text. --ar 3:4",

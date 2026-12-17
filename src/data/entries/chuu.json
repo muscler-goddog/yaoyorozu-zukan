@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "仏教で、死の瞬間から次の生を受けるまでの間の状態です。七日ごとに裁きを受けるとされ、四十九日の法要はこの期間にちなむ風習です。チベット仏教では、この状態を『バルド・トドゥル（死者の書）』で詳しく説きます。",
-"secs": [],
+"secs": [["四十九日","中有（中陰）は、仏教で、死んでから、次の生を受けるまでの、期間の状態です。『倶舎論』などでは、最大で、49日とされ、七日ごとに、生まれ変わる先が、決まる機会があるとされます。"],["法要","日本の、七日ごとの、供養（初七日から七七日）は、この中有の考えに基づきます。チベット仏教には、この期間の、死者を導く『バルド・トドゥル（死者の書）』が、あります。"]],
 "rel": [["ゆかりの存在",[["十王","七日ごとの裁き","juo"],["閻魔大王","五七日の王","enma"],["三途の川","七日目に渡る","sanzu"]]]],
 "src": "『倶舎論』『地蔵菩薩発心因縁十王経』、『バルド・トドゥル』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a dim twilight gate with seven wooden lanterns lit one by one, soft violet mist, Japanese Buddhist funeral mood, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "密教で説く五つの知恵を、五人の如来にあてはめたものです。中央の大日如来を、東の阿閦如来、南の宝生如来、西の阿弥陀如来、北の不空成就如来が囲みます。金剛界曼荼羅の中心にいる五人の仏で、金剛界五仏とも呼ばれます。東寺の講堂の像がよく知られています。",
 "secs": [["光明真言","光明真言は、五智如来に光を放ってくださるよう願う真言だといわれます。"]],
-"rel": [["ゆかりの存在",[["大日如来","中央・法界体性智","dainichi"],["阿閦如来","東・大円鏡智","ashuku"],["宝生如来","南・平等性智","hosho"],["阿弥陀如来","西・妙観察智","amida"],["不空成就如来","北・成所作智","fukujoju"],["金剛界曼荼羅","中心に並ぶ曼荼羅","kongokai"],["胎蔵界五仏","対になる五仏","taizogobutsu"],["持金剛仏","五仏をまとめる第六の仏","jikongobutsu"]]]],
+"rel": [["ゆかりの存在",[["大日如来","中央・法界体性智","dainichi"],["阿閦如来","東・大円鏡智","ashuku"],["宝生如来","南・平等性智","hosho"],["阿弥陀如来","西・妙観察智","amida"],["不空成就如来","北・成所作智","fukujoju"],["金剛界曼荼羅","中心に並ぶ曼荼羅","kongokai"],["胎蔵界五仏","対になる五仏","taizogobutsu"],["持金剛仏","五仏をまとめる第六の仏","jikongobutsu"]]],["ゆかりの曼荼羅",[["立体曼荼羅","密教","rittaimandara"]]]],
 "src": "『金剛頂経』、金剛界曼荼羅、東寺講堂・安祥寺の五智如来像。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Five Wisdom Buddhas seated on lotus thrones, Mahavairocana in the center surrounded by four buddhas facing the four directions, each with a distinct halo color, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","安らぎ"],[]],

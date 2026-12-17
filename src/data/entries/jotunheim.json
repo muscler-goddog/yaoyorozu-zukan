@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "霜の巨人などが暮らす荒野の国です。神々としばしば争う一方で、神と巨人が結婚する話もあります。トールがウートガルザ・ロキの城を訪ね、力くらべで幻に惑わされる話が伝わります。",
-"secs": [],
+"secs": [["巨人の国","ヨトゥンヘイムは、北欧神話で、巨人（ヨトゥン）が住む世界です。『ギュルヴィたぶらかし』には、雷神トールが、ロキらと、この国に旅をし、城主ウートガルザ・ロキの試練を、受ける話があります。"]],
 "rel": [["ゆかりの存在",[["トール","巨人退治をする","thor"],["ウートガルザ・ロキ","城の主","utgardaloki"],["ユミル","最初の巨人","ymir"],["ミーミル","知恵の泉","mimir"]]]],
 "src": "スノッリ『ギュルヴィたぶらかし』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a wild frozen wasteland with giant stone halls and dark mountains, northern mythology, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -18,7 +18,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "欲界の六つの天の四番目です。内院には弥勒菩薩が住み、のちにこの世に降りて仏となるまで説法を続けているとされます。弥勒に会うために兜率天への往生を願う信仰は、極楽往生とならんで古くから行われました。",
-"secs": [],
+"secs": [["弥勒の天","兜率天（とそつてん）は、須弥山の上空にある、天界の一つです。その内院に、次に仏となる弥勒菩薩が、住み、説法をしているとされます。釈迦も、前世で、この天に、いたとされます。"],["56億7千万年後","仏教の経典によれば、弥勒菩薩は、釈迦の入滅の、56億7千万年後に、地上に、降りて、悟りを開き、人びとを、救うと語られます。日本では、弥勒の下生を待つ、兜率往生の信仰が、あります。"]],
 "rel": [["ゆかりの存在",[["弥勒菩薩","内院の主","miroku"],["釈迦如来","弥勒の前の仏","shaka"]]]],
 "src": "『弥勒上生経』『弥勒下生経』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a tranquil heavenly garden palace amid clouds with a lotus throne awaiting, soft violet light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

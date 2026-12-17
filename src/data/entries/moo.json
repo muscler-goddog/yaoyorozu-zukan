@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "ハワイの伝承で、淡水の池や川にすむ巨大なトカゲの霊です。家族を守る祖先の霊（アウマクア）とされることも多く、養魚池の番人として魚の豊かさを守りました。池の水面が黄色く濁るのはモオがいるしるしとされ、美しい女性に化けて人の前に現れる話も伝わります。",
-"secs": [],
+"secs": [["ハワイの大トカゲ","モオは、ハワイの伝承の、大きなトカゲの姿の、霊です。池や川、泉を守る存在とされます。美しい女性の姿に、変わるともいわれます。"],["王家の守護","マウイ島のモクヒニア池の、モオ、キハウィヒネは、ハワイの王家の守護神として、信仰されました。池や水源を守る、大切な存在として、今も、語り継がれます。"]],
 "rel": [["ゆかりの存在",[["ペレ","モオと争った話もある火の女神","pele"],["タニファ","マオリの水の霊","taniwha"]]]],
 "src": "ハワイの口承、ベックウィズ『ハワイの神話』。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Polynesian-inspired painting with tropical landscapes, Mo'o, a giant gentle lizard spirit guarding a Hawaiian fishpond, reflections of a woman's face on the water, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "北米東部のミクマクなどワバナキ諸族の伝承に登場する文化英雄です。大地や動物を今の形に整え、人々にさまざまなことを教え、怪物から守ったと語られます。いつか人々が困ったときに帰ってくるとも伝えられています。",
-"secs": [],
+"secs": [["ウォバナキの英雄","グルスカップは、ミクマクなど、北米東部の、先住民（ウォバナキ連合）の、神話に、登場する、文化英雄です。人々に、知恵を、授けると、語られます。地形や、動物の、由来を、語る、物語に、登場します。"],["心に寄せて","土地の、形に、物語を、重ねる、まなざしは、景色を、見る、目を、やわらかくしてくれます。"]],
 "rel": [["ゆかりの存在",[["ナナボゾ","北米の文化英雄","nanabozho"],["レイヴン","北米のトリックスター","raven"]]]],
 "src": "サイラス・ランド『ミクマクの伝説』（1894年）ほか。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Glooscap, a giant benevolent culture hero of the Wabanaki standing by the Bay of Fundy, shaping islands with his hands, original design not based on any manga, anime, film or game, no text. --ar 3:4",

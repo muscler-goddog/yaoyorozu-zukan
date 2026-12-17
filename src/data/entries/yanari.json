@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "理由もなく家や家具がガタガタと鳴ったりゆれたりするのを、小鬼の家鳴りのしわざとした妖怪です。鳥山石燕の『画図百鬼夜行』には、小さな鬼たちが家の柱や縁の下をゆさぶる姿で描かれています。古くから「家鳴りがするのはよくないことの前ぶれ」とも言われました。",
-"secs": [],
+"secs": [["家がきしむ音","家鳴りは、家がきしむ音を、小さな鬼の仕業とした妖怪です。江戸時代の絵師、鳥山石燕の『画図百鬼夜行』（1776年）に、描かれています。"],["自然の音","家は、気温や湿度の変化で、木材が膨らんだり縮んだりして、音を立てます。人びとは、その原因のわからない音を、鬼の仕業と考えて、画の中の、小さな鬼の姿にしました。"]],
 "rel": [["ゆかりの存在",[["逆柱","家の怪","sakabashira"],["瀬戸大将","石燕が描いた付喪神","setotaisho"]]]],
 "src": "鳥山石燕『画図百鬼夜行』、各地の民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Ukiyo-e inspired yokai painting with muted colors, eerie but not gory, Yanari, a group of tiny imp-like creatures shaking the wooden pillars of an old Japanese house at night, playful but eerie, original design not based on any manga, anime, film or game, no text. --ar 3:4",

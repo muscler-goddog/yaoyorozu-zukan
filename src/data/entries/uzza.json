@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "メッカのクライシュ族に深く崇められた女神で、メッカの北のナフラの谷にある三本のアカシアの木がその聖所でした。戦いのときに守りを願う女神で、明けの明星と結びつける説もあります。クルアーン第53章では、アッラート、マナートとともに名が挙げられています。",
-"secs": [],
+"secs": [["明けの明星の女神","アル・ウッザーは、イスラーム以前の、アラビアの、女神で、明けの、明星と、結びつけられます。名は、「最も、強き者」を、意味します。"],["ナフラ","メッカの、近くの、ナフラ渓谷に、聖所が、あり、クライシュ族が、信仰したと、伝えられます。夜明け前の、星に、祈る、気持ちは、時を、越えて、人に、共通する、感覚です。"]],
 "rel": [["ゆかりの存在",[["アッラート","同じく名が挙げられる女神","allat"],["マナート","同じく名が挙げられる女神","manat"],["フバル","同じ時代のメッカの神","hubal"]]]],
 "src": "イブン・アル・カルビー『偶像の書』、クルアーン第53章、パルミラなどの碑文。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Painting inspired by ancient Arabian stone reliefs and desert landscapes, al-ʿUzzā, a pre-Islamic Arabian goddess represented by a sacred stone in a desert sanctuary under stars, original design not based on any manga, anime, film or game, no text. --ar 3:4",

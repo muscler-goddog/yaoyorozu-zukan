@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "もとは穀物の女神でしたが、穀物を数えて記録することから、文字と計算の女神になったと考えられています。シュメールの書記学校で写された文学作品の多くは「ニサバに賛美あれ」という言葉で終わり、書記たちは彼女を守り神としました。のちにこの役割は神ナブーにも受け継がれました。",
-"secs": [],
+"secs": [["穀物と書記の女神","ニサバは、シュメールの穀物の女神で、のちに書記や文字の神にもなりました。穀物の計算が、文字の発明のきっかけの一つだったことを示す神格です。"],["粘土板への賛歌","書記の見習いは、粘土板の最後に「ニサバに賛美を」と書くことがありました。学びと実りが、結びついていた古代の世界を伝えています。"]],
 "rel": [["ゆかりの存在",[["エンリル","家族とされる神","enlil"]]]],
 "src": "シュメール文学（書記学校の写本の結びの言葉）、『ニサバ讃歌』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Mesopotamian relief and cylinder seal style painting with lapis lazuli and gold, Nisaba, a wise goddess with a clay tablet and reed stylus, ears of grain crowning her, stars of writing above, original design not based on any manga, anime, film or game, no text. --ar 3:4",

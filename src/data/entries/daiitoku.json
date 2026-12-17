@@ -18,7 +18,7 @@
 "shingon": [["大威徳明王の真言","オン・シュチリ・キャラロハ・ウン・ケン・ソワカ","悪を打ち払う大威徳明王の真言です"]],
 "shnote": "",
 "secs": [["五大明王",{"$ref":"GODAI"}]],
-"rel": [["五大明王",{"$ref":"R5M"}],["胎蔵界曼荼羅のほとけ",{"$ref":"RTAIZO"}]],
+"rel": [["五大明王",{"$ref":"R5M"}],["胎蔵曼荼羅のほとけ",{"$ref":"RTAIZO"}]],
 "src": "『大日経』、東寺講堂の情報。",
 "prompt": "Classical Japanese Buddhist painting, mineral pigments and gold, Daiitoku Myoo (Yamantaka), wrathful wisdom king with six faces, six arms and six legs riding a great blue water buffalo, holding swords and a wheel, flaming halo, indigo and fiery red palette, no text, no modern elements, no anime style. --ar 3:4"
 }

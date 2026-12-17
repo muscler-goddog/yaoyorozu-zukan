@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "ヒンドゥー教で、ヴェーダの賛歌を神から受けとって人々に伝えたとされる七人の聖仙です。北斗七星の七つの星にあてられ、その近くの小さな星アルンダティーはヴァシシュタの妻とされます。顔ぶれは書物によって違い、時代（マンヴァンタラ）ごとに入れ替わるとも説かれます。",
-"secs": [],
+"secs": [["七人の聖仙","サプタリシは、インド神話の七人の偉大な聖仙で、「七聖仙」を意味します。聖仙の名は、文献により異なり、ヴァシシュタ、ヴィシュヴァーミトラ、ガウタマ、ジャマダグニ、アトリ、バラドヴァージャ、カシュヤパなどが挙げられます。"],["北斗七星","七聖仙は、天の北斗七星（おおぐま座の七つの星）に、あてられています。星の一つ、ミザールのそばの小さな星アルコルは、ヴァシシュタの妻アルンダティーとされ、インドの結婚式では、新郎新婦が、この星を見る習わしがあります。"]],
 "rel": [["ゆかりの存在",[["カシュヤパ","七聖仙の一人","kashyapa"],["ヴァシシュタ","七聖仙の一人","vasishtha"],["ヴィシュヴァーミトラ","七聖仙の一人","vishvamitra"],["北斗七星","あてられる星","hokuto"]]]],
 "src": "『シャタパタ・ブラーフマナ』、『マハーバーラタ』、プラーナ文献。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, The Saptarishi, seven ancient bearded sages meditating in a circle, the seven stars of the Big Dipper shining above the Himalayas, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["翔","飛躍","空を駆ける","#a08a5a"],["愛","ありえない縁","不可能を越える","#d6489a"],["勇","勇気","騎士の乗り物","#d23a1c"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "鷲の頭と翼、馬の下半身をもつ幻獣です。グリフォンは馬を敵とするため、グリフォンと馬の子は「ありえないこと」のたとえでしたが、16世紀のイタリアの詩人アリオストが『狂えるオルランド』で騎士の乗る幻獣として描き、広く知られるようになりました。",
-"secs": [],
+"secs": [["『狂えるオルランド』","ヒッポグリフは、イタリアの詩人アリオストの叙事詩『狂えるオルランド』（1516年）で、騎士ルッジェーロが乗って、各地を旅する幻獣として描かれました。"],["現代のヒッポグリフ","J・K・ローリングの『ハリー・ポッターとアズカバンの囚人』（1999年）では、バックビークという名のヒッポグリフが登場し、再び広く知られるようになりました。"]],
 "rel": [["ゆかりの存在",[["グリフォン","親とされる幻獣","griffin"],["ペガサス","空を飛ぶ馬","pegasus"]]]],
 "src": "アリオスト『狂えるオルランド』、ヨーロッパの伝承。",
 "prompt": "Medieval bestiary illumination style with gold leaf, a noble hippogriff with eagle head and wings and a horse body taking flight over a medieval landscape, original design not based on any manga, anime, film or game, no text. --ar 3:4",

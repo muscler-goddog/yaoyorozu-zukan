@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "メラネシアのバンクス諸島の伝承で、石から生まれた英雄神です。木を彫って人をつくり、踊らせて命を与えました。はじめは昼ばかりで休めなかったので、夜を買いに行って持ち帰り、人々に眠りを教えたといいます。11人の兄弟と、いたずら者の敵マラワとの話がたくさん伝わっています。宣教師コドリントンが19世紀に詳しく記録しました。",
-"secs": [],
+"secs": [["メラネシアの創造者","クァトは、バンクス諸島（バヌアツ）の、神話に、登場する、文化英雄です。石から、生まれたと、され、世界の、形を、整えたと、語られます。夜を、もたらして、人々に、眠りを、与えた、物語などが、語られます。"],["心に寄せて","夜に、休む、という、当たり前の、営みが、神話の、贈り物と、して、語られる、ことに、静かな、感謝を、覚えます。"]],
 "rel": [["ゆかりの存在",[["ティキ","同じく人のはじまりにかかわる存在","tiki"]]]],
 "src": "R. H. コドリントン『メラネシア人』（1891年）。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Melanesian-inspired painting with carved wood patterns and island scenery, Qat, a creator hero carving wooden figures on a Vanuatu beach as the first night falls, original design not based on any manga, anime, film or game, no text. --ar 3:4",

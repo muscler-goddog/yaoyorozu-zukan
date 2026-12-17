@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["豊","豊かさ","夏の実り","#e0a030"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アイルランドのマンスター地方で信仰された女神で、夏と太陽、豊かさや愛と結びつけられています。リムリック県のノック・エイン（エインの丘）では、夏至の夜に松明をかかげる祭りが行われていたと伝わります。",
-"secs": [],
+"secs": [["マンスターの女神","エインは、アイルランドの、マンスター地方の、女神で、夏至の、祭りや、愛、主権と、結びつけられます。リムリック州の、ノッカイニー（エインの、丘）が、聖地として、知られます。"],["夏至の火","夏至の、夜に、丘の上で、松明を、掲げて、畑を、巡る、風習が、近代まで、伝わったと、記録されています。"],["心に寄せて","夏の、いちばん、昼が、長い、日に、火を、灯す、風習は、光に、感謝する、素朴な、気持ちを、映します。"]],
 "rel": [["ゆかりの存在",[["ダヌ","ケルトの母神","danu"],["ブリギッド","ケルトの女神","brigid"]]]],
 "src": "アイルランドの伝承、地名伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Aine, an Irish summer goddess crowned with meadowsweet on a green hill at sunset on midsummer eve, torches below, original design not based on any manga, anime, film or game, no text. --ar 3:4",

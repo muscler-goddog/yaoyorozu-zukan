@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "『山海経』大荒西経で帝俊の妻とされ、十二の月を生み、その月たちを洗い清めたと語られる女神です。一年の十二か月と結びつく月の母神と考えられ、名前の音が近いことから、月に昇った嫦娥と同じ存在とする説もあります。",
-"secs": [],
+"secs": [["十二の月の母","常羲は、『山海経』に、登場する、女神で、帝俊の、妻の、一人です。十二の、月を、産み、月を、浴びせたと、語られます。太陽の、母とされる、羲和と、対に、語られる、月の、母です。"],["心に寄せて","月の、満ち欠けを、母の、営みに、重ねる、物語は、変わりゆく、ものへの、やさしい、まなざしを、感じさせます。"]],
 "rel": [["ゆかりの存在",[["羲和","同じ帝俊の妻","gika"],["嫦娥","同じ存在とする説がある月の女神","joga"]]]],
 "src": "『山海経』大荒西経。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Traditional Chinese gongbi painting with mineral colors and gold, Changxi, a serene moon mother goddess bathing twelve small moons in a silver pool beneath a night sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",

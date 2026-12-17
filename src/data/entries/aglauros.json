@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アテナイの初代王ケクロプスの三人の娘の一人です。アテナから「中を見てはいけない」と箱を預けられましたが、姉妹で開けてしまい、中にいた蛇の姿の赤子エリクトニオスを見て狂い、アクロポリスから身を投げたと伝わります。一方で、アテナイの若者たちはアグラウロスの聖域で国を守る誓いを立てました。",
-"secs": [],
+"secs": [["アテナイ最古の王家","アグラウロスは、アテナイの初代王ケクロプスの娘です。アテナから託された籠を、姉妹ヘルセとともに開けてしまい、中に蛇に囲まれたエリクトニオスを見て錯乱し、アクロポリスの崖から身を投げたと伝えられます。"],["若者の誓い","アテナイでは、成年に達した若者（エペーボス）が兵役につくとき、アグラウロスの聖域アグラウレイオンで祖国を守る誓いを立てました。古い王家の娘が、のちには国を守るために身を捧げた存在として尊ばれたのです。"]],
 "rel": [["ゆかりの存在",[["アテナ","箱を託した女神","athena"],["ヘルセ","姉妹","herse"],["パンドロソス","姉妹","pandrosos"]]]],
 "src": "アポロドロス『ビブリオテーケー』、パウサニアス『ギリシア案内記』、エフェボスの誓い。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Neoclassical oil painting inspired by ancient Greek art, Aglauros, an Athenian princess on the Acropolis at dusk, a sealed sacred basket before her, wind in her robes, original design not based on any manga, anime, film or game, no text. --ar 3:4",

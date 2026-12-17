@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アヌビスの娘とされる蛇の姿の女神で、名前は「冷たい水」を意味します。ミイラづくりで体を清める水と結びつき、冥界をさまよう死者に冷たい水を与えて元気づけると考えられました。",
-"secs": [],
+"secs": [["清めの水","ケベヘトは、エジプトの、女神で、アヌビスの、娘とされ、死者に、冷たい水を、注ぎ、清めると、考えられました。蛇の姿で、描かれることが、あります。"]],
 "rel": [["ゆかりの存在",[["アヌビス","父","anubis"]]]],
 "src": "『ピラミッド・テキスト』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Egyptian tomb painting style with gold and lapis blue, Kebechet, a serpent goddess pouring cool clear water from a jar over a tired soul in the underworld, original design not based on any manga, anime, film or game, no text. --ar 3:4",

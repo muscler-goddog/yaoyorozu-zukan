@@ -16,7 +16,7 @@
 "cards": [],
 "gnote": {"$ref":"DNOTE"},
 "lead": "古代ローマの詩の注釈書の写本に現れる名で、ギリシャ語の「デミウルゴス（造物主）」などの写しまちがいから生まれたとする説が有力です。14世紀のボッカッチョは『異教の神々の系譜』で、デモゴルゴンを神々の祖先にあたる原初の神としました。その後ミルトンの『失楽園』では混沌の国にいる恐ろしい名として、シェリーの詩劇では大きな力をもつ存在として登場し、近代には悪魔の名としても広まりました。",
-"secs": [],
+"secs": [["読み違えから生まれた名","デモゴルゴンは、古代の詩人スタティウスの『テーバイ物語』の、注釈書に、現れた語が、のちの文書で、原初の神として、扱われるようになった名とされます。ボッカッチョの『神々の系譜』では、すべての神々の始祖として、語られます。"],["悪魔として","ルネサンス期には、ミルトンの『失楽園』などに、地獄の力として、現れます。その正体を、後世の人びとが、さまざまに想像したことを、示す名です。"]],
 "rel": [["ゆかりの存在",[["カオス","原初の混沌","chaos"],["ルシファー","ミルトン『失楽園』の堕天使","lucifer"]]]],
 "src": "ボッカッチョ『異教の神々の系譜』、ミルトン『失楽園』第2巻、シェリー『鎖を解かれたプロメテウス』。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Demogorgon, a vast shadowy primordial figure shrouded in mist at the edge of chaos, ancient and mysterious, original design not based on any manga, anime, film or game, no text. --ar 3:4",

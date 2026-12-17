@@ -16,7 +16,7 @@
 "cards": [["喜","愛の喜び","明るい心","#e0a020"],["愛","自己愛","自分を大切に","#d04a78"],["解","心の解放","心を軽く","#3f9b8a"]],
 "gnote": {"$ref":"SNOTE"},
 "lead": "2002年にマダガスカルで見つかり、2003年に新しい鉱物として認められた宝石です。セシウムを多くふくみ、エメラルドやモルガナイトの仲間であるベリル（緑柱石）とよく似ていますが、結晶のしくみが違う別の鉱物です。ラズベリーのような色から「ラズベリル」の名でも売られます。",
-"secs": [],
+"secs": [["2002年の新鉱物","ペツォッタイトは、2002年に、マダガスカルで見つかった、セシウムを含む鉱物です。ベリルに似た構造をもち、ラズベリーのような、赤みを帯びたピンクの色が、特徴です。"],["名の由来","名は、イタリアの鉱物学者で、この鉱物の、最初の研究者の一人、フェデリコ・ペッツォッタにちなみます。宝石として、使えるサイズは、非常に希少です。"]],
 "rel": [["ゆかりの石",[["モルガナイト","よく似たピンクのベリル","morganite"],["エメラルド","ベリルの仲間","emerald"]]]],
 "src": "鉱物学の資料（mindat.org、Wikipedia 英語版・日本語版など）。石の意味はパワーストーンとしての言い伝え（クリスタルヒーリングの書籍など）。",
 "prompt": "Elegant gemstone still life photography style, soft studio light, dark velvet background, a faceted raspberry-pink pezzottaite gemstone beside a rough crystal, gentle sparkle, original design not based on any manga, anime, film or game, no text. --ar 3:4",

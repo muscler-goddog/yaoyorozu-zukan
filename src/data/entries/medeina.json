@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "リトアニアの森と獣、狩りの女神です。13世紀の年代記には、リトアニアの王ミンダウガスが洗礼を受けたのちもひそかに古い神々を拝み、森でうさぎが道を横切るとメーデイネの前では森に入らなかったと記されています。森を守り、狩りをする人の運を握る女神とされました。",
-"secs": [],
+"secs": [["森の女神","メーデイネは、リトアニアの、神話の、森と、狩りの、女神です。中世の、年代記に、その、名が、記されています。森の、動物と、狩人を、見守る、存在と、語られます。森に、入る時に、静かに、手を、合わせる、気持ちを、思い出させます。"]],
 "rel": [["ゆかりの存在",[["ディエヴァス","バルトの天の神","dievas"],["サウレ","太陽の女神","saule"]]]],
 "src": "ガリツィア・ヴォルィーニ年代記、バルトの民俗資料。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Baltic folk painting with amber tones, Medeine, a wild forest goddess walking among ancient oaks with a white hare and a wolf, original design not based on any manga, anime, film or game, no text. --ar 3:4",

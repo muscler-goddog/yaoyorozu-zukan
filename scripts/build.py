@@ -2,10 +2,12 @@
 
   python scripts/build.py              dist/ に書き出す（dist/ の中身は作り直す）
   python scripts/build.py --out DIR    書き出し先を変える
+  python scripts/build.py --private    手元用（データベース画面つき）を dist_private/ に書き出す。公開しない
 
 公開（Artifact への反映）は別工程。dist/ の中身をそのまま同じ相対パスで公開する。
 """
 import argparse
+import os
 import shutil
 import sys
 from pathlib import Path
@@ -17,10 +19,11 @@ ROOT = Path(__file__).resolve().parent.parent
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--out', type=Path, default=ROOT / 'dist', help='書き出し先（既定: dist/）')
+    ap.add_argument('--private', action='store_true', help='手元用：データベース画面（#data）を含める。公開しない。既定の書き出し先は dist_private/')
+    ap.add_argument('--out', type=Path, default=None, help='書き出し先（既定: dist/）')
     a = ap.parse_args()
-    files = build_site()
-    out = a.out.resolve()
+    files = build_site(with_db=a.private, secret_page=None if a.private else (os.environ.get('DB_PAGE_NAME', '').strip() or None))
+    out = (a.out or ROOT / ('dist_private' if a.private else 'dist')).resolve()
     if out.exists():
         if out == ROOT or ROOT not in out.parents and not (out / 'index.html').exists():
             sys.exit(f'ERROR: {out} は書き出し先にできません（空のフォルダか以前の書き出し先を指定してください）')

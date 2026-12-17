@@ -16,7 +16,7 @@
 "cards": [["楽","喜び","フラの踊り","#e0a0b0"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "準惑星ハウメアを回る二つの衛星のうち、大きく外側を回る衛星です。名前はハウメアの娘で、フラの踊りの守り神とされるヒイアカにちなみます。",
-"secs": [],
+"secs": [["ハウメアの娘","ヒイアカは、2005年に発見された、準惑星ハウメアの大きいほうの衛星です。ハワイ神話では、ハウメアの娘で、火山の女神ペレの妹にあたります。"]],
 "rel": [["ゆかりの存在",[["ハウメア","まわりを回る天体","haumea"],["ヒイアカ","名前のもとの女神","hiiaka"],["ナマカ","姉妹の衛星","namaka_moon"],["ナマカオカハイ","世界の神話","namakaokahai"]]]],
 "src": "国際天文学連合（IAU）の命名、NASAの資料、ハワイ・ラパヌイ・ギリシャの神話。",
 "prompt": "Astronomical illustration in the style of an antique star atlas with gold lines on deep blue, a small icy moon Hiiaka circling the egg-shaped dwarf planet Haumea, hula-like swirling light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

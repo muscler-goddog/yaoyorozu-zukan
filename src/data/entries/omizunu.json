@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『古事記』で須佐之男命の四代あとの神とされる国津神で、名は「偉大な水の主」を意味すると考えられます。『出雲国風土記』で国引きをした八束水臣津野命の別名が意美豆努命（おみずぬ）とあることから、同じ神と考えられています。国引きでは、狭い出雲の国を大きくしようと、新羅や越（こし）の岬を切り取って綱で引き寄せ、縫いつけたと語られます。",
-"secs": [],
+"secs": [["国引きの神","淤美豆奴神は、『古事記』にその名が見える神で、『出雲国風土記』では、「八束水臣津野命」として、国引き神話の主役となります。出雲の国が小さい、と言って、遠くの土地を綱でたぐり寄せ、国を大きくしたと語られます。"],["四つの国引き","『出雲国風土記』によれば、新羅の岬、北門の佐伎、北門の良波、高志の四か所の土地の余りを引き寄せ、出雲に縫い合わせたと記されます。引いた綱は、薗の長浜と弓ヶ浜になり、杭は、三瓶山と大山になったと伝わります。"]],
 "rel": [["ゆかりの神",[["深淵之水夜礼花神","父","fukafuchinomizuyarehana"],["布帝耳神","妻","futemimi"],["天之冬衣神","子","amenofuyukinu"],["須佐之男命","祖先","susanoo"]]]],
 "src": "『古事記』（712年）、『出雲国風土記』（733年）。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Omizunu, a giant water god pulling distant capes across the sea with a great rope to stitch the land of Izumo, clouds and waves, original design not based on any manga, anime, film or game, no text. --ar 3:4",

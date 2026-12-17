@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "バリ島の善の力を表す聖なる獣で、獅子に似た姿をしています。魔女ランダとの終わりのない戦いを演じるバロン・ダンスは、善と悪がつねにつりあっている世界を表すといわれます。",
 "secs": [["東南アジアの神々","東南アジアでは、土着の信仰にヒンドゥー教や仏教が重なり合い、地域ごとに独自の神々が生まれました。"]],
-"rel": [["ゆかりの存在",[["ランダ","戦う相手","rangda"],["狛犬","獅子の守り","komainu"]]]],
+"rel": [["ゆかりの存在",[["ランダ","戦う相手","rangda"],["狛犬","獅子の守り","komainu"],["レヤック","飛頭","leyak"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, バロン, Southeast Asian deity, 金の装飾, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","勇気"],[]],

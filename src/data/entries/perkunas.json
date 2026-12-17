@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "バルトの雷の神で、雷鳴とともに悪をはらい、雨で大地を実らせるとされました。オークの木と結びつけられ、スラヴのペルーンと同じ流れをくむ神と考えられています。",
 "secs": [["バルトの神々","リトアニアやラトビアの神々は、民謡（ダイナ）や年代記を通して伝えられています。"]],
-"rel": [["ゆかりの存在",[["ペルーン","スラヴの雷神","perun"],["ウッコ","フィンランドの雷神","ukko"],["ディエヴァス","天空の神","dievas"]]]],
+"rel": [["ゆかりの存在",[["ペルーン","スラヴの雷神","perun"],["ウッコ","フィンランドの雷神","ukko"],["ディエヴァス","天空の神","dievas"],["パトリムパス","古プロイセンの神","potrimpus"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ペルクーナス, Baltic pagan deity, amber and birch forests, オークと斧, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","浄化"],[]],

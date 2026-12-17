@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "六道にさとりの世界の声聞・縁覚・菩薩・仏を加えたものです。天台宗では、十の世界は互いに他の九つをそなえているとする「十界互具」を説き、日蓮の十界曼荼羅にも表されました。",
-"secs": [],
+"secs": [["十の世界","十界は、仏教で、迷いと悟りの、世界を、十に分けたものです。六道（地獄、餓鬼、畜生、修羅、人、天）と、悟りの四聖（声聞、縁覚、菩薩、仏）の、あわせて十です。"],["十界互具","天台宗や日蓮宗では、十界は、それぞれの界に、他の九つの界が、備わっているとする「十界互具」を説きます。地獄の中にも、仏の性質が、あるという考え方で、人の一念に、すべての世界が、備わるという「一念三千」の教えにつながります。"]],
 "rel": [["ゆかりの存在",[["六道","下の六つ","rokudo"]]]],
 "src": "『法華経』、天台智顗『摩訶止観』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a stairway of ten luminous circles from dark to golden light, Buddhist mandala, original design not based on any manga, anime, film or game, no text. --ar 3:4",

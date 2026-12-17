@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "『華厳経』が説く、盧舎那仏の世界です。千枚の花びらをもつ巨大な蓮の花の中に、数えきれない世界が含まれているとされます。東大寺の大仏の蓮弁には、この世界を表した線刻が残っています。",
-"secs": [],
+"secs": [["華厳の世界","蓮華蔵世界は、『華厳経』に説かれる、盧舎那仏の世界です。大きな蓮華の中に、無数の世界が、含まれるとされます。"],["東大寺の大仏","奈良の東大寺の大仏（盧舎那仏）の、台座の蓮華の花びらには、蓮華蔵世界を、描いた線刻の絵が、残されています。華厳経の世界観が、日本の仏教美術に、取り入れられた例です。"]],
 "rel": [["ゆかりの存在",[["盧舎那仏","主","rushana"]]]],
 "src": "『華厳経』『梵網経』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, an immense lotus blooming with countless tiny worlds in its petals, golden light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

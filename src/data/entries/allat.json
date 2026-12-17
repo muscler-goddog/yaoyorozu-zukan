@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "イスラム以前のアラビアで最もよく知られた女神の一柱で、ターイフの聖所では白い四角い石としてまつられました。シリアのパルミラなどではギリシャのアテナと重ねられ、ライオンと結びついた姿で表されています。クルアーン第53章では、アル・ウッザー、マナートとともに名が挙げられています。",
-"secs": [],
+"secs": [["アラビアの女神","アッラートは、イスラーム以前の、アラビアで、信仰された、女神です。『コーラン』第53章に、マナート、ウッザーと、並んで、名が、挙がります。"],["タイフ","ヘロドトスは、アラビア人が、女神アリラトを、祀ると、記しており、アッラートと、結びつけられます。"],["心に寄せて","信仰の、形が、変わっていく、歴史の中で、かつて、人々が、祈った、神の、名が、残ることの、重みを、感じます。"]],
 "rel": [["ゆかりの存在",[["アル・ウッザー","同じく名が挙げられる女神","uzza"],["マナート","同じく名が挙げられる女神","manat"],["フバル","同じ時代のメッカの神","hubal"]]]],
 "src": "イブン・アル・カルビー『偶像の書』、クルアーン第53章、パルミラなどの碑文。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Painting inspired by ancient Arabian stone reliefs and desert landscapes, Allat, a pre-Islamic Arabian goddess represented by a sacred stone in a desert sanctuary under stars, original design not based on any manga, anime, film or game, no text. --ar 3:4",

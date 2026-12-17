@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"IKNOTE"},
 "lead": "もとはエルサレムの南にある実在の谷の名で、かつて子どもをいけにえにする祭りが行われた場所とされ、のちに忌まわしい谷と見られるようになりました。新約聖書では、罪人が火で裁かれる場所を指す語として使われます。",
-"secs": [],
+"secs": [["ヒノムの谷","ゲヘナは、聖書に出てくる、罪人が、火に焼かれるとされる場所です。もとは、エルサレムの南の「ヒノムの谷（ゲー・ヒンノーム）」という、実在の谷の名でした。"],["子どもを捧げた谷","『エレミヤ書』7章31節には、人びとが、この谷で、自分の子を、火に捧げたと、記されます。のちに、この谷が、罪人を罰する場所の、象徴となり、新約聖書の『マルコによる福音書』9章でも、消えない火の場所として、語られます。"]],
 "rel": [["ゆかりの存在",[["シェオル","死者の世界","sheol"],["サタン","罰を与える側とされる","satan"]]]],
 "src": "『列王記下』23章、『エレミヤ書』、『マタイによる福音書』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a deep ravine with unquenchable flames at night, ominous ancient Jerusalem, original design not based on any manga, anime, film or game, no text. --ar 3:4",
