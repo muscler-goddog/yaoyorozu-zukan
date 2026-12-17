@@ -3873,6 +3873,12 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "bellerophon":()=>kz("bellerophon","#0c0a08","#3a2c1c","#f8ecd8","天馬"),
 "ariadne":()=>kz("ariadne","#0c0a08","#3a2c1c","#f8ecd8","糸"),
 "icarus":()=>kz("icarus","#0c0a08","#3a2c1c","#f8ecd8","蠟"),
-"hector":()=>kz("hector","#0c0a08","#3a2c1c","#f8ecd8","盾")
+"hector":()=>kz("hector","#0c0a08","#3a2c1c","#f8ecd8","盾"),
+"agamemnon":()=>kz("agamemnon","#0c0a08","#3a2c1c","#f8ecd8","冠"),
+"clytemnestra":()=>kz("clytemnestra","#0c0a08","#3a2c1c","#f8ecd8","網"),
+"penelope":()=>kz("penelope","#0c0a08","#3a2c1c","#f8ecd8","織"),
+"helen_troy":()=>kz("helen_troy","#0c0a08","#3a2c1c","#f8ecd8","美"),
+"paris_troy":()=>kz("paris_troy","#0c0a08","#3a2c1c","#f8ecd8","林"),
+"perseus_hero":()=>kz("perseus_hero","#0c0a08","#3a2c1c","#f8ecd8","首")
 };
 
