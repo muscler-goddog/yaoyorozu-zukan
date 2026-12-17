@@ -3831,6 +3831,12 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "abhimanyu":()=>kz("abhimanyu","#040e08","#1a4a2a","#c8f0d8","陣"),
 "ashvatthama":()=>kz("ashvatthama","#040e08","#1a4a2a","#c8f0d8","額"),
 "shikhandi":()=>kz("shikhandi","#040e08","#1a4a2a","#c8f0d8","転"),
-"vyasa":()=>kz("vyasa","#040e08","#1a4a2a","#c8f0d8","筆")
+"vyasa":()=>kz("vyasa","#040e08","#1a4a2a","#c8f0d8","筆"),
+"kamsa":()=>kz("kamsa","#040e08","#1a4a2a","#c8f0d8","暴"),
+"rukmini":()=>kz("rukmini","#040e08","#1a4a2a","#c8f0d8","文"),
+"prahlada":()=>kz("prahlada","#040e08","#1a4a2a","#c8f0d8","信"),
+"dhruva":()=>kz("dhruva","#040e08","#1a4a2a","#c8f0d8","星"),
+"dhanvantari":()=>kz("dhanvantari","#040e08","#1a4a2a","#c8f0d8","薬"),
+"mohini":()=>kz("mohini","#040e08","#1a4a2a","#c8f0d8","幻")
 };
 
