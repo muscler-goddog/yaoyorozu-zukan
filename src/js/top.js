@@ -240,7 +240,7 @@ const renderTabs=()=>{document.body&&document.body.dataset&&(document.body.datas
    line.setAttribute("aria-label",title);
    line.className=attr==="c"?"crow":"srow";
    line.innerHTML=`<span${attr==="c"?' class="category-type-label"':""}>${attr==="c"?"中分類":"小分類"}</span><div>`+names.map(name=>
-    `<button type="button" data-${attr}="${esc(name)}" aria-pressed="${name===value}"${attr==="c"&&midArt(name)?' class="has-mid-art"':""}>${attr==="c"?midArt(name):""}<span class="mid-name">${esc(name||"すべて")}</span></button>`
+    `<button type="button" data-${attr}="${esc(name)}" aria-pressed="${name===value}">${esc(name||"すべて")}</button>`
    ).join("")+"</div>";
    if(names.length>6){
     const options=line.lastElementChild;
