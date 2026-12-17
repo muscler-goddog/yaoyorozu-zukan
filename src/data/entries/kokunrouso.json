@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "中国の長編小説『封神演義』に登場する、道の最初の祖とされる存在です。元始天尊、老子、通天教主の師匠にあたり、天地の始まりから存在した、最古の教主として描かれます。後世の物語の中で育った存在で、古い文献の神ではありません。",
-"secs": [],
+"secs": [["道教の始祖の仙人","鴻鈞老祖は、中国の、小説『封神演義』などに、登場する、道教の、最高位の、仙人です。三清（元始天尊、霊宝天尊、道徳天尊）の、師と、される、存在で、天地の、はじまりに、関わると、語られます。"],["創作での扱い","元々の、道教の、教義では、ほとんど、現れず、明清時代の、小説や、民間の、物語の中で、形作られた、神格です。物語の中で、育った、神格にも、人々の、想像の、豊かさが、宿っています。"]],
 "rel": [],
 "src": "『封神演義』、日本語版Wikipedia「鴻鈞老祖」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Traditional Chinese ink painting with mineral pigments and gold accents, Hongjun Laozu, an ancient Daoist patriarch seated cross-legged in a cosmic void of swirling mist with a long white beard, ink painting, original design not based on any manga, anime, film or game, no text. --ar 3:4",
