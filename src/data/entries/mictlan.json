@@ -17,7 +17,7 @@
 "gnote": {"$ref":"IKNOTE"},
 "lead": "アステカでは、死後の行き先は死に方で決まると考えられました。病気や老衰で亡くなった者はミクトランへ向かい、数年の旅で九つの層を越えるとされます。",
 "secs": [["九つの層","ミクトランは、アステカの死後世界で、九つの層からなると、考えられました。冥界の主は、ミクトランテクートリと、その妻ミクテカシワトルです。16世紀の『フィレンツェ文書』にも、記録されています。"],["四年の旅","死者の魂は、四年をかけて、険しい山や、川などの、試練を越えて、ミクトランの、最下層に着くとされました。川を渡るときに、犬が助けるとされ、死者とともに、犬を葬る習慣がありました。"]],
-"rel": [["ゆかりの存在",[["ミクトランテクートリ","主","mictlantecuhtli"]]]],
+"rel": [["ゆかりの存在",[["ミクトランテクートリ","主","mictlantecuhtli"],["ショロトル","アステカの神","xolotl"]]]],
 "src": "『フィレンツェ絵文書』（サアグン）。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a nine-layered cavern world with stone steps and glowing marigolds, Aztec art motifs, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生"],["恐れ"]],
