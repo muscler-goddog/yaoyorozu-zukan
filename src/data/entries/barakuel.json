@@ -16,7 +16,7 @@
 "cards": [],
 "gnote": {"$ref":"DNOTE"},
 "lead": "『エノク書』で、シェムハザとともに地上に降りた見張りの天使の長の一人で、人間に星占いを教えたとされます。名前は「神の稲妻」を意味します。東方正教会の七大天使の一人バラキエル（神の祝福）とは名前が似ていますが、ここでは別の項目として扱います。",
-"secs": [],
+"secs": [["見張りの天使","バラクエル（バラキエル）は、『第一エノク書』に、登場する、見張りの、天使（グリゴリ）の、一人です。人間の、娘と、交わった、堕天使たちの、リストに、名が、見えます。名は、「神の、稲妻」といった、意味と、解釈されます。禁を、犯す、物語は、欲望と、責任の、重みを、考えさせます。"]],
 "rel": [["ゆかりの存在",[["グリゴリ","見張りの天使たち","grigori"],["バラキエル","名前の似た大天使","barachiel"],["シェムハザ","見張りの天使の長","shemhazai"]]]],
 "src": "『エノク書（第一エノク書）』6章・8章。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Baraqiel, a fallen watcher angel pointing to constellations for a group of ancient people, faint lightning in the night sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",

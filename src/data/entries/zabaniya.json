@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"ANG"},
 "lead": "イスラム教で、地獄（ジャハンナム）の番をするとされる天使たちです。クルアーンの第74章30節に「その上には十九人がいる」と記され、19人の天使と解釈されます。名前は「押しやる」「突き落とす」を意味する動詞に由来し、地獄で罪人を責めて、火の中へ押しやる役割をもちます。第66章6節では、厳格で荒々しく、アッラーの命令に決して背かず、命じられたことを行う天使たちとして語られます。彼らの上に立つのは、地獄を統べる天使マーリクとされます。",
-"secs": [],
+"secs": [["地獄の番人","ザバーニヤは、イスラームの、伝承で、地獄を、守る、天使たちの、総称です。『コーラン』第96章18節に、その名が、登場し、第74章30節には、地獄を、守る、者の、数が、十九と、語られます。"],["解釈","「十九の、番人」を、ザバーニヤと、見る、解釈が、あります。地獄の、番人の、長は、マーリクと、されます。"],["心に寄せて","恐ろしい、存在も、役目として、定められた、守り手と、語る、伝承は、世界の、秩序を、守る、見方を、示します。"]],
 "rel": [["天使たち",{"$ref":"RANG"}],["ゆかりの存在",[["マーリク","上に立つ地獄の番人","malik"],["リドワン","天国を守る対の天使","ridwan"]]]],
 "src": "クルアーン第74章・第96章・第66章、日本語版Wikipedia「ザバーニヤ」。",
 "prompt": "Renaissance oil painting with luminous light, reverent and serene, Renaissance oil painting with luminous light, nineteen stern angels standing guard at the edge of a vast fiery abyss in dark robes with radiant severe faces, no gore, solemn, original design not based on any manga, anime, film or game, no text. --ar 3:4",

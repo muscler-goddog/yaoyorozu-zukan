@@ -16,7 +16,7 @@
 "cards": [],
 "gnote": {"$ref":"DNOTE"},
 "lead": "悪魔学で、『ソロモンの小さな鍵』によれば、ソロモン王が統べる72の悪魔に対して力をもつ、四大魔王の一人とされる悪魔です。『ソロモンの小さな鍵』と『悪魔の偽王国』の両方で、北の王とされます。ほかの四大魔王には、アマイモン、コルソン、ガープがいます（ただし『ソロモンの小さな鍵』の一部の訳では、ベリアル、ベレス、アスモデウス、ガープとされ、方角は明記されません）。特別な機会でなければ召喚できないとされています。",
-"secs": [],
+"secs": [["西の王","ジミマイ（ジミマル）は、魔術書の、伝承で、地獄の、四人の、王の、一人として、西を、治める、とされる、存在です。東の、アマイモン、南の、コルソン、北の、ゴアプと、並べて、挙げられます。"],["心に寄せて","四つの、方角に、役割を、与える、考え方は、世界の、広がりを、思い描く、手がかりに、なります。"]],
 "rel": [["悪魔たち",{"$ref":"RDEM"}],["ゆかりの存在",[["ガープ","同じ四大魔王とされる悪魔","gaap"]]]],
 "src": "『ソロモンの小さな鍵』『悪魔の偽王国』、日本語版Wikipedia「ジミマイ」。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, a crowned king of the northern wind enthroned amid snow clouds with a scroll, four directional towers in the distance, no seals or sigils, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

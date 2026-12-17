@@ -16,7 +16,7 @@
 "cards": [],
 "gnote": {"$ref":"DNOTE"},
 "lead": "16〜17世紀の魔術書で、東西南北の四つの方角を治める悪魔の王の一人とされます。『ゴエティア』やヴァイヤーの『悪魔の偽王国』では東の王とされ、アスモデウスなどがその配下にいると書かれます。アグリッパの『隠秘哲学』では南の王とされるなど、受け持つ方角は書物によって違います。『アブラメリンの書』では八人の副王の一人です。",
-"secs": [],
+"secs": [["東の王","アマイモンは、中世・近世の、魔術書（『ソロモンの、小さな、鍵』や、『偽の、悪魔の、王国』）で、地獄の、四人の、王の、一人として、東を、治める、とされる、存在です。"],["ほかの王","ほかの、三人の、王は、南の、コルソン（ゴルソン）、西の、ジミマイ、北の、ゴアプと、される、伝承が、あります。"],["心に寄せて","東西南北に、王を、置く、体系は、世界を、秩序立てて、理解したい、人の、心の、働きを、感じさせます。"]],
 "rel": [["ゆかりの存在",[["オリエンス","四方の王の一人","oriens"],["エギュン","四方の王の一人","egyn"],["パイモン","四方の王の一人（西）","paimon"],["アスモデウス","配下とされる悪魔","asmodeus"]]]],
 "src": "『ゴエティア』、ヴァイヤー『悪魔の偽王国』（1577年）、アグリッパ『隠秘哲学』、『アブラメリンの書』。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Amaymon, a crowned demon king with a venomous breath standing at the eastern gate of a dark realm, rising red sun, original design not based on any manga, anime, film or game, no text. --ar 3:4",

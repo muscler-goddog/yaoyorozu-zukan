@@ -16,7 +16,7 @@
 "cards": [],
 "gnote": {"$ref":"DNOTE"},
 "lead": "『エノク書』で地上に降りた200人の見張りの天使のうち、10人ずつを率いた長の一人として名前があげられる天使です。写本や訳によって名前の書き方が異なり、名前のほかに伝わる話はほとんどありません。",
-"secs": [],
+"secs": [["エノク書の見張りの天使","タミエルは、『第一エノク書』6章7節に、挙げられる、見張りの、天使（グリゴリ）の、一人です。シェムハザに、従って、地上に、降りた、天使たちの、名簿に、あります。名は、「神の、完全さ」などと、解釈されることが、あります。"],["心に寄せて","名簿に、名だけが、残る、存在にも、物語が、あった、はずだと、想像すると、遠い、昔が、近く、感じられます。"]],
 "rel": [["ゆかりの存在",[["グリゴリ","見張りの天使たち","grigori"],["シェムハザ","見張りの天使の長","shemhazai"]]]],
 "src": "『エノク書（第一エノク書）』6章・69章。",
 "prompt": "Dark romantic 19th-century grimoire engraving style, mysterious rather than gory, no seals or sigils, Tamiel, a shadowy fallen angel among a group of ten descending angels, muted grey and violet, original design not based on any manga, anime, film or game, no text. --ar 3:4",
