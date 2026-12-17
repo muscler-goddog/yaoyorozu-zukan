@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "トロイア王プリアモスと王妃ヘカベの長男で、トロイア軍を率いた最強の戦士です。アキレウスの友パトロクロスを討ち、その怒りを受けて、城壁の外でアキレウスに討たれました。遺体は、老王プリアモスが身代金を携えて嘆願し、返されました。妻はアンドロマケ、子はアステュアナクスです。",
 "secs": [],
-"rel": [["ゆかりの存在",[["アキレウス","討った英雄","achilles"],["アポロン","遺体を守った神","apollo"],["アテナ","弟に化けてだました女神","athena"],["カッサンドラ","妹","cassandra"],["パリス","ギリシャの人物","paris_troy"]]]],
+"rel": [["ゆかりの存在",[["アキレウス","討った英雄","achilles"],["アポロン","遺体を守った神","apollo"],["アテナ","弟に化けてだました女神","athena"],["カッサンドラ","妹","cassandra"],["パリス","ギリシャの人物","paris_troy"],["アエネアス","ローマの英雄","aeneas"]]]],
 "src": "ホメロス『イリアス』、英語版Wikipedia「Hector」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Hector, the Trojan hero in a crested helmet with spear and shield before the walls of Troy, wife Andromache with their infant son behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","勇気"],["試練","悲しみ"]],

@@ -3879,6 +3879,13 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "penelope":()=>kz("penelope","#0c0a08","#3a2c1c","#f8ecd8","織"),
 "helen_troy":()=>kz("helen_troy","#0c0a08","#3a2c1c","#f8ecd8","美"),
 "paris_troy":()=>kz("paris_troy","#0c0a08","#3a2c1c","#f8ecd8","林"),
-"perseus_hero":()=>kz("perseus_hero","#0c0a08","#3a2c1c","#f8ecd8","首")
+"perseus_hero":()=>kz("perseus_hero","#0c0a08","#3a2c1c","#f8ecd8","首"),
+"aeneas":()=>kz("aeneas","#0c0a08","#3a2c1c","#f8ecd8","船"),
+"dido":()=>kz("dido","#0c0a08","#3a2c1c","#f8ecd8","丘"),
+"antigone":()=>kz("antigone","#0c0a08","#3a2c1c","#f8ecd8","墓"),
+"pygmalion":()=>kz("pygmalion","#0c0a08","#3a2c1c","#f8ecd8","像"),
+"phaethon":()=>kz("phaethon","#0c0a08","#3a2c1c","#f8ecd8","車"),
+"endymion":()=>kz("endymion","#0c0a08","#3a2c1c","#f8ecd8","眠"),
+"semele":()=>kz("semele","#0c0a08","#3a2c1c","#f8ecd8","雷")
 };
 
