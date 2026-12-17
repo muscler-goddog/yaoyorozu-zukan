@@ -1,6 +1,8 @@
 name: Publish GitHub Pages
 
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions: {}
@@ -44,6 +46,7 @@ jobs:
           node --check dist/app.js
           python - <<'PY'
           import json
+          import os
           from pathlib import Path
 
           dist = Path("dist")
@@ -71,6 +74,14 @@ jobs:
           if (data / "db.json").exists():
               raise SystemExit("data/db.json must not be published under its default name.")
           print(f"Verified {len(ids)} entries and {len(shards)} detail files.")
+
+          homepage = dist / "index.html"
+          html = homepage.read_text(encoding="utf-8")
+          if "</head>" not in html:
+              raise SystemExit("Missing </head> in index.html.")
+          revision = os.environ["GITHUB_SHA"]
+          marker = f'<meta name="site-revision" content="{revision}">'
+          homepage.write_text(html.replace("</head>", marker + "\n</head>", 1), encoding="utf-8")
           PY
 
       - name: Upload the site
@@ -91,3 +102,23 @@ jobs:
       - name: Deploy GitHub Pages
         uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
         id: deployment
+
+      - name: Verify the public homepage
+        timeout-minutes: 5
+        run: |
+          marker="<meta name=\"site-revision\" content=\"${GITHUB_SHA}\">"
+          response="$(mktemp)"
+          trap 'rm -f "$response"' EXIT
+          for attempt in {1..12}; do
+            if curl --fail --silent --show-error --max-time 8 \
+              --header 'Cache-Control: no-cache' --output "$response" \
+              "https://yaoyorozu.wiki/" \
+              && grep --fixed-strings --quiet -- "$marker" "$response"; then
+              echo "Verified https://yaoyorozu.wiki/ serves ${GITHUB_SHA}."
+              exit 0
+            fi
+            echo "Revision not visible yet (attempt ${attempt}/12)."
+            if [ "$attempt" -lt 12 ]; then sleep 10; fi
+          done
+          echo "::error::https://yaoyorozu.wiki/ did not serve revision ${GITHUB_SHA}."
+          exit 1
