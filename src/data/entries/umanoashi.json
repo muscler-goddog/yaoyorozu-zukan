@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "夜道を歩いているときに出会うという妖怪です。馬の足が木の枝からなぜかぶら下がっている姿で現れ、不用意に近づくと蹴り飛ばされるといわれます。福岡県では、夜に塀から突き出した木の枝などから現れたという話があり、久留米市では、木を切ったあとの根ばかりの土地で、タヌキが通行人を化かして、真夜中に長さ1丈（約3メートル）の馬の足をぶら下げたといいます。山口県の怪談集『岩邑怪談録』にも、雨の夜に垣塀から馬の足が突然突き出した話があり、福岡の話とほぼ同じものと見られています。",
-"secs": [],
+"secs": [["木の枝から垂れる馬の足","馬の足（うまのあし）は、夜道を、歩いている時に、遭遇する、といわれる、妖怪です。馬の足が、木の枝に、なぜか、ぶら下がって、いるような、姿で、出現し、不用意に、近づくと、蹴り飛ばされる、といいます。"],["各地の話","福岡県では、夜に、塀から、突き出した、木の枝などから、現れたと、いいます。久留米市原古賀町では、かつて、多くの、木々が、茂り、後に、木が、切られて、根ばかりに、なった、地で、タヌキが、通行人を、化かし、真夜中に、長さ1丈（約3メートル）の、馬の足を、ぶら下げた、と、伝わります。山口県の、怪談集『岩邑怪談録』にも、雨の夜、垣塀から、馬の足が、突然、突き出した、という、記述が、あります。"],["心に寄せて","暗い夜道で、思いがけない、ものに、出くわす、驚きは、昔も、今も、変わりません。足もとと、行く先に、気を、配る、ことの、大切さを、思わせます。"]],
 "rel": [],
 "src": "『岩邑怪談録』、日本語版Wikipedia「馬の足」。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Japanese yokai painting in the style of Edo-period ukiyo-e and Toriyama Sekien, ink and muted mineral colors, eerie but gentle, Uma-no-ashi, a huge horse's leg hanging from a tree branch over a dark night road with a startled traveler, ukiyo-e style, humorous and eerie, original design not based on any manga, anime, film or game, no text. --ar 3:4",
