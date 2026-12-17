@@ -336,6 +336,9 @@ def build_site(r=None, img_cache=None, with_db=False, secret_page=None):
     add_pages_to_sitemap(out, PAGES)
     # Search Console の所有権確認用ファイル（公開ルートに置く）
     out['google8268c24e7651c400.html'] = r.bytes('src/static/google8268c24e7651c400.html')
+    # ファビコン一式（公開ルートに置く）
+    for fn in ('favicon.ico', 'favicon.svg', 'favicon-32.png', 'apple-touch-icon.png'):
+        out[fn] = r.bytes('src/static/' + fn)
     if secret_page and not with_db:
         out.update(build_secret_page(r, img_cache, secret_page, out))
     return out
