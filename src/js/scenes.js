@@ -3840,6 +3840,11 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "rostam":()=>kz("rostam","#0c0a08","#3a2c1c","#f8ecd8","剛"),
 "rakhsh":()=>kz("rakhsh","#0c0a08","#3a2c1c","#f8ecd8","馬"),
 "fereydun":()=>kz("fereydun","#0c0a08","#3a2c1c","#f8ecd8","勝"),
-"garshasp":()=>kz("garshasp","#0c0a08","#3a2c1c","#f8ecd8","竜")
+"garshasp":()=>kz("garshasp","#0c0a08","#3a2c1c","#f8ecd8","竜"),
+"vithoba":()=>kz("vithoba","#040e08","#1a4a2a","#c8f0d8","煉"),
+"venkateswara":()=>kz("venkateswara","#040e08","#1a4a2a","#c8f0d8","丘"),
+"kamakshi":()=>kz("kamakshi","#040e08","#1a4a2a","#c8f0d8","眼"),
+"gayatri":()=>kz("gayatri","#040e08","#1a4a2a","#c8f0d8","詩"),
+"khandoba":()=>kz("khandoba","#040e08","#1a4a2a","#c8f0d8","剣")
 };
 
