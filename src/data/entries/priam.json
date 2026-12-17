@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ラオメドンの子で、トロイア最後の王です。ヘカベを正妻とし、ヘクトル、パリス、カッサンドラなど多くの子がいたとされます。『イリアス』の終わりで、ヘルメスに導かれて、アキレウスのもとへ行き、息子ヘクトルの遺体を返してもらいました。のちにトロイア陥落のとき、ネオプトレモスに殺されました。",
 "secs": [],
-"rel": [["ゆかりの存在",[["ヘクトル","息子","hector"],["パリス","息子","paris_troy"],["カッサンドラ","娘","cassandra"],["アキレウス","遺体を乞うた相手","achilles"],["ヘルメス","案内した神","hermes"]]]],
+"rel": [["ゆかりの存在",[["ヘクトル","息子","hector"],["パリス","息子","paris_troy"],["カッサンドラ","娘","cassandra"],["アキレウス","遺体を乞うた相手","achilles"],["ヘルメス","案内した神","hermes"],["ネオプトレモス","ギリシャの人物","neoptolemus"]]]],
 "src": "ホメロス『イリアス』、ウェルギリウス『アエネイス』、英語版Wikipedia「Priam」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Old King Priam kneeling to kiss the hand of Achilles in his tent to beg for Hector's body, gifts piled behind him, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["悲しみ","試練"]],

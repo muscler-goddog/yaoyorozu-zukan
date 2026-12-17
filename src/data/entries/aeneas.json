@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "アンキセスとアフロディテ（ウェヌス）の子で、トロイアの英雄です。ウェルギリウスの『アエネイス』では、陥落したトロイアから難民を率いて落ち延び、カルタゴを経て、ラティウムに着きます。ローマ人の祖とされ、ユリウス氏族もその子孫を称しました。",
 "secs": [],
-"rel": [["ゆかりの存在",[["アフロディテ","母","aphrodite"],["ディド","カルタゴの女王","dido"],["ヘクトル","従兄弟にあたる指導者","hector"],["ユピテル","去るよう命じた神","jupiter"],["ロムルスとレムス","ローマの建国者","romulus_remus"]]]],
+"rel": [["ゆかりの存在",[["アフロディテ","母","aphrodite"],["ディド","カルタゴの女王","dido"],["ヘクトル","従兄弟にあたる指導者","hector"],["ユピテル","去るよう命じた神","jupiter"],["ロムルスとレムス","ローマの建国者","romulus_remus"],["ラウィニア","妻","lavinia"]]]],
 "src": "ウェルギリウス『アエネイス』、英語版Wikipedia「Aeneas」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Roman fresco and mosaic style, warm ochre, deep red and laurel green, Aeneas, the Trojan hero carrying his old father Anchises on his shoulders and leading his young son from burning Troy, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","変化・再生"],["試練","迷い"]],
