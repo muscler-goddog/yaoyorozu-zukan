@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アイヌの伝承で、天然痘（疱瘡）などの流行り病をもたらす神です。名前は「歩き回る神」という意味で、村から村へ渡り歩くと考えられていました。病がはやると、人々はギョウジャニンニクなど強い匂いのする草を戸口に下げたり、神に村を素通りしてもらうよう祈ったりしました。神謡には、疱瘡神自身が語り手となる話も残っています。",
-"secs": [],
+"secs": [["疫病を運ぶ神","パヨカカムイは、アイヌの、伝承で、疫病（流行り病）を、もたらす、神として、語られる、存在です。「パヨカ（歩き回る）、カムイ」の、意味と、解されます。"],["対処","集落では、病が、入らないよう、供物や、イナウを、捧げ、丁重に、帰って、もらうよう、祈った、と、いわれます。"],["心に寄せて","恐ろしい、ものを、丁寧に、もてなして、送り出す、という、知恵は、不安に、向き合う、一つの、やさしい、方法です。"]],
 "rel": [["ゆかりの存在",[["疱瘡神","日本の疫病の神","hosogami"]]]],
 "src": "知里真志保・久保寺逸彦によるアイヌの神謡の記録、アイヌの民俗資料。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Respectful painting inspired by Ainu embroidery patterns and Hokkaido nature, Payokakamuy, a wandering plague deity passing by an Ainu village at dusk, pungent herbs hanging at the doorways, original design not based on any manga, anime, film or game, no text. --ar 3:4",

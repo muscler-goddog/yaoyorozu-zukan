@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ガリア・ローマの神で、ガリアとノリクムで信仰されました。名前は「供給者」「与える者」を意味する称号とされ、女神ロスメルタと語根が同じです。パリの「船乗りの柱」には、筋骨たくましい髭の男が、立ち上がる蛇と向き合う姿で刻まれ、手に持つ棍棒は、松明か火棒だという見方もあります。棍棒の解釈から、ヘラクレスと結びつけられることが多く、ローマ時代には、マルスとも同一視されました。トリーア近くのメーンには、マルス・スメルトリウスとその配偶神アンカムナに捧げられた、泉の聖域があり、ローマ以前の祠もあったらしいと、貨幣から推測されています。",
-"secs": [],
+"secs": [["ガリアの神","スメルトリオスは、ガリアで、祀られた、神で、ドイツの、トリーアの、碑文に、名が、見えます。蛇を、持つ、戦士の、姿で、描かれる、ことが、あります。名は、「世話を、する者」といった、意味に、解されます。"],["心に寄せて","碑文に、名だけが、残る、神にも、人々の、願いが、あったと、思うと、遠い、過去に、親しみが、湧きます。"]],
 "rel": [["ゆかりの存在",[["ロスメルタ","語根が同じ女神","rosmerta"],["マルス","同一視されたローマの神","mars"]]]],
 "src": "ジュフェール＆ルジュンビュール（2001年）、M・グリーン『ケルト神話・伝説事典』（1997年）、英語版Wikipedia「Smertrios」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Gallo-Roman votive relief style with weathered stone and gold accents, dignified, Smertrios, a muscular bearded Gaulish god facing a rearing snake and holding a club, Pillar of the Boatmen relief, weathered stone, original design not based on any manga, anime, film or game, no text. --ar 3:4",

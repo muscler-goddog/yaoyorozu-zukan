@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アイルランドの古い伝承に登場する偶像の神です。マグ・スレクトという平原に、金や銀で飾られた主の像と、それを囲む十二の小さな石像が立っていたと語られます。人々は、豊かな実りを祈って、初子（最初の子ども）を供えたと伝えられ、のちに聖パトリックによって倒されたとされています。",
-"secs": [],
+"secs": [["マグ・スレクトの偶像","クロム・クルワッハは、アイルランドの、地名伝承集『ディンシェンハス』などに、登場する、偶像の、名です。カヴァン県の、マグ・スレクト（平原）に、立っていたと、語られます。"],["聖パトリック","聖パトリックが、この、偶像を、倒した、と、語る、伝承が、あります。これらの、伝承は、キリスト教の、立場から、書かれた、ものです。"],["心に寄せて","古い、信仰が、新しい、信仰に、置き換わる、物語は、時代の、変わり目に、揺れる、人々の、心を、想像させます。"]],
 "rel": [],
 "src": "『ディンシェンハス』、日本語版Wikipedia「クロム・クルアハ」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Celtic mythological painting in the style of the Irish revival, rich greens and gold, Crom Cruach, an ancient Irish idol of gold and silver surrounded by twelve standing stones on a misty plain, dark ominous tone, original design not based on any manga, anime, film or game, no text. --ar 3:4",

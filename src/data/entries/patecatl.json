@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アステカの薬と酒の神です。リュウゼツランの女神マヤウェルの夫とされ、プルケ（リュウゼツランの発酵酒）や薬草、医術を司ります。酒の神々「センツォン・トトチティン（400匹のウサギ）」の父ともされました。",
-"secs": [],
+"secs": [["医と酒の神","パテカトルは、アステカの、医術と、薬草の、神で、プルケ（竜舌蘭の、酒）の、根と、結びつけられます。マヤウエルの、夫と、される、伝承が、あります。"],["兄弟","プルケの、神々の、一族として、センツォン・トトチティン（四百の、ウサギ）とも、結びつけられます。"],["心に寄せて","薬草の、知恵に、神を、見る、感覚は、体を、いたわる、昔の、人々の、素朴な、知恵を、思わせます。"]],
 "rel": [],
 "src": "『フィレンツェ写本』、日本語版Wikipedia「パテカトル」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Aztec codex-inspired mythological painting with gold and turquoise accents, Patecatl, an Aztec god of medicine and pulque holding a maguey plant with healing herbs and a clay cup, warm earth tones, original design not based on any manga, anime, film or game, no text. --ar 3:4",

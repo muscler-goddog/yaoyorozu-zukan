@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アステカの塩の女神です。雨の神トラロックの姉とされ、塩づくりの人々の守り神でした。トラロックたちが彼女の力をばかにしたため、怒って塩水の中に住まうことになった、という話が伝わります。塩は暮らしに欠かせないものとして、この女神の祭りも重んじられました。",
-"secs": [],
+"secs": [["塩の女神","ウィシュトシウアトルは、アステカの、塩と、塩水の、女神で、雨の、神トラロックの、姉と、語られます。『フィレンツェ写本』に、祭礼が、記されます。塩を、扱う、人々が、祭礼で、女神を、祀り、踊りを、捧げたと、伝えられます。"],["心に寄せて","塩のように、日常に、欠かせない、ものを、神として、敬う、気持ちは、当たり前の、ありがたさを、思い出させます。"]],
 "rel": [["ゆかりの存在",[["トラロック","弟とされる神","tlaloc"]]]],
 "src": "『フィレンツェ写本』、日本語版Wikipedia「ウィシュトシワトル」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Aztec codex-inspired mythological painting with gold and turquoise accents, Huixtocihuatl, an Aztec goddess of salt in white and silver robes standing in a salt lake with crystals glittering, turquoise sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",

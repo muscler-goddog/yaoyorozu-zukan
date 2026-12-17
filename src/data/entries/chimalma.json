@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アステカ神話で、ケツァルコアトルの母とされる女神です。『太陽の伝説』では、神ミシュコアトルの妻の一人で、翡翠の石を飲み込んで身ごもり、ケツァルコアトルを産んだと語られます。名前は「盾を持つ者」という意味とされます。",
-"secs": [],
+"secs": [["ケツァルコアトルの母","チマルマン（チマルマ）は、アステカの、伝承で、神ケツァルコアトルの、母です。『チマルポポカ絵文書』などの、伝承に、登場します。翡翠の、玉を、飲み込んだ、ことで、身ごもった、と、語られる、伝承が、あります。"],["心に寄せて","大きな、運命を、授かった、母の、物語は、子を、見守る、親の、気持ちを、思わせます。"]],
 "rel": [["ゆかりの存在",[["ケツァルコアトル","息子","quetzalcoatl"]]]],
 "src": "『太陽の伝説』、日本語版Wikipedia「チマルマン」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Aztec codex-inspired mythological painting with gold and turquoise accents, Chimalma, an Aztec mother goddess holding a decorated shield and a jade stone at a mountain spring, turquoise and gold, original design not based on any manga, anime, film or game, no text. --ar 3:4",

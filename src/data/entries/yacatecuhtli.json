@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アステカの商人（ポチテカ）たちが信仰した神で、旅と交易を見守るとされます。名前は「導く者の主」などと訳され、杖を持って旅をする商人の姿で語られます。商人たちは、遠くの土地へ交易に出るとき、この神に旅の無事を祈り、杖を神のしるしとして大切にしました。",
-"secs": [],
+"secs": [["商人の神","ヤカテクートリは、アステカの、商人（ポチテカ）の、守護神です。名は、「鼻の、主」あるいは、「先導の、主」と、解されます。商人は、旅の、杖を、神の、象徴と、して、祀り、旅の、安全を、祈りました。"],["心に寄せて","遠くへ、旅する、人の、無事を、祈る、気持ちは、帰りを、待つ、人の、思いと、重なります。"]],
 "rel": [],
 "src": "『フィレンツェ写本』、日本語版Wikipedia「ヤカテクートリ」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Aztec codex-inspired mythological painting with gold and turquoise accents, Yacatecuhtli, the Aztec merchant god with a long walking staff and a bundle of trade goods, standing on a jungle trail, vivid colors, original design not based on any manga, anime, film or game, no text. --ar 3:4",
