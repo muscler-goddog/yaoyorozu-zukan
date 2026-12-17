@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ヨルバのオリシャで、雷の神シャンゴの最初の妻です。よく知られる話では、シャンゴの心を取り戻すにはどうすればよいか、ほかの妻オシュンにたずねると、だまされて自分の耳を切って料理に入れてしまいました。それを知ったシャンゴは怒り、オバは泣いて川になったといいます。今もオバ川とオシュン川が合流するところでは流れが荒れるといわれます。結婚と家庭を守るオリシャとして信仰されています。",
-"secs": [],
+"secs": [["川の女神","オバは、ヨルバの、信仰の、オリシャ（神）の、一柱で、オバ川の、女神です。雷神シャンゴの、妻の、一人と、語られます。"],["伝承","シャンゴへの、愛を、証すために、耳を、切って、料理に、入れた、という、物語が、語られます。"],["心に寄せて","愛するあまり、傷つく、物語は、自分を、大切に、する、ことの、大切さを、考えさせます。"]],
 "rel": [["ゆかりの存在",[["シャンゴ","夫","shango"],["オシュン","競い合ったシャンゴの妻","oshun"],["オヤ","同じくシャンゴの妻","oya"]]]],
 "src": "ヨルバの口承、サンテリア・カンドンブレの伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Respectful painting inspired by West African textile and sculpture traditions, Oba, a Yoruba river orisha in pink and gold with a headwrap covering one ear, standing in a turbulent river at dusk, original design not based on any manga, anime, film or game, no text. --ar 3:4",

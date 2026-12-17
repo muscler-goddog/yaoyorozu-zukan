@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ゾロアスター教の女神で、名前は「良き報い」を意味します。幸運、報い、繁栄、豊穣、結婚を司り、アフラ・マズダーの娘とされます。『ミフル・ヤシュト』では、ミスラの戦車の御者として現れ、『アルド・ヤシュト』が、彼女に捧げられた讃歌です。月の25日が、この女神の日です。クシャーナ朝の貨幣には、座る姿や立つ姿で現れ、豊穣の角や勝利の棕櫚を持つ姿があり、ギリシャの女神テュケーの図像を写したものとされます。",
-"secs": [],
+"secs": [["報酬の女神","アシ・ヴァングヒーは、『アヴェスター』の、女神で、「よき、報い」を、意味する、名を、持つ、アルダ・ヴィスフ、あるいは、アシと、呼ばれる、神格です。富と、幸運を、司ります。"],["ヤシュト","『アヴェスター』の、アシ・ヤシュトに、讃歌が、あり、誠実な、人に、豊かさを、与えると、語られます。"],["心に寄せて","正直に、積み重ねた、行いが、報われる、という、願いは、今も、昔も、人の、拠りどころです。"]],
 "rel": [["ゆかりの存在",[["アフラ・マズダー","父神","ahuramazda"],["ミスラ","戦車を御す相手","mithra"]]]],
 "src": "『アルド・ヤシュト』、『ミフル・ヤシュト』、英語版Wikipedia「Ashi」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Persian relief style with warm stone and gold accents, dignified, Ashi Vanguhi, the Zoroastrian goddess of good reward holding a cornucopia like on Kushan coins, original design not based on any manga, anime, film or game, no text. --ar 3:4",

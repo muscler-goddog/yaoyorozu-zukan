@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ゲルマン人の祖とされる存在です。ローマの歴史家タキトゥスは、大地から生まれた神トゥイストーの息子として、この名前を記しました。マンヌスの三人の息子から、ライン川流域などのゲルマンの諸部族が分かれたと伝えられます。名前は、人間を意味する言葉と近い語とされます。",
-"secs": [],
+"secs": [["ゲルマンの始祖","マンヌスは、ローマの、歴史家タキトゥスの、『ゲルマニア』に、登場する、ゲルマン人の、始祖です。トゥイストーの、子で、三人の、子から、ゲルマンの、諸部族が、始まったと、語られます。名は、「人」を、意味する、語に、通じるとされます。"],["心に寄せて","始まりの、人の、名が、「人」そのものである、ことは、自分も、その、連なりの、一人だと、思わせます。"]],
 "rel": [["ゆかりの存在",[["トゥイストー","父","tuisto"]]]],
 "src": "タキトゥス『ゲルマーニア』、日本語版Wikipedia「マンヌス」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Norse mythological painting in the style of 19th-century Nordic romanticism, Mannus, the first man of Germanic tradition standing with three sons before an ancient forest at dawn, simple robes and a spear, original design not based on any manga, anime, film or game, no text. --ar 3:4",

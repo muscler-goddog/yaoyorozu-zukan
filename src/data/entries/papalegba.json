@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "西アフリカのヴォドゥンと、ハイチのヴォドゥ、ルイジアナのヴードゥーに伝わるロア（霊）で、神と人の仲立ちです。霊的な十字路に立ち、霊と話す許可を与えたり、与えなかったりします。あらゆる人間の言葉を話し、言葉と理解を助けるとされ、すべての儀式の最初に呼ばれます。松葉杖か杖をつき、つばの広い麦わら帽子をかぶり、パイプか黒いラム酒を持つ老人の姿で現れます。犬が聖なる動物で、菓子、タバコ、濃い黒コーヒーが供えられ、聖ペトロなどと習合しました。",
-"secs": [],
+"secs": [["道の神","パパ・レグバは、ハイチの、ヴードゥーの、神霊（ロア）で、道や、境界を、司る、老人の、姿の、神です。儀礼の、最初に、呼びかけられ、他の、神々への、道を、開くと、されます。アフリカの、ヨルバの、エシュ・エレグバに、通じる、神格と、いわれます。"],["心に寄せて","物事の、はじめに、道を、開く、神への、祈りは、新しい、一歩を、踏み出す、勇気に、つながります。"]],
 "rel": [["ゆかりの存在",[["エシュ","十字路と結びつく神","eshu"]]]],
 "src": "英語版Wikipedia「Papa Legba」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, African textile and carved wood style with earthy ochre, indigo and cowrie-white accents, Papa Legba, the old man at the crossroads with a cane, straw hat and pipe, a dog at his side, original design not based on any manga, anime, film or game, no text. --ar 3:4",

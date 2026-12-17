@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "イタリア中部の古い女神で、森の中の聖域で崇められました。テッラキナの神殿には石の座席があり、奴隷はそこに座って解放され、自由の帽子をかぶったと伝わります。ソラクテ山のふもとの聖域では、信者が燃える炭の上を裸足で歩く祭りが行われたとされます。",
-"secs": [],
+"secs": [["ローマの豊穣の女神","フェローニアは、イタリアの、古い、女神で、豊穣、自由、野生の、植物と、結びつきます。解放奴隷の、守護神でも、あったと、いわれます。ラティウム地方に、聖林や、神殿が、あり、市が、立ちました。"],["心に寄せて","自由を、守る、神への、祈りは、他者を、尊重する、気持ちの、大切さを、思い出させます。"]],
 "rel": [["ゆかりの存在",[["リベルタス","解放と結びつく女神","libertas"]]]],
 "src": "ウェルギリウス『アエネーイス』第7巻、セルウィウスの注釈、リウィウス。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Roman fresco style painting, Feronia, a wild woodland goddess in a sacred grove crowned with flowers, a freed person receiving a cap at a stone seat, original design not based on any manga, anime, film or game, no text. --ar 3:4",

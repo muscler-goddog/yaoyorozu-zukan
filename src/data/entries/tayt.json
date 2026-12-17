@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "機織りの女神で、王や死者をくるむ亜麻布を整えるとされました。『ピラミッド・テキスト』では、タイトが王に衣を着せる場面が語られます。神殿で神像に衣を着せる儀式にもかかわる女神でした。",
-"secs": [],
+"secs": [["織物の神","タイトは、古代エジプトの、織物と、布の、神です。ミイラを、包む、布の、神でも、あり、神々の、衣を、織ると、されます。名は、「衣」を、意味する、語に、通じると、解されます。"],["心に寄せて","一枚の、布を、織る、営みを、聖なる、ものと、見る、感覚は、手仕事への、敬意を、育てます。"]],
 "rel": [["ゆかりの存在",[["ネイト","同じく機織りと結びつく女神","neith"],["オシリス","布でくるまれた神","osiris"]]]],
 "src": "『ピラミッド・テキスト』、『コフィン・テキスト』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Egyptian tomb painting style with gold and lapis blue, Tayt, a calm weaving goddess at a loom of fine white linen, soft light in a temple workshop, original design not based on any manga, anime, film or game, no text. --ar 3:4",

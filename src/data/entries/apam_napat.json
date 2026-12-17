@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "イランの古い宗教で、水の中に燃える火を司る神です。名前は「水の子（水の末裔）」を意味し、稲妻や、泉の輝きなどが神格化されたものと考えられます。『アヴェスター』では、王権の栄光（フヴァルナ）を湖に守る神として語られます。ヴェーダのアパーム・ナパートに対応します。",
-"secs": [],
+"secs": [["水の子","アパーム・ナパートは、インドの『リグ・ヴェーダ』と、イランの『アヴェスター』の、両方に、登場する、神です。名は、「水の、子」を、意味します。"],["水の中の火","『リグ・ヴェーダ』では、水の中に、宿る、火、あるいは、雷光と、結びつけられます。『アヴェスター』では、水の、神格として、祀られます。"],["心に寄せて","水と、火のような、相反する、ものが、一つの、神に、宿る、物語は、人の、心の、複雑さにも、通じます。"]],
 "rel": [],
 "src": "『アヴェスター』ヤシュト19、日本語版Wikipedia「アパム・ナパト」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Persian miniature painting with gold leaf and rich lapis colors, Apam Napat, a luminous figure standing in a lake with a glowing flame beneath the water surface, Persian miniature style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

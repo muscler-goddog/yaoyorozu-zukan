@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ヒッタイトの母神で、名前は「祖母」を意味します。神話では、消えた神など、問題の解決を、ほかの神々に助言します。『テリピヌ神話』では、テリピヌが消えると、嵐神タルフンナが彼女に訴え、彼女は嵐神に探させ、あきらめると、蜂をやってテリピヌを探させます。蜂は、テリピヌを見つけ、手足を刺して、清め、強め、蝋で目と足を拭いました。",
-"secs": [],
+"secs": [["母なる神","ハンナハンナは、ヒッタイトの、神話の、母神で、「祖母」の、意味の、名を、持つとされます。失踪した、神テリピヌを、探す、物語に、登場します。神々の、窮地に、蜜蜂を、遣わし、怒れる、テリピヌを、探させたと、語られます。"],["心に寄せて","神々が、困った時に、頼る、年長の、母神の、姿は、頼れる、存在の、尊さを、思わせます。"]],
 "rel": [["ゆかりの存在",[["テリピヌ","探された神","telipinu"],["カムルシェパ","神話に登場する女神","kamrushepa"]]]],
 "src": "『テリピヌ神話』、英語版Wikipedia「Hannahanna」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Mesopotamian cylinder-seal style relief with warm clay and gold accents, dignified, Hannahanna, the Hittite grandmother goddess sending a bee to search for a missing god, original design not based on any manga, anime, film or game, no text. --ar 3:4",

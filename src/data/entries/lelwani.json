@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アナトリア（現在のトルコ）のハッティ人とヒッタイトで信仰された、冥界の女神です。死者の世界をつかさどり、葬儀の儀式で祈られました。のちの時代には男神として語られることもあり、性別ははっきりしません。",
-"secs": [],
+"secs": [["冥界の女神","レルワニは、ヒッタイトの、冥界の、神で、女神と、される場合も、男神と、される場合も、あります。冥界の、主として、祈りが、捧げられました。ヒッタイトの、葬送の、儀礼や、祈願の、文書に、その、名が、登場します。"],["心に寄せて","死者の、世界を、治める、神への、祈りには、亡き人を、思う、気持ちが、込められています。"]],
 "rel": [],
 "src": "ヒッタイトの儀礼文書、日本語版Wikipedia「レルワニ」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Mesopotamian relief style painting with gold accents, Lelwani, a Hattian goddess of the underworld seated beneath the earth with a lamp and a dark veil, Hittite relief style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

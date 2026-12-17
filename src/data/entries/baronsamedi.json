@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ハイチのヴォドゥのロア（霊）で、死者の主です。死にかけた人の蘇りと癒やしにも結びつきます。ゲデの一族を率い、妻はママン・ブリジットです。シルクハットに黒い燕尾服、色眼鏡、鼻の綿栓という姿で、葉巻とラム酒の杯をもつ姿で描かれ、骸骨の姿でも描かれます。墓を掘り、埋葬後の魂を迎えて、冥界へ導きます。ハイチの多くの墓地では、最も古い男性の墓が彼のものとされ、十字路に置く十字架には、黒い帽子がのせられます。日は11月2日です。",
-"secs": [],
+"secs": [["墓地の主","バロン・サムディは、ハイチの、ヴードゥーの、死者の、世界を、司る、神霊（ロア）です。墓地の、主として、黒い、礼服に、シルクハット、骸骨の、顔の、姿で、描かれます。"],["儀礼","毎年、11月の、死者の、祭の、頃に、供養が、行われ、ラム酒や、葉巻が、供えられます。"],["心に寄せて","死を、明るく、受け止める、儀礼は、亡き人を、思う、気持ちを、やさしく、包みます。"]],
 "rel": [],
 "src": "コートランダー（1944年）、『カリブ海のクレオール宗教』（2003年）、英語版Wikipedia「Baron Samedi」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, African textile and carved wood style with earthy ochre, indigo and cowrie-white accents, Baron Samedi, the Haitian lord of the dead in a top hat and black tailcoat with a cigar and rum at a crossroads cross, original design not based on any manga, anime, film or game, no text. --ar 3:4",

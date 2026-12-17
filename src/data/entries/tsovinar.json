@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アルメニアの神話に登場する、水と海、雨の女神です。名前は「海のもの」という意味で、怒りにまかせて嵐を起こし、雨をもたらす女神として語られます。ゾロアスター教の影響を受ける前の、古いアルメニアの信仰に連なる神とされます。",
-"secs": [],
+"secs": [["アルメニアの雨の女神","ツォヴィナールは、アルメニアの、神話の、雨と、水の、女神です。「ツォヴ（海）」と、いう、語に、通じる、名を、持つと、解されます。怒りの、時には、嵐と、雷を、もたらす、と、語られます。"],["心に寄せて","雨を、恵みと、嵐の、二つの、顔で、受け止める、感覚は、自然への、深い、敬いです。"]],
 "rel": [],
 "src": "アルメニアの口承神話、日本語版Wikipedia「ツォヴィナール」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical mythological painting with gold accents, dignified and luminous, Tsovinar, an Armenian goddess of water standing at the stormy shore of Lake Van with rain clouds swirling around her, deep blue and silver, original design not based on any manga, anime, film or game, no text. --ar 3:4",

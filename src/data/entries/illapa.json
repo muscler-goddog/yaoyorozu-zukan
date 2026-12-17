@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "インカの雷と雨と天候の神で、ヴィラコチャ、インティに次ぐ、第三の神とされました。金の衣に宝石をつけた男の姿で、ピューマや鷹の姿で現れるともいわれます。嵐を起こす投石器と、金の棍棒を持ちます。天の川から汲んだ水を、姉のママ・キリャが保つ壺にため、満ちると投石器で飛礫を放ち、轟きが雷、火花が稲妻、水が雨になると語られます。雨乞いには、黒い犬を飲まず食わずでつなぎました。コリカンチャやサクサイワマンで崇拝され、高い山で、供犠が行われました。",
-"secs": [],
+"secs": [["インカの雷","イリャパは、インカの、雷と、天気を、司る、神です。雷鳴、稲光、雨と、結びつけられます。"],["天の川","天の川を、流れる、水を、壺から、地上に、注いで、雨を、降らせる、と、語られました。雨を、待ち望む、人々の、祈りは、自然と、共に、暮らす、感謝の、心です。"]],
 "rel": [["ゆかりの存在",[["ヴィラコチャ","上位の創造神","viracocha"],["インティ","並ぶ太陽神","inti"],["ママ・キリャ","姉","mamakilla"]]]],
 "src": "ベルナベ・コボ、クリストバル・デ・モリーナ、英語版Wikipedia「Illapa」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Andean Inca textile and gold-work style with warm ochre, gold and deep blue, Illapa, the Inca thunder god in gold garments with a sling and golden club above the Milky Way, original design not based on any manga, anime, film or game, no text. --ar 3:4",

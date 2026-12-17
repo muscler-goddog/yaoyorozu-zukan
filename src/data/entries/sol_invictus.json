@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "「征服されざる太陽」を意味する、後期ローマ帝国の太陽神です。3世紀、アウレリアヌス帝が274年にローマに神殿を建て、国家の神として崇拝を始めました。祭日は12月25日で、のちのクリスマスの日付との関係が語られますが、起源には諸説あります。コンスタンティヌス帝の貨幣にも姿が刻まれ、キリスト教への転換期に重要な役割を果たしたとされます。",
-"secs": [],
+"secs": [["不敗の太陽","ソル・インウィクトゥス（ソル・インヴィクトス）は、ローマ帝国の、後期に、崇拝された、太陽神です。「征服されざる、太陽」を、意味します。"],["12月25日","274年、アウレリアヌス帝が、神殿を、建て、12月25日を、祝日と、したと、伝えられます。この、日が、のちの、クリスマスと、関わるとの、説も、あります。"],["心に寄せて","冬至の、頃に、光が、戻ってくる、ことを、祝う、気持ちは、暗い、時期に、希望を、見いだす、人の、知恵です。"]],
 "rel": [["ゆかりの存在",[["ミトラ","同系統の太陽神信仰","mitra"],["ヘリオス","ギリシャの太陽神","helios"]]]],
 "src": "『ヒストリア・アウグスタ』、日本語版Wikipedia「ソル・インウィクトゥス」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Roman painting with gold accents, dignified and luminous, Sol Invictus, a radiant sun god with a solar crown driving a four-horse chariot across the sky, a great Roman temple below, golden light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

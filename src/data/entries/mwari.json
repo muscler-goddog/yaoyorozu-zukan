@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ショナとヴェンダの伝統宗教の、最高の創造神です。ンデベレは、同じ神をインコシと呼びます。土地の豊穣、恵みの雨、旅や社会・政治の出来事など、地上の力を司ります。ジンバブエのマトポ丘陵のマトンジェニの聖所などで、霊媒を通して近づきました。ほかの地域では、託宣を通して人に語ったとされます。宣教師の聖書翻訳は男性としましたが、ショナは、性別のない神と理解しました。霊媒を通さずに直接呼びかけることは禁じられ、破るとハンセン病になると信じられました。",
-"secs": [],
+"secs": [["ジンバブエの神","ムワリは、アフリカ南部、ショナ人の、創造神です。雨や、豊穣を、司ると、され、マトボの、丘の、洞窟で、託宣を、与える、信仰が、あります。大ジンバブエ遺跡の、周辺の、文化と、結びつけて、語られます。雨を、願う、祈りは、人と、自然の、結びつきを、伝えています。"]],
 "rel": [],
 "src": "ゲルファンド『ショナの宗教』（1969年）、ダニール『マトポ丘陵の神』（1970年）、英語版Wikipedia「Mwari」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, African textile and carved wood style with earthy ochre, indigo and cowrie-white accents, Mwari, the Shona high god of rain, the Matopo Hills shrine with granite boulders and rainclouds, original design not based on any manga, anime, film or game, no text. --ar 3:4",

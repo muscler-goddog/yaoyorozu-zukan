@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アニシナベなど、五大湖地方の伝承に伝わる、水の豹です。「大山猫」とも訳されます。大きな猫の頭と前足をもち、鱗に覆われ、背と尾に棘がある姿で語られ、鹿やバイソンの角をもつともされます。湖や川の深みに住み、スペリオル湖のミシピコテン島が住処とされます。嵐や早瀬を起こしてカヌーを沈め、しばしば子どもを溺れさせますが、冬の氷に落ちた人をかくまったという伝承もあります。空の力、サンダーバードと、終わりなく対立し、五大湖の銅を守ります。島から銅を取ることは、禁忌でした。",
-"secs": [],
+"secs": [["湖の水の獣","ミシペシュは、オジブワなどの、北米先住民の、伝承に、現れる、水中の、ヤマネコの、姿の、霊獣です。「大きな、ヤマネコ」を、意味し、五大湖の、水に、住むと、語られます。スペリオル湖の、岩絵などに、似た、姿が、描かれると、いわれます。水に、畏れを、抱く、気持ちは、自然の、力への、敬意の、現れです。"]],
 "rel": [["ゆかりの存在",[["サンダーバード","対立する空の力","thunderbird"]]]],
 "src": "コール（1859年）、ヴェクシー（1983年）、英語版Wikipedia「Mishipeshu」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Native American painted hide and woodland pictograph style with earth red, ochre and deep green, Mishipeshu, the underwater panther with scales and horns rising from a Lake Superior rapid, a copper rock nearby, original design not based on any manga, anime, film or game, no text. --ar 3:4",
