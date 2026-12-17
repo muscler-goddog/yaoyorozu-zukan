@@ -194,7 +194,7 @@ const GCAT={"神・仏":"kami","神獣・神使":"shinju","霊":"yokai","宇宙"
 let sub2="";
 const inGroup=(e,g)=>g==="すべて"||GROUPS.find(x=>x[0]===g)[1].includes(kindOf(e));
 const foldKana=s=>s.normalize("NFKC").toLowerCase().replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96));
-const textOf=e=>e.fortune?e.text:[e.name,e.yomi,e.ch,e.short,...e.tags,...e.keys,...e.en,...e.sh,...e.cards.map(c=>c[1])].join(" ");
+const textOf=e=>e.fortune?e.text:[e.name,e.yomi,e.ch,e.short,...e.tags,...e.keys,...e.en,...e.sh,...e.cardText.map(([title])=>title)].join(" ");
 /* 現在の条件（大分類・中分類・下位分類・内訳・テーマ/属性・フリーワード）に当てはまる項目 */
 const selected=({query=q,group=grp,category=tab,subcategory=sub,detail=sub2,
  themes=gs,attributes=ga,need=gn}={})=>{

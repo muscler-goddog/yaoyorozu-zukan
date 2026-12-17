@@ -2268,14 +2268,17 @@ body.vd-fav #nyrow{padding-top:14px}
 #smodal .need-switch button,#smodal .need-switch :is(strong,span){color:#181818}
 #smodal .need-switch button{background:color-mix(in srgb,var(--shade) 18%,#fff)}
 #smodal .need-switch button:is(:hover,[aria-expanded=true]){background:color-mix(in srgb,var(--shade) 42%,#fff)}
-.catalog-loading{
- min-height:clamp(420px,57vh,640px);display:grid;align-content:center;justify-items:center;
- padding:24px;text-align:center;background:var(--bg);color:var(--ink);font-family:var(--book-font)
+.catalog-preview-groups{display:flex;overflow-x:auto}
+.catalog-preview-groups button{
+ flex:1 0 auto;padding:10px 12px;background:transparent;color:var(--ink);border:0;cursor:pointer
 }
-.catalog-loading h1{font-size:clamp(34px,6vw,64px);letter-spacing:.15em;margin:0 0 8px}
-.catalog-loading p{margin:6px 0}
-body:has(.catalog-loading)::before,body:has(.catalog-loading)::after,
-body:has(.catalog-loading)>footer{display:none}
+.catalog-preview-groups button[aria-pressed=true]{box-shadow:inset 0 -2px currentColor}
+.catalog-preview-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr));gap:8px;padding-block:12px}
+.catalog-preview-cards a{
+ display:grid;align-content:center;justify-items:center;gap:4px;min-height:86px;padding:8px;
+ border:1px solid currentColor;color:var(--ink);text-align:center;font-family:var(--book-font)
+}
+.catalog-preview-cards a span{font-size:20px}
 
 /* 絵は切らず、名前の右に収める。詳細の高さと文字色は共通。 */
 .entry-heading,.entry-heading.has-scene{height:clamp(200px,19vw,265px);min-height:0;grid-template-rows:minmax(0,1fr)}

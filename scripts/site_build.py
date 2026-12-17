@@ -24,6 +24,7 @@ import json
 import re
 import subprocess
 from datetime import datetime, timedelta, timezone
+from html import escape
 from pathlib import Path
 
 from seo_build import add_pages_to_sitemap, build_seo
@@ -262,12 +263,18 @@ def build_site(r=None, img_cache=None, with_db=False, secret_page=None):
             seen[e['no']] = e['id']
     entries.sort(key=sort_key)
     index, energy, where, shards = [], {}, {}, {}
+    fact_keys = {}
     for e in entries:
         idx, det = {}, {}
         for k, v in e.items():
             if k == 'energy':
                 energy[e['id']] = v
             elif k in DETAIL:
+                det[k] = v
+            elif k == 'facts':
+                idx[k] = [[fact_keys.setdefault(label, len(fact_keys)), value] for label, value in v]
+            elif k == 'cards':
+                idx['cardText'] = [card[1:3] for card in v]
                 det[k] = v
             else:
                 idx[k] = v
@@ -277,7 +284,10 @@ def build_site(r=None, img_cache=None, with_db=False, secret_page=None):
         shards.setdefault(sk, {})[e['id']] = det
     out['data/shared.json'] = r.bytes('src/data/shared.json')
     json.loads(out['data/shared.json'])  # 構文確認
-    out['data/index.json'] = dumps({'e': index, 'x': energy, 'd': where, 'm': [e['id'] for e in entries if e.get('msg')]}).encode()
+    out['data/index.json'] = dumps({
+        'e': index, 'x': energy, 'd': where, 'f': list(fact_keys),
+        'm': [e['id'] for e in entries if e.get('msg')],
+    }).encode()
     # データベース画面用：出典（src）・象徴（shocho）・シンボル（sym）と登録日（git の履歴から）。起動時には読まない
     if with_db:
         reg, freg = registered_dates(getattr(r, 'sha', 'HEAD'))
@@ -337,6 +347,12 @@ def build_site(r=None, img_cache=None, with_db=False, secret_page=None):
         html = html.replace(link, '')
     if '@embed(' in html or '@include' in html:
         raise ValueError(f'{ENTRY} に置き換えられない @embed/@include が残っています')
+    cards = '\n'.join(
+        f'<a href="#{escape(e["id"])}"><span aria-hidden="true">{escape(e.get("ch") or e["name"][0])}</span>'
+        f'<strong>{escape(e["name"])}</strong></a>'
+        for e in entries[:6]
+    )
+    html = html.replace('<!-- catalog-preview-cards -->', cards, 1)
     html = build_seo(out, html, entries, imgs)
     out['index.html'] = html.encode('utf-8')
     out.update(build_pages(r, h(out['style.css'])))

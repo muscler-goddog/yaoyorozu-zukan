@@ -87,8 +87,8 @@ const nyOf=e=>{if(e.ny)return e.ny;const out=newNeeds.filter(t=>t.names.includes
  if(L("exclude").includes(e.kind)||L("block").some(w=>sh.includes(w)))return e.ny=out;
  const strict=L("strict").includes(e.kind),ng=L("ng").some(w=>(e.name+" "+sh).includes(w));
  if(strict&&(ng||L("strictShadow").some(s=>e.sh.includes(s))))return e.ny=out;
- const t=strict?[sh,...e.tags,...e.cards.map(c=>c[1])].join(" "):[sh,...e.tags,...e.cards.map(c=>c[1]+" "+(c[2]||"")),...(e.facts||[]).filter(f=>NY_FACTS.has(f[0])).map(f=>f[1])].join(" ");
- if(L("awe").includes(e.kind)&&(ng||e.cards.some(c=>L("ngCards").some(w=>c[1].includes(w)))))return e.ny=out;
+ const t=strict?[sh,...e.tags,...e.cardText.map(([title])=>title)].join(" "):[sh,...e.tags,...e.cardText.map(([title,body])=>title+" "+(body||"")),...(e.facts||[]).filter(f=>NY_FACTS.has(f[0])).map(f=>f[1])].join(" ");
+ if(L("awe").includes(e.kind)&&(ng||e.cardText.some(([title])=>L("ngCards").some(w=>title.includes(w)))))return e.ny=out;
  for(const T of DATA_SHARED.NAYAMI){const W=T.words.filter(w=>t.includes(w)&&!(strict&&L("strictSkip").includes(w)));
   const kh=T.keys.some(x=>e.keys.includes(x)),eh=T.en.some(x=>e.en.includes(x));
   const ok=strict?(kh||eh)&&W.length>0:kh||(eh&&W.length>0)||W.length>=2;
