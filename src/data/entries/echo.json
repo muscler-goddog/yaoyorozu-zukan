@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "オウィディウスの『変身物語』では、おしゃべりでヘラの邪魔をしたため、人の言葉の最後をくり返すことしかできなくされたニンフです。美しい若者ナルキッソスに恋をしましたが思いを伝えられず、やせ細って体はなくなり、声だけが山に残ってこだまになったといいます。英語のエコー（こだま）の語源です。",
 "secs": [["言葉をうばわれた妖精","オウィディウスの『変身物語』では、エコーはおしゃべりでヘラの注意をそらしていたため、罰として、相手の最後の言葉をくり返すことしかできなくされます。"],["ナルキッソスへの恋","エコーは美少年ナルキッソスに恋をしますが、自分から話しかけることができず、拒まれてしまいます。やがて悲しみのうちに体が消え、声だけが山々に残ったと語られます。こだま（エコー）の語源です。"]],
-"rel": [["ゆかりの存在",[["ヘラ","呪いをかけた女神","hera"],["ニンフ","種族","nymph"],["水仙","ナルキッソスの花","suisen"],["パン","別の伝えで恋をした神","pan"]]]],
+"rel": [["ゆかりの存在",[["ヘラ","呪いをかけた女神","hera"],["ニンフ","種族","nymph"],["水仙","ナルキッソスの花","suisen"],["パン","別の伝えで恋をした神","pan"],["ナルキッソス","ギリシャの人物","narcissus"]]]],
 "src": "オウィディウス『変身物語』第3巻、ロンゴス『ダフニスとクロエ』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Neoclassical oil painting inspired by ancient Greek art, Echo, a fading mountain nymph among rocky cliffs, her form dissolving into soft echoes of light, longing gaze toward a distant pool, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["安らぎ","愛・ご縁"],["孤独","執着"]],

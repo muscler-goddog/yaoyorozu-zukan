@@ -3859,6 +3859,13 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "orpheus":()=>kz("orpheus","#0c0a08","#3a2c1c","#f8ecd8","琴"),
 "medea":()=>kz("medea","#0c0a08","#3a2c1c","#f8ecd8","毒"),
 "jason":()=>kz("jason","#0c0a08","#3a2c1c","#f8ecd8","羊"),
-"daedalus":()=>kz("daedalus","#0c0a08","#3a2c1c","#f8ecd8","翼")
+"daedalus":()=>kz("daedalus","#0c0a08","#3a2c1c","#f8ecd8","翼"),
+"sisyphus":()=>kz("sisyphus","#0c0a08","#3a2c1c","#f8ecd8","岩"),
+"tantalus":()=>kz("tantalus","#0c0a08","#3a2c1c","#f8ecd8","果"),
+"narcissus":()=>kz("narcissus","#0c0a08","#3a2c1c","#f8ecd8","花"),
+"midas":()=>kz("midas","#0c0a08","#3a2c1c","#f8ecd8","金"),
+"arachne":()=>kz("arachne","#0c0a08","#3a2c1c","#f8ecd8","蜘"),
+"niobe":()=>kz("niobe","#0c0a08","#3a2c1c","#f8ecd8","涙"),
+"actaeon":()=>kz("actaeon","#0c0a08","#3a2c1c","#f8ecd8","鹿")
 };
 
