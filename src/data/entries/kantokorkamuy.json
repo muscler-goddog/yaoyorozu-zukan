@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アイヌの伝承で、天上の世界を領する神とされます。知里真志保らが記録した神謡や祈りのことばの中で、天上にいて世界を見守る高い位の神として名が呼ばれます。具体的な物語は多くありませんが、地上のカムイたちよりも上にいる存在として敬われました。",
-"secs": [],
+"secs": [["天を司る神","カントコロカムイは、アイヌの、信仰で、天界に、住む、神、あるいは、天を、司る、神の、名として、語られます。「カント（天）を、持つ、カムイ（神）」の、意味です。"],["信仰","アイヌの、人々は、自然の、あらゆる、ものに、カムイが、宿ると、考え、天の、カムイにも、祈りを、捧げました。"],["心に寄せて","空を、見上げて、祈る、気持ちは、民族を、問わず、人に、共通する、素朴な、願いです。"]],
 "rel": [["ゆかりの存在",[["コタンコロカムイ","村を守る神","kotankorkamuy"],["アペフチカムイ","祈りを神々に取り次ぐ女神","apefuchi"]]]],
 "src": "知里真志保『分類アイヌ語辞典』、アイヌの神謡・祈祷文の記録。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Respectful painting inspired by Ainu embroidery patterns and Hokkaido nature, Kantokorkamuy, a lofty sky deity watching over Hokkaido from above the clouds, Ainu patterns in the sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",

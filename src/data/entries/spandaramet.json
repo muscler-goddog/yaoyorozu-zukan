@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ゾロアスター教の六大聖霊の一つ、地の守護者スペンタ・アールマティの、アルメニアでの名前です。サンダラメトの形は、冥界そのものを意味します。おそらくゾロアスター教と、より古い信仰が混ざって、冥界の神格と見られました。アルメニア語の「サンダラメタカン」は、死者を指します。アルタクシアス二世が建てたディオニュソスの神殿は、スパンダラメトに当たる可能性が高いとされます。",
-"secs": [],
+"secs": [["アルメニアの女神","スパンダラメトは、アルメニアで、信仰された、女神で、ゾロアスター教の、スペンタ・アールマイティに、由来する、名と、されます。大地や、冥界と、結びつきます。"],["聖書の翻訳","アルメニア語の、聖書（『マカバイ記』）で、ギリシャ語の、ディオニュソスに、当たる、語の、訳に、使われた、とされます。名が、時代と、場所を、越えて、受け継がれる、ことの、不思議を、感じます。"]],
 "rel": [["ゆかりの存在",[["アラマズド","アルメニアの主神","aramazd"]]]],
 "src": "アガタンゲロス、トヴマ・アルツルニ、英語版Wikipedia「Spandaramet」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Armenian medieval manuscript illumination style with khachkar stone carving motifs, deep crimson, apricot orange and basalt grey, Spandaramet, an Armenian earth and underworld divinity among vineyards and tombs under a twilight sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",

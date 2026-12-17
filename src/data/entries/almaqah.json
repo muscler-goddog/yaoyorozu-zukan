@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "シバ王国（現在のイエメン）の国家の神で、都マーリブ近くのアウワーム神殿は南アラビア最大の聖所でした。雄牛やぶどうの木のしるしで表され、灌漑と実りをもたらす神とされます。月の神と考えられてきましたが、近年は太陽や雷雨と結びつける説もあります。",
-"secs": [],
+"secs": [["サバ王国の主神","アルマカ（アルマカフ）は、古代南アラビアの、サバ王国で、崇拝された、主神です。マーリブの、神殿（アウワーム神殿）が、知られます。月の神、あるいは、雨や、灌漑の、神と、して、碑文に、多く、名が、見えます。"],["心に寄せて","水を、分け合い、恵みを、祈る、人々の、暮らしを、思い浮かべると、水の、ありがたさが、深まります。"]],
 "rel": [["ゆかりの存在",[["ワッド","南アラビアの神","wadd"]]]],
 "src": "サバ語碑文、アウワーム神殿の遺跡。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Painting inspired by ancient Arabian stone reliefs and desert landscapes, Almaqah, the Sabaean god symbolized by a mighty bull and grapevines before the great temple of Marib, original design not based on any manga, anime, film or game, no text. --ar 3:4",

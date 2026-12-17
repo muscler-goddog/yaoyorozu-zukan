@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ラトビアの民謡に登場する、明けの明星の神です。太陽の女神サウレーの娘に求婚する若者として歌われ、月の神メーネスと妻を巡って争う物語が語られます。夜明けを告げる星として、暮らしのなかで親しまれました。",
-"secs": [],
+"secs": [["明けの明星","アウセクリスは、ラトビアの、神話の、明けの、明星（金星）の、神です。名は、ラトビア語で、「明けの、明星」を、意味します。"],["民謡","ラトビアの、民謡（ダイナ）に、太陽の、娘と、結ばれる、青年として、歌われる、ことが、あります。夜明け前の、星を、見上げる、時間は、新しい、一日への、静かな、準備です。"]],
 "rel": [["ゆかりの存在",[["サウレー","太陽の女神","saule"]]]],
 "src": "ラトビア民謡（ダイナ）、日本語版Wikipedia「アウセクリス」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical mythological painting with gold accents, dignified and luminous, Auseklis, a Latvian morning star god in a silver mantle holding a bright star above a dawn field with birch trees, folk art style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

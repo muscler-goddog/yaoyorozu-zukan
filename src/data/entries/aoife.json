@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アルスター物語群で、スカアハと争っていた女戦士です。クー・フーリンと一騎打ちをしてだまされて敗れ、和平を結んで彼との子コンラを生みました。のちにコンラは父を探してアイルランドへ来ますが、名前を名のらなかったため、父クー・フーリンに討たれてしまうという悲しい話が残ります。",
-"secs": [],
+"secs": [["二人のオイフェ","オイフェは、アイルランドの、物語に、登場する、複数の、女性の、名です。クー・フーリンの、物語では、スコットランドの、女戦士として、息子コンラを、産みます。"],["リルの子ら","『リルの、子ら』の、物語では、リルの、後妻の、オイフェが、嫉妬から、子どもたちを、白鳥に、変えて、九百年の、間、さまよわせる、とも、語られます。"],["心に寄せて","嫉妬が、人を、傷つけ、また、自分を、苦しめる、という、物語は、自分の、感情を、見つめる、ことの、大切さを、教えます。"]],
 "rel": [["ゆかりの存在",[["クー・フーリン","戦い、子をもうけた相手","cuchulainn"],["スカアハ","争った女戦士","scathach"]]]],
 "src": "『エメルへの求婚』『アイフェのひとり息子の最期』（アルスター物語群）。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Celtic illuminated manuscript inspired painting with interlace borders, Aoife, a proud warrior queen with a sword on a windswept battlefield, her chariot horses behind her, original design not based on any manga, anime, film or game, no text. --ar 3:4",

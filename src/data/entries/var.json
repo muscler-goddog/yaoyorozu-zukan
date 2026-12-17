@@ -16,7 +16,7 @@
 "cards": [["誓","人々の誓","ささやかな加護","#b08a6a"],["縁","縁結び","よい出会い","#d6489a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "スノッリ『散文のエッダ』「ギュルヴィたぶらかし」35章は、アース神族の女神を列挙しています。ヴァールはその一柱で、人々の誓いや約束を聞き、破った者を罰する女神。伝わることは多くありません。",
-"secs": [],
+"secs": [["誓いの女神","ヴァール（ヴォル）は、北欧神話の、女神です。『ギュルヴィたぶらかし』によれば、人々の、結んだ、誓いと、約束を、聞き、それを、破った、者を、罰すると、されます。主神オーディンの、妻、フリッグの、侍女の、一人と、数えられます。小さな、約束を、大切に、守る、ことが、信頼の、始まりだと、教えてくれます。"]],
 "rel": [["ゆかりの存在",[["フリッグ","アース神族の女神の長","frigg"],["エイル","同じく列挙される女神","eir"]]]],
 "src": "スノッリ『散文のエッダ』「ギュルヴィたぶらかし」35章。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Epic Nordic mythological scene, Vár, a Norse goddess of the Aesir in a simple woven gown, quiet dignified presence, northern light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

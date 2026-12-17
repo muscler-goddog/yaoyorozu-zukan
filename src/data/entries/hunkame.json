@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["知","知恵","知恵で乗りこえる","#8e3fa8"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "マヤのキチェ族の物語『ポポル・ヴフ』で、冥界シバルバーを治める二人の王のうちの一人です。双子の英雄の父たちを倒しましたが、のちに双子の英雄たちの知恵にだまされて倒されました。",
-"secs": [],
+"secs": [["シバルバーの王","フン・カメーは、マヤの、聖典『ポポル・ヴフ』に、登場する、冥界シバルバーの、二人の、王の、一人です。名は、「一の、死」を、意味します。"],["双子との試練","もう一人の、王、ヴクブ・カメーと、ともに、双子の、英雄に、挑まれ、敗れると、語られます。"],["心に寄せて","力が、強い、冥界の、王も、知恵に、敗れる、物語は、困難の、乗り越え方を、示します。"]],
 "rel": [["ゆかりの存在",[["ブクブ・カメー","ともに治める王","vucubkame"],["ククルカン","マヤの神","kukulkan"],["イシュキック","メソアメリカ","ixquic"]]]],
 "src": "『ポポル・ヴフ』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Hun-Came, a Maya lord of the underworld Xibalba seated on a dark throne, in the style of Maya painted ceramics, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "マヤの女神で、自ら命を絶った者の魂を迎えて楽園に導くとされます。16世紀のスペイン人ディエゴ・デ・ランダの記録に、縄で首を吊った女性の姿として描かれます。資料が少なく、実際の信仰の姿には諸説があります。",
-"secs": [],
+"secs": [["首吊りの女神","イシュタム（イシュタブ）は、マヤの、女神で、自ら、命を、絶った、人を、迎える、と、されました。16世紀の、司教ディエゴ・デ・ランダの、記録に、登場します。"],["楽園へ","ランダは、首を、吊った、人は、苦しみのない、楽園へ、行けると、マヤの、人々が、信じていた、と、記しています。"],["心に寄せて","つらい、気持ちを、抱える、時は、一人で、抱え込まず、身近な、人や、相談窓口に、声を、届けて、ほしいと、思います。"]],
 "rel": [],
 "src": "ディエゴ・デ・ランダ『ユカタン事物記』、日本語版Wikipedia「イシュタム」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Maya codex-inspired mythological painting with jade and gold accents, Ixtab, a Maya goddess with a rope around her neck beneath a ceiba tree, souls ascending to a bright paradise, solemn and gentle, original design not based on any manga, anime, film or game, no text. --ar 3:4",

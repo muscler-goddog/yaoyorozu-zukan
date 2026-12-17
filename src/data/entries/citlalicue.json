@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アステカの創造の女神で、名前は「星のスカートの女」を意味します。夫のシトララトナックと共に、天の星々をつくった夫婦神として語られます。また、この女神が石の刃を産み、その刃が地上に落ちて、人間たちを生んだ神々が現れたという伝承もあります。星空をまとう姿で表されます。",
-"secs": [],
+"secs": [["星のスカート","シトラリクエは、アステカの、創世神話に、登場する、女神で、「星の、スカートを、持つ者」を、意味する、名です。夫の、シトラトナクと、ともに、天の、神として、語られます。"],["石の刃","『太陽の、伝説』には、石の刃（ナイフ）を、産み、それが、地上に、落ちて、神々が、生まれた、という、物語が、あります。"],["心に寄せて","夜空の、満天の、星を、衣に、見立てる、想像力は、見上げる、空を、美しく、感じさせます。"]],
 "rel": [],
 "src": "『フィレンツェ写本』など、日本語版Wikipedia「シトラリクエ」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Aztec codex-inspired mythological painting with gold and turquoise accents, Citlalicue, an Aztec creator goddess in a skirt of stars standing in a night sky filled with constellations, deep blue and gold, original design not based on any manga, anime, film or game, no text. --ar 3:4",

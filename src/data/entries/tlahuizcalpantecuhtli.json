@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アステカの神で、明け方の空に輝く金星（明けの明星）の姿とされます。名前は「夜明けの主」を意味します。ケツァルコアトルが火に身を投じて金星になった姿と語られ、その光は槍のように地上に降りて、人々に災いをもたらすと恐れられました。そのため、金星が現れる日には窓や扉を閉ざして過ごしたとも伝えられます。",
-"secs": [],
+"secs": [["明けの明星","トラウィスカルパンテクートリは、アステカの、金星の、神で、「夜明けの、主」を、意味する、名を、持ちます。ケツァルコアトルの、一つの、姿と、されます。"],["危険な光","『チマルポポカ絵文書』などでは、明けの、明星が、槍を、放って、人々や、作物に、災いを、もたらす、と、語られます。"],["心に寄せて","美しい、明星が、同時に、恐れられた、という、伝承は、物事の、二面性を、思わせます。"]],
 "rel": [["ゆかりの存在",[["ケツァルコアトル","同じとされる神","quetzalcoatl"]]]],
 "src": "『クアウティトラン年代記』、日本語版Wikipedia「トラウィスカルパンテクートリ」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Aztec codex-inspired mythological painting with gold and turquoise accents, Tlahuizcalpantecuhtli, the Aztec lord of the dawn star as a blue-skinned warrior with a spear of light against a pale morning sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",

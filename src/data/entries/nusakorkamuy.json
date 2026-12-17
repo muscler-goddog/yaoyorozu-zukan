@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アイヌの家の東側には、神々にイナウを捧げる祭壇（ヌサ）があり、その祭壇を守る女神がヌサコロカムイです。熊送り（イオマンテ）などの大切な儀式では、ここで祈りが捧げられ、ヌサコロカムイが神々への取り次ぎをすると考えられました。",
-"secs": [],
+"secs": [["幣場の神","ヌサコロカムイは、アイヌの、信仰で、「ヌサ（幣場）」を、司る、神です。ヌサは、イナウ（木の、幣）を、立てて、神に、祈る、祭壇です。神々への、祈りを、取り次ぐ、役割を、持つ、神と、語られます。"],["心に寄せて","祈りの、場所を、整えて、丁寧に、神に、向き合う、姿勢は、日々の、小さな、儀礼の、大切さを、思わせます。"]],
 "rel": [["ゆかりの存在",[["チセコロカムイ","家の守り神","chisekorkamuy"],["キムンカムイ","イオマンテで送られる山の神","kimunkamuy"],["アペフチカムイ","祈りを取り次ぐ火の女神","apefuchi"]]]],
 "src": "アイヌの祭祀伝承、イオマンテの記録。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Respectful painting inspired by Ainu embroidery patterns and Hokkaido nature, Nusakorkamuy, a goddess guarding a row of carved inau at an outdoor Ainu altar facing the sunrise, original design not based on any manga, anime, film or game, no text. --ar 3:4",
