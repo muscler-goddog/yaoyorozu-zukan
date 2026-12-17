@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "アステカの大地と出産の女神です。神話では、ケツァルコアトルが冥界から持ち帰った骨をシワコアトルがひいて粉にし、神々の血をそそいで今の人間がつくられたといいます。出産は戦いと同じとされ、お産で亡くなった女性は勇敢な戦士として彼女のもとに迎えられました。スペイン征服の前には、夜に泣き叫ぶ声が聞こえたという記録が残り、のちの「ラ・ヨローナ（泣く女）」の伝説とも結びつけられます。",
 "secs": [["蛇の女","シワコアトルは「蛇の女」を意味し、母神、出産、大地を司る女神です。アステカの首都テノチティトランでは、王に次ぐ高官の称号「シワコアトル」も使われました。"],["泣く女の前兆","スペイン人がやってくる前に、夜の街で、泣き叫ぶ女の声が聞こえたと、サアグンの記録に残されています。この声は、シワコアトルの嘆きだと解釈されました。"]],
-"rel": [["ゆかりの存在",[["ケツァルコアトル","骨を持ち帰った神","quetzalcoatl"],["コアトリクエ","同じく大地の母神","coatlicue"]]]],
+"rel": [["ゆかりの存在",[["ケツァルコアトル","骨を持ち帰った神","quetzalcoatl"],["コアトリクエ","同じく大地の母神","coatlicue"],["トナンツィン","アステカの女神への尊称","tonantzin"]]]],
 "src": "『フィレンツェ絵文書』第1巻・第12巻、『太陽の伝説』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Mesoamerican codex painting style with vivid mineral colors, Cihuacoatl, an Aztec earth mother goddess with a serpent headdress grinding precious bones on a stone, stars of creation, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","変化・再生"],["悲しみ"]],
