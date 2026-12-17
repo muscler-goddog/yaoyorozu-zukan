@@ -3798,6 +3798,11 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "thjazi":()=>kz("thjazi","#0c0a08","#3a2c1c","#f8ecd8","鷲"),
 "jord":()=>kz("jord","#0c0a08","#3a2c1c","#f8ecd8","地"),
 "heidrun":()=>kz("heidrun","#0c0a08","#3a2c1c","#f8ecd8","山"),
-"volundr":()=>kz("volundr","#0c0a08","#3a2c1c","#f8ecd8","鍛")
+"volundr":()=>kz("volundr","#0c0a08","#3a2c1c","#f8ecd8","鍛"),
+"fufluns":()=>kz("fufluns","#0c0a08","#3a2c1c","#f8ecd8","葡"),
+"turms":()=>kz("turms","#0c0a08","#3a2c1c","#f8ecd8","使"),
+"charun":()=>kz("charun","#0c0a08","#3a2c1c","#f8ecd8","槌"),
+"tages":()=>kz("tages","#0c0a08","#3a2c1c","#f8ecd8","畝"),
+"aita":()=>kz("aita","#0c0a08","#3a2c1c","#f8ecd8","冥")
 };
 
