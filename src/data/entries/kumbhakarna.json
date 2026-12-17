@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "叙事詩『ラーマーヤナ』に登場する、羅刹王ラーヴァナの弟の巨人です。ブラフマーから恩恵を授かる際、言葉が入れ替わって「眠り」を授けられ、六か月眠って一日だけ起きるようになりました。ラーヴァナとラーマの戦いで、無理やり起こされて戦場に出ましたが、ラーマに倒されます。忠義と力をたたえられた存在でもあります。",
 "secs": [["眠る巨人","クンバカルナは、『ラーマーヤナ』で、ランカー島の王ラーヴァナの弟にあたる羅刹です。ブラフマーに願いを求めたとき、言葉が乱れて、長く眠るようになったと語られます。"],["ラーマとの戦い","ラーヴァナがシーターをさらって、戦いになったとき、クンバカルナは、起こされて戦場へ向かいます。兄の誤りを指摘しながらも、兄への義理から、戦い、ラーマの矢で倒されました。"]],
-"rel": [],
+"rel": [["ゆかりの存在",[["ヴィビーシャナ","神","vibhishana"]]]],
 "src": "『ラーマーヤナ』ユッダ・カーンダ、日本語版Wikipedia「クンバカルナ」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Kumbhakarna, a towering giant rakshasa awakened from slumber stepping out onto a battlefield with a huge mace, apes swarming around him, dramatic, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["怠け"]],
