@@ -17,7 +17,7 @@
 "gnote": "星の名前や神話は、地域や時代によってさまざまに語られてきました。",
 "lead": "北の空で、ひしゃくの形の北斗七星を背中と尾にもつ大きな熊の姿の星座です。ギリシャ神話では、大神ゼウスに愛されたニンフのカリストが、女神ヘラの怒りで熊に変えられた姿とされます。古代ギリシャのプトレマイオスがまとめた48星座の一つです。",
 "secs": [["北極星の目印","北斗七星のひしゃくの先の二つの星を結んで5倍のばすと、北極星が見つかります。"]],
-"rel": [["ゆかりの存在",[["北斗七星","おおぐま座の一部","hokuto"],["こぐま座","子とされる熊","ursaminor_con"],["北極星（ポラリス）","見つける目印","polaris"],["ヘラ","熊に変えた女神","hera"]]]],
+"rel": [["ゆかりの存在",[["北斗七星","おおぐま座の一部","hokuto"],["こぐま座","子とされる熊","ursaminor_con"],["北極星（ポラリス）","見つける目印","polaris"],["ヘラ","熊に変えた女神","hera"],["カリスト","ギリシャの人物","callisto_myth"]]]],
 "src": "国立天文台「星座名・星座略符一覧」、国際天文学連合（IAU）の88星座、ギリシャ神話（エラトステネス『星座物語』、ヒュギヌス『天文詩』ほか）。",
 "prompt": "Elegant celestial illustration in the style of an antique star atlas with gold lines on deep blue, a great bear outlined across the northern spring sky, the seven stars of the Big Dipper forming its back and tail, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": ["守護","嫉妬"],

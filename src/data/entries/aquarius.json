@@ -17,7 +17,7 @@
 "gnote": {"$ref":"PNOTE"},
 "lead": "水瓶から水を注ぐ美少年の姿の星座です。占星術では、独創性と博愛のサインとされます。",
 "secs": [["神話の由来","あまりに美しかったため、鷲に変身したゼウスにオリンポスへ連れてこられ、神々にお酒を注ぐ役目についた美少年ガニュメデスがもとになったといわれます。"],["誕生日の区切り","星座の区切りの日は、年によって1日ほどずれることがあります。また、実際の星座の位置と占星術の十二宮は、地球の歳差運動のため、少しずれています。"]],
-"rel": [["十二星座",{"$ref":"RZOD"}],["守護星",[["天王星","占星術の守護星","uranus"]]],["ゆかりの神",[["ゼウス","連れてきた神","zeus"]]]],
+"rel": [["十二星座",{"$ref":"RZOD"}],["守護星",[["天王星","占星術の守護星","uranus"]]],["ゆかりの神",[["ゼウス","連れてきた神","zeus"],["ガニュメデス","ギリシャの人物","ganymede_myth"]]]],
 "src": "ギリシャ神話、西洋占星術の伝統。",
 "prompt": "Elegant celestial illustration in the style of an antique star atlas with gold lines on deep blue, a youth pouring a stream of starry water from an urn, no text. --ar 3:4",
 "sym": "水がめ"
