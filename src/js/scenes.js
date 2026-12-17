@@ -3806,6 +3806,10 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "aita":()=>kz("aita","#0c0a08","#3a2c1c","#f8ecd8","冥"),
 "xolotl":()=>kz("xolotl","#0c0a08","#3a2c1c","#f8ecd8","犬"),
 "ometeotl":()=>kz("ometeotl","#0c0a08","#3a2c1c","#f8ecd8","双"),
-"tonantzin":()=>kz("tonantzin","#0c0a08","#3a2c1c","#f8ecd8","母")
+"tonantzin":()=>kz("tonantzin","#0c0a08","#3a2c1c","#f8ecd8","母"),
+"yhi":()=>kz("yhi","#0c0a08","#3a2c1c","#f8ecd8","陽"),
+"eingana":()=>kz("eingana","#0c0a08","#3a2c1c","#f8ecd8","蛇"),
+"tiddalik":()=>kz("tiddalik","#0c0a08","#3a2c1c","#f8ecd8","蛙"),
+"yowie":()=>kz("yowie","#0c0a08","#3a2c1c","#f8ecd8","毛")
 };
 
