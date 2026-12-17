@@ -2545,3 +2545,9 @@ footer p.copy{margin:6px 0 16px;text-align:center;font-size:12px;color:var(--mut
 #app .morning .kofi-slot .btn-container{display:inline-block!important;margin:0}
 #app .morning .kofi-slot table{margin:0;border-collapse:collapse}
 @media(max-width:767px){#app .morning .kofi-slot{left:14px;top:8px;transform:scale(.85);transform-origin:top left}}
+
+/* 中分類・小分類のボタン：色・枠・背景を大分類のカードにそろえる（選択中は縁起物の茶色） */
+#app #subtabs div.crow button,#app #subtabs div.srow button{background:var(--panel);border:1px solid var(--line);color:var(--ink);font-family:var(--book-font)}
+#app #subtabs div.crow button:hover,#app #subtabs div.srow button:hover{color:var(--gold);border-color:var(--gold)}
+#app #subtabs div.crow button[aria-pressed=true],#app #subtabs div.srow button[aria-pressed=true],[data-theme="light"] #app #subtabs div.srow button[aria-pressed=true]{background:#4a3526;border-color:#4a3526;color:#fff5e0;font-weight:700;box-shadow:none}
+#app #subtabs div.crow .more-types,#app #subtabs div.srow .more-types{background:none;border:0}
