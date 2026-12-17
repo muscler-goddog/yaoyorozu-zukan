@@ -3824,6 +3824,13 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "bhishma":()=>kz("bhishma","#040e08","#1a4a2a","#c8f0d8","誓"),
 "ghatotkacha":()=>kz("ghatotkacha","#040e08","#1a4a2a","#c8f0d8","巨"),
 "barbarika":()=>kz("barbarika","#040e08","#1a4a2a","#c8f0d8","矢"),
-"kunti":()=>kz("kunti","#040e08","#1a4a2a","#c8f0d8","母")
+"kunti":()=>kz("kunti","#040e08","#1a4a2a","#c8f0d8","母"),
+"duryodhana":()=>kz("duryodhana","#040e08","#1a4a2a","#c8f0d8","争"),
+"gandhari":()=>kz("gandhari","#040e08","#1a4a2a","#c8f0d8","目"),
+"drona":()=>kz("drona","#040e08","#1a4a2a","#c8f0d8","師"),
+"abhimanyu":()=>kz("abhimanyu","#040e08","#1a4a2a","#c8f0d8","陣"),
+"ashvatthama":()=>kz("ashvatthama","#040e08","#1a4a2a","#c8f0d8","額"),
+"shikhandi":()=>kz("shikhandi","#040e08","#1a4a2a","#c8f0d8","転"),
+"vyasa":()=>kz("vyasa","#040e08","#1a4a2a","#c8f0d8","筆")
 };
 

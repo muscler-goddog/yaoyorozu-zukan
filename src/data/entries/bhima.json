@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "『マハーバーラタ』の英雄で、パーンダヴァ五兄弟の次男です。母はクンティー、父は風神ヴァーユで、怪力は、神の血に由来するとされます。宿敵ドゥルヨーダナに毒を盛られても生き延び、クルクシェートラの戦いで、棍棒の決闘で彼を倒しました。ガンダマーダナの森では、ハヌマーンに会い、尾を動かせず、謙虚さを学んだ話も伝わります。",
 "secs": [],
-"rel": [["ゆかりの存在",[["ヴァーユ","父神","vayu"],["ハヌマーン","兄弟とされる猿神","hanuman"],["アルジュナ","弟","arjuna"]]]],
+"rel": [["ゆかりの存在",[["ヴァーユ","父神","vayu"],["ハヌマーン","兄弟とされる猿神","hanuman"],["アルジュナ","弟","arjuna"],["ドゥルヨーダナ","神","duryodhana"],["ドローナ","神","drona"]]]],
 "src": "『マハーバーラタ』、英語版Wikipedia「Bhima」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style of the Mahabharata with saturated vermilion, indigo and gold leaf, Bhima, the mighty Pandava with a great mace standing over a fallen rival under a stormy wind-swept sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],["怒り"]],
