@@ -135,7 +135,7 @@ const page=e=>{if(!HERO_IMAGE_IDS.has(e.id)&&(e.img||e.real||e.realbg))e={...e,i
  ${catalogSymbol(e)}
  <div class="entry-heading-copy">${heroKicker(e)}<h1>${esc(e.name)}</h1><p>${esc(e.yomi)}</p>
  <div class="tags">${e.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div></div>
- ${art?`<div class="name-aff art"><img src="${art.l}" alt="${esc(e.name)}の絵" width="720" height="960" decoding="async" fetchpriority="high"></div>`:nameAffMarkup(e)}${vdFavButton(e)}</header>
+ ${art?`<div class="name-aff art"><img src="${art.l}" alt="${esc(e.name)}の絵" width="720" height="960" decoding="async" fetchpriority="high"><i></i></div>`:nameAffMarkup(e)}${vdFavButton(e)}</header>
 <main class="band"><div class="wrap">
 <div>
 ${refImgMarkup(e)}
