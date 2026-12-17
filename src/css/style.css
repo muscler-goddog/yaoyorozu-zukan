@@ -2553,3 +2553,26 @@ footer p.copy{margin:6px 0 16px;text-align:center;font-size:12px;color:var(--mut
 #app #subtabs div.crow button:hover,#app #subtabs div.srow button:hover{color:var(--gold);border-color:var(--gold)}
 #app #subtabs div.crow button[aria-pressed=true],#app #subtabs div.srow button[aria-pressed=true],[data-theme="light"] #app #subtabs div.srow button[aria-pressed=true]{background:#4a3526;border-color:#4a3526;color:#fff5e0;font-weight:700;box-shadow:none}
 #app #subtabs div.crow .more-types,#app #subtabs div.srow .more-types{background:none;border:0}
+
+/* 高天原の詳細ページ：名前の帯に風景を敷く。 */
+#app .entry-heading[data-entry="takamagahara"] {
+ background: #181510 url("@embed(img/embedded/takamagahara-header.webp)") center 49% / cover no-repeat;
+}
+#app .entry-heading[data-entry="takamagahara"] .entry-scene {
+ display: none;
+}
+#app .entry-heading[data-entry="takamagahara"]::before {
+ content: "";
+ position: absolute;
+ inset: 0;
+ z-index: -1;
+ background: linear-gradient(90deg, #090c15eb, #090c159e 31%, #090c1512 63%, transparent);
+}
+@media (max-width: 600px) {
+ #app .entry-heading[data-entry="takamagahara"] {
+  background-position: 72% center;
+ }
+ #app .entry-heading[data-entry="takamagahara"]::before {
+  background: linear-gradient(90deg, #090c15ef, #090c15a8 47%, #090c1512 88%);
+ }
+}
