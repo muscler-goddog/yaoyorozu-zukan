@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "トロイア王プリアモスの娘です。アポロンから、真実を予言する力を授かりましたが、誰にも信じられないという呪いも受けました。トロイアの木馬も警告しましたが、聞き入れられず、トロイアは陥落します。のちにアガメムノンの妾としてミュケナイへ行き、クリュタイメストラに殺されました。",
 "secs": [],
-"rel": [["ゆかりの存在",[["アポロン","予言の力と呪いを与えた神","apollo"],["アテナ","神殿に逃れた先の女神","athena"],["ヘクトル","兄","hector"]]]],
+"rel": [["ゆかりの存在",[["アポロン","予言の力と呪いを与えた神","apollo"],["アテナ","神殿に逃れた先の女神","athena"],["ヘクトル","兄","hector"],["アガメムノン","ギリシャの人物","agamemnon"],["クリュタイメストラ","ギリシャの人物","clytemnestra"]]]],
 "src": "アイスキュロス『アガメムノン』、ウェルギリウス『アエネイス』、英語版Wikipedia「Cassandra」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Cassandra, the Trojan princess with a laurel wreath clinging to a statue of Athena as Greek soldiers rush in, a wooden horse behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["直感"],["孤独","悲しみ","試練"]],

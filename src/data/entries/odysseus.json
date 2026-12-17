@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "イタカの王で、ホメロスの『オデュッセイア』の主人公です。「機略のオデュッセウス」と呼ばれ、トロイアの木馬の計略を考えました。トロイア戦争のあと、十年かけて帰郷し、ポリュペモスの目を潰し、キルケの魔法に耐えました。故郷では、求婚者たちを倒し、妻ペネロペイアに本人かどうか、寝台で確かめられました。",
 "secs": [],
-"rel": [["ゆかりの存在",[["キルケ","豚に変えた魔女","circe"],["セイレン","船で通り過ぎた怪物","siren"],["キュクロプス","目を潰した相手の種族","cyclops"],["ヘルメス","草モーリュを授けた神","hermes"]]]],
+"rel": [["ゆかりの存在",[["キルケ","豚に変えた魔女","circe"],["セイレン","船で通り過ぎた怪物","siren"],["キュクロプス","目を潰した相手の種族","cyclops"],["ヘルメス","草モーリュを授けた神","hermes"],["アガメムノン","ギリシャの人物","agamemnon"],["ペネロペイア","妻","penelope"]]]],
 "src": "ホメロス『オデュッセイア』『イリアス』、英語版Wikipedia「Odysseus」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Odysseus, the cunning Greek king bound to a ship's mast hearing the sirens with wax-plugged crew rowing in a stormy sea, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","変化・再生"],["おごり"]],
