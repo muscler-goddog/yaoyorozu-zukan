@@ -196,25 +196,63 @@ const inGroup=(e,g)=>g==="すべて"||GROUPS.find(x=>x[0]===g)[1].includes(kindO
 const foldKana=s=>s.normalize("NFKC").toLowerCase().replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96));
 const textOf=e=>e.fortune?e.text:[e.name,e.yomi,e.ch,e.short,...e.tags,...e.keys,...e.en,...e.sh,...e.cardText.map(([title])=>title)].join(" ");
 const compactSearch=s=>foldKana(s).replace(/\s+/g,"").replace(/賣/g,"売");
+const kanaRomanValues="a i u e o ka ki ku ke ko sa shi su se so ta chi tsu te to na ni nu ne no ha hi fu he ho ma mi mu me mo ya yu yo ra ri ru re ro wa o n ga gi gu ge go za ji zu ze zo da ji zu de do ba bi bu be bo pa pi pu pe po vu".split(" ");
+const kanaRoman=Object.fromEntries([...("あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろわをんがぎぐげござじずぜぞだぢづでどばびぶべぼぱぴぷぺぽゔ")].map((kana,i)=>[kana,
+ kanaRomanValues[i]]));
+const latinSearch=s=>s.normalize("NFD").replace(/\p{M}/gu,"").replace(/[^a-z0-9]/gi,"").toLowerCase();
+const readingRoman=s=>{
+ const kana=compactSearch(s);
+ if(!/^[ぁ-ゖー]+$/.test(kana))return "";
+ let geminate=false,result="";
+ for(const token of kana.match(/[ぁ-ゖ][ゃゅょぁぃぅぇぉ]?|ー/g)||[]){
+  if(token==="っ"){geminate=true;continue}
+  if(token==="ー"){result+=result.match(/[aiueo]$/)?.[0]||"";continue}
+  const base=kanaRoman[token[0]];
+  if(!base)return "";
+  let part=base;
+  if(token.length===2){
+   const vowel="ゃぁゅぅょぉぇぃ".includes(token[1])?["a","a","u","u","o","o","e","i"]["ゃぁゅぅょぉぇぃ".indexOf(token[1])]:"";
+   const stem=base.slice(0,-1);
+   part=stem+(/[ゃゅょ]/.test(token[1])&&!/^(sh|ch|j)$/.test(stem)?"y":"")+vowel;
+  }
+  result+=(geminate?(part.startsWith("ch")?"t":part[0]):"")+part;
+  geminate=false;
+ }
+ return result;
+};
+const romanLongVowels=s=>s.replace(/ou|oo/g,"o").replace(/uu/g,"u");
 const searchAliasLabel=/^(別名|異名|異称|呼び名|別の呼び名|別の書き方|別表記|表記|原表記|日本書紀での表記|古事記での名|ローマでの名|アッカド語名|シュメール名|漢訳名|梵名|サンスクリット名|正式名|中国語|英語名|略称|和名)$/;
 const searchNameCache=new WeakMap();
 const searchNames=e=>{
  let fields=searchNameCache.get(e);
  if(fields)return fields;
  const readings=String(e.yomi||"").split(/[／/、]/);
- const aliases=(e.facts||[]).filter(([label,value])=>searchAliasLabel.test(label)&&typeof value==="string")
+ const facts=e.facts||[];
+ const english=facts.filter(([label,value])=>/^(英語|英語名|原語)$/.test(label)&&typeof value==="string")
+  .flatMap(([label,value])=>value.split(/[、／\n()（）]/).map(name=>name.trim())
+   .filter(name=>/^[\p{Script=Latin}\d]/u.test(name)).map(name=>[name,label==="原語"?"原語":"英語名"]));
+ if(e.fortune?.item.en)english.push([e.fortune.item.en,"英語名"]);
+ const aliases=facts.filter(([label,value])=>searchAliasLabel.test(label)&&typeof value==="string")
   .flatMap(([,value])=>value.replace(/<[^>]*>/g,"").split(/[、／\n]/));
  const field=(value,label)=>({value:value.trim(),label,key:compactSearch(value)});
  fields=[field(e.name,""),...readings.map(value=>field(value,"読み")),...aliases.map(value=>field(value,"別名"))];
+ for(const [name,label] of english)fields.push({...field(name,label),latin:latinSearch(name)});
+ for(const reading of readings){
+  const roman=readingRoman(reading);
+  if(roman)fields.push({...field(roman,"ローマ字"),latin:roman,roman:true});
+ }
  searchNameCache.set(e,fields);
  return fields;
 };
 const searchMatch=(e,keyword,compact)=>{
  const fields=searchNames(e);
+ const latin=/^[\p{Script=Latin}\p{M}0-9\s'’.-]+$/u.test(keyword)?latinSearch(keyword):"";
+ const keyFor=field=>field.roman?romanLongVowels(latin):latin;
+ const fieldKey=field=>field.roman?romanLongVowels(field.latin):field.latin;
  if(foldKana(e.name)===keyword)return {rank:-1,field:fields[0]};
- const exact=fields.findIndex(field=>field.key===compact);
+ const exact=fields.findIndex(field=>field.key===compact||(latin&&field.latin&&fieldKey(field)===keyFor(field)));
  if(exact>=0)return {rank:exact===0?0:1,field:fields[exact]};
- const partial=fields.findIndex(field=>field.key.includes(compact));
+ const partial=fields.findIndex(field=>field.key.includes(compact)||(latin&&field.latin&&fieldKey(field).includes(keyFor(field))));
  if(partial>=0)return {rank:partial===0?2:3,field:fields[partial]};
  return foldKana(textOf(e)).includes(keyword)?{rank:4}:null;
 };
