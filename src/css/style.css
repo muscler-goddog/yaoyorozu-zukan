@@ -2576,3 +2576,14 @@ footer p.copy{margin:6px 0 16px;text-align:center;font-size:12px;color:var(--mut
   background: linear-gradient(90deg, #090c15ef, #090c15a8 47%, #090c1512 88%);
  }
 }
+
+/* 検索結果で読み・別名が一致した箇所を表示する。 */
+.search-match-note {
+  position: relative;
+  z-index: 1;
+  max-width: 100%;
+  color: var(--ink);
+  font-size: 12px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
