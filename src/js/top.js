@@ -195,7 +195,7 @@ let sub2="";
 const inGroup=(e,g)=>g==="すべて"||GROUPS.find(x=>x[0]===g)[1].includes(kindOf(e));
 const foldKana=s=>s.normalize("NFKC").toLowerCase().replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96));
 const textOf=e=>e.fortune?e.text:[e.name,e.yomi,e.ch,e.short,...e.tags,...e.keys,...e.en,...e.sh,...e.cardText.map(([title])=>title)].join(" ");
-const compactSearch=s=>foldKana(s).replace(/\s+/g,"");
+const compactSearch=s=>foldKana(s).replace(/\s+/g,"").replace(/賣/g,"売");
 const searchAliasLabel=/^(別名|異名|異称|呼び名|別の呼び名|別の書き方|別表記|表記|原表記|日本書紀での表記|古事記での名|ローマでの名|アッカド語名|シュメール名|漢訳名|梵名|サンスクリット名|正式名|中国語|英語名|略称|和名)$/;
 const searchNameCache=new WeakMap();
 const searchNames=e=>{
@@ -211,6 +211,7 @@ const searchNames=e=>{
 };
 const searchMatch=(e,keyword,compact)=>{
  const fields=searchNames(e);
+ if(foldKana(e.name)===keyword)return {rank:-1,field:fields[0]};
  const exact=fields.findIndex(field=>field.key===compact);
  if(exact>=0)return {rank:exact===0?0:1,field:fields[exact]};
  const partial=fields.findIndex(field=>field.key.includes(compact));
@@ -220,6 +221,7 @@ const searchMatch=(e,keyword,compact)=>{
 const searchMatchNote=e=>{
  if(!q.trim()||vdFavMode)return "";
  const field=searchMatch(e,foldKana(q.trim()),compactSearch(q))?.field;
+ if(field&&!field.label&&/[売賣]/.test(q)&&!foldKana(field.value).replace(/\s+/g,"").includes(foldKana(q).replace(/\s+/g,"")))return '<small class="search-match-note">表記ゆれで一致</small>';
  return field?.label?`<small class="search-match-note">${field.label}で一致 · ${esc(field.value)}</small>`: "";
 };
 /* 現在の条件（大分類・中分類・下位分類・内訳・テーマ/属性・フリーワード）に当てはまる項目 */
