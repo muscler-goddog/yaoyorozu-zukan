@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "名前は「よき女神」という意味で、本当の名は秘密にされていました。毎年12月、高官の家で女性たちだけが夜の祭りを行い、男性は家から出されました。紀元前62年、クロディウスという男が女装して忍びこんだ事件はローマで大騒ぎになりました。神殿では蛇が飼われ、薬草で病気を治す癒やしの女神としても頼られました。",
 "secs": [["善き女神","ボナ・デアは、ローマの、豊穣と、女性の、守護神で、「善き、女神」を、意味します。祭礼は、女性だけで、行われ、男性は、立ち入れませんでした。"],["12月の祭","12月に、執政官の、家で、行われる、秘儀が、知られ、クロディウスの、事件（紀元前62年）で、有名です。"],["心に寄せて","女性たちが、集い、祈った、場の、物語は、共に、過ごす、時間の、あたたかさを、感じさせます。"]],
-"rel": [["ゆかりの存在",[["ヒュギエイア","癒やしの女神","hygieia"]]]],
+"rel": [["ゆかりの存在",[["ヒュギエイア","癒やしの女神","hygieia"],["ファウヌス","ローマの神","faunus"]]]],
 "src": "キケロ『アッティクス宛書簡』、プルタルコス『カエサル伝』、マクロビウス『サトゥルナリア』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical Roman fresco style painting, Bona Dea, a kind Roman goddess seated with a cornucopia and a gentle serpent, women offering herbs by lamplight, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["癒やし","守護"],[]],
