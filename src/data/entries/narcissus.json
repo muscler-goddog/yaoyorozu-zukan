@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "水面に映る自分の姿に恋をした美少年です。オウィディウスの『変身物語』では、ニンフのエコーを拒んだ報いに、ネメシスが罰を下しました。彼は泉のほとりで衰えて死に、その場所に水仙が咲きました。ほかにも、自ら命を絶つ異説などがあります。",
-"secs": [],
+"secs": [["水面の自分に恋した若者","ナルキッソスは、美しい、若者で、オウィディウス『変身物語』によれば、泉の、水面に、映った、自分の、姿に、恋して、離れられず、水仙の、花に、なったと、語られます。"],["エコーとの話","ニンフのエコーに、冷たく、した、ことの、報いとも、語られます。「ナルシシズム」の、語源です。自分を、愛する、ことと、自分に、とらわれる、ことの、違いを、考えさせます。"]],
 "rel": [["ゆかりの存在",[["エコー","拒まれたニンフ","echo"],["ネメシス","罰を下した女神","nemesis"]]]],
 "src": "オウィディウス『変身物語』、パウサニアス、英語版Wikipedia「Narcissus (mythology)」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Narcissus, the beautiful youth kneeling at a spring gazing at his reflection, narcissus flowers growing at the water's edge, original design not based on any manga, anime, film or game, no text. --ar 3:4",

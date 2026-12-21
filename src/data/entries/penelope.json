@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "イタカの王オデュッセウスの妻で、スパルタ王イカリオスの娘です。夫の不在中、百人を超える求婚者に再婚を迫られましたが、死装束を毎晩ほどく計略などで、約二十年かわしました。帰ってきた夫には、寝台の秘密で本人と確かめ、迎え入れます。",
-"secs": [],
+"secs": [["待ち続ける妻","ペネロペイアは、オデュッセウスの、妻で、『オデュッセイア』に、登場します。夫の、不在中、求婚者たちに、迫られながら、知恵で、時間を、稼ぎます。"],["織物の策","「義父ラエルテスの、死装束を、織り終えたら、結婚相手を、選ぶ」と、約束し、昼に、織り、夜に、ほどく、ことで、数年、先延ばしにした、話が、知られます。"],["心に寄せて","待つ、という、静かな、時間の、中にも、強さと、工夫が、あることを、教えてくれます。"]],
 "rel": [["ゆかりの存在",[["オデュッセウス","夫","odysseus"],["アテナ","夫を助けた女神","athena"]]]],
 "src": "ホメロス『オデュッセイア』、英語版Wikipedia「Penelope」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Penelope, the queen of Ithaca seated at a loom in a quiet chamber, unraveling a shroud by lamplight, an olive-wood bed behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",

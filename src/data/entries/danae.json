@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アルゴス王アクリシオスの娘です。娘の子に殺されるという神託を恐れた父に、青銅の部屋へ閉じ込められましたが、ゼウスが黄金の雨となって訪れ、英雄ペルセウスを産みました。母子は箱に入れて海に流され、セリポス島に流れ着きます。",
-"secs": [],
+"secs": [["黄金の雨","ダナエは、アルゴス王アクリシオスの、娘です。孫に、殺される、という、神託を、恐れた、父に、青銅の、部屋に、閉じ込められますが、ゼウスが、黄金の、雨と、なって、訪れ、ペルセウスを、産んだ、と、語られます。"],["海へ","のちに、母と、子は、箱に、入れられて、海に、流されますが、セリポス島に、流れ着き、助けられた、と、語られます。閉ざされた、場所にも、光は、届くという、象徴として、読むこと、できます。"]],
 "rel": [["ゆかりの存在",[["ゼウス","黄金の雨となった神","zeus"],["ペルセウス","子","perseus_hero"],["ポセイドン","波をなだめた神","poseidon"]]]],
 "src": "アポロドロス『ビブリオテケー』、英語版Wikipedia「Danaë」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Danae, the princess in a bronze chamber receiving a shower of golden rain from the ceiling, her infant son in her arms, original design not based on any manga, anime, film or game, no text. --ar 3:4",

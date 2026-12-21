@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "バビロンの隣り合う家に住んだ恋人たちです。両家に結婚を許されず、壁のひびごしに語り合い、桑の木の下で会う約束をしました。ティスベが落とした外套の血を見て、ピュラモスは彼女の死を思い、自害し、ティスベも後を追います。桑の実は、そのとき以来、暗い色になりました。",
-"secs": [],
+"secs": [["壁越しの恋","ピュラモスと、ティスベは、バビロニアの、隣り合う、家に、住む、恋人です。両家は、仲が、悪く、壁の、隙間越しに、ささやき、夜に、会う、約束を、します。"],["悲しい誤解","桑の木の、下で、会う、はずが、すれ違いと、誤解から、悲劇に、終わる、物語が、オウィディウス『変身物語』に、あります。のちの、『ロミオとジュリエット』の、原型の、一つと、いわれます。"],["心に寄せて","言葉が、足りない、すれ違いが、取り返しの、つかない、結果を、招く、物語は、確かめ合う、大切さを、思わせます。"]],
 "rel": [],
 "src": "オウィディウス『変身物語』第四巻、英語版Wikipedia「Pyramus and Thisbe」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Pyramus and Thisbe, the young lovers whispering through a crack in a stone wall at dusk, a mulberry tree and a lioness in the distance, original design not based on any manga, anime, film or game, no text. --ar 3:4",
