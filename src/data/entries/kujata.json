@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "イスラームの宇宙観に登場する、巨大な牛です。四千の目、耳、鼻、口、足をもつとされ、大地を支える岩と、それをのせる天使を背負っています。この牛自身は、さらに巨大な魚バハムートの上に立っていると語られます。",
-"secs": [],
+"secs": [["宇宙観の中で","クジャタは、中世のイスラーム世界の宇宙観に語られる巨大な牛です。天使が世界を支え、その下に巨大な牛クジャタ、さらにその下に魚（バハムート）がいると説かれました。"],["理解の注意","クルアーンの本文に出る存在ではなく、後世の物語や宇宙論書に見られる伝承です。文献によって細部は異なります。世界が何に支えられているかを、想像で描いた人々の探究心が伝わってきます。"]],
 "rel": [],
 "src": "『諸国驚異譚』など、日本語版Wikipedia「クジャタ」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, Kujata, a colossal cosmic bull with thousands of eyes and horns standing on a giant fish in a cosmic sea, Islamic miniature style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

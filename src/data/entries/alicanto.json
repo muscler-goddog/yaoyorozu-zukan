@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "チリ北部のアタカマ砂漠に伝わる鳥です。金や銀を食べることで体が重くなり、飛べないとされます。夜に翼が金属のような光を放つため、鉱山師たちはこの光を追って鉱脈を探しました。欲のない人には道を教えるが、欲深い人は崖から落とす、とも語られます。",
-"secs": [],
+"secs": [["伝承","アリカントは、チリ北部アタカマ砂漠の伝承に語られる鳥です。金や銀を食べるため、体が光るとされ、鉱山で働く人々の間で話されてきました。"],["言い伝え","欲深い人は、アリカントを追って砂漠で道に迷うが、心の清い人には道を示す、といった教訓めいた話があります。"],["心に寄せて","欲に目がくらむと、道を見失う、という戒めが込められています。足るを知る気持ちを、そっと思い出させてくれます。"]],
 "rel": [],
 "src": "チリの民話、日本語版Wikipedia「アリカント」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, Alicanto, a bird with shimmering gold and silver wings glowing in the Atacama desert night leading a miner, folk painting, original design not based on any manga, anime, film or game, no text. --ar 3:4",

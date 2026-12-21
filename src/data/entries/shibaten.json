@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "高知県の大川村や本川村、土佐山、徳島県の祖谷山地方に伝わる妖怪です。身長約1メートルの子供のような姿で、全身に毛が生え、川の堤などに現れます。人間を見ると相撲を挑み、その力は大人を上回るとされます。相手をすると化かされて、一晩中相撲を続けさせられ、石や藁と相撲をとらされるともいわれます。大川村や本川村では、最初は負けてばかりでも、次第に体が太って相手を倒すといいます。土佐山では、普段は山にいて、旧暦6月6日の祇園の日に川に入って猿猴になるとされます。名前の由来には、元は天狗だったとする説があります。",
-"secs": [],
+"secs": [["姿と振る舞い","シバテン（芝天）は、高知県や徳島県に伝わる、河童に近い妖怪です。身長1メートルほどの毛深い子供のような姿で、川の堤などに現れ、人に相撲を挑むとされます。"],["各地の話","相手をすると一晩中相撲を取らされる、石や藁を相手にさせられる、といった話があります。土佐山では、旧暦6月6日に川へ入って猿猴になるともいわれます。名の「シバ」は小さいことを意味するという説があります。"],["心に寄せて","相撲に付き合わされて夜が明ける、という話には、どこか憎めない可笑しみがあります。小さな出来事を、笑って受け止める余裕を思わせます。"]],
 "rel": [["ゆかりの存在",[["河童","川に住む相撲好きの仲間","kappa"],["天狗","元になったとする説がある","tengu"]]]],
 "src": "村上健司編著『妖怪事典』、草野巧『幻想動物事典』、日本語版Wikipedia「シバテン」。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Japanese yokai painting in the style of Edo-period ukiyo-e and Toriyama Sekien, ink and muted mineral colors, eerie but gentle, Shibaten, a hairy child-sized spirit about one meter tall challenging a traveler to sumo on a riverbank at night, ukiyo-e style, humorous, original design not based on any manga, anime, film or game, no text. --ar 3:4",
