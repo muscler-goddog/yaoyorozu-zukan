@@ -2523,6 +2523,12 @@ footer p.copy{margin:6px 0 16px;text-align:center;font-size:12px;color:var(--mut
  .entry-heading .name-aff.art{width:84px;height:112px;right:16px}
 }
 
+/* 応援ボタン（Ko-fi 公式ウィジェット）：トップの背景パネルの左上。ボタンの見た目は Ko-fi 側のもの。枠の位置だけこちらで決める */
+#app .morning .kofi-slot{position:absolute;left:max(16px,calc((100% - 1140px)/2 + 8px));top:12px;z-index:3;line-height:0}
+#app .morning .kofi-slot .btn-container{display:inline-block!important;margin:0}
+#app .morning .kofi-slot table{margin:0;border-collapse:collapse}
+@media(max-width:767px){#app .morning .kofi-slot{left:14px;top:8px;transform:scale(.85);transform-origin:top left}}
+
 /* 中分類・小分類のボタン：色・枠・背景を大分類のカードにそろえる（選択中は縁起物の茶色） */
 #app #subtabs div.crow button,#app #subtabs div.srow button{background:var(--panel);border:1px solid var(--line);color:var(--ink);font-family:var(--book-font)}
 #app #subtabs div.crow button:hover,#app #subtabs div.srow button:hover{color:var(--gold);border-color:var(--gold)}
