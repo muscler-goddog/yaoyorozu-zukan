@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アルカディアの山のニンフで、アルテミスに仕えていました。ゼウスに愛され、身ごもったことが知られると、一行を追われ、熊の姿にされました。息子アルカスに射られそうになったとき、ゼウスが母子を星にして、おおぐま座とこぐま座になったと伝わります。",
-"secs": [],
+"secs": [["物語の中で","カリストは、アルカディアのニンフで、女神アルテミスに仕えたと語られます。オウィディウスの『変身物語』では、ゼウスの愛を受けて身ごもったことで、アルテミスの怒りを買います。"],["星座の由来","熊の姿に変えられたあと、成長した息子アルカスに狩られかけた際、ゼウスが二人を天に上げ、おおぐま座とこぐま座になったと語られます。ただし、これは伝承の一つで、細部は文献により異なります。"],["心に寄せて","理不尽な出来事に巻き込まれながらも、最後は星として夜空に残された話です。つらい経験をした人に、夜空を見上げる静かな時間を勧めたくなります。"]],
 "rel": [["ゆかりの存在",[["アルテミス","仕えた女神","artemis"],["ゼウス","愛した神","zeus"],["ヘラ","熊に変えたとされる女神","hera"],["おおぐま座","星座になった姿","ursamajor_con"],["こぐま座","子アルカスの星座","ursaminor_con"],["カリスト","名にちなむ衛星","callisto_moon"]]]],
 "src": "オウィディウス『変身物語』第二巻、アポロドロス、英語版Wikipedia「Callisto (mythology)」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Callisto, the nymph in a bear's form with a human face in a forest, a young hunter aiming a spear at her, stars above forming a bear, original design not based on any manga, anime, film or game, no text. --ar 3:4",

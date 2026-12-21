@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "フェニキアの都市ティルスの出身で、カルタゴを建てた伝説の女王です。夫を弟に殺されて逃れ、牛の皮を細く切って土地を囲む計略で、都市の土地を得ました。ウェルギリウスでは、アエネアスと恋に落ち、彼が去ると、薪の山の上で自害します。",
-"secs": [],
+"secs": [["物語の中で","ディドはフェニキアのテュロスの王女で、北アフリカのカルタゴの建設者と伝えられる女王です。ウェルギリウスの『アエネイス』では、嵐でたどり着いたアエネアスをもてなします。"],["主な場面","二人は親しくなりますが、アエネアスは神々の命でイタリアへ向かいます。ディドは深い悲しみの中で、物語の悲劇的な結末を迎えます。この恋はウェルギリウスの創作とも言われ、年代も合いません。"],["心に寄せて","深く愛した人との別れは、心に大きな痛みを残します。悲しみを軽んじず、時間をかけて扱ってよいのだと思わせる物語です。"]],
 "rel": [["ゆかりの存在",[["アエネアス","恋に落ちた英雄","aeneas"],["ヘラクレス","夫が仕えた神官職の神","heracles"]]]],
 "src": "ウェルギリウス『アエネイス』、ユスティヌス、英語版Wikipedia「Dido」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Roman fresco and mosaic style, warm ochre, deep red and laurel green, Queen Dido of Carthage on a funeral pyre looking toward ships sailing away on a calm sea, a crown and a sword beside her, original design not based on any manga, anime, film or game, no text. --ar 3:4",

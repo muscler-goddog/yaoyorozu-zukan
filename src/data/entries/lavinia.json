@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ラティヌス王と王妃アマタの娘で、アエネアスの妻です。ウェルギリウスでは、ルトゥリ人の王トゥルヌスとの争いののち、アエネアスと結ばれ、町ラウィニウムが、彼女にちなんで名づけられました。リウィウスでは、子アスカニオスの摂政を務めたとされます。",
-"secs": [],
+"secs": [["物語の中で","ラウィニアはラティウムの王ラティヌスの娘で、ウェルギリウスの『アエネイス』ではアエネアスの妃となる王女です。もとは土地の王ルトゥリ人のトゥルヌスと縁談がありました。"],["主な場面","『アエネイス』では多くを語らず、頬を赤らめる場面が印象的に描かれます。アエネアスがこの地に建てた町は、彼女の名にちなんでラウィニウムと呼ばれたと伝えられます。"],["心に寄せて","周りの出来事に翻弄されても、静かに運命を受け入れる姿が描かれます。自分の気持ちを、ゆっくりと整えることの大切さを思わせます。"]],
 "rel": [["ゆかりの存在",[["アエネアス","夫","aeneas"],["ロムルスとレムス","のちにローマを建てた子孫","romulus_remus"],["トゥルヌス","ローマの人物","turnus"],["ファウヌス","ローマの神","faunus"]]]],
 "src": "ウェルギリウス『アエネイス』、リウィウス、英語版Wikipedia「Lavinia」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Roman fresco and mosaic style, warm ochre, deep red and laurel green, Lavinia, the Latin princess whose hair burns with a halo of flame during a sacrifice at an altar, her mother Amata and the king watching, original design not based on any manga, anime, film or game, no text. --ar 3:4",

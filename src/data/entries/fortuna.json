@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ローマの運と運命の女神で、ギリシャのテュケにあたります。球、運命の輪、豊穣の角、舵などで表され、ユピテルの娘とされます。最初の神殿は、セルウィウス・トゥッリウスが建てたと伝わります。「運命の輪」は、キケロ（前五五年）が最古の言及とされ、中世にも、女神のイメージが受け継がれました。",
-"secs": [],
+"secs": [["信仰","フォルトゥナは古代ローマの運命と幸運の女神で、ギリシャのテュケに対応します。ローマ各地に神殿があり、さまざまな呼び名で祀られました。"],["図像","舵や豊穣の角（コルヌコピア）、車輪などを持つ姿で表されます。運命が巡ることを示す車輪は、中世の「運命の輪」の図像にもつながります。"],["心に寄せて","運は巡るものだと考えられていました。今うまくいかなくても、流れが変わる日があると、そっと思わせてくれます。"]],
 "rel": [["ゆかりの存在",[["テュケ","ギリシャでの対応する女神","tyche"],["ゼウス","父とされるユピテルにあたる神","zeus"]]]],
 "src": "リウィウス、オウィディウス『祭暦』、英語版Wikipedia「Fortuna」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Roman fresco and mosaic style, warm ochre, deep red and laurel green, Fortuna, the Roman goddess with a ship's rudder and cornucopia standing on a great turning wheel, a globe at her feet, golden light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

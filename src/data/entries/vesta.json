@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ローマの炉と家と家族の女神で、ギリシャのヘスティアにあたります。サトゥルヌスとオプスの娘とされ、人の姿より、フォルム・ロマヌムの神殿の聖なる火で表されました。巫女のウェスタの処女たちがその火を守り、毎年六月にウェスタリア祭が開かれました。",
-"secs": [],
+"secs": [["信仰","ウェスタはローマの炉の女神で、ギリシャのヘスティアにあたります。フォルム・ロマヌムの神殿で、聖なる火が絶やされることなく守られました。"],["巫女たち","ウェスタの巫女（ウェスタル）は、少女の頃から数十年にわたり奉仕しました。火が消えることは、都市の災いの兆しとされ、深刻に受け止められました。"],["心に寄せて","火を絶やさず守る日々は、地味でも国を支える務めでした。暮らしの中で灯をともすことの大切さを、思い出させてくれます。"]],
 "rel": [["ゆかりの存在",[["ヘスティア","ギリシャでの対応する女神","hestia"],["サトゥルヌス","父","saturn"],["ケレス","姉妹","ceres"],["ペナテス","同じく家を守る神々","penates"]]]],
 "src": "英語版Wikipedia「Vesta (mythology)」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Roman fresco and mosaic style, warm ochre, deep red and laurel green, Vesta, the veiled Roman goddess beside a sacred hearth fire in a round temple, Vestal priestesses in white tending the flame, original design not based on any manga, anime, film or game, no text. --ar 3:4",

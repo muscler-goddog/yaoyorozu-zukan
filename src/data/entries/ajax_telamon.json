@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "テラモンの子で、巨躯の英雄です。『イリアス』では「アカイア軍の防壁」と呼ばれ、ヘクトルと、ほぼ一日戦って引き分けました。アキレウスの鎧を競う勝負で、オデュッセウスに敗れ、心を乱して家畜を殺し、恥のあまり自害したと伝わります。",
-"secs": [],
+"secs": [["物語の中で","テラモンの子アイアス（大アイアス）は、トロイア戦争のギリシャ軍で、アキレウスに次ぐ武勇の持ち主とされます。『イリアス』では大きな盾を構え、味方を守る戦士として描かれます。"],["主な場面","アキレウスの死後、その武具の所有を巡る争いで、オデュッセウスに敗れたとされます。ソポクレスの悲劇『アイアス』は、その後の彼の苦悩と悲劇的な結末を描きます。"],["心に寄せて","強さと誇りゆえに、傷つきやすさを抱えた人として描かれます。強い人の弱さに目を向けることの大切さを、静かに教えてくれます。"]],
 "rel": [["ゆかりの存在",[["ヘクトル","一騎打ちの相手","hector"],["アキレウス","従兄弟","achilles"],["オデュッセウス","鎧を争った相手","odysseus"],["アテナ","心を曇らせた女神","athena"]]]],
 "src": "ホメロス『イリアス』、ソポクレス『アイアス』、英語版Wikipedia「Ajax the Great」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Ajax the Great, the towering warrior with a huge tower shield defending the Greek ships against Trojan fire, original design not based on any manga, anime, film or game, no text. --ar 3:4",
