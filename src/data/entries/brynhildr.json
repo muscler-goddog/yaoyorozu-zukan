@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "『エッダ』や『ヴォルスンガ・サガ』で、オーディンの命令にそむいたために眠りの棘で眠らされ、炎の壁に囲まれたワルキューレです。炎を越えてきた英雄シグルズと誓いを交わしますが、魔法の薬と策略によってシグルズはグズルーンと結婚し、ブリュンヒルデ自身は別の男の妻にされてしまいます。真実を知った彼女はシグルズの死を招き、自らも後を追いました。",
 "secs": [["炎の輪の眠り","『ヴォルスンガ・サガ』では、ブリュンヒルデはオーディンの命に背いた罰で眠りにつかされ、炎の輪に囲まれて眠り続けます。炎を越えてきたシグルズが彼女を起こしました。"],["ワーグナーの指環","ブリュンヒルデは、ワーグナーの楽劇『ニーベルングの指環』の主人公の一人として、世界中に知られています。北欧の英雄伝説が、ドイツのオペラで新しい姿を得た例です。"]],
-"rel": [["ゆかりの存在",[["ワルキューレ","属するもの","valkyrie"],["オーディン","眠らせた神","odin"],["グズルーン","恋の相手を奪われた相手","gudrun"]]]],
+"rel": [["ゆかりの存在",[["ワルキューレ","属するもの","valkyrie"],["オーディン","眠らせた神","odin"],["グズルーン","恋の相手を奪われた相手","gudrun"],["シグルズ","北欧の英雄伝説","sigurd"]]]],
 "src": "『詩のエッダ』「シグルドリーヴァの歌」ほか、『ヴォルスンガ・サガ』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Romantic 19th-century Nordic saga illustration, Brynhildr, a valkyrie in silver armor asleep on a mountaintop encircled by a ring of fire, a shield and spear beside her, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","愛・ご縁"],["怒り","執着"]],

@@ -3935,6 +3935,11 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "aegisthus":()=>kz("aegisthus","#0c0a08","#3a2c1c","#f8ecd8","影"),
 "oenomaus":()=>kz("oenomaus","#0c0a08","#3a2c1c","#f8ecd8","轍"),
 "capaneus":()=>kz("capaneus","#0c0a08","#3a2c1c","#f8ecd8","梯"),
-"tydeus":()=>kz("tydeus","#0c0a08","#3a2c1c","#f8ecd8","脳")
+"tydeus":()=>kz("tydeus","#0c0a08","#3a2c1c","#f8ecd8","脳"),
+"sigurd":()=>kz("sigurd","#0c0a08","#3a2c1c","#f8ecd8","剣"),
+"sigmund":()=>kz("sigmund","#0c0a08","#3a2c1c","#f8ecd8","折"),
+"andvari":()=>kz("andvari","#0c0a08","#3a2c1c","#f8ecd8","金"),
+"beowulf":()=>kz("beowulf","#0c0a08","#3a2c1c","#f8ecd8","怪"),
+"grendel":()=>kz("grendel","#0c0a08","#3a2c1c","#f8ecd8","沼")
 };
 
