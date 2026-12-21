@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アステカの、二元の神を表す名前で、オメテクートリとオメシワトル、またはトナカテクートリとトナカシワトル（糧の主と婦人）の一対をさします。最高天オメヨカン、「二元の場所」にいるとされます。レオン＝ポルティーリャは、最高の二元の創造神と解釈しますが、そのような神はいなかったとする説や、汎神論的な宗教で、別の超越的な神はなかったとする説もあります。",
-"secs": [],
+"secs": [["神話の中で","オメテオトルは、アステカの思想で、男女の二元を併せ持つ根源的な神とされます。男性側をオメテクートリ（トナカテクートリ）、女性側をオメシワトル（トナカシワトル）と呼びます。"],["理解の注意","植民地時代の記録に基づく解釈が多く、研究者の間でも、どこまで古い信仰かについて議論があります。最高天オメヨカン（二元の場所）に住むとされます。"],["心に寄せて","対になるものが一つに結ばれるという考えは、相反する気持ちを同時に抱えることにも通じます。"]],
 "rel": [["ゆかりの存在",[["ケツァルコアトル","同じ創造にかかわる神","quetzalcoatl"],["テスカトリポカ","同じ創造にかかわる神","tezcatlipoca"]]]],
 "src": "『フィレンツェ絵文書』、『絵による墨西哥人の歴史』、英語版Wikipedia「Ometeotl」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Aztec codex painting style with bold black outlines, turquoise, vermilion and ochre on amatl paper, Ometeotl, the dual Aztec creator deity as a lord and a lady seated back to back in the highest heaven of duality, original design not based on any manga, anime, film or game, no text. --ar 3:4",

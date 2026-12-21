@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "北欧神話の牝山羊で、ヴァルハラの屋根に立ち、木レーラズの葉を食べています。乳房から毎日蜜酒を出し、戦死した戦士エインヘリャルが、すっかり酔えるだけの量で器を満たします。『グリームニルの歌』と『ギュルヴィたぶらかし』に記され、『ヒュンドラの歌』では、巨人ヒュンドラが、フレイヤを罵る言葉にこの名を使います。",
-"secs": [],
+"secs": [["神話の中で","ヘイズルーンは、北欧神話でヴァルハラの屋根の上に立つ牝山羊です。『グリームニルの歌』などに、レーラズの木の葉を食べ、乳の代わりに蜜酒を出すと語られます。"],["役割","その蜜酒は、ヴァルハラの戦士（エインヘリャル）たちが飲むもので、尽きることがないとされます。『散文のエッダ』にも記されています。"],["心に寄せて","尽きない恵みの象徴として語られます。足りないと感じる日に、すでにあるものを数えてみる助けになります。"]],
 "rel": [["ゆかりの存在",[["ヴァルハラ","立つ館","valhalla"],["エイクスュルニル","同じ屋根の牡鹿","eikthyrnir"]]]],
 "src": "『グリームニルの歌』、『スノッリのエッダ』、英語版Wikipedia「Heiðrún」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Norse Viking-age woodcut and rune-stone style with interlace, deep slate blue, iron grey and amber, Heidrun, a Norse nanny goat on the roof of Valhalla browsing the tree Laeradr while mead pours into a great vat, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ナワトル語で「われらの母」を意味する尊称で、さまざまなアステカの女神に使われました。移動祭日のショチルウィトルで、トナンツィンが敬われます。サアグンは、先住民がテペヤクの丘へ拝みに行くと記しましたが、そこに専用の神殿があったかには疑問も出されています。特定の一柱の名というより、母としての面を表す称号だったと考えられています。",
-"secs": [],
+"secs": [["信仰","トナンツィンは、ナワトル語で「われらの母」を意味する敬称で、アステカの女神を指して使われました。植民地時代、メキシコのテペヤクの丘に関連づけられ、グアダルーペの聖母信仰との関係が論じられます。この結びつきについては、史料の解釈が分かれ、研究者の間でも議論があります。「母」という呼びかけに込められた、守られる安心を、そっと思い出させてくれます。"]],
 "rel": [["ゆかりの存在",[["コアトリクエ","母なる女神","coatlicue"],["シワコアトル","母神の一つ","cihuacoatl"]]]],
 "src": "『フィレンツェ絵文書』、英語版Wikipedia「Tonantzin」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Aztec codex painting style with bold black outlines, turquoise, vermilion and ochre on amatl paper, Tonantzin, an Aztec mother goddess title shown as a woman in a serpent-patterned skirt on the hill of Tepeyac with marigolds, original design not based on any manga, anime, film or game, no text. --ar 3:4",

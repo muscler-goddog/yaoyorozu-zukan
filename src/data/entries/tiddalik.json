@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "オーストラリアのドリーミングに伝わる、大きな蛙です。目覚めて渇いたティディリックが、淡水をすべて飲み干し、動植物が死に始めます。賢いフクロウの計画で、ウナギのナブヌムが、おかしな形に身をよじって笑わせると、水があふれて、湖や沼や川を満たしました。古い形では、水が湾や島を作りましたが、洪水の災いに終わり、ペリカンのボルンが、取り残された者を助けました。",
-"secs": [],
+"secs": [["神話の中で","ティディリックは、オーストラリア南東部の先住民の伝承に登場する大きなカエルです。すべての水を飲み干してしまい、世界が干上がったと語られます。"],["主な場面","動物たちが、カエルを笑わせて水を吐き出させようとし、最後にウナギの滑稽な踊りで成功したと語られます。"],["心に寄せて","笑いが、閉ざされたものを解き放つという話です。肩の力が抜ける時間を、大切にしたくなります。"]],
 "rel": [],
 "src": "ジョン・モートン「ティディリックとは誰か」、英語版Wikipedia「Tiddalik」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Aboriginal Australian dot painting and rock art style, ochre red, yellow, white and black, Tiddalik, a giant bloated Aboriginal frog by a drained lake as an eel twists comically and animals watch, original design not based on any manga, anime, film or game, no text. --ar 3:4",

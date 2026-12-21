@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "オーストラリア南東部のガミラライの人々の、太陽の女神で、創造の霊でもあります。月のバルーを追いかけて空を渡り、追いつくと日食になるといわれます。温かさが追いやった闇から昆虫を作り、魚、トカゲ、鳥、哺乳類、両生類を生み、季節を与えて、死者は空で自分と一緒になると約束しました。さらに、力を一輪の花に向けて、女に変えたと伝わります。",
-"secs": [],
+"secs": [["神話の中で","イーは、オーストラリア先住民ガミラライの伝承で、太陽を表す女神とされます。眠っていた世界に、光と暖かさをもたらしたと語られます。"],["理解の注意","この物語は、口承の伝承を、民族誌学者らが記録したものに基づきます。部族や記録によって、細部は異なります。"],["心に寄せて","朝の光が、世界を目覚めさせる様子を思い描いた物語です。毎朝の光に、静かに感謝したくなります。"]],
 "rel": [],
 "src": "K・ラングロー・パーカー『エウアライ族』、英語版Wikipedia「Yhi」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Aboriginal Australian dot painting and rock art style, ochre red, yellow, white and black, Yhi, the Gamilaraay sun goddess spreading golden light over a dark plain as plants, birds and lizards awaken, original design not based on any manga, anime, film or game, no text. --ar 3:4",

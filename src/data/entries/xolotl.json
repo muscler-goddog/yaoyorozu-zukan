@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アステカの神で、犬の頭の男、骸骨、足が逆向きの怪物として描かれます。死者を冥界ミクトランに導く案内者で、ケツァルコアトルの犬の双子であり、宵の明星の化身です。ケツァルコアトルとともに冥界へ行き、いまの人を作る骨を取り戻しました。第五の太陽の神話では、死ぬのを拒んで、トウモロコシやマゲイ、アホロートルに姿を変えましたが、見つかって殺されました。球戯の守護神でもあります。",
-"secs": [],
+"secs": [["神話の中で","ショロトルは、アステカ神話の犬の頭の神で、ケツァルコアトルの双子とされます。宵の明星（金星）と結びつけられ、日没後に太陽を冥界へ導くと考えられました。"],["役割","冥界ミクトランへの道案内として、死者に付き添うとされます。メソアメリカでは犬が死者の旅の供と考えられ、この考えと関連づけられます。"],["心に寄せて","旅立つ人のそばに寄り添う存在として語られます。見送る気持ちに、静かな安らぎを添えてくれます。"]],
 "rel": [["ゆかりの存在",[["ケツァルコアトル","双子","quetzalcoatl"],["ミクトラン","導いた冥界","mictlan"],["エエカトル","探し出した風の神","ehecatl"]]]],
 "src": "『フィレンツェ絵文書』、『チマルポポカ絵文書』、英語版Wikipedia「Xolotl」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Aztec codex painting style with bold black outlines, turquoise, vermilion and ochre on amatl paper, Xolotl, the dog-headed Aztec god of the evening star leading a soul across the underworld with a glowing planet above, original design not based on any manga, anime, film or game, no text. --ar 3:4",

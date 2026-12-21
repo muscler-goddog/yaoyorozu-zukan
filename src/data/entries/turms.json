@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "エトルリアの使者の神で、ギリシャのヘルメス、ローマのメルクリウスに当たります。交易と、神と人のあいだの伝言を司り、カドゥケウスと、翼のあることが多い帽子と、翼のある靴を身につけます。ティニアの使者であるとともに、魂を冥界へ導く神でもあり、「冥界のトゥルムス」と記された絵が残ります。名前は、ギリシャ語の借用でない、エトルリア固有のものです。",
-"secs": [],
+"secs": [["神話の中で","トゥルムスは、エトルリアの神で、ギリシャのヘルメスにあたる使者の神です。鏡などに描かれ、翼のある靴や帽子を身につけます。"],["役割","神々の使いとして、また旅や取引の神として信仰されました。ローマのメルクリウスにも対応します。人と人、世界と世界をつなぐ存在として、伝えることの大切さを思わせます。"]],
 "rel": [["ゆかりの存在",[["ヘルメス","ギリシャでの同一視","hermes"],["ティニア","仕えた主神","tinia"]]]],
 "src": "『エトルリア宗教』（デ・グルモンド、サイモン）、英語版Wikipedia「Turms」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Etruscan tomb fresco and red-figure vase style, terracotta red, ochre, black and bronze, Turms, the Etruscan messenger god with a winged hat, winged boots and a caduceus on a bronze mirror engraving, original design not based on any manga, anime, film or game, no text. --ar 3:4",

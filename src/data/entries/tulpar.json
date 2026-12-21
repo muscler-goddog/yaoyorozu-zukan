@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "テュルク系民族の翼のある天の馬で、ギリシャのペガサスとよく比べられます。民話では、英雄（バトゥル）の相棒として語られ、天と地をつなぐ使者であり、不死への案内者とされます。ユーラシアの各地に、天の馬が英雄や支配者を宇宙の中心へ運ぶ話があります。カザフスタンの国章には、二頭の金のトゥルパルが描かれ、サカやスキタイの遺物にも翼のある馬の像が見られます。",
-"secs": [],
+"secs": [["伝承","トゥルパルは、テュルク系の伝承に登場する翼を持つ馬で、英雄の相棒として語られます。カザフスタンやトルコなどで、物語や国の象徴に使われます。"],["現代","翼のある馬の姿は、旗や建築物、記念碑などに用いられています。地域によって細部は異なります。"],["心に寄せて","遠くへ連れて行ってくれる翼は、新しい世界への憧れを表します。思い描く場所へ向かう勇気を、そっと支えてくれます。"]],
 "rel": [],
 "src": "バシキール百科事典、カザフスタン国立博物館、英語版Wikipedia「Tulpar」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Central Asian steppe felt-and-gold style with Scythian animal-art motifs, deep blue sky, saffron and bronze, Tulpar, a golden winged horse of the Turkic steppe soaring beside a yurt top and sun rays on a deep blue sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",
