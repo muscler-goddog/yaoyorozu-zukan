@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "イランの英雄王で、アヴェスタでは、龍アジ・ダハーカを倒した戦士であり医者です。『シャー・ナーメ』では、父を暴君ザッハークに殺され、牝牛バルマーイェの乳で育ちました。鍛冶屋カーヴェの反乱に加わり、ザッハークを倒して、ダマーヴァンド山に封じます。五百年治めたのち、世界を三人の息子に分けました。",
 "secs": [["物語の中で","フェリドゥーンは、『シャー・ナーメ』などイランの伝承に登場する王です。悪王ザッハークを倒して王位に就き、正義の治世を築いたとされます。"],["主な場面","晩年に、世界を三人の息子サルム、トゥール、イーラジに分け与えた話が知られます。のちの兄弟間の争いは、イラン・トゥーラーン間の長い戦いの背景とされます。"],["心に寄せて","公平に分けたつもりでも、不満が生まれることがあります。家族の間の難しさを、責めずに見つめたくなる話です。"]],
-"rel": [["ゆかりの存在",[["アジ・ダハーカ","倒した龍","azidahaka"],["ロスタム","のちの英雄","rostam"]]]],
+"rel": [["ゆかりの存在",[["アジ・ダハーカ","倒した龍","azidahaka"],["ロスタム","のちの英雄","rostam"],["カーヴェ","シャー","kaveh"]]]],
 "src": "『アヴェスタ』、フェルドウスィー『シャー・ナーメ』、英語版Wikipedia「Fereydun」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Persian miniature painting style of the Shahnameh with lapis blue, gold leaf and vermilion, Fereydun, the Persian king with a bull-headed mace chaining a dragon-shouldered tyrant in a cave on Mount Damavand, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","守護"],[]],

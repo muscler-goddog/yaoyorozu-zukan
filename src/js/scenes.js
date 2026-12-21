@@ -3965,6 +3965,12 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "pryderi":()=>kz("pryderi","#0c0a08","#3a2c1c","#f8ecd8","豚"),
 "culhwch":()=>kz("culhwch","#0c0a08","#3a2c1c","#f8ecd8","恋"),
 "math":()=>kz("math","#0c0a08","#3a2c1c","#f8ecd8","足"),
-"mabon":()=>kz("mabon","#0c0a08","#3a2c1c","#f8ecd8","囚")
+"mabon":()=>kz("mabon","#0c0a08","#3a2c1c","#f8ecd8","囚"),
+"jamshid":()=>kz("jamshid","#0c0a08","#3a2c1c","#f8ecd8","光"),
+"kaveh":()=>kz("kaveh","#0c0a08","#3a2c1c","#f8ecd8","旗"),
+"sohrab":()=>kz("sohrab","#0c0a08","#3a2c1c","#f8ecd8","子"),
+"rudabeh":()=>kz("rudabeh","#0c0a08","#3a2c1c","#f8ecd8","髪"),
+"afrasiab":()=>kz("afrasiab","#0c0a08","#3a2c1c","#f8ecd8","敵"),
+"esfandiyar":()=>kz("esfandiyar","#0c0a08","#3a2c1c","#f8ecd8","鎧")
 };
 
