@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "オグズ・テュルクの叙事詩『デデ・コルクトの書』に登場する、額に一つ目をもつ巨人です。名前は「丘」と「目」を意味し、ユルトの天窓の名でもあります。肉の塊から生まれ、成長すると人を殺して追放され、やがて道のすべてを壊すほど強くなりました。皮は剣も矢も通しませんでしたが、異母兄弟のバサトが、目を突き、魔剣で首を落として倒しました。ホメロスのキュクロプスの話に似ています。",
-"secs": [],
+"secs": [["物語の中で","テペギョズは、トルコ系の叙事詩『デデ・コルクトの書』に登場する、額に一つ目をもつ巨人です。名は、トルコ語の「頭頂（てっぺん）」と「目」にちなむとされます。"],["主な場面","人々を襲って恐れられますが、英雄バサトに倒されます。ホメロスの『オデュッセイア』のポリュペモスとの共通点が、研究者の間で論じられています。"],["心に寄せて","遠く離れた地域の物語に、似た筋があることは興味深く、人の想像力の共通点を感じさせます。"]],
 "rel": [],
 "src": "『デデ・コルクトの書』、英語版Wikipedia「Tepegöz」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Central Asian steppe felt-and-gold style with Scythian animal-art motifs, deep blue sky, saffron and bronze, Tepegoz, a one-eyed ogre giant with a single eye in the middle of his forehead towering over a yurt camp on the steppe, original design not based on any manga, anime, film or game, no text. --ar 3:4",

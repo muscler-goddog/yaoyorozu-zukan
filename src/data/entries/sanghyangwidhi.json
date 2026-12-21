@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "バリ島のヒンドゥー教で、すべての神々はこの唯一の神のあらわれと考えられています。インドネシアでは国の理念として唯一神の信仰が求められ、20世紀半ばにバリ・ヒンドゥーの最高神としてこの名が強調されるようになりました。寺院では空の玉座パドマサナにまつられ、人の姿で表されるときは、炎に包まれたアチンティヤの姿で描かれます。",
-"secs": [],
+"secs": [["信仰","サン・ヒャン・ウィディ（サン・ヒャン・ウィディ・ワサ）は、インドネシアのバリ・ヒンドゥーで、すべての神々のもとにある唯一神として信仰されます。インドネシアの国是（パンチャシラ）が唯一神信仰を求めたことを背景に、強調されるようになったとされます。"],["祀り方","寺院では、「パドマサナ」と呼ばれる空の玉座のような祠で、この神に祈ります。ブラフマー、ヴィシュヌ、シヴァなどの神々は、この唯一神の現れと説明されます。"],["心に寄せて","多くの神々を、一つのものの異なる現れと受け止める考え方は、違いを抱えながら共に生きる知恵を思わせます。"]],
 "rel": [["ゆかりの存在",[["デウィ・スリ","バリの稲の女神","dewisri"],["ブラフマー","三神の一柱","brahma"],["ヴィシュヌ","三神の一柱","vishnu"],["シヴァ","三神の一柱","shiva"]]]],
 "src": "バリ・ヒンドゥーの祭祀伝承、インドネシアの宗教史資料。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Southeast Asian temple painting style with gold leaf, Sang Hyang Widhi, an empty golden lotus throne atop a Balinese temple shrine glowing with divine light, offerings and incense, original design not based on any manga, anime, film or game, no text. --ar 3:4",

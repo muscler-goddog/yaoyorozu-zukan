@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ベトナムの伝説で、海や川を治める水の神です。王女ミ・ヌオンの婿の座を山の神タン・ヴィエンと争い、贈り物を届けるのが遅れて敗れました。怒った水の神は雨と風を呼び、川の水をあふれさせて攻めましたが、山の神に防がれて退きました。それからも毎年雨季になると攻めてくるため、ベトナム北部では洪水が起こると語り伝えられています。",
-"secs": [],
+"secs": [["物語の中で","トゥイ・ティン（水精）は、ベトナムの建国伝説に出てくる水の神です。雄王の娘ミー・ニュオンを巡って、山の神ソン・ティンと争ったとされます。"],["主な場面","遅れて訪れたため姫を得られず、怒って洪水を起こし、山の神を攻めます。毎年、雨季に川が増水するのは、その争いの再現と語られます。負けた側にも物語が与えられている点に、自然を敬う気持ちが表れています。"]],
 "rel": [["ゆかりの存在",[["タン・ヴィエン","争った山の神","sontinh"]]]],
 "src": "『嶺南摭怪』、ベトナムの民間伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Southeast Asian temple painting style with gold leaf, Thuy Tinh, a Vietnamese water god riding a storm of waves and sea creatures toward a mountain, monsoon rain, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ベトナムの伝説で、バヴィ山（タン・ヴィエン山）の神です。雄王が娘の王女ミ・ヌオンの婿を選ぶとき、山の神と水の神が名のり出ましたが、先に贈り物を届けた山の神が王女を妻にしました。怒った水の神は大水を起こして攻めますが、山の神は山を高くして防ぎ、人々を守りました。いまも毎年の洪水はこの争いの続きだと言われます。",
-"secs": [],
+"secs": [["物語の中で","ソン・ティン（山精）は、ベトナムの建国伝説に出てくる山の神で、タンヴィエン山の主とされます。雄王の娘ミー・ニュオンの求婚者として、水の神トゥイ・ティンと争います。"],["主な場面","先に結納の品を揃えたソン・ティンが姫を妻とし、怒ったトゥイ・ティンは、洪水を起こして攻めます。ソン・ティンは山を高くして防ぎ、毎年の洪水は、この争いの名残だと語られます。"],["心に寄せて","自然の猛威を、物語として語り継いできた人々の知恵が感じられます。災害に備える心を、そっと思い出させます。"]],
 "rel": [["ゆかりの存在",[["トゥイ・ティン","争った水の神","thuytinh"],["チュー・ドン・トゥ","ベトナムの四不死の一柱","chudongtu"]]]],
 "src": "『嶺南摭怪』、ベトナムの民間伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Southeast Asian temple painting style with gold leaf, Son Tinh, a Vietnamese mountain god raising a green mountain higher against floodwaters, a princess beside him, original design not based on any manga, anime, film or game, no text. --ar 3:4",

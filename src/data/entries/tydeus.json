@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アイトリアの英雄で、ディオメデスの父です。親族を殺して、カリュドンを追われ、アルゴスで王の娘と結婚しました。テーバイ攻めで致命傷を負ったとき、女神アテナが不死にしようとしましたが、倒した敵の脳を食べたため、断られたと伝わります。",
-"secs": [],
+"secs": [["物語の中で","テュデウスは、ギリシャ神話の「テーバイ攻めの七将」の一人で、トロイア戦争の英雄ディオメデスの父です。カリュドンの王オイネウスの子とされます。"],["主な場面","テーバイ遠征で激しく戦い、深手を負って最期を迎えます。気性が荒い人物として描かれることが多く、息子ディオメデスは、のちにトロイア戦争で活躍します。"],["心に寄せて","荒々しい父から、思慮深い子が育つこともあります。受け継ぐものを、自分で選び直してよいと思わせます。"]],
 "rel": [["ゆかりの存在",[["アテナ","不死にしようとした女神","athena"],["ポリュネイケス","同じ七将の王子","polynices"],["アンピアラオス","同じ七将の予言者","amphiaraus"],["カパネウス","同じ七将","capaneus"]]]],
 "src": "アポロドロス、ホメロス『イリアス』、英語版Wikipedia「Tydeus」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Tydeus, the wounded Aetolian warrior in a boar-skin cloak crouched beside a fallen enemy as Athena turns away in horror, battle at Thebes behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
