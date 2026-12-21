@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "島根県の隠岐や石見地方に伝わる、身の丈が七尋（約12メートル）もある女の妖怪です。山道で人の前に現れて驚かせ、ある武士が刀で斬りつけたところ石になってしまったといい、その石に刀の跡が残るという話が伝えられています。",
-"secs": [],
+"secs": [["姿と分布","七尋女房は、島根県東部（出雲・隠岐）や、鳥取県中西部（伯耆）に伝わる妖怪です。名の「尋」は長さの単位で、身長または首が七尋（約12.6メートル）もある女性だとされ、土地によって様々な話があります。"],["隠岐の話","隠岐の海士町には、馬に乗った男が七尋女房に出会い、刀で斬りつけたところ、石になったという話が伝わります。その家には、伝説にまつわる刀と馬具が残るとされています。"],["心に寄せて","土地の石や景色に、物語を重ねて語り継いできた人々の想像力が感じられます。身近な風景を、少し違う目で眺めたくなります。"]],
 "rel": [["ゆかりの存在",[["見越し入道","大きな姿の妖怪","mikoshinyudo"],["山姥","山の女の妖怪","yamauba"]]]],
 "src": "島根県の民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Ukiyo-e inspired yokai painting with muted colors, eerie but not gory, Nanahiro-nyobo, an extremely tall woman in a faded kimono towering over a mountain pass in Oki, a startled samurai, original design not based on any manga, anime, film or game, no text. --ar 3:4",

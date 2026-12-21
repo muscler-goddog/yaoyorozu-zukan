@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "フランスの伝承に登場する、大きな蛇のような竜です。川や泉の水辺に住み、水を守る存在として語られます。人を飲み込む姿は、ミラノのヴィスコンティ家の紋章（ビショーネ）としても有名です。",
-"secs": [],
+"secs": [["伝承","ヴイーヴル（ギーヴル）は、フランスの伝承に登場する、蛇のような姿の竜です。川や泉に棲むとされ、語源は、ラテン語の「蛇」に由来するといわれます。"],["図像","紋章学では、人を呑み込むような蛇の姿で描かれることがあり、ミラノのヴィスコンティ家の紋章が有名です。"],["心に寄せて","恐れと敬意が同居する蛇の姿は、古今東西で見られます。身近な自然への畏れを、大切にしたくなります。"]],
 "rel": [],
 "src": "フランスの民間伝承、日本語版Wikipedia「ギーヴル」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, a Guivre, a long wingless crowned serpent coiling in a spring beneath a medieval castle, heraldic bestiary style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

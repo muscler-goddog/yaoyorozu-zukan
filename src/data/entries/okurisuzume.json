@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "紀伊半島などに伝わる、夜の山道で人のあとをついてくる鳥の妖怪です。チッチッという鳴き声が聞こえるのは、送り狼が近くにいる前ぶれだといわれ、気を引きしめて歩くようにと戒められました。送り雀そのものは悪さをせず、むしろ危険を知らせてくれる存在ともいえます。",
-"secs": [],
+"secs": [["姿と振る舞い","送り雀は、和歌山県や奈良県吉野郡に伝わる妖怪です。夜の山道を歩いていると、チチチチと鳴きながら飛んでくるとされ、姿を見た人はいないといいます。"],["言い伝え","鳴き声のあとには、送り狼が現れるという話があり、転ぶと襲われるため、足元に気をつけて歩いたとされます。正体はアオジという説や、地域によっては兎だという説もあります。"],["心に寄せて","夜道で足元に気を配るための、生活の知恵が話になったとも読めます。急ぐ日にこそ、一歩ずつ丁寧に歩きたくなります。"]],
 "rel": [["ゆかりの存在",[["送り狼","鳴き声が近くにいることを知らせる妖怪","okuriookami"]]]],
 "src": "紀伊半島の民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Ukiyo-e inspired yokai painting with muted colors, eerie but not gory, Okuri-suzume, a tiny sparrow-like bird chirping in the darkness of a mountain path, faint wolf eyes far behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
