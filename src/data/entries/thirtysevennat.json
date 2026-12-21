@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ミャンマーでは、自然や人の霊であるナッが古くから信仰されてきました。11世紀のパガン朝のアノーヤター王は仏教を広める一方で、各地のナッを37柱にまとめ、仏教の帝釈天にあたるタジャーミンを筆頭に置いたと伝わります。37柱の多くは王や英雄、悲しい死に方をした人々の霊で、ポッパ山などで今も祭りが行われています。",
-"secs": [],
+"secs": [["成り立ち","三十七ナッは、ミャンマー（ビルマ）で信仰される精霊（ナッ）のうち、国の守り神として公にまつられた37柱です。11世紀のバガン朝のアノーヤター王が、仏教の導入にあたって整理したと伝えられます。"],["特徴","頂点にはインドラ（サッカ）にあたるティージンミンが置かれ、多くは、非業の死を遂げた人物が、守り神として祀られたと語られます。ミャンマーでは、仏教と並んで、今も信仰が続いています。無念を抱えた人を、守り神として祀るという考え方に、人々の優しさが映っています。"]],
 "rel": [["ゆかりの存在",[["帝釈天","筆頭のタジャーミンにあたる神","taishaku"],["マハギリ","三十七ナッの一柱","mahagiri"]]]],
 "src": "ミャンマーのナッ信仰の資料、R. C. テンプル『三十七ナッ』（1906年）。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Southeast Asian temple painting style with gold leaf, The 37 Nats, a colorful row of Burmese spirit statues in royal costumes at a shrine on Mount Popa, offerings of coconuts and bananas, original design not based on any manga, anime, film or game, no text. --ar 3:4",

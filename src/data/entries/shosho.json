@@ -16,7 +16,7 @@
 "cards": [["召","文殊の使い","智慧を届ける","#d0a060"],["学","学業","知恵と学び","#2f6fd6"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "文殊菩薩の使者として、文殊院に描かれる童子です。計設尼・優波計設尼・質多羅・地慧・召請の五人を「文殊五使者」と呼び、文殊菩薩の智慧のはたらきを人々に届けるとされます。",
-"secs": [],
+"secs": [["文殊五使者","召請童子（しょうしょうどうじ）は、文殊菩薩に仕える五人の使者「文殊五使者」の一人です。密教の胎蔵曼荼羅の文殊院に、他の四人とともに描かれます。"],["名前と姿","名の「召請」は、人々を呼び集め、迎える意味をもつ語とされます。童子の姿で表されます。"],["心に寄せて","呼びかけ、迎え入れる役割は、人と人をつなぐ温かい働きです。誰かを迎える場面を、思い出させます。"]],
 "rel": [["胎蔵曼荼羅のほとけ",{"$ref":"RTAIZO"}],["ゆかりの存在",[["文殊菩薩","仕える菩薩","monju"],["胎蔵曼荼羅","描かれる曼荼羅","taizokai"]]]],
 "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。『文殊師利根本儀軌』系の資料。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, 召請童子, a youthful attendant child of Manjusri holding a small staff, golden light, original design not based on any manga, anime, film or game, no text. --ar 3:4",
