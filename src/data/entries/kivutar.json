@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "フィンランド神話の痛みの霊で、キプティットーやヴァンマタルとも呼ばれます。人々は、自分の痛みや怪我を引き受けてほしいと頼みました。苦痛の丘、キプマキに住み、痛みを追い払える石に座るとされ、冥界の乙女と呼ばれることもあります。おもにフィンランドとカレリアの呪文歌に現れます。起源は、聖母マリアとする説と、キリスト教以前とする説に分かれます。",
-"secs": [],
+"secs": [["伝承","キヴタルは、フィンランドの伝承で、痛みや病をつかさどる霊の一つです。『カレワラ』には、痛みを丘に集める呪文の歌が出てきます。"],["理解の注意","呪文や歌によって、痛みを遠ざけようとした口承の記録に基づく存在です。現代の医療の代わりになるものではありません。"],["心に寄せて","痛みに名前を与えて語りかけた昔の人の気持ちは、つらさを言葉にすることの大切さにつながります。"]],
 "rel": [["ゆかりの存在",[["トゥオニ","冥界の主","tuoni"],["ロヴィアタル","病をもたらす女神","loviatar"]]]],
 "src": "フィンランドの呪文歌（SKVR）、英語版Wikipedia「Kivutar」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Finnish Kalevala illustration style in the manner of Akseli Gallen-Kallela, muted forest green, birch white and lake blue, Kivutar, a Finnish maiden spirit of pain sitting on a grey pain rock on a hill taking the aches of a kneeling villager, original design not based on any manga, anime, film or game, no text. --ar 3:4",

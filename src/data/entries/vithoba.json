@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "マハーラーシュトラのパンダルプルに祀られる神で、ヴィシュヌの化身クリシュナの一つの姿とされます。腰に手を当てて、煉瓦の上に立つ、黒い肌の若者として表され、妃ラクハマーイと並びます。信者プンダリークが、神をパンダルプルに連れてきたという伝説があり、毎年、八十万人以上のヴァールカリーが巡礼します。",
-"secs": [],
+"secs": [["信仰","ヴィトバは、マハーラシュトラ州パンダルプルに祀られる神で、ヴィシュヌまたはクリシュナの一形態とされます。煉瓦の上に、腰に手を当てて立つ姿が特徴です。"],["由来","信者プンダリークが、親に仕えていたため、神を煉瓦の上で待たせたという話が伝わります。聖者たちの詩（アバンガ）で、広く歌われてきました。"],["心に寄せて","身近な人を大切にする姿勢が、神を待たせるほど尊いと語られる点に、温かさを感じます。"]],
 "rel": [["ゆかりの存在",[["クリシュナ","同一視される化身","krishna"],["ルクミニー","妃ラクハマーイにあたる","rukmini"],["ヴィシュヌ","本体の神","vishnu"]]]],
 "src": "ヴァールカリー派の文献、英語版Wikipedia「Vithoba」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian devotional temple painting style with saturated vermilion, indigo and gold leaf, Vithoba, a dark young god standing with hands on hips on a brick beside Rakhumai in the Pandharpur temple with devotees, original design not based on any manga, anime, film or game, no text. --ar 3:4",

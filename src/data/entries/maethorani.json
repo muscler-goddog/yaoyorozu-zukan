@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "東南アジアの仏教の伝えでは、釈迦が菩提樹の下で悟りを開こうとしたとき、魔王マーラの軍勢が襲いかかりました。釈迦が大地に手をふれて自分の善行の証人を呼ぶと、大地の女神が現れ、長い間の功徳の水が染みこんだ髪をしぼって大洪水を起こし、魔の軍勢を押し流したといいます。タイの寺院や公共の場では、髪をしぼる女神の像がよく見られます。",
-"secs": [],
+"secs": [["伝承","プラ・メー・トラニーは、タイなどの仏教圏で信仰される大地の女神です。釈迦が悟りを開く際、魔王マーラが邪魔をしたとき、証人として現れたとされます。"],["主な場面","女神が髪をしぼると、水が流れ出て、マーラの軍を押し流したと語られます。この場面は、寺院の壁画や像に多く描かれます。"],["心に寄せて","積み重ねてきたものが、誰かに証されるという物語です。見えない努力も、大地のように静かに支えられていると感じさせます。"]],
 "rel": [["ゆかりの存在",[["釈迦如来","証しを立てた仏","shaka"],["地天","仏教の大地の神","chiten"],["菩提樹","悟りの木","bodaiju"]]]],
 "src": "東南アジアの仏伝『パタマソンポーティ』、仏伝図。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Southeast Asian temple painting style with gold leaf, Phra Mae Thorani, an earth goddess wringing a flood of water from her long hair, sweeping away a demon army beneath a bodhi tree, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "『シャー・ナーメ』で、英雄ロスタムの愛馬で、名前は「輝く者」を意味します。毛並みは、サフラン色の地に薔薇の花びらを散らしたようで、獅子の胸と象の力をもっていました。ロスタムだけを乗せ、非常に賢く忠実で、神の恩恵で長生きしました。ロスタムが眠る間、獅子を退けた図が残り、最期は、ロスタムとともに、異母兄弟の裏切りで死にました。",
-"secs": [],
+"secs": [["物語の中で","ラクシュは『シャー・ナーメ』で、英雄ロスタムの愛馬です。薔薇の花びらを散らしたような毛並みとされ、並外れた力と賢さを持つと描かれます。"],["主な場面","ロスタムの冒険のたびに、主を守って活躍します。眠るロスタムに近づいた獅子を、ラクシュが蹴って守った話も語られます。"],["心に寄せて","主人と心を通わせる動物の姿は、日々そばにいてくれる存在への感謝を思い出させてくれます。"]],
 "rel": [["ゆかりの存在",[["ロスタム","主人","rostam"]]]],
 "src": "フェルドウスィー『シャー・ナーメ』、英語版Wikipedia「Rakhsh」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Persian miniature painting style of the Shahnameh with lapis blue, gold leaf and vermilion, Rakhsh, the saffron-coated Persian stallion with a rose-petal pattern fending off a lion while Rostam sleeps, original design not based on any manga, anime, film or game, no text. --ar 3:4",

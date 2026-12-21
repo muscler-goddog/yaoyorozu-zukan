@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "フィンランド神話の、冥界トゥオネラの女王です。夫トゥオニとともに冥界を治めます。キプ・ティットー、キヴタル、ヴァンマタル、カルマ、ロヴィアタルの母とされ、多くの疫病、病気、悪霊、怪物の母ともいわれます。",
-"secs": [],
+"secs": [["神話の中で","トゥオネタルは、フィンランドの叙事詩『カレワラ』に登場する、冥界トゥオネラの女主人です。夫トゥオニとともに、死者の国を治めると語られます。"],["理解の注意","『カレワラ』はエリアス・リョンロートが民間伝承を集めて編んだもので、古い口承の詩に基づきつつ、編者による構成を含みます。"],["心に寄せて","死者の国を治める存在にも、家族のような姿が与えられています。死を遠ざけず、静かに受け止める姿勢を思わせます。"]],
 "rel": [["ゆかりの存在",[["トゥオニ","夫","tuoni"],["ロヴィアタル","娘","loviatar"]]]],
 "src": "英語版Wikipedia「Tuonetar」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Finnish Kalevala illustration style in the manner of Akseli Gallen-Kallela, muted forest green, birch white and lake blue, Tuonetar, queen of the Finnish underworld Tuonela on a dark island beyond a black river with her pale daughters, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "エトルリアの冥界の案内人で、冥界の主アイタとは別の存在です。ギリシャのカロンから名を借りたらしく、おもに死者を送る役で、青みがかった肌に、とがった耳、腕に巻きつく蛇、牙、燃える目をもつ姿で、槌を持って描かれます。奇怪な姿は、悪霊を払い、墓を清める意味があったかもしれません。舟で渡す姿は、現存するエトルリア美術に一度しか現れません。",
-"secs": [],
+"secs": [["神話の中で","シャルンは、エトルリアの冥界の案内人で、死者を迎える存在として、墓や石棺の絵に描かれます。青みがかった肌や大きな槌を持つ姿が特徴的です。"],["理解の注意","ギリシャのカロンと名が似ますが、役割や姿は異なり、船頭ではなく、死者を導く使者として描かれます。"],["心に寄せて","死を恐ろしいだけのものとせず、旅立ちを導く存在を思い描いた人々の気持ちが、静かに伝わってきます。"]],
 "rel": [["ゆかりの存在",[["マントゥス","冥界の神","mantus"],["ハデス","対応するギリシャの冥界の神","hades"]]]],
 "src": "デ・グルモンド『エトルリアの神話』、ボンファンテ、スワドリング『エトルリアの神話』、英語版Wikipedia「Charun」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Etruscan tomb fresco and red-figure vase style, terracotta red, ochre, black and bronze, Charun, the Etruscan underworld guide with blue-grey skin, tusks, snakes around his arms and a great hammer in a tomb fresco, original design not based on any manga, anime, film or game, no text. --ar 3:4",

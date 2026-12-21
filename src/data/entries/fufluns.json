@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "エトルリアの、葡萄酒と植物、健康、幸福と成長の神です。ティニアとセムラの子で、ティニアが身ごもるセムラを雷で殺し、赤子を腿に縫い込んだと語られ、ゼウスとセメレの話に似ています。ポプロニアで崇められ、町の名の由来になりました。ギリシャのディオニュソス、ローマのリーベルに当たり、テュルソスやサテュロスとともに描かれます。冥界の神でもありました。",
-"secs": [],
+"secs": [["神話の中で","フフルンスは、エトルリアの神で、ギリシャのディオニュソスにあたる、葡萄酒と豊穣の神です。鏡などに、ゼウスにあたるティニアらと共に描かれます。"],["信仰","名は、都市ポプルナ（ポプロニア）や、ローマ語のポプルスと関連づける説があります。ただし語源については研究者の間で意見が分かれます。"],["心に寄せて","分かち合う宴の喜びは、人の心を温めます。大切な人との食卓を、あらためて思い出させてくれます。"]],
 "rel": [["ゆかりの存在",[["ティニア","父","tinia"],["ディオニュソス","ギリシャでの同一視","dionysus"],["アポロン","きょうだい","apollo"]]]],
 "src": "ボンファンテ、スワドリング『エトルリアの神話』、英語版Wikipedia「Fufluns」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Etruscan tomb fresco and red-figure vase style, terracotta red, ochre, black and bronze, Fufluns, the Etruscan god of wine as a beardless youth with a thyrsus and grape vines among satyrs and maenads, original design not based on any manga, anime, film or game, no text. --ar 3:4",

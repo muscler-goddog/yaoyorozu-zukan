@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "マハーラーシュトラで最も人気のある家の守り神で、おもにシヴァの一形態として祀られます。ジェジュリの寺院が中心で、魔神マッラとマニを倒しました。マニは、悔い改めて白い馬を捧げ、カンドーバーの祠で敬われることを願いました。ターメリックが礼拝の中心で、日曜が吉日とされます。",
-"secs": [],
+"secs": [["信仰","カンドーバーは、マハーラシュトラ、カルナータカなどで信仰される、シヴァの一形態とされる神です。家庭や氏族の守り神として、広く祀られています。"],["特徴","馬に乗る武人の姿で描かれ、ターメリック（黄色い粉）を供える習慣があります。ジェジュリの寺院が有名です。"],["心に寄せて","家族とともに続けてきた信仰は、暮らしの安心につながります。身近な習慣の価値を思い出させてくれます。"]],
 "rel": [["ゆかりの存在",[["シヴァ","本体とされる神","shiva"],["バイラヴァ","同一視される神","bhairava"]]]],
 "src": "『マルハーリ・マーハートミヤ』、英語版Wikipedia「Khandoba」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian devotional temple painting style with saturated vermilion, indigo and gold leaf, Khandoba, the warrior form of Shiva on a white horse with a sword in a golden haze of turmeric powder at Jejuri hill temple, original design not based on any manga, anime, film or game, no text. --ar 3:4",
