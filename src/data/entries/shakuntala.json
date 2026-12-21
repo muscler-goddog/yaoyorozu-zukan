@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "聖仙ヴィシュヴァーミトラと天女メーナカーの娘で、養父の聖仙の庵で育ちました。狩りに来たドゥシャンタ王と結婚しますが、王に忘れられ、のちに、息子バラタとともに受け入れられます。カーリダーサの戯曲では、ドゥルヴァーサの呪いで王が忘れ、指輪を見て思い出す筋になります。息子バラタの名は、インドの古名の由来とされます。",
-"secs": [],
+"secs": [["物語の中で","シャクンタラーは聖仙カンヴァの庵で育った娘で、ドゥシュヤンタ王と結ばれる物語で知られます。『マハーバーラタ』にも原型があり、カーリダーサの戯曲『シャクンタラー』でより有名になりました。"],["主な場面","戯曲では、王が贈った指輪を失ったため、彼女は忘れられてしまいます。のちに指輪が見つかって記憶が戻り、再会します。二人の子バラタは、インドの古名「バーラタ」の由来の一つとされます。"],["心に寄せて","忘れられた悲しみが、思い出されることで報われる物語です。思いが届かない時間にも、いつか戻る場所があると感じさせます。"]],
 "rel": [["ゆかりの存在",[["ヴィシュヴァーミトラ","父","vishvamitra"],["アプサラス","母の一族","apsaras"],["ドゥルヴァーサ","呪った聖仙","durvasa"]]]],
 "src": "『マハーバーラタ』、カーリダーサ『アビジュニャーナ・シャクンタラ』、英語版Wikipedia「Shakuntala」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style with saturated vermilion, indigo and gold leaf, Shakuntala, a forest hermitage maiden in a simple sari holding a signet ring beside a river with deer and lotus flowers, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "『ラーマーヤナ』で、ランカーの王ラーヴァナの王妃です。美しく、敬虔で、正しい人と描かれ、アハリヤー、ドラウパディー、シーター、ターラーとともに、五人の乙女の一人に数えられます。くりかえし、シーターをラーマに返すようラーヴァナに説きましたが、聞き入れられず、最後の戦いまで夫に寄り添いました。多くの版で、ラーヴァナの死後、ヴィビーシャナと再婚します。",
-"secs": [],
+"secs": [["物語の中で","マンドーダリーは『ラーマーヤナ』で、ランカーの王ラーヴァナの妃として登場します。夫に対し、シーターを返してラーマと和解するよう諫めた人物として語られます。"],["主な場面","夫が戦場で倒れたあと、その死を悼む場面があります。伝承によっては、のちにヴィビーシャナと結ばれたとも語られますが、版により異なります。"],["心に寄せて","聞き入れられなくても、正しいと思うことを伝え続けた人です。届かなかった言葉にも意味があったと、そっと思わせてくれます。"]],
 "rel": [["ゆかりの存在",[["ラーヴァナ","夫","ravana"],["インドラジット","息子","indrajit"],["ヴィビーシャナ","のち再婚したとされる義弟","vibhishana"]]]],
 "src": "『ヴァールミーキ・ラーマーヤナ』、『ウッタラ・カーンダ』、英語版Wikipedia「Mandodari」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style of the Ramayana with saturated vermilion, indigo and gold leaf, Mandodari, the pious queen of Lanka in a jeweled palace pleading with Ravana, golden lamps and pearl veils, original design not based on any manga, anime, film or game, no text. --ar 3:4",

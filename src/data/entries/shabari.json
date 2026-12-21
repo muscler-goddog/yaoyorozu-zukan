@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "『ラーマーヤナ』に登場する、年老いた女の行者で、ラーマへの信愛の象徴です。聖仙マタンガに仕え、「ラーマを待て」と告げられました。毎日、甘い実だけを選ぶために味見した木の実を集め、訪れたラーマに捧げます。ラクシュマナは咎めましたが、ラーマは、信愛のゆえに受け取り、九つの信愛の形を説きました。",
-"secs": [],
+"secs": [["物語の中で","シャバリーは『ラーマーヤナ』で、ラーマとラクシュマナが森で出会う老女の修行者です。聖仙マタンガの弟子で、長年ラーマの訪れを待っていたと語られます。"],["主な場面","ラーマを迎えたシャバリーは、森の果実を捧げます。味を確かめて甘いものを選んだという話があり、ラーマはその真心を受け取ったと伝えられます。後世の信愛思想で、純粋な献身の象徴とされます。"],["心に寄せて","立派な贈り物よりも、相手を思う気持ちが大切にされた物語です。形にこだわらず、思いを届けることを肯定してくれます。"]],
 "rel": [["ゆかりの存在",[["ラーマ","待ち続けた王子","rama"],["ラクシュマナ","咎めた弟王子","lakshmana"]]]],
 "src": "『ラーマーヤナ』、ケーシャヴァダース『ラーマーヤナ概説』、英語版Wikipedia「Shabari」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style of the Ramayana with saturated vermilion, indigo and gold leaf, Shabari, an elderly ascetic woman offering berries on a leaf plate to Rama and Lakshmana at a forest hermitage, original design not based on any manga, anime, film or game, no text. --ar 3:4",

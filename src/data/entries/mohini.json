@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "ヴィシュヌの唯一の女性の化身で、名前は「迷妄の人格化」を意味します。乳海攪拌では、アスラをだまして、甘露を神々に与えました。魔神バスマースラには、自分の頭に手を触れさせて、灰にさせて倒します。シヴァが惹かれたという話もあり、その合一から、アイヤッパンにあたる神シャースタが生まれたともいいます。",
-"secs": [],
+"secs": [["物語の中で","モーヒニーは、ヴィシュヌが女性の姿をとった化身として伝わります。「惑わせる者」の意で、乳海攪拌の物語でよく語られます。"],["主な場面","甘露（アムリタ）を巡ってデーヴァとアスラが争う中、モーヒニーが現れ、アスラの気を逸らして甘露を神々に分け与えたと語られます。シヴァと関わる話もあります。"],["心に寄せて","力ではなく知恵と機転で、争いを収めた話です。正面からぶつからない解決の仕方もあると、教えてくれます。"]],
 "rel": [["ゆかりの存在",[["ヴィシュヌ","本体の神","vishnu"],["シヴァ","惹かれた神","shiva"],["アイヤッパン","子とされる神","ayyappan"],["ラーフ","首を斬られたアスラ","rahu"]]]],
 "src": "『マハーバーラタ』、『ヴィシュヌ・プラーナ』、『バーガヴァタ・プラーナ』、英語版Wikipedia「Mohini」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style with saturated vermilion, indigo and gold leaf, Mohini, the enchanting female form of Vishnu dancing with a pot of amrita before dazzled asuras and gods, original design not based on any manga, anime, film or game, no text. --ar 3:4",

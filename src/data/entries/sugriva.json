@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "『ラーマーヤナ』に登場する猿族の王で、太陽神スーリヤの子です。兄ヴァーリに王位を奪われ、国を追われたのち、ヴィシュヌの化身ラーマと同盟しました。決闘では、ハヌマーンが花環をかけて見分けやすくし、ラーマの矢がヴァーリを倒します。王位を取り戻したスグリーヴァは、猿の捜索隊をシーターの探索に送り、ランカーの戦いにも加わりました。",
-"secs": [],
+"secs": [["物語の中で","スグリーヴァは『ラーマーヤナ』のヴァーナラ（猿族）の王です。兄ヴァーリに王国を追われ、リシュヤムーカ山で暮らしていたところ、ラーマと出会いました。"],["主な場面","ラーマとの同盟により兄ヴァーリが倒れ、王位を取り戻します。のちにシーター捜索の軍を各地へ送り、ハヌマーンらの活躍へとつながります。"],["心に寄せて","助けを求めることから道が開けた登場人物です。ひとりで抱え込まず、人に頼ってよい、と静かに背中を押されるようです。"]],
 "rel": [["ゆかりの存在",[["ラーマ","同盟した王子","rama"],["ハヌマーン","仕えた臣","hanuman"],["ヴァーリ","兄","vali"],["スーリヤ","父","surya"]]]],
 "src": "『ヴァールミーキ・ラーマーヤナ』、英語版Wikipedia「Sugriva」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style of the Ramayana with saturated vermilion, indigo and gold leaf, Sugriva, the vanara king of Kishkindha with a flower garland beside Rama and Hanuman on a mountain, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "『ラーマーヤナ』の作者とされる、最初の詩人（アーディ・カヴィ）です。猟師が、つがいの鳥の雄を射る場面を見て、あふれた悲しみが、サンスクリット文学で最初の詩節になったと伝わります。シーターが庵に身を寄せたときには、双子ラヴァとクシャが生まれ、最初の弟子として、『ラーマーヤナ』を教わりました。",
-"secs": [],
+"secs": [["伝承","ヴァールミーキは『ラーマーヤナ』の作者と伝えられる聖仙で、「最初の詩人（アーディ・カヴィ）」と呼ばれます。詩の韻律シュローカは、彼の悲しみから生まれたと語られています。"],["物語の中で","『ラーマーヤナ』の中でも、追放されたシーターを庵に迎え、双子の子ラヴァとクシャを育てた人物として登場します。子らに叙事詩を教え、語り手として世に広めたとされます。"],["心に寄せて","悲しみが詩の形になったという伝えは、言葉にすることで少し楽になる気持ちに通じます。胸の内を書き留めたくなる夜に思い出したい話です。"]],
 "rel": [["ゆかりの存在",[["シーター","庵に迎えた王妃","sita"],["ラーマ","主人公の王子","rama"]]]],
 "src": "『ヴァールミーキ・ラーマーヤナ』、英語版Wikipedia「Valmiki」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style with saturated vermilion, indigo and gold leaf, Valmiki, the first poet seated at a forest ashram writing verses on palm leaves while twin boys sing nearby and cranes fly overhead, original design not based on any manga, anime, film or game, no text. --ar 3:4",

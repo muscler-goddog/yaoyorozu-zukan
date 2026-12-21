@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "ビーマと羅刹女ヒディンビーの子で、名前は「禿げた壺」の意味です。クルクシェートラの戦いで、パーンダヴァ軍の一部を率い、カウラヴァ軍に大損害を与えました。カルナが、インドラから授かった、一度しか使えない武器ヴァーサヴィ・シャクティで彼を殺しましたが、これで、カルナはアルジュナへの切り札を失い、クリシュナは死に微笑んだとされます。",
-"secs": [],
+"secs": [["物語の中で","ガトートカチャは『マハーバーラタ』で、ビーマと羅刹女ヒディンバーの間に生まれた息子です。幻術に優れ、大戦でパーンダヴァ側として戦いました。"],["主な場面","大戦の夜の戦いで大きな力を見せ、カウラヴァ軍を苦しめます。カルナが、アルジュナに使うはずだった神の槍をガトートカチャに使い、倒れたと語られます。"],["心に寄せて","目立たない形で、仲間の運命を支えた存在とも読めます。見えない貢献にも意味があると、思い出させてくれます。"]],
 "rel": [["ゆかりの存在",[["ビーマ","父","bhima"],["カルナ","討った戦士","karna"],["アルジュナ","救われた戦士","arjuna"]]]],
 "src": "『マハーバーラタ』、英語版Wikipedia「Ghatotkacha」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style of the Mahabharata with saturated vermilion, indigo and gold leaf, Ghatotkacha, the giant rakshasa warrior son of Bhima growing huge on a battlefield at night crushing an army, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "神々の医師で、ヴィシュヌの化身とされ、プラーナでは、アーユルヴェーダの神です。乳海攪拌で、不死の甘露の壺をもって海から現れました。アーユルヴェーダを広め、外科の父とも呼ばれます。ディーパーヴァリの二日前のダンテーラスに敬われ、インドでは、二〇一六年から、国のアーユルヴェーダの日が設けられています。",
-"secs": [],
+"secs": [["神話の中で","ダンヴァンタリは、インド神話で医術の神とされます。乳海攪拌のとき、甘露（アムリタ）の壺を手に海から現れたと語られます。"],["伝承","ヴィシュヌの化身とされ、アーユルヴェーダの始祖として祀られます。インドでは、ダンテラス祭の頃に、ダンヴァンタリを祀る習慣があります。"],["心に寄せて","体を整えることは、心を整えることにつながります。疲れたときに、少し休むことを許してあげたくなる神様です。"]],
 "rel": [["ゆかりの存在",[["ヴィシュヌ","化身とされる神","vishnu"]]]],
 "src": "『バーガヴァタ・プラーナ』、『ブラフマーンダ・プラーナ』、英語版Wikipedia「Dhanvantari」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style with saturated vermilion, indigo and gold leaf, Dhanvantari, the four-armed divine physician rising from the churning ocean of milk holding a pot of amrita and medicinal herbs, original design not based on any manga, anime, film or game, no text. --ar 3:4",
