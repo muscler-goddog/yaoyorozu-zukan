@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "北欧の物語に登場する、鍛冶の名人のドヴェルグ（小人）です。英雄シグルズを育て、武術や知識を教えた養父でもあります。兄ファーヴニルが呪われた黄金を守って竜になると、レギンは兄を倒させるため、折れた剣グラムをシグルズのために鍛え直します。しかし黄金への欲が、のちに自分自身の運命も変えていきます。",
 "secs": [["竜の兄弟","レギンは、北欧の英雄伝説『ヴォルスンガ・サガ』に登場する鍛冶師で、竜ファヴニルの兄弟です。父フレイズマルを殺して財宝を奪った兄ファヴニルは、竜の姿となって宝を守りました。"],["シグルズの養父","レギンは、英雄シグルズを育て、剣グラムを鍛え直しました。シグルズが竜を倒すと、レギンは自分が竜の財宝を手にするため、シグルズを殺そうとしますが、シグルズは鳥の言葉からその企みを知り、先にレギンを討ちました。"]],
-"rel": [["ゆかりの存在",[["オーディン","シグルズを導いた神","odin"]]]],
+"rel": [["ゆかりの存在",[["オーディン","シグルズを導いた神","odin"],["シグルズ","北欧の英雄伝説","sigurd"]]]],
 "src": "『ヴォルスンガ・サガ』『レギンの歌』、日本語版Wikipedia「レギン」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Norse mythological painting in the style of 19th-century Nordic romanticism, Regin, a gaunt dwarf smith at a blazing forge hammering the broken sword Gram, sparks flying, a young hero watching, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵"],["欲"]],
