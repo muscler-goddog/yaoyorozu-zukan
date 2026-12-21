@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "『マハーバーラタ』の伝統上の作者で、作中の登場人物でもある聖仙です。ヴェーダの賛歌を四つに編んだとされ、「ヴェーダ・ヴィヤーサ」とも呼ばれます。父はパラーシャラ、母はサティヤヴァティーで、ニヨーガによって、パーンドゥとドリタラーシュトラの父になりました。ガネーシャが、口述を書き取ったという話が伝わり、不死者の一人とされます。",
-"secs": [],
+"secs": [["伝承","ヴィヤーサは『マハーバーラタ』の作者と伝えられる聖仙で、名は「編む者、分ける者」を意味するとされます。ヴェーダを四つに整理した人物とも、プラーナ文献の編者とも語られます。"],["物語の中で","自身も『マハーバーラタ』の登場人物で、パーンダヴァとカウラヴァの祖父にあたります。物語を口述し、書き手はガネーシャが務めたという伝承がよく知られています。"],["心に寄せて","作者であると同時に、物語の中で家族を見守る人でもあります。語り継ぐという行為が、人を支える力になることを思わせます。"]],
 "rel": [["ゆかりの存在",[["ガネーシャ","書き取ったとされる神","ganesha"],["ヴィシュヌ","部分化身とされる神","vishnu"]]]],
 "src": "『マハーバーラタ』、英語版Wikipedia「Vyasa」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style of the Mahabharata with saturated vermilion, indigo and gold leaf, Vyasa, the dark-skinned sage with matted hair dictating the Mahabharata to a scribe on palm leaves in a forest hermitage, original design not based on any manga, anime, film or game, no text. --ar 3:4",

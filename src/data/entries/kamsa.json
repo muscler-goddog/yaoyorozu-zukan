@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "マトゥラーの暴君で、クリシュナの母デーヴァキーの兄です。天の声が、デーヴァキーの八番目の子が彼を殺すと告げたため、妹夫婦を幽閉し、六人の子を殺しました。八番目のクリシュナは、ゴークラで育ち、のちにカンサを討ちました。前世は、ヴィシュヌに殺された魔神カーラネーミだったといいます。",
-"secs": [],
+"secs": [["物語の中で","カンサは、クリシュナ伝承に登場するマトゥラーの王です。妹デーヴァキーの子に殺されるという予言を聞き、彼女の子を恐れたと語られます。"],["主な場面","妹夫婦を幽閉し、生まれた子を次々と害しますが、八番目のクリシュナは難を逃れます。成長したクリシュナはマトゥラーに戻り、カンサを倒しました。"],["心に寄せて","恐れが人を行動に追い立て、かえって運命を招くことがある、という物語です。不安にとらわれたときに、立ち止まる助けになります。"]],
 "rel": [["ゆかりの存在",[["クリシュナ","討った甥","krishna"],["バララーマ","弟たちを討った甥","balarama"],["ヴィシュヌ","前世で倒した神","vishnu"]]]],
 "src": "『ヴィシュヌ・プラーナ』、『ハリヴァンシャ』、英語版Wikipedia「Kamsa」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style with saturated vermilion, indigo and gold leaf, Kamsa, the tyrant king of Mathura on a throne in a dark palace hall hearing a heavenly prophecy with a sword in hand, original design not based on any manga, anime, film or game, no text. --ar 3:4",

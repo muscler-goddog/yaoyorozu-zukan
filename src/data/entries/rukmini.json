@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "クリシュナの第一の妃で、ラクシュミーの化身と讃えられる女神です。ヴィダルバ国の王女で、兄にシシュパーラとの結婚を決められると、バラモンに手紙を託して、クリシュナに連れ去りを頼みました。クリシュナは戦車で彼女を連れ去り、追手を退けました。パンダルプルでは、「ラクハマーイ」として、ヴィットバとともに祀られます。",
-"secs": [],
+"secs": [["物語の中で","ルクミニーは、クリシュナ伝承に登場するヴィダルバ国の王女で、クリシュナの正妃とされます。女神ラクシュミーの化身とされることがあります。"],["主な場面","兄が別の相手との縁談を進める中、クリシュナに手紙を送り、助けを求めたと語られます。クリシュナは彼女を連れ去り、結婚しました。"],["心に寄せて","自分の意思で選ぶ勇気を持った人として語られます。迷いの中でも、自分の気持ちを伝えることの大切さを思わせます。"]],
 "rel": [["ゆかりの存在",[["クリシュナ","夫","krishna"],["ラクシュミー","化身とされる女神","lakshmi"],["バララーマ","同行した兄","balarama"],["ヴィトバ","日本の神","vithoba"]]]],
 "src": "『バーガヴァタ・プラーナ』、『ヴィシュヌ・プラーナ』、英語版Wikipedia「Rukmini」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style with saturated vermilion, indigo and gold leaf, Rukmini, a Vidarbha princess in a red and gold sari handing a letter to a Brahmin before a temple of Ambika, original design not based on any manga, anime, film or game, no text. --ar 3:4",

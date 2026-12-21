@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "『マハーバーラタ』の英雄で、パーンダヴァ五兄弟の次男です。母はクンティー、父は風神ヴァーユで、怪力は、神の血に由来するとされます。宿敵ドゥルヨーダナに毒を盛られても生き延び、クルクシェートラの戦いで、棍棒の決闘で彼を倒しました。ガンダマーダナの森では、ハヌマーンに会い、尾を動かせず、謙虚さを学んだ話も伝わります。",
-"secs": [],
+"secs": [["物語の中で","ビーマは『マハーバーラタ』のパーンダヴァ五兄弟の次男で、風神ヴァーユの恩恵によって母クンティーから生まれたと語られます。並外れた怪力と健啖で知られ、武器には棍棒（ガダー）を用いる戦士として描かれます。"],["主な場面","宿敵ドゥルヨーダナとの一騎打ちが、大戦の終盤の山場になります。また一行が正体を隠して暮らす間、料理人として仕えた話や、羅刹との戦いも伝えられています。同じ風神の子とされるハヌマーンと出会う挿話も知られます。"],["心に寄せて","力の強い人ほど、優しさと怒りの扱いに迷うものです。ビーマの物語は、その迷いごと抱えて進む姿として、静かに受け取ることができます。"]],
 "rel": [["ゆかりの存在",[["ヴァーユ","父神","vayu"],["ハヌマーン","兄弟とされる猿神","hanuman"],["アルジュナ","弟","arjuna"],["ドゥルヨーダナ","神","duryodhana"],["ドローナ","神","drona"]]]],
 "src": "『マハーバーラタ』、英語版Wikipedia「Bhima」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style of the Mahabharata with saturated vermilion, indigo and gold leaf, Bhima, the mighty Pandava with a great mace standing over a fallen rival under a stormy wind-swept sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",

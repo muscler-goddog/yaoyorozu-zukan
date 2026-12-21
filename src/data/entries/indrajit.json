@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "ラーヴァナとマンドーダリーの子で、ランカーの王子です。生まれたとき雷のように泣いたので、メーガナーダと名づけられ、神々の王インドラを破って捕らえたので、インドラジットと呼ばれました。ニクンビラーの火の祭祀を終えれば、戦での不死身を得られましたが、ヴィビーシャナの助けでラクシュマナが祭祀を妨げ、討たれました。",
-"secs": [],
+"secs": [["物語の中で","インドラジットは『ラーマーヤナ』で、ラーヴァナと妃マンドーダリーの子とされる戦士です。「インドラに勝った者」の意で、メーガナーダとも呼ばれます。"],["主な場面","姿を隠して戦い、ラーマとラクシュマナを蛇の矢などで苦しめました。最後はラクシュマナと戦って倒れます。家族への忠誠のため父に従った人物としても描かれます。"],["心に寄せて","家族への忠義と、正しさの間で、苦しい立場に置かれた人です。選べなかった道に、そっと思いを寄せたくなります。"]],
 "rel": [["ゆかりの存在",[["ラーヴァナ","父","ravana"],["ラクシュマナ","討った弟王子","lakshmana"],["インドラ","破った神々の王","indra"]]]],
 "src": "『ヴァールミーキ・ラーマーヤナ』戦闘の巻、英語版Wikipedia「Indrajit」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style of the Ramayana with saturated vermilion, indigo and gold leaf, Indrajit, Ravana's thunderous son in a celestial chariot above storm clouds drawing a bow against the vanara army, original design not based on any manga, anime, film or game, no text. --ar 3:4",

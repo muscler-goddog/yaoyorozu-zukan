@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "『マハーバーラタ』の、パーンダヴァの母です。少女のころ、聖仙ドゥルヴァーサから、呼んだ神を従わせる真言を授かり、太陽神スーリヤを呼んで、結婚前にカルナを産みました。のちにパーンドゥ王の妻になり、ダルマ、ヴァーユ、インドラの力で、ユディシュティラ、ビーマ、アルジュナを産みます。五人の乙女の一人に数えられます。",
-"secs": [],
+"secs": [["物語の中で","クンティー（プリター）は『マハーバーラタ』でパーンダヴァの母とされる王妃です。聖仙ドゥルヴァーサスから、神々を呼んで子を授かる真言を授かったと語られます。"],["主な場面","未婚のとき試しに太陽神スーリヤを呼び、カルナが生まれます。彼女は子を手放し、のちに戦場でその事実を明かします。夫パーンドゥ王の死後、子らを育て、戦のあと森へ隠棲したと伝えられます。"],["心に寄せて","誰にも言えない選択を抱えて生きた人として描かれます。人には語れない痛みがあることを、責めずに受け止めたくなる物語です。"]],
 "rel": [["ゆかりの存在",[["カルナ","最初の子","karna"],["アルジュナ","子","arjuna"],["スーリヤ","カルナの父神","surya"],["ドゥルヴァーサ","神","durvasa"]]]],
 "src": "『マハーバーラタ』、英語版Wikipedia「Kunti」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style of the Mahabharata with saturated vermilion, indigo and gold leaf, Kunti, the Pandava mother in a white sari chanting a mantra by a river as a radiant sun god descends, original design not based on any manga, anime, film or game, no text. --ar 3:4",

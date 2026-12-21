@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "ドローナの子で、『マハーバーラタ』で、カウラヴァ側で戦いました。額に神の宝石をもち、七人の不死者の一人とされます。戦のあと、眠るパーンダヴァの陣を襲い、ドラウパディーの五人の子らを殺しました。ブラフマシラストラを放って、パーンダヴァの女たちの胎の子を狙い、クリシュナに、三千年地上をさまようよう呪われます。",
-"secs": [],
+"secs": [["物語の中で","アシュヴァッターマンは『マハーバーラタ』で、ドローナの息子です。大戦ではカウラヴァ側につき、最後まで残った将の一人として語られます。"],["主な場面","大戦の終わりに、夜襲でパーンダヴァの陣営を襲い、多くの者を殺します。クリシュナによって呪われ、傷が癒えぬまま長くさまようとされます。"],["心に寄せて","怒りと悲しみに突き動かされた結末が、深い後悔につながる物語です。感情に飲まれそうなときに、一呼吸おく大切さを思い出させます。"]],
 "rel": [["ゆかりの存在",[["ドローナ","父","drona"],["クリシュナ","呪った神","krishna"],["ドラウパディー","子を殺された王妃","draupadi"]]]],
 "src": "『マハーバーラタ』サウプティカ・パルヴァ、英語版Wikipedia「Ashwatthama」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style of the Mahabharata with saturated vermilion, indigo and gold leaf, Ashvatthama, a wandering warrior with a glowing gem torn from his forehead in a night forest with a burning camp behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",

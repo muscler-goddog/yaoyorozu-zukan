@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "『ラーマーヤナ』などに登場する羅刹女で、ラーヴァナの妹です。パンチャヴァティーの森で、追放中のラーマに惹かれて拒まれ、ラクシュマナにも拒まれ、辱められてシーターに襲いかかり、ラクシュマナに鼻を削がれました。兄のカラの軍を差し向けましたが、全滅し、ラーヴァナにこの恥を訴えて、シーター誘拐とランカーの戦いのきっかけになりました。",
-"secs": [],
+"secs": [["物語の中で","シュールパナカーは『ラーマーヤナ』の羅刹女で、ラーヴァナの妹です。森にいたラーマとラクシュマナに求婚して拒まれます。"],["主な場面","ラクシュマナに鼻と耳を切られたと語られ、これが兄ラーヴァナによるシーター誘拐と、戦いのきっかけになります。伝承により経緯の描写は異なります。"],["心に寄せて","拒まれた痛みが連鎖して、大きな出来事を招く物語です。自分の感情を、時間をかけて整える大切さを思わせます。"]],
 "rel": [["ゆかりの存在",[["ラーヴァナ","兄","ravana"],["ラクシュマナ","鼻を削いだ王子","lakshmana"],["ラーマ","惹かれた王子","rama"]]]],
 "src": "『ヴァールミーキ・ラーマーヤナ』森の巻第十七章、英語版Wikipedia「Shurpanakha」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style of the Ramayana with saturated vermilion, indigo and gold leaf, Shurpanakha, the rakshasi sister of Ravana confronting Rama and Lakshmana in a forest hermitage at Panchavati, original design not based on any manga, anime, film or game, no text. --ar 3:4",

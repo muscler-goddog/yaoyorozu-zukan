@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "聖仙ムリカンドゥとマナスヴィニーの子で、シヴァの恩恵で生まれましたが、十六歳で死ぬ定めでした。定めの日、リンガを抱いていると、ヤマの縄がかかり、シヴァが現れてヤマを倒しました。マールカンデーヤは、永遠に十六歳でいる恩恵を得て、宇宙の解体を幻視し、バニヤンの葉の上の赤子ヴィシュヌを見たと語られます。『マールカンデーヤ・プラーナ』の作者とされます。",
-"secs": [],
+"secs": [["伝承","マールカンデーヤは、インドの伝承に登場する長寿の聖仙です。『マールカンデーヤ・プラーナ』の名の由来であり、『マハーバーラタ』にも洪水の際の見聞を語る場面があります。"],["シヴァとの話","十六歳で寿命が尽きる定めだったが、シヴァを熱心に信仰して死を免れたという伝承が知られます。死神ヤマが現れた際、シヴァのリンガにすがったと語られます。"],["心に寄せて","定めと思えることにも、祈りや誠実さが働きかけることがある、という物語です。限られた時間をどう過ごすかを、そっと考えさせてくれます。"]],
 "rel": [["ゆかりの存在",[["シヴァ","救った神","shiva"],["ヤマ","退けられた死の神","yama"],["ヴィシュヌ","幻視で見た神","vishnu"]]]],
 "src": "『バーガヴァタ・プラーナ』第十二巻、『マールカンデーヤ・プラーナ』、英語版Wikipedia「Markandeya」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style with saturated vermilion, indigo and gold leaf, Markandeya, an eternal sixteen-year-old ascetic embracing a Shiva lingam as Yama's noose falls and Shiva emerges from the lingam, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "最も美しいとされるアプサラスで、優れた踊り手です。人間の王プルーラヴァスと結婚し、のちに去り、彼がガンダルヴァになって、天界で再会しました。『リグ・ヴェーダ』第十巻には、二人の対話の賛歌があり、カーリダーサの戯曲『ヴィクラモールヴァシーヤ』の題材にもなりました。",
-"secs": [],
+"secs": [["神話の中で","ウルヴァシーはインド神話で最も美しいとされるアプサラス（天女）です。『リグ・ヴェーダ』に、人間の王プルーラヴァスとの対話の詩が残っています。"],["主な場面","彼女は、寝台の傍らの二頭の羊を守ることなどの条件を課して王と暮らしますが、条件が破られたため天界に戻ります。後に再会し、子が生まれたという筋で語られます。カーリダーサの戯曲でも題材になりました。"],["心に寄せて","約束は、気づかぬうちに壊れることもあります。別れの痛みと、再び向き合う切なさを、そのまま受け止められる物語です。"]],
 "rel": [["ゆかりの存在",[["アプサラス","同じ天女の一族","apsaras"],["インドラ","仕えた神々の王","indra"],["ヴァシシュタ","生まれた聖仙","vasishtha"],["アガスティヤ","生まれた聖仙","agastya"]]]],
 "src": "『リグ・ヴェーダ』10.95、カーリダーサ『ヴィクラモールヴァシーヤ』、英語版Wikipedia「Urvashi」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style with saturated vermilion, indigo and gold leaf, Urvashi, the most beautiful apsara dancing in Indra's court with flowing silks and jewelry among celestial musicians, original design not based on any manga, anime, film or game, no text. --ar 3:4",

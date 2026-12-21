@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "『マハーバーラタ』の、ドリタラーシュトラの王妃で、百人のカウラヴァの母です。盲目の夫にあわせ、生涯、目隠しをしました。シヴァから百人の子を授かる恩恵を得ますが、息子たちは戦で死に、彼女は、クリシュナを呪って、三十六年後のヤーダヴァ一族の滅亡を予言しました。最期は、森に退いて、森の火事で亡くなりました。",
-"secs": [],
+"secs": [["物語の中で","ガーンダーリーはガーンダーラの王女で、盲目のドリタラーシュトラ王の妃となった『マハーバーラタ』の登場人物です。夫が見えない世界に合わせ、自ら布で目を覆って暮らしたと語られます。"],["主な場面","百人の息子（カウラヴァ）の母であり、長兄ドゥルヨーダナを深く愛しました。大戦で息子たちを失い、戦場で嘆いた場面が語られます。クリシュナに向けた悲しみの言葉も、物語の重要な箇所です。"],["心に寄せて","深い愛情が、ときに悲しみの深さにもなります。嘆く人の傍らで、言葉を急がず寄り添うことの大切さを感じさせる登場人物です。"]],
 "rel": [["ゆかりの存在",[["ドゥルヨーダナ","長子","duryodhana"],["シヴァ","百人の子を授けた神","shiva"],["クリシュナ","呪った神","krishna"]]]],
 "src": "『マハーバーラタ』、英語版Wikipedia「Gandhari (Mahabharata)」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style of the Mahabharata with saturated vermilion, indigo and gold leaf, Gandhari, the blindfolded queen of the Kurus in a white sari with a silk blindfold seated before a hundred small clay ghee jars, original design not based on any manga, anime, film or game, no text. --ar 3:4",
