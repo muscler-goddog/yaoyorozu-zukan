@@ -17,7 +17,7 @@
 "gnote": {"$ref":"BNOTE"},
 "lead": "ウェールズの物語『キルッフとオルウェン』に登場する、巨大な猪です。もとは王だったが、罪により猪の姿に変えられたと語られます。耳の間にある櫛と剃刀とはさみは、巨人の求婚者に必要とされた宝で、アーサー王たちはこれを手に入れるため、長い旅の末にこの猪を追いかけます。",
 "secs": [["アーサーの猪","トゥルッフ・トゥルウィスは、ウェールズの、物語『キルッフとオルウェン』に、登場する、猪です。かつては、王でしたが、罪のために、猪に、変えられたと、語られます。"],["三つの宝","キルッフは、巨人の、娘オルウェンと、結ばれるために、この猪の、両耳の、間にある、剃刀、櫛、鋏を、手に入れる、必要が、ありました。"],["心に寄せて","困難な、課題を、一つずつ、こなして、望みを、叶える、物語です。大きな願いほど、小さな一歩の、積み重ねだと、思わせます。"]],
-"rel": [],
+"rel": [["ゆかりの存在",[["キルッフ","マビノギオン","culhwch"],["マボン・アプ・モドロン","マビノギオン","mabon"]]]],
 "src": "『マビノギオン』「キルッフとオルウェン」、日本語版Wikipedia「トゥルッフ・トゥルウィス」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, Twrch Trwyth, an enormous boar with a comb, razor and shears between its ears charging through a Welsh river valley pursued by Arthur's hunters, Celtic illustration, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気"],["怒り"]],

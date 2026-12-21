@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ウェールズの物語集『マビノギオン』に登場し、魔法で荒れ果てた国を、知恵と忍耐で元に戻した人物です。アイルランドの海の神マナナン・マク・リルと同じ起源をもつと考えられています。",
 "secs": [["ケルトの神々","ケルトの神々は、ローマの記録や碑文、のちのアイルランド・ウェールズの物語から知られています。"]],
-"rel": [["ゆかりの存在",[["ブリギッド","ケルトの女神","brigid"],["ダグザ","ケルトの神","dagda"]]]],
+"rel": [["ゆかりの存在",[["ブリギッド","ケルトの女神","brigid"],["ダグザ","ケルトの神","dagda"],["プリデリ","マビノギオン","pryderi"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, マナウィダン, Celtic deity, 海, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","安らぎ"],["試練"]],

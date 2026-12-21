@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "アーサー王に仕える忠臣です。ウェールズの古い文献では、片手の戦士ベドウィルとして出ます。マロリーでは、王の死の間際、二度ためらってから、エクスカリバーを湖に投げ、水から出た手が、剣をつかんだと語られます。",
 "secs": [["物語の中で","ベディヴィア（ベディヴェール）は、アーサー王に仕える騎士です。ウェールズの古い伝承ではベドウィルの名で見え、のちの物語で、最期の場面に立ち会う忠臣として定着しました。"],["主な場面","マロリー『アーサー王の死』では、傷ついた王の命で、エクスカリバーを湖に返す役目を担います。二度ためらいますが、三度目に投げ入れると、湖から手が現れて剣を受け取ったと語られます。"],["心に寄せて","大切なものを手放すことは、ためらいを伴います。ためらった人を責めずに描くところに、物語の優しさがあります。"]],
-"rel": [["ゆかりの存在",[["アーサー王","仕えた王","arthur_king"]]]],
+"rel": [["ゆかりの存在",[["アーサー王","仕えた王","arthur_king"],["キルッフ","マビノギオン","culhwch"]]]],
 "src": "『キルッフとオルウェン』、マロリー『アーサー王の死』、英語版Wikipedia「Bedivere」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Medieval illuminated manuscript style of Arthurian legend, deep blue, crimson and gold leaf, ornate borders, Sir Bedivere at a misty lake throwing the sword Excalibur, a hand rising from the water to catch it in the moonlight, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["迷い"]],

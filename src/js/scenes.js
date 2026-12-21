@@ -3959,6 +3959,12 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "perceval_k":()=>kz("perceval_k","#0c0a08","#3a2c1c","#f8ecd8","槍"),
 "mordred":()=>kz("mordred","#0c0a08","#3a2c1c","#f8ecd8","裏"),
 "uther":()=>kz("uther","#0c0a08","#3a2c1c","#f8ecd8","竜"),
-"bedivere":()=>kz("bedivere","#0c0a08","#3a2c1c","#f8ecd8","手")
+"bedivere":()=>kz("bedivere","#0c0a08","#3a2c1c","#f8ecd8","手"),
+"taliesin":()=>kz("taliesin","#0c0a08","#3a2c1c","#f8ecd8","詩"),
+"lleu":()=>kz("lleu","#0c0a08","#3a2c1c","#f8ecd8","鷲"),
+"pryderi":()=>kz("pryderi","#0c0a08","#3a2c1c","#f8ecd8","豚"),
+"culhwch":()=>kz("culhwch","#0c0a08","#3a2c1c","#f8ecd8","恋"),
+"math":()=>kz("math","#0c0a08","#3a2c1c","#f8ecd8","足"),
+"mabon":()=>kz("mabon","#0c0a08","#3a2c1c","#f8ecd8","囚")
 };
 
