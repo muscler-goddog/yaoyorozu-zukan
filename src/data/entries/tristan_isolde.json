@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "コーンウォールの騎士トリスタンと、アイルランドの王女イゾルデの悲恋です。トリスタンが、叔父マルク王の花嫁としてイゾルデを送る船で、媚薬を飲んで恋に落ちます。多くの語りで、二人は恋と悲しみのなかで死にます。ヴァーグナーの楽劇でも知られます。",
-"secs": [],
+"secs": [["物語の中で","トリスタンとイゾルデは、中世ヨーロッパで広く語られた悲恋の物語です。12世紀のベルールやトマの作品、13世紀初頭のゴットフリート・フォン・シュトラースブルクなどに、形が伝わります。"],["あらすじ","コーンウォールの騎士トリスタンが、王マルクの妃となるアイルランドの王女イゾルデを迎えに行きます。道中で、誤って愛の薬を飲んでしまい、二人は離れられなくなります。"],["心に寄せて","抗えない思いと、守るべき約束の間で苦しむ物語です。人の気持ちの複雑さを、そのまま受け止めたくなります。"]],
 "rel": [["ゆかりの存在",[["アーサー王","同じ時代の伝説の王","arthur_king"],["ランスロット","同じく許されぬ恋の騎士","lancelot"]]]],
 "src": "ベルール、ブリテンのトーマス、英語版Wikipedia「Tristan and Iseult」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Medieval illuminated manuscript style, rich blue and gold leaf, deep red, Gothic arches, forest green, Tristan and Iseult on a ship at sea sharing a cup of a love potion, white sails and a Cornish coast, a harp, original design not based on any manga, anime, film or game, no text. --ar 3:4",

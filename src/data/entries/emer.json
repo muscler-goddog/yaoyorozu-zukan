@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "フォルガル・モナハの娘で、クー・フーリンの妻です。六つの贈り物（美しさ、声、甘い言葉、知恵、針仕事、貞節）を備えた女性とされます。クー・フーリンの求婚を、功業がふさわしくなったらと保留し、のちに父の砦から連れ去られました。",
-"secs": [],
+"secs": [["物語の中で","エーメルは、クー・フーリンの妻です。『エーメルへの求婚』（トホミルク・エーメレ）に語られ、「六つの贈り物」（美、声、歌、技、知恵、貞節）を備えた女性とされます。"],["主な場面","クー・フーリンは、彼女を妻にするため、試練を乗り越えます。夫の浮気や、息子コンラの死を乗り越える姿も、のちの物語に語られます。"],["心に寄せて","才能と誇りを持つ女性として描かれながら、深い悲しみも経験します。そばにいる人の努力に気づく大切さを思わせます。"]],
 "rel": [["ゆかりの存在",[["クー・フーリン","夫","cuchulainn"],["スカアハ","夫が修業した女戦士","scathach"],["マナナーン","嫉妬の相手ファンドの夫の海神","manannan"]]]],
 "src": "『エーメルへの求婚』、『クー・フーリンの病』、英語版Wikipedia「Emer」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Irish illuminated manuscript and Celtic knotwork style, emerald green, gold and deep blue, interlace borders, Emer, the red-haired Irish princess with a needle and embroidery in a fortress hall, her six gifts shown as small glowing symbols around her, original design not based on any manga, anime, film or game, no text. --ar 3:4",

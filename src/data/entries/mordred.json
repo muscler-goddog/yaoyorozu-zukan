@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アーサー王伝説で、王に背く騎士です。最古の記録は『カンブリア年代記』のカムランの戦いで、のちにジェフリーが、留守中に王位を奪った甥として描きました。多くの版で、カムランで、アーサーと相討ちになります。",
-"secs": [],
+"secs": [["物語の中で","モードレッド（モルドレッド）は、アーサー王に背いた騎士です。最も古い記録は、10世紀の『カンブリア年代記』で、カムランの戦いでアーサーとともに倒れたとされます。"],["後世の物語","ジェフリー・オブ・モンマスでは、王の甥で、王の不在中に王位を奪います。のちにアーサーの子とされる設定が加わり、マロリー『アーサー王の死』でも、父子の最後の戦いが描かれます。"],["心に寄せて","親子や身内の対立は、深い悲しみを残します。争いの根にある寂しさに、目を向けたくなる物語です。"]],
 "rel": [["ゆかりの存在",[["アーサー王","叔父または父","arthur_king"],["グィネヴィア","妻にしようとした王妃","guinevere"]]]],
 "src": "『カンブリア年代記』、ジェフリー・オヴ・モンマス『ブリタニア列王史』、英語版Wikipedia「Mordred」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Medieval illuminated manuscript style of Arthurian legend, deep blue, crimson and gold leaf, ornate borders, Mordred in dark armor and King Arthur dueling on a misty battlefield at Camlann, broken spears and banners around them, original design not based on any manga, anime, film or game, no text. --ar 3:4",

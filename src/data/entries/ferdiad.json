@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "コナハトの戦士で、スカアハのもとで、クー・フーリンとともに修業した育ての兄弟で親友です。『クーリーの牛争い』では敵側に立ち、メイヴに説得されて、三日間の一騎打ちを戦い、三日目に、ゲイ・ボルガで殺されました。死んだ浅瀬は、彼の名で呼ばれます。",
-"secs": [],
+"secs": [["物語の中で","フェルディアは、『クーリーの牛争い（トーイン・ボー・クアルンゲ）』に登場する戦士です。クー・フーリンとともに、スカータハのもとで修行した兄弟分とされます。"],["主な場面","女王メドヴの策略で、旧友と戦うことを強いられ、浅瀬で三日間戦います。夜には、互いを気遣う場面もあり、結末は悲劇的です。"],["心に寄せて","友と戦うことになる悲しみを、そのまま描く物語です。立場が違っても、互いを思う気持ちは消えないことを思わせます。"]],
 "rel": [["ゆかりの存在",[["クー・フーリン","戦った兄弟分","cuchulainn"],["スカアハ","共に学んだ師","scathach"],["メイヴ","説得した女王","medb"]]]],
 "src": "『クーリーの牛争い』、英語版Wikipedia「Ferdiad」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Irish illuminated manuscript and Celtic knotwork style, emerald green, gold and deep blue, interlace borders, Ferdiad and Cu Chulainn fighting in a river ford at dawn with spears and shields, a spear thrown from beneath the water, tall standing stones, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "フィアナ物語群の戦士で、女を惹きつける恋の痣を持ちます。老いたフィンの花嫁になるはずのグラーニャに頼まれて駆け落ちし、フィンに長く追われました。最期は、フィンが企てた猪狩りで、巨大な猪に突かれ、水を運ぶのが間に合わず、死んだと語られます。",
-"secs": [],
+"secs": [["物語の中で","ディルムッド・ウア・ドゥヴネは、フィアナ騎士団の戦士です。『ディルムッドとグラーニャの追跡』に語られ、額の「愛の斑点」を見た女性が心を惹かれるといわれます。"],["主な場面","フィンの婚約者グラーニャに頼まれ、彼女と共に逃げます。長い逃避行のあと、一度は和解しますが、最期は猪の傷が元で亡くなると語られます。"],["心に寄せて","誓いと恋の間で揺れる姿は、悲しくも人間的です。選んだ道の重さを、そっと思わせます。"]],
 "rel": [["ゆかりの存在",[["フィン・マックール","追った長","fionn"],["アンガス","育てた恋の神","aengus"]]]],
 "src": "エリス『ケルト神話辞典』、グレゴリー夫人とイェイツ『神々と戦士たち』、英語版Wikipedia「Diarmuid Ua Duibhne」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Irish illuminated manuscript and Celtic knotwork style, emerald green, gold and deep blue, interlace borders, Diarmuid, the handsome warrior with a glowing love-spot on his brow fleeing with Grainne across a mountain, a great boar in the grass below, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アーサー王伝説の力ある魔女で、多くの作品で、アーサーの異父姉とされます。最古のジェフリー・オブ・モンマス『マーリンの生涯』では、アヴァロンの九人姉妹の長で、傷ついたアーサーを癒す存在でした。のちの作品では、エクスカリバーの鞘を盗むなど、王に害をなす魔女にもなります。",
-"secs": [],
+"secs": [["物語の中で","モルガン・ル・フェイは、アーサー王伝説の魔女です。ジェフリー・オブ・モンマスの『メルリヌスの生涯』に、癒しの力をもつ島の女性として登場し、後にアーサーの異父姉として描かれるようになりました。"],["主な場面","マロリー『アーサー王の死』では、アーサーを陥れようとする敵役として登場します。一方、傷ついた王をアヴァロンへ連れて行く女性の一人としても語られます。"],["心に寄せて","一人の人物が、癒し手とも敵役とも描かれます。人の見方が一つではないことを、そっと思い出させてくれます。"]],
 "rel": [["ゆかりの存在",[["アーサー王","異父弟とされる王","arthur_king"],["マーリン","同じ伝説の魔術師","merlin"],["アヴァロン","癒しの島","avalon"],["モリガン","影響が示唆されるケルトの女神","morrigan"],["キルケ","影響が示唆されるギリシャの魔女","circe"],["メデイア","影響が示唆されるギリシャの魔女","medea"]]]],
 "src": "ジェフリー・オブ・モンマス『マーリンの生涯』、マロリー『アーサー王の死』、英語版Wikipedia「Morgan le Fay」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Medieval illuminated manuscript style, rich blue and gold leaf, deep red, Gothic arches, forest green, Morgan le Fay, the dark-haired enchantress in a violet gown over a misty lake with a golden scabbard in her hand, the isle of Avalon behind her, original design not based on any manga, anime, film or game, no text. --ar 3:4",

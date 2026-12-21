@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アルスター物語群の元アルスター王で、コンホヴァルにだまされて王位を失いました。コナハトの女王メイヴの味方になり、『クーリーの牛争い』で、アルスター遠征の軍を率います。育ての子クー・フーリンとは、戦うことを拒みました。最期は、亡命から約十四年後に、槍で殺されました。",
-"secs": [],
+"secs": [["物語の中で","フェルグス・マク・ロイヒは、アルスターの元王で、アイルランドの叙事詩『クーリーの牛争い』に登場する戦士です。王位をコンホヴァルに譲ったとされます。"],["主な場面","デアドラ事件でコンホヴァルに裏切られたと感じ、アルスターを離れ、メドヴ女王の側につきます。その立場から、同郷の戦士たちと戦う葛藤が語られます。"],["心に寄せて","約束を破られた怒りと、故郷への愛着の間で揺れた人です。割り切れない気持ちを抱える人の姿が、そっと映ります。"]],
 "rel": [["ゆかりの存在",[["コンホヴァル・マク・ネサ","敵となった王","conchobar"],["クー・フーリン","育ての子","cuchulainn"],["メイヴ","味方となった女王","medb"],["デアドラ","悲劇の王女","deirdre"]]]],
 "src": "キンセラ『クーリーの牛争い』、英語版Wikipedia「Fergus mac Róich」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Irish illuminated manuscript and Celtic knotwork style, emerald green, gold and deep blue, interlace borders, Fergus mac Roich, the burly warrior with a great sword lowering his weapon before the young Cu Chulainn at a river ford, a Connacht army camp behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
