@@ -3940,6 +3940,13 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "sigmund":()=>kz("sigmund","#0c0a08","#3a2c1c","#f8ecd8","折"),
 "andvari":()=>kz("andvari","#0c0a08","#3a2c1c","#f8ecd8","金"),
 "beowulf":()=>kz("beowulf","#0c0a08","#3a2c1c","#f8ecd8","怪"),
-"grendel":()=>kz("grendel","#0c0a08","#3a2c1c","#f8ecd8","沼")
+"grendel":()=>kz("grendel","#0c0a08","#3a2c1c","#f8ecd8","沼"),
+"arthur_king":()=>kz("arthur_king","#0c0a08","#3a2c1c","#f8ecd8","剣"),
+"merlin":()=>kz("merlin","#0c0a08","#3a2c1c","#f8ecd8","杖"),
+"lancelot":()=>kz("lancelot","#0c0a08","#3a2c1c","#f8ecd8","湖"),
+"guinevere":()=>kz("guinevere","#0c0a08","#3a2c1c","#f8ecd8","冠"),
+"gawain":()=>kz("gawain","#0c0a08","#3a2c1c","#f8ecd8","日"),
+"tristan_isolde":()=>kz("tristan_isolde","#0c0a08","#3a2c1c","#f8ecd8","薬"),
+"morgan_le_fay":()=>kz("morgan_le_fay","#0c0a08","#3a2c1c","#f8ecd8","魔")
 };
 

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ホメロスの『オデュッセイア』に登場する、太陽神ヘリオスの娘です。島に来たオデュッセウスの部下たちを薬草の魔法で豚に変えましたが、ヘルメスから魔よけの草モーリュをもらったオデュッセウスには魔法が効かず、部下を元に戻しました。その後一年間オデュッセウスをもてなし、冥界への道や旅の危険を教えて送り出しました。",
 "secs": [["モーリュ草","『オデュッセイア』第10巻で、キルケーは魔法の薬でオデュッセウスの部下たちを豚に変えます。しかしオデュッセウスは、ヘルメスから授かった薬草モーリュのおかげで魔法を受けず、部下を元に戻させました。"],["一年の滞在","オデュッセウスは、キルケーのもとで一年を過ごしたのち、彼女の助言に従って冥界へ向かいます。さらに、セイレーンやスキュラの危険についても、事前に教えてもらいました。"]],
-"rel": [["ゆかりの存在",[["ヘリオス","父","helios"],["ヘルメス","魔よけの草を授けた神","hermes"],["ヘカテ","魔術の女神","hecate"],["オデュッセウス","ギリシャの英雄","odysseus"]]]],
+"rel": [["ゆかりの存在",[["ヘリオス","父","helios"],["ヘルメス","魔よけの草を授けた神","hermes"],["ヘカテ","魔術の女神","hecate"],["オデュッセウス","ギリシャの英雄","odysseus"],["モルガン・ル・フェイ","アーサー王伝説","morgan_le_fay"]]]],
 "src": "ホメロス『オデュッセイア』第10〜12歌、ヘシオドス『神統記』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Neoclassical oil painting inspired by ancient Greek art, Circe, an enchantress goddess with golden eyes mixing herbs in a stone hall on a wooded island, tame lions and wolves at her feet, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","変化・再生"],["うそ"]],

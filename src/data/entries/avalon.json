@@ -17,7 +17,7 @@
 "gnote": {"$ref":"IKNOTE"},
 "lead": "傷を負ったアーサー王は、癒やしのために船で林檎の島アヴァロンへ運ばれたとされます。島には九人の姉妹がいて、治療に通じ、長姉モルガンが王を迎えると語られます。ここから、王はいつの日かよみがえるという伝説が生まれました。",
 "secs": [["林檎の島","アヴァロンは、アーサー王伝説で、致命傷を負った王アーサーが、運ばれた島です。12世紀のジェフリー・オブ・モンマスの『ブリタニア列王史』に「アヴァロン島」として、登場し、『マーリンの生涯』には「林檎の島」と、記されます。"],["グラストンベリー","1190年ごろ、イングランドのグラストンベリー修道院で、アーサー王とグィネヴィアの墓が見つかったとされ、この地が、アヴァロンと同一視されるようになりました。"]],
-"rel": [["ゆかりの存在",[["ティル・ナ・ノーグ","ケルトの他界","tirnanog"]]]],
+"rel": [["ゆかりの存在",[["ティル・ナ・ノーグ","ケルトの他界","tirnanog"],["アーサー王","アーサー王伝説","arthur_king"],["モルガン・ル・フェイ","アーサー王伝説","morgan_le_fay"]]]],
 "src": "ジェフリー・オブ・モンマス『ブリタニア列王史』『マーリンの生涯』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a misty orchard isle with apple blossoms at dusk, a boat drifting, Arthurian legend, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["癒やし","変化・再生"],[]],
