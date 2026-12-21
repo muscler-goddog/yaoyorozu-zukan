@@ -3947,6 +3947,13 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "guinevere":()=>kz("guinevere","#0c0a08","#3a2c1c","#f8ecd8","冠"),
 "gawain":()=>kz("gawain","#0c0a08","#3a2c1c","#f8ecd8","日"),
 "tristan_isolde":()=>kz("tristan_isolde","#0c0a08","#3a2c1c","#f8ecd8","薬"),
-"morgan_le_fay":()=>kz("morgan_le_fay","#0c0a08","#3a2c1c","#f8ecd8","魔")
+"morgan_le_fay":()=>kz("morgan_le_fay","#0c0a08","#3a2c1c","#f8ecd8","魔"),
+"fionn":()=>kz("fionn","#0c0a08","#3a2c1c","#f8ecd8","親"),
+"oisin":()=>kz("oisin","#0c0a08","#3a2c1c","#f8ecd8","詩"),
+"diarmuid":()=>kz("diarmuid","#0c0a08","#3a2c1c","#f8ecd8","痣"),
+"conchobar":()=>kz("conchobar","#0c0a08","#3a2c1c","#f8ecd8","王"),
+"fergus":()=>kz("fergus","#0c0a08","#3a2c1c","#f8ecd8","追"),
+"emer":()=>kz("emer","#0c0a08","#3a2c1c","#f8ecd8","針"),
+"ferdiad":()=>kz("ferdiad","#0c0a08","#3a2c1c","#f8ecd8","川")
 };
 
