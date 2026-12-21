@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "スパルタ王ティンダレオスとレダの娘で、ヘレネの異父姉妹にあたり、ミュケナイ王アガメムノンの妃です。娘イピゲネイアの犠牲に怒り、トロイアから戻った夫と、連れ帰られたカッサンドラを殺しました。のちに、息子オレステスに討たれ、彼はエリニュスに追われます。",
 "secs": [["アガメムノンの妻","クリュタイメストラは、ミュケナイ王アガメムノンの、妻で、ヘレネの、姉妹です。夫が、出陣の、ために、娘イピゲネイアを、犠牲に、捧げた、ことへの、怒りが、悲劇の、動機として、語られます。"],["『オレステイア』","アイスキュロスの、悲劇では、帰国した、夫を、殺し、のちに、息子オレステスに、討たれます。復讐の、連鎖と、それを、断つ、裁判が、主題です。"],["心に寄せて","怒りと、悲しみが、連鎖して、いく、物語は、どこで、断ち切るか、を、問いかけます。"]],
-"rel": [["ゆかりの存在",[["アガメムノン","夫","agamemnon"],["カッサンドラ","共に殺した王女","cassandra"],["トロイアのヘレネ","異父姉妹","helen_troy"],["イピゲネイア","子","iphigenia"],["エレクトラ","子","electra_myth"],["オレステス","子","orestes"],["レダ","親","leda_myth"]]]],
+"rel": [["ゆかりの存在",[["アガメムノン","夫","agamemnon"],["カッサンドラ","共に殺した王女","cassandra"],["トロイアのヘレネ","異父姉妹","helen_troy"],["イピゲネイア","子","iphigenia"],["エレクトラ","子","electra_myth"],["オレステス","子","orestes"],["レダ","親","leda_myth"],["アイギストス","ギリシャの人物","aegisthus"]]]],
 "src": "アイスキュロス『オレステイア』、英語版Wikipedia「Clytemnestra」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Clytemnestra, the queen of Mycenae holding a double axe beside a bath draped with a purple net, torchlight and shadow, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["怒り","おごり","嫉妬"]],
