@@ -281,6 +281,41 @@ const selected=({query=q,group=grp,category=tab,subcategory=sub,detail=sub2,
  }
  return matches.sort((a,b)=>a.rank-b.rank).map(({e})=>e);
 };
+// 候補は名前・読み・別名だけを比較し、短い入力や複数の誤字は補正しない。
+const oneSearchEdit=(a,b)=>{
+ if(a===b||Math.abs(a.length-b.length)>1)return false;
+ if(a.length>b.length)[a,b]=[b,a];
+ let i=0;
+ while(i<a.length&&a[i]===b[i])i++;
+ if(a.length!==b.length)return a.slice(i)===b.slice(i+1);
+ return a.slice(i+1)===b.slice(i+1)||
+  (a[i]===b[i+1]&&a[i+1]===b[i]&&a.slice(i+2)===b.slice(i+2));
+};
+const searchSuggestions=(query,entries)=>{
+ const compact=compactSearch(query);
+ const kana=/^[ぁ-ゖー]{5,}$/.test(compact);
+ const latin=/^[\p{Script=Latin}\p{M}'’.-]+$/u.test(compact)?latinSearch(compact):"";
+ if(!kana&&latin.length<6)return [];
+ const matches=[];
+ for(const e of entries){
+  for(const field of searchNames(e)){
+   const candidate=kana?field.key:field.latin||field.key;
+   if(!(kana?/^[ぁ-ゖー]+$/:/^[a-z]+$/).test(candidate))continue;
+   if(!oneSearchEdit(kana?compact:latin,candidate))continue;
+   matches.push(e);
+   break;
+  }
+  if(matches.length===3)break;
+ }
+ return matches;
+};
+const emptySearchMarkup=()=>{
+ const hasQuery=!!q.trim(),filtered=grp!=="すべて"||tab!=="すべて"||gs.length||ga.length||gn;
+ const canRelax=hasQuery&&filtered&&selected({group:"すべて",category:"すべて",subcategory:"",detail:"",themes:[],attributes:[],need:""}).length>0;
+ const nearby=hasQuery&&!canRelax?searchSuggestions(q,selected({query:""})):[];
+ const links=nearby.map(e=>`<li><a href="#${esc(e.id)}">${esc(e.name)}</a></li>`).join("");
+ return `<div class="empty"><p>見つかりませんでした。</p>${links?`<p>もしかして</p><ul>${links}</ul>`:""}${canRelax?'<button type="button" class="empty-reset" data-empty-relax>絞り込みを外して検索</button>':""}${hasQuery||filtered?'<button type="button" class="empty-reset" data-empty-reset>条件をすべてクリア</button>':""}</div>`;
+};
 const selLabel=()=>[grp,tab,sub,sub2].filter(v=>v&&v!=="すべて").join("　›　")||"すべて";
 const categoryMarks={
  "すべて":'<path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/>',
@@ -417,9 +452,9 @@ const list=()=>{const min=listMinNext;listMinNext=0;
  if(tarotVisible&&!$("tarot-draw").innerHTML)$("tarot-draw").innerHTML=tarotDrawMarkup();
  const s2=!vdFavMode?fortuneSub2(tab,sub):[];
  $("tarot-list-filters").innerHTML=s2.length?`<div class="tarot-filters" role="group" aria-label="${esc(sub)}の内訳">${[["すべて",()=>true],...s2].map(([n,f])=>{const v=n==="すべて"?"":n;const c=nyPool().filter(e=>curTab()[1](e)&&curTab()[2].find(x=>x[0]===sub)[1](e)&&f(e)).length;return `<button type="button" data-sub2="${esc(v)}" aria-pressed="${v===sub2}">${n}<small>${c}</small></button>`}).join("")}</div>`:"";
- const ptab=!vdFavMode&&tab==="元素";$("cards").classList.toggle("ptab-on",ptab);
+ const ptab=!vdFavMode&&tab==="元素"&&r.length>0;$("cards").classList.toggle("ptab-on",ptab);
  if(ptab){stopCardObserver();$("cards").classList.remove("rows");$("cards-more").hidden=true;$("cards").innerHTML=periodicTable(new Set(r.filter(e=>e.fortune).map(e=>e.fortune.item.z)));fitPtab()}else renderCardBatches(r,min);
- if(!r.length&&!ptab)$("cards").innerHTML=`<div class="empty"><p>見つかりませんでした。ほかの言葉やカテゴリで探してみてください。</p>${q.trim()||gs.length||ga.length||gn||tab!=="すべて"?`<button type="button" class="empty-reset" data-empty-reset>条件をすべてクリア</button>`:""}</div>`;
+ if(!r.length&&!vdFavMode)$("cards").innerHTML=emptySearchMarkup();
  if(vdFavMode&&!r.length)$("cards").innerHTML='<p class="empty">お気に入りはまだありません。</p>';
  for(const b of $("goods").children)b.setAttribute("aria-pressed",b.dataset.g===good);
  {const ny=$("nyrow");if(ny){ny.hidden=false;
@@ -603,7 +638,7 @@ const top=(showKinship=false)=>{
   btn.classList.add("go");const r=btn.getBoundingClientRect(),fx=document.createElement("div");fx.className="goen-flash";fx.style.setProperty("--x",(r.left+r.width/2)+"px");fx.style.setProperty("--y",(r.top+r.height/2)+"px");document.body.append(fx);
   setTimeout(()=>{go();setTimeout(()=>fx.remove(),700)},650)});
  $("nyrow").addEventListener("click",e=>{if(toggleNeed(e))return;const b=e.target.closest("button[data-ny]");if(!b)return;gn=gn===b.dataset.ny?"":b.dataset.ny;renderTabs();list();if(gn)($("mood-story").firstElementChild||$(vdFavMode?"collection":"count")).scrollIntoView({block:"center"})});
- $("cards").addEventListener("click",e=>{if(!e.target.closest("[data-empty-reset]"))return;q="";sub="";gn="";setG([]);setA([]);grp=tab="すべて";renderTabs();list()});
+ $("cards").addEventListener("click",e=>{const relax=e.target.closest("[data-empty-relax]");if(!relax&&!e.target.closest("[data-empty-reset]"))return;if(!relax)q="";sub=sub2="";gn="";setG([]);setA([]);grp=tab="すべて";save();renderTabs();list()});
  $("goods").addEventListener("click",e=>{const b=e.target.closest("button");if(b){good=good===b.dataset.g?"":b.dataset.g;list()}});
  if(good)$("goods").parentElement.open=true;
  if(showKinship)bindKinshipZoom();else list();};

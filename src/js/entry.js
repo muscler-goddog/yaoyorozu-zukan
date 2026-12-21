@@ -12,9 +12,12 @@ const culture=e=>{const k=kd(e),c=(e.facts[0]&&e.facts[0][1])||"",t=e.tags,T=TAB
  if(k==="神獣・霊獣")return sn==="西洋"?"西洋の神話・伝承":"東アジアの神話・伝承";
  if(k==="神使")return "日本の神社信仰";if(k==="花")return t.includes("仏教の花")?"仏教":t.includes("日本の花")?"日本の文化・信仰":"世界の神話・伝承";if(k==="惑星")return "天文学（太陽系）";if(k==="星座")return "西洋占星術";if(k==="パワーストーン")return "鉱物・石の文化";if(k==="宇宙的存在")return "天文学／スピリチュアル思想";if(k==="音・周波数")return t.includes("スピリチュアル")?"スピリチュアル思想（科学的な裏付けなし）":t.includes("宗教")?"物理学（音響）／宗教・文化":"物理学";if(k==="チャクラ")return "インドのヨーガ・タントラ／近代スピリチュアル思想";if(k==="気・オーラ"||k==="図形"){const v=(e.facts.find(f=>/^(伝わる文化|ゆかりの思想)$/.test(f[0]))||[])[1];return v||""}if(IKAI.includes(k))return t.find(x=>["日本・アイヌ","仏教・インド","北欧","ギリシャ・ローマ","中国","ケルト","一神教","エジプト・メソポタミア","中南米"].includes(x))||"";if(k==="神具・法具")return t.includes("法具")?"仏教（密教など）":"日本（神道）";if(k==="縁起物")return t.includes("日本の縁起物")?"日本の民間信仰":"世界の民間信仰";
  return ""};
-const relList=e=>{const g=e.rel||[];const use=g.length>1&&Array.isArray(g[0][1])&&g[0][1].length>8?g.slice(1):g;const o=[],seen=new Set([e.id]);
+const REL_LIMIT=6;
+const relList=e=>{const g=e.rel||[];const use=g.length>1&&Array.isArray(g[0][1])&&g[0][1].length>8&&g[0][2]!=="all"?g.slice(1):g;const o=[],seen=new Set([e.id]);
  for(const [,a] of use)for(const it of a||[]){const id=it[2];if(id&&byId[id]&&!seen.has(id)){seen.add(id);o.push(it)}}
- return o.slice(0,6).map(([n,,id])=>`<a class="rl" href="#${id}">${esc(n)}</a>`).join("")};
+ const chip=([n,,id])=>`<a class="rl" href="#${id}">${esc(n)}</a>`;
+ if(o.length<=REL_LIMIT+1)return o.map(chip).join("");
+ return o.slice(0,REL_LIMIT).map(chip).join("")+`<span class="rl-more" hidden>${o.slice(REL_LIMIT).map(chip).join("")}</span><button type="button" class="rl-toggle" data-rl-more aria-expanded="false">ほか${o.length-REL_LIMIT}件を表示</button>`};
 let PSHOWN=new Set(); /* 基本情報に表示した facts の値（詳細情報での重複表示を避ける） */
 const profile=e=>{const src=PROF[e.id]||e.facts;const k=kd(e);PSHOWN=new Set();const pick=(re,n=2)=>{const o=[];for(const [a,v] of src)if(re.test(a)&&v&&v!=="@keys"&&!o.includes(v))o.push(v);const r=o.slice(0,n);r.forEach(v=>PSHOWN.add(v));return r.join("／")};
  const T=TABS.find(t=>t[0]!=="すべて"&&t[1](e)),S=T&&T[2].find(x=>x[1](e));const cl=T?(T[0]+(S?"／"+S[0]:"")):e.kind;
@@ -155,7 +158,7 @@ ${SHOWMORE?`<section><h2>つながり</h2>${e.rel.map(([h,a])=>`<h3 class="sub2"
 </div></div></main>
 ${amzMarkup(e)}
 <section class="dev band" style="margin:0"><div class="wrap"><div class="box"><h3><span>画像生成プロンプト</span><button id="copy">コピー</button></h3><pre id="prompt"></pre></div></div></section>`;
- document.querySelector(".facts.prof").addEventListener("click",ev=>{const aa=ev.target.closest("a[data-goa]");if(aa){ev.preventDefault();setA([aa.dataset.goa]);setG([]);grp="すべて";tab="すべて";sub="";q="";save();location.hash="";setTimeout(()=>{const t=document.querySelector(".tabbar");t&&t.scrollIntoView()},60);return}
+ document.querySelector(".facts.prof").addEventListener("click",ev=>{const mb=ev.target.closest("[data-rl-more]");if(mb){const m=mb.previousElementSibling;m.hidden=!m.hidden;mb.setAttribute("aria-expanded",String(!m.hidden));mb.textContent=m.hidden?`ほか${m.children.length}件を表示`:"閉じる";return}const aa=ev.target.closest("a[data-goa]");if(aa){ev.preventDefault();setA([aa.dataset.goa]);setG([]);grp="すべて";tab="すべて";sub="";q="";save();location.hash="";setTimeout(()=>{const t=document.querySelector(".tabbar");t&&t.scrollIntoView()},60);return}
  const a=ev.target.closest("a[data-go]");if(!a)return;ev.preventDefault();setA([]);setG([a.dataset.go]);grp="すべて";tab="すべて";sub="";q="";save();location.hash="";setTimeout(()=>{const t=document.querySelector(".tabbar");t&&t.scrollIntoView()},60)});
  {const mb=document.querySelector(".emsg-more");mb&&mb.addEventListener("click",()=>{const o=mb.closest(".emsg").classList.toggle("open");mb.setAttribute("aria-expanded",o);mb.textContent=o?"閉じる":"続きを読む"})}
  $("prompt").textContent=e.prompt;
