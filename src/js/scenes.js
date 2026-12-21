@@ -3929,6 +3929,12 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "lares":()=>kz("lares","#0c0a08","#3a2c1c","#f8ecd8","家"),
 "fortuna":()=>kz("fortuna","#0c0a08","#3a2c1c","#f8ecd8","輪"),
 "egeria":()=>kz("egeria","#0c0a08","#3a2c1c","#f8ecd8","泉"),
-"arion":()=>kz("arion","#0c0a08","#3a2c1c","#f8ecd8","海豚")
+"arion":()=>kz("arion","#0c0a08","#3a2c1c","#f8ecd8","海豚"),
+"atreus":()=>kz("atreus","#0c0a08","#3a2c1c","#f8ecd8","金"),
+"thyestes":()=>kz("thyestes","#0c0a08","#3a2c1c","#f8ecd8","宴"),
+"aegisthus":()=>kz("aegisthus","#0c0a08","#3a2c1c","#f8ecd8","影"),
+"oenomaus":()=>kz("oenomaus","#0c0a08","#3a2c1c","#f8ecd8","轍"),
+"capaneus":()=>kz("capaneus","#0c0a08","#3a2c1c","#f8ecd8","梯"),
+"tydeus":()=>kz("tydeus","#0c0a08","#3a2c1c","#f8ecd8","脳")
 };
 
