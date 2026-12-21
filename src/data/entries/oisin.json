@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "フィアナの長フィン・マックールの息子で、詩人です。妖精ニアヴに連れられて、常若の国ティル・ナ・ノーグへ行き、三年のつもりが三百年過ごしました。アイルランドに戻って馬から降りると、老人になったと語られます。聖パトリックに、フィアナの物語を語ったとも伝わります。",
-"secs": [],
+"secs": [["物語の中で","オシーン（オイシン）は、フィンの息子で、フィアナの詩人とされます。『アカルドナ・ナ・セノーラ』や、後世の詩『オシーンとパトリック』などに語られます。"],["主な場面","常若の国ティル・ナ・ノーグで三年を過ごして戻ると、実際は三百年が経っていたという話が知られます。地上に降りた途端に老いたとも語られます。"],["心に寄せて","楽しい時間があっという間に過ぎ去ることがあります。今過ごしている時間を、大切に味わいたくなる物語です。"]],
 "rel": [["ゆかりの存在",[["フィン・マックール","父","fionn"],["マナナーン","ニアヴの父の海神","manannan"]]]],
 "src": "『古老たちの語らい』、イェイツ『オシーンの放浪』、英語版Wikipedia「Oisín」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Irish illuminated manuscript and Celtic knotwork style, emerald green, gold and deep blue, interlace borders, Oisin on a white horse returning to Ireland, aged suddenly on the ground by the shore, the fairy Niamh with golden hair riding away over the sea, original design not based on any manga, anime, film or game, no text. --ar 3:4",

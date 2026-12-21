@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アーサー王の父で、伝説のブリトン人の王です。ジェフリーの物語では、マーリンの魔法で公爵ゴルロイスの姿になり、その妻イグレインと寝てアーサーを身ごもらせました。名のペンドラゴンは、ウェールズ語で「戦士の長」の意とされます。",
-"secs": [],
+"secs": [["物語の中で","ユーサー・ペンドラゴンは、アーサー王の父として語られる王です。ジェフリー・オブ・モンマスの『ブリタニア列王史』に初めて詳しく描かれます。"],["主な場面","マーリンの魔術で、コーンウォール公ゴルロイスの姿を借り、その妃イグレーヌに近づきます。この結果、アーサーが生まれたと語られます。"],["心に寄せて","偉大な王の始まりに、後ろめたい出来事があったと語られます。物語の中の人も、完璧ではないことを教えてくれます。"]],
 "rel": [["ゆかりの存在",[["アーサー王","息子","arthur_king"],["マーリン","魔法を使った助言者","merlin"]]]],
 "src": "ジェフリー・オヴ・モンマス『ブリタニア列王史』、マロリー『アーサー王の死』、英語版Wikipedia「Uther Pendragon」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Medieval illuminated manuscript style of Arthurian legend, deep blue, crimson and gold leaf, ornate borders, King Uther Pendragon, disguised by magic, before a stormy cliff-top castle of Tintagel, a dragon-shaped comet in the sky and Merlin beside him, original design not based on any manga, anime, film or game, no text. --ar 3:4",

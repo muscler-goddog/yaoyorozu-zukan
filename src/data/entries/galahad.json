@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アーサー王伝説の円卓の騎士で、ランスロットの子です。純潔のゆえに、聖杯の探求を成し遂げる第一の騎士とされ、「危険の座」に座り、漁夫王を癒やします。聖杯を見たのち、天使に導かれて天に昇ったと語られます。",
-"secs": [],
+"secs": [["物語の中で","ガラハッドは、ランスロットとエレインの子とされる円卓の騎士です。13世紀の『聖杯の探索』などで、最も清らかな騎士として描かれ、聖杯探求を成し遂げます。"],["主な場面","円卓の「危険な席」に座ることができた唯一の騎士とされます。聖杯を見たのち、天に召されたと語られます。"],["心に寄せて","清らかさは、完璧さというより、まっすぐな心の向きを指すのかもしれません。自分なりの誠実さを、静かに大切にしたくなります。"]],
 "rel": [["ゆかりの存在",[["ランスロット","父","lancelot"],["アーサー王","仕えた王","arthur_king"]]]],
 "src": "『聖杯の探索』（ウルガタ版）、マロリー『アーサー王の死』、英語版Wikipedia「Galahad」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Medieval illuminated manuscript style of Arthurian legend, deep blue, crimson and gold leaf, ornate borders, Galahad in white armor kneeling before the radiant Holy Grail in a chapel, angels descending in golden light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

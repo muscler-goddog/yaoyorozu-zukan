@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "古英語の叙事詩『ベオウルフ』の主人公で、ゲアト人の英雄です。デーン人の王フロースガールの館を襲う怪物グレンデルを素手で倒し、その母も倒しました。のちに王となり、五十年間治め、盗まれた杯に怒った竜を倒しますが、毒の牙で致命傷を負いました。",
-"secs": [],
+"secs": [["物語の中で","ベオウルフは、古英語の叙事詩『ベオウルフ』の主人公で、ゲアト人（スウェーデン南部とされる）の英雄です。物語は、11世紀ごろの写本一つだけが伝わります。"],["主な場面","前半では、デーン人の館を襲うグレンデルとその母を倒します。後半では、王となって五十年後、宝を守る竜と戦い、相討ちとなります。"],["心に寄せて","若い日の勇気と、老いてなお民を守る覚悟が対になっています。年を重ねた人の務めと孤独を、静かに思わせる物語です。"]],
 "rel": [["ゆかりの存在",[["グレンデル","倒した怪物","grendel"],["シグルズ","同じく竜を倒した英雄","sigurd"],["シグムンド","『ベオウルフ』でも語られる英雄","sigmund"]]]],
 "src": "古英語叙事詩『ベオウルフ』、英語版Wikipedia「Beowulf (character)」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Norse saga manuscript illumination style, deep indigo and ice blue, silver and ember red, runic ornament, Beowulf, the broad-shouldered Geatish warrior in mail wrestling the monster Grendel bare-handed in a firelit mead hall, a torn arm on the floor, original design not based on any manga, anime, film or game, no text. --ar 3:4",

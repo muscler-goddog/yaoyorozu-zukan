@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "太陽神ヘリオスとクリュメネの子です。一日だけ父の太陽の車を御したいと頼んで、馬を操れず、大地を焼いたり凍らせたりしたため、ゼウスの雷で撃たれ、エリダノス川に落ちました。姉妹ヘリアデスは、ポプラに変わり、琥珀の涙を流したと語られます。",
-"secs": [],
+"secs": [["物語の中で","パエトンは、太陽神ヘリオスの子とされます。オウィディウス『変身物語』第1〜2巻に、父の証を求めて、太陽の車を一日だけ借りる話が語られます。"],["主な場面","馬を御しきれず、天と地が焼かれそうになり、ゼウスの雷で撃たれて、エリダノス川に落ちたとされます。姉妹たちはポプラの木に、その涙は琥珀になったと語られます。"],["心に寄せて","認められたい思いが、力の及ばないことへ向かわせることがあります。背伸びのしすぎを、そっと見直すきっかけになります。"]],
 "rel": [["ゆかりの存在",[["ヘリオス","父","helios"],["ゼウス","雷で撃った神","zeus"]]]],
 "src": "オウィディウス『変身物語』、英語版Wikipedia「Phaethon」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Phaethon, the boy losing control of the blazing sun chariot with wild horses across the sky, a thunderbolt from Zeus above, a river below, original design not based on any manga, anime, film or game, no text. --ar 3:4",

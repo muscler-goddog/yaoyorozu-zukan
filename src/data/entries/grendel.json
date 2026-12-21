@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "古英語の叙事詩『ベオウルフ』に出る怪物です。デーン人の王フロースガールが建てた蜜酒の館ヘオロットを、十二年にわたって襲いました。聖書のカインの子孫とされます。最後は、ベオウルフに腕を引きちぎられて致命傷を負い、沼の巣へ逃げて死にました。",
-"secs": [],
+"secs": [["物語の中で","グレンデルは、古英語の叙事詩『ベオウルフ』に登場する怪物です。デーン人の王フロースガールの館ヘオロットを、夜ごとに襲うと語られます。"],["主な場面","ゲアト人の英雄ベオウルフが、素手で戦ってグレンデルの腕を引きちぎり、深手を負わせます。のち、その母が復讐に現れる展開へつながります。"],["心に寄せて","怪物が、「カインの末裔」として疎外された存在として描かれる点が、人の孤立や排除の問題を思わせます。"]],
 "rel": [["ゆかりの存在",[["ベオウルフ","倒した英雄","beowulf"]]]],
 "src": "古英語叙事詩『ベオウルフ』、英語版Wikipedia「Grendel」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Norse saga manuscript illumination style, deep indigo and ice blue, silver and ember red, runic ornament, Grendel, the hulking marsh monster with long claws looming over a torchlit mead hall at night, fog over a dark bog behind him, original design not based on any manga, anime, film or game, no text. --ar 3:4",

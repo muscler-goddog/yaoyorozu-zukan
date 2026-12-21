@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ヴォルスングの子で、英雄シグルズの父です。オーディンが木に突き立てた剣を、ただ一人、引き抜きました。リュングヴィ王との戦いで、変装した老人のオーディンに剣を砕かれ、討たれました。姉シグニューとの子シンフィェトリは、『ベオウルフ』ではフィテラの名で出ます。",
-"secs": [],
+"secs": [["物語の中で","シグムンドは、ヴォルスング家の英雄で、シグルズの父です。『ヴォルスンガ・サガ』に語られます。"],["主な場面","父ヴォルスングの婚礼の場で、オーディンが木に刺した剣を、ただ一人抜くことに成功します。のちにこの剣が折れ、シグルズの手に受け継がれるまでが、物語の大きな流れです。"],["心に寄せて","受け継がれる剣は、世代を超えた思いの象徴とも読めます。自分が受け取ったものを、大切に思い出したくなります。"]],
 "rel": [["ゆかりの存在",[["オーディン","剣を授け、砕いた神","odin"],["シグルズ","子","sigurd"]]]],
 "src": "『ヴォルスンガ・サガ』、英語版Wikipedia「Sigmund」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Norse saga manuscript illumination style, deep indigo and ice blue, silver and ember red, runic ornament, Sigmund pulling a glowing sword from the trunk of a great tree growing in a hall, a one-eyed old man in a cloak watching from the doorway, original design not based on any manga, anime, film or game, no text. --ar 3:4",

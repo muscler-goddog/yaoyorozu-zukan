@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ローマ第二代の伝説の王です。ロムルスの死後、サビニ人から王に選ばれ、ニンフのエゲリアに教わって、ウェスタの巫女や最高神祇官などの宗教制度を整えたと伝わります。ヤヌスの神殿の扉は、彼の治世の間、閉じられていたとされます。",
-"secs": [],
+"secs": [["伝承","ヌマ・ポンピリウスは、ローマ第二代の王とされる伝説的人物です。リウィウス『ローマ建国史』やプルタルコス『対比列伝』に、宗教や暦の制度を整えた王として語られます。"],["主な話","泉のニンフ、エゲリアに助言を受けたと伝えられます。ヤヌス神殿の扉を、平和の間は閉じておく習わしも、彼に結びつけられました。史実性は、確かではありません。"],["心に寄せて","戦いではなく、制度と祈りで国を整えた王として語られます。穏やかな営みの価値を、思い出させてくれます。"]],
 "rel": [["ゆかりの存在",[["ロムルスとレムス","前の王","romulus_remus"],["ヤヌス","神殿を建てた神","janus"],["アレス","マルスにあたるギリシャの軍神","ares"],["ユピテル","祭祀を整えた神","jupiter"],["エゲリア","ローマのニンフ","egeria"]]]],
 "src": "プルタルコス『英雄伝』、リウィウス『ローマ建国史』、英語版Wikipedia「Numa Pompilius」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Roman fresco and mosaic style, warm ochre, deep red and laurel green, King Numa Pompilius in a toga receiving counsel from the nymph Egeria in a sacred grove beside a spring, a small temple behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
