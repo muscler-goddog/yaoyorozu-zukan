@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "レア・シルウィアの子とされる双子で、多くの出典で、父は軍神マルスです。テヴェレ川に流され、雌狼に乳を与えられ、羊飼いに育てられました。成長して祖父ヌミトルを復位させ、前七五三年にローマを建てたとされます。鳥占いの争いのなかで、レムスは殺されました。",
-"secs": [],
+"secs": [["伝承","ロムルスとレムスは、ローマの建国伝説に登場する双子です。マルスの子とされ、幼いころ川に流されましたが、雌狼に乳を与えられ、羊飼いに拾われて育ったと語られます。"],["建国","成人して新しい町を建てようとした際、二人は対立し、ロムルスが都市を築いたとされます。紀元前753年が建国年とされますが、これは後世の伝承による年代です。"],["心に寄せて","厳しい始まりにも、助けてくれる存在がいたという話です。自分を支えてくれた人を、そっと思い出したくなります。"]],
 "rel": [["ゆかりの存在",[["アレス","父とされるマルスにあたるギリシャの軍神","ares"],["アエネアス","祖先とされる英雄","aeneas"],["ラウィニア","ローマの人物","lavinia"],["ヌマ・ポンピリウス","ローマの王","numa"],["ラレス","ローマの神","lares"]]]],
 "src": "リウィウス『ローマ建国史』、プルタルコス『ロムルス伝』、英語版Wikipedia「Romulus and Remus」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Roman fresco and mosaic style, warm ochre, deep red and laurel green, The twins Romulus and Remus suckling from a she-wolf in the Lupercal cave beside the Tiber, a shepherd watching from behind a fig tree, original design not based on any manga, anime, film or game, no text. --ar 3:4",

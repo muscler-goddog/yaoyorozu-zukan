@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アンキセスとアフロディテ（ウェヌス）の子で、トロイアの英雄です。ウェルギリウスの『アエネイス』では、陥落したトロイアから難民を率いて落ち延び、カルタゴを経て、ラティウムに着きます。ローマ人の祖とされ、ユリウス氏族もその子孫を称しました。",
-"secs": [],
+"secs": [["物語の中で","アエネアスはトロイア王家に連なる英雄で、『イリアス』にも登場します。ローマの詩人ウェルギリウスの叙事詩『アエネイス』では、陥落したトロイアから父アンキセスと幼い息子を連れて脱出し、新たな地を目指す主人公です。"],["旅と建国","『アエネイス』では、カルタゴでディドと出会い、神々の定めに従ってイタリアへ向かいます。ラティウムに着いて土地の王ラティヌスの娘ラウィニアと結ばれ、のちのローマにつながる民の祖となります。"],["心に寄せて","故郷を失っても、背負うものを抱えて歩き続けた人として描かれます。居場所を失ったときに、新しい場所を少しずつ作ってよいのだと感じさせてくれます。"]],
 "rel": [["ゆかりの存在",[["アフロディテ","母","aphrodite"],["ディド","カルタゴの女王","dido"],["ヘクトル","従兄弟にあたる指導者","hector"],["ユピテル","去るよう命じた神","jupiter"],["ロムルスとレムス","ローマの建国者","romulus_remus"],["ラウィニア","妻","lavinia"],["トゥルヌス","ローマの人物","turnus"],["カミラ","ローマの人物","camilla"]]]],
 "src": "ウェルギリウス『アエネイス』、英語版Wikipedia「Aeneas」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Roman fresco and mosaic style, warm ochre, deep red and laurel green, Aeneas, the Trojan hero carrying his old father Anchises on his shoulders and leading his young son from burning Troy, original design not based on any manga, anime, film or game, no text. --ar 3:4",

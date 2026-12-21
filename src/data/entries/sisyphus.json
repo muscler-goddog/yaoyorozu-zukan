@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "コリントス（エピュラ）の王で、アイオロスの子です。人間のなかで最も狡猾といわれました。死神タナトスを鎖でつなぎ、アレスに解放されると、今度は妻を叱りたいと言って冥界から戻りました。最後は冥界で、頂上で転がり落ちる岩を永遠に押し上げ続ける罰を受けます。",
-"secs": [],
+"secs": [["物語の中で","シシュポスはコリントスの王で、ギリシャ神話で最も狡猾な人物とされます。死神タナトスを縛って、人が死なない時期が続いたと語られます。"],["冥界での罰","最後は冥界に落とされ、巨大な岩を山頂へ押し上げる罰を受けます。岩は頂上に達する直前に転がり落ち、永遠に繰り返されます。ホメロスの『オデュッセイア』に描かれています。"],["心に寄せて","終わりのない繰り返しに、意味を見いだす試みは、カミュの『シーシュポスの神話』でも論じられました。報われない日々にも、小さな意味を探してみる手がかりになります。"]],
 "rel": [["ゆかりの存在",[["ハデス","欺いた冥界の王","hades"],["タナトス","縛った死神","thanatos"],["ペルセポネ","説得したとされる冥界の女王","persephone"],["ゼウス","悪事を明かした相手","zeus"]]]],
 "src": "ホメロス『オデュッセイア』、アポロドロス、英語版Wikipedia「Sisyphus」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Sisyphus, the muscular king pushing a huge boulder up a rocky slope in the underworld, the stone about to roll down again, original design not based on any manga, anime, film or game, no text. --ar 3:4",

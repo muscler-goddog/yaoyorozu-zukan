@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ローマの家や道、町、国家を守る神々です。家のラレスは、食事のときに食卓に像が置かれ、辻には、コンピタリア祭で祀る祠がありました。ふつう、短い上衣の若者二人が踊る姿で表されます。祠はララリウムと呼ばれ、台所に置かれることも多くありました。",
-"secs": [],
+"secs": [["信仰","ラレスは古代ローマの守り神で、家庭を守るラレス・ファミリアレス、道の交差点を守るラレス・コンピタレスなどがいました。家の中のラルの祠（ララリウム）に祀られました。"],["祭りと習慣","食事の際に少量の供え物を捧げたり、家族の節目に花や香を供えたりしたといわれます。ペナテスと並んで、家庭の神として重んじられました。"],["心に寄せて","家の隅の小さな祠に手を合わせる習慣は、日々の暮らしを大切にする気持ちの表れです。身近な場所に感謝する時間を持ちたくなります。"]],
 "rel": [["ゆかりの存在",[["ペナテス","同じく家を守る神々","penates"],["ウェスタ","炉の女神","vesta"],["ロムルスとレムス","像の姿に影響したともされる双子","romulus_remus"]]]],
 "src": "英語版Wikipedia「Lares」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Roman fresco and mosaic style, warm ochre, deep red and laurel green, Two dancing youths in short tunics holding a drinking horn and a shallow dish, painted inside a household lararium shrine above a kitchen hearth, original design not based on any manga, anime, film or game, no text. --ar 3:4",

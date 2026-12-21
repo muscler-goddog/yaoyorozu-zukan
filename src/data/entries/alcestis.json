@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "イオルコス王ペリアスの娘で、アドメトスの妃です。夫の死期が来たとき、誰も身代わりにならない中で、自ら死を申し出ました。のちに、アドメトスに歓待された恩を返すヘラクレスが、タナトスと戦い、冥界から連れ戻したと、エウリピデスの悲劇が伝えます。",
-"secs": [],
+"secs": [["物語の中で","アルケスティスはテッサリアのペライの王アドメトスの妃です。エウリピデスの悲劇『アルケスティス』では、夫の身代わりに死ぬことを受け入れた妻として描かれます。"],["主な場面","客として訪れたヘラクレスが、事情を知って死神タナトスと格闘し、彼女を連れ戻します。物語は、再会の場面で終わります。"],["心に寄せて","大切な人のために自分を差し出す愛は尊いものですが、同時に、生きて戻れることの喜びも描かれます。身近な人への感謝を思い出させる物語です。"]],
 "rel": [["ゆかりの存在",[["ヘラクレス","連れ戻した英雄","heracles"],["タナトス","戦った死神","thanatos"],["アポロン","夫に仕えた神","apollo"],["モイライ","約束した運命の女神","moirai"]]]],
 "src": "エウリピデス『アルケスティス』、アポロドロス、英語版Wikipedia「Alcestis」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Alcestis, the pale queen returning from the underworld led by Heracles in a lion skin, King Admetus reaching for her veiled hand, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ローマの古い神で、森と平原と畑を守ります。のちにギリシャのパンと同一視され、角のある姿で表されました。ウェルギリウスでは、ラティウムの伝説の王で、ラティヌスの父とされます。二月のルペルカリア祭は、彼に結びつく祭です。",
-"secs": [],
+"secs": [["神話の中で","ファウヌスは、古代ローマの森や野、牧畜の神です。ラティウムの古い王とされることもあり、ギリシャのパンと同一視されました。"],["祭りと信仰","2月のルペルカリア祭は、ファウヌス（ルペルクス）に結びつけられます。森から聞こえる不思議な声はファウヌスのものとされ、予言の神としても信じられました。"],["心に寄せて","森の中の物音や気配に、神の存在を感じた人々の感性が伝わってきます。自然の静けさに身を置くことを、勧めたくなります。"]],
 "rel": [["ゆかりの存在",[["パン","同一視されたギリシャの神","pan"],["ボナ・デア","同一視されることがある妻ファウナ","bonadea"],["サトゥルヌス","祖父とされる神","saturn"],["ラウィニア","孫にあたるラティウムの王女","lavinia"]]]],
 "src": "英語版Wikipedia「Faunus」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Roman fresco and mosaic style, warm ochre, deep red and laurel green, Faunus, the horned rustic Roman god of forests and fields playing panpipes beside a sacred grotto, sheep fleeces and fruit offerings below, original design not based on any manga, anime, film or game, no text. --ar 3:4",

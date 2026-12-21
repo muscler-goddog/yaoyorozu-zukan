@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ヘラクレスに仕えた美しい若者で、アルゴ船にも乗りました。ミュシアの泉に水を汲みに行き、ナイアスたちにさらわれて、水の中へ消えました。ヘラクレスは長く探しましたが、見つからず、船は二人を置いて出航しました。語り手により、ニンフの夫になったとも、こだまにされたとも伝わります。",
-"secs": [],
+"secs": [["神話の中で","ヒュラスはヘラクレスに仕えた若者で、アルゴ船の遠征にも同行したと語られます。ミュシアの海岸で水を汲みに行った際、泉のニンフに引かれ、姿を消したと伝えられます。"],["主な場面","ヘラクレスは彼を探し続けましたが、見つからず、遠征から離れたとされます。この話は、アポロニオス・ロディオスの『アルゴナウティカ』などに見えます。"],["心に寄せて","大切な人の行方を探す気持ちは、とても切実です。誰かを思って探し続ける姿を、そのまま受け止めたくなります。"]],
 "rel": [["ゆかりの存在",[["ヘラクレス","仕えた英雄","heracles"],["ニンフ","さらった泉の精","nymph"]]]],
 "src": "ロドスのアポロニオス『アルゴナウティカ』、テオクリトス、英語版Wikipedia「Hylas」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Hylas, the young man with a pitcher at a woodland spring as water nymphs rise from the pool to draw him in, Heracles' club on the bank, original design not based on any manga, anime, film or game, no text. --ar 3:4",

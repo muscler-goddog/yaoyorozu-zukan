@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ヘラクレスの弓と矢を受け継いだ英雄です。トロイアへの途中、蛇に咬まれた足が臭ったため、レムノス島に置き去りにされました。のちに、トロイア攻略にその弓が必要と分かり、オデュッセウスらに迎えられます。ソポクレスの悲劇『ピロクテテス』でも知られます。",
-"secs": [],
+"secs": [["物語の中で","ピロクテテスはヘラクレスの弓矢を受け継いだ英雄で、トロイア遠征の途中、蛇に噛まれた傷のためレムノス島に置き去りにされたと語られます。"],["主な場面","戦いが長引くなか、トロイア陥落には彼の弓が必要だと予言され、ギリシャ軍は彼を迎えに行きます。ソポクレスの悲劇『ピロクテテス』では、説得される場面が中心になります。"],["心に寄せて","一度置き去りにされた人が、再び必要とされる物語です。孤立した経験を持つ人に、そっと寄り添う話でもあります。"]],
 "rel": [["ゆかりの存在",[["ヘラクレス","弓の持ち主","heracles"],["ヘラ","蛇を送ったとされる女神","hera"],["オデュッセウス","迎えに行った王","odysseus"],["パリス","射て殺したとされる王子","paris_troy"],["アスクレピオス","子が治療した医神","asclepius"]]]],
 "src": "ホメロス『イリアス』、ソポクレス『ピロクテテス』、英語版Wikipedia「Philoctetes」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Philoctetes, the wounded archer on the rocky shore of Lemnos with a great bow and a bandaged foot, a ship leaving in the distance, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "プロメテウスの子デウカリオンと、その妻ピュラの夫婦です。ゼウスが起こした大洪水を、箱を作って生き延びました。テミスの神託に従い、背後に石を投げると、ピュラの石は女に、デウカリオンの石は男になり、人間が再び増えたと語られます。最もよく挙げられる子は、ギリシャ人の祖ヘレンです。",
-"secs": [],
+"secs": [["神話の中で","デウカリオンはプロメテウスの子、ピュラはエピメテウスの娘とされます。ゼウスが人類を洪水で滅ぼそうとしたとき、二人は箱舟のような船に乗って生き延びました。"],["主な場面","オウィディウスの『変身物語』では、洪水のあと二人は神託に従い、「母の骨」を背後に投げます。大地の石を投げると、石が人間になったと語られます。"],["心に寄せて","全てが流された後に、少しずつ新しいものを築いていく物語です。何かを失った後に、再び始める勇気を思い出させてくれます。"]],
 "rel": [["ゆかりの存在",[["プロメテウス","父と警告者","prometheus"],["ゼウス","洪水を起こした神","zeus"],["テミス","神託を告げた女神","themis"],["ガイア","母にあたる大地","gaia"],["パンドラ","娘とされる名","pandora"]]]],
 "src": "オウィディウス『変身物語』第一巻、アポロドロス、英語版Wikipedia「Deucalion」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Deucalion and Pyrrha throwing stones over their shoulders on a mountain after the flood, the stones becoming men and women, a floating chest below, original design not based on any manga, anime, film or game, no text. --ar 3:4",

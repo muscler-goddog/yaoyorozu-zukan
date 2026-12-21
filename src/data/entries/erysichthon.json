@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "テッサリアの王で、デメテルの聖なる森の木を切ったために、終わらない飢えの呪いを受けました。食べるほど飢え、財産も、変身できる娘メストラも売り、最後は自分の体を食べて、何も残らなかったと伝わります。",
-"secs": [],
+"secs": [["物語の中で","エリュシクトンはテッサリアの王ともされる人物で、デメテルの聖なる森の木を切り倒したと語られます。オウィディウスの『変身物語』やカリマコスの詩に見えます。"],["主な場面","女神の罰として、どれだけ食べても満たされない飢えに苦しみます。財産を食べ尽くし、物語は悲しい結末を迎えます。"],["心に寄せて","満たされない渇きは、物では埋められないことがあります。足りないと感じるときに、本当に求めているものを考えさせてくれます。"]],
 "rel": [["ゆかりの存在",[["デメテル","呪った女神","demeter"],["ディオニュソス","渇きを加えた神","dionysus"],["ポセイドン","娘メストラの恋人の神","poseidon"]]]],
 "src": "カリマコス『デメテル讃歌』、オウィディウス『変身物語』第八巻、英語版Wikipedia「Erysichthon of Thessaly」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Erysichthon, the gaunt king at a banquet table devouring food with a bottomless hunger, a felled sacred poplar and Demeter's sheaf behind him, original design not based on any manga, anime, film or game, no text. --ar 3:4",

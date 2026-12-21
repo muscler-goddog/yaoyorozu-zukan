@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "レスボス島メテュムナ出身の詩人で、竪琴の名手です。ヘロドトスでは、帰りの船で船乗りたちに殺されそうになり、最後に歌ってから海に身を投げましたが、イルカが彼をタイナロン岬まで運びました。ヒュギヌスは、アリオンとイルカが、星座になったと語ります。",
-"secs": [],
+"secs": [["物語の中で","アリオンはレスボス島の詩人で、竪琴の名手として知られます。ヘロドトスの『歴史』に、シチリアからコリントスへ向かう船旅の話が見えます。"],["主な場面","船員たちに財産を狙われ、最後に歌わせてほしいと願って歌い、海に飛び込んだところ、歌に引かれて来たイルカの背に乗って救われたといいます。コリントスの王ペリアンドロスのもとに戻り、船員たちが裁かれたと語られます。"],["心に寄せて","追い詰められたときに歌った音楽が、道を開いたという話です。好きな音楽や言葉が、自分を支えてくれることを思い出させます。"]],
 "rel": [["ゆかりの存在",[["ディオニュソス","結びつく神","dionysus"],["ポセイドン","父とされることもある神","poseidon"],["アポロン","星座にしたとされる神","apollo"],["いるか座","星座になったイルカ","delphinus_con"]]]],
 "src": "ヘロドトス『歴史』第一巻、ヒュギヌス『ファブラエ』、英語版Wikipedia「Arion」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Arion, the lyre-playing poet riding a leaping dolphin across a calm blue sea at sunset, a Greek ship with sailors on the horizon, original design not based on any manga, anime, film or game, no text. --ar 3:4",
