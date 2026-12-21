@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "スパルタの王で、アガメムノンの弟です。妻ヘレネがパリスとトロイアへ去ったことから、トロイア戦争が始まりました。『イリアス』では、パリスと一騎打ちして優位に立ちますが、アフロディテにパリスを救われます。のちにエジプトを経て帰国し、死後は、エリュシオンへ行くとされます。",
-"secs": [],
+"secs": [["スパルタの王","メネラオスは、ギリシャ神話の、スパルタ王で、アガメムノンの、弟、ヘレネの、夫です。ヘレネが、パリスに、連れ去られ、トロイア戦争の、遠征を、率いる、一人と、なりました。"],["戦後","『オデュッセイア』第4歌には、帰国後、ヘレネとともに、スパルタで、暮らす、姿が、あり、訪れた、テレマコスを、もてなします。"],["心に寄せて","奪われた、ものを、取り戻す、ための、戦いが、多くの、犠牲を、生んだ、物語は、争いの、代償を、考えさせます。"]],
 "rel": [["ゆかりの存在",[["トロイアのヘレネ","妻","helen_troy"],["アガメムノン","兄","agamemnon"],["パリス","一騎打ちの相手","paris_troy"],["プロテウス","エジプトで捕らえた海の老人","proteus"]]]],
 "src": "ホメロス『イリアス』『オデュッセイア』、英語版Wikipedia「Menelaus」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Menelaus, the king of Sparta in bronze armor with a spear and shield duelling Paris before the walls of Troy, Aphrodite's mist rising, original design not based on any manga, anime, film or game, no text. --ar 3:4",

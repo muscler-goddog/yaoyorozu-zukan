@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "キュプロスの彫刻家です。オウィディウスの『変身物語』では、自分で彫った女の像に恋をし、ウェヌス（アフロディテ）が彼の願いを叶え、像は生きた人になりました。二人の娘パポスから、都市パフォスの名がついたと語られます。のちの出典が、像にガラテイアの名をつけました。",
-"secs": [],
+"secs": [["彫像に恋した彫刻家","ピュグマリオンは、キュプロス島の、彫刻家です。オウィディウス『変身物語』によれば、自ら、彫った、象牙の、女性像に、恋し、アプロディテに、祈って、生命を、与えられた、と、語られます。"],["後世への影響","のちに、バーナード・ショーの、戯曲『ピグマリオン』や、ミュージカル『マイ・フェア・レディ』の、題材と、なりました。"],["心に寄せて","理想を、思い描く、気持ちが、現実を、動かす、力に、なることもあれば、現実の、相手を、見失う、危うさにも、なることを、思わせます。"]],
 "rel": [["ゆかりの存在",[["アフロディテ","願いを叶えた女神","aphrodite"],["ガラテイア","のちに名づけられた像","galatea"]]]],
 "src": "オウィディウス『変身物語』第十巻、英語版Wikipedia「Pygmalion (mythology)」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Pygmalion, the sculptor of Cyprus embracing a white marble statue of a woman who is coming to life, a sculptor's chisel on the floor, original design not based on any manga, anime, film or game, no text. --ar 3:4",

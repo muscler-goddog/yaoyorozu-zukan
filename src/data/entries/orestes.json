@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アガメムノンとクリュタイメストラの子です。父を殺した母とアイギストスを討ったのち、母殺しの罪で復讐の女神エリニュスに追われました。アテナの開いた裁きで、票が同数となり、無罪になります。エリニュスは、エウメニデスという善意の神に変えられました。",
-"secs": [],
+"secs": [["父の仇を討つ息子","オレステスは、アガメムノンと、クリュタイメストラの、息子で、父を、殺した、母を、討つ、よう、アポロンに、命じられ、復讐を、果たします。"],["エリニュスと裁判","アイスキュロスの、『オレステイア』では、母殺しの、罪で、復讐の女神エリニュスに、追われ、アテナイの、アレオパゴスの、法廷で、アテナの、導きで、裁かれ、無罪と、なります。"],["心に寄せて","復讐を、裁きに、置き換える、物語は、争いを、終わらせる、方法を、探し続ける、人の、願いを、映しています。"]],
 "rel": [["ゆかりの存在",[["アガメムノン","父","agamemnon"],["クリュタイメストラ","母","clytemnestra"],["エレクトラ","姉","electra_myth"],["イピゲネイア","姉","iphigenia"],["アテナ","裁きを開いた女神","athena"],["エリニュス","追った復讐の女神","erinyes"],["アポロン","復讐を命じた神","apollo"]]]],
 "src": "アイスキュロス『オレステイア』、エウリピデス『タウリケのイピゲネイア』、英語版Wikipedia「Orestes」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Orestes, the young hero pursued by three snake-haired Furies, seeking refuge at a shrine while Athena steps forward with an olive branch, original design not based on any manga, anime, film or game, no text. --ar 3:4",

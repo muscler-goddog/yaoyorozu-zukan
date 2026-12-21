@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ミュケナイ王アガメムノンとクリュタイメストラの娘です。父を殺した母とアイギストスへの復讐を、弟オレステスとともに果たしました。悲劇詩人により描き方が違い、ソポクレスでは対等な協力者、エウリピデスでは、母を罠にかける中心人物になります。",
-"secs": [],
+"secs": [["父の死を悼む娘","エレクトラは、アガメムノンと、クリュタイメストラの、娘で、弟オレステスと、ともに、父の、仇を、討とうと、する、女性として、ソポクレスや、エウリピデスの、悲劇に、描かれます。"],["心理学の用語","20世紀には、ユングが、父への、愛着を、示す、概念を、「エレクトラ・コンプレックス」と、呼びました。"],["心に寄せて","喪失の、悲しみから、長く、立ち直れない、気持ちは、人間の、自然な、反応でも、あります。一人で、抱えず、人と、分かち合う、大切さを、思わせます。"]],
 "rel": [["ゆかりの存在",[["アガメムノン","父","agamemnon"],["クリュタイメストラ","母","clytemnestra"],["オレステス","弟","orestes"],["イピゲネイア","姉","iphigenia"]]]],
 "src": "ソポクレス『エレクトラ』、エウリピデス『エレクトラ』、英語版Wikipedia「Electra」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Electra, the young woman in mourning dress kneeling at her father Agamemnon's tomb with offerings, her brother Orestes approaching, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "オイディプスとイオカステの娘です。七将のテーバイ攻めで兄たちが死んだあと、新王クレオンが禁じた、ポリュネイケスの埋葬を、掟に背いて行い、捕らえられました。生き埋めを命じられ、助け出される前に、自ら命を絶ちます。盲目の父を導いた娘としても知られます。",
-"secs": [],
+"secs": [["掟と良心","アンティゴネは、オイディプスの、娘で、ソポクレスの、悲劇『アンティゴネ』の、主人公です。王クレオンが、反逆者として、埋葬を、禁じた、兄ポリュネイケスの、遺体を、神々の、掟に、従って、葬ろうと、します。"],["対立","国の、法と、家族と、神々への、務めの、間の、葛藤は、現代でも、「国家の法と、良心」の、問題を、考える、古典として、読まれます。"],["心に寄せて","自分の、信じる、大切な、ものを、守るために、孤独を、引き受ける、姿は、静かな、勇気を、思わせます。"]],
 "rel": [["ゆかりの存在",[["オイディプス","父","oedipus"],["テセウス","救ったアテナイの王","theseus"],["ポリュネイケス","ギリシャの人物","polynices"]]]],
 "src": "ソポクレス『アンティゴネ』、英語版Wikipedia「Antigone」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Antigone, the young woman in a dark mantle scattering dust over her brother's body on a battlefield at dawn near the walls of Thebes, original design not based on any manga, anime, film or game, no text. --ar 3:4",

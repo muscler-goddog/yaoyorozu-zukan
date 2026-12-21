@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "テーバイの建設者カドモスとハルモニアの末の娘で、ゼウスに愛されてディオニュソスを身ごもりました。ヘラにそそのかされ、ゼウスの真の姿を求めて、雷光で焼かれて死にます。ディオニュソスは、のちにハデスから彼女を救い、彼女はテュオネの名で、女神になったと伝わります。",
-"secs": [],
+"secs": [["ディオニュソスの母","セメレは、カドモスの、娘で、ゼウスに、愛され、のちの、酒神ディオニュソスの、母と、なりました。"],["ゼウスの姿","ヘラの、策略で、ゼウスの、真の、姿を、見たいと、願い、その、輝きに、耐えられず、命を、落としますが、ゼウスが、胎児を、救い、自らの、腿に、縫い込んだ、と、語られます。"],["心に寄せて","大きな、ものを、見ようと、して、傷つく、物語は、自分の、器と、向き合う、ことの、大切さを、教えます。"]],
 "rel": [["ゆかりの存在",[["ゼウス","愛した神","zeus"],["ヘラ","だました女神","hera"],["ディオニュソス","子","dionysus"],["カドモス","親","cadmus"]]]],
 "src": "アポロドロス、オウィディウス『変身物語』、英語版Wikipedia「Semele」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Semele, the Theban princess reaching toward Zeus who appears in a blaze of lightning and thunderbolts, an old woman (Hera in disguise) behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
