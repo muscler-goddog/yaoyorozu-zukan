@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ブリトンの伝説の王です。最古のウェールズの伝承では、ローマ撤退後に、アングロ・サクソン人と戦った指導者でした。十二世紀のジェフリー・オブ・モンマスが生涯を物語にし、マーリン、エクスカリバー、アヴァロンなどが加わり、円卓の騎士が出る騎士物語として広まりました。",
 "secs": [],
-"rel": [["ゆかりの存在",[["マーリン","仕えた魔術師","merlin"],["ランスロット","円卓の騎士","lancelot"],["グィネヴィア","妃","guinevere"],["ガウェイン","甥の騎士","gawain"],["モルガン・ル・フェイ","異父姉の魔女","morgan_le_fay"],["アヴァロン","休息の島","avalon"]]]],
+"rel": [["ゆかりの存在",[["マーリン","仕えた魔術師","merlin"],["ランスロット","円卓の騎士","lancelot"],["グィネヴィア","妃","guinevere"],["ガウェイン","甥の騎士","gawain"],["モルガン・ル・フェイ","異父姉の魔女","morgan_le_fay"],["アヴァロン","休息の島","avalon"],["ガラハッド","アーサー王伝説","galahad"],["パーシヴァル","アーサー王伝説","perceval_k"],["モードレッド","アーサー王伝説","mordred"],["ユーサー・ペンドラゴン","アーサー王伝説","uther"],["ベディヴィア","アーサー王伝説","bedivere"]]]],
 "src": "ジェフリー・オブ・モンマス『ブリタニア列王史』、マロリー『アーサー王の死』、英語版Wikipedia「King Arthur」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Medieval illuminated manuscript style, rich blue and gold leaf, deep red, Gothic arches, forest green, King Arthur seated at the great round table with knights in armor, a glowing sword upright before him, a high gothic hall with banners, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","勇気"],["おごり","試練"]],

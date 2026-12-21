@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "アーサー王の妃で、ウェールズ名はグウェンウィヴァルです。誘拐され、ランスロットに救われる話や、ランスロットとの恋が明るみに出て、火刑を命じられる話が伝わります。この恋が、アーサー王とランスロットの戦いとなり、王国の崩壊につながります。王の死後は、修道院に入りました。",
 "secs": [],
-"rel": [["ゆかりの存在",[["アーサー王","夫","arthur_king"],["ランスロット","恋した騎士","lancelot"]]]],
+"rel": [["ゆかりの存在",[["アーサー王","夫","arthur_king"],["ランスロット","恋した騎士","lancelot"],["モードレッド","アーサー王伝説","mordred"]]]],
 "src": "ジェフリー・オブ・モンマス、クレティアン・ド・トロワ、マロリー、英語版Wikipedia「Guinevere」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Medieval illuminated manuscript style, rich blue and gold leaf, deep red, Gothic arches, forest green, Queen Guinevere in a gold crown and blue gown on a castle balcony with a distant knight, a white veil and a dove, medieval tapestry style, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁"],["悲しみ","執着"]],
