@@ -3923,6 +3923,12 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "erichthonius":()=>kz("erichthonius","#0c0a08","#3a2c1c","#f8ecd8","箱"),
 "amphiaraus":()=>kz("amphiaraus","#0c0a08","#3a2c1c","#f8ecd8","地"),
 "polynices":()=>kz("polynices","#0c0a08","#3a2c1c","#f8ecd8","弟"),
-"hylas":()=>kz("hylas","#0c0a08","#3a2c1c","#f8ecd8","泉")
+"hylas":()=>kz("hylas","#0c0a08","#3a2c1c","#f8ecd8","泉"),
+"vesta":()=>kz("vesta","#0c0a08","#3a2c1c","#f8ecd8","火"),
+"faunus":()=>kz("faunus","#0c0a08","#3a2c1c","#f8ecd8","森"),
+"lares":()=>kz("lares","#0c0a08","#3a2c1c","#f8ecd8","家"),
+"fortuna":()=>kz("fortuna","#0c0a08","#3a2c1c","#f8ecd8","輪"),
+"egeria":()=>kz("egeria","#0c0a08","#3a2c1c","#f8ecd8","泉"),
+"arion":()=>kz("arion","#0c0a08","#3a2c1c","#f8ecd8","海豚")
 };
 

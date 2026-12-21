@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ローマ第二代の伝説の王です。ロムルスの死後、サビニ人から王に選ばれ、ニンフのエゲリアに教わって、ウェスタの巫女や最高神祇官などの宗教制度を整えたと伝わります。ヤヌスの神殿の扉は、彼の治世の間、閉じられていたとされます。",
 "secs": [],
-"rel": [["ゆかりの存在",[["ロムルスとレムス","前の王","romulus_remus"],["ヤヌス","神殿を建てた神","janus"],["マルス","祭祀を整えた神","mars"],["ユピテル","祭祀を整えた神","jupiter"]]]],
+"rel": [["ゆかりの存在",[["ロムルスとレムス","前の王","romulus_remus"],["ヤヌス","神殿を建てた神","janus"],["アレス","マルスにあたるギリシャの軍神","ares"],["ユピテル","祭祀を整えた神","jupiter"],["エゲリア","ローマのニンフ","egeria"]]]],
 "src": "プルタルコス『英雄伝』、リウィウス『ローマ建国史』、英語版Wikipedia「Numa Pompilius」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Roman fresco and mosaic style, warm ochre, deep red and laurel green, King Numa Pompilius in a toga receiving counsel from the nymph Egeria in a sacred grove beside a spring, a small temple behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","安らぎ"],["迷い"]],

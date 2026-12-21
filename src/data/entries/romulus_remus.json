@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "レア・シルウィアの子とされる双子で、多くの出典で、父は軍神マルスです。テヴェレ川に流され、雌狼に乳を与えられ、羊飼いに育てられました。成長して祖父ヌミトルを復位させ、前七五三年にローマを建てたとされます。鳥占いの争いのなかで、レムスは殺されました。",
 "secs": [],
-"rel": [["ゆかりの存在",[["マルス","父とされる軍神","mars"],["アエネアス","祖先とされる英雄","aeneas"],["ラウィニア","ローマの人物","lavinia"],["ヌマ・ポンピリウス","ローマの王","numa"]]]],
+"rel": [["ゆかりの存在",[["アレス","父とされるマルスにあたるギリシャの軍神","ares"],["アエネアス","祖先とされる英雄","aeneas"],["ラウィニア","ローマの人物","lavinia"],["ヌマ・ポンピリウス","ローマの王","numa"],["ラレス","ローマの神","lares"]]]],
 "src": "リウィウス『ローマ建国史』、プルタルコス『ロムルス伝』、英語版Wikipedia「Romulus and Remus」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Roman fresco and mosaic style, warm ochre, deep red and laurel green, The twins Romulus and Remus suckling from a she-wolf in the Lupercal cave beside the Tiber, a shepherd watching from behind a fig tree, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","守護"],["試練","嫉妬"]],
