@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "アーサー王伝説の予言者で、魔術師です。ウェールズ名はミルディンで、十二世紀のジェフリー・オブ・モンマスが、ミルディンとエムリスという二人の人物を合わせて、今の姿を作りました。ユーサーの受胎の魔法や、ウォルティゲルン王の塔の竜の予言で知られます。のちに、湖の乙女に閉じ込められたと語られます。",
 "secs": [],
-"rel": [["ゆかりの存在",[["アーサー王","育てた王","arthur_king"],["モルガン・ル・フェイ","同じ伝説の魔女","morgan_le_fay"]]]],
+"rel": [["ゆかりの存在",[["アーサー王","育てた王","arthur_king"],["モルガン・ル・フェイ","同じ伝説の魔女","morgan_le_fay"],["ユーサー・ペンドラゴン","アーサー王伝説","uther"]]]],
 "src": "ジェフリー・オブ・モンマス『ブリタニア列王史』、英語版Wikipedia「Merlin」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Medieval illuminated manuscript style, rich blue and gold leaf, deep red, Gothic arches, forest green, Merlin, the bearded wizard in a starry robe with a staff beside two dragons, a white one and a red one, beneath a crumbling tower, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","直感"],["孤独","迷い"]],

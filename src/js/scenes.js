@@ -3954,6 +3954,11 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "conchobar":()=>kz("conchobar","#0c0a08","#3a2c1c","#f8ecd8","王"),
 "fergus":()=>kz("fergus","#0c0a08","#3a2c1c","#f8ecd8","追"),
 "emer":()=>kz("emer","#0c0a08","#3a2c1c","#f8ecd8","針"),
-"ferdiad":()=>kz("ferdiad","#0c0a08","#3a2c1c","#f8ecd8","川")
+"ferdiad":()=>kz("ferdiad","#0c0a08","#3a2c1c","#f8ecd8","川"),
+"galahad":()=>kz("galahad","#0c0a08","#3a2c1c","#f8ecd8","聖"),
+"perceval_k":()=>kz("perceval_k","#0c0a08","#3a2c1c","#f8ecd8","槍"),
+"mordred":()=>kz("mordred","#0c0a08","#3a2c1c","#f8ecd8","裏"),
+"uther":()=>kz("uther","#0c0a08","#3a2c1c","#f8ecd8","竜"),
+"bedivere":()=>kz("bedivere","#0c0a08","#3a2c1c","#f8ecd8","手")
 };
 

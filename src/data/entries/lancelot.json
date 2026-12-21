@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "円卓の騎士の一人で、最も偉大な騎士とされます。ベノイックの王バンの子で、湖の貴婦人に育てられ、「湖のランスロット」と呼ばれました。王妃グィネヴィアとの秘密の恋が明るみに出て、アーサー王との内戦を招き、王国が崩れるきっかけになります。子のガラハッドが、聖杯を得ます。",
 "secs": [],
-"rel": [["ゆかりの存在",[["グィネヴィア","恋した王妃","guinevere"],["アーサー王","仕えた王","arthur_king"],["ガウェイン","同じ円卓の騎士","gawain"]]]],
+"rel": [["ゆかりの存在",[["グィネヴィア","恋した王妃","guinevere"],["アーサー王","仕えた王","arthur_king"],["ガウェイン","同じ円卓の騎士","gawain"],["ガラハッド","子","galahad"]]]],
 "src": "クレティアン・ド・トロワ『荷車の騎士ランスロ』、マロリー『アーサー王の死』、英語版Wikipedia「Lancelot」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Medieval illuminated manuscript style, rich blue and gold leaf, deep red, Gothic arches, forest green, Lancelot, the knight in silver armor kneeling beside a misty lake with a lady rising from the water, a white shield and a sword, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","愛・ご縁"],["執着","おごり","試練"]],
