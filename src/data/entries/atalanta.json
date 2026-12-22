@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "足が速く、弓の名手として知られる女の狩人です。生まれてすぐ捨てられ、雌熊に育てられました。カリュドンの猪狩りに加わって最初に血を流し、また、金のリンゴを使った競走で、ヒッポメネスに敗れて結ばれます。のちに夫婦は、獅子に変えられたとされます。",
 "secs": [["俊足の女狩人","アタランテは、狩りと、足の速さで、知られる、女性です。カリュドーンの、猪の、狩りに、参加し、最初に、矢を、当てたと、語られます。"],["黄金の林檎","求婚者との、駆け比べで、アプロディテの、授けた、黄金の、林檎に、気を、取られて、遅れ、負けた、という、話が、オウィディウス『変身物語』に、あります。誰かと、競うよりも、自分の、足で、走る、楽しさを、思い出させます。"]],
-"rel": [["ゆかりの存在",[["アルテミス","象徴の雌熊を遣わした女神","artemis"],["アフロディテ","金のリンゴを授けた女神","aphrodite"],["ヘラクレス","同じ時代の英雄","heracles"]]]],
+"rel": [["ゆかりの存在",[["アルテミス","象徴の雌熊を遣わした女神","artemis"],["アフロディテ","金のリンゴを授けた女神","aphrodite"],["ヘラクレス","同じ時代の英雄","heracles"],["メレアグロス","ギリシャ英雄伝説","meleager"]]]],
 "src": "アポロドロス『ビブリオテケー』、オウィディウス『変身物語』、英語版Wikipedia「Atalanta」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Atalanta, the swift huntress racing a young man who tosses golden apples on the path, a bow slung on her shoulder, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","変化・再生"],["おごり"]],

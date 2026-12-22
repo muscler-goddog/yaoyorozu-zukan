@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ミュケナイの王で、アトレウスの子とされます。トロイア遠征のギリシャ軍の総大将でした。出航のため、娘イピゲネイアを犠牲に捧げ、『イリアス』では、戦利品をめぐってアキレウスと争います。帰国後は、妻クリュタイメストラ、または愛人アイギストスに殺されました。",
 "secs": [["ミュケナイの王","アガメムノンは、ミュケナイ（アルゴス）の、王で、トロイア戦争の、ギリシャ軍の、総大将です。『イリアス』では、アキレウスと、対立し、軍に、危機を、招きます。"],["帰国後","帰国後、妻クリュタイメストラと、その、愛人に、殺される、という、悲劇が、アイスキュロスの、『オレステイア』三部作などで、語られます。大きな、権力を、持つ、人が、傲慢に、陥った時の、危うさを、思わせる、物語です。"]],
-"rel": [["ゆかりの存在",[["アキレウス","戦利品をめぐり争った英雄","achilles"],["アルテミス","犠牲を求めた女神","artemis"],["クリュタイメストラ","妻","clytemnestra"],["カッサンドラ","妾とした王女","cassandra"],["オデュッセウス","遠征を共にした王","odysseus"],["イピゲネイア","子","iphigenia"],["メネラオス","ギリシャの人物","menelaus"],["ペロプス","ギリシャの人物","pelops"],["エレクトラ","子","electra_myth"],["オレステス","子","orestes"],["アトレウス","親","atreus"],["アイギストス","ギリシャの人物","aegisthus"]]]],
+"rel": [["ゆかりの存在",[["アキレウス","戦利品をめぐり争った英雄","achilles"],["アルテミス","犠牲を求めた女神","artemis"],["クリュタイメストラ","妻","clytemnestra"],["カッサンドラ","妾とした王女","cassandra"],["オデュッセウス","遠征を共にした王","odysseus"],["イピゲネイア","子","iphigenia"],["メネラオス","ギリシャの人物","menelaus"],["ペロプス","ギリシャの人物","pelops"],["エレクトラ","子","electra_myth"],["オレステス","子","orestes"],["アトレウス","親","atreus"],["アイギストス","ギリシャの人物","aegisthus"],["ブリセイス","トロイア戦争","briseis"]]]],
 "src": "ホメロス『イリアス』、アイスキュロス『アガメムノン』、英語版Wikipedia「Agamemnon」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Agamemnon, the bearded king of Mycenae in a crested helmet with a scepter and a golden mask, a war fleet at Aulis behind him, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護"],["おごり","怒り","試練"]],
