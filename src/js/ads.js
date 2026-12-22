@@ -3,13 +3,12 @@
    src は Adsterra の広告コードの <script src="…"> のURL（KEY の部分を差し替える）。 */
 const ADS={
  src:k=>`https://bauval.org/22/${k}`,
- rect:{key:"b15744b87020d3bc7c8911f3dbb01665",w:300,h:250},   /* プロフィール詳細の下 300x250 */
  bandPc:{key:"c85fdde20bee4491938328c3f411cb0c",w:728,h:90},  /* 横の帯 パソコン 728x90 */
  native:{key:"574275b7e0fa0c3930ac191926819df9",src:k=>`https://bauval.org/21/${k}`}, /* ネイティブバナー（本文の途中。高さは広告に合わせる） */
  bandSp:{key:"4f16fc3e280cb496bec2e4b80ba665c5",w:320,h:50}   /* 横の帯 スマホ 320x50 */
 };
 const adSlot=kind=>{
- const c=kind==="native"?ADS.native:kind==="rect"?ADS.rect:(matchMedia("(min-width:760px)").matches?ADS.bandPc:ADS.bandSp);
+ const c=kind==="native"?ADS.native:(matchMedia("(min-width:760px)").matches?ADS.bandPc:ADS.bandSp);
  return /^[0-9a-f]{32}$/.test(c.key)?c:null};
 const adMarkup=kind=>{
  const c=adSlot(kind);if(!c)return"";
