@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アヴェスタの龍殺しの英雄で、のちにキルサースプと呼ばれます。丘で昼食を煮ているとき、そこは眠る龍アジ・スルヴァラの背中で、火で目覚めた龍に鍋をひっくり返されましたが、戻って龍を殺しました。海の怪物ガンダルヴァとも、九日間戦って倒します。世界の終わりに、よみがえって、怪物ダハーグを倒すとされます。",
-"secs": [],
+"secs": [["伝承の中で","ガルシャースプは、アヴェスタ語でケレサースパ、のちにキルサースプと呼ばれる、イランの英雄で、スリタの子、サーマ家の竜殺しです。龍アジ・スルヴァラと、海の怪物ガンダルヴァを倒したと語られます。"],["龍との戦い","丘で昼食を煮ていると、そこは眠る龍の背中で、火に龍が起き、鍋をひっくり返しました。逃げたあと戻って殺します。のちの『リヴァーヤト』では、角があり、目と耳が巨大で、半日、背を走って、頭を鉄槌で打ったとされます。"],["終末と『シャー・ナーメ』","『スードガル』では、世界の終わりに、損なわれなかった遺体からよみがえり、怪物ダハーグ（ザッハーク）を倒すとされます。『シャー・ナーメ』では、ロスタムの遠い祖先として現れます。"],["心に寄せて","食事の鍋をひっくり返される、という日常的な場面から始まる英雄譚は、どこか親しみがあります。"]],
 "rel": [["ゆかりの存在",[["ロスタム","子孫とされる英雄","rostam"],["アジ・ダハーカ","終末に倒す怪物","azidahaka"]]]],
 "src": "『アヴェスタ』、『パフラヴィー語リヴァーヤト』、英語版Wikipedia「Garshasp」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Persian miniature painting style of the Shahnameh with lapis blue, gold leaf and vermilion, Garshasp, the Avestan hero standing on the back of a great sleeping dragon as his cooking pot overturns over a campfire, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "マオリの伝説の英雄です。鳥の女クランガイトゥクーに捕らえられましたが、祈りで開く岩に隠れて逃げ、女はロトルアの熱い池に落ちて死にました。のちに兄たちを破り、アラワの丸木舟を焼いた者を倒したと語られます。",
-"secs": [],
+"secs": [["伝説の中で","ハトゥパトゥは、マオリの伝説に登場する、アラワの丸木舟で、ハワイキからやってきたテ・アラワ族の首長（ランガティラ）です。兄ハヌイとハロアにからかわれて殺されましたが、両親がハエのタムム・キ・テ・ランギに頼んで、生き返らせたと語られます。"],["鳥の女からの逃走","鳥の女クランガイトゥクーに捕らえられ、洞穴で夫にされましたが、逃げ出し、岩の中に隠れます。岩は祈り（カラキア）で開き、その岩は、アティアムリ近くの国道1号線のそばの「テ・コハトゥ・オ・ハトゥパトゥ」とされます。鳥の女は、ロトルア近くのファカレワレワまで追い、ワナピピロという熱い池に落ちて死にました。"],["その後と現代","のちに、モコイア島へ泳ぎ、兄たちを破り、タラナキのラウマティ（アラワの丸木舟を焼いた者）を殺したとされます。2021年のエイリアン・ウェポンリーの歌と、ウィティ・ヘレアカの小説が、この伝説に着想を得ており、小説は2022年のオッカム賞のフィクション部門を受賞しました。"],["心に寄せて","知恵と機転で危機を切り抜ける物語は、窮地でも諦めない力を思わせます。伝説が今も新しい作品を生むことにも、語り継ぐ力を感じます。"]],
 "rel": [],
 "src": "マオリの伝承、英語版Wikipedia「Hatupatu」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Polynesian traditional art style, deep ocean blue, volcanic black and warm gold, tapa cloth patterns and carved wood borders, Hatupatu hiding inside a split boulder in a steaming geothermal landscape while a huge bird-woman looms over a hot pool, original design not based on any manga, anime, film or game, no text. --ar 3:4",
