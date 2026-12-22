@@ -1,3 +1,6 @@
+/* サイト名。日本語の環境では「八百万大百科」、それ以外（英語圏など）では「YaoYorozu.wiki」。言語切り替えを入れるまでの暫定で、ブラウザの言語で決める */
+const SITE_NAME=/^ja\b/i.test(navigator.language||"ja")?"八百万大百科":"YaoYorozu.wiki";
+if(SITE_NAME!=="八百万大百科"){document.querySelectorAll("nav .logo .lt b").forEach(b=>{b.textContent=SITE_NAME});document.querySelectorAll("#app .morning-copy h1").forEach(h=>{h.textContent=SITE_NAME});document.title=SITE_NAME}
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $=id=>document.getElementById(id);
 const myth=a=>`<div class="myth">${a.map(([h,p])=>`<div><h3>${h}</h3><p>${p}</p></div>`).join("")}</div>`;
