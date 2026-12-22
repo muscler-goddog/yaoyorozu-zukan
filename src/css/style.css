@@ -426,7 +426,7 @@ nav .navr{display:flex;align-items:center;gap:14px}
 .db-table tbody tr:hover td{background:color-mix(in srgb,var(--gold) 7%,transparent)}
 .db-no{color:var(--mut);text-align:right;font-variant-numeric:tabular-nums;width:3.5em}.db-h-no button{text-align:right}
 .db-name{min-width:8em}.db-name a{font-weight:700;text-decoration:none}.db-name a:hover{text-decoration:underline}
-.db-c{white-space:nowrap}.db-region{min-width:7em}.db-src{color:var(--mut);font-size:12.5px;min-width:14em}.db-date{white-space:nowrap;font-variant-numeric:tabular-nums}
+.db-alias{min-width:8em;color:var(--mut);font-size:12.5px}.db-c{white-space:nowrap}.db-region{min-width:7em}.db-src{color:var(--mut);font-size:12.5px;min-width:14em}.db-date{white-space:nowrap;font-variant-numeric:tabular-nums}
 .db-sho{min-width:7.5em}.db-sym{color:var(--mut);font-size:12.5px;min-width:10em}
 .db-table td.na{color:var(--mut);opacity:.75}.db-empty td{text-align:center;color:var(--mut);padding:30px 8px}
 @media(max-width:700px){
@@ -438,6 +438,7 @@ nav .navr{display:flex;align-items:center;gap:14px}
  .db-table td{display:block;padding:0;border:0;min-width:0;font-size:12.5px;color:var(--mut)}
  .db-no{position:absolute;left:0;top:12px;width:2.6em;font-size:11px}
  .db-name{order:1;flex-basis:100%;font-size:16px}
+ .db-alias{order:1;flex-basis:100%;min-width:0;font-size:12px}.db-alias:empty{display:none}.db-alias::before{content:"別名：";opacity:.7}
  .db-c{order:2;white-space:normal}.db-kind::before,.db-sub::before{content:"／";opacity:.7}
  .db-region{order:4;min-width:0;margin-right:12px}.db-region::before{content:"国・地域：";opacity:.7}
  .db-date{order:4}.db-date::before{content:"登録日：";opacity:.7}
