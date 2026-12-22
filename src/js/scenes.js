@@ -4059,6 +4059,14 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "tianlu":()=>kz("tianlu","#0c0a08","#3a2c1c","#f8ecd8","獅"),
 "leanansidhe":()=>kz("leanansidhe","#060a0a","#1a2a2a","#e0ece8","妖"),
 "elsombreron":()=>kz("elsombreron","#060a0a","#1a2a2a","#e0ece8","帽"),
-"sprite":()=>kz("sprite","#060a0a","#1a2a2a","#e0ece8","精")
+"sprite":()=>kz("sprite","#060a0a","#1a2a2a","#e0ece8","精"),
+"tokatsujigoku":()=>kz("tokatsujigoku","#0c0404","#4a1410","#ffb8a0","活"),
+"kokujojigoku":()=>kz("kokujojigoku","#0c0404","#4a1410","#ffb8a0","縄"),
+"shugojigoku":()=>kz("shugojigoku","#0c0404","#4a1410","#ffb8a0","合"),
+"kyokanjigoku":()=>kz("kyokanjigoku","#0c0404","#4a1410","#ffb8a0","叫"),
+"daikyokanjigoku":()=>kz("daikyokanjigoku","#0c0404","#4a1410","#ffb8a0","叫"),
+"shonetsujigoku":()=>kz("shonetsujigoku","#0c0404","#4a1410","#ffb8a0","熱"),
+"daishonetsujigoku":()=>kz("daishonetsujigoku","#0c0404","#4a1410","#ffb8a0","炎"),
+"mugenjigoku":()=>kz("mugenjigoku","#0c0404","#4a1410","#ffb8a0","無")
 };
 
