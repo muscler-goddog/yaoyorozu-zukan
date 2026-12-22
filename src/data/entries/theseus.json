@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "アテナイの英雄で、アイゲウス王、または海神ポセイドンの子とされます。迷宮ラビュリントスで、ミノス王の娘アリアドネの糸玉を頼りにミノタウロスを倒し、脱出しました。道中の盗賊プロクルステスを倒したことでも知られます。黒い帆を白に替え忘れたため、父アイゲウスは海に身を投げ、その海はエーゲ海と呼ばれます。",
 "secs": [["アテナイの英雄","テセウスは、アテナイの、王子で、クレタの、迷宮に、住む、ミノタウロスを、倒した、英雄として、知られます。"],["アリアドネの糸","クレタ王女アリアドネが、渡した、糸玉を、頼りに、迷宮から、脱出できたと、語られます。のちの、アテナイの、建国に、関わる、伝承も、多く、プルタルコスの、『英雄伝』に、まとめられています。"],["心に寄せて","迷路の、ような、状況でも、一本の、糸が、道しるべに、なる、という、物語は、小さな、支えの、大切さを、思わせます。"]],
-"rel": [["ゆかりの存在",[["ミノタウロス","倒した怪物","minotaur"],["ポセイドン","父とされる海神","poseidon"],["ミノス","迷宮の王","minos"],["ヘラクレス","冥界から救った英雄","heracles"],["オイディプス","ギリシャの人物","oedipus"],["アリアドネ","ギリシャの人物","ariadne"],["アンティゴネ","ギリシャの人物","antigone"],["パイドラ","妻","phaedra"],["ペイリトオス","ギリシャ英雄伝説","pirithous"]]]],
+"rel": [["ゆかりの存在",[["ミノタウロス","倒した怪物","minotaur"],["ポセイドン","父とされる海神","poseidon"],["ミノス","迷宮の王","minos"],["ヘラクレス","冥界から救った英雄","heracles"],["オイディプス","ギリシャの人物","oedipus"],["アリアドネ","ギリシャの人物","ariadne"],["アンティゴネ","ギリシャの人物","antigone"],["パイドラ","妻","phaedra"],["ペイリトオス","ギリシャ英雄伝説","pirithous"],["プロクルステス","ギリシャ英雄伝説","procrustes"]]]],
 "src": "プルタルコス『テセウス伝』、アポロドロス『ビブリオテケー』、英語版Wikipedia「Theseus」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Theseus, the Athenian hero holding a red thread and sword before a stone labyrinth entrance with the Minotaur, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","知恵"],["おごり"]],
