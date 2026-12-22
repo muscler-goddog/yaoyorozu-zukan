@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "高知県幡多郡の旧奥内村（今の大月町）に伝わる妖怪です。名前のとおり、茶を煎じるための布袋のような姿で、薄気味悪い道に、空中からぶら下がって現れます。これに遭遇すると、さまざまな病気にかかるともいわれました。同じように宙吊りで現れる、長野県の薬缶吊るなどと同じ系統とされます。和歌山県日高郡印南町などの印南川流域にも、茶ん袋という同じような怪異があり、川の上に浮かんだり、空から飛んできたりするといいます。ある人が川で茶ん袋を見つけて通り過ぎ、しばらく歩くと首筋に冷たいものを感じ、見上げると宙に浮いた茶袋が雫を垂らしていて、そのまま山の上へ飛び去ったという話が残ります。",
-"secs": [],
+"secs": [["姿と現れ方","茶袋は、高知県幡多郡や、和歌山県印南川流域に伝わる妖怪です。茶を煎じるための布袋のような姿で、薄気味悪い道に、空中からぶら下がって現れるとされます。遭遇すると、様々な病気にかかるといわれました。"],["似た話","和歌山の「茶ん袋」は、川の上に浮かんだり、空から飛んでくるとされ、首筋に雫が落ちた話があります。長野県の「薬缶吊る」に似ています。身近な道具が妖怪になる想像力が、暮らしのそばの怖さと可笑しさを教えてくれます。"]],
 "rel": [],
 "src": "日本語版Wikipedia「茶袋 (妖怪)」、高知・和歌山の伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Japanese yokai painting in the style of Edo-period ukiyo-e and Toriyama Sekien, ink and muted mineral colors, eerie but gentle, Cha-bukuro, a tea-brewing cloth bag hanging in the air above a dim mountain road with drips of water falling, a startled traveler looking up, ukiyo-e style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

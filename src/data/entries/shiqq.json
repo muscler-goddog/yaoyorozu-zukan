@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "アラビアの伝承に出てくる、下級のジンの一種です。体が半分しか形づくられていないため、怪物のような姿をしているとされます。イスラーム以前のアラビアですでに言及され、イスラームの時代になってからも、ベドウィンの民話に残りました。民話では、グールとある程度重なります。ザカリーヤー・カズウィーニーの『被造物の驚異と存在物の珍奇』などに記されています。ソマリアの似た怪物は、シクと人間の子とされ、ナスナースとも関連づけられます。",
-"secs": [],
+"secs": [["伝承","シクは、アラビア半島に、前イスラーム期から伝わる、ジンの一種です。ほかのジンより低い位で、体が半分しかできておらず、怪物のような姿とされます。イスラーム以降も、ベドウィンの民話に残り、民話では、グールとある程度重なります。ザカリーヤー・カズウィーニーの『被造物の驚異と存在物の珍奇』に記されます。"],["心に寄せて","砂漠の不思議を、半分の体という姿で語った想像力に、土地の厳しさと豊かさを感じます。"]],
 "rel": [["ゆかりの存在",[["ジン","属する種族","jinn"],["グール","民話で重なる怪物","ghoul"]]]],
 "src": "英語版Wikipedia「Shiqq」、カズウィーニー『被造物の驚異』、A・K・アル＝ラーウィ（2024年）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Victorian storybook illustration style, eerie but not gory, a half-formed jinn with one half of a body in the desert wind at dusk, , original design not based on any manga, anime, film or game, no text. --ar 3:4",
