@@ -4001,6 +4001,13 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "etana":()=>kz("etana","#0c0a08","#3a2c1c","#f8ecd8","鷲"),
 "lugalbanda":()=>kz("lugalbanda","#0c0a08","#3a2c1c","#f8ecd8","羊"),
 "enmerkar":()=>kz("enmerkar","#0c0a08","#3a2c1c","#f8ecd8","字"),
-"sargon":()=>kz("sargon","#0c0a08","#3a2c1c","#f8ecd8","籠")
+"sargon":()=>kz("sargon","#0c0a08","#3a2c1c","#f8ecd8","籠"),
+"yao":()=>kz("yao","#0c0a08","#3a2c1c","#f8ecd8","暦"),
+"shun":()=>kz("shun","#0c0a08","#3a2c1c","#f8ecd8","孝"),
+"mengjiangnu":()=>kz("mengjiangnu","#0c0a08","#3a2c1c","#f8ecd8","涙"),
+"liangzhu":()=>kz("liangzhu","#0c0a08","#3a2c1c","#f8ecd8","蝶"),
+"mulan":()=>kz("mulan","#0c0a08","#3a2c1c","#f8ecd8","孝"),
+"xuanzang":()=>kz("xuanzang","#0c0a08","#3a2c1c","#f8ecd8","経"),
+"jiangziya":()=>kz("jiangziya","#0c0a08","#3a2c1c","#f8ecd8","釣")
 };
 
