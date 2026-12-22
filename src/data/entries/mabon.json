@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ウェールズ神話で、モドロンの子とされる人物です。生後三日で母から奪われ、囚われていましたが、アーサーの戦士たちに救い出され、猪トゥルッフ・トルウィスの狩りに欠かせない存在になりました。名は、ブリテンの若者の神マポノスに遡ります。",
-"secs": [],
+"secs": [["伝承の中で","マボン・アプ・モドロンは、ウェールズ神話の人物で、モドロンの子、アーサーの戦士団の一員です。名は、ローマ・ブリテンの若者の神マポノス（「大いなる子」）に由来し、アイルランドの若者の神アンガス・マク・インド・オーグに対応します。"],["囚われと救出","『キルッフとオルウェン』で、生後三日の夜に母から奪われ、グロスターに囚われました。アーサーの兵が、リン・リウの鮭の案内で、救い出します。猪トゥルッフ・トルウィスを追う犬ドルッドウィンを狩れるのは、マボンだけで、巨人の不可能な課題の一つでした。"],["心に寄せて","長く囚われた者が、仲間の力で救い出される物語は、孤立している人に手を差し伸べる大切さを思わせます。"]],
 "rel": [["ゆかりの存在",[["マポノス","名の由来となった神","maponos"],["猪トゥルッフ・トルウィス","狩りで追った猪","twrchtrwyth"],["アンガス","アイルランドの対応する神","aengus"],["プリデリ","同一視される説がある人物","pryderi"]]]],
 "src": "『キルッフとオルウェン』、英語版Wikipedia「Mabon ap Modron」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Welsh medieval manuscript style, slate blue, forest green and gold, Celtic knotwork borders, misty Welsh hills, A young man Mabon freed from a stone prison in Gloucester at night, Arthur's warriors and a giant salmon in the river below, original design not based on any manga, anime, film or game, no text. --ar 3:4",

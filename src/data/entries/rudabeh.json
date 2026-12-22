@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "『シャー・ナーメ』に出るカーブルの王女で、ザールの妻、ロスタムの母です。宮殿の壁から長い髪を垂らし、ザールを招いたと語られ、ラプンツェルを思わせます。ロスタムの出産では、スィームルグの導きで、母子が救われました。",
-"secs": [],
+"secs": [["物語の中で","ルーダーベは、『シャー・ナーメ』に登場するカーブルの王女で、カーブルの長メフラーブ・カーボリーの娘です。宮殿の壁から垂らした髪をつたって、ザールが登り、のちにカーブルで結婚しました。この場面は、ドイツの昔話「ラプンツェル」に似ています。"],["子","二人の子の一人が、叙事詩の主人公ロスタムです。ロスタムの誕生で、ザールがスィームルグの羽根を使い、スィームルグの導きで、母子が救われました。"],["心に寄せて","身分や周囲の反対を越えて、想いを貫いた人として語られます。自分の気持ちに誠実であることを、そっと肯定してくれる物語です。"]],
 "rel": [["ゆかりの存在",[["ロスタム","息子","rostam"],["スィームルグ","出産を導いた霊鳥","simurgh"]]]],
 "src": "『シャー・ナーメ』、英語版Wikipedia「Rudaba」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Persian miniature painting style of the Shahnameh, lapis blue, gold and vermilion, ornate floral borders, Princess Rudabeh letting her long hair down from a palace tower, a hero climbing up in moonlight, jasmine flowers around, original design not based on any manga, anime, film or game, no text. --ar 3:4",

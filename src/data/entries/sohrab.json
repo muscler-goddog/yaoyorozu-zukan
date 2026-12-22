@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "『シャー・ナーメ』で、英雄ロスタムとタフミーネの子として生まれた若い戦士です。父と知らずに戦い、ロスタムの一撃を受けて、父子と分かったときには、助かりませんでした。ペルシャ語圏で、最も知られる悲劇の一つです。",
-"secs": [],
+"secs": [["物語の中で","ソフラーブは、『シャー・ナーメ』の「ロスタムとソフラーブ」の悲劇の主人公で、父はロスタム、母はサマンガーンの王の娘タフミーネです。若くして、父と知らないまま戦い、ロスタムに一騎打ちで倒されました。"],["悲劇の背景","ロスタムは、致命傷を与えてから、息子と知ります。カイ・カーウース王が、ソフラーブを救えたはずの霊薬ヌーシュ・ダルーの手渡しを遅らせたとも語られます。ロスタムが子の印として贈った腕輪が、父子を結ぶ手がかりでした。"],["名の意味","名は「熱い赤い水」を意味するとされ、「美しく名高い顔」とも解されます。ペルシャ語圏では、今も人気のある名です。"],["心に寄せて","知らないまま、大切な人を傷つけてしまう悲しみを描いた物語です。相手を知ろうとする対話の大切さを、思わせます。"]],
 "rel": [["ゆかりの存在",[["ロスタム","父","rostam"]]]],
 "src": "『シャー・ナーメ』、英語版Wikipedia「Sohrab」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Persian miniature painting style of the Shahnameh, lapis blue, gold and vermilion, ornate floral borders, A dying young warrior Sohrab in the arms of his father Rostam on a battlefield, a bracelet on his arm, grieving horses nearby, original design not based on any manga, anime, film or game, no text. --ar 3:4",

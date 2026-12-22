@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "『ギルガメシュ叙事詩』に出る、大洪水を生き延びた王です。神エアの命で舟を造り、生き延びました。死を恐れて訪ねたギルガメシュに、旅を諦めるよう助言し、若返りの草のことを教えました。",
-"secs": [],
+"secs": [["物語の中で","ウトナピシュティムは、『ギルガメシュ叙事詩』の標準バビロニア版、第11の粘土板に出る、大洪水を生き延びた王です。シュルッパクの伝説の王で、神エア（エンキ）に命じられて舟を作り、洪水を生き延びたとされます。"],["ギルガメシュとの出会い","エンキドゥの死後、不死を求めて旅をするギルガメシュが、川の河口で彼を見つけます。ウトナピシュティムは、旅を諦めるよう助言し、眠りに抗う試練を課し、若返りの草のことを教えました。ギルガメシュは草を取りますが、蛇に盗まれてしまいます。"],["別名","最古のアッカド語の資料では、アトラ・ハシース（「非常に賢い者」）、最古のシュメール版では、ジウスドラ（「長い日々の命」）と呼ばれます。"],["心に寄せて","不死を求める旅は、限りある命をどう生きるかという問いへ、静かにつながっていきます。"]],
 "rel": [["ゆかりの存在",[["ギルガメシュ","訪ねた王","gilgamesh"],["エンキ","舟を造らせた神","enki"]]]],
 "src": "『ギルガメシュ叙事詩』第十一の粘土板、英語版Wikipedia「Utnapishtim」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Mesopotamian relief style, Utnapishtim on a great boat floating on floodwaters with animals, a stormy sky and the god Ea watching, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

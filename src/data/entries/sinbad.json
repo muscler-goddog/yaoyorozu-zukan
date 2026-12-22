@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "『千夜一夜物語』に出る、バグダードの商人です。七つの航海で、ロック鳥や海の老人など不思議な体験をし、そのたびにバグダードへ帰りました。荷担ぎの男に、自分の航海の話を聞かせる枠の話で語られます。",
-"secs": [],
+"secs": [["物語の中で","船乗りシンドバードは、『千夜一夜物語』の航海譚の主人公で、七つの航海で富を得たバグダードの商人です。各航海は、バグダードへの帰還で終わります。ハールーン・アッ＝ラシード（在位786〜809）の治世とされる、初期アッバース朝の設定です。"],["枠の話と場面","貧しい荷担ぎの男シンドバードが境遇を嘆くのを聞いた、金持ちの商人シンドバードが、航海の話を語ります。第二の航海では、ロック鳥の足にしがみついて大蛇の谷から脱出し、ダイヤモンドを持ち帰ります。第五の航海では、肩に乗った海の老人と出会います。"],["成り立ち","物語群の中では比較的新しい付け加えで、14世紀の最古の写本にはなく、エジプト系の後の写本に出ます。失敗や危険を乗り越えて、何度も旅に出る姿は、新しい挑戦への勇気を思わせます。"]],
 "rel": [["ゆかりの存在",[["ロック鳥","第二の航海で出会った巨鳥","rukh"]]]],
 "src": "『千夜一夜物語』、英語版Wikipedia「Sinbad the Sailor」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Persian and Arabian miniature painting style, lapis blue, turquoise and gold, arabesque borders, Sinbad the sailor clinging to the leg of a gigantic roc bird flying over a valley of diamonds, a sailing ship far below, original design not based on any manga, anime, film or game, no text. --ar 3:4",

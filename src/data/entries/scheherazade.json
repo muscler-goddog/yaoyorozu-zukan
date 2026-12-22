@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "『千夜一夜物語』の語り手で、宰相の娘です。毎夜、新しい妻を殺す王に、自ら嫁いで、夜明けの緊迫した場面で物語を止め、千一夜をかけて、王の心を変えました。",
-"secs": [],
+"secs": [["物語の中で","シェヘラザードは、『千夜一夜物語』の枠の物語の語り手です。シャフリヤール王は、最初の妻の不貞で、以後、毎晩、結婚して夜明けに処刑するようになりました。宰相の長女シェヘラザードが志願して王と結婚し、物語を語ります。"],["方法と結末","夜明けの緊迫する場面で話を止め、王は、処刑を毎晩延ばします。千一夜のうちに、王は暴力の誓いを捨て、彼女を許して王妃にしました。"],["起源","名は、中期ペルシャ語のシャフルザードに由来します。最古の物語の写本は、9世紀のカイロのアラビア語写本で、枠の話は12世紀までにできたとされます。"],["心に寄せて","言葉と物語の力が、人の心を動かす様子が描かれています。丁寧に語り、聞くことの力を、思わせます。"]],
 "rel": [],
 "src": "『千夜一夜物語』、英語版Wikipedia「Scheherazade」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Persian and Arabian miniature painting style, lapis blue, turquoise and gold, arabesque borders, Scheherazade telling a story to King Shahryar in a lamplit palace chamber at dawn, her sister Dunyazad listening, smoke shapes of tales rising, original design not based on any manga, anime, film or game, no text. --ar 3:4",

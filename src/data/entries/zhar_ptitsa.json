@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "スラヴ民話の魔法の鳥で、輝く羽は、抜けても光り続けます。手に入れた者に、祝福にも破滅にもなると語られます。ストラヴィンスキーのバレエ『火の鳥』で、世界的に知られます。",
-"secs": [],
+"secs": [["物語の中で","火の鳥（ジャール・プチーツァ）は、スラヴ民話の、輝くか燃えるような羽毛を持つ魔法の予言の鳥です。捕らえた者に、祝福にも破滅の前触れにもなります。羽は抜けても光り続け、一枚で大広間を照らせると語られます。"],["昔話とバレエ","最も多い型では、ツァーリが三人の息子に、金のリンゴを食べる火の鳥を捕らえさせます。リンゴは若さと力を与えます。『イワン王子と火の鳥と灰色狼』の話が有名で、ストラヴィンスキーのバレエ『火の鳥』（バレエ・リュス）にもなりました。"],["心に寄せて","手に入れたい輝きが、時に重い責任を伴うという物語です。望むものを手にするときの覚悟を、考えさせられます。"]],
 "rel": [["ゆかりの存在",[["コシチェイ","バレエで呪いをかける魔王","koschei"]]]],
 "src": "『イワン王子と火の鳥と灰色狼』、英語版Wikipedia「Firebird (Slavic folklore)」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Russian folk art style, lacquer-painting palette of black, scarlet and gold, intricate ornamental borders, A glowing firebird with flame-like feathers perched on a golden apple tree at night, a prince reaching for a falling feather, original design not based on any manga, anime, film or game, no text. --ar 3:4",

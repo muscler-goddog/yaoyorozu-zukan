@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "『シャー・ナーメ』の王子で、ゾロアスターから天の鎧を授かり、不死身になりました。七つの試練を乗り越えましたが、父の命でロスタムと戦い、スィームルグの羽根で作った矢で、目を射抜かれて死にました。",
-"secs": [],
+"secs": [["物語の中で","エスファンディヤールは、『シャー・ナーメ』の伝説的なイランの英雄で、ゴシュタースプ王とバクトリアの王妃カターユーンの子、皇太子です。預言者ゾロアスターが、ゾロアスター教を広めるのを助けたとされ、ゾロアスターから天の鎖と鎧を与えられて不死身になりました。"],["七つの試練と最期","父に命じられ、狼、獅子、竜、魔女、スィームルグなどを倒す「七つの試練」を越えます。のち、ゴシュタースプが、年老いたロスタムを鎖で連れて来るよう命じ、一騎打ちとなります。スィームルグの助言で作られた二股の矢が目を射抜き、エスファンディヤールは亡くなります。"],["心に寄せて","強さを持つ人も、王の命令という立場に縛られます。誰かの野心の道具にされることの悲しさを、静かに考えさせられる物語です。"]],
 "rel": [["ゆかりの存在",[["ロスタム","一騎打ちで討たれた相手","rostam"],["スィームルグ","ロスタムを助けた霊鳥","simurgh"]]]],
 "src": "『シャー・ナーメ』、英語版Wikipedia「Esfandiyar」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Persian miniature painting style of the Shahnameh, lapis blue, gold and vermilion, ornate floral borders, Prince Esfandiyar in heavenly armor facing the hero Rostam in a duel, a Simurgh feather arrow in the air, a desert plain, original design not based on any manga, anime, film or game, no text. --ar 3:4",

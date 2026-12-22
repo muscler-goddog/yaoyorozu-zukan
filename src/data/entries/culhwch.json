@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "『キルッフとオルウェン』の主人公で、アーサー王の従兄弟です。巨人の娘オルウェンとの結婚のため、アーサーと戦士たちの助けを借り、四十近い課題をこなして巨人を倒しました。",
-"secs": [],
+"secs": [["物語","『キルッフとオルウェン』は、作者不明の中期ウェールズ語の散文物語で、現存する最長のウェールズ散文物語であり、最古のアーサー王物語とも見なされます。アーサー王の従兄弟キルッフが、巨人イスバザデン・ペンカウルの娘オルウェンを妻にしようとし、アーサーと戦士たちが助けます。"],["課題と結末","巨人は、四十近い不可能に思える課題を出します。ギウィズネイ・ガラニールの籠の入手、マボンの救出、猪トゥルッフ・トルウィスの狩りなどです。最後に巨人は殺され、オルウェンはキルッフと結婚します。"],["写本","完全版は『ヘルゲストの赤い本』（約1400年）、断片版は『リデルフの白い本』（約1325年）です。成立は11世紀までという見方が優勢でしたが、2005年に12世紀後半という再評価も出ており、議論が続いています。題名は後世の命名です。"],["心に寄せて","無理難題を一つずつ越えていく物語には、愛する人のために努力を重ねる粘り強さが描かれています。"]],
 "rel": [["ゆかりの存在",[["アーサー王","従兄弟の王","arthur_king"],["猪トゥルッフ・トルウィス","狩りの課題の猪","twrchtrwyth"],["ベディヴィア","助けた戦士","bedivere"]]]],
 "src": "『キルッフとオルウェン』、英語版Wikipedia「Culhwch and Olwen」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Welsh medieval manuscript style, slate blue, forest green and gold, Celtic knotwork borders, misty Welsh hills, A young hero Culhwch before a giant Ysbaddaden's hall, a beautiful Olwen with white flowers blooming in her footsteps, Arthur's warriors behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",

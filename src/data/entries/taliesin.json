@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "六世紀後半に実在したとされるウェールズの詩人です。伝説では、少年グウィオン・バッハとして、ケリドウェンの霊感の霊薬を口にし、追われて何度も姿を変えたのち、彼女に飲まれて産み直され、エルフィンに拾われてタリエシンと名づけられました。",
-"secs": [],
+"secs": [["実在の詩人","タリエシンは、6世紀後半の詩人と考えられ、少なくとも三人の王の宮廷で歌い、リヘッドの王ウリエンと息子オワインへの頌歌が伝わるとされます。中期ウェールズ語の『タリエシンの書』が、彼の作を伝えると考えられています。"],["伝説","『タリエシン物語』では、もとはグウィオン・バッハと呼ばれ、ケリドウェンの下で働いていました。霊感の霊薬を煮ていて、三滴が親指にかかり、口に入れて霊感を得ます。逃げるため姿を何度も変え、最後に穀粒になって彼女に飲まれ、のちに生まれ変わって、エルフィンに見つけられ、タリエシンと名づけられました。"],["心に寄せて","偶然の出来事から、言葉の才能が開く物語です。詩を詠むことが、人の心を支える力になることを思わせます。"]],
 "rel": [["ゆかりの存在",[["ケリドウェン","霊薬を煮た魔女","ceridwen"]]]],
 "src": "『タリエシンの書』、『タリエシン物語』、英語版Wikipedia「Taliesin」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Welsh medieval manuscript style, slate blue, forest green and gold, Celtic knotwork borders, misty Welsh hills, Taliesin as an infant in a leather bag floating on a river, a bard with a harp on the shore at dawn, a cauldron in the distance, original design not based on any manga, anime, film or game, no text. --ar 3:4",

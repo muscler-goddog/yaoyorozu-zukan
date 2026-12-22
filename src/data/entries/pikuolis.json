@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "古プロイセン人が崇拝したとされる、冥界と死者の神です。パトッロとも呼ばれ、多くの研究者は、同じ一柱の神と見ます。怒りっぽい悪しき霊で、リトアニアのヴェルニャスに似るとされます。最古の記録は、1418年のヴァルミア司教の書簡で、グルナウは、ヴィデウトの旗と紋章にいた三神の一つとして、「恐ろしく無慈悲な死者の神」と記します。『スドヴィアの書』は、地獄と闇の神としています。スラヴのヴェレスに対応するとされますが、語源は、はっきりしません。",
-"secs": [],
+"secs": [["古プロイセンの神","ペコルス（パトッロ、ピクオリス、ポコルスなど）は、古プロイセンの冥界と死者の神とされます。怒りっぽい悪しき霊で、リトアニアのヴェルニャスに似ると考えられ、多くの研究者は、冥界と死者の一柱の神と見ます。"],["記録","最古の記録は、1418年のヴァルミア司教の教皇宛書簡のパトッルーです。グルナウ（1529年）は、ヴィデウトの旗と紋章にいた三神の一つで、「恐ろしく無慈悲な死者の神」と記しました。1530年の教会会議は、ペコルスをプルートと同一視しています。断片的な記録だけが残る神は、失われた世界の気配をそっと伝えます。"]],
 "rel": [["ゆかりの存在",[["ヴェレス","スラヴで対応する神","veles"]]]],
 "src": "グルナウ『プロイセン年代記』（1529年）、『スドヴィアの書』、英語版Wikipedia「Peckols」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Slavic and Baltic folk-art woodcut style with earthy colors, Peckols, the Old Prussian god of the underworld and the dead as a dark figure in a forest of ancient oaks, original design not based on any manga, anime, film or game, no text. --ar 3:4",
