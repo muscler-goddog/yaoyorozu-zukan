@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『古事記』で布帝耳神の親として登場する神です。娘と淤美豆奴神のあいだに天之冬衣神が生まれました。名については、備後の布努（ふの）の地名と結びつける説や、水にさらして衣の繊維をとる葛などのつる草に由来するとみる説があります。",
-"secs": [],
+"secs": [["系譜","布怒豆怒神（ふのずのかみ）は、『古事記』で、布帝耳神の親とされる神です。布帝耳神は淤美豆奴神の妻となり、衣の神・天之冬衣神を生んだと記されます。『粟鹿大明神元記』には、布努都弥美の名で見えます。"],["名の意味","名は、「くねくねとはう葛（つた）」または「布の綱」を表すとする説があり、衣の繊維の材料にかかわる神とする見方があります。広島県三次市の知波夜比売神社などに関わる伝承があります。"],["心に寄せて","糸や布は、人の暮らしを包む身近なものです。身につける物の背景に、人の手と祈りがあることを思い出させます。"]],
 "rel": [["ゆかりの神",[["布帝耳神","子","futemimi"],["天之冬衣神","孫","amenofuyukinu"]]]],
 "src": "『古事記』（712年）。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Funozuno, an earthy deity among twisting vines and kudzu soaking in a clear stream, fibers drying in the sun, original design not based on any manga, anime, film or game, no text. --ar 3:4",

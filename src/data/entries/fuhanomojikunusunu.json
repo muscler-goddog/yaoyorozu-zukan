@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『古事記』の、須佐之男命から大国主神をへて続く神々の系譜（十七世神）に、名前が出てくる神です。須佐之男命の孫にあたり、『古事記』では名前と系譜だけが記され、どんなことをしたかは語られていません。名の「布波」を花の蕾とみて、母の木花知流比売の性質を受けつぎ、のちの大国主神の誕生を予告する神とする説があります。",
-"secs": [],
+"secs": [["系譜","布波能母遅久奴須奴神（ふはのもぢくぬすぬのかみ）は、『古事記』で、八島士奴美神と木花知流比売の子とされる神です。淤迦美神の娘・日河比売を妻とし、深淵之水夜礼花神が生まれたと記されます。"],["名の意味","名の意味は定まっておらず、「まだ開かない蕾のような尊い国の主」とする説などがあります。須佐之男命から大国主神へと続く系譜の途中に位置する神です。"],["心に寄せて","事績は多く語られませんが、系譜の途中に連なる名があることで、物語がつながっています。表に出ない役割の大切さを思わせます。"]],
 "rel": [["ゆかりの神",[["八島士奴美神","父","yashimajinumi"],["木花知流比売","母","konohanachiru"],["日河比売","妻","hikawahime"],["深淵之水夜礼花神","子","fukafuchinomizuyarehana"]]]],
 "src": "『古事記』（712年）。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Fuhanomoji-kunusunu, a youthful deity holding a closed flower bud that glows with promise, spring hills of ancient Izumo, original design not based on any manga, anime, film or game, no text. --ar 3:4",

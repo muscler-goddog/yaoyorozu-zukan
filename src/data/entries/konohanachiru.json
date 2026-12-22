@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『古事記』に登場する女神で、大山津見神の娘のひとりです。須佐之男命の子の八島士奴美神の妻となり、布波能母遅久奴須奴神を生みました。名は「桜の花が散ること」を表すと考えられ、姉妹とされる木花之佐久夜毘売（花が咲く）とは別の神です。名前と系譜のほかに、どんなことをしたかは語られていません。",
-"secs": [],
+"secs": [["系譜と名","木花知流比売（このはなちるひめ）は、『古事記』の系譜に記される女神で、大山津見神の娘です。須佐之男命の子・八島士奴美神の妻となり、布波能母遅久奴須奴神を生んだとされます。"],["名の意味","名は「桜の花が散ること」を表すと説明されます。コノハナノサクヤビメが花の咲くさまを表すのに対し、こちらは散るさまを名にもつ点が対照的です。物語としての詳しい記述は多くありません。"],["心に寄せて","花が散ることを名にもつ神には、移ろうものを受け止める静かなまなざしがあります。終わりがあるから美しいという感覚を、そっと思わせます。"]],
 "rel": [["ゆかりの神",[["大山津見神","父","oyamatsumi"],["八島士奴美神","夫","yashimajinumi"],["布波能母遅久奴須奴神","子","fuhanomojikunusunu"],["木花之佐久夜毘売","同じ大山津見神の娘","konohana"]]]],
 "src": "『古事記』（712年）。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Konohanachiru-hime, a graceful goddess beneath a cherry tree as petals scatter in the wind, pale pink and gold, poignant beauty, original design not based on any manga, anime, film or game, no text. --ar 3:4",
