@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "ガーンダーリーの兄で、カウラヴァの母方のおじです。甥ドゥルヨーダナを助けて、さいころの賭けでユディシュティラに二度勝ち、パーンダヴァの追放を招きました。クルクシェートラの戦いで、サハデーヴァに討たれました。",
-"secs": [],
+"secs": [["物語の中で","シャクニは、『マハーバーラタ』に登場する、ガンダーラの王子で、父スバラの死後は王となりました。ガーンダーリーの兄で、カウラヴァの母方のおじにあたります。甥ドゥルヨーダナの有力な助言者として、パーンダヴァに対する策略を助けました。"],["賭けと最期","ドゥルヨーダナに代わって、ユディシュティラとさいころを打ち、二度とも勝って、パーンダヴァの追放を招きました。クルクシェートラの戦いで、末のパーンダヴァ、サハデーヴァに倒されます。"],["心に寄せて","策略で勝っても、そのあとには深い傷が残ります。誠実さを大切にする意味を、静かに思わせる物語です。"]],
 "rel": [["ゆかりの存在",[["ドゥルヨーダナ","助けた甥","duryodhana"],["ガーンダーリー","妹","gandhari"],["ユディシュティラ","賭けで敗れた相手","yudhishthira"]]]],
 "src": "『マハーバーラタ』、英語版Wikipedia「Shakuni」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, Shakuni, a cunning Gandhara prince rolling dice in the Kuru hall, Yudhishthira across from him, courtiers watching tensely, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

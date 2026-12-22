@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "北欧神話の巨人で、『散文エッダ』では、鷹の衣をまとったロキを捕らえ、解放の条件にトールを呼び寄せさせました。しかしトールは、鉄の手袋で赤熱した鉄を受け止め、投げ返して、巨人を倒しました。",
-"secs": [],
+"secs": [["物語の中で","ゲイルロズは、北欧神話の巨人で、名は「槍を赤く染める者」と訳されます。『散文エッダ』（スカルドスカパルマール）では、フリッグの鷹の衣をまとったロキを捕らえ、三か月箱に閉じ込めます。解放の条件として、トールを、ベルトとハンマーなしで、巨人の家へ連れて来ると約束させます。"],["トールとの対決","巨人の女グリーズが、トールに力帯、鉄の手袋、杖を与えて警告します。ゲイルロズは赤熱した鉄を投げ、トールは手袋で受け、投げ返して、柱ごと貫きました。10世紀後半のエイリーヴ・ゴズルーナルソンの『トールの詩』が語り、サクソ・グラマティクスの『デンマーク人の事績』にも似た話があります。"],["心に寄せて","助言をくれる人の存在が、危険を越える力になる物語です。誰かの忠告に、耳を傾ける大切さを思わせます。"]],
 "rel": [["ゆかりの存在",[["トール","討った雷神","thor"],["ロキ","捕らえた神","loki"]]]],
 "src": "『散文エッダ』スカルドスカパルマール、エイリーヴ『トールの詩』、英語版Wikipedia「Geirröðr」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Norse mythology illustration style, ice blue, deep green and iron grey, runic knotwork borders, Viking-age manuscript feel, The giant Geirrod hurling a glowing red-hot iron bar across a hall, Thor catching it with iron gloves, a stone pillar behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",

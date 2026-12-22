@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "シュメールのウルクの王で、アラッタとの争いの物語で知られます。使者が長い伝言を覚えられなかったため、粘土に言葉を記して、文字を発明したと語られます。女神イナンナが、彼を好み、助言しました。",
-"secs": [],
+"secs": [["伝承の中で","エンメルカルは、シュメールの支配者で、紀元前2750年ごろの、ウルクを建てた王とされ、420年治めたと語られます。アラッタの物語（『エンメルカルとアラッタの主』ほか）に登場し、女神イナンナが、彼を好み、助言します。"],["文字の発明","エンメルカルは、アラッタへ謎かけの使者を送りますが、使者が長い伝言を覚えられず、エンメルカルが文字を発明したと語られます。「粘土を叩き、言葉を載せた」という一節があり、史実を映すかどうかは、学者の意見が分かれます。アラッタの主エンスフギリアナは、最後に屈しました。"],["心に寄せて","伝えたいことを、確かな形にしたいという思いから、文字が生まれたという物語です。言葉を書き残すことの意味を思わせます。"]],
 "rel": [["ゆかりの存在",[["イナンナ","助言した女神","inanna"],["ルガルバンダ","軍に加わった兵士","lugalbanda"]]]],
 "src": "『エンメルカルとアラッタの主』、英語版Wikipedia「Enmerkar」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Mesopotamian relief and cylinder-seal style, lapis blue, clay tan and gold, cuneiform border, King Enmerkar pressing wedge marks into a clay tablet in front of a messenger, the goddess Inanna watching, ziggurat of Uruk behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",

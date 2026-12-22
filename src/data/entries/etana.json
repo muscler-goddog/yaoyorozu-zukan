@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "シュメール王名表に「天に昇った羊飼い」と記されるキシュの王です。太陽神ウトゥの導きで、鷲を救い、鷲に乗って天へ昇りましたが、怖くなって戻り、のちに出生の草を見つけて、息子を得たと語られます。",
-"secs": [],
+"secs": [["王名表の中で","エタナは、シュメール王名表で、キシュ第一王朝の13代目の王で、「天に昇った羊飼い」とされます。治世は、王名表では1500年（写本によっては635年）とされます。"],["鷲との物語","鷲と蛇が、同じ木に巣を作り、鷲が蛇の子を食べたため、太陽神ウトゥが、エタナを遣わして、穴に閉じ込められた鷲を救わせます。鷲は、エタナを、アヌの天へ運びましたが、エタナは怖くなり、地に戻りました。再び試みて、出生の草を見つけ、息子バリフが生まれたと語られます。"],["心に寄せて","高みを目指しても、怖くなって引き返すことがあります。それでも再び挑める、という物語が、そっと背中を押してくれます。"]],
 "rel": [],
 "src": "シュメール王名表、『エタナ神話』、英語版Wikipedia「Etana」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Mesopotamian relief and cylinder-seal style, lapis blue, clay tan and gold, cuneiform border, King Etana riding a great eagle up toward the heavens, small earthly city below, a serpent in a pit at the base of a tree, original design not based on any manga, anime, film or game, no text. --ar 3:4",

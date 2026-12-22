@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "『ラーマーヤナ』で、バラタの母にあたる王妃です。侍女マンタラーに勧められて、夫の約束を求め、ラーマを十四年の追放に追いやりました。ダシャラタの死後、自分を責め、のちにラーマに許されました。",
-"secs": [],
+"secs": [["物語の中で","カイケーイーは、『ラーマーヤナ』に登場する、ケーカヤの王女で、コーサラ王ダシャラタの三人の妃のうち、一番の寵妃です。バラタの母で、乳母のマンタラーに勧められ、かつて得ていた二つの願いを求めました。バラタの即位と、ラーマの14年の追放です。"],["その後","ダシャラタは、ラーマの追放の六日後に亡くなり、彼女は自分を責めます。バラタは王位を拒み、母を責めました。のちに彼女はラーマに謝り、ラーマは許し、バラタにも許すよう求めます。"],["心に寄せて","他人の言葉に影響されて、取り返しのつかない選択をすることがあります。後悔を抱えた人に、許しの道が示されることが、救いになります。"]],
 "rel": [["ゆかりの存在",[["ラーマ","追放された継子","rama"],["ダシャラタ","夫","dasharatha"]]]],
 "src": "『ラーマーヤナ』、英語版Wikipedia「Kaikeyi」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, Queen Kaikeyi demanding two boons from King Dasharatha in a palace chamber, her maid Manthara whispering behind her, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

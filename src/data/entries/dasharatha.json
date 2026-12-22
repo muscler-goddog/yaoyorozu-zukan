@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "『ラーマーヤナ』のアヨーディヤー王で、ラーマの父です。三人の妃との間に四人の王子を得ましたが、カイケーイーへの約束のためにラーマを追放し、悲しみのうちに亡くなりました。少年シュラヴァナを殺した罪の呪いとも語られます。",
-"secs": [],
+"secs": [["物語の中で","ダシャラタは、『ラーマーヤナ』に登場する、コーサラ国の王で、都はアヨーディヤーです。ラーマの父で、三人の妃カウシャリヤー、スミトラー、カイケーイーがいました。息子がなく、聖仙リシュヤシュリンガを招いて祭祀を行い、火から現れた者が与えた天のお粥を、妃たちに分けます。"],["息子たちと約束","息子は、ラーマ（カウシャリヤー）、バラタ（カイケーイー）、ラクシュマナとシャトルグナ（スミトラー）です。カイケーイーは、天界の戦いで彼の戦車を安定させ、二つの願いを得ていました。この約束が、ラーマの追放につながります。"],["心に寄せて","約束の重さに縛られて、愛する息子を手放すことになる、という物語です。口にした言葉の責任を、静かに考えさせられます。"]],
 "rel": [["ゆかりの存在",[["ラーマ","長男","rama"],["ラクシュマナ","息子","lakshmana"],["カイケーイー","第三妃","kaikeyi"]]]],
 "src": "『ラーマーヤナ』、英語版Wikipedia「Dasharatha」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, King Dasharatha receiving the celestial porridge from a being rising out of the sacrificial fire, three queens kneeling, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

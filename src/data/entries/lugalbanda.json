@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "シュメールのウルクの王で、ギルガメシュの父とされます。羊飼いの称号を持ち、妃はニンスンです。『山の洞窟のルガルバンダ』、『ルガルバンダとアンズー鳥』の英雄として語られます。",
-"secs": [],
+"secs": [["王名表の中で","ルガルバンダは、シュメールのウルクの王で、シュメール王名表では、ウルクの二代目の王とされます。1200年治め、「羊飼い」の称号を持つと語られます。複数の出典によると、ギルガメシュの父で、伴侶はニンスンです。実在かどうかは、学者の間で確かではありません。"],["物語","エンメルカルとエンスフギリアナの争いの物語では、エンメルカルの軍の兵士として登場します。彼が英雄となる物語に、『山の洞窟のルガルバンダ』『ルガルバンダとアンズー鳥』があります。"],["心に寄せて","兵士の一人が、物語を経て英雄となる姿は、小さな一歩が運命を変えることもあると思わせます。"]],
 "rel": [["ゆかりの存在",[["ニンスン","伴侶","ninsun"],["ギルガメシュ","息子","gilgamesh"],["アンズー","物語に出る巨鳥","anzu"]]]],
 "src": "『ルガルバンダ』の物語、英語版Wikipedia「Lugalbanda」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Mesopotamian relief and cylinder-seal style, lapis blue, clay tan and gold, cuneiform border, Lugalbanda, a king-shepherd, sleeping in a mountain cave with a giant Anzu bird perched above, a flock of sheep outside, original design not based on any manga, anime, film or game, no text. --ar 3:4",

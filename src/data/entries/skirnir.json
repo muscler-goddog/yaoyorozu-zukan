@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "フレイに仕える使者です。『スキールニルの旅』で、恋に悩む主のため、巨人の女ゲルズのもとへ行き、贈り物と脅しとルーンで、求婚を承諾させました。報酬に、フレイの剣を受け取りました。",
-"secs": [],
+"secs": [["物語の中で","スキールニルは、北欧神話のフレイの使者で家来です。『詩のエッダ』の「スキールニルの旅」では、恋に悩むフレイのため、ヨトゥンヘイムへ行き、巨人の女ゲルズに求婚を伝えます。"],["報酬と他の役割","報酬に、フレイの強力な剣を与えられます。この剣を失ったことが、フレイがラグナロクで倒れる理由とされます。『散文エッダ』の『ギュルヴィたぶらかし』では、フェンリルを縛る紐グレイプニルを、ドワーフに作らせる手助けもしました。"],["心に寄せて","主人の願いを叶えるために遠くまで出向く使者の姿は、役割を果たすことの大切さを思わせます。"]],
 "rel": [["ゆかりの存在",[["フレイ","主","freyr"],["ゲルズ","求婚の相手","gerd"]]]],
 "src": "『スキールニルの旅』、『散文エッダ』、英語版Wikipedia「Skírnir」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Norse mythology illustration style, ice blue, deep green and iron grey, runic knotwork borders, Viking-age manuscript feel, Skirnir on a horse before a giantess Gerd in a fiery hall, carving runes on a stick, Freyr's sword at his side, original design not based on any manga, anime, film or game, no text. --ar 3:4",

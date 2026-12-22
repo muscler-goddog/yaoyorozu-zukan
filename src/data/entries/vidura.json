@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "『マハーバーラタ』で、クル国の宰相としてパーンダヴァに警告し、ドリタラーシュトラに正しい政治を説いた賢者です。ヤマの生まれ変わりとされ、問答の記録は『ヴィドゥラ・ニーティ』として知られます。",
-"secs": [],
+"secs": [["物語の中で","ヴィドゥラは、『マハーバーラタ』に登場する、クル国の宰相で、パーンダヴァとカウラヴァ双方のおじにあたります。賢者ヴィヤーサと侍女パリシュラミーのニヨーガで生まれ、異母兄ドリタラーシュトラとパーンドゥより、身分が低かったとされます。賢者マーンダヴィヤの呪いで、ヤマの生まれ変わりとされます。"],["助言と著作","パーンダヴァを助言し、ドゥルヨーダナの陰謀（漆の家の計画など）を警告しました。努力の巻の33〜40章の、ドリタラーシュトラとの問答の形をとる国策の書「ヴィドゥラ・ニーティ」を語り、ある意味で、チャーナキヤ・ニーティの先駆とされます。"],["心に寄せて","身分は低くても、正直な助言を続けた人です。耳に痛い言葉を伝える勇気と、受け止める度量の両方を思わせます。"]],
 "rel": [["ゆかりの存在",[["ドリタラーシュトラ","異母兄の王","dhritarashtra"],["ヤマ","生まれ変わりとされる神","yama"],["ヴィヤーサ","父","vyasa"]]]],
 "src": "『マハーバーラタ』努力の巻、英語版Wikipedia「Vidura」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, The wise minister Vidura speaking to the blind king Dhritarashtra in the court, a scroll in his hand, , original design not based on any manga, anime, film or game, no text. --ar 3:4",
