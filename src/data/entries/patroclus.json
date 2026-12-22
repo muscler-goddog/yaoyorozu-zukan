@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ホメロス『イリアス』で、アキレウスの親友として描かれます。アキレウスの鎧を借りてミュルミドーンを率い、ヘクトルに討たれました。その死が、アキレウスを再び戦いに向かわせました。",
-"secs": [],
+"secs": [["『イリアス』の中で","パトロクロスは、ホメロス『イリアス』の重要人物で、メノイティオスの子です。賭けのさいころの遊びで、仲間の子を殺してしまい、父にペレウスのもとへ送られ、フティアでアキレウスと一緒に育てられ、親友になりました。"],["鎧と最期","アキレウスが、自分の鎧を貸し、パトロクロスは、アキレウスを装ってミュルミドーンを率いました。アポロンに正気を奪われ、エウポルボスの槍が当たり、ヘクトルに討たれました。"],["葬儀","彼の死でアキレウスは怒り、戦いを拒むのをやめました。パトロクロスの亡霊が求めるまで、埋葬を遅らせました。仲間たちの髪で覆った薪の上で火葬され、アキレウスの遺灰は、金の壺に、パトロクロスの遺灰と一緒に埋められたと言われます。友を失う悲しみが、物語全体を動かします。深い友情の重さを、思わせます。"]],
 "rel": [["ゆかりの存在",[["アキレウス","親友","achilles"],["ヘクトル","討った戦士","hector"]]]],
 "src": "ホメロス『イリアス』、英語版Wikipedia「Patroclus」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange and black, meander border, Patroclus in Achilles' bronze armor leading Myrmidons into battle, Apollo striking him from behind, a spear flying, original design not based on any manga, anime, film or game, no text. --ar 3:4",
