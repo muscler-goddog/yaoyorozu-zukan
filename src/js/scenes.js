@@ -4013,6 +4013,12 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "luban":()=>kz("luban","#0c0a08","#3a2c1c","#f8ecd8","匠"),
 "pengzu":()=>kz("pengzu","#0c0a08","#3a2c1c","#f8ecd8","寿"),
 "jigong":()=>kz("jigong","#0c0a08","#3a2c1c","#f8ecd8","酒"),
-"yuefei":()=>kz("yuefei","#0c0a08","#3a2c1c","#f8ecd8","忠")
+"yuefei":()=>kz("yuefei","#0c0a08","#3a2c1c","#f8ecd8","忠"),
+"kanaloa":()=>kz("kanaloa","#0c0a08","#3a2c1c","#f8ecd8","海"),
+"wakea":()=>kz("wakea","#0c0a08","#3a2c1c","#f8ecd8","空"),
+"tawhaki":()=>kz("tawhaki","#0c0a08","#3a2c1c","#f8ecd8","雷"),
+"hinemoa":()=>kz("hinemoa","#0c0a08","#3a2c1c","#f8ecd8","泳"),
+"hatupatu":()=>kz("hatupatu","#0c0a08","#3a2c1c","#f8ecd8","岩"),
+"manco_capac":()=>kz("manco_capac","#0c0a08","#3a2c1c","#f8ecd8","杖")
 };
 

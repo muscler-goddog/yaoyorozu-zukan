@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "インカの起源伝説で、太陽神インティの子として兄のマンコ・カパックとともにチチカカ湖から現れ、黄金の杖が地に沈む場所を探してクスコの都をひらいたとされます。マンコ・カパックが男性に農業を教え、ママ・オクリョは女性に糸つむぎと機織りを教えたと語られます。",
 "secs": [["インカの始祖の妻","ママ・オクリョは、インカ帝国の伝説で、初代の王マンコ・カパックの妻とされる女性です。ガルシラソ・デ・ラ・ベガの『インカ皇統記』によれば、太陽神インティが、二人をチチカカ湖の畔に遣わし、人びとに文明を教えるようにしたと語られます。"],["織物を教える","伝説では、二人は金の杖を地に刺しながら進み、杖が沈んだ場所にクスコの都を開きました。ママ・オクリョは、女性たちに糸を紡ぎ、布を織ることを教え、マンコ・カパックは男性たちに農耕を教えたと伝えられます。"]],
-"rel": [["ゆかりの存在",[["インティ","父","inti"],["ママ・キリャ","母","mamakilla"]]]],
+"rel": [["ゆかりの存在",[["インティ","父","inti"],["ママ・キリャ","母","mamakilla"],["マンコ・カパック","伝説","manco_capac"]]]],
 "src": "インカ・ガルシラーソ・デ・ラ・ベガ『インカ皇統記』、シエサ・デ・レオン。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Andean colonial-era painting style with gold and textile patterns, Mama Ocllo, an Inca queen goddess spinning wool beside Lake Titicaca, golden staff sinking into the earth, mountains, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["愛・ご縁","知恵"],[]],
