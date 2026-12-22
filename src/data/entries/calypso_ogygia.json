@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "『オデュッセイア』で、オギュギア島に住み、オデュッセウスを七年間とどめたニンフです。不死を約束しましたが、オデュッセウスは故郷を選びました。ゼウスの命で、舟を作る道具を与え、送り出しました。",
-"secs": [],
+"secs": [["オギュギア島のニンフ","カリュプソは、オギュギア島に住んだニンフです。一般にアトラスの娘とされますが、ほかの親（プレイオネ、オケアノスとテテュス、ヘリオスとペルセ）も挙げられます。ホメロス『オデュッセイア』で、オデュッセウスを、七年間、島にとどめました。"],["別れ","留まれば不死にすると約束しましたが、オデュッセウスは、家に帰ることを選びました。ゼウスが、使者ヘルメスを通じて、解放するよう伝え、カリュプソは、斧、錐、手斧と、酒、パン、衣、材料を与え、順風で送り出しました。"],["心に寄せて","引き留めたい気持ちと、相手の願いを尊重する決断の、二つが描かれます。別れの場面の切なさを、静かに思わせます。"]],
 "rel": [["ゆかりの存在",[["オデュッセウス","とどめた英雄","odysseus"],["ヘルメス","解放を伝えた使者神","hermes"]]]],
 "src": "ホメロス『オデュッセイア』、英語版Wikipedia「Calypso (mythology)」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange and black, meander border, The nymph Calypso in a grotto on an island offering a cup to Odysseus who gazes sadly toward the sea, lush vines, original design not based on any manga, anime, film or game, no text. --ar 3:4",
