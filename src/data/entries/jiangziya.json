@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "周の文王に、直針で釣りをしているところを見出された軍師です。牧野の戦いで周軍を率い、殷を倒しました。のちの小説『封神演義』では、倒れた者たちを神に封じる英雄として描かれます。",
 "secs": [],
-"rel": [],
+"rel": [["ゆかりの存在",[["妲己","中国の伝説","daji"]]]],
 "src": "『史記』、英語版Wikipedia「Jiang Ziya」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Chinese ink painting and gongbi style, vermilion, jade green and gold on silk, auspicious cloud borders, An old man fishing with a straight hook above the water by the Wei River, King Wen approaching on a chariot behind him, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵"],[]],
