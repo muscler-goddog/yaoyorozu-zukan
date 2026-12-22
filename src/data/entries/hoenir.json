@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "北欧神話の神で、オーディンとともに最初の人間アスクとエムブラに命を吹きこんだ三柱の一人とされます。アース神族とヴァン神族が和平を結んだとき、人質としてヴァン神族のもとへ送られましたが、ミーミルの助言がないと何も決められなかったと語られます。",
 "secs": [["北欧神話","北欧神話は、13世紀アイスランドの『エッダ』などで伝えられています。"]],
-"rel": [["ゆかりの存在",[["オーディン","兄弟とされる","odin"],["ミーミル","ともに人質となった","mimir"]]]],
+"rel": [["ゆかりの存在",[["オーディン","兄弟とされる","odin"],["ミーミル","ともに人質となった","mimir"],["メイリ","世界の神話","meili"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, ヘーニル, Norse mythological figure, 沈黙, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵"],["迷い"]],
