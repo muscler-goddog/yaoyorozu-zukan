@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "イタカの王で、ホメロスの『オデュッセイア』の主人公です。「機略のオデュッセウス」と呼ばれ、トロイアの木馬の計略を考えました。トロイア戦争のあと、十年かけて帰郷し、ポリュペモスの目を潰し、キルケの魔法に耐えました。故郷では、求婚者たちを倒し、妻ペネロペイアに本人かどうか、寝台で確かめられました。",
 "secs": [["知略の英雄","オデュッセウスは、イタカの、王で、トロイア戦争で、木馬の、策を、立てた、知将です。ホメロスの、叙事詩『オデュッセイア』は、戦後、十年にわたる、帰国の、旅を、描きます。"],["旅の試練","一つ目の、巨人キュクロプスの、洞窟、魔女キルケ、セイレンの、歌、スキュラと、カリュブディスなど、数々の、試練を、機知で、乗り越え、故郷へ、戻ります。"],["心に寄せて","遠回りでも、帰るべき場所を、忘れない、旅の、物語は、迷った時に、自分の、根を、思い出す、手がかりに、なります。"]],
-"rel": [["ゆかりの存在",[["キルケ","豚に変えた魔女","circe"],["セイレン","船で通り過ぎた怪物","siren"],["キュクロプス","目を潰した相手の種族","cyclops"],["ヘルメス","草モーリュを授けた神","hermes"],["アガメムノン","ギリシャの人物","agamemnon"],["ペネロペイア","妻","penelope"],["テイレシアス","ギリシャの人物","tiresias"],["ヘカベ","ギリシャの人物","hecuba"],["アンドロマケ","ギリシャの人物","andromache"],["ピロクテテス","ギリシャの人物","philoctetes"],["アイアス","ギリシャの人物","ajax_telamon"],["ネオプトレモス","ギリシャの人物","neoptolemus"]]]],
+"rel": [["ゆかりの存在",[["キルケ","豚に変えた魔女","circe"],["セイレン","船で通り過ぎた怪物","siren"],["キュクロプス","目を潰した相手の種族","cyclops"],["ヘルメス","草モーリュを授けた神","hermes"],["アガメムノン","ギリシャの人物","agamemnon"],["ペネロペイア","妻","penelope"],["テイレシアス","ギリシャの人物","tiresias"],["ヘカベ","ギリシャの人物","hecuba"],["アンドロマケ","ギリシャの人物","andromache"],["ピロクテテス","ギリシャの人物","philoctetes"],["アイアス","ギリシャの人物","ajax_telamon"],["ネオプトレモス","ギリシャの人物","neoptolemus"],["ディオメデス","トロイア戦争","diomedes"],["ネストル","トロイア戦争","nestor"]]]],
 "src": "ホメロス『オデュッセイア』『イリアス』、英語版Wikipedia「Odysseus」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Odysseus, the cunning Greek king bound to a ship's mast hearing the sirens with wax-plugged crew rowing in a stormy sea, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","変化・再生"],["おごり"]],

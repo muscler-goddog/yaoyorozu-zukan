@@ -4029,6 +4029,12 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "maahes":()=>kz("maahes","#0c0a08","#3a2c1c","#f8ecd8","獅"),
 "mafdet":()=>kz("mafdet","#0c0a08","#3a2c1c","#f8ecd8","豹"),
 "shed":()=>kz("shed","#0c0a08","#3a2c1c","#f8ecd8","救"),
-"ihy":()=>kz("ihy","#0c0a08","#3a2c1c","#f8ecd8","楽")
+"ihy":()=>kz("ihy","#0c0a08","#3a2c1c","#f8ecd8","楽"),
+"patroclus":()=>kz("patroclus","#0c0a08","#3a2c1c","#f8ecd8","友"),
+"diomedes":()=>kz("diomedes","#0c0a08","#3a2c1c","#f8ecd8","盾"),
+"nestor":()=>kz("nestor","#0c0a08","#3a2c1c","#f8ecd8","老"),
+"briseis":()=>kz("briseis","#0c0a08","#3a2c1c","#f8ecd8","賞"),
+"pirithous":()=>kz("pirithous","#0c0a08","#3a2c1c","#f8ecd8","友"),
+"meleager":()=>kz("meleager","#0c0a08","#3a2c1c","#f8ecd8","薪")
 };
 
