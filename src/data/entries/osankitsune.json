@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "美女に化けて、妻や恋人のいる男に言い寄ってくる狐の妖怪で、西日本、とくに中国地方に多く伝わります。痴話げんかを好み、嫉妬深いとされます。一方、広島市の江波に住んでいたおさん狐は、500匹の眷属を従え、決して人を殺めない風格のある狐として地元で愛され、いまも小さな祠にまつられています。",
-"secs": [],
+"secs": [["姿と分布","おさん狐（おさんわ狐）は、美女に化けて、妻帯者や恋人のいる男に言い寄る狐の妖怪です。西日本、特に中国地方に多く伝わります。"],["性格と各地の話","痴話喧嘩を好み、嫉妬深く、執念深い性格だとされます。浮気相手を蔑んで「女狐」と呼ぶ言い方は、この妖怪が発祥とされます。鳥取には、化かされかけた男に正体を暴かれ、見逃された後も男を恐れ続けたという話が伝わります。"],["心に寄せて","嫉妬や執着といった気持ちを、狐の姿に託して語ったと読めます。自分の心の中の揺れを、少し離れて眺めるきっかけにもなります。"]],
 "rel": [["ゆかりの存在",[["九尾の狐","同じく美女に化ける狐","kyubi"],["狐火","狐が灯すとされる火","kitsunebi"]]]],
 "src": "各地の民話（鳥取県・広島県・大阪府など）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Osan Kitsune, a beautiful woman in an Edo-period kimono with a sly smile, her shadow on a paper screen showing a fox, lantern-lit evening street, original design not based on any manga, anime, film or game, no text. --ar 3:4",

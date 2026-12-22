@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "川などの水辺に現れる、女の姿の妖怪です。大分県の中津地方では、水面を飛ぶように歩いてくる、または水から飛び上がって橋の上に立つ美女とされます。高知県の檮原町では、糸枠をまく見知らぬ美女として現れ、男が化け物と感じて糸枠を斬ると、女は水辺に飛び込んで消えました。後に「糸切り刀では私を斬れません」と言って現れ、男が友人から借りた刀で斬ると、川姫だったといいます。福岡県の築上郡では、若い男が心惹かれると精気を吸い取られるといい、年寄りが戒めの合図をして、若者が下を向いて息を殺せば逃れられるとされます。",
-"secs": [],
+"secs": [["姿と分布","川姫は、高知県高岡郡、福岡県築上郡、大分県中津地方などに伝わる、水辺に現れる女の妖怪です。若い男の精気を吸うとされます。"],["各地の話","福岡では、水車小屋のそばに若者が集まっていると現れ、年寄りが合図をして、若者がすぐ下を向き息を殺せば災いを逃れるといいます。高知の檮原町には、雨の夜に糸枠を巻く美女に出会い、刀で糸枠を斬ると笑いながら水辺へ消えた、という話が残ります。"],["心に寄せて","水辺の危うさを、美しい女性の姿に重ねて戒めた昔の人の知恵が感じられます。美しいものに、むやみに近づきすぎない慎重さを思わせます。"]],
 "rel": [],
 "src": "水野葉舟「妖怪名彙」、松谷みよ子ほか『土佐の伝説』、日本語版Wikipedia「川姫」。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Japanese yokai painting in the style of Edo-period ukiyo-e and Toriyama Sekien, ink and muted mineral colors, eerie but gentle, Kawahime, a beautiful woman winding thread on a reel at a riverbank at dusk, a young man hesitating nearby, ukiyo-e style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

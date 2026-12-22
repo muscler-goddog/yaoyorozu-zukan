@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "香川県に伝わる妖怪で、夜道を歩いていると綿のようなやわらかいものが足にまとわりつき、思うように歩けなくなるといいます。姿ははっきりとは見えず、狸のしわざとも考えられました。夜道で足が急に重くなるふしぎな体験を表したものです。",
-"secs": [],
+"secs": [["姿と振る舞い","足まがりは、香川県高松市やさぬき市などの四国に伝わる妖怪です。夜道を歩いていると、綿のようなものが足にまとわりつき、歩けなくなるとされ、「まがり」は「まとわりつく」を意味する方言です。"],["各地の話","狐狸のたぐいという説が強く、姿を見ることはできないといいます。振り払うと松の根に変わったという話や、丸亀市では糸状のもの、まんのう町では鞠状のものが転がってきて、蹴るたびに大きくなったという話があります。"],["心に寄せて","夜道で何かに足を取られる不安を、話として語った人々の気持ちが伝わります。急がず、足元を見て歩く大切さを思わせます。"]],
 "rel": [["ゆかりの存在",[["化け狸","正体とされる狸の妖怪","bakedanuki"],["袖引小僧","同じく道で人を引きとめる妖怪","sodehikikozo"]]]],
 "src": "香川県の民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Ukiyo-e inspired yokai painting with muted colors, eerie but not gory, Ashimagari, soft cotton-like wisps curling around a traveler's ankles on a dark country road in Shikoku, original design not based on any manga, anime, film or game, no text. --ar 3:4",
