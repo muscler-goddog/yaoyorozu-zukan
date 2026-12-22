@@ -15,7 +15,7 @@
 "cards": [["浄","清らかな水","天の水をもたらす","#4a8ab0"],["健","健康","心と体","#3f9b3a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "1142年の大嘗祭で奏上され『台記』別記に残る「中臣寿詞」では、天忍雲根神が天の二上に上り、神々から授けられた天上の水（天つ水）を地上にもたらし、天皇の食事の水としたと語られます。春日大社では、1003年に本社の第四殿に現れたと伝わる御子神として「若宮」と呼ばれ、1135年に今の場所に社殿が建てられました。翌年、飢饉や疫病がおさまるよう祈って始められた「春日若宮おん祭」は、今も毎年12月に続いています。本地仏は文殊菩薩などとされました。",
-"secs": [],
+"secs": [["系譜と社","天押雲根命（あめのおしくもねのみこと）は、天児屋命の子で、天種子命の父とされる神です（中臣氏の系図）。天忍雲根神、春日若宮とも呼ばれ、春日大社の若宮神社に祀られます。"],["祭り","若宮神社の社殿は1135年に建てられ、翌1136年から、春日若宮おん祭が毎年12月に続いています。天上の清らかな水をもたらしたとも伝えられます。"],["心に寄せて","900年近く続く祭りは、人々の祈りの積み重ねです。続けることの力を、静かに感じさせます。"]],
 "rel": [["ゆかりの存在",[["天児屋命","父","amenokoyane"],["天種子命","子","amenotaneko"],["春日権現（春日大明神）","春日の神々","kasuga"],["春日曼荼羅","若宮として描かれる","kasugamandara"],["文殊菩薩","本地仏とされた","monju"]]]],
 "src": "「中臣寿詞」（『台記』別記）、春日大社の由緒、観光庁多言語解説「春日大社 若宮神社」、JAANUS「Kasuga mandara」。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, a young kami in white ancient court robes holding a vessel of pure heavenly water, descending on drifting clouds above a forest shrine, gentle face, pale blue and white, original design not based on any manga, anime, film or game, no text. --ar 3:4",

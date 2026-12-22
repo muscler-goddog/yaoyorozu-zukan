@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『延喜式』に収められた祝詞「出雲国造神賀詞」で、大国主神がその御魂を飛鳥の神奈備（かんなび）に置き、天皇の近くの守り神にしたと語られる神です。大物主櫛𤭖玉命・阿遅須伎高孫根乃命・事代主命とともに皇室を守る神とされます。『古事記』『日本書紀』には登場せず、出自はわかっていません。神社では女神とされています。",
-"secs": [],
+"secs": [["出典と社","賀夜奈流美命（かやなるみのみこと）は、『延喜式』の祝詞「出雲国造神賀詞」に、飛鳥の神奈備にまつられ、皇室を守る神として登場します。加夜奈留美命、賀屋鳴比女の表記もあります。"],["祀られる社","奈良県明日香村の飛鳥坐神社、加夜奈留美命神社に祀られます。大和の土地と出雲の神々のつながりを示す神の一柱です。"],["心に寄せて","遠い土地の神が、大切な場所を守るために迎えられたという物語は、離れた人々のつながりを思わせます。"]],
 "rel": [["ゆかりの神",[["大国主命","御魂を置いた神","okuninushi"],["事代主神","ともに守り神とされた神","kotoshironushi"],["阿遅鉏高日子根神","ともに守り神とされた神","ajisuki"]]]],
 "src": "『延喜式』（927年）「出雲国造神賀詞」、『日本三代実録』（901年）。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Kayanarumi, a serene goddess dwelling in the sacred grove of Asuka hills, guarding an ancient palace, soft spring mist, original design not based on any manga, anime, film or game, no text. --ar 3:4",

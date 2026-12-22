@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "太玉命の后神で、忌部氏の祖神の一柱とされる女神です。千葉県館山市の洲崎神社・洲宮神社にまつられ、『続日本後紀』や『日本三代実録』などの国の歴史書にも名が見えます。『延喜式』神名帳では天比理乃咩命と書かれています。",
-"secs": [],
+"secs": [["神名と家系","天比理刀咩命（あめのひりとめのみこと）は、太玉命（布刀玉命）の妻で、忌部氏の祖神の一柱とされます。『延喜式』神名帳には、天比理乃咩命の名で見え、洲ノ神とも呼ばれます。"],["祀られる社と記録","千葉県館山市の洲崎神社、洲宮神社の祭神です。『続日本後紀』『日本三代実録』などの史書に、位を授かった記録があります。"],["心に寄せて","海に面した土地の守り神として、長く祀られてきました。暮らしの場所の神様に、静かに手を合わせたくなります。"]],
 "rel": [["ゆかりの神",[["布刀玉命","夫","futodama"],["天富命","夫の孫","amenotomi"]]]],
 "src": "『続日本後紀』（869年）、『日本三代実録』（901年）、『延喜式』神名帳（927年）。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Amenohiritome, a dignified sea goddess standing on a cape at the tip of the Boso peninsula, torii gate facing the ocean at dawn, original design not based on any manga, anime, film or game, no text. --ar 3:4",

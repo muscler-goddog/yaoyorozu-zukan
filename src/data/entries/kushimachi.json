@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"],["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "鹿の骨を焼いてそのひびで占う太占（ふとまに）をつかさどる神です。『古事記』『日本書紀』などには登場しませんが、『延喜式』神名帳に大和国の天香山坐櫛真命神社の名が見え、もとの名は大麻等乃知神とされます。天児屋命の別名とする説もあります。",
-"secs": [],
+"secs": [["神名と社","櫛真智命（くしまちのみこと）は、太占（ふとまに）という古い占いをつかさどる神で、もとの名は大麻等乃知神（おおまとのちのかみ）とされます。『延喜式』神名帳の天香山坐櫛真命神社に見えます。"],["祀られる社","奈良県橿原市の天香山神社、東京都稲城市の大麻止乃豆乃天神社、青梅市の武蔵御嶽神社などに祀られます。"],["心に寄せて","占いは、未来を知るためだけでなく、迷う心を整える時間でもありました。立ち止まって考える大切さを思わせます。"]],
 "rel": [["ゆかりの神",[["天児屋命","同じ神とする説がある","amenokoyane"]]]],
 "src": "『延喜式』神名帳（927年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Kushimachi, a wise deity of divination reading cracks on a heated deer shoulder blade before a sacred mountain fire, mysterious smoke, original design not based on any manga, anime, film or game, no text. --ar 3:4",

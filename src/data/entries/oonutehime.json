@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『古事記』の国生みで、小豆島の別名として登場する神です。小豆島では島の魂（しまたま）の神としてまつられています。「ぬて」は銅鐸のことで、島からは実際に銅鐸が出土しています。",
-"secs": [],
+"secs": [["国生みの中で","大野手比売（おおのてひめ）は、『古事記』の国生みで、伊邪那岐命と伊邪那美命が生んだ小豆島の別名とされます。名の「ぬて」は、銅鐸のこととされます。香川県小豆島の阿豆枳島神社、大野手姫神社に、ゆかりが伝わります。"],["心に寄せて","島が一柱の女神として語られる点に、土地を生き物のように感じる感性が表れています。暮らす土地に親しみを持つきっかけになります。"]],
 "rel": [["ゆかりの神",[["伊邪那岐命","親","izanagi"],["伊邪那美命","親","izanami"]]]],
 "src": "『古事記』（712年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Oonutehime, an island goddess holding an ancient bronze bell over the green island of Shodoshima in the Seto Inland Sea, original design not based on any manga, anime, film or game, no text. --ar 3:4",

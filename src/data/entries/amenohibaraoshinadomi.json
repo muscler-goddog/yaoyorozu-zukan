@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『古事記』の、須佐之男命から大国主神をへて続く神々の系譜（十七世神）に、名前が出てくる神です。大国主神の八代あとにあたります。『古事記』では名前と系譜だけが記され、どんなことをしたかは語られていません。名は「天の神聖な原から吹く偉大な風の神霊」と解されますが、「日腹」を地名とみる説もあります。",
-"secs": [],
+"secs": [["系譜と名","天日腹大科度美神（あめのひばらおおしなどみのかみ）は、『古事記』の系譜で、大国主神の八世の孫とされる神です。遠津山岬多良斯神の父にあたります。"],["名の意味とゆかり","名は、「天の神聖な原から吹く偉大な風の神霊」と解されます。日原神社には、この地で生まれたという伝えがあります。"],["心に寄せて","風は目に見えませんが、確かに季節を運びます。名に込められた風の気配を、そっと感じ取りたくなります。"]],
 "rel": [["ゆかりの神",[["遠津山岬多良斯神","子","tootsuyamasakitarashi"],["大国主命","祖先","okuninushi"]]]],
 "src": "『古事記』（712年）。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Amenohibara-oshinadomi, a wind spirit sweeping across a wide sacred plain under a bright sky, grasses bending in the breeze, original design not based on any manga, anime, film or game, no text. --ar 3:4",
