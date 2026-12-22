@@ -4035,6 +4035,12 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "nestor":()=>kz("nestor","#0c0a08","#3a2c1c","#f8ecd8","老"),
 "briseis":()=>kz("briseis","#0c0a08","#3a2c1c","#f8ecd8","賞"),
 "pirithous":()=>kz("pirithous","#0c0a08","#3a2c1c","#f8ecd8","友"),
-"meleager":()=>kz("meleager","#0c0a08","#3a2c1c","#f8ecd8","薪")
+"meleager":()=>kz("meleager","#0c0a08","#3a2c1c","#f8ecd8","薪"),
+"polyphemus":()=>kz("polyphemus","#0c0a08","#3a2c1c","#f8ecd8","目"),
+"telemachus":()=>kz("telemachus","#0c0a08","#3a2c1c","#f8ecd8","息"),
+"calypso_ogygia":()=>kz("calypso_ogygia","#0c0a08","#3a2c1c","#f8ecd8","島"),
+"nausicaa":()=>kz("nausicaa","#0c0a08","#3a2c1c","#f8ecd8","洗"),
+"peleus":()=>kz("peleus","#0c0a08","#3a2c1c","#f8ecd8","婿"),
+"procrustes":()=>kz("procrustes","#0c0a08","#3a2c1c","#f8ecd8","寝台")
 };
 
