@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "『イリアス』で、アキレウスの戦利品でしたが、アガメムノンに取られたことで、アキレウスの怒りと戦線離脱を招きました。パトロクロスの死後、アキレウスのもとへ返されました。",
-"secs": [],
+"secs": [["『イリアス』の中で","ブリセイスは、ホメロス『イリアス』の重要人物で、リュルネッソス出身のブリセウスの娘です。アカイア軍がリュルネッソスを攻め、夫ミュネスが殺された後、戦利品としてアキレウスに与えられました。"],["争いの種","アガメムノンが、自分の捕虜クリュセイスを返すことになり、その補償としてブリセイスを取り上げました。アキレウスは怒って口論になり、戦いから退いたため、ギリシャ軍は苦しみました。アキレウスは、ブリセイスの返還を含むアガメムノンの申し出を、パトロクロスが死ぬまで拒みました。オデュッセウスが説得し、アキレウスが戦いに戻ったとき、ブリセイスは返されました。"],["心に寄せて","大きな争いの中心にいながら、自分の意思を語る場面の少ない人物です。戦いの陰で、名前のまま語られない人々のことを、思わせます。"]],
 "rel": [["ゆかりの存在",[["アキレウス","戦利品を得た英雄","achilles"],["アガメムノン","奪った王","agamemnon"]]]],
 "src": "ホメロス『イリアス』、英語版Wikipedia「Briseis」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange and black, meander border, Briseis led away in a veil by heralds from Achilles' tent while he sits grieving, Agamemnon's men beside her, original design not based on any manga, anime, film or game, no text. --ar 3:4",
