@@ -16,7 +16,7 @@
 "cards": [["涼","折諸熱悩","心の蓋を除く","#5a7aa0"],["安","心の安らぎ","おだやかに","#3f9b8a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "煩悩による燃えるような苦しみ（熱悩）をくだいて取り除く菩薩です。胎蔵曼荼羅では、除蓋障菩薩を中心とする除蓋障院に並ぶ菩薩の一人です。",
-"secs": [],
+"secs": [["位置と姿","折諸熱悩菩薩（しゃくしょねつのうぼさつ）は、胎蔵曼荼羅の除蓋障院に描かれる菩薩です。名は、燃えるような悩みをくだき、心を涼やかにする菩薩を意味します。熱くなった頭を、少し冷ます時間をつくりたくなります。"]],
 "rel": [["胎蔵曼荼羅のほとけ",{"$ref":"RTAIZO"}],["ゆかりの存在",[["除蓋障菩薩","除蓋障院の中心","jogaisho"],["胎蔵曼荼羅","描かれる曼荼羅","taizokai"]]]],
 "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, 折諸熱悩菩薩, calm compassionate face, blue and gold palette, original design not based on any manga, anime, film or game, no text. --ar 3:4",

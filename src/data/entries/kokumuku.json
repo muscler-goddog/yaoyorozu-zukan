@@ -16,7 +16,7 @@
 "cards": [["空","澄んだ心","けがれのない智慧","#5a8ac0"],["厄","厄除け","災いを遠ざける","#5a6a8a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "金剛薩埵を中心とする金剛手院に描かれる菩薩の一人で、虚空（大空）のようにけがれのない心と、金剛杵が表すかたい智慧を合わせもつとされます。台帳では「虚空無垢菩薩」として挙がっていた尊です。",
-"secs": [],
+"secs": [["位置と姿","虚空無垢持金剛菩薩（こくうむくじこんごうぼさつ）は、胎蔵曼荼羅の金剛手院に描かれる菩薩で、金剛杵を持物とします。名は、空のようにけがれのない、金剛杵をもつ菩薩を意味します。広い空のように、とらわれない心を思わせます。"]],
 "rel": [["胎蔵曼荼羅のほとけ",{"$ref":"RTAIZO"}],["ゆかりの存在",[["金剛薩埵","金剛手院の中心","kongosatta"],["金剛杵","持物","vajra"],["胎蔵曼荼羅","描かれる曼荼羅","taizokai"]]]],
 "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, a bodhisattva holding a vajra, clear sky-like serenity, blue and gold palette, original design not based on any manga, anime, film or game, no text. --ar 3:4",
