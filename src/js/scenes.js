@@ -3986,6 +3986,11 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "harishchandra":()=>kz("harishchandra","#040e08","#1a4a2a","#c8f0d8","真"),
 "nachiketa":()=>kz("nachiketa","#040e08","#1a4a2a","#c8f0d8","問"),
 "ekalavya":()=>kz("ekalavya","#040e08","#1a4a2a","#c8f0d8","弓"),
-"utnapishtim":()=>kz("utnapishtim","#0c0a08","#3a2c1c","#f8ecd8","舟")
+"utnapishtim":()=>kz("utnapishtim","#0c0a08","#3a2c1c","#f8ecd8","舟"),
+"dhritarashtra":()=>kz("dhritarashtra","#040e08","#1a4a2a","#c8f0d8","盲"),
+"shakuni":()=>kz("shakuni","#040e08","#1a4a2a","#c8f0d8","賭"),
+"vidura":()=>kz("vidura","#040e08","#1a4a2a","#c8f0d8","諫"),
+"dasharatha":()=>kz("dasharatha","#040e08","#1a4a2a","#c8f0d8","王"),
+"kaikeyi":()=>kz("kaikeyi","#040e08","#1a4a2a","#c8f0d8","願")
 };
 
