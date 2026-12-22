@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "古代エジプトの猫科の女神で、チーターの皮をまとい、蛇とサソリの咬み傷から守ります。ラーを毒蛇から守り、蛇を殺す者として『ピラミッド・テキスト』に出ます。法的な正義や処刑とも結びついたかもしれません。",
-"secs": [],
+"secs": [["神としての姿","マフデトは、古代エジプト宗教の女神で、蛇やサソリから王を守る、猫科の神です。第一王朝、特にデン王の治世に重要でした。しばしばチーターの皮をまとい、美術では、猫科動物またはマングースとして現れます。"],["守護と正義","『ピラミッド・テキスト』で、毒蛇から、ラーを守り、蛇を殺す者とされ、王の部屋や聖なる場所を守ります。法的な正義や死刑の神格化だったかもしれません。"],["心に寄せて","毒蛇やサソリは、身近な危険でした。見えない危険から守られたいという願いが、女神の姿に託されています。"]],
 "rel": [["ゆかりの存在",[["ラー","守った神","ra"],["シュー","兄弟とされる神","shu"]]]],
 "src": "『ピラミッド・テキスト』、英語版Wikipedia「Mafdet」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Egyptian tomb painting and papyrus style, lapis blue, turquoise, gold and red ochre, hieroglyphic borders, The goddess Mafdet in a cheetah skin attacking a cobra that rises toward the pharaoh's chamber, hieroglyph panel behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
