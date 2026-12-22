@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "夫の死を知り、涙で万里の長城の一部を崩したと伝わる女性です。後世の版では、皇帝は秦の始皇帝で、彼女は皇帝を罵って、川に身を投げます。",
-"secs": [],
+"secs": [["伝説の中で","孟姜女は、中国の伝説で、涙で、万里の長城の一部を崩したとされる女性です。最古の種は、『左伝』の逸話で、夫は杞梁（のちの版では万喜良）、皇帝は、後世の版では秦の始皇帝とされます。"],["広がり","民間の秦代の版では、長城の工事で亡くなった夫を探し、始皇帝を厳しく責める物語になります。『左伝』の逸話は、もっと素朴な形でした。"],["心に寄せて","夫を思う涙が、巨大な城壁をも崩すという物語は、大きな工事の裏で犠牲になった人々への、庶民の思いを映しています。"]],
 "rel": [],
 "src": "『左伝』、英語版Wikipedia「Meng Jiangnu」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Chinese ink painting and gongbi style, vermilion, jade green and gold on silk, auspicious cloud borders, Meng Jiangnu weeping before a collapsing section of the Great Wall, a bundle of winter clothes at her feet, mountains behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",

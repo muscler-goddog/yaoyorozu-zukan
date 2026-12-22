@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "周の文王に、直針で釣りをしているところを見出された軍師です。牧野の戦いで周軍を率い、殷を倒しました。のちの小説『封神演義』では、倒れた者たちを神に封じる英雄として描かれます。",
-"secs": [],
+"secs": [["人物","太公望（姜子牙）は、周の文王に見出された軍師です。「太公望」は、文王が与えた称号で、祖父（古公亶父）の予言の夢に由来します。文王が出会ったとき、まっすぐな針で釣りをしていたと語られ、のちの伝説では、針なしで釣ったとされます。"],["功績","文王が渭水で狩りの最中に見つけ、宰相と師にしました。牧野の戦いで周軍を率いて、殷の支配を終えます。のちに斉の地に封じられ、営丘（現在の山東省臨淄）に座した、姜斉の最初の君主です。"],["書物と小説","『六韜』は、文王と武王への教えを記した書で、『武経七書』の一つです。『封神演義』では、主要な英雄として、妲己の宿敵になり、倒れた者たちを神に封じます。"],["心に寄せて","時を待ち、機会が来たときに力を発揮する姿は、焦らず準備を続けることの大切さを思わせます。"]],
 "rel": [["ゆかりの存在",[["妲己","中国の伝説","daji"]]]],
 "src": "『史記』、英語版Wikipedia「Jiang Ziya」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Chinese ink painting and gongbi style, vermilion, jade green and gold on silk, auspicious cloud borders, An old man fishing with a straight hook above the water by the Wei River, King Wen approaching on a chariot behind him, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "春秋時代の腕利きの大工で、雲梯などを作ったと伝わります。のちに建築業者と請負人の守護神として敬われ、中国の民間信仰で、大工と石工の神として祀られます。",
-"secs": [],
+"secs": [["人物","魯班（ろはん）は、春秋時代（紀元前507〜444年ごろ）の人物で、腕利きの大工、建築家、構造技術者、発明家とされます。公輸般、公輸依智などの別名があります。"],["伝承と信仰","可動式で、重りで釣り合いを取る攻城はしご「雲梯」を作ったとされ、『墨子』の第49章・第50章（公輸）が、これらの話の初期の文献です。建築業者と請負人の守護神として敬われ、中国の民間信仰で、大工と石工の神です。水仙五王の一人として、船乗りが祈ることもあります。"],["心に寄せて","道具と技を磨く人への尊敬が、神として祀る形になりました。ものづくりに携わる人の手を、あらためて大切に思わせます。"]],
 "rel": [],
 "src": "『墨子』公輸篇、英語版Wikipedia「Lu Ban」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Chinese ink painting and gongbi style, vermilion, jade green and gold on silk, auspicious cloud borders, Lu Ban the master carpenter with a saw and a wooden cloud-ladder blueprint beside a half-built pavilion, workers beneath, original design not based on any manga, anime, film or game, no text. --ar 3:4",
