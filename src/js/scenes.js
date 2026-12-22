@@ -4024,6 +4024,11 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "paul_bunyan":()=>kz("paul_bunyan","#0c0a08","#3a2c1c","#f8ecd8","斧"),
 "john_henry":()=>kz("john_henry","#0c0a08","#3a2c1c","#f8ecd8","槌"),
 "sundiata":()=>kz("sundiata","#0c0a08","#3a2c1c","#f8ecd8","獅"),
-"shaka_zulu":()=>kz("shaka_zulu","#0c0a08","#3a2c1c","#f8ecd8","槍")
+"shaka_zulu":()=>kz("shaka_zulu","#0c0a08","#3a2c1c","#f8ecd8","槍"),
+"onuris":()=>kz("onuris","#0c0a08","#3a2c1c","#f8ecd8","槍"),
+"maahes":()=>kz("maahes","#0c0a08","#3a2c1c","#f8ecd8","獅"),
+"mafdet":()=>kz("mafdet","#0c0a08","#3a2c1c","#f8ecd8","豹"),
+"shed":()=>kz("shed","#0c0a08","#3a2c1c","#f8ecd8","救"),
+"ihy":()=>kz("ihy","#0c0a08","#3a2c1c","#f8ecd8","楽")
 };
 
