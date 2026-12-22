@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "モンゴルのゲル（遊牧民の住まい）の中心にある炉の火の女神です。火は家族の命と家系を表すものとされ、刃物を火に向けたり、ごみを火に入れたりしてはいけないと戒められてきました。旧暦の年の終わりには、羊の胸の肉や酒を火に捧げて家の繁栄を祈る火の祭りが行われます。",
-"secs": [],
+"secs": [["信仰","オド・エジェンは、モンゴルの家の炉の火の女神で、名は「火の主」を意味します。モンゴルやブリヤートなどで信仰され、旧暦12月の「火の祭り（ガル・タヒル）」に敬われます。"],["決まり","火に刃物を向けたり、ごみを入れたりしない、という決まりがあります。日常の振る舞いが、神への敬意に直結しています。台所や暖炉の火を大切にすることは、暮らしそのものを大切にすることです。"]],
 "rel": [["ゆかりの存在",[["アペフチカムイ","アイヌの火の女神","apefuchi"],["ヘスティア","ギリシャのかまどの女神","hestia"]]]],
 "src": "モンゴル・ブリヤートの民俗資料、火の祭りの祈祷文。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Painting inspired by Central Asian steppe art and shamanic traditions, Od Ezhen, a hearth fire goddess glowing at the center of a Mongolian ger, offerings of fat and milk, family around, original design not based on any manga, anime, film or game, no text. --ar 3:4",

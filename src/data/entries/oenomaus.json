@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ピサの王で、ヒッポダメイアの父です。娘婿に殺されるという予言を恐れ、求婚者に戦車競走を課して、負けた十八人を殺しました。ペロプスが、ポセイドンの助けと、車軸の細工で勝ち、オイノマオスは、馬に引きずられて死にました。",
-"secs": [],
+"secs": [["物語の中で","オイノマオスは、ギリシャ神話で、ピサの王で、娘ヒッポダメイアの父です。主な伝承では、アレスの子とされます。娘婿に殺されるという予言があり、求婚者に戦車競走を課しました。"],["ペロプスとの競走","ペロプスが、ポセイドンの助けと、御者ミュルティロスの協力で、勝ちました。オイノマオスは、車輪が外れ、事故で亡くなります。ミュルティロスの死に際の呪いが、ペロプスの子孫の一族の呪いの源になったと語られます。"],["出典","パウサニアス、エウリピデス、アポロドロス、ヒュギヌス、ピンダロス、ディオドロスなどに記されます。"],["心に寄せて","予言を恐れる気持ちが、かえって悲劇を招くことがあります。不安との付き合い方を、考えさせられる物語です。"]],
 "rel": [["ゆかりの存在",[["ペロプス","娘婿となった競走の勝者","pelops"],["アレス","父とされる神","ares"],["ポセイドン","ペロプスを助けた神","poseidon"]]]],
 "src": "パウサニアス、ピンダロス、英語版Wikipedia「Oenomaus」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, King Oenomaus in a racing chariot with a wheel flying off, pursuing Pelops, columns hung with skulls of suitors behind them, original design not based on any manga, anime, film or game, no text. --ar 3:4",

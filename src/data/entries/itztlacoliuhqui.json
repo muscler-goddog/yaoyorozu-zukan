@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アステカの神で、名前は「曲がった黒曜石の刃」を意味します。寒さや霜、罪に対する罰にかかわる神で、目隠しをした姿で絵文書に描かれます。テスカトリポカやショロトルと結びつけられることもあります。",
-"secs": [],
+"secs": [["神としての姿","イツトラコリウキは、アステカ神話の神で、名は「曲がった黒曜石の刃」を意味します。寒さ、霜、罪への罰を司るとされ、目隠しをした姿で描かれます。資料としては、『フィレンツェ写本』『ボルジア絵文書』などがあります。"],["心に寄せて","寒さの厳しさと、罪への報いが、一つの神に重ねられています。冬の澄んだ空気に、背筋を伸ばす気持ちを思わせます。"]],
 "rel": [["ゆかりの存在",[["テスカトリポカ","結びつけられる神","tezcatlipoca"]]]],
 "src": "『ボルジア絵文書』、日本語版Wikipedia「イツトラコリウキ」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Aztec codex-inspired mythological painting with gold and turquoise accents, Itztlacoliuhqui, a blindfolded Aztec god of cold and punishment holding a curved obsidian blade amid frost, dark blue tones, original design not based on any manga, anime, film or game, no text. --ar 3:4",

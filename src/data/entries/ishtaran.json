@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "メソポタミアの神で、エラムに近い、ティグリス川の東の都市デールの守護神です。初期王朝時代から名が知られ、神の裁き手として、「その正義は諺になった」といわれます。蛇と結びつき、半ばあるいは全身が蛇の姿で描かれたかもしれません。冥界、癒やし、天との関わりも考えられます。古バビロニアのニップルの神名表では、アヌとウラシュの子とされ、エサルハドンの碑文では、妻がシャラト・デーリとされます。使者のニラフは、息子かもしれません。デールにあるその神殿は、「国の大きな絆の家」を意味するエディムガルカラマで、アッシリア人は、住民の忠誠を確保するために、その像を何度も運び去りました。",
-"secs": [],
+"secs": [["神としての姿","イシュタランは、メソポタミアの神で、エラムに近い都市デール（ティグリス川の東）の守護神です。神の裁き手とされ、「その正義は諺になった」と伝えられます。蛇と結びつき、半ばあるいは全身が蛇の姿で描かれたかもしれません。"],["家族と神殿","古バビロニアのニップルの神名表では、アヌとウラシュの子とされ、エサルハドンの碑文では、妻はシャラト・デーリです。神殿はデールの「エディムガルカラマ（国の大きな絆の家）」で、アッシリア人は、住民の忠誠を確保するため、その像を何度も運び去りました。"],["心に寄せて","正しい裁きを願う気持ちは、いつの時代も変わりません。公平さへの祈りが、蛇の姿の神に託された物語です。"]],
 "rel": [["ゆかりの存在",[["イナンナ","姉妹とされるイシュタル","inanna"]]]],
 "src": "エサルハドンの碑文、『アン＝アヌム』、英語版Wikipedia「Ishtaran」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Mesopotamian cylinder-seal style relief with warm clay and gold accents, dignified, Ishtaran, a Mesopotamian judge god of Der with serpent-like features seated in a temple with scales of justice, original design not based on any manga, anime, film or game, no text. --ar 3:4",
