@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "『カレワラ』に登場する鍛冶の名人で、天空のおおいを鍛えたとも語られます。北の国ポホヨラの娘との結婚のため、富をもたらす不思議な宝物「サンポ」を鍛え上げました。",
 "secs": [["カレワラ","フィンランドの神話は、19世紀にエリアス・リョンロートが民間の詩を集めて編んだ叙事詩『カレワラ』などで知られています。"]],
-"rel": [["ゆかりの存在",[["ワイナミョイネン","仲間","vainamoinen"],["ロウヒ","サンポを求めた女主人","louhi"]]]],
+"rel": [["ゆかりの存在",[["ワイナミョイネン","仲間","vainamoinen"],["ロウヒ","サンポを求めた女主人","louhi"],["クッレルヴォ","カレワラ","kullervo"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, イルマリネン, Finnish Kalevala mythology figure, northern forests and lakes, サンポ, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","変化・再生"],[]],
