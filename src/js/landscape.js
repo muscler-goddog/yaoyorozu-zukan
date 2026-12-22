@@ -272,22 +272,8 @@ function arrangeEntry(e) {
     menu.append(button);
   };
   const info = book.querySelector(".dtl");
-  if (e.id === "amaterasu" && info) {
-    const story = document.createElement("section"),
-      shrines = document.createElement("section");
-    for (const [heading, body] of e.secs) {
-      const dest = /神社|信仰|遷宮/.test(heading) ? shrines : story;
-      dest.insertAdjacentHTML("beforeend", `<h2>${esc(heading)}</h2><div>${body}</div>`);
-    }
-    book.append(story, shrines);
-    add("神話", story);
-    add("基本情報", profile);
-    add("神社・信仰", shrines);
-    add("詳細・出典", info);
-  } else {
-    add("基本情報", profile);
-    add("詳細・出典", info);
-  }
+  add("基本情報", profile);
+  add("詳細・出典", info);
   add(
     e.kind === "神" || e.kind === "仏" ? "ご利益" : "エネルギー",
     book.querySelector(".gcards")?.parentElement,
