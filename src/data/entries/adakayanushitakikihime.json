@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『出雲国風土記』神門郡に、天の下をつくった大神（大国主神）の子の阿陀加夜努志多伎吉比売命がここにいるので、この地を多吉（たき）と言うようになったと記される女神です。名は「阿陀加夜の主」と「多伎吉の姫」に分けられ、意宇郡の出雲郷（あだかや）の神がのちに多伎に来て鎮座したと考えられています。",
-"secs": [],
+"secs": [["風土記の中で","阿陀加夜努志多伎吉比売命（あだかやぬしたききひめのみこと）は、『出雲国風土記』神門郡多伎郷に登場する、所造天下大神（大国主神）の娘とされる女神です。多伎郷の名の由来になりました。名は、「阿陀加夜の主、多伎吉の比売」と解されます。"],["心に寄せて","土地の名前の中に、神の名が息づいています。住んでいる土地の名前の由来を、調べてみたくなります。"]],
 "rel": [["ゆかりの神",[["大国主命","父","okuninushi"]]]],
 "src": "『出雲国風土記』（733年）。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Adakayanushi-takikihime, a graceful goddess standing beside a waterfall in coastal Izumo, white spray and green ferns, original design not based on any manga, anime, film or game, no text. --ar 3:4",

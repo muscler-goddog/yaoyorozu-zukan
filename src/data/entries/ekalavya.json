@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "『マハーバーラタ』に出るニシャダの王子です。ドローナに弟子入りを断られ、泥の像を師として一人で弓を修めましたが、アルジュナを恐れたドローナに、授業料として右の親指を求められ、差し出しました。",
-"secs": [],
+"secs": [["物語の中で","エーカラヴィヤは、『マハーバーラタ』に登場する、森や山の部族の連合ニシャダの王子で、ヒラニヤダヌス王の子です。クル族の王子たちの師ドローナは、ニシャダの生まれであることなどから、彼を弟子にしませんでした。"],["修行と親指","彼はドローナの泥の像を作り、森で一人で修行を積みました。やがてその腕前を知ったドローナは、師への授業料（グルダクシナー）として右の親指を求め、エーカラヴィヤはそれに従います。アルジュナを最高の弓の使い手にするためだったと語られます。"],["その後と現代","物語の別の箇所では、ニシャダの王になったと語られます。現代のインドでは、ダリットや部族の権利の象徴として語られることもあります。"],["心に寄せて","才能と努力があっても、生まれによって道が閉ざされる理不尽さを、この物語は問いかけます。誰かの努力が正当に報われてほしいという気持ちを、そっと確かめさせてくれます。"]],
 "rel": [["ゆかりの存在",[["ドローナ","断った師","drona"],["アルジュナ","脅威とされた弟子","arjuna"]]]],
 "src": "『マハーバーラタ』、英語版Wikipedia「Ekalavya」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Traditional Indian devotional painting, Ekalavya practicing archery in a forest before a clay statue of his teacher, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『出雲国風土記』出雲郡で、神名火山（かんなびやま）の峰にこの神の社があり、それで神名火山と呼ぶと記される神です。漆治郷（しつちのさと）に鎮座する神魂命の子・天津枳比佐可美高日子命と同じ神かとされます。名は「キヒサの地を見守る、高く照る日の御子神」の意味とされます。",
-"secs": [],
+"secs": [["風土記の中で","伎比佐加美高日子命（きひさかみたかひこのみこと）は、『出雲国風土記』出雲郡の神名火山（仏経山）の峰に、社があると記される神です。天津枳比佐可美高日子命と同じ神かとされます。漆治郷の条では、神魂命（神産巣日神）の子とされます。山の峰に社を構える姿には、高い場所へ祈りを向けた人々の気持ちが表れています。"]],
 "rel": [["ゆかりの神",[["神産巣日神","親とされる","kamimusubi"]]]],
 "src": "『出雲国風土記』（733年）。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Kihisakami-takahiko, a radiant deity on the summit of a sacred cone-shaped mountain in Izumo, watching over the plain, sunrise, original design not based on any manga, anime, film or game, no text. --ar 3:4",

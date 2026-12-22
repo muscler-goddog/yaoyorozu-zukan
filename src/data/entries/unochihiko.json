@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『出雲国風土記』に登場する海や水の神です。親の須義祢命をうらんで、北から出雲の海の水を押し上げて親の神を漂わせ、その水が届いた地が海潮（うしお）になったと語られます。楯縫郡では、湿地の水で乾飯（ほしいい）をやわらげて食べようと言い、その地を沼田と名づけたとされます。",
-"secs": [],
+"secs": [["風土記の伝承","宇能治比古命（うのぢひこのみこと）は、『出雲国風土記』の楯縫郡沼田郷、大原郡海潮郷に登場する神で、須義祢命の子とされます。海の水を押し上げて、親の神を漂わせたと伝わります。名は、海の神霊を表すとされます。"],["心に寄せて","海の勢いを、一柱の神の力として語った古い人々の感性が伝わります。海辺の暮らしの記憶を思わせます。"]],
 "rel": [["ゆかりの神",[["須義祢命","親","sugane"]]]],
 "src": "『出雲国風土記』（733年）。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Unochihiko, a young sea god pushing a great surge of ocean water inland over the hills of Izumo, powerful blue waves, original design not based on any manga, anime, film or game, no text. --ar 3:4",
