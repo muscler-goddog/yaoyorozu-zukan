@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ハウデノサウニー（イロコイ）連合を、ハイアワサらとともに築いた、大いなる平和の使者です。部族がオノンダガ湖に集まって、平和の木を植え、大いなる平和の法を宣言しました。",
-"secs": [],
+"secs": [["伝承の中で","デガナウィダは、「大いなる平和の使者」と呼ばれる、イロコイ（ハウデノサウニー）連合の創設者の一人です。伝承では、ジゴンサシーとハイアワサとともに、連合を築いたとされます。ヒューロンの生まれとする話と、オノンダガの生まれで、のちにモホークに養子に入ったとする話があります。"],["大いなる平和の法","口承の法と慣習が、16世紀以前に、連合の憲法となりました。部族はオノンダガ湖に集まり、平和の木を植え、大いなる結びの法を宣言したと語られます。連合は、イロコイ語系の六つの部族の連合で、創設の年は不確かです。学者の多くは、日食に基づく1451年を支持し、一部は1142年を支持します。"],["心に寄せて","争いの絶えない土地で、話し合いと法による平和を築いた物語です。武器を埋め、木を植えるという行いが、平和への祈りを今に伝えます。"]],
 "rel": [["ゆかりの存在",[["ハイアワサ","ともに築いた弁士","hiawatha"]]]],
 "src": "ハウデノサウニーの伝承、英語版Wikipedia「Dekanawida」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Native American wampum and woodland art style, earthy red, forest green and shell white, beadwork borders, The Great Peacemaker planting a white pine Tree of Peace at the shore of Onondaga Lake, delegates of the nations gathered, original design not based on any manga, anime, film or game, no text. --ar 3:4",

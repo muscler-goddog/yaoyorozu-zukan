@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "江戸時代の奇談集『絵本百物語』の挿絵の文章などに記された、女の病気とされる妖怪です。夜、女性が寝床につくと、部屋に入りきらないほどの巨体になり、雷や車の轟きのような大いびきをかいて寝ます。奥州の話では、家の布団10枚のうち、妻が7枚、夫が3枚を使って寝ており、色気がなく騒がしいため、夫に愛想を尽かされたといいます。結婚後に家で怠けて寝てばかりの女性を戒めるための創作とも、病気で人が妖怪化する点で、二口女やろくろ首と同じ種類とも見られます。上方落語「お玉牛」にも登場します。",
-"secs": [],
+"secs": [["姿と記録","寝肥（ねぶとり）は、奥州（青森・岩手）の伝承で、夜に寝つくと、部屋に入りきらないほど巨体になる女の妖怪です。『絵本百物語』の挿絵の文章や、『江戸諸国百物語』に見えます。雷や車の轟きのような大いびきをかくとされます。"],["奥州の話","布団10枚のうち、妻が7枚、夫が3枚を使っていた、という話があります。寝坊や怠けを戒めるための創作とも解釈されます。"],["心に寄せて","大きないびきの話には、どこか笑いを誘う温かさがあります。夜はしっかり休みたくなります。"]],
 "rel": [["ゆかりの存在",[["二口女","病で変わる女の妖怪","futakuchionna"],["ろくろ首","病で変わる女の妖怪","rokurokubi"]]]],
 "src": "『絵本百物語』『江戸諸国百物語』、日本語版Wikipedia「寝肥」。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Japanese yokai painting in the style of Edo-period ukiyo-e and Toriyama Sekien, ink and muted mineral colors, eerie but gentle, Nebutori, a huge sleeping woman overflowing a small Edo room with futons piled around her, a tiny husband squeezed at the edge, humorous ukiyo-e style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

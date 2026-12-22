@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ハウデノサウニー（イロコイ）連合を、デガナウィダとともに築いたとされる、雄弁な指導者です。五つの部族を説得して連合に加えました。ロングフェローの詩『ハイアワサの歌』は、史実のハイアワサとは関係がありません。",
-"secs": [],
+"secs": [["伝承の中で","ハイアワサは、東部五大湖地域のハウデノサウニー（イロコイ）連合を、デガナウィダ（大いなる平和の使者）とともに築いた、雄弁な指導者です。オノンダガかモホークの指導者、または両方とされ、主に伝説で知られます。デガナウィダが民族の統合を提案し、ハイアワサが、五つの部族を説得して加わらせたと語られます。"],["タドダホ","残酷なオノンダガの首長タドダホを、改心させるよう命じられました。名の「ハイアワサ」は「梳く者」の意で、タドダホの髪から蛇を梳いたことに由来するとされます。最後に首長の座を提示して、連合に加わらせました。"],["ベルトと詩","五つの部族の平和を象徴する、ワンパムの帯「ハイアワサ・ベルト」があり、ハウデノサウニーの旗に、その図柄が使われます。1855年の詩『ハイアワサの歌』は、歴史上のハイアワサと関係がなく、ロングフェローが、名をオジブワの半神マナボゾに当てたらしいとされます。"],["心に寄せて","言葉の力で、敵意を解いていく物語です。話し合いを諦めない姿勢を、静かに思わせます。"]],
 "rel": [["ゆかりの存在",[["デガナウィダ","連合を築いた平和の使者","deganawida"]]]],
 "src": "ハウデノサウニーの伝承、英語版Wikipedia「Hiawatha」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Native American wampum and woodland art style, earthy red, forest green and shell white, beadwork borders, Hiawatha holding a wampum belt before the leaders of five nations gathered around a great white pine, speaking calmly, original design not based on any manga, anime, film or game, no text. --ar 3:4",

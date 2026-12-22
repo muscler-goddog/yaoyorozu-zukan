@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ズールー王国を拡大した王です。短い刺突の槍イクルワと、牛の角の陣形を広めたとされます。一八二八年に異母兄弟に暗殺されました。ムフェカネと呼ばれる大きな動乱の時期との関わりは、議論が続きます。",
-"secs": [],
+"secs": [["歴史の中で","シャカ・ズールーは、1816〜1828年に在位した、ズールーの王で、センザンガコーナとナンディの子です。短い刺突用の槍イクルワを導入したとされますが、おそらく発明者ではありません。兵は、長いアセガイをまず投げ、接近戦でイクルワを使いました。"],["軍事と拡大","「牛の角」の陣形（「胸」が敵を押さえ、「角」が包み込み、「腰」が予備として待機する）を、発展させたとされます。1815〜1840年ごろの南部アフリカの広い戦争と、住民の移動（ムフェカネ）の時期と重なりますが、彼の役割には議論があり、死者の見積もりは大きく違います。死の時、約25万人を支配したとされます。"],["最期","1828年9月に、異母兄弟のディンガネとムハランガナに暗殺されたとする日付が多く、ディンガネが跡を継ぎました。"],["心に寄せて","英雄としても、恐れられた支配者としても語られる人物で、歴史が一面だけでは語れないことを思わせます。"]],
 "rel": [],
 "src": "ズールーの伝承、英語版Wikipedia「Shaka」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, West African griot-tradition art style, indigo, ochre and gold, geometric textile patterns, King Shaka with a short stabbing spear and a cowhide shield before Zulu warriors in a horned formation, savanna at sunset, original design not based on any manga, anime, film or game, no text. --ar 3:4",
