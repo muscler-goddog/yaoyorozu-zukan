@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "『オデュッセイア』に出るパイアケス人の王女です。海辺で洗濯をしている時、難破したオデュッセウスに会い、衣服を与え、父の家への道を教えました。のちにテレマコスと結婚したとする伝承もあります。",
-"secs": [],
+"secs": [["パイアケス人の王女","ナウシカアは、パイアケス人（スケリア）の王女で、アルキノオス王とアレテ王妃の娘です。ホメロス『オデュッセイア』第六巻で、侍女たちと海辺で洗濯をしていると、難破して裸のオデュッセウスが森から出て、助けを求めました。"],["助け","衣服を与え、父の家への道を教えました。オデュッセウスは、母の支持を得て、客人として迎えられました。のちの話として、アリストテレスとクレタのディクテュスは、テレマコスと結婚し、息子を産んだとしますが、話の版によります。"],["心に寄せて","見知らぬ人にも、落ち着いて礼を尽くす姿が印象的です。困っている人に手を差し伸べる優しさを、思わせます。"]],
 "rel": [["ゆかりの存在",[["オデュッセウス","助けた英雄","odysseus"],["テレマコス","結婚したとされる王子","telemachus"]]]],
 "src": "ホメロス『オデュッセイア』第六巻、英語版Wikipedia「Nausicaa」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange and black, meander border, Princess Nausicaa with her handmaidens washing clothes at the seashore, a naked shipwrecked Odysseus emerging from the bushes, original design not based on any manga, anime, film or game, no text. --ar 3:4",

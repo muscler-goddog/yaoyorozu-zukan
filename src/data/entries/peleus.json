@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "フティアの王で、アキレウスの父です。変身する海のニンフ、テティスを捕らえて妻にしました。婚礼には神々が集まり、招かれなかったエリスが不和の林檎を投げ入れ、トロイア戦争の発端になったと語られます。",
-"secs": [],
+"secs": [["フティアの王","ペレウスは、フティアの王で、アキレウスの父です。カリュドンの猪狩りの最中に、誤ってエウリュティオンを殺し、フティアから逃れて浄められました。兄弟テラモンとともに、イアソンのアルゴ号の乗員にも加わりました。"],["テティスとの婚礼","プロテウスの助けで、変身するテティスを捕らえ、海のニンフ、テティスと結婚しました。婚礼には、オリュンポスの多くの神々が出席し、ポセイドンが不死の馬バリオスとクサントスを贈りました。招かれなかったエリスが、不和の林檎を投げ入れ、これが、パリスの審判とトロイア戦争の原因になりました。アキレウスは、二人の子で、幼少期を生き残った唯一の子です。"],["ミュルミドーンの王","カリマコスの断片によると、イコスの墓で、「ミュルミドーンの王」として崇められました。"],["心に寄せて","人間でありながら、神の婚礼に連なった王です。出来事の小さな行き違いが、大きな物語を生む不思議を、思わせます。"]],
 "rel": [["ゆかりの存在",[["アキレウス","息子","achilles"],["テティス","妻","thetis"],["ポセイドン","馬を贈った神","poseidon"]]]],
 "src": "ホメロス『イリアス』、英語版Wikipedia「Peleus」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange and black, meander border, Peleus wrestling with the sea nymph Thetis as she changes into a lion and a serpent on the seashore, sea creatures around, original design not based on any manga, anime, film or game, no text. --ar 3:4",
