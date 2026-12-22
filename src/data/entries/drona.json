@@ -17,7 +17,7 @@
 "gnote": {"$ref":"HNOTE"},
 "lead": "『マハーバーラタ』で、クル族の王子たちに武術を教えた師です。聖仙バラドヴァージャの種が壺に落ちて生まれ、名前は「壺」を意味します。アルジュナを筆頭に、カウラヴァとパーンダヴァの王子たちを育てました。エーカラヴィヤには、右の親指を師への謝礼に求めたことでも知られます。戦の十五日目、子の死の偽りの知らせを信じて武器を置き、討たれました。",
 "secs": [["物語の中で","ドローナは『マハーバーラタ』で、パーンダヴァとカウラヴァの王子たちに武芸を教えたバラモンの師です。壺から生まれたと語られ、名は「壺」を意味する語に由来するとされます。"],["主な場面","弟子の中でもアルジュナを深く愛し、最高の弓の使い手に育てました。大戦ではカウラヴァ側の総大将の一人となり、最期はドリシュタディユムナに討たれます。息子アシュヴァッターマンが倒れたという知らせを聞いて戦意を失ったと伝えられます。"],["心に寄せて","教える人にも、立場や愛情ゆえの偏りがあります。完璧ではない師の姿を知ることは、自分の先生や自分自身を許す手がかりにもなるでしょう。"]],
-"rel": [["ゆかりの存在",[["アルジュナ","筆頭の弟子","arjuna"],["ビーマ","弟子","bhima"]]]],
+"rel": [["ゆかりの存在",[["アルジュナ","筆頭の弟子","arjuna"],["ビーマ","弟子","bhima"],["エーカラヴィヤ","神","ekalavya"]]]],
 "src": "『マハーバーラタ』、英語版Wikipedia「Drona」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style of the Mahabharata with saturated vermilion, indigo and gold leaf, Drona, the aged archery teacher with white beard and bow instructing young princes beneath a banyan tree, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵","守護"],["執着"]],
