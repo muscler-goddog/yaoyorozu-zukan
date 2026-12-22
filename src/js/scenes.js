@@ -3975,6 +3975,11 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "kullervo":()=>kz("kullervo","#0c0a08","#3a2c1c","#f8ecd8","怒"),
 "ilya_muromets":()=>kz("ilya_muromets","#0c0a08","#3a2c1c","#f8ecd8","勇"),
 "zhar_ptitsa":()=>kz("zhar_ptitsa","#0c0a08","#3a2c1c","#f8ecd8","鳥"),
-"vasilisa":()=>kz("vasilisa","#0c0a08","#3a2c1c","#f8ecd8","人形")
+"vasilisa":()=>kz("vasilisa","#0c0a08","#3a2c1c","#f8ecd8","人形"),
+"sinbad":()=>kz("sinbad","#0c0a08","#3a2c1c","#f8ecd8","航"),
+"scheherazade":()=>kz("scheherazade","#0c0a08","#3a2c1c","#f8ecd8","語"),
+"aladdin":()=>kz("aladdin","#0c0a08","#3a2c1c","#f8ecd8","灯"),
+"alibaba":()=>kz("alibaba","#0c0a08","#3a2c1c","#f8ecd8","扉"),
+"khidr":()=>kz("khidr","#0c0a08","#3a2c1c","#f8ecd8","緑")
 };
 
