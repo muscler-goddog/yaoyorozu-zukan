@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "竹原春泉の『絵本百物語（桃山人夜話）』にある怪火です。田舎道や街道、山中などで、誰かが火を焚いたように細い火が現れます。人が集まって去ったあと、あるいは遊山に出かけた人が去ったあとに現れるとされ、消えては燃え上がることを繰り返します。鬼火の一種とされ、火ではあるものの熱は出さず、周囲の木を燃やさないという解釈もあります。『諸国里人談』にある、信濃坂（神坂峠）で、囃子の音と篝火だけがあって人の姿はなかったという「森囃」の話が、元になったと考えられています。",
-"secs": [],
+"secs": [["記録と姿","野宿火（のじゅくび）は、江戸時代の奇談集『絵本百物語』にある怪火です。田舎道や街道、山中で、誰かが火を焚いたように現れる細い火で、人が集まって去った後に現れ、消えては燃え上がることを繰り返すとされます。"],["類話と解釈","本文には、木の間から覗くと、人が集まって話すような様子だという記述があり、周囲から話し声が聞こえたとする説もあります。『諸国里人談』の「森囃」を描いたものと考えられています。熱を発さず、木を燃やさないという解釈もあります。"],["心に寄せて","人の去ったあとに残る気配を、火として描いた想像力には、どこか寂しい美しさがあります。賑やかな時間のあとの静けさを、そっと思わせます。"]],
 "rel": [["ゆかりの存在",[["鬼火","同じ仲間の怪火","onibi"],["狐火","同じく野に現れる火","kitsunebi"]]]],
 "src": "『絵本百物語』『諸国里人談』、日本語版Wikipedia「野宿火」。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Japanese yokai painting in the style of Edo-period ukiyo-e and Toriyama Sekien, ink and muted mineral colors, eerie but gentle, Nojuku-bi, a thin campfire-like flame burning alone on a dark roadside in the mountains with faint distant voices, ukiyo-e style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

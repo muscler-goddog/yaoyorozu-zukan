@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "長野県の旧田口村大奈良（今の佐久市）に伝わる妖怪です。7、8歳の子どものような姿で、紐のほどけた服を着ています。小豆とぎ屋敷という屋敷に、夕方になると現れ、ほどけた服の紐を結んでやろうと誰かが近づくと、その人はだまされて一晩中歩かされ、夜が明ける頃にようやく家に帰れるといいます。そのため、夜遅くまで外で遊ぶ子どもは、「付紐小僧が出るぞ」と言われて、家へ呼び戻されました。小豆とぎ屋敷は、小豆とぎ（小豆洗い）が住むといわれる屋敷で、付紐小僧を小豆とぎの相棒とする説もあります。",
-"secs": [],
+"secs": [["姿と振る舞い","付紐小僧は、長野県佐久市の大奈良に伝わる妖怪です。7、8歳の子供のような姿で、紐のほどけた服を着て、小豆とぎ屋敷に夕方現れるとされます。"],["言い伝え","紐を結んでやろうと近づくと、だまされて、一晩中歩かされ、夜が明ける頃にようやく家に帰れるといいます。夜遅くまで遊ぶ子供を呼び戻すため、「付紐小僧が出るぞ」と言ったそうです。小豆洗いの相棒とする説もあります。"],["心に寄せて","子供を早く家に帰すための言い伝えには、親の優しさがにじんでいます。日が暮れたら帰る場所があることの温かさを思わせます。"]],
 "rel": [["ゆかりの存在",[["小豆洗い","相棒とされる妖怪","azukiarai"]]]],
 "src": "日本語版Wikipedia「付紐小僧」、長野県の民間伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Japanese yokai painting in the style of Edo-period ukiyo-e and Toriyama Sekien, ink and muted mineral colors, eerie but gentle, Tsukehimo-kozo, a seven-year-old child with untied clothing cords standing at dusk before an old mansion in Nagano, a kind traveler approaching, ukiyo-e style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

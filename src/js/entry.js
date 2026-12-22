@@ -12,13 +12,17 @@ const culture=e=>{const k=kd(e),c=(e.facts[0]&&e.facts[0][1])||"",t=e.tags,T=TAB
  if(k==="神獣・霊獣")return sn==="西洋"?"西洋の神話・伝承":"東アジアの神話・伝承";
  if(k==="神使")return "日本の神社信仰";if(k==="花")return t.includes("仏教の花")?"仏教":t.includes("日本の花")?"日本の文化・信仰":"世界の神話・伝承";if(k==="惑星")return "天文学（太陽系）";if(k==="星座")return "西洋占星術";if(k==="パワーストーン")return "鉱物・石の文化";if(k==="宇宙的存在")return "天文学／スピリチュアル思想";if(k==="音・周波数")return t.includes("スピリチュアル")?"スピリチュアル思想（科学的な裏付けなし）":t.includes("宗教")?"物理学（音響）／宗教・文化":"物理学";if(k==="チャクラ")return "インドのヨーガ・タントラ／近代スピリチュアル思想";if(k==="気・オーラ"||k==="図形"){const v=(e.facts.find(f=>/^(伝わる文化|ゆかりの思想)$/.test(f[0]))||[])[1];return v||""}if(IKAI.includes(k))return t.find(x=>["日本・アイヌ","仏教・インド","北欧","ギリシャ・ローマ","中国","ケルト","一神教","エジプト・メソポタミア","中南米"].includes(x))||"";if(k==="神具・法具")return t.includes("法具")?"仏教（密教など）":"日本（神道）";if(k==="縁起物")return t.includes("日本の縁起物")?"日本の民間信仰":"世界の民間信仰";
  return ""};
-const relList=e=>{const g=e.rel||[];const use=g.length>1&&Array.isArray(g[0][1])&&g[0][1].length>8?g.slice(1):g;const o=[],seen=new Set([e.id]);
+const REL_LIMIT=6;
+const relList=e=>{const g=e.rel||[];const use=g.length>1&&Array.isArray(g[0][1])&&g[0][1].length>8&&g[0][2]!=="all"?g.slice(1):g;const o=[],seen=new Set([e.id]);
  for(const [,a] of use)for(const it of a||[]){const id=it[2];if(id&&byId[id]&&!seen.has(id)){seen.add(id);o.push(it)}}
- return o.slice(0,6).map(([n,,id])=>`<a class="rl" href="#${id}">${esc(n)}</a>`).join("")};
+ const chip=([n,,id])=>`<a class="rl" href="#${id}">${esc(n)}</a>`;
+ if(o.length<=REL_LIMIT+1)return o.map(chip).join("");
+ return o.slice(0,REL_LIMIT).map(chip).join("")+`<span class="rl-more" hidden>${o.slice(REL_LIMIT).map(chip).join("")}</span><button type="button" class="rl-toggle" data-rl-more aria-expanded="false">ほか${o.length-REL_LIMIT}件を表示</button>`};
+const ALIAS_LABEL_RE=/^(別名|呼び名|別の書き方|ローマでの名|アッカド語名|シュメール名|漢訳名|梵名|正式名|中国語|英語名|略称|和名)$/;
 let PSHOWN=new Set(); /* 基本情報に表示した facts の値（詳細情報での重複表示を避ける） */
 const profile=e=>{const src=PROF[e.id]||e.facts;const k=kd(e);PSHOWN=new Set();const pick=(re,n=2)=>{const o=[];for(const [a,v] of src)if(re.test(a)&&v&&v!=="@keys"&&!o.includes(v))o.push(v);const r=o.slice(0,n);r.forEach(v=>PSHOWN.add(v));return r.join("／")};
  const T=TABS.find(t=>t[0]!=="すべて"&&t[1](e)),S=T&&T[2].find(x=>x[1](e));const cl=T?(T[0]+(S?"／"+S[0]:"")):e.kind;
- const al=[];for(const [a,v] of src)if(/^(別名|呼び名|別の書き方|ローマでの名|アッカド語名|シュメール名|漢訳名|梵名|正式名|中国語|英語名|略称|和名)$/.test(a)&&v&&!al.includes(v)){al.push(v);PSHOWN.add(v)}const m=e.name.match(/（(.+?)）/);if(m&&!e.scriptType&&!["正義（概念）","ゼノン（ストア派）","空（くう）"].includes(e.name)&&!al.some(a=>a.includes(m[1])))al.unshift(m[1]);
+ const al=[];for(const [a,v] of src)if(ALIAS_LABEL_RE.test(a)&&v&&!al.includes(v)){al.push(v);PSHOWN.add(v)}const m=e.name.match(/（(.+?)）/);if(m&&!e.scriptType&&!["正義（概念）","ゼノン（ストア派）","空（くう）"].includes(e.name)&&!al.some(a=>a.includes(m[1])))al.unshift(m[1]);
  const symRe=k==="仏"?/^(シンボル|姿|姿・持ち物|武器|印)$/:/^(シンボル|姿|姿・持ち物|持ち物|武器|印)$/;let sym=pick(symRe);if(!sym&&SYM[e.id])sym=SYM[e.id];const ride=pick(/(乗りもの|乗り物|使い|神使|聖獣|お供)/);if(ride)sym=(sym?sym+"／":"")+"使い・乗り物："+ride;
  const chip=(a,cls)=>a.map(x=>`<a class="pk th${cls}" href="#" data-go="${esc(x)}" style="--tc:${THEME_COL[x]||"#c99a00"}">${THEME_ICON[x]?themeSvg(x,"thi"):""}<span>${esc(x)}</span></a>`).join("");
  const X=[];const add=(l,v)=>{if(v)X.push([l,esc(v)])};
@@ -144,8 +148,10 @@ ${msgMarkup(e)}
 <section><h2>エネルギー</h2><p class="hook">${e.hook}</p>
 <div class="gcards">${e.cards.map(([i,t,s,c])=>`<div style="--c:${c}"><i>${i}</i><b>${t}</b><span>${s}</span></div>`).join("")}</div>
 <p class="note">${e.gnote}</p></section>
+${adMarkup("band")}
 ${profileMarkup(e)}
 ${detailsMarkup(e)}
+${adMarkup("native")}
 ${SHOWMORE&&e.shingon?`<section><h2>${e.shtitle||"真言"}</h2><p class="hook">${e.shhook||"真言は「仏さまの真実の言葉」。<strong>「オン」</strong>で呼びかけ、<strong>「ソワカ」</strong>（成就しますように）で結ぶものが多いので、覚えやすいですよ。"}</p><div class="mantras">${e.shingon.map(([l,t,m])=>`<div class="mantra" style="--c:${e.col}"><small>${l}</small><p class="mt">${t}</p><p class="mm">${m}</p></div>`).join("")}</div>${e.shnote?`<p class="note">${e.shnote}</p>`:""}</section>`:""}
 ${SHOWMORE?`<p class="lead">${e.lead}</p>`:""}
 ${SHOWMORE&&e.kyo?`<section class="kyo"><h2>${e.ktitle}</h2>${e.kyo.map(([a,b])=>`<div class="ky"><p class="ka">${a}</p><p class="kb">${b}</p></div>`).join("")}</section>`:""}
@@ -155,9 +161,10 @@ ${SHOWMORE?`<section><h2>つながり</h2>${e.rel.map(([h,a])=>`<h3 class="sub2"
 </div></div></main>
 ${amzMarkup(e)}
 <section class="dev band" style="margin:0"><div class="wrap"><div class="box"><h3><span>画像生成プロンプト</span><button id="copy">コピー</button></h3><pre id="prompt"></pre></div></div></section>`;
- document.querySelector(".facts.prof").addEventListener("click",ev=>{const aa=ev.target.closest("a[data-goa]");if(aa){ev.preventDefault();setA([aa.dataset.goa]);setG([]);grp="すべて";tab="すべて";sub="";q="";save();location.hash="";setTimeout(()=>{const t=document.querySelector(".tabbar");t&&t.scrollIntoView()},60);return}
+ document.querySelector(".facts.prof").addEventListener("click",ev=>{const mb=ev.target.closest("[data-rl-more]");if(mb){const m=mb.previousElementSibling;m.hidden=!m.hidden;mb.setAttribute("aria-expanded",String(!m.hidden));mb.textContent=m.hidden?`ほか${m.children.length}件を表示`:"閉じる";return}const aa=ev.target.closest("a[data-goa]");if(aa){ev.preventDefault();setA([aa.dataset.goa]);setG([]);grp="すべて";tab="すべて";sub="";q="";save();location.hash="";setTimeout(()=>{const t=document.querySelector(".tabbar");t&&t.scrollIntoView()},60);return}
  const a=ev.target.closest("a[data-go]");if(!a)return;ev.preventDefault();setA([]);setG([a.dataset.go]);grp="すべて";tab="すべて";sub="";q="";save();location.hash="";setTimeout(()=>{const t=document.querySelector(".tabbar");t&&t.scrollIntoView()},60)});
  {const mb=document.querySelector(".emsg-more");mb&&mb.addEventListener("click",()=>{const o=mb.closest(".emsg").classList.toggle("open");mb.setAttribute("aria-expanded",o);mb.textContent=o?"閉じる":"続きを読む"})}
+ try{adBind()}catch(_){}
  $("prompt").textContent=e.prompt;
  if(SHOWMORE)try{mzBind(e)}catch(_){}
  $("copy").addEventListener("click",()=>{const b=$("copy");navigator.clipboard.writeText(e.prompt).then(()=>{b.textContent="コピーしました";setTimeout(()=>b.textContent="コピー",1500)}).catch(()=>{b.textContent="コピーできません"})});};
@@ -233,7 +240,7 @@ const rot=()=>{clearInterval(window._rot);const L=window._il||[];if(L.length<=3)
  No. は一覧の既定の並び（トップの「すべて」と同じ順）で振る1からの連番。id・図鑑番号は表示しない。
  分からない項目は「未確認」と表示する（推測で埋めない）。 */
 const DB_NA="未確認";
-const DB_COLS=[["no","No."],["name","名前"],["grp","カテゴリ"],["kind","中分類"],["sub","小分類"],["region","国・地域"],["src","出典・根拠"],["sho","象徴"],["sym","シンボル"],["date","登録日"]];
+const DB_COLS=[["no","No."],["name","名前"],["alias","別名"],["grp","カテゴリ"],["kind","中分類"],["sub","小分類"],["region","国・地域"],["src","出典・根拠"],["sho","象徴"],["sym","シンボル"],["date","登録日"]];
 /* 象徴は shocho、シンボルは詳細ページの「シンボル・持ち物」と同じ選び方（基本情報のシンボル・姿・持ち物など → sym、使い・乗り物を添える）。
  タロットは絵柄（motif）をシンボル、大アルカナのテーマ（theme）を象徴とする */
 const dbSym=(e,s)=>{const re=kd(e)==="仏"?/^(シンボル|姿|姿・持ち物|武器|印)$/:/^(シンボル|姿|姿・持ち物|持ち物|武器|印)$/;
@@ -257,17 +264,20 @@ const DB_REGION_SUB={"神":{"日本神話":"日本","ギリシャ神話":"ギリ
 let DB_META=null,DB_ROWS=null;
 const dbState={q:"",grp:"",kind:"",sub:"",region:"",date:"",k:"no",dir:1,y:0};
 const dbLoad=()=>DB_META?Promise.resolve(DB_META):dataFetch("data/db.json").then(d=>DB_META=d);
+/* 別名：詳細ページの「別名・異称」と同じ項目（facts の別名・呼び名・英語名など）と、名前の（　）内の別名を「、」でつなぐ。ないものは空欄（「未確認」ではない） */
+const dbAlias=e=>{const al=[];for(const [a,v] of e.facts||[])if(ALIAS_LABEL_RE.test(a)&&v&&typeof v==="string"&&!al.includes(v))al.push(v);
+ const m=e.name.match(/（(.+?)）/);if(m&&!e.scriptType&&!["正義（概念）","ゼノン（ストア派）","空（くう）"].includes(e.name)&&!al.some(a=>a.includes(m[1])))al.unshift(m[1]);return al.join("、")};
 const dbRowsBuild=()=>{const M=DB_META||{s:{},r:{},f:{}};
  return allEntries().map((e,i)=>{let grp,kind,sub,region="",src="",date="",sho="",sym="";
   if(e.fortune){grp=e.fortune.src.group;kind=e.fortune.src.cat;sub=e.fsub||"";date=(M.f||{})[e.fsub]||"";sho=e.fortune.item.theme||"";sym=e.fortune.item.motif||""}
   else{kind=isMandala(e)?"曼荼羅":kd(e);grp=grpOf(kind);const T=TABS.find(t=>t[0]===kind),S=T&&T[2].find(x=>x[1](e));sub=S?S[0]:"";
    region=entryRegion(e)||((DB_REGION_SUB[kind]||{})[sub])||"";
    src=M.s[e.id]||"";date=M.r[e.id]||"";sho=(M.y||{})[e.id]||"";sym=dbSym(e,(M.m||{})[e.id]||"")}
-  const alias=e.fortune?"":((e.facts.find(f=>f[0]==="別名")||[])[1]||"");
-  const r={e,no:i+1,name:e.name,yomi:e.yomi||"",grp:grp||DB_NA,kind:kind||DB_NA,sub:sub||DB_NA,region:region||DB_NA,src:src.replace(/<[^>]*>/g,"").trim()||DB_NA,sho:sho||DB_NA,sym:sym||DB_NA,date:date||DB_NA};
-  r.text=[r.name,r.yomi,alias,r.grp,r.kind,r.sub,r.region,r.src,r.sho,r.sym,r.date].join(" ").toLowerCase();return r})};
+  const alias=e.fortune?"":dbAlias(e);
+  const r={e,no:i+1,name:e.name,alias,yomi:e.yomi||"",grp:grp||DB_NA,kind:kind||DB_NA,sub:sub||DB_NA,region:region||DB_NA,src:src.replace(/<[^>]*>/g,"").trim()||DB_NA,sho:sho||DB_NA,sym:sym||DB_NA,date:date||DB_NA};
+  r.text=[r.name,r.yomi,r.alias,r.grp,r.kind,r.sub,r.region,r.src,r.sho,r.sym,r.date].join(" ").toLowerCase();return r})};
 /* 並べ替え：「未確認」は昇順・降順とも末尾。同じ値どうしは No. 順 */
-const dbCmp=(k,a,b,d)=>{if(k==="no")return (a.no-b.no)*d;const x=a[k],y=b[k];if(x===y)return a.no-b.no;if(x===DB_NA)return 1;if(y===DB_NA)return -1;
+const dbCmp=(k,a,b,d)=>{if(k==="no")return (a.no-b.no)*d;const x=a[k],y=b[k];if(x===y)return a.no-b.no;if(x===DB_NA||x==="")return 1;if(y===DB_NA||y==="")return -1;
  const c=k==="name"?(a.yomi||a.name).localeCompare(b.yomi||b.name,"ja"):k==="date"?(x<y?-1:1):x.localeCompare(y,"ja");return (c||a.no-b.no)*d};
 const dbView=()=>{const S=dbState,W=S.q.trim().toLowerCase().split(/[\s　]+/).filter(Boolean);
  return DB_ROWS.filter(r=>(!S.grp||r.grp===S.grp)&&(!S.kind||r.kind===S.kind)&&(!S.sub||r.sub===S.sub)&&(!S.region||r.region===S.region)&&(!S.date||r.date===S.date)&&W.every(w=>r.text.includes(w)))
@@ -286,7 +296,7 @@ const dbFilters=()=>{const S=dbState,R=DB_ROWS,inG=R.filter(r=>!S.grp||r.grp===S
 const dbRender=()=>{const L=dbView(),S=dbState,na=v=>v===DB_NA?" na":"";window._dbList=L;
  $("dbcount").textContent=`${L.length.toLocaleString()}件${L.length<DB_ROWS.length?`（全${DB_ROWS.length.toLocaleString()}件中）`:""}`;
  document.querySelectorAll(".db-table th").forEach(th=>th.setAttribute("aria-sort",th.dataset.k===S.k?(S.dir>0?"ascending":"descending"):"none"));
- $("dbbody").innerHTML=L.length?L.map(r=>`<tr><td class="db-no">${r.no}</td><td class="db-name"><a href="#${esc(r.e.id)}">${esc(r.name)}</a></td><td class="db-c db-grp">${esc(r.grp)}</td><td class="db-c db-kind">${esc(r.kind)}</td><td class="db-c db-sub${na(r.sub)}">${esc(r.sub)}</td><td class="db-region${na(r.region)}">${esc(r.region)}</td><td class="db-src${na(r.src)}">${esc(r.src)}</td><td class="db-sho${na(r.sho)}">${esc(r.sho)}</td><td class="db-sym${na(r.sym)}">${esc(r.sym)}</td><td class="db-date${na(r.date)}">${esc(r.date)}</td></tr>`).join(""):`<tr class="db-empty"><td colspan="${DB_COLS.length}">条件に合うデータがありません。</td></tr>`};
+ $("dbbody").innerHTML=L.length?L.map(r=>`<tr><td class="db-no">${r.no}</td><td class="db-name"><a href="#${esc(r.e.id)}">${esc(r.name)}</a></td><td class="db-alias">${esc(r.alias)}</td><td class="db-c db-grp">${esc(r.grp)}</td><td class="db-c db-kind">${esc(r.kind)}</td><td class="db-c db-sub${na(r.sub)}">${esc(r.sub)}</td><td class="db-region${na(r.region)}">${esc(r.region)}</td><td class="db-src${na(r.src)}">${esc(r.src)}</td><td class="db-sho${na(r.sho)}">${esc(r.sho)}</td><td class="db-sym${na(r.sym)}">${esc(r.sym)}</td><td class="db-date${na(r.date)}">${esc(r.date)}</td></tr>`).join(""):`<tr class="db-empty"><td colspan="${DB_COLS.length}">条件に合うデータがありません。</td></tr>`};
 const dbTable=sep=>{const q=v=>sep===","?`"${String(v).replace(/"/g,'""')}"`:String(v).replace(/[\t\r\n]+/g," ");
  return [DB_COLS.map(c=>q(c[1])),...(window._dbList||[]).map(r=>DB_COLS.map(c=>q(r[c[0]])))].map(l=>l.join(sep)).join("\r\n")};
 const dataPage=()=>{const S=dbState;

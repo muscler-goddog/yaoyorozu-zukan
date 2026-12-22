@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "テッサリアのラピタイの王です。義父を燃える炭の穴に落として殺しましたが、ゼウスに哀れまれ、オリュンポスに迎えられます。それでもヘラに欲を抱き、ゼウスが作った雲ネペレと交わりました。その罰で、燃える車輪に縛られ、ケンタウロス族の祖が生まれたとも伝わります。",
-"secs": [],
+"secs": [["神話の中で","イクシオンはテッサリアのラピタイの王で、ゼウスに客として迎えられましたが、ヘラに言い寄ろうとしたとされます。ゼウスは雲でヘラの姿を作り、イクシオンを試したと語られます。"],["罰","その結果、ケンタウロスの祖先が生まれたとされ、イクシオンは燃える車輪に縛られ、永遠に回り続ける罰を受けます。恩を仇で返した者の例として語られます。"],["心に寄せて","与えられた親切を、大切にできなかった物語です。受け取った厚意に、感謝を返す気持ちを思い出させてくれます。"]],
 "rel": [["ゆかりの存在",[["ゼウス","罰した神","zeus"],["ヘラ","求めた相手の女神","hera"],["ヘルメス","車輪に縛った神","hermes"],["ケンタウロス","子孫とされる種族","centaur"],["タルタロス","車輪が置かれる場所","tartarus"]]]],
 "src": "ピンダロス『ピュティア第二』、アポロドロス、英語版Wikipedia「Ixion」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Ixion, the king bound to a great flaming winged wheel spinning in the dark of Tartarus, Hermes standing by with a staff, original design not based on any manga, anime, film or game, no text. --ar 3:4",

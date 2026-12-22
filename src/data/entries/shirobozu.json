@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "白い坊主の姿で現れるとされる妖怪で、地域ごとに異なる伝承があります。大阪の和泉では、目・鼻・口・手足がはっきりしない絣の着物を着た全身白い坊主、または風船のように大きく丸い妖怪とされ、人を脅かすだけで危害は加えないといわれます。静岡県の富士宮では、どんどん焼きの際に「ほーい、ほーい」と呼ぶため、行事が取りやめられたといい、見ると災難が訪れるともいわれます。熊本県の天草では、木に住む白髪の老婆が母親とされ、夜に糸を紡ぐ音が聞こえ、その木を切ると血があふれたと伝わります。『百鬼ノ図』には、白い布から四肢が生えた姿で描かれています。",
-"secs": [],
+"secs": [["姿と各地の話","白坊主は、静岡県、大阪府、熊本県などに伝わる妖怪で、白い坊主の姿で現れます。和泉では、目鼻口がはっきりしない全身白い坊主で、風船のように大きく丸い姿ともいい、人を脅かすだけで危害は加えません。"],["静岡と天草","静岡では、どんどん焼きの際に「ほーい、ほーい」と呼び、見ると災難が訪れるともいわれます。熊本の天草では、木に住む白髪の老婆が母親で、夜に糸を紡ぐ音が聞こえ、木を切ると血があふれた、という話があります。"],["心に寄せて","正体の分からない白い影への畏れが、土地ごとの話になった例です。暗がりの不思議さを、思わせます。"]],
 "rel": [],
 "src": "村上健司『日本妖怪大事典』、柳田國男『妖怪談義』、日本語版Wikipedia「白坊主」。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Japanese yokai painting in the style of Edo-period ukiyo-e and Toriyama Sekien, ink and muted mineral colors, eerie but gentle, Shiro-bozu, a pale featureless white monk figure standing quietly on a moonlit night road, ukiyo-e style, eerie but humorous, original design not based on any manga, anime, film or game, no text. --ar 3:4",

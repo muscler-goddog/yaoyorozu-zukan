@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "仏の頭のてっぺん（仏頂）にそなわる功徳を仏の姿で表した「仏頂尊」の一つです。『大日経』に説かれる五仏頂（白傘蓋・勝・最勝・光聚・除障）の一尊で、胎蔵曼荼羅では釈迦院に描かれます。名前の「光聚」は光の集まりという意味で、仏の頭頂から放たれる光を表します。単独でまつられることは少なく、くわしい伝承は多くありません。",
-"secs": [],
+"secs": [["五仏頂のひとつ","光聚仏頂（こうじゅぶっちょう）は、密教の五仏頂の一尊です。仏の頭頂（肉髻）が持つ功徳を、尊格として表したものとされます。"],["名前の意味","「光聚」は、光が集まるという意味で、仏の智慧の光を表します。火聚仏頂という別名もあります。"],["心に寄せて","小さな光が集まれば、大きな明かりになります。日々の小さな積み重ねを、肯定してくれる名前です。"]],
 "rel": [["胎蔵曼荼羅のほとけ",{"$ref":"RTAIZO"}],["ゆかりの存在",[["白傘蓋仏頂","五仏頂の一尊","byakusangai"],["勝仏頂","五仏頂の一尊","shobutcho"],["最勝仏頂","五仏頂の一尊","saishobutcho"],["釈迦如来","仏頂のもと","shaka"]]]],
 "src": "『大日経』具縁品、現図胎蔵曼荼羅（釈迦院）の尊名。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf, Koju Butcho, a serene Buddha-crown deity on a lotus surrounded by a gathering of brilliant light rays, original design not based on any manga, anime, film or game, no text. --ar 3:4",

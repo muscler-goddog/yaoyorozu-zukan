@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アイヌの伝承で狩りを司る女神です。名前は枝つきのイナウ（ハシナウ）を受ける神という意味で、狩人は山に入る前にこの女神に祈り、獲物を授けてくれるよう願いました。獲物はカムイからの贈り物と考えられ、感謝とともに丁重に扱われました。",
-"secs": [],
+"secs": [["信仰","ハシナウウクカムイは、アイヌの人々が信仰した、狩りの成功を授ける女神です。名は「枝のついたイナウ（ハシナウ）を受ける神」を意味します。狩人は、山に入る前に祈りを捧げました。"],["心に寄せて","山の恵みをいただく前に、祈りを捧げる姿勢は、自然への敬意の表れです。いただく命に、感謝する心を思わせます。"]],
 "rel": [["ゆかりの存在",[["キムンカムイ","山の神","kimunkamuy"],["ヌサコロカムイ","祭壇の女神","nusakorkamuy"]]]],
 "src": "アイヌの口承、狩猟儀礼の記録。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Respectful painting inspired by Ainu embroidery patterns and Hokkaido nature, Hasinawukkamuy, a huntress goddess in an Ainu robe standing in a snowy forest with a bow, deer in the distance, original design not based on any manga, anime, film or game, no text. --ar 3:4",

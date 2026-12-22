@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『古事記』では高御産巣日神の娘で、天照大御神の子・天忍穂耳命の妻となり、天火明命と瓊瓊杵尊を生みました。名前の「万幡」はたくさんの機（はた）で織った布、「豊秋津」は豊かな実りを表すとされ、織物の神として信仰されています。『日本書紀』では栲幡千千姫命と書かれます。",
-"secs": [],
+"secs": [["系譜","万幡豊秋津師比売命（よろずはたとよあきつしひめのみこと）は、高御産巣日神の娘で、天忍穂耳命の妻とされる女神です。『日本書紀』では栲幡千千姫命（たくはたちぢひめ）の名で見えます。天火明命と瓊瓊杵尊の母です。"],["名の意味と社","名は、たくさんの機（はた）で織る布の豊かさを表すと説明されます。伊勢神宮内宮の相殿神などに祀られます。"],["心に寄せて","布を織る営みは、人の暮らしを支える大切な手仕事でした。身につける衣に、あらためて感謝したくなります。"]],
 "rel": [["ゆかりの存在",[["高御産巣日神","父","takamimusubi"],["天忍穂耳命","夫","oshihomimi"],["邇邇芸命","子","ninigi"],["天照大御神","夫の母","amaterasu"]]]],
 "src": "『古事記』上巻、『日本書紀』神代巻、伊勢神宮の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Yorozuhata Toyoakitsushihime, a gracious goddess weaving shimmering cloth on a heavenly loom amid clouds of silk threads, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "建御名方神と八坂刀売神の子で、守屋山の南のふもとの片倉にいる神とされます。子の児玉彦命が千鹿頭神のあとを継いだので、守矢氏の系図につながる神でもあります。佐久郡にも鎮座するとされ、片倉氏の祖神ともいわれます。",
-"secs": [],
+"secs": [["系譜","片倉辺命（かたくらべのみこと）は、建御名方神と八坂刀売神の子とされる神です。守屋山の南のふもと、片倉にいる神とされ、片倉氏の祖神と伝わります。児玉彦命、上津御玉神、下津御玉神の父とされます。"],["心に寄せて","山のふもとの土地を守る家系の物語です。住む土地への愛着を、あらためて思わせます。"]],
 "rel": [["ゆかりの神",[["建御名方神","父","takeminakata"],["八坂刀売神","母","yasakatome"],["児玉彦命","子","kodamahiko"]]]],
 "src": "諏訪地方の伝承（『神長守矢氏系譜』など）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Katakurabe, a son of the Suwa god standing at the southern foot of a forested mountain, storehouse-shaped rocks, Japanese highland valley, original design not based on any manga, anime, film or game, no text. --ar 3:4",

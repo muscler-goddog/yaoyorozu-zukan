@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "『ワロチリ文書』によると、美しい女神カウィリャカは多くの神々に求婚されても応じませんでしたが、神クニラヤが鳥に化けて果実に自分の種を入れ、それを食べた彼女は身ごもりました。子の父を知り、みすぼらしい姿のクニラヤだったことを恥じた彼女は、子を抱いて海に入り、母子は岩になったといいます。",
-"secs": [],
+"secs": [["物語の中で","カウィリャカは、17世紀初めの『ワロチリ文書』に記される、アンデスの女神です。神クニラヤに果実を通して身ごもらされ、子とともに海に入り岩になったと語られます。岩は、パチャカマク沖の小島とされます。海辺の岩や島に、人の物語を重ねてきた土地の感性が伝わります。"]],
 "rel": [["ゆかりの存在",[["ウルピワチャイ","同じ物語に登場する女神","urpihuachay"]]]],
 "src": "『ワロチリ文書』第2章。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Andean colonial-era painting style with gold and textile patterns, Kawillaka, a proud Andean goddess with her child walking into the sea, turning into rocks off the coast at sunset, original design not based on any manga, anime, film or game, no text. --ar 3:4",

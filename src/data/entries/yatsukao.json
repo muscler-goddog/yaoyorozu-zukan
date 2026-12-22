@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "諏訪地方にもとからいた神と伝わります。天白七五三社の由緒の口伝では、建御名方神がこの国に来たとき、洩矢神と弓矢で戦って矢に当たり、死ぬ前に「大神に従います、一人の娘をささげます」と言い残したとされます。民話では、野馬を飼いならす蟹河原の長者として語られます。",
-"secs": [],
+"secs": [["伝承","矢塚男命（やづかおのみこと）は、諏訪にもとからいた神で、民話では「蟹河原の長者」とも呼ばれます。洩矢神と弓矢で戦い、矢に当たって命を落としたと伝わります。"],["祀られる社","長野県茅野市横内の天白七五三社に祀られます。建御名方神が諏訪に入る前の、土地の神の物語の一部です。"],["心に寄せて","土地の古い神々の物語は、勝者の記録の陰に、静かに残されています。語られなかった側にも、目を向けたくなります。"]],
 "rel": [["ゆかりの神",[["洩矢神","戦った神","moreya"],["建御名方神","娘をささげた大神","takeminakata"]]]],
 "src": "天白七五三社の由緒（口伝）、諏訪地方の伝承（『神長守矢氏系譜』など）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Yatsukao, a proud highland chieftain-god with wild horses on a riverbank of crabs and stones, an arrow flying through the air, dusk, original design not based on any manga, anime, film or game, no text. --ar 3:4",

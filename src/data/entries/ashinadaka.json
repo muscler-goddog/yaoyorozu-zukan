@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『古事記』で国忍富神の妻として登場する女神で、またの名を八河江比売といいます。名は「葦の丈が高いこと」を表し、邪気をはらう力をもつ葦がさかえる、国の繁栄の象徴とされます。『古事記』では名前と系譜だけが記され、どんなことをしたかは語られていません。",
-"secs": [],
+"secs": [["系譜","葦那陀迦神（あしなだかのかみ）は、『古事記』で、国忍富神の妻とされる女神です。別名を八河江比売といい、速甕之多気佐波夜遅奴美神を生んだと記されます。"],["名の意味","名は「葦の丈が高いこと」を表し、国の繁栄を意味すると説明されます。八河江比売の別名は、川の入り江の多い土地を思わせます。"],["心に寄せて","葦が高く茂る水辺の景色には、豊かさと静けさがあります。身近な自然の風景を、あらためて眺めたくなります。"]],
 "rel": [["ゆかりの神",[["国忍富神","夫","kunioshitomi"]]]],
 "src": "『古事記』（712年）。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Ashinadaka, a river goddess among tall reeds along many branching waterways, wind rippling the reeds, early summer, original design not based on any manga, anime, film or game, no text. --ar 3:4",

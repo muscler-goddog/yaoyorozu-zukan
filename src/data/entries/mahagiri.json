@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ミャンマーで最も広く家の守り神としてまつられるナッです。伝承では、力の強い鍛冶屋の男が王に恐れられ、木にしばられて焼かれました。そのとき妹もあとを追って火に飛びこみ、二人はナッになったといいます。のちに王が二人をポッパ山にまつり、人々は家の柱に椰子の実を下げて兄妹のナッを迎えるようになりました。",
-"secs": [],
+"secs": [["信仰","マハギリは、ミャンマーのナッ信仰で、「大きな山の主」を意味する守り神です。三十七ナッの一柱で、家の守り神として信仰されます。"],["祀り方","家の柱などに、椰子の実を吊るし、赤い布で飾って祀る習慣があるとされます。実は年ごとに取り替えられると説明されます。"],["心に寄せて","家の中に小さな祈りの場所を持つことは、暮らしを丁寧に整えることにもつながります。"]],
 "rel": [["ゆかりの存在",[["三十七ナッ","属するナッたち","thirtysevennat"]]]],
 "src": "ミャンマーのナッ信仰の資料、テンプル『三十七ナッ』。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Southeast Asian temple painting style with gold leaf, Min Mahagiri, a strong blacksmith spirit and his sister amid sacred flames on Mount Popa, a coconut hung on a house pillar, original design not based on any manga, anime, film or game, no text. --ar 3:4",

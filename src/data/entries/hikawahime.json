@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『古事記』にだけ登場する女神で、水の神・淤加美神の娘です。布波能母遅久奴須奴神の妻となり、深淵之水夜礼花神を生みました。名は「霊的な川に仕える巫女」とする説や、各地の氷川神社とつなげる説があります。",
-"secs": [],
+"secs": [["系譜","日河比売（ひかわひめ）は、『古事記』の系譜に名が見える女神で、水の神・淤加美神の娘です。布波能母遅久奴須奴神の妻となり、深淵之水夜礼花神を生んだとされます。"],["名の意味","名については、霊的な川に仕える巫女とする説や、出雲の「氷川（斐伊川）」と同じとする説があります。水の神の娘であることと、川の名が重なる点が特徴です。"],["心に寄せて","川は、人の暮らしを潤し、また恐れの対象でもありました。身近な水の流れに、感謝を向けたくなります。"]],
 "rel": [["ゆかりの神",[["布波能母遅久奴須奴神","夫","fuhanomojikunusunu"],["深淵之水夜礼花神","子","fukafuchinomizuyarehana"]]]],
 "src": "『古事記』（712年）。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Hikawahime, a shrine-maiden goddess standing in a clear mountain river, sacred water flowing around her, pale blue light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

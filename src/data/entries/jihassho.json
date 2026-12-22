@@ -16,7 +16,7 @@
 "cards": [["慈","慈発生","心の蓋を除く","#5a7aa0"],["安","心の安らぎ","おだやかに","#3f9b8a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "人々の中に慈しみの心を生み出し、育てる菩薩です。胎蔵曼荼羅では、除蓋障菩薩を中心とする除蓋障院に並ぶ菩薩の一人です。",
-"secs": [],
+"secs": [["位置と姿","慈発生菩薩（じほっしょうぼさつ）は、胎蔵曼荼羅の除蓋障院に描かれる菩薩です。名は、慈しみの心を人々の中に生み出す菩薩を意味します。"],["心に寄せて","優しさは、誰かの優しさに触れて芽生えることがあります。身近な人に、小さな親切を向けたくなります。"]],
 "rel": [["胎蔵曼荼羅のほとけ",{"$ref":"RTAIZO"}],["ゆかりの存在",[["除蓋障菩薩","除蓋障院の中心","jogaisho"],["胎蔵曼荼羅","描かれる曼荼羅","taizokai"]]]],
 "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, 慈発生菩薩, calm compassionate face, blue and gold palette, original design not based on any manga, anime, film or game, no text. --ar 3:4",

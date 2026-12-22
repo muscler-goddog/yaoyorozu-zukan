@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "テーバイの盲目の予言者です。交わる蛇を打って、女になり、七年後に男へ戻りました。盲目になった理由は、アテナの水浴びを見た、またはゼウスとヘラの論争を裁いた、など諸説があります。『オイディプス王』ではオイディプスに真実を告げ、『オデュッセイア』では、冥界でオデュッセウスに助言しました。",
-"secs": [],
+"secs": [["盲目の予言者","テイレシアスは、テーバイの、盲目の、予言者で、『オイディプス王』『アンティゴネ』などの、悲劇に、登場します。のちに、『オデュッセイア』第11歌で、冥界の、オデュッセウスに、帰国の、助言を、与えます。"],["伝承","ある、時、女性に、変えられ、のち、男性に、戻った、という、伝承や、神々の、争いの、判定者と、なった、結果、視力を、失い、予言の、力を、授かった、という、話が、オウィディウス『変身物語』などに、あります。"],["心に寄せて","見えないことで、見える、ものが、あるという、逆説は、心の、目を、開く、ことを、思わせます。"]],
 "rel": [["ゆかりの存在",[["アテナ","水浴びを見られた女神","athena"],["ヘラ","目をつぶした女神","hera"],["ゼウス","予言の力を与えた神","zeus"],["オイディプス","真実を告げた王","oedipus"],["オデュッセウス","冥界で助言した相手","odysseus"],["アポロン","矢で射たとされる神","apollo"]]]],
 "src": "アポロドロス『ビブリオテケー』、カリマコス、ホメロス『オデュッセイア』、英語版Wikipedia「Tiresias」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Tiresias, the blind old seer with a staff and a laurel crown, two snakes at his feet, an owl and a moonlit hill of Thebes behind him, original design not based on any manga, anime, film or game, no text. --ar 3:4",

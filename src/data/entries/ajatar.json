@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "フィンランドの伝承に登場する、蛇の怪物です。女の顔と蛇の体をもち、人に病気や災いをもたらすと恐れられました。ヒースィという悪い霊の仲間とされることもあります。民間では、森や沼の悪霊として語られました。",
-"secs": [],
+"secs": [["伝承","アイアタルは、フィンランドの伝承に登場する、女の蛇、または竜のような存在です。フィンランドの民間伝承や呪文の詩に名が見えるとされます。"],["理解の注意","資料によって姿や役割の記述が異なり、確かな古い記録は限られます。現代のフィンランド神話の紹介書などで、広く知られるようになりました。"],["心に寄せて","恐れられた存在にも、土地の人々が名前を与えて語ってきた歴史があります。名づけることの力を思わせます。"]],
 "rel": [],
 "src": "フィンランドの民間伝承、日本語版Wikipedia「アヤタール」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, a woman-faced serpent coiled in a dark Finnish pine forest with mist and glowing eyes, mysterious, original design not based on any manga, anime, film or game, no text. --ar 3:4",

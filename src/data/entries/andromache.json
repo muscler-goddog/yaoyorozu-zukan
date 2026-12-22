@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ヘクトルの妻で、子アステュアナクスの母です。トロイア陥落のあと、子を殺され、ネオプトレモスの妾にされ、のちにヘクトルの弟ヘレノスの妻になり、エペイロスの王妃になりました。『イリアス』の、城壁でヘクトルと別れる場面でも知られます。",
-"secs": [],
+"secs": [["ヘクトルの妻","アンドロマケは、トロイアの、英雄ヘクトルの、妻です。『イリアス』第6歌の、城壁での、別れの、場面や、第22歌の、夫の、死を、知る、場面で、知られます。"],["落城のあと","エウリピデスの、悲劇『アンドロマケ』などでは、トロイア陥落の、あと、アキレウスの、子ネオプトレモスの、もとで、暮らす、姿が、描かれます。大切な、人を、失っても、生き続ける、人の、静かな、強さを、思わせます。"]],
 "rel": [["ゆかりの存在",[["ヘクトル","夫","hector"],["アキレウス","兄弟を殺した英雄","achilles"],["オデュッセウス","子の死を提案した王","odysseus"],["テティス","行く末を告げた女神","thetis"],["ネオプトレモス","ギリシャの人物","neoptolemus"]]]],
 "src": "ホメロス『イリアス』、エウリピデス『アンドロマケ』、英語版Wikipedia「Andromache」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Andromache holding her infant son Astyanax on the walls of Troy as Hector in a crested helmet reaches for the child, original design not based on any manga, anime, film or game, no text. --ar 3:4",

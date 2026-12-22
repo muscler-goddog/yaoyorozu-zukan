@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『古事記』にだけ登場する女神で、鳥鳴海神の妻となり国忍富神を生みました。『古事記』では名前と系譜だけが記され、どんなことをしたかは語られていません。長い名は「日名照・額田毘道男・伊許知邇神」に分けられ、前半は父神の名を冠したもので、日のよく照る良い田にかかわる名と考えられています。",
-"secs": [],
+"secs": [["系譜","日名照額田毘道男伊許知邇神（ひなてりぬかたびちおいこちにのかみ）は、『古事記』で、鳥鳴海神の妻とされる女神です。国忍富神を生んだと記されます。"],["名の意味","名がとても長く、「日のよく照るよい田へ行く道の男」の娘と解する説があります。農耕に関わる土地の名や、父の名を含む名と見られます。"],["心に寄せて","長い名の一文字ごとに、田や道や日の光への思いが込められています。名前の響きを、ゆっくり味わいたくなります。"]],
 "rel": [["ゆかりの神",[["鳥鳴海神","夫","torinarumi"],["国忍富神","子","kunioshitomi"]]]],
 "src": "『古事記』（712年）。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Hinateri-nukatabichi-oikochini, a radiant goddess walking along a path between square rice paddies glittering under bright sun, original design not based on any manga, anime, film or game, no text. --ar 3:4",

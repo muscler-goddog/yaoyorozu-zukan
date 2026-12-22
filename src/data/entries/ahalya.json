@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "聖仙ガウタマの妻で、五人の乙女の筆頭に数えられます。インドラがガウタマの姿で訪れた件で、ガウタマに呪われます。呪いの内容は版によって違い、有名な版では石に変えられ、のちにラーマの足が触れて人の姿に戻ります。『ブラーフマナ』文献、『ラーマーヤナ』、『マハーバーラタ』、プラーナ文献、カーリダーサ『ラグヴァンシャ』などに、物語が語られます。",
-"secs": [],
+"secs": [["伝承","アハリヤーは『ラーマーヤナ』などに語られる、聖仙ガウタマの妻です。若く美しい女性として、ブラフマーによって作られたとされます。"],["ラーマとの話","インドラの策略が絡んで夫に呪われ、長い間、人目から離れて過ごしたと語られます。のちにラーマが庵を訪れ、呪いが解けたという筋で伝わります。版によって解釈は異なります。"],["心に寄せて","長い孤独のあとに、受け入れてもらえる日が来る、という物語です。過去の自分を責めすぎないことを、そっと支えてくれます。"]],
 "rel": [["ゆかりの存在",[["ラーマ","救った王子","rama"],["インドラ","かかわった神々の王","indra"],["マンドーダリー","同じ五人の乙女","mandodari"]]]],
 "src": "『ヴァールミーキ・ラーマーヤナ』、『マハーバーラタ』、プラーナ、英語版Wikipedia「Ahalya」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style of the Ramayana with saturated vermilion, indigo and gold leaf, Ahalya, a woman turned to stone beside a hermitage returning to human form as Rama's foot touches the rock, original design not based on any manga, anime, film or game, no text. --ar 3:4",

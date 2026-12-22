@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "鹿児島県の沖永良部島で最も恐れられた邪神とされる、魔鳥の妖怪です。姿はニワトリに似て、胡麻塩色の羽根と赤い頬をもちます。このヒザマに似た外見のニワトリを飼うことは忌まれました。家に憑いて火事を起こすとされ、空の瓶や桶に宿るといわれるため、それらを伏せておくか、水で満たしておけば防げるとされます。憑かれたときは、ユタ（シャーマン）を呼んで、追い出しの儀式をしたといいます。奄美大島では、恵原義盛の著書で「火玉」という字が当てられています。",
-"secs": [],
+"secs": [["姿と恐れ","ヒザマは、鹿児島県の沖永良部島や奄美大島に伝わる魔鳥です。ニワトリに似て、胡麻塩色の羽根と赤い頬をもち、沖永良部島で最も恐れられた邪神とされ、似たニワトリを飼うことが忌まれました。"],["性質と対処","家に憑いて火事を起こし、空の瓶や桶に宿るといいます。瓶や桶を伏せるか、水で満たし、憑かれたらユタを呼んで追い出しました。出典には、恵原義盛『奄美大島の妖怪』や、水木しげる『妖鬼化』、窪徳忠の論文などがあります。"],["心に寄せて","火事への恐れを、具体的な対処とともに伝えた、暮らしの知恵が感じられます。火の元の確認を、そっと思い出させます。"]],
 "rel": [],
 "src": "恵原義盛『奄美大島の妖怪』、水木しげる『妖鬼化』、日本語版Wikipedia「ヒザマ」。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Japanese yokai painting in the style of Edo-period ukiyo-e and Toriyama Sekien, ink and muted mineral colors, eerie but gentle, Hizama, a fierce rooster-like spirit bird with speckled feathers and red cheeks perched on an empty jar in an Amami house, sparks of fire, ukiyo-e style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

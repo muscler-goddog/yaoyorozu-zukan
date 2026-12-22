@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "パンチャーラ王ドルパダの子で、ドラウパディーのきょうだいです。カーシーの王女アンバーの生まれ変わりとされ、ビーシュマへの復讐のために生まれたと語られます。ヤクシャとの性の交換を経て、男として生き、クルクシェートラの戦いの十日目に、アルジュナの前に立って、ビーシュマが武器を置く原因になりました。",
-"secs": [],
+"secs": [["物語の中で","シカンディンは『マハーバーラタ』の登場人物で、パンチャーラ王ドルパダの子として生まれ、前世の因縁によりビーシュマを討つ者とされます。物語では、前世がアンバーという王女だったと語られます。"],["主な場面","大戦でビーシュマは、シカンディンに矢を向けないと決めていたため、これがビーシュマの敗因になりました。この性別をめぐる伝承には複数の解釈があります。"],["心に寄せて","生まれや見た目で決めつけられない存在として語られます。自分らしさを、自分の言葉で選んでよいと感じられる登場人物です。"]],
 "rel": [["ゆかりの存在",[["ビーシュマ","倒す因になった長老","bhishma"],["アルジュナ","後ろから戦った戦士","arjuna"],["ドラウパディー","きょうだい","draupadi"]]]],
 "src": "『マハーバーラタ』、英語版Wikipedia「Shikhandi」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style of the Mahabharata with saturated vermilion, indigo and gold leaf, Shikhandi, a warrior in front of a chariot on the battlefield while Arjuna draws his bow behind, the red sun setting, original design not based on any manga, anime, film or game, no text. --ar 3:4",

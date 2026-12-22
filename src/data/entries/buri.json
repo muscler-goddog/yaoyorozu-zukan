@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "牝牛アウズンブラが塩からい霜の石を三日なめ続けると、石の中から姿を現した、美しく大きく力強い神です。息子ボルの子が、オーディンたち三兄弟です。",
 "secs": [["塩の氷から","『ギュルヴィたぶらかし』には、最初の巨人ユミルのそばに、牝牛アウズンブラが現れ、塩辛い氷をなめると、ブーリが現れたと語られます。三日かけて氷から人の形が現れ、美しい姿をしていたといいます。"],["神々の祖","ブーリの息子ボルはベストラと結婚し、オーディン、ヴィリ、ヴェーの三神が生まれました。この三神がユミルを倒し、その体から世界をつくりました。"]],
-"rel": [["ゆかりの存在",[["アウズンブラ","なめ出した牝牛","audumbla"],["ボル","子","borr"],["オーディン","孫","odin"]]]],
+"rel": [["ゆかりの存在",[["アウズンブラ","なめ出した牝牛","audumbla"],["ボル","子","borr"],["オーディン","孫","odin"],["アウドゥムラ","原初の獣","audhumla"]]]],
 "src": "スノッリ『散文のエッダ』「ギュルヴィたぶらかし」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Epic Nordic mythological scene, Buri, the first ancestor of the Norse gods emerging from a block of ice, tall and radiant, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","知恵"],[]],

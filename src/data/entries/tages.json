@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "エトルリアの預言者で、占いの教えを伝え、腸卜の基礎になりました。キケロによれば、タルクィニイで農夫が畝を耕していると、土の中から、子どもの顔と賢者の知恵をもつタゲスが生まれ出ました。教えは、ローマ人が「エトルリアの学問」と呼んだ書に記されましたが、現存しません。名前は、エトルリア語の言葉をラテン語化したものかもしれないとされます。",
-"secs": [],
+"secs": [["伝承","タゲスは、エトルリアの伝承で、畑を耕していたときに、土の畝から現れた不思議な子どもとされます。外見は子どもですが、老人の知恵を持っていたと語られます。"],["役割","占いの知識を教え、それが書き留められて、エトルリアの占い（ハルスピキナ）の基礎になったと伝えられます。キケロの『占いについて』やオウィディウスなどが記します。"],["心に寄せて","足元の土から、思いがけない知恵が現れるという物語です。身近なところに、学びの種があることを思わせます。"]],
 "rel": [["ゆかりの存在",[["ティニア","孫とする説がある主神","tinia"]]]],
 "src": "キケロ『占いについて』、オウィディウス『変身物語』、英語版Wikipedia「Tages」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Etruscan tomb fresco and red-figure vase style, terracotta red, ochre, black and bronze, Tages, an Etruscan child with an old sage's face rising from a freshly ploughed furrow as a farmer and nobles listen, original design not based on any manga, anime, film or game, no text. --ar 3:4",

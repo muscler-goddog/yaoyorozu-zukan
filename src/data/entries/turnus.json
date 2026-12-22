@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ルトゥリ人の伝説の王で、ウェルギリウスの『アエネイス』では、アエネアスの主な敵です。ラウィニアの有力な求婚者で、ユノに戦いを促され、アエネアスと戦いました。エウアンドロスの子パラスを討ち、その剣帯を奪ったことが、最期の一騎打ちで、アエネアスの怒りを呼びました。",
-"secs": [],
+"secs": [["物語の中で","トゥルヌスはルトゥリ人の王で、ウェルギリウスの『アエネイス』で、アエネアスの最大の敵として描かれます。ラウィニアとの縁談を望んでいました。"],["主な場面","外から来たトロイア人との戦いが続き、最後は一騎打ちでアエネアスに倒されます。『アエネイス』は、この場面で終わります。"],["心に寄せて","自分の居場所を守ろうとした人としても読めます。立場が違えば、見える景色も違うことを思わせます。"]],
 "rel": [["ゆかりの存在",[["アエネアス","一騎打ちの相手","aeneas"],["ラウィニア","求婚した王女","lavinia"],["ヘラ","戦いを促した、ユノにあたる女神","hera"]]]],
 "src": "ウェルギリウス『アエネイス』、英語版Wikipedia「Turnus」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Roman fresco and mosaic style, warm ochre, deep red and laurel green, Turnus, the Rutulian king in a plumed helmet with sword and shield duelling Aeneas on a plain, a sword belt gleaming on his shoulder, original design not based on any manga, anime, film or game, no text. --ar 3:4",

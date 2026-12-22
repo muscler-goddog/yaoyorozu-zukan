@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "ヴィシュヌの信者の少年で、名前は「揺るがぬ者」を意味します。継母にあざけられ、森に入って苦行し、聖仙ナーラダに真言を教わって、六か月の断食ののち、ヴィシュヌに会いました。大帰滅にも揺るがぬ境地と、七聖仙から、北極星の座を授かったとされます。六歳で王になり、数十年、正しく治めました。",
-"secs": [],
+"secs": [["物語の中で","ドゥルヴァは『ヴィシュヌ・プラーナ』『バーガヴァタ・プラーナ』などに語られる王子です。継母に疎まれ、父王の膝に座れなかったことをきっかけに、森で苦行を始めます。"],["主な場面","幼いながらヴィシュヌに祈り続け、やがて神に会い、揺るがない地位を授かります。その座が北極星とされ、名「ドゥルヴァ」は「不動」を意味します。"],["心に寄せて","悲しみや悔しさが、真剣な祈りや努力の出発点になることもあります。つらい経験も、誰かの道しるべになるのかもしれません。"]],
 "rel": [["ゆかりの存在",[["ナーラダ","真言を授けた聖仙","narada"],["ヴィシュヌ","会った神","vishnu"],["クベーラ","謝罪したヤクシャの王","kubera"],["ポラリス","座を得た星","polaris"]]]],
 "src": "『ヴィシュヌ・プラーナ』、『バーガヴァタ・プラーナ』、英語版Wikipedia「Dhruva」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style with saturated vermilion, indigo and gold leaf, Dhruva, a child ascetic meditating in a forest as Vishnu appears above and the Pole Star glows in the sky, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "ガーヤトリー・マントラを人格化した女神で、「ヴェーダの母」と呼ばれます。もとはリグ・ヴェーダの韻律の名で、ヴェーダの太陽神サヴィトリと結びつけられ、サラスヴァティーの顕現とされます。プラーナでは、ブラフマーの妃とされ、五つの頭をもつ姿でも表されます。",
-"secs": [],
+"secs": [["信仰","ガーヤトリーは、『リグ・ヴェーダ』にあるガーヤトリー・マントラを神格化した女神とされます。このマントラは、太陽神サヴィトリに向けて、知性の啓発を祈る詩句です。"],["図像","五つの顔を持つ姿で描かれることがあります。ヒンドゥー教の信仰で、日々の祈りの中心として唱えられてきました。"],["心に寄せて","毎日の祈りは、心を整える時間にもなります。朝の静かな時間を、大切にしたくなります。"]],
 "rel": [["ゆかりの存在",[["ブラフマー","夫とされる神","brahma"],["サラスヴァティー","顕現とされる女神","sarasvati"]]]],
 "src": "『マハーナーラーヤナ・ウパニシャッド』、『マツヤ・プラーナ』、英語版Wikipedia「Gayatri」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian devotional temple painting style with saturated vermilion, indigo and gold leaf, Gayatri, a five-faced goddess with ten arms seated on a lotus holding Vedic scriptures and a rosary in golden light at dawn, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "炎をまとった鳥のような姿で、ふらふらと宙をさまよう怪火です。江戸時代の妖怪画巻に描かれていますが、説明は残されていません。のちの時代には、供養されずに成仏できなかった魂が火となってさまよっているものだと解説されるようになりました。",
-"secs": [],
+"secs": [["成り立ち","ふらり火は、鳥山石燕『画図百鬼夜行』や、佐脇嵩之『百怪図巻』、『化物づくし』などの妖怪画にある火の妖怪です。炎に包まれた鳥の姿で描かれ、解説文がないため、どのような妖怪かは分かっていません。"],["類話","供養されなかった死者の霊が姿を変えたという説があります。富山の神通川流域には、似た話の「ぶらり火」の伝承があります。"],["心に寄せて","説明のない絵だからこそ、人々は様々な想像を重ねてきました。分からないものを、分からないまま受け止める余白を思わせます。"]],
 "rel": [["ゆかりの存在",[["鬼火","同じく怪火","onibi"],["狐火","怪火","kitsunebi"]]]],
 "src": "佐脇嵩之『百怪図巻』（1737年）、鳥山石燕『画図百鬼夜行』（1776年）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Ukiyo-e inspired yokai painting with muted colors, eerie but not gory, Furaribi, a bird-like spirit wrapped in flickering orange flames drifting over a dark marsh at night, original design not based on any manga, anime, film or game, no text. --ar 3:4",

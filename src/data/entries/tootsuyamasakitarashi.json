@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『古事記』の、須佐之男命から大国主神をへて続く神々の系譜（十七世神）に、名前が出てくる神です。その最後の神で、これより先の系譜は『古事記』に記されていません。名は「遠くの山の崎（台地）が、山からの水でうるおい満ちたりていること」と考えられています。",
-"secs": [],
+"secs": [["系譜","遠津山岬多良斯神（とおつやまさきたらしのかみ）は、遠津山岬帯神とも呼ばれ、『古事記』の十七世神の最後の神とされます。天日腹大科度美神と、遠津待根神（天之狭霧神の娘）の子です。"],["名と社","名は「遠くの山の崎が満ちたりていること」を表すと説明されます。愛知県犬山市の鳴海杻神社に祀られます。"],["心に寄せて","遠い山の端を見渡す名に、ゆったりした心が映ります。遠くを眺めて、気持ちをほぐしたくなります。"]],
 "rel": [["ゆかりの神",[["天日腹大科度美神","父","amenohibaraoshinadomi"],["天之狭霧神・国之狭霧神","母方の祖父","sagiri"]]]],
 "src": "『古事記』（712年）。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Tootsuyamasaki-tarashi, a calm deity on a distant mountain spur overlooking fertile terraced plains watered by mountain streams, original design not based on any manga, anime, film or game, no text. --ar 3:4",

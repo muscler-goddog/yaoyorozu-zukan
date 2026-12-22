@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『出雲国風土記』神門郡に登場する女神で、神魂命の娘です。朝山郷に鎮座していたこの女神と大穴持命（大国主神）が結婚し、大神が毎朝通ったので、この地を朝山と呼ぶようになったと記されます。「マタマツク」は玉を身につける意の美しいことばとされます。",
-"secs": [],
+"secs": [["風土記の伝承","真玉著玉之邑日女命（またまつくたまのむらひめのみこと）は、『出雲国風土記』神門郡朝山郷に登場する女神で、神魂命（神産巣日神）の娘です。大穴持命（大国主神）の妻とされます。大国主神が毎朝通ったことから、朝山の地名が生まれたと語られます。"],["心に寄せて","毎朝通う、という素朴な行いが、地名として残りました。日々の習慣が、のちに意味を持つことを思わせます。"]],
 "rel": [["ゆかりの神",[["大国主命","夫","okuninushi"],["神産巣日神","父","kamimusubi"]]]],
 "src": "『出雲国風土記』（733年）。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Matamatsuku-tamanomura-hime, a gentle goddess adorned with strings of jade beads greeting dawn on a mountain, a divine visitor arriving at morning, original design not based on any manga, anime, film or game, no text. --ar 3:4",

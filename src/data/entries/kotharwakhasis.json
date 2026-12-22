@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ウガリットの工匠神で、名は「巧みで賢い者」を意味します。建築家、鍛冶、音楽家、呪術師として、他の神々の神殿を建てます。『バアル神話』では、バアルの友とされ、バアルの宮殿を建てる場面などで活躍します。産婆の女神であるコタラトが、彼に従う女神たちです。フェニキアではクソルの名で伝わり、エジプトのブダペストのコタル・パピルスにも、名が見えます。",
-"secs": [],
+"secs": [["神としての姿","コタル・ワ・ハシスは、ウガリットの工匠神で、名は「巧みで賢い者」を意味します。建築家、鍛冶、音楽家、呪術師とされ、他の神々の神殿を建てます。"],["関係と他地域","『バアル神話』では、バアルの友で、産婆の女神コタラトが彼に仕えます。フェニキアではクソル（コウソル）と呼ばれ、エジプトの『ブダペストのコタル・パピルス』にも現れます。"],["心に寄せて","手仕事と芸術を司る神が、神々の家を建てた、という物語には、ものづくりへの敬意が込められています。"]],
 "rel": [["ゆかりの存在",[["バアル","友","baal"]]]],
 "src": "『バアル神話』、英語版Wikipedia「Kothar-wa-Khasis」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Near Eastern relief style with warm stone, bronze and lapis accents, dignified, Kothar-wa-Khasis, the Ugaritic craftsman god forging a divine palace at an anvil with sparks and tools, original design not based on any manga, anime, film or game, no text. --ar 3:4",

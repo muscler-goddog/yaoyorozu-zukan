@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ヘパイストスの精が、大地に落ちて生まれたとされるアテナイの王です。女神アテナが、箱に入れて、ケクロプスの娘たちに預け、娘たちが、中の蛇を見て、アクロポリスから身を投げたと語られます。のちにアテナイ王となり、パンアテナイア祭を創めたとされます。",
-"secs": [],
+"secs": [["神話の中で","エリクトニオスはアテナイの伝説的な王で、ヘパイストスの種が大地ガイアに落ちて生まれたと語られます。幼い彼は、アテナが箱に入れて預けたとされます。"],["主な場面","成長して王となり、アテナ女神の祭りであるパナテナイア祭を創始したと伝えられます。また、馬車の発明者ともされます。"],["心に寄せて","生まれが複雑でも、見守る人に守られて育った物語です。出自よりも、受け取った愛情を思い出させてくれます。"]],
 "rel": [["ゆかりの存在",[["ヘパイストス","父とされる神","hephaestus"],["アテナ","育てた女神","athena"],["ケクロプス","娘たちが箱を預かった王","cecrops"],["ガイア","受けた大地","gaia"]]]],
 "src": "アポロドロス『ビブリオテケー』、英語版Wikipedia「Erichthonius of Athens」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, A small wooden chest being opened to reveal a baby with a serpent coiled around him, Athena in the background, Cecrops's daughters recoiling, original design not based on any manga, anime, film or game, no text. --ar 3:4",

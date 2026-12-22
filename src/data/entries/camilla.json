@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ウォルスキ人の女戦士で、ウェルギリウスの『アエネイス』に登場します。父メタブスが、幼い彼女を槍に縛って川の向こう岸へ投げ、ディアナ（アルテミス）に捧げました。ラティウムの戦いで戦い、トロイア側のアルンスの槍に倒れ、従者ウピスに仇を討たれました。",
-"secs": [],
+"secs": [["物語の中で","カミラはウェルギリウスの『アエネイス』に登場する、ウォルスキ人の女戦士です。父メタボスに追われた際、女神ディアナに捧げられ、狩りと戦いを身につけて育ったと語られます。"],["主な場面","足が速く、麦畑の穂を折らずに走ったと詠われます。アエネアスと戦うトゥルヌス側の軍に加わり、ラティウムの戦いで活躍し、戦場で倒れます。"],["心に寄せて","人と違う育ちでも、自分の強さを信じた人として描かれます。自分らしい生き方を、そっと肯定してくれる登場人物です。"]],
 "rel": [["ゆかりの存在",[["アルテミス","捧げられた女神ディアナにあたる神","artemis"],["アポロン","討った者の祈りを聞いた神","apollo"],["アエネアス","戦った英雄","aeneas"]]]],
 "src": "ウェルギリウス『アエネイス』、英語版Wikipedia「Camilla (Aeneid)」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Roman fresco and mosaic style, warm ochre, deep red and laurel green, Camilla, the Volscian warrior maiden with a bow and javelin on horseback in a battle in Latium, running lightly over the grain, original design not based on any manga, anime, film or game, no text. --ar 3:4",

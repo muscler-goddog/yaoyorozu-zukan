@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "北欧の伝説の名工です。『ヴェルンドの歌』では、フィン人の王の子で、白鳥の乙女と結ばれますが、王ニーズズに眠るあいだに捕らえられ、足の腱を切られて島に閉じ込められ、王のために細工を作らされます。復讐として、王の息子たちを殺し、頭骨で杯を作って贈りました。最後は、翼のある衣で、王の広間の上を飛んで、すべてを語り、去ります。英語圏では、ウェイランドと呼ばれます。",
-"secs": [],
+"secs": [["物語の中で","ヴェルンド（ヴェルンドル）は北欧神話・ゲルマン伝承の名高い鍛冶師です。『詩のエッダ』の「ヴェルンドの歌」に語られ、白鳥の乙女たちと暮らした後、ニーズズ王に捕らわれます。"],["主な場面","足の自由を奪われ、島で細工物を作らされますが、知恵で復讐を遂げ、翼を作って飛び去ったと語られます。英語圏では「ウェイランド」の名でも知られます。"],["心に寄せて","自由を奪われても、手仕事の技を失わなかった人です。逆境の中で、自分にできることを見つめる力を感じさせます。"]],
 "rel": [],
 "src": "『ヴェルンドの歌』、『ティズレクのサガ』、英語版Wikipedia「Wayland the Smith」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Norse Viking-age woodcut and rune-stone style with interlace, deep slate blue, iron grey and amber, Volund the Norse smith forging at an island anvil with a winged garment of feathers hanging beside him and a swan ring, original design not based on any manga, anime, film or game, no text. --ar 3:4",

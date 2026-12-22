@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "タンタロスの子で、幼いころに父が料理して神々に出し、蘇ったとき、象牙の肩を得ました。ポセイドンの馬で、オイノマオス王との戦車競走に勝ち、王女ヒッポダメイアを妃にします。ペロポネソスは彼の名にちなみ、オリュンピア競技の起源にも結びつけられます。",
 "secs": [],
-"rel": [["ゆかりの存在",[["タンタロス","父","tantalus"],["ポセイドン","翼ある馬を与えた神","poseidon"],["デメテル","肩を食べた女神","demeter"],["ヘパイストス","象牙の肩を作った神","hephaestus"],["アガメムノン","子孫にあたる王","agamemnon"]]]],
+"rel": [["ゆかりの存在",[["タンタロス","父","tantalus"],["ポセイドン","翼ある馬を与えた神","poseidon"],["デメテル","肩を食べた女神","demeter"],["ヘパイストス","象牙の肩を作った神","hephaestus"],["アガメムノン","子孫にあたる王","agamemnon"],["アトレウス","子","atreus"],["テュエステス","子","thyestes"],["オイノマオス","ギリシャの人物","oenomaus"]]]],
 "src": "ピンダロス『オリュンピア第一』、アポロドロス、英語版Wikipedia「Pelops」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Pelops, the young prince in a chariot drawn by winged horses beside Hippodamia, an ivory shoulder shining, a broken chariot behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","変化・再生"],["試練","うそ"]],

@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "アーンドラ・プラデーシュ州のティルマラに祀られる、ヴィシュヌの一形態です。名前は「ヴェンカタの丘の主」を意味し、バラジとも呼ばれます。妃パドマーヴァティーとブーデーヴィーとの結婚のため、富の神クベーラから莫大な借金をしたという話が伝わります。像は、ヴィシュヌとシヴァの両方の特徴をもつとされます。",
-"secs": [],
+"secs": [["信仰","ヴェンカテーシュワラは、アーンドラ・プラデーシュ州ティルマラのヴェンカタ山に祀られる、ヴィシュヌの一形態です。ティルパティ寺院で知られ、世界有数の巡礼地とされます。"],["伝承","地元の伝承に、結婚のため富の神クベーラから借金をしたという話があり、巡礼者が供物を捧げる習慣と結びつけて語られます。遠い道のりを歩んで祈る巡礼には、心を整える意味があるのかもしれません。"]],
 "rel": [["ゆかりの存在",[["ヴィシュヌ","本体の神","vishnu"],["ラクシュミー","妃の本体","lakshmi"],["クベーラ","借金をした富の神","kubera"]]]],
 "src": "『スカンダ・プラーナ』、『ヴァラーハ・プラーナ』、ティルマラ・ティルパティ・デーヴァスターナム、英語版Wikipedia「Venkateswara」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian devotional temple painting style with saturated vermilion, indigo and gold leaf, Venkateswara, the four-armed dark god with tall crown, conch and discus, adorned with gold and pearls at the Tirumala shrine, original design not based on any manga, anime, film or game, no text. --ar 3:4",

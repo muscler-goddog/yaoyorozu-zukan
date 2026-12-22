@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "トロイアの王トロスの子で、美しい王子です。ゼウスが鷲の姿で、または鷲を遣わして、オリュンポスへ連れ去り、神々の酒を注ぐ役となりました。不死と永遠の若さを授かり、父にはヘルメスが優れた馬を届けました。のちにみずがめ座になったとも語られます。",
-"secs": [],
+"secs": [["神話の中で","ガニュメデスはトロイアの王子で、神話では最も美しい人間の一人とされます。ゼウスが鷲の姿になって（あるいは鷲を遣わして）、オリュンポスへ連れていったと語られます。"],["主な場面","彼は神々の酒（ネクタル）を注ぐ役を務めるようになり、不死を得たとされます。星座のみずがめ座の由来とされることもあります。"],["心に寄せて","突然環境が変わることに、戸惑いはつきものです。新しい場所で自分の役割を見つけていく姿を、そっと応援したくなります。"]],
 "rel": [["ゆかりの存在",[["ゼウス","連れ去った神","zeus"],["ヘバ","酌人の役を代わった女神","hebe"],["ヘルメス","父へ馬を届けた神","hermes"],["みずがめ座","星座になったとされる姿","aquarius"],["ガニメデ","名にちなむ木星の衛星","ganymede_moon"]]]],
 "src": "ホメロス『イリアス』、英語版Wikipedia「Ganymede (mythology)」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Ganymede, the Trojan prince carried in the talons of Zeus's eagle up from Mount Ida toward Olympus, a golden cup in his hand, original design not based on any manga, anime, film or game, no text. --ar 3:4",

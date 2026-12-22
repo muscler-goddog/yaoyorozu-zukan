@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "チベット仏教のカギュ派やゲルク派などで、すべての仏のおおもと（本初仏）とあがめられる如来です。もとは五智如来に続く六番目の仏でしたが、のちに五仏の性質をすべてそなえ、五仏をまとめる仏とされるようになりました。名前の似た執金剛神（金剛手）とは別の存在で、区別するために「持金剛仏」と書き分けます。",
-"secs": [],
+"secs": [["チベット仏教での位置","持金剛仏（ヴァジュラダラ）は、チベット仏教で、本初仏（すべての仏のもとになる仏）として尊ばれる存在です。特に新訳派の流派で重んじられます。"],["姿と意味","青い体で、両手を胸の前で交差し、金剛杵と金剛鈴を持つ姿で描かれます。教えが師から弟子へ伝わる系譜の源として、位置づけられます。"],["心に寄せて","教えが人から人へと手渡されてきた、という見方は、学ぶことの尊さを思い出させます。"]],
 "rel": [["ゆかりの存在",[["五智如来","まとめる五仏","gochinyorai"],["金剛薩埵","本初仏として並ぶ","kongosatta"],["普賢王如来","本初仏として並ぶ（法身普賢）","fugenonyorai"],["執金剛神","名前が似ている別の存在","shukongoshin"]]]],
 "src": "『密教大辞典』、チベット仏教カギュ派・ゲルク派の伝統。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Vajradhara, a deep blue Buddha seated in meditation with arms crossed holding a vajra and a bell, adorned with jewels, Tibetan thangka atmosphere, original design not based on any manga, anime, film or game, no text. --ar 3:4",

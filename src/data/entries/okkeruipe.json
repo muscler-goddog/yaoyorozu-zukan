@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "アイヌに伝わる、屁の妖怪です。名前は「放屁する化け物」を意味します。人が家の中に一人でいるときなどに、炉の中で「ポァ」と屁をし、さらに部屋のあちこちで次々に屁をして、臭いで我慢できないほどになるといいます。人間のほうも屁をしてやると、オッケルイペは恐れ入って退散し、屁が出ないときは、口で音のまねをするだけでもよいとされます。樺太アイヌの話には、オッケルイペがよく登場し、あるとき人間の若者に化けて船に乗せてもらったが、川の上で屁をして、その勢いで船を壊してしまいました。後に同じ乗り手の船に乗せてもらったときに、隙を見て殴り倒されると、正体は黒いキツネだったといいます。",
-"secs": [],
+"secs": [["姿と対処","オッケルイペは、アイヌの伝承に出る、「放屁する化け物」を意味する妖怪です。北海道や樺太で、一人でいるとき、炉の中で「ポァ」と屁をするとされます。こちらも屁をするか、口で音をまねると、恐れて退散するといわれます。"],["樺太の話","樺太には、人の若者に化けて船に乗り、屁で船を壊した、正体は黒いキツネだった、という話が伝わります。怖さと可笑しさを併せ持つ話には、笑いで恐れを和らげる知恵があります。"]],
 "rel": [],
 "src": "日本語版Wikipedia「オッケルイペ」、樺太アイヌの説話。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Japanese yokai painting in the style of Edo-period ukiyo-e and Toriyama Sekien, ink and muted mineral colors, eerie but gentle, Okkeruipe, a mischievous flatulent spirit appearing as a puff in the hearth of an Ainu house, a villager laughing, humorous Ainu-inspired painting, original design not based on any manga, anime, film or game, no text. --ar 3:4",

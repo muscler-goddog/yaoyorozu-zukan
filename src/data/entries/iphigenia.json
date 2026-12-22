@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アガメムノンとクリュタイメストラの娘です。トロイア遠征の艦隊がアウリスで風を止められたとき、予言者カルカスの助言で、犠牲に捧げられることになりました。伝承により、死んだとも、アルテミスが身代わりの鹿を置いて救ったともされ、救われた場合は、タウリスの巫女になりました。",
-"secs": [],
+"secs": [["父に捧げられた娘","イピゲネイアは、アガメムノンの、娘です。トロイアへ、向かう、艦隊が、風を、得られず、アルテミスの、怒りを、鎮める、ため、犠牲に、捧げられる、運命と、なる、物語が、語られます。"],["エウリピデスの劇","エウリピデスの、『アウリスのイピゲネイア』では、運命に、向き合う、娘の、姿が、描かれ、『タウリケのイピゲネイア』では、女神に、救われ、異郷の、神殿で、仕える、後日談が、語られます。"],["心に寄せて","周囲の、期待や、大義の、ために、犠牲に、なる、ことを、求められる、苦しみは、今の、私たちにも、通じる、問いです。"]],
 "rel": [["ゆかりの存在",[["アガメムノン","父","agamemnon"],["アルテミス","犠牲を求め、救った女神","artemis"],["クリュタイメストラ","母","clytemnestra"],["エレクトラ","ギリシャの人物","electra_myth"],["オレステス","ギリシャの人物","orestes"]]]],
 "src": "エウリピデス『アウリスのイピゲネイア』『タウリケのイピゲネイア』、英語版Wikipedia「Iphigenia」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Iphigenia, the young princess at an altar at Aulis with a deer appearing beside her as Artemis's cloud descends, Greek ships on the shore, original design not based on any manga, anime, film or game, no text. --ar 3:4",

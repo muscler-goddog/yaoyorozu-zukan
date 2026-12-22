@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "フィンランドの古い歌や呪文に出る海の怪物です。『カレワラ』では、ワイナミョイネンたちが宝物サンポを奪って船で帰るとき、北の女主人ロウヒが海から呼び出し、船を襲わせました。ワイナミョイネンは怪物の耳をつかんで海から引き上げ、もう二度と人の前に出るなと命じて海に返しました。",
-"secs": [],
+"secs": [["物語の中で","イク・トゥルソは、『カレワラ』第42章や、古い呪文の歌に登場する、海の底から現れる怪物で、名は「永遠のトゥルソ」を意味します。宝物サンポを奪った船を、海から襲ったと語られます。"],["心に寄せて","海の底への畏れが、怪物の名に込められています。見えない場所への畏れを、そっと思わせます。"]],
 "rel": [["ゆかりの存在",[["ワイナミョイネン","戦った歌い手","vainamoinen"],["ロウヒ","呼び出した北の女主人","louhi"],["アハティ","海の神","ahti"]]]],
 "src": "『カレワラ』第42章。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Romantic Finnish painting in the style of Kalevala illustrations, Iku-Turso, a monstrous many-armed sea creature rising from dark waves beside a wooden ship under northern lights, original design not based on any manga, anime, film or game, no text. --ar 3:4",

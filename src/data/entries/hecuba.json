@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "トロイア王プリアモスの妃で、ヘクトル、パリス、カッサンドラなど、多くの子の母です。トロイア陥落のあと、末の子ポリュドロスや娘ポリュクセネを失い、エウリピデスの悲劇では、奴隷にされます。のちに犬に変わったという伝承もあります。",
-"secs": [],
+"secs": [["トロイアの王妃","ヘカベ（ヘクバ）は、トロイア王プリアモスの、妃で、ヘクトル、パリス、カッサンドラなどの、母です。『イリアス』にも、登場し、息子ヘクトルを、案じる、母として、描かれます。"],["悲劇の中で","エウリピデスの、悲劇『ヘカベ』『トロイアの女たち』では、トロイア陥落の、あとに、すべてを、失った、女性として、描かれ、運命の、苛酷さが、語られます。"],["心に寄せて","大きな、喪失の、あとにも、語り続けた、女性の、物語は、悲しみを、言葉に、する、強さを、教えてくれます。"]],
 "rel": [["ゆかりの存在",[["プリアモス","夫","priam"],["ヘクトル","長男","hector"],["パリス","子","paris_troy"],["カッサンドラ","娘","cassandra"],["オデュッセウス","奴隷とされた先の英雄","odysseus"],["ヘカテ","犬の姿にして救ったとされる女神","hecate"]]]],
 "src": "エウリピデス『ヘカベ』『トロイアの女たち』、英語版Wikipedia「Hecuba」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Queen Hecuba, the aged Trojan queen in mourning dress among the smoking ruins of Troy, holding a veil to her face, original design not based on any manga, anime, film or game, no text. --ar 3:4",

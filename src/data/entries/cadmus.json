@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "フェニキアの王子で、アゲノルの子です。ゼウスにさらわれた妹エウロペを探して、デルポイの神託で、牛が横たわった場所にテーバイを建てました。倒した竜の歯から兵士スパルトイが生え、貴族の祖になりました。ヘロドトスは、文字をギリシャに伝えた人とします。のちに妻ハルモニアと蛇に変わりました。",
-"secs": [],
+"secs": [["テーバイの創建者","カドモスは、フェニキアの、王子で、ゼウスに、さらわれた、妹エウロペを、探す、旅に、出て、のちに、ボイオティアの、テーバイを、建設した、とされる、英雄です。"],["竜の歯","大蛇（竜）を、倒し、その、歯を、地に、まくと、武装した、戦士たちが、生まれた、という、話が、オウィディウス『変身物語』に、あります。また、ギリシャに、文字（フェニキア文字）を、伝えた、とも、伝えられます。"],["心に寄せて","旅の、途中で、新しい、場所に、根を、下ろす、物語は、どこでも、新しく、はじめられる、勇気を、くれます。"]],
 "rel": [["ゆかりの存在",[["アレス","竜を聖獣とした神","ares"],["アテナ","歯をまくよう命じた女神","athena"],["ハルモニア","妻","harmonia"],["セメレ","娘","semele"],["ゼウス","妹をさらった神","zeus"],["ディオニュソス","外孫にあたる神","dionysus"]]]],
 "src": "ヘロドトス、エウリピデス『バッコス女』、オウィディウス『変身物語』、英語版Wikipedia「Cadmus」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Cadmus, the Phoenician prince with a spear facing a great dragon at a spring, armed warriors rising from the earth where teeth were sown, original design not based on any manga, anime, film or game, no text. --ar 3:4",

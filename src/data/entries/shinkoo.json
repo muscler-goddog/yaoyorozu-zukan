@@ -17,7 +17,7 @@
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "死者が最初に会う王。生前の行いを調べ、三途の川へ送り出す。本地仏は不動明王とされ、初七日の追善供養ではこの仏をまつります。",
 "secs": [["旅のはじめの王","死者は七日ごとに七人の王の前に出ると考えられました。秦広王は初七日に最初の裁きを行う王で、死者が旅立つ最初の日にあたります。"],["遺された人の祈り","十王信仰では、遺された家族が七日ごとに供養を行うと、その功徳が死者に届き、裁きが軽くなると説かれます。初七日の法要は、いまも多くの葬儀の中で行われています。"]],
-"rel": [["ゆかりの存在",[["十王","十人の王","juo"],["不動明王","本地仏","fudo"],["閻魔大王","十王の一人","enma"]]]],
+"rel": [["ゆかりの存在",[["十王","十人の王","juo"],["不動明王","本地仏","fudo"],["閻魔大王","十王の一人","enma"]]],["十王",[["初江王","二七日・本地仏 釈迦如来","shokoo"],["宋帝王","三七日・本地仏 文殊菩薩","soteio"],["五官王","四七日・本地仏 普賢菩薩","gokano"],["閻魔大王","五七日・本地仏 地蔵菩薩","enma"],["変成王","六七日・本地仏 弥勒菩薩","henjoo"],["泰山王","七七日・本地仏 薬師如来","taizano"],["平等王","百か日・本地仏 観音菩薩","byodoo"],["都市王","一周忌・本地仏 勢至菩薩","toshio"],["五道転輪王","三回忌・本地仏 阿弥陀如来","godotenrino"]],"all"]],
 "src": "『地蔵菩薩発心因縁十王経』、十三仏信仰の資料、各寺院の十王図。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, 秦広王, one of the Ten Kings of the underworld, a stern dignified judge in Chinese official robes holding a tablet, ink painting colors, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","浄化"],["恐れ"]],

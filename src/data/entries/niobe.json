@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "タンタロスの娘で、テーバイ王アムピオンの妃です。女神レトより多くの子を持つと誇ったため、アポロンが息子たちを、アルテミスが娘たちを射殺しました。ニオベはシピュロス山へ逃れ、石に変わりながら、涙を流し続けたと伝わります。",
 "secs": [],
-"rel": [["ゆかりの存在",[["タンタロス","父","tantalus"],["レト","誇った相手の女神","leto"],["アポロン","息子たちを射た神","apollo"],["アルテミス","娘たちを射た女神","artemis"]]]],
+"rel": [["ゆかりの存在",[["タンタロス","父","tantalus"],["レト","誇った相手の女神","leto"],["アポロン","息子たちを射た神","apollo"],["アルテミス","娘たちを射た女神","artemis"],["アンフィオンとゼートス","ギリシャ神話","amphion_zethus"]]]],
 "src": "ホメロス『イリアス』、オウィディウス『変身物語』、英語版Wikipedia「Niobe」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Niobe, the grieving queen on a mountain turning to stone with tears flowing, arrows from the sky above and her children fallen below, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["安らぎ"],["悲しみ","おごり"]],

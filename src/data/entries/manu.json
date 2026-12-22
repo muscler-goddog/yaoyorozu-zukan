@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "ヒンドゥー教の人類の始祖です。初期の文献では原初の人で、のちの文献では、十四人のマヌが、それぞれのマンヴァンタラを治めます。第七のヴァイヴァスヴァタ・マヌは、ヴィシュヌの魚の化身マツヤの警告で、大洪水の前に船を作り、ヴェーダと家族と七聖仙を乗せて救われました。ノアなど、世界の洪水神話と比べられます。",
-"secs": [],
+"secs": [["神話の中で","マヌはインド神話で、人類の始祖とされる存在です。複数のマヌが時代ごとに現れるとされ、最も知られるのは現在の時代のヴァイヴァスヴァタ・マヌです。"],["大洪水の伝承","マヌが手を洗っていると小さな魚が現れ、守るよう頼みます。魚は大きく育ち、洪水を予告して船を作るよう告げます。『シャタパタ・ブラーフマナ』などに見え、魚はのちにヴィシュヌの化身マツヤと同一視されました。"],["心に寄せて","小さなものを守った行いが、後に自分を救うという話です。目の前の小さな親切を、大切にしたくなる物語です。"]],
 "rel": [["ゆかりの存在",[["マツヤ","救った魚の化身","matsya"],["ヴィシュヌ","化身の主","vishnu"],["ブラフマー","最初のマヌの親","brahma"]]]],
 "src": "『ヴィシュヌ・プラーナ』、『マヌ法典』、英語版Wikipedia「Manu (Hinduism)」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style with saturated vermilion, indigo and gold leaf, Manu, an ancient king in a wooden boat carrying the Vedas and seven sages guided across a great flood by the fish avatar Matsya, original design not based on any manga, anime, film or game, no text. --ar 3:4",

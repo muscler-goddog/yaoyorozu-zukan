@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "テーバイ王ライオスと王妃イオカステの子です。父を殺し母と結ばれるという神託のため、赤子のときに捨てられ、コリントスで育ちました。神託を避けようとして、知らずに父を殺し、スフィンクスの謎を解いて王位を得て、母を妻にします。真実を知り、ソポクレスの悲劇では、自らの目をつぶして追放されました。",
-"secs": [],
+"secs": [["『オイディプス王』","オイディプスは、テーバイの、王で、ソポクレスの、悲劇『オイディプス王』の、主人公です。スピンクスの、謎を、解いて、王位に、就いた、英雄ですが、自らの、出生の、真実を、知る、悲劇に、見舞われます。"],["真実を求めて","国を、襲う、疫病の、原因を、突き止めようと、した、結果、真実に、行き着き、自ら、目を、突き、国を、去ります。"],["心に寄せて","真実を、知る、ことの、重さと、それでも、目を、背けない、姿勢は、深く、考えさせます。"]],
 "rel": [["ゆかりの存在",[["スフィンクス","謎をかけた怪物","sphinx"],["アポロン","神託を告げたデルポイの神","apollo"],["テセウス","コロノスで迎えた王","theseus"],["アンティゴネ","子","antigone"],["テイレシアス","ギリシャの人物","tiresias"],["ポリュネイケス","子","polynices"]]]],
 "src": "ソポクレス『オイディプス王』、アポロドロス、英語版Wikipedia「Oedipus」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Oedipus answering the riddle of the Sphinx perched on a rock before the gates of Thebes, a traveler's staff in hand, original design not based on any manga, anime, film or game, no text. --ar 3:4",

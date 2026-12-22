@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "トロイア王ラオメドンの子で、暁の女神エオスに愛されました。エオスが彼の不死をゼウスに頼みながら、永遠の若さを頼み忘れたため、彼は老いる一方となりました。のちの語りでは、不死のまま蝉に変わったとされます。",
-"secs": [],
+"secs": [["神話の中で","ティトノスはトロイアの王子で、暁の女神エオスに愛されたと語られます。エオスは彼のために不死を願いましたが、永遠の若さは願い忘れたとされます。"],["主な場面","ティトノスは年老いても死ねず、衰え続けました。最後には、蝉の姿にされたという伝承があります。『ホメロス風讃歌』などに見えます。"],["心に寄せて","長く生きることと、よく生きることは別だと教えてくれます。今の時間を、大切に過ごしたくなる物語です。"]],
 "rel": [["ゆかりの存在",[["エオス","愛した暁の女神","eos"],["ゼウス","不死を授けた神","zeus"],["プリアモス","同じ父ラオメドンの子","priam"]]]],
 "src": "『アフロディテ讃歌』、ホメロス『オデュッセイア』、英語版Wikipedia「Tithonus」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Tithonus, the frail white-haired old man lying in a chamber as the dawn goddess Eos with rosy wings looks sadly upon him, a cicada on the sill, original design not based on any manga, anime, film or game, no text. --ar 3:4",

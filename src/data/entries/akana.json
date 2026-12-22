@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "テュルク系民族と、シベリアのハンティ人、マンシ人の、原初の創造の女神です。「聖なる母」を意味し、水の女神とされます。カイラ・ハンの妃にして娘で、水は大地より先にあったため、大地の姉とされます。創世の神話では、水の上を飛ぶ白いガチョウのカイラ・ハンに創造をうながし、聖なる鴨ルラが水底から運んだ砂と泥で、大地ができました。",
-"secs": [],
+"secs": [["神としての姿","アク・アナ（アー・アナ、アク・エネ）は、「聖なる母」を意味し、テュルク系民族と、シベリアのハンティ人、マンシ人の、原初の創造の女神です。水の女神で、カイラ・ハンの妃にして娘とされ、水は大地より先にあったため、大地の姉とされます。"],["創世","果てしない水の上を飛ぶ白いガチョウ、カイラ・ハンに、アク・アナが創造をうながします。聖なる鴨ルラが、水底から砂と泥を運び、大地ができたと語られます。世界のはじまりに水があった、という語りは、命の源への静かな敬意を感じさせます。"]],
 "rel": [],
 "src": "ボハエッディン・オゲル『テュルク神話』、英語版Wikipedia「Ak Ana」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Central Asian steppe felt-and-gold style with Scythian animal-art motifs, deep blue sky, saffron and bronze, Ak Ana, the primordial water mother goddess above endless water as a white goose flies and a sacred duck dives for silt, original design not based on any manga, anime, film or game, no text. --ar 3:4",

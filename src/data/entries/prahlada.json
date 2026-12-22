@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "アスラの王ヒラニヤカシプの子ですが、ヴィシュヌの熱心な信者でした。父や叔母ホーリカーの迫害にもかかわらず、信仰を貫き、ホーリカーは灰になり、ヒラニヤカシプは、ヴィシュヌのナラシンハの化身に殺されました。毒、象、山の下への埋没などを生き延び、のちにアスラの王になり、徳をもって治めました。",
-"secs": [],
+"secs": [["物語の中で","プラフラーダはプラーナ文献に語られる、アスラ王ヒラニヤカシプの息子です。父は自らを神とし、ヴィシュヌへの信仰を禁じますが、少年は信仰を捨てませんでした。"],["主な場面","父は何度も息子を害そうとしますが、プラフラーダはヴィシュヌに守られたと語られます。最後に柱から人獅子ナラシンハが現れ、ヒラニヤカシプを倒します。ホーリー祭の起源譚の一つにも結びつけられます。"],["心に寄せて","周囲が反対しても、自分の信じるものを手放さなかった少年の話です。迷う心を責めず、静かな芯を持つことを思わせます。"]],
 "rel": [["ゆかりの存在",[["ヒラニヤカシプ","父","hiranyakashipu"],["ナラシンハ","守った化身","narasimha"],["ホーリカー","叔母","holika"],["ヴィシュヌ","信じた神","vishnu"]]]],
 "src": "『バーガヴァタ・プラーナ』、英語版Wikipedia「Prahlada」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style with saturated vermilion, indigo and gold leaf, Prahlada, a calm young boy in prayer unburnt amid flames as the lion-headed Narasimha emerges from a pillar behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",

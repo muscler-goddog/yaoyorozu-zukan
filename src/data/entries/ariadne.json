@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "クレタ王ミノスの娘です。ミノタウロス退治に来たテセウスに、剣と糸玉を渡して、迷宮から戻る道を示しました。テセウスとともにクレタを出ますが、多くの伝承では、ナクソス島で置き去りにされ、ディオニュソスの妻になりました。婚礼の冠は、かんむり座になったと伝わります。",
-"secs": [],
+"secs": [["クレタの王女","アリアドネは、クレタ王ミノスの、娘です。アテナイの、英雄テセウスに、恋し、糸玉を、渡して、迷宮の、脱出を、助けました。"],["ナクソス島","のちに、ナクソス島に、残され、酒神ディオニュソスに、見出されて、妻に、なったと、語られます。"],["心に寄せて","助けた、相手に、置き去りに、される、悲しみの、あとに、新しい、出会いが、訪れる、物語は、立ち直る、希望を、残してくれます。"]],
 "rel": [["ゆかりの存在",[["テセウス","糸を渡した英雄","theseus"],["ミノタウロス","異父の兄弟","minotaur"],["ミノス","父","minos"],["ディオニュソス","妻とした神","dionysus"],["ダイダロス","迷宮を作った名工","daedalus"],["パイドラ","ギリシャの人物","phaedra"]]]],
 "src": "プルタルコス『テセウス伝』、アポロドロス、英語版Wikipedia「Ariadne」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Ariadne, the Cretan princess handing a ball of red thread to Theseus at a labyrinth entrance, a golden crown of stars above her, original design not based on any manga, anime, film or game, no text. --ar 3:4",

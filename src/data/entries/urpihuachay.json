@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ペルー中部の神話を記録した『ワロチリ文書』に登場する女神です。もとは魚を池で飼っていましたが、神クニラヤの怒りによって魚が海へ放たれ、それから海に魚がすむようになったといいます。海岸の漁の女神として崇められました。",
-"secs": [],
+"secs": [["物語の中で","ウルピワチャイは、『ワロチリ文書』（17世紀初め）に出る、漁の女神で、名は「鳩を生む者」を意味します。池に飼っていた魚を、神クニラヤが海に放ったと語られ、海の魚の起源を説明する物語になっています。魚のいる海の始まりを物語にした人々の、暮らしの感謝が伝わります。"]],
 "rel": [["ゆかりの存在",[["カウィリャカ","同じ物語の女神","cavillaca"],["ママ・コチャ","海の母神","mamacocha"]]]],
 "src": "『ワロチリ文書』第2章。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Andean colonial-era painting style with gold and textile patterns, Urpi Wachay, an Andean fishing goddess beside a sacred pool with fish leaping toward the ocean, white doves, original design not based on any manga, anime, film or game, no text. --ar 3:4",

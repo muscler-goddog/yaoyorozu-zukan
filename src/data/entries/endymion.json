@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "月の女神セレネに愛された美しい青年です。多くの伝承では、セレネが、彼が老いないよう、ゼウスに頼んで永遠の眠りを与えさせました。彼は、カリアのラトモス山の洞窟で眠り続け、女神は夜ごとに訪れたとされます。眠りの神ヒュプノスに愛されたとする異説もあります。",
-"secs": [],
+"secs": [["神話の中で","エンデュミオンは、ギリシャ神話に登場する美しい青年で、羊飼いや王として語られます。月の女神セレネに愛されたと伝えられます。"],["主な場面","ゼウスから願いを叶えるといわれ、永遠の眠りと若さを選んだという話があります。セレネが夜ごとに彼を訪れて見つめたと語られ、詩や絵画の題材として愛されました。"],["心に寄せて","眠りの中の静かな時間も、美しいものとして描かれています。休むことは悪いことではないと、そっと伝えてくれます。"]],
 "rel": [["ゆかりの存在",[["セレネ","愛した月の女神","selene"],["ゼウス","眠りを与えた神","zeus"],["ヒュプノス","愛したとする異説の眠りの神","hypnos"]]]],
 "src": "アポロドロス、パウサニアス、ロドスのアポロニオス、英語版Wikipedia「Endymion (mythology)」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Endymion, the handsome young man sleeping in a cave on a hill while the moon goddess Selene descends with a crescent moon to kiss him, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『古事記』の、須佐之男命から大国主神をへて続く神々の系譜（十七世神）に、名前が出てくる神です。大国主神の子で、『古事記』では名前と系譜だけが記され、どんなことをしたかは語られていません。名は「鳥が霊を運ぶ、鳴りひびく海」の意味と考えられています。",
-"secs": [],
+"secs": [["系譜","鳥鳴海神（とりなるみのかみ）は、『古事記』で、大国主神と、八島牟遅能神の娘・鳥取神との間に生まれた子とされます。日名照額田毘道男伊許知邇神を妻とし、国忍富神が生まれたと記されます。"],["祀られる社","愛知県犬山市の成海神社などに関わりがあるとされます。名は、鳥が霊を運ぶ、鳴りひびく海を思わせると説明されます。"],["心に寄せて","鳥の声や海の音が、名の響きに込められています。自然の音に耳を澄ます時間を、大切にしたくなります。"]],
 "rel": [["ゆかりの神",[["大国主命","父","okuninushi"],["八島牟遅能神","母方の祖父","yashimamuji"],["国忍富神","子","kunioshitomi"]]]],
 "src": "『古事記』（712年）。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Torinarumi, a sea god with seabirds circling over roaring waves at a rocky shore, spirits carried by birds over the ocean, original design not based on any manga, anime, film or game, no text. --ar 3:4",

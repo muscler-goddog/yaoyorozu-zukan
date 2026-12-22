@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "聖仙アトリとアナスーヤーの子で、短気で知られます。人間にも神々にも敬われ、呪いと恩恵の両方で、神話を動かしました。シャクンタラーがドゥシャンタに忘れられる呪いをかけ、インドラが三界の支配を失う呪いをかけます。一方、クンティーに神を呼ぶ真言を授け、カルナとパーンダヴァの誕生につながりました。",
-"secs": [],
+"secs": [["伝承","ドゥルヴァーサスは、インドの伝承に登場する気難しい聖仙です。怒りやすく、人に呪いをかける話が多く語られます。"],["主な話","クンティーに神を呼ぶ真言を授けた話や、シャクンタラーに呪いをかける話で知られます。呪いによって物語が大きく動く場面が多いです。"],["心に寄せて","厳しさの裏に、試されるような出来事を運ぶ人として描かれます。思わぬ人の言葉にも、何かの意味があるのかもしれません。"]],
 "rel": [["ゆかりの存在",[["ダッタートレーヤ","兄弟","dattatreya"],["クンティー","真言を授けた王妃","kunti"],["インドラ","呪った神々の王","indra"],["シャクンタラー","呪った乙女","shakuntala"]]]],
 "src": "『ヴィシュヌ・プラーナ』、『マハーバーラタ』、英語版Wikipedia「Durvasa」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style with saturated vermilion, indigo and gold leaf, Durvasa, the fierce matted-haired sage with raised hand in anger before a king bowing at a forest hermitage, original design not based on any manga, anime, film or game, no text. --ar 3:4",

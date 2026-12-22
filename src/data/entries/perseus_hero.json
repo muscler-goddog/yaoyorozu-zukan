@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ゼウスと人間のダナエの子で、ヘラクレスの異母兄とされます。セリポス島の王ポリュデクテスに命じられ、神々の贈り物の助けでメドゥーサの首を取りました。帰りに、海の怪物から王女アンドロメダを救い、妻にします。伝承では、ミュケナイを築いたとも伝わります。",
-"secs": [],
+"secs": [["メドゥサを討つ英雄","ペルセウスは、ゼウスと、ダナエの、子で、ゴルゴンの、メドゥサを、討った、英雄です。ヘルメスの、剣、アテナの、盾、ハデスの、隠れ兜などを、授かった、と、語られます。"],["アンドロメダ","帰路、海の、怪物の、生贄に、されようと、していた、王女アンドロメダを、救い、妻に、迎えた、物語が、オウィディウス『変身物語』などに、あります。"],["心に寄せて","直接、見ずに、鏡のような、盾に、映して、立ち向かう、工夫は、恐れと、向き合う、一つの、方法を、示しています。"]],
 "rel": [["ゆかりの存在",[["メドゥーサ","首を取った怪物","medusa"],["アンドロメダ","救って妻とした王女","andromeda"],["ヘルメス","サンダルと剣を貸した神","hermes"],["アテナ","盾を貸した女神","athena"],["ハデス","隠れ兜を貸した神","hades"],["ゼウス","父","zeus"],["ヘラクレス","異母弟","heracles"],["ダナエ","親","danae"]]]],
 "src": "アポロドロス『ビブリオテケー』、パウサニアス、英語版Wikipedia「Perseus」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Perseus, the hero with winged sandals and a curved sword holding up the severed head of Medusa while looking away, a bronze shield beside him, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "江戸時代の絵師・鳥山石燕の『百器徒然袋』に描かれた妖怪です。絹織物（八丈絹）と組み合わさった狸の姿で描かれています。解説文には「衣うつなる玉川の玉にゑんある八丈のきぬ狸」とあり、八丈島の名産である八丈絹の「八丈」と、「狸の金玉八畳敷き」という俗説をかけた言葉遊びから作られた妖怪と見られます。妖怪探訪家の村上健司は、布を打って柔らかくする砧から、「きぬた」と「きぬ・たぬき」の語呂合わせで作られた妖怪でもあると解説しています。石燕の創作と見られるため、どのような妖怪かは分かっていません。",
-"secs": [],
+"secs": [["成り立ち","絹狸は、鳥山石燕『百器徒然袋』に描かれた妖怪です。八丈絹をまとった狸の姿で、石燕の文には「衣うつなる玉川の玉にゑんある八丈のきぬ狸」とあります。"],["言葉遊び","八丈絹の「八丈」と、狸の睾丸が八畳敷きだという俗説の掛詞、砧（きぬた）と「きぬ・たぬき」の語呂合わせから生まれた、創作の妖怪と見られています。どのような妖怪かは、はっきり分かっていません。"],["心に寄せて","言葉遊びから生まれた妖怪を、楽しんで描いた江戸の人々の遊び心が伝わります。肩の力を抜くことも、大切なのだと思わせます。"]],
 "rel": [],
 "src": "鳥山石燕『百器徒然袋』、日本語版Wikipedia「絹狸」。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Japanese yokai painting in the style of Edo-period ukiyo-e and Toriyama Sekien, ink and muted mineral colors, eerie but gentle, Kinu-tanuki, a tanuki wrapped in shining yellow-and-brown Hachijo silk beating a cloth on a fulling block, moonlit, Toriyama Sekien style woodblock print, original design not based on any manga, anime, film or game, no text. --ar 3:4",

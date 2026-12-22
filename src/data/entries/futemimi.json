@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『古事記』で淤美豆奴神の妻として登場する女神です。衣の神とされる天之冬衣神の母であることや、親の布怒豆怒神が衣の繊維の材料の神と考えられることから、衣にかかわる神とされます。「耳」は神霊を表すことばとされます。",
-"secs": [],
+"secs": [["系譜","布帝耳神（ふてみみのかみ）は、『古事記』で、布怒豆怒神の子とされる女神です。淤美豆奴神の妻となり、衣の神・天之冬衣神を生んだと記されます。"],["祀られる社","島根県出雲市の長浜神社などに配祀されています。天之冬衣神の子が、のちに国づくりをする大国主神につながります。"],["心に寄せて","大きな物語の前に、静かに命をつないだ神がいたと思うと、足元の家族の歴史にも目が向きます。"]],
 "rel": [["ゆかりの神",[["布怒豆怒神","親","funozuno"],["淤美豆奴神","夫","omizunu"],["天之冬衣神","子","amenofuyukinu"]]]],
 "src": "『古事記』（712年）。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Futemimi, a gentle goddess weaving soft cloth from plant fibers in a quiet riverside hut, threads and looms, warm light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

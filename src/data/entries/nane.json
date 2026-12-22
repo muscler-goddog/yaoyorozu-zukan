@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アルメニアの母神で、戦と知恵の女神です。戦士の服をまとって、槍と盾をもつ若い女性の姿で描かれ、ヘレニズム期にはアテナと同一視されました。アラマズドの娘で、アナヒトの信仰と深く結びついていました。起源には、アッカドのナナヤやフリギアのキュベレーと結びつける説があります。神殿は、ティルの町にありましたが、アルメニアのキリスト教化の際に破壊されたと、アガタンゲロスは伝えます。",
-"secs": [],
+"secs": [["神としての姿","ナネは、アルメニアの母神で、戦と知恵の女神です。戦士の服をまとい、槍と盾をもつ若い女性の姿で表され、ヘレニズム期には、ギリシャのアテナと同一視されました。アラマズドの娘で、アナヒト、ヴァハグン、ミフルと兄弟姉妹とされます。"],["起源と神殿","信仰は、アナヒトの信仰と深く結びついていました。起源については、アッカドのナナヤや、フリギアのキュベレーと結びつける説、エラム起源とする説があります。神殿はティルの町にあり、アガタンゲロスによれば、アルメニアのキリスト教化の際に破壊されました。"],["心に寄せて","多くの物語が失われても、名が残っている神です。語られなくなった存在にも、思いを向けたくなります。"]],
 "rel": [["ゆかりの存在",[["アラマズド","父神","aramazd"],["アナヒト","信仰が結びついた女神","anahit"]]]],
 "src": "アガタンゲロス、英語版Wikipedia「Nane (goddess)」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Armenian medieval manuscript illumination style with khachkar stone carving motifs, deep crimson, apricot orange and basalt grey, Nane, an Armenian goddess as a young warrior woman holding a spear and round shield before a ruined hilltop temple, original design not based on any manga, anime, film or game, no text. --ar 3:4",

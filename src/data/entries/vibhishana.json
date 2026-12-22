@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "『ラーマーヤナ』で、ラーヴァナの弟にあたる羅刹ですが、敬虔でした。兄のシーター誘拐に反対し、ダルマにしたがってラーマにつきました。ランカーの秘密、ニクンビラーの祭場への道や、ラーヴァナの不死が腹の甘露にあることを明かし、戦いの勝敗を左右します。ラーヴァナの死後は、ランカーの王になり、ブラフマーから不死を授かった八人のチランジーヴィの一人とされます。",
-"secs": [],
+"secs": [["物語の中で","ヴィビーシャナは『ラーマーヤナ』で、ランカー島の王ラーヴァナの弟です。兄にシーターを返すよう諫めますが聞き入れられず、ラーマの側につきました。"],["主な場面","戦いではラーマ軍に助言を与え、ラーヴァナの弱点にまつわる情報も伝えたと語られます。戦後はラーマによってランカーの王に即位します。"],["心に寄せて","家族と正しさの間で選ぶことは、とても苦しい決断です。どちらを選んでも痛みが残ることを、静かに認めてくれるような登場人物です。"]],
 "rel": [["ゆかりの存在",[["ラーヴァナ","兄","ravana"],["ラーマ","つき従った王子","rama"],["クンバカルナ","もう一人の兄","kumbhakarna"]]]],
 "src": "『ラーマーヤナ』、英語版Wikipedia「Vibhishana」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style of the Ramayana with saturated vermilion, indigo and gold leaf, Vibhishana, the righteous rakshasa brother of Ravana kneeling before Rama on the shore of Lanka, original design not based on any manga, anime, film or game, no text. --ar 3:4",

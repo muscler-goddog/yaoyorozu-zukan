@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "『マハーバーラタ』の若武者で、アルジュナと、スバドラーの子です。ドヴァーラカーで、バララーマやクリシュナに鍛えられました。戦の十三日目、アルジュナが引き離されたすきに、円形の陣チャクラヴューハに一人で突入し、多くの戦士に一斉に攻められて、十六歳で討たれました。陣への入り方は教わりましたが、出方は教わらなかったと語られます。",
-"secs": [],
+"secs": [["物語の中で","アビマニユは『マハーバーラタ』で、アルジュナとスバドラーの子とされる若い戦士です。大戦では、父の不在の中で、パーンダヴァ軍を守る役目を担いました。"],["主な場面","ドローナが敷いた円陣（チャクラヴューハ）に入る方法だけを母の胎内で聞いたと語られ、脱出法を知らないまま戦ったとされます。若くして戦場で最期を迎えます。"],["心に寄せて","若い人が背負うものの重さを、静かに思わせます。身近な若者に、無理をさせすぎていないか、考えるきっかけにもなります。"]],
 "rel": [["ゆかりの存在",[["アルジュナ","父","arjuna"],["クリシュナ","鍛えた叔父","krishna"],["バララーマ","鍛えた叔父","balarama"]]]],
 "src": "『マハーバーラタ』、英語版Wikipedia「Abhimanyu」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style of the Mahabharata with saturated vermilion, indigo and gold leaf, Abhimanyu, the young Pandava warrior alone inside a spiraling chakravyuha battle formation with a broken chariot wheel, original design not based on any manga, anime, film or game, no text. --ar 3:4",

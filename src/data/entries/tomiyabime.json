@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "大和の豪族・那賀須泥毘古の妹で、天から降った饒速日命の妻となり、宇摩志麻遅命を生みました。宇摩志麻遅命はのちに物部氏の祖とされます。神武天皇が大和に入ったとき、兄の那賀須泥毘古は抵抗しましたが、饒速日命は神武天皇に従いました。",
-"secs": [],
+"secs": [["系譜","登美夜毘売（とみやびめ）は、饒速日命の妻で、物部氏の祖・宇摩志麻遅命を生んだ女神です。『日本書紀』では三炊屋媛、別名鳥見屋媛とも呼ばれ、那賀須泥毘古（長髄彦）の妹とされます。"],["心に寄せて","兄と夫の間に立った人として語られます。家族と大切な人の間で揺れる気持ちを、静かに受け止めたくなります。"]],
 "rel": [["ゆかりの存在",[["饒速日命","夫","nigihayahi"],["宇摩志麻遅命","子","umashimaji"],["神武天皇","夫が従った天皇","jimmu"]]]],
 "src": "『古事記』中巻、『日本書紀』神武天皇紀、『先代旧事本紀』。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Tomiyabime, a dignified ancient Yamato noblewoman holding an infant, standing in the hills of Tomi with a gentle smile, original design not based on any manga, anime, film or game, no text. --ar 3:4",

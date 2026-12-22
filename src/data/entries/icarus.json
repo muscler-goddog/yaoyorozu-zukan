@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "名工ダイダロスの息子です。クレタ島から逃れるため、父が羽根と蜜蠟で作った翼で空を飛びましたが、父の忠告を忘れて太陽に近づき、蠟が溶けて海に落ちました。落ちた海はイカリア海と呼ばれ、「太陽に近づきすぎる」という慣用句の由来になりました。",
-"secs": [],
+"secs": [["太陽に近づいた若者","イカロスは、名工ダイダロスの、息子です。父が、作った、蝋と、羽の、翼で、クレタの、島を、脱出しますが、高く、飛びすぎ、太陽の、熱で、蝋が、溶けて、海に、落ちたと、オウィディウス『変身物語』に、語られます。"],["教訓","「中庸」の、大切さを、語る、話として、親しまれ、「イカロスの、翼」は、過信や、野心への、戒めの、たとえに、使われます。"],["心に寄せて","高みを、目指す、気持ちと、足もとを、見る、慎重さの、バランスは、誰にとっても、永遠の、課題です。"]],
 "rel": [["ゆかりの存在",[["ダイダロス","父","daedalus"],["ヘリオス","近づきすぎた太陽の神","helios"]]]],
 "src": "オウィディウス『変身物語』、アポロドロス、英語版Wikipedia「Icarus」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Icarus, the boy with feathered wings dropping feathers as the wax melts near a blazing sun, falling toward the blue sea, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "アルスター物語群の『クーリーの牛捕り』で、夫アリル王と財産を比べ、自分に足りない名高い雄牛を手に入れるためにアルスターへ攻めこんだ女王です。英雄クー・フーリンが一人で国境を守り、長い戦いが続きました。名前は「酔わせる者」を意味するとされ、王は彼女と結ばれて王になるとも語られることから、もとは主権の女神だったとする説があります。",
 "secs": [["牛争いのはじまり","コナハトの女王メイヴは、夫アリルが白い角をもつ牡牛を持っていることを知り、自分も同じ価値の牡牛を手に入れたいと考えました。そこで、アルスターのドン・クアルンゲの褐色の牡牛を求めて、『クーリーの牛争い』が始まりました。"],["クー・フーリンとの戦い","メイヴの軍勢に、アルスターで一人立ち向かったのが、クー・フーリンでした。女王の野心と、若き英雄の孤独な戦いが、アイルランド最大の叙事詩の中心です。"]],
-"rel": [["ゆかりの存在",[["クー・フーリン","戦った英雄","cuchulainn"],["モリガン","同じ物語に出る戦いの女神","morrigan"]]]],
+"rel": [["ゆかりの存在",[["クー・フーリン","戦った英雄","cuchulainn"],["モリガン","同じ物語に出る戦いの女神","morrigan"],["コンホヴァル・マク・ネサ","アルスター物語群","conchobar"],["フェルグス・マク・ロイヒ","アルスター物語群","fergus"],["フェルディア","アルスター物語群","ferdiad"]]]],
 "src": "『クーリーの牛捕り（トーイン・ボー・クーリャンゲ）』（アルスター物語群）。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Celtic illuminated manuscript inspired painting with interlace borders, Queen Medb of Connacht, a proud Irish queen in a chariot with a red cloak and golden torc, a great bull in the distance, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["勇気","豊かさ"],["おごり","欲"]],

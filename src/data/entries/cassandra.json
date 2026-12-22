@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "トロイア王プリアモスの娘です。アポロンから、真実を予言する力を授かりましたが、誰にも信じられないという呪いも受けました。トロイアの木馬も警告しましたが、聞き入れられず、トロイアは陥落します。のちにアガメムノンの妾としてミュケナイへ行き、クリュタイメストラに殺されました。",
-"secs": [],
+"secs": [["物語の中で","カッサンドラはトロイアの王プリアモスの娘です。アポロンから予言の力を授かりましたが、愛を拒んだため、誰にも信じられないようにされたと語られます。"],["主な場面","木馬を城内に入れるな、と警告しましたが、聞き入れられませんでした。アイスキュロスの悲劇『アガメムノン』では、囚われの身となり、未来を見通しながら語る場面があります。"],["心に寄せて","正しいことを言っても届かない、というつらさを象徴する人物です。伝わらなかった言葉にも、価値があることを思い出させてくれます。"]],
 "rel": [["ゆかりの存在",[["アポロン","予言の力と呪いを与えた神","apollo"],["アテナ","神殿に逃れた先の女神","athena"],["ヘクトル","兄","hector"],["アガメムノン","ギリシャの人物","agamemnon"],["クリュタイメストラ","ギリシャの人物","clytemnestra"],["ラオコオン","ギリシャの人物","laocoon"],["プリアモス","親","priam"],["ヘカベ","親","hecuba"]]]],
 "src": "アイスキュロス『アガメムノン』、ウェルギリウス『アエネイス』、英語版Wikipedia「Cassandra」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Cassandra, the Trojan princess with a laurel wreath clinging to a statue of Athena as Greek soldiers rush in, a wooden horse behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",

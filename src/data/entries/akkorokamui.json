@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"BNOTE"},
 "lead": "北海道の内浦湾（噴火湾）に伝わる、巨大な赤いタコの神です。名前はアイヌ語で「アッコロ（たもつ）カムイ（神）」とされます。船ごと人や漁をさらうほどの大きさだと語られ、恐れられました。一方で、海に住む神として祈られる面もあります。",
-"secs": [],
+"secs": [["伝承","アッコロカムイは、アイヌの伝承に語られる、巨大な赤いタコの姿をした存在です。北海道の内浦湾（噴火湾）に棲むとされ、船を襲うと語られる話があります。"],["理解の注意","伝承の細部は、土地や語り手により異なります。海の恵みと危険を併せ持つ存在として語られてきました。海への畏れと、敬意を忘れない生活の知恵が、物語の中に込められています。"]],
 "rel": [],
 "src": "アイヌの伝承、日本語版Wikipedia「アッコロカムイ」。",
 "prompt": "traditional mythological bestiary painting with ink and mineral pigments, Traditional mythological bestiary painting with ink and mineral pigments, Akkorokamui, a gigantic red octopus rising from a stormy bay in Hokkaido with tentacles wrapped around a small Ainu boat, ukiyo-e inspired, original design not based on any manga, anime, film or game, no text. --ar 3:4",

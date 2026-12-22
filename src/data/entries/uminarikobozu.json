@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "石川県羽咋市に伝わる妖怪です。気多大社の裏の森が音を立てることを、土地の人々はこの名で呼んで恐れました。かつて上杉謙信の軍勢に攻められ、海に身を投げて命を落とした僧兵たちの亡霊の仕業といわれます。この森は「入らずの森」とも呼ばれ、成仏できない僧兵の亡霊が、海から陸へ這い上がって木々にしがみつき、木を鳴らして音を立てているともいいます。一の宮村では、僧兵たちの悲鳴が海鳴りになって聞こえるともいい、「三千小坊主の海鳴り坊主」と呼ばれます。",
-"secs": [],
+"secs": [["伝承","海鳴り小坊主は、石川県羽咋市の気多大社の裏の森（「入らずの森」）で、森が鳴る海鳴りのような音を、僧兵の亡霊の仕業とする妖怪です。上杉謙信の軍勢に攻められ、海に身を投げた僧兵たちの亡霊が、海から這い上がり、木にしがみついて音を立てると語られます。一の宮村では、「三千小坊主の海鳴り坊主」とも呼ばれます。森の不思議な音に、歴史の記憶を重ねた土地の人々の想像力が感じられます。"]],
 "rel": [],
 "src": "日本語版Wikipedia「海鳴り小坊主」、石川県羽咋市の伝承。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Japanese yokai painting in the style of Edo-period ukiyo-e and Toriyama Sekien, ink and muted mineral colors, eerie but gentle, Umi-nari-kozu, ghostly young warrior monks climbing from a stormy sea to cling to the trees of a sacred forest near Keta Shrine, moonlit, ukiyo-e style, eerie, original design not based on any manga, anime, film or game, no text. --ar 3:4",

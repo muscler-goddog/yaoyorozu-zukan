@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アッティカの伝説の王で、アテナイを創った最初の王とされます。大地から生まれた、上半身が人、下半身が蛇または魚の姿で、結婚や読み書き、葬礼を教えたといいます。アテナとポセイドンが、町の守護を争ったとき、その証人になりました。",
-"secs": [],
+"secs": [["物語の中で","ケクロプスはアッティカ（アテナイ）の最初の王とされ、上半身が人、下半身が蛇の姿で語られます。土から生まれた存在とされることもあります。"],["主な場面","アテナとポセイドンが、この地の守護を巡って競った際、ケクロプスが審判を務め、アテナのオリーブが選ばれたと伝えられます。これが都市の名の由来とされます。"],["心に寄せて","大きな争いの間に立って、判断を引き受けた人です。公平であろうとする姿勢を、大切にしたくなる物語です。"]],
 "rel": [["ゆかりの存在",[["アテナ","町の守護神になった女神","athena"],["ポセイドン","争った海神","poseidon"],["エリクトニオス","娘たちに預けられた子","erichthonius"]]]],
 "src": "アポロドロス、パウサニアス、英語版Wikipedia「Cecrops I」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Cecrops, the first king of Athens with a human torso and a coiled serpent's tail before the Acropolis, an olive tree and a salt spring behind him, original design not based on any manga, anime, film or game, no text. --ar 3:4",

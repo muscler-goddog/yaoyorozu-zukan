@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "旅人に姿を変えたゼウス（ユピテル）とヘルメス（メルクリウス）を、貧しいながら精いっぱいもてなした老夫婦です。ほかの住人が断ったなか、二人だけが、洪水から助けられ、小屋は神殿になりました。最期は、二人同時に、絡み合う樫と菩提樹に変わりました。",
-"secs": [],
+"secs": [["旅の神々をもてなした老夫婦","バウキスと、ピレモンは、フリュギアの、貧しい、老夫婦です。オウィディウス『変身物語』によれば、旅人に、姿を、変えた、ゼウスと、ヘルメスを、わずかな、食事で、心から、もてなしました。"],["洪水と神殿","他の、家々が、神々を、拒んだ、ため、洪水に、飲まれる中、二人の、家だけが、神殿に、変わり、二人は、その、神官に、なり、死後は、並んで立つ、二本の、木に、なったと、語られます。"],["心に寄せて","豊かでなくても、心から、人を、もてなす、気持ちが、一番の、贈り物に、なることを、教えてくれます。"]],
 "rel": [["ゆかりの存在",[["ゼウス","旅人に姿を変えた神","zeus"],["ヘルメス","同行した神","hermes"]]]],
 "src": "オウィディウス『変身物語』第八巻、英語版Wikipedia「Baucis and Philemon」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, An elderly couple pouring wine from a pitcher for two disguised travelers at a humble cottage table, two intertwined trees beside the doorway, original design not based on any manga, anime, film or game, no text. --ar 3:4",

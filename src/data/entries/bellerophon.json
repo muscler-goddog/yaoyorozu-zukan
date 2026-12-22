@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "海神ポセイドンの子とされる英雄です。アテナから授かった金の馬勒で、天馬ペガソスを捕らえ、リュキアの王イオバテスの課題で、怪物キマイラやアマゾンを倒しました。のちにペガソスで天上へ昇ろうとして、ゼウスの送った虻に刺され、地上へ落ちたと伝わります。",
-"secs": [],
+"secs": [["天馬ペガソスの騎手","ベレロポンは、コリントスの、英雄で、天馬ペガソスに、乗って、怪物キマイラを、討った、と、語られます。ホメロス『イリアス』第6歌にも、その、物語が、あります。"],["傲慢の末","のちに、天に、昇ろうとして、ゼウスの、怒りに、触れ、地上に、落ちたと、伝えられます。大きな、成功の、あとに、自分を、見失わない、ことの、大切さを、思わせます。"]],
 "rel": [["ゆかりの存在",[["ペガソス","乗った天馬","pegasus"],["キマイラ","倒した怪物","chimera"],["アテナ","金の馬勒を授けた女神","athena"],["ポセイドン","父とされる海神","poseidon"],["ゼウス","天上への飛翔を阻んだ神","zeus"]]]],
 "src": "ホメロス『イリアス』、アポロドロス、英語版Wikipedia「Bellerophon」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Bellerophon riding the winged horse Pegasus above the fire-breathing Chimera, a spear with a lead tip raised, original design not based on any manga, anime, film or game, no text. --ar 3:4",

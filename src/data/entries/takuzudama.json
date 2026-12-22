@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "主に対馬で信仰される神です。『新撰姓氏録』では神魂命の子で爪工連（はたくみのむらじ）の祖とされます。『延喜式神名帳』の対馬国「多久頭神社」が豆酘の多久頭魂神社にあたるとされ、のちには天道法師（天道大菩薩）の信仰とも結びつきました。",
-"secs": [],
+"secs": [["神名と社","多久頭魂神（たくずたまのかみ）は、長崎県対馬市豆酘の多久頭魂神社に祀られる神です。『新撰姓氏録』では、神魂命の子で、爪工連の祖とされます。"],["記録","『続日本後紀』の837年に、多久都神が従五位下を授かった記録があります。対馬では、天道信仰と結びついて信仰されました。"],["心に寄せて","海を渡る交通の要衝にあった島の信仰には、独特の味わいがあります。遠い土地の祈りに、思いを寄せたくなります。"]],
 "rel": [["ゆかりの神",[["神産巣日神","親とされる","kamimusubi"]]]],
 "src": "『新撰姓氏録』（815年）、『続日本後紀』（869年）、『延喜式』神名帳（927年）、『對州神社誌』。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Takuzudama, an island deity of Tsushima standing in a sacred grove of red-barked trees by a rocky coast, mystical sunlight, original design not based on any manga, anime, film or game, no text. --ar 3:4",

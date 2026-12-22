@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "オーストラリア東部に伝わる、毛深く、二足歩行の類人猿のような生き物です。アボリジニの口承に根をもつとされ、地域により、クィンキン、ギンダリンなどと呼ばれます。身長は二〜三メートルほどとされ、足跡は人よりずっと大きいといいます。名前は、一八七五年に、ガミラライの人々の、夜を歩く霊として記録されました。目撃談の多くは、逸話で、確認されていません。",
-"secs": [],
+"secs": [["伝承","ヨーウィは、オーストラリア東部に伝わる、毛深い類人猿のような大きな生き物の話です。名は、アボリジニの言葉に由来するとされますが、先住民の伝承と、植民地時代以降の目撃談が混ざった形で語られます。"],["理解の注意","実在を示す確かな証拠は見つかっておらず、未確認動物（UMA）の一つとして紹介されます。話は、地域や語り手によって異なります。未知のものを思い描く気持ちは、自然への畏れや好奇心の表れでもあります。"]],
 "rel": [],
 "src": "ヒーリー、クロッパー（二〇〇六年）の著作、英語版Wikipedia「Yowie」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Aboriginal Australian dot painting and rock art style, ochre red, yellow, white and black, Yowie, a tall hairy ape-like figure standing at the edge of a eucalyptus forest at dusk with large footprints in red earth, original design not based on any manga, anime, film or game, no text. --ar 3:4",
