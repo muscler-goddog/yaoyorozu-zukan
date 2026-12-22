@@ -3980,6 +3980,12 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "scheherazade":()=>kz("scheherazade","#0c0a08","#3a2c1c","#f8ecd8","語"),
 "aladdin":()=>kz("aladdin","#0c0a08","#3a2c1c","#f8ecd8","灯"),
 "alibaba":()=>kz("alibaba","#0c0a08","#3a2c1c","#f8ecd8","扉"),
-"khidr":()=>kz("khidr","#0c0a08","#3a2c1c","#f8ecd8","緑")
+"khidr":()=>kz("khidr","#0c0a08","#3a2c1c","#f8ecd8","緑"),
+"savitri_satyavan":()=>kz("savitri_satyavan","#040e08","#1a4a2a","#c8f0d8","貞"),
+"nala_damayanti":()=>kz("nala_damayanti","#040e08","#1a4a2a","#c8f0d8","鳥"),
+"harishchandra":()=>kz("harishchandra","#040e08","#1a4a2a","#c8f0d8","真"),
+"nachiketa":()=>kz("nachiketa","#040e08","#1a4a2a","#c8f0d8","問"),
+"ekalavya":()=>kz("ekalavya","#040e08","#1a4a2a","#c8f0d8","弓"),
+"utnapishtim":()=>kz("utnapishtim","#0c0a08","#3a2c1c","#f8ecd8","舟")
 };
 
