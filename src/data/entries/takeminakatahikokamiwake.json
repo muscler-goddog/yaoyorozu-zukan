@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『延喜式』神名帳に記された信濃国水内郡の大社・健御名方富命彦神別神社の祭神とされ、建御名方神の長男と伝わる神です。持統天皇の時代（691年）に、天皇の命で信濃の「水内神」をまつらせたという記録があり、これがこの神のことと考えられています。子の智弩神の子孫は千野氏になったとされます。",
-"secs": [],
+"secs": [["系譜と社","建御名方彦神別命（たけみなかたひこかみわけのみこと）は、建御名方神と八坂刀売神の長男と伝わる神で、長野市の健御名方富命彦神別神社に祀られます。"],["記録","持統天皇5年（691年）に、信濃の「水内神」をまつらせたという記録が、初めての記述とされます。善光寺平の土地の神です。長く祀られてきた土地の神には、そこに暮らす人々の歴史が重なっています。"]],
 "rel": [["ゆかりの神",[["建御名方神","父","takeminakata"],["八坂刀売神","母","yasakatome"]]]],
 "src": "『日本書紀』（720年）、『延喜式』神名帳（927年）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Takeminakata-hiko-kamiwake, the eldest son of the Suwa god, guarding the wide Zenkoji plain with rivers, dignified ancient armor, original design not based on any manga, anime, film or game, no text. --ar 3:4",

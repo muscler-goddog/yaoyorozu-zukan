@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "長野市七二会の守田神社で、建御名方神の五番目の子、水内の地をひらいた祖神としてまつられる神です。平安時代の『日本三代実録』に位を授かったと記される宇達神と同じ神と考えられています。守矢氏の系図の守宅神と同じとみられることもあります。",
-"secs": [],
+"secs": [["系譜と社","守達神（もりたのかみ）は、建御名方神と八坂刀売神の子（第五子）とされ、長野の水内の土地をひらいた神と伝わります。高志奈男神、美都多麻比売命の親とされます。"],["記録","長野市七二会の守田神社に祀られます。『日本三代実録』に見える宇達神と同じ神と考えられています。"],["心に寄せて","土地をひらく仕事は、長い年月の積み重ねです。今ある暮らしの土台に、感謝したくなります。"]],
 "rel": [["ゆかりの神",[["建御名方神","父","takeminakata"],["八坂刀売神","母","yasakatome"],["守宅神","同じ神とみる説がある","moritaku"],["児玉彦命","娘の夫","kodamahiko"]]]],
 "src": "『日本三代実録』（901年）、諏訪地方の伝承（『神長守矢氏系譜』など）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Morita no Kami, a pioneer god clearing land in a mountain valley of northern Shinano, terraced fields and a small shrine, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『出雲国風土記』仁多郡にだけ登場する女神です。阿伊の村に住んでいた玉日女命を恋い慕って、ワニ（サメ）が川をさかのぼって来ましたが、玉日女命はこれを嫌って石で川をふさいだので、ワニは会えませんでした。それでこの山を恋山（したいやま）と呼ぶといい、いまの名勝「鬼の舌震」がその地とされます。",
-"secs": [],
+"secs": [["風土記の伝承","玉日女命（たまひめのみこと）は、『出雲国風土記』仁多郡に登場する、出雲の山の女神です。恋い慕って川をさかのぼってきたワニ（サメ）を嫌い、石で川をふさいだと語られます。"],["ゆかり","この話は、恋山の名の由来とされます。島根県奥出雲町の鬼の舌震がゆかりの地で、玉日女神社、大原神社に祀られます。"],["心に寄せて","断る意思を、石で川をふさぐ姿で表した物語には、はっきりした力強さがあります。自分の気持ちを守ってよいのだと思わせます。"]],
 "rel": [],
 "src": "『出雲国風土記』（733年）。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Tamahime, a dignified mountain goddess raising great boulders to block a river gorge as a shark longingly swims upstream, rocky ravine, original design not based on any manga, anime, film or game, no text. --ar 3:4",

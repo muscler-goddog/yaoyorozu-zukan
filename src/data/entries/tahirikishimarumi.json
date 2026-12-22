@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『古事記』の、須佐之男命から大国主神をへて続く神々の系譜（十七世神）に、名前が出てくる神です。『古事記』では名前と系譜だけが記され、どんなことをしたかは語られていません。名は「平らな島と海」と読む説もありますが、くわしいことはわかっていません。三重県菰野町の多比鹿神社に主祭神としてまつられています。",
-"secs": [],
+"secs": [["系譜と社","多比理岐志麻流美神（たひりきしまるみのかみ）は、『古事記』で、甕主日子神と比那良志毘売の子とされます。活玉前玉比売神を妻とし、美呂浪神が生まれたと記されます。三重県菰野町の多比鹿神社に祀られます。"],["名の意味","名の意味は不明で、「平らな島と海」と見る説があります。大国主神の五代あとの神です。"],["心に寄せて","意味が分からなくなった名にも、長く受け継がれてきた歴史があります。分からないことを、そのまま大切にする気持ちを思わせます。"]],
 "rel": [["ゆかりの神",[["大国主命","祖先","okuninushi"]]]],
 "src": "『古事記』（712年）。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, a quiet ancient god standing on a flat island surrounded by calm sea, mythical lineage, soft blue tones, original design not based on any manga, anime, film or game, no text. --ar 3:4",
