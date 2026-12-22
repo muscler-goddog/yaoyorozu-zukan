@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "エリドゥの賢者で、エア神殿の神官です。南風の翼を折ったため天に呼ばれ、エアの助言どおり、天の食べ物と水を断りました。それが不死の食べ物だったと、物語は語ります。",
-"secs": [],
+"secs": [["物語の中で","アダパは、メソポタミアの伝承に登場する、エリドゥのエア神殿の賢者で神官です。エア（エンキ）から大きな知恵を授かりましたが、永遠の命は与えられませんでした。舟が転覆した際に、南風の翼を折り、七日間風が吹かなくなったため、アヌに呼び出されます。"],["不死を断る場面","エアは、天の門番ドゥムジドとギシュジダを味方につけるよう助言し、天では出された食べ物と水を口にしないよう教えます。アダパはその通りにしますが、それは命の食べ物と水で、知らずに不死を断ってしまいました。出典には、紀元前7世紀ごろのアッシュルバニパルの図書館の粘土板があります。"],["心に寄せて","良かれと思う助言に従っても、望まない結果になることがあります。選択の重さと、知恵の限界を、静かに思わせる物語です。"]],
 "rel": [["ゆかりの存在",[["エンキ","知恵を与えた神","enki"],["アヌ","天に呼んだ神","anu"]]]],
 "src": "アダパ神話、英語版Wikipedia「Adapa」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Mesopotamian relief and cylinder-seal style, lapis blue, clay tan and gold, cuneiform border, The sage Adapa standing before the sky-god Anu in a heavenly hall, refusing bread and water offered on a table, two gatekeeper gods beside him, original design not based on any manga, anime, film or game, no text. --ar 3:4",

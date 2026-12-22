@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アッカド帝国を築いた王です。伝説では、母に籠に入れてユーフラテスに流され、水くみに拾われて育ち、女神イナンナの加護で王になりました。娘エンヘドゥアンナは、イナンナを称える賛歌を作りました。",
-"secs": [],
+"secs": [["歴史の中で","サルゴン（サルゴン大王）は、アッカド帝国の創設者で、紀元前2334〜2279年ごろ（異説あり）治めたとされます。ウルクの王ルガルザゲシを、紀元前2300年ごろ破り、のちにシュメールを支配しました。東はエラムとマルハシ、西はマリを含むシリアへ遠征しています。"],["誕生伝説","のちの新アッシリアの自伝では、母は高位の女神官で、彼を封をした籠に入れてユーフラテスに流し、水くみのアッキが拾って育てたと語られます。女神イナンナが守り手として、出世を助けました。娘エンヘドゥアンナは、ウルの高位女神官で、女神を称える賛歌を作りました。"],["心に寄せて","籠に入れて流された子が、のちに大帝国を築くという物語は、出自に関わらず道が開けることを思わせます。"]],
 "rel": [["ゆかりの存在",[["イナンナ","守った女神","inanna"]]]],
 "src": "『サルゴン伝説』、『サルゴン誕生伝説』、英語版Wikipedia「Sargon of Akkad」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Ancient Mesopotamian relief and cylinder-seal style, lapis blue, clay tan and gold, cuneiform border, A baby in a sealed reed basket floating on the Euphrates, a water-drawer catching it at the bank at dawn, original design not based on any manga, anime, film or game, no text. --ar 3:4",

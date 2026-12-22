@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "北欧神話の原初の雌牛です。四本の乳の川でユミルを養い、塩気のある霜の石を三日間舐めて、神々の祖ブーリを現しました。物語は『散文エッダ』のギュルヴィたぶらかしにだけ伝わります。",
-"secs": [],
+"secs": [["北欧神話の中で","アウドゥムラは、北欧神話の原初の雌牛です。四本の乳の川を出し、霜の巨人ユミルが、その乳で育ちました。名は、一般に「乳の豊かな角のない雌牛」と解されますが、意味は曖昧です。"],["ブーリの誕生","塩気のある霜の石を三日間舐め、一日目に髪、二日目に頭、三日目にブーリの全身が現れたと語られます。唯一の物語は、13世紀にスノッリ・ストゥルルソンが著した『散文エッダ』の『ギュルヴィたぶらかし』で、名は『ナフナシュルール』にも出ます。"],["心に寄せて","氷の世界で、乳と舌のぬくもりが新しい命を生んだという物語です。そっと育むことの力を、思わせます。"]],
 "rel": [["ゆかりの存在",[["ユミル","乳で養った巨人","ymir"],["ブーリ","舐め出した最初の神","buri"]]]],
 "src": "スノッリ『散文エッダ』、英語版Wikipedia「Auðumbla」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Norse mythology illustration style, ice blue, deep green and iron grey, runic knotwork borders, Viking-age manuscript feel, The primeval cow Audhumla licking salty frost stones in a vast icy void, a god's face and body emerging from the ice, four rivers of milk, original design not based on any manga, anime, film or game, no text. --ar 3:4",

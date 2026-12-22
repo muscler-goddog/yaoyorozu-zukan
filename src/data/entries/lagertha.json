@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "サクソ・グラマティクスの『デンマーク人の事績』に出る、盾の乙女です。熊と猟犬に家を守らせていて、求婚に来たラグナルが、二頭を倒して妻にしました。のちにラグナルは、彼女と離縁しました。",
-"secs": [],
+"secs": [["伝承の中で","ラゲルタは、サクソ・グラマティクスの12世紀の『デンマーク人の事績』（第9巻）に描かれる、女戦士（盾の乙女）です。ノルウェー出身の統治者として登場し、髪を振り乱して戦い、その姿で女性だと分かったと語られます。"],["ラグナルとの関係","ラグナル・ロズブロークが求婚に来たとき、家を守らせていた熊と大きな猟犬が襲いかかりますが、ラグナルは槍で熊を、犬を絞めて倒し、手を得ました。最初の妻となり、息子フリドレイフと、二人の娘がいたとされます。のちにラグナルは離縁し、トーラ・ボルガルヒョルトと結婚しました。"],["心に寄せて","強さと誇りを持つ女性の姿は、時代を越えて語り継がれています。自分の強さを信じる気持ちを、そっと後押ししてくれます。"]],
 "rel": [["ゆかりの存在",[["ラグナル・ロズブローク","夫","ragnar_lodbrok"]]]],
 "src": "サクソ・グラマティクス『デンマーク人の事績』第九巻、英語版Wikipedia「Lagertha」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Norse mythology illustration style, ice blue, deep green and iron grey, runic knotwork borders, Viking-age manuscript feel, The shieldmaiden Lagertha with loose hair fighting in a battle line, a great bear and hound beside her, a longhouse in snow, original design not based on any manga, anime, film or game, no text. --ar 3:4",

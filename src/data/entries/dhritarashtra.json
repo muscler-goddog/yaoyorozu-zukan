@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "『マハーバーラタ』に出る、クル国の盲目の王です。百人の息子カウラヴァの父で、長男ドゥルヨーダナを止められず、戦いの経緯を、御者サンジャヤの語りで聞きました。戦いの後、妻らと森に入りました。",
-"secs": [],
+"secs": [["物語の中で","ドリタラーシュトラは、『マハーバーラタ』の中心人物で、クル国の盲目の王です。ヴィヤーサのニヨーガ（代理出産）で生まれ、母アンビカーが目を閉じたため、盲目に生まれたと語られます。盲目のため王位に就けず、異母弟パーンドゥが先に治めました。"],["家族と最期","妻ガーンダーリーは、夫の盲目を分かち合おうと自ら目隠しをしました。百人の息子カウラヴァと、娘ドゥシャラーの父で、女中の子ユユツは、パーンダヴァ側につきました。戦いは、御者サンジャヤが神の目で見て、語り聞かせます。戦後、ガーンダーリー、クンティー、ヴィドゥラとともに森へ入り、森の火事で亡くなったと語られます。"],["心に寄せて","見えないことが、判断の難しさとなり、愛情が公正さを曇らせた物語です。身近な人への愛情と、公平さの間の難しさを思わせます。"]],
 "rel": [["ゆかりの存在",[["ガーンダーリー","妻","gandhari"],["ドゥルヨーダナ","長男","duryodhana"],["ヴィヤーサ","実の父","vyasa"]]]],
 "src": "『マハーバーラタ』、英語版Wikipedia「Dhritarashtra」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, The blind king Dhritarashtra seated on a throne in the Kuru court, his wife Gandhari blindfolded beside him, , original design not based on any manga, anime, film or game, no text. --ar 3:4",
