@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "人間の首だけが宙を舞う妖怪です。落ち武者や女性が死んだ後、怨念や愛憎の念があまりに強いため、首が胴体から離れて巨大化し、古びた寺などを訪れた生者を脅かすといいます。元禄時代には、播磨国の佐用郡（今の兵庫県）で大きな女の首が目撃された事例があります。民俗学者の岩井宏實は、『絵本百物語』の舞首も、踊り首の一種としています。",
-"secs": [],
+"secs": [["姿と言い伝え","踊り首（おどりくび）は、人間の首だけが宙を舞う妖怪です。主に落ち武者や女性が死んだあと、怨念や愛憎の念があまりに強いため、首が胴体から離れて巨大化し、古い寺などに現れて、訪れた人を脅かすとされます。"],["記録","元禄時代に、播磨国佐用郡で大きな女の首が目撃されたという事例があります。『絵本小夜時雨』には、馬の頭を持つ大蛇を退治したところ、首だけが空へ飛んで行ったという話があります。『絵本百物語』の舞首も、踊り首の一種とされます。"],["心に寄せて","強い思いが形になって残る、という発想は、言葉にできなかった気持ちの行き場を考えさせます。気持ちを溜め込みすぎないことの大切さを思わせます。"]],
 "rel": [["ゆかりの存在",[["轆轤首","首にまつわる妖怪","rokurokubi"]]]],
 "src": "日本語版Wikipedia「踊り首」、『絵本小夜時雨』ほか。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Japanese yokai painting in the style of Edo-period ukiyo-e and Toriyama Sekien, ink and muted mineral colors, eerie but gentle, Odori-kubi, a giant floating head of a woman with long hair drifting in an abandoned temple at night, candlelight, eerie ukiyo-e style, not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",

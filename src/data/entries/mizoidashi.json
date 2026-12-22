@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "『絵本百物語』にある死霊の話です。北条高時の時代、鎌倉の武士・戸根の八郎の家来が死にました。八郎は、遺体を櫃に入れて由比ヶ浜の海に捨てさせます。その櫃が岸に打ち上げられ、歌声がして、寺の僧が見ると、中には白骨が入っていました。僧は白骨を手厚く葬ります。その後、新田義貞が鎌倉を攻めたとき、八郎は取り残されて矢に射られて死にますが、その場所は、家来の遺体を捨てた場所と同じだったといいます。どんな人間でも遺体を粗末に扱えば必ず怪異が起こる、という意味とも、家来の祟りともみなされます。",
-"secs": [],
+"secs": [["記録","溝出（みぞいだし）は、江戸時代の奇談集『絵本百物語』にある死霊譚です。挿絵の文には、貧しい人が死んで、始末に困って葛籠に入れて捨てたところ、亡骸の皮がひとりでに剥がれて白骨となり、歌い踊ったとあります。"],["本文の話","本文には、鎌倉の武士・戸根の八郎が、死んだ家来を櫃に入れて由比ヶ浜の海に捨てた話が語られます。櫃が岸に打ち上げられると、中から歌声が聞こえ、寺の僧が手厚く葬ったといいます。妖怪探訪家の村上健司は、遺体を粗末にすれば必ず怪異があるという戒めの意味だと解説しています。"],["心に寄せて","亡くなった人を丁寧に弔う気持ちは、いつの時代も大切にされてきました。身近な人の思い出を、静かに振り返る時間をつくりたくなります。"]],
 "rel": [],
 "src": "『絵本百物語』、日本語版Wikipedia「溝出」。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Japanese yokai painting in the style of Edo-period ukiyo-e and Toriyama Sekien, ink and muted mineral colors, eerie but gentle, Mizoidashi, a skeleton rising from a chest on Yuigahama beach at dusk singing and dancing as a monk watches, ukiyo-e style, eerie but not gory, original design not based on any manga, anime, film or game, no text. --ar 3:4",

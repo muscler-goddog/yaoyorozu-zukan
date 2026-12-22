@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "人前に不意に現れ、見上げると、目の前でどんどん背が伸びて、天に届くほどの巨人になるという妖怪です。見越入道に近い妖怪で、よく似た名前の高坊主と同じとする説もあります。京都の御幸町では身長約1丈（約3メートル）の高入道が現れたといいます。対処は地域により違い、兵庫県では物差しで身長を測ると消え、香川県では、上を見上げずに「負けた、見越した」と唱えてお辞儀をすると消え、京都では木片を投げつけると消えるといいます。正体は、タヌキやキツネ、カワウソとされることもあります。徳島では、高洲の隠元というタヌキが高入道に化け、漁師に相撲を挑む話があり、徳島市沖洲町の祠に隠元大明神として祀られています。",
-"secs": [],
+"secs": [["姿と分布","高入道（たかにゅうどう）は、主に四国や近畿地方に伝わる妖怪です。徳島県や香川県、兵庫県西宮市などに伝わり、大阪市では明治15年頃まで出たといいます。"],["特徴と対処","人前に不意に現れ、見上げると背がどんどん伸びて、天に達するほどの巨人になるとされ、見越入道の仲間といえます。兵庫では物差しで背を測ると消え、香川や徳島では、上を見ずに「見越した」と唱えると消えるといわれます。"],["心に寄せて","大きく見えるものも、落ち着いて向き合えば小さくなる、という教えにも読めます。不安に押しつぶされそうなとき、一呼吸おく助けになります。"]],
 "rel": [["ゆかりの存在",[["見越入道","同類とされる妖怪","mikoshinyudo"],["狸","化けたとされる動物","tanuki_shinshi"]]]],
 "src": "『絵本小夜時雨』『怪談旅之曙』、日本語版Wikipedia「高入道」。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Japanese yokai painting in the style of Edo-period ukiyo-e and Toriyama Sekien, ink and muted mineral colors, eerie but gentle, Taka-nyudo, a monk-shaped giant stretching taller and taller until it reaches the sky above a startled traveler on a night road, ukiyo-e style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

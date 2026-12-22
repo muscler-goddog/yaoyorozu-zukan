@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "壇ノ浦の近く、赤間関（今の山口県下関市）でとれる石で作った硯に宿る魂です。鳥山石燕の『百器徒然袋』には、硯の海の水面に、平家が滅んだ源平の戦いの様子が幻のように現れる姿で描かれています。歴史を見てきた土地の石に、その記憶が宿ったものとされます。",
-"secs": [],
+"secs": [["成り立ち","硯の魂（硯の精）は、鳥山石燕の『今昔百鬼拾遺』にある妖怪です。硯の上に小さな武士たちが描かれ、赤間ヶ関産の石硯を愛用する人が、『平家物語』を読みながらまどろむと、硯の中に海が現れ、源平の合戦のような様子になった、という意味の解説が添えられます。"],["背景","赤間ヶ関は、現在の山口県下関市で、壇ノ浦の戦いで平家が滅びた地です。硯が名産品であることから、平家の怨霊が宿ったと推察されています。中国の説話「徐玄之」の話が元になったという見方もあります。"],["心に寄せて","身近な道具から、遠い歴史に思いを馳せる想像力が、美しく伝わります。何気ない物にも物語が宿るという感覚を、思い出させてくれます。"]],
 "rel": [["ゆかりの存在",[["付喪神","道具の妖怪","tsukumogami"],["面霊気","同じ画集の付喪神","menreiki"]]]],
 "src": "鳥山石燕『百器徒然袋』（1784年）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Ukiyo-e inspired yokai painting with muted colors, eerie but not gory, Suzuri-no-tamashii, an old inkstone whose ink pool shows phantom samurai ships of a sea battle, misty spirits rising, original design not based on any manga, anime, film or game, no text. --ar 3:4",

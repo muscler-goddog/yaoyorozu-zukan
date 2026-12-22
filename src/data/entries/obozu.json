@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "大きな坊主の姿をした妖怪で、大入道とほぼ同じ意味とされます。各地にさまざまな話があります。越中・加賀の話では、木こりの前に約3メートルの大坊主が現れ、天へ連れて行くと誘い、逃げた木こりは投げ飛ばされて、6里離れた金沢の大樋に落ちました。信州の別所では、木挽きに相撲をせがみ、斧で切りつけると逃げ、血痕が山の石宝倉へ続いていました。静岡では、暗い杉林で人を背負い、日の光の届く所で、太陽に祈ると離れました。薩州では、座敷の戸から顔だけで約90センチの坊主が現れ、斬りつけても綿のような手応えでした。江戸時代、寺請制度のもとで寺院の腐敗が進み、庶民が僧に悪感情を抱いたことが、僧が妖怪視された要因の一つと見られています。",
-"secs": [],
+"secs": [["姿と記録","大坊主（おおぼうず）は、日本各地の民俗資料や古書に見られる、大きな坊主姿の妖怪です。大入道とほぼ同じ意味合いで使われます。"],["各地の話","越中（富山県）の『ばけもの絵巻』には、倶利伽羅峠で昼寝していた木こりの前に、身長約3メートルの大坊主が現れ、天へ連れて行こうと誘う話があります。僧が妖怪視された背景には、江戸時代の寺請制度で、寺院の堕落への庶民の反感があったとも見られています。"],["心に寄せて","身近な権威に対する、人々の本音が、妖怪の話に映っているようです。笑いに包んで語る知恵を思わせます。"]],
 "rel": [["ゆかりの存在",[["見越入道","近い妖怪","mikoshinyudo"]]]],
 "src": "『ばけもの絵巻』『因伯昔話』『新著聞集』、日本語版Wikipedia「大坊主」。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Japanese yokai painting in the style of Edo-period ukiyo-e and Toriyama Sekien, ink and muted mineral colors, eerie but gentle, Oo-bozu, a huge monk figure looming over a woodcutter in a dark cedar forest at night, ukiyo-e style, eerie but humorous, original design not based on any manga, anime, film or game, no text. --ar 3:4",
