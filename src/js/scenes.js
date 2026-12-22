@@ -3991,6 +3991,11 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "shakuni":()=>kz("shakuni","#040e08","#1a4a2a","#c8f0d8","賭"),
 "vidura":()=>kz("vidura","#040e08","#1a4a2a","#c8f0d8","諫"),
 "dasharatha":()=>kz("dasharatha","#040e08","#1a4a2a","#c8f0d8","王"),
-"kaikeyi":()=>kz("kaikeyi","#040e08","#1a4a2a","#c8f0d8","願")
+"kaikeyi":()=>kz("kaikeyi","#040e08","#1a4a2a","#c8f0d8","願"),
+"audhumla":()=>kz("audhumla","#0c0a08","#3a2c1c","#f8ecd8","牛"),
+"skirnir":()=>kz("skirnir","#0c0a08","#3a2c1c","#f8ecd8","使"),
+"geirrodr":()=>kz("geirrodr","#0c0a08","#3a2c1c","#f8ecd8","槍"),
+"ragnar_lodbrok":()=>kz("ragnar_lodbrok","#0c0a08","#3a2c1c","#f8ecd8","蛇"),
+"lagertha":()=>kz("lagertha","#0c0a08","#3a2c1c","#f8ecd8","盾")
 };
 
