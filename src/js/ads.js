@@ -3,7 +3,7 @@
    src は Adsterra の広告コードの <script src="…"> のURL（KEY の部分を差し替える）。 */
 const ADS={
  src:k=>`https://bauval.org/22/${k}`,
- rect:{key:"",w:300,h:250},   /* プロフィール詳細の下 300x250 */
+ rect:{key:"b15744b87020d3bc7c8911f3dbb01665",w:300,h:250},   /* プロフィール詳細の下 300x250 */
  bandPc:{key:"c85fdde20bee4491938328c3f411cb0c",w:728,h:90},  /* 横の帯 パソコン 728x90 */
  bandSp:{key:"4f16fc3e280cb496bec2e4b80ba665c5",w:320,h:50}   /* 横の帯 スマホ 320x50 */
 };
