@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "古代エジプトのヘリオポリスで信仰された女神です。創造神アトゥムの「手」の働きを擬人化したものとされ、アトゥムが自ら生み出した神々を生んだ、という話と結びつきます。名前は「供物の女主人」とも訳されます。",
-"secs": [],
+"secs": [["神としての姿","ネベトヘテペトは、エジプト神話の女神で、名は「供物の女主人」「満ち足りた女主人」を意味します。ヘリオポリスで、創造神アトゥム、またはラーと結びつけられ、アトゥムの「手」と同一視されました。資料として、ピラミッド・テキストがあります。供物と満ち足りた暮らしへの願いが、女神の名に込められています。"]],
 "rel": [["ゆかりの存在",[["アトゥム","結びつく創造神","atum"]]]],
 "src": "ピラミッド・テキスト、日本語版Wikipedia「ネベトヘテペト」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Classical mythological painting with gold accents, dignified and luminous, Nebethetepet, an Egyptian goddess of Heliopolis with a graceful hand-shaped crown offering a loaf, gold and lapis, wall painting style, original design not based on any manga, anime, film or game, no text. --ar 3:4",

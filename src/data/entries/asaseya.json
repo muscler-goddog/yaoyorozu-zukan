@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"],["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ガーナのアカンの人々の大地の女神です。豊かな実りを与え、死者を受け入れる母とされ、彼女の日である木曜日には畑を耕さない習わしがありました。儀式で酒を地面にそそぐときにはまず彼女の名が呼ばれます。天の神ニャメの妻とされることもあり、子にアナンシがいるという伝えもあります。",
-"secs": [],
+"secs": [["信仰","アサセ・ヤは、アカン（ガーナ、コートジボワール）の人々の、大地の女神です。名は「木曜日の大地」を意味し、伝えによって、天の神ニャメの妻とされます。"],["習わし","木曜日は畑を耕さない、という習わしがあります。大地を休ませる日が決まっていることが、信仰と暮らしの結びつきを示します。"],["心に寄せて","大地にも休む日がある、という考え方は、人が休むことにも優しい視点を与えてくれます。"]],
 "rel": [["ゆかりの存在",[["ニャメ","夫とされる天の神","nyame"],["アナンシ","子とする伝えがある","anansi"]]]],
 "src": "アカンの口承、R. S. ラットレイ『アシャンティ』などの民族誌資料。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Respectful painting inspired by West African textile and sculpture traditions, Asase Yaa, a dignified Akan earth mother goddess in kente cloth seated on fertile red earth with growing yams, original design not based on any manga, anime, film or game, no text. --ar 3:4",

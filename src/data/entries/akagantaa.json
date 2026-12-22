@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "沖縄県に伝わる妖怪です。赤い髪の赤ん坊のような姿で、赤い服を着ていることもあります。古びた家の中に現れて、夜に広間で寝ている人の枕をひっくり返したり、寝ている人を押さえつけたりするといいます。外観や習性にキジムナーとの共通点があることから、キジムナーの仲間、もしくは別名とする説もあります。妖怪研究家の多田克己は、座敷童子と同種の妖怪としています。民俗学者・日野巌の『日本妖怪変化語彙』には、アカガンターワラバーの名で、赤い髪の童子の妖怪が記されています。",
-"secs": [],
+"secs": [["姿と振る舞い","アカガンターは、沖縄の古い家に現れる、赤い髪の赤ん坊のような妖怪です。赤い服を着ることもあり、古びた家の中で、寝ている人の枕をひっくり返したり、押さえつけたりするいたずらをします。"],["似た妖怪","キジムナーの仲間、または別名とする説や、座敷童子と同種とする説（多田克己）があります。"],["心に寄せて","古い家に宿る気配を、親しみのある姿で語る感覚が伝わります。長く使った家や物への、愛着を思わせます。"]],
 "rel": [["ゆかりの存在",[["キジムナー","近いとされる妖怪","kijimuna"]]]],
 "src": "日野巌『日本妖怪変化語彙』、日本語版Wikipedia「アカガンター」。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Japanese yokai painting in the style of Edo-period ukiyo-e and Toriyama Sekien, ink and muted mineral colors, eerie but gentle, Akagantaa, a red-haired baby-like yokai in red clothes sitting in a dim old Okinawan house at night, ukiyo-e style, eerie but cute, original design not based on any manga, anime, film or game, no text. --ar 3:4",

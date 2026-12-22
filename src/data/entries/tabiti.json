@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "スキタイ人が最も崇めた火の女神で、名前は「燃える者」を意味します。宇宙より前から存在する原初の火とされ、大地のアピと天のパパイオスを生んだといいます。家族、氏族、国家と、王の炉を守り、王の炉にかけた誓いを破った者は火で罰せられました。ヘロドトスは、炉の女神ヘスティアと同一視しました。美術には描かれず、炉そのものが彼女の姿でした。",
-"secs": [],
+"secs": [["神としての姿","タビティは、スキタイの火の女神で、名はスキタイ語の「燃える者」を意味します。宇宙より前から存在する原初の火とされ、家族、氏族、国家を守り、王と王の炉を守りました。王の炉にかけた誓いを破った者は、火刑で罰せられたとされます。"],["記録と比較","ヘロドトスは、ギリシャの炉の女神ヘスティアと同一視し、スキタイの神々の筆頭に置きました。美術には描かれず、炉そのものが彼女を表しました。ヴェーダのアグニ、イランのアータルと並ぶ、インド・ヨーロッパ系の火の神です。"],["心に寄せて","炉の火を守ることは、家族の暮らしを守ることでした。灯りやぬくもりの有難さを、思い出させてくれます。"]],
 "rel": [],
 "src": "ヘロドトス『歴史』、英語版Wikipedia「Tabiti」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Central Asian steppe felt-and-gold style with Scythian animal-art motifs, deep blue sky, saffron and bronze, Tabiti, the Scythian goddess of fire present as a blazing royal hearth in a felt tent with gold animal-style ornaments, original design not based on any manga, anime, film or game, no text. --ar 3:4",

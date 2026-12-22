@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "オーストラリア北部のジャウォインの人々の、創造の女神で、「ドリームタイムの蛇」と呼ばれます。水の生き物と人間の母で、死の蛇の女神でもあり、ドリーミングに住みます。すべての生き物につながる腱の糸を握り、手放すと、その生き物が死ぬといわれます。洪水のときには、水の中に立ち、鳥や動物、蛇、子どもたちを放つとされます。",
-"secs": [],
+"secs": [["神としての姿","エインガナは、オーストラリア北部、ジャウォインの人々の、創造の蛇の母です。「ドリームタイムの蛇」とも呼ばれ、水の生き物と人間の母、死の蛇の女神で、ドリーミングに住みます。"],["命の糸","すべての生き物と、つながる腱の糸を握っていて、手放すと、その生き物が死ぬとされます。ある話では、洪水のとき、鳥、動物、蛇、子どもたちを放つといいます。命が細い糸でつながっているという捉え方は、日々の暮らしの尊さを思わせます。"]],
 "rel": [["ゆかりの存在",[["虹蛇","同じ蛇の創造神話","rainbowserpent"]]]],
 "src": "『エインガナ』（ゴッドチェッカー）、英語版Wikipedia「Eingana」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Aboriginal Australian dot painting and rock art style, ochre red, yellow, white and black, Eingana, the Jawoyn Dreamtime snake mother coiled around a waterhole holding glowing threads to every creature, original design not based on any manga, anime, film or game, no text. --ar 3:4",

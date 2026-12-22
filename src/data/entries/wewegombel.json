@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "インドネシアのジャワ神話に出てくる、女の幽霊です。子供に夜は用心して家にいるよう教えるために語られ、スマランのゴンベル丘と結びつけられています。スンダの民話では、サトウヤシの葉の冠にいるとされます。伝統的には、長く垂れた胸をもつ女の姿で描かれ、現代では、吸血鬼のような牙が加わります。子供をさらって、巣に置きますが、危害は加えず、子供も彼女を怖がらないとされます。さらわれるのは、親に虐げられたり、放っておかれたりした子と伝えられ、彼女は祖母のように世話をし、親が悔い改めると返すといいます。由来の話では、夫に疎まれた子のない妻が、他の女といる夫を見て殺し、村人に追われて自ら命を絶ったあと、復讐の霊になったとされます。",
-"secs": [],
+"secs": [["伝承","ウェウェ・ゴンベルは、インドネシアのジャワ（スマラン）に伝わる、女の霊です。スマランのゴンベル丘と結びつき、スンダ民話では、サトウヤシの葉の冠にいるとされます。姿は、伝統的には長く垂れた胸の女性です。"],["特徴","夜に子供をさらって巣に置きますが、危害は加えず、子供も怖がらないとされます。さらわれるのは、親に虐げられたり放っておかれたりした子とされ、祖母のように世話をし、親が悔い改めると返します。"],["心に寄せて","子供に夜は家にいて用心するよう教えると同時に、親には子供を大切にするよう促す物語です。家族の関わり方を、そっと考えさせます。"]],
 "rel": [],
 "src": "英語版Wikipedia「Wewe Gombel」、映画『Wewe Gombel』（1988年）。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Victorian storybook illustration style, eerie but not gory, a long-haired woman spirit tending small children gently in a nest in an Arenga palm on a Javanese hill at night, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

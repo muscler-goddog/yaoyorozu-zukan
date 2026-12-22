@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "宮崎県と奄美群島に伝わる妖怪で、夜の山道で出会い、大きな影が人の形に広がって現れるとされます。宮崎ではヤンブシとも呼ばれ、坊主が首吊りをした場所に必ず現れるといいます。夜に山へ行くと、さらわれることがあり、気づいて走って逃げても追いかけてきますが、人間が気づかないときは、気にしないことが多いそうです。奄美では髪を振り乱した妖怪として恐れられました。見越入道の一種とする説もあります。山道では、夕方に行き会った人同士が声をかけ合う風習があり、自分が化け物でないことを示す意味があったとされます。",
-"secs": [],
+"secs": [["姿と性質","ヤンボシ（ヤンブシ）は、宮崎県や、鹿児島県の奄美群島に伝わる妖怪です。夜の山道で、大きな影が人の形に広がって現れ、坊主が命を落とした場所に必ず現れるといわれます。"],["言い伝え","夜に山へ行くと、さらわれることがあるとされます。逃げても追いかけてきますが、気づかなければ気にしないことが多いといいます。奄美では、髪を振り乱した妖怪として恐れられました。夜の山道の怖さを、具体的な話にして伝えてきたことが分かります。"]],
 "rel": [["ゆかりの存在",[["見越入道","一種とする説がある妖怪","mikoshinyudo"]]]],
 "src": "村上健司編著『妖怪事典』、田畑英勝「奄美の妖怪について」、日本語版Wikipedia「ヤンボシ」。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Japanese yokai painting in the style of Edo-period ukiyo-e and Toriyama Sekien, ink and muted mineral colors, eerie but gentle, Yanboshi, a huge human-shaped shadow spreading over a mountain path at dusk where a monk once hanged himself, ukiyo-e style, original design not based on any manga, anime, film or game, no text. --ar 3:4",
