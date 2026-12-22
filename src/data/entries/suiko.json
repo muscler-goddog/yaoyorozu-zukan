@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "もともとは中国の書物に出てくる水辺の怪物です。原典は8世紀初頭の『襄沔記』で、明の『本草綱目』に載って広く知られました。3、4歳の子どもほどの大きさで、センザンコウのような、矢も通さない硬い鱗に覆われます。普段は水中に隠れ、虎の爪に似た膝頭だけを水上に出し、いたずらをした子どもには噛みつくとされます。日本では、寺島良安の『和漢三才図会』（1712年）が図入りで紹介し、鳥山石燕の『今昔画図続百鬼』も解説を意訳して載せました。江戸時代以降は、河童の総称としても使われ、東北や九州などでは、「スイコ」が河童の別名のように使われます。",
-"secs": [],
+"secs": [["成り立ち","水虎（すいこ）は、中国湖北省などの川にいたとされる伝説上の生き物です。3、4歳ぐらいの子供の大きさで、体はセンザンコウのような鱗に覆われ、矢も通さないほど硬いとされます。呼び名は、虎に似た要素を体にもつことに由来します。"],["記録","明の『本草綱目』に記載があり、そこから広く知られました。原典は8世紀初頭の『襄沔記』で、襄陽の涑水が沔水（漢江）にそそぐ合流点にいたと記されます。日本では江戸時代に、河童のような川の妖怪の総称として、主に知識人の間で「水虎」の語が使われました。"],["心に寄せて","川に潜む危険を、具体的な姿で記録した人々の観察と想像が感じられます。水辺に近づく際の慎重さを、そっと思わせます。"]],
 "rel": [["ゆかりの存在",[["河童","別名として重ねられる妖怪","kappa"]]]],
 "src": "『襄沔記』『本草綱目』『和漢三才図会』、日本語版Wikipedia「水虎」。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Japanese yokai painting in the style of Edo-period ukiyo-e and Toriyama Sekien, ink and muted mineral colors, eerie but gentle, Suiko, a small scaly water creature with tiger-claw-like knees showing above the surface of a river, Toriyama Sekien style woodblock print, original design not based on any manga, anime, film or game, no text. --ar 3:4",
