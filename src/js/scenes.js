@@ -4008,6 +4008,11 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "liangzhu":()=>kz("liangzhu","#0c0a08","#3a2c1c","#f8ecd8","蝶"),
 "mulan":()=>kz("mulan","#0c0a08","#3a2c1c","#f8ecd8","孝"),
 "xuanzang":()=>kz("xuanzang","#0c0a08","#3a2c1c","#f8ecd8","経"),
-"jiangziya":()=>kz("jiangziya","#0c0a08","#3a2c1c","#f8ecd8","釣")
+"jiangziya":()=>kz("jiangziya","#0c0a08","#3a2c1c","#f8ecd8","釣"),
+"daji":()=>kz("daji","#0c0a08","#3a2c1c","#f8ecd8","狐"),
+"luban":()=>kz("luban","#0c0a08","#3a2c1c","#f8ecd8","匠"),
+"pengzu":()=>kz("pengzu","#0c0a08","#3a2c1c","#f8ecd8","寿"),
+"jigong":()=>kz("jigong","#0c0a08","#3a2c1c","#f8ecd8","酒"),
+"yuefei":()=>kz("yuefei","#0c0a08","#3a2c1c","#f8ecd8","忠")
 };
 
