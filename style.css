@@ -329,6 +329,7 @@ body[data-cat=yokai]::after{background:radial-gradient(circle at 86% 9%,rgba(240
 .facts .pk{text-decoration:none;color:var(--ink)}
 .facts a.pk:hover{border-color:var(--gold2)}
 .facts .rl{display:inline-block;margin:0 6px 4px 0;padding:2px 10px;border:1px solid var(--gold);border-radius:2px;font-size:13px;text-decoration:none;color:var(--ink)}
+.facts .rl-more{display:contents}.facts .rl-more[hidden]{display:none}.facts .rl-toggle{margin:0 6px 4px 0;padding:2px 10px;border:1px dashed var(--gold);border-radius:2px;background:none;font:inherit;font-size:13px;color:var(--ink);cursor:pointer}
 .facts .pnote{margin:12px 0 0;font-size:12px;color:var(--mut)}
 .energy h2{font-size:17px;letter-spacing:.14em;color:var(--gold2);margin:18px 0 10px}
 .energy .egrid{grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:8px}
@@ -425,7 +426,7 @@ nav .navr{display:flex;align-items:center;gap:14px}
 .db-table tbody tr:hover td{background:color-mix(in srgb,var(--gold) 7%,transparent)}
 .db-no{color:var(--mut);text-align:right;font-variant-numeric:tabular-nums;width:3.5em}.db-h-no button{text-align:right}
 .db-name{min-width:8em}.db-name a{font-weight:700;text-decoration:none}.db-name a:hover{text-decoration:underline}
-.db-c{white-space:nowrap}.db-region{min-width:7em}.db-src{color:var(--mut);font-size:12.5px;min-width:14em}.db-date{white-space:nowrap;font-variant-numeric:tabular-nums}
+.db-alias{min-width:8em;color:var(--mut);font-size:12.5px}.db-c{white-space:nowrap}.db-region{min-width:7em}.db-src{color:var(--mut);font-size:12.5px;min-width:14em}.db-date{white-space:nowrap;font-variant-numeric:tabular-nums}
 .db-sho{min-width:7.5em}.db-sym{color:var(--mut);font-size:12.5px;min-width:10em}
 .db-table td.na{color:var(--mut);opacity:.75}.db-empty td{text-align:center;color:var(--mut);padding:30px 8px}
 @media(max-width:700px){
@@ -437,6 +438,7 @@ nav .navr{display:flex;align-items:center;gap:14px}
  .db-table td{display:block;padding:0;border:0;min-width:0;font-size:12.5px;color:var(--mut)}
  .db-no{position:absolute;left:0;top:12px;width:2.6em;font-size:11px}
  .db-name{order:1;flex-basis:100%;font-size:16px}
+ .db-alias{order:1;flex-basis:100%;min-width:0;font-size:12px}.db-alias:empty{display:none}.db-alias::before{content:"別名：";opacity:.7}
  .db-c{order:2;white-space:normal}.db-kind::before,.db-sub::before{content:"／";opacity:.7}
  .db-region{order:4;min-width:0;margin-right:12px}.db-region::before{content:"国・地域：";opacity:.7}
  .db-date{order:4}.db-date::before{content:"登録日：";opacity:.7}
@@ -2251,7 +2253,7 @@ body.vd-fav #nyrow{padding-top:14px}
 @media(max-width:740px){#app #collection .art-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}}
 
 /* 個別の背景と題字の色を両テーマで揃える */
-.entry-heading{position:relative;isolation:isolate;overflow:hidden;background:#181510;color:#e8d9b7;border-color:#746241}
+.entry-heading{color-scheme:dark;--ink:#efe6d2;position:relative;isolation:isolate;overflow:hidden;background:#181510;color:#e8d9b7;border-color:#746241}
 .entry-heading h1{color:#e8cb8b}
 .entry-heading p{color:#dfd2b9}
 .entry-heading .kicker,.entry-heading .vd-detail-fav{color:#e8cb8b}
@@ -2268,15 +2270,17 @@ body.vd-fav #nyrow{padding-top:14px}
 #smodal .need-switch button,#smodal .need-switch :is(strong,span){color:#181818}
 #smodal .need-switch button{background:color-mix(in srgb,var(--shade) 18%,#fff)}
 #smodal .need-switch button:is(:hover,[aria-expanded=true]){background:color-mix(in srgb,var(--shade) 42%,#fff)}
-.catalog-loading{
- min-height:clamp(420px,57vh,640px);display:grid;align-content:center;justify-items:center;
- padding:24px;text-align:center;background:var(--bg);color:var(--ink);font-family:var(--book-font)
+.catalog-preview-groups{display:flex;overflow-x:auto}
+.catalog-preview-groups button{
+ flex:1 0 auto;padding:10px 12px;background:transparent;color:var(--ink);border:0;cursor:pointer
 }
-.catalog-loading h1{font-size:clamp(34px,6vw,64px);letter-spacing:.15em;margin:0 0 8px}
-.catalog-loading p{margin:6px 0}
-.catalog-loading [role=status]{color:var(--mut);font-size:14px}
-body:has(.catalog-loading)::before,body:has(.catalog-loading)::after,
-body:has(.catalog-loading)>footer{display:none}
+.catalog-preview-groups button[aria-pressed=true]{box-shadow:inset 0 -2px currentColor}
+.catalog-preview-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr));gap:8px;padding-block:12px}
+.catalog-preview-cards a{
+ display:grid;align-content:center;justify-items:center;gap:4px;min-height:86px;padding:8px;
+ border:1px solid currentColor;color:var(--ink);text-align:center;font-family:var(--book-font)
+}
+.catalog-preview-cards a span{font-size:20px}
 
 /* 絵は切らず、名前の右に収める。詳細の高さと文字色は共通。 */
 .entry-heading,.entry-heading.has-scene{height:clamp(200px,19vw,265px);min-height:0;grid-template-rows:minmax(0,1fr)}
@@ -2356,23 +2360,6 @@ body.header-search-visible #nsearch{display:flex;align-items:center;gap:8px}
 [data-theme="light"] .facts.prof .pk.th.shd{background:color-mix(in srgb,var(--tc) 22%,#f4f1f5)!important;color:var(--ink)!important}
 [data-theme="light"] .facts.prof .pk.th.shd .thi{color:color-mix(in srgb,var(--tc) 85%,#000)}
 @media(max-width:600px){.facts.prof .pk.th{font-size:13px;padding:3px 10px 3px 7px}.facts.prof .pk.th .thi{width:18px;height:18px}}
-
-/* ===== 2026-12-15 ライト表示：詳細ページ上部（名前の右横の背景）を明るく ===== */
-/* 絵の構図・色はそのまま。暗い地色に和紙色のベールを重ねて明度を上げ、題字は濃い色にする。ダークは変えない。 */
-:root[data-theme=light] .entry-heading{background:#f4ead5;color:#3b2d1a;border-color:#c8b185}
-:root[data-theme=light] .entry-heading .entry-scene{opacity:1}
-:root[data-theme=light] .entry-heading .entry-scene-art{filter:saturate(.9) brightness(1.18) contrast(.94)}
-:root[data-theme=light] .entry-heading.has-scene::before{
- background:linear-gradient(90deg,#f7eedcf7,#f7eedce6 34%,#f7eedc75 62%,#f7eedc8f)
-}
-@media(max-width:600px){:root[data-theme=light] .entry-heading.has-scene::before{background:linear-gradient(90deg,#f7eedcf2,#f7eedc99)}}
-:root[data-theme=light] .entry-heading h1{
- color:#6b4513;background:linear-gradient(180deg,#4a2f0e 10%,#6f4916 55%,#8a6428 95%);
- background-clip:text;-webkit-text-fill-color:transparent
-}
-:root[data-theme=light] .entry-heading p{color:#4d3f2a}
-:root[data-theme=light] .entry-heading .kicker{color:#8a5a1c}
-:root[data-theme=light] .entry-heading .tags span{color:#4d3a1c;background:#fffaedd9;border-color:#a3733559}
 
 /* フッターのリンク（法務ページへの入口） */
 footer .flinks{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;margin:0;padding:0;list-style:none;letter-spacing:.04em}
@@ -2500,3 +2487,92 @@ footer p.copy{margin:6px 0 16px;text-align:center;font-size:12px;color:var(--mut
 [data-theme="light"] .amz .box h3{color:#2b241a}
 [data-theme="light"] .amz .amz-card{background:#fff}
 @media(max-width:600px){.amz .amz-card{width:calc(50% - 7px)}}
+
+/* 名前の横の商品画像（楽天アフィリエイト・試験表示）。12/10 に天照大御神の絵を入れたときの見た目に合わせる：
+   背景に絵を大きくぼかして敷き、右に金の細い枠＋少し離した外枠・影・光で額装する。スマホは名前の上に置く。「PR」を添える */
+.entry-heading .name-aff-bg{position:absolute;z-index:-1;inset:-40px;width:calc(100% + 80px);height:calc(100% + 80px);object-fit:cover;filter:blur(26px) brightness(.42) saturate(1.15);pointer-events:none}
+.entry-heading .name-aff{position:absolute;z-index:2;top:26px;bottom:26px;right:max(7%,40px);height:calc(100% - 52px);aspect-ratio:1/1;display:block;box-sizing:border-box;
+ border:1px solid color-mix(in srgb,var(--gold) 70%,transparent);outline:1px solid color-mix(in srgb,var(--gold) 30%,transparent);outline-offset:5px;
+ box-shadow:0 18px 40px rgba(0,0,0,.6),0 0 60px color-mix(in srgb,var(--gold) 22%,transparent)}
+.entry-heading .name-aff img{width:100%;height:100%;object-fit:cover;display:block}
+.entry-heading .name-aff small{position:absolute;right:6px;bottom:6px;padding:0 6px;font:700 10px/1.6 "Noto Sans JP",sans-serif;letter-spacing:.06em;color:#fff;background:rgba(0,0,0,.62);border-radius:2px}
+@media(max-width:600px){
+ .entry-heading.has-aff,.entry-heading.has-aff.has-scene{height:auto;grid-template-rows:auto auto;row-gap:18px;padding-top:24px}
+ .entry-heading .name-aff{position:relative;top:auto;bottom:auto;right:auto;grid-column:1/-1;grid-row:1;justify-self:center;width:min(240px,calc(100% - 20px));height:auto;margin:0 0 4px}
+ .entry-heading.has-aff .entry-heading-copy{max-height:none;overflow:visible}
+}
+
+/* カード絵（img/<id>_card_l.webp）がある項目（天照大御神）：背景は今までの場面の絵（太陽と鏡）のまま、右に3:4の絵を額装して置く。
+   額は「古い金箔」の質感（くすんだ金のグラデーション＋細かい粒）に、薄い光と霞、四隅の唐草、絵の周りの暗い縁（ビネット）。ヘッダーの高さは他のページと同じ。スマホは右に置く */
+.entry-heading .name-aff.art{aspect-ratio:3/4;top:16px;bottom:16px;right:max(11%,86px);height:calc(100% - 32px);padding:9px;border:1px solid #3a2808;outline:1px solid rgba(233,212,154,.55);outline-offset:7px;
+ background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22140%22 height=%22140%22%3E%3Cfilter id=%22n%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%22.9%22 numOctaves=%222%22 seed=%227%22/%3E%3CfeColorMatrix values=%220 0 0 0 .45  0 0 0 0 .32  0 0 0 0 .12  0 0 0 .55 0%22/%3E%3C/filter%3E%3Crect width=%22140%22 height=%22140%22 filter=%22url%28%23n%29%22/%3E%3C/svg%3E"),linear-gradient(140deg,#e3cf94 0%,#9b7a36 20%,#eddca8 38%,#7d5f26 58%,#d8bf7e 78%,#8d6c2c 100%);
+ box-shadow:inset 0 0 0 1px rgba(255,246,208,.55),inset 0 0 0 3px rgba(58,40,8,.55),inset 0 0 0 4px rgba(233,212,154,.35),0 10px 26px rgba(0,0,0,.42),0 0 28px rgba(236,216,160,.38),0 0 80px rgba(236,216,160,.2)}
+.entry-heading .name-aff.art img{filter:sepia(.14) saturate(.92) contrast(1.03);box-shadow:0 0 0 1px #3a2808,0 0 0 2px rgba(240,224,170,.8)}
+.entry-heading .name-aff.art i{position:absolute;inset:9px;pointer-events:none;box-shadow:inset 0 0 22px 4px rgba(24,12,0,.55),inset 0 0 60px rgba(60,35,5,.25);background:radial-gradient(ellipse at 50% 30%,rgba(255,236,170,.12),transparent 60%)}
+.entry-heading .name-aff.art::before{content:"";position:absolute;inset:-15px;pointer-events:none;
+ background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 30 30%22 fill=%22none%22 stroke=%22%23ecd8a0%22 stroke-width=%221.3%22 stroke-linecap=%22round%22%3E%3Cpath d=%22M1.0 29.0 V12.0 C1.0 6.0 6.0 1.0 12.0 1.0 H29.0 M6.0 29.0 V16.0 C6.0 10.5 10.5 6.0 16.0 6.0 H29.0%22/%3E%3Ccircle cx=%228%22 cy=%228%22 r=%222%22 fill=%22%23ecd8a0%22 stroke=%22none%22/%3E%3C/svg%3E") 0 0/26px 26px no-repeat,url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 30 30%22 fill=%22none%22 stroke=%22%23ecd8a0%22 stroke-width=%221.3%22 stroke-linecap=%22round%22%3E%3Cpath d=%22M29.0 29.0 V12.0 C29.0 6.0 24.0 1.0 18.0 1.0 H1.0 M24.0 29.0 V16.0 C24.0 10.5 19.5 6.0 14.0 6.0 H1.0%22/%3E%3Ccircle cx=%2222%22 cy=%228%22 r=%222%22 fill=%22%23ecd8a0%22 stroke=%22none%22/%3E%3C/svg%3E") 100% 0/26px 26px no-repeat,url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 30 30%22 fill=%22none%22 stroke=%22%23ecd8a0%22 stroke-width=%221.3%22 stroke-linecap=%22round%22%3E%3Cpath d=%22M1.0 1.0 V18.0 C1.0 24.0 6.0 29.0 12.0 29.0 H29.0 M6.0 1.0 V14.0 C6.0 19.5 10.5 24.0 16.0 24.0 H29.0%22/%3E%3Ccircle cx=%228%22 cy=%2222%22 r=%222%22 fill=%22%23ecd8a0%22 stroke=%22none%22/%3E%3C/svg%3E") 0 100%/26px 26px no-repeat,url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 30 30%22 fill=%22none%22 stroke=%22%23ecd8a0%22 stroke-width=%221.3%22 stroke-linecap=%22round%22%3E%3Cpath d=%22M29.0 1.0 V18.0 C29.0 24.0 24.0 29.0 18.0 29.0 H1.0 M24.0 1.0 V14.0 C24.0 19.5 19.5 24.0 14.0 24.0 H1.0%22/%3E%3Ccircle cx=%2222%22 cy=%2222%22 r=%222%22 fill=%22%23ecd8a0%22 stroke=%22none%22/%3E%3C/svg%3E") 100% 100%/26px 26px no-repeat;filter:drop-shadow(0 0 3px rgba(236,216,160,.7))}
+@media(max-width:600px){
+ .entry-heading.has-art,.entry-heading.has-art.has-scene{height:auto;min-height:230px}
+ .entry-heading.has-art .entry-heading-copy{max-height:none;overflow:visible}
+ .entry-heading.has-art .entry-heading-copy .tags{padding-right:122px;min-height:150px;align-content:flex-start}
+ .entry-heading .name-aff.art{position:absolute;top:auto;bottom:22px;right:22px;transform:none;width:104px;height:139px;margin:0;padding:6px;grid-column:auto;grid-row:auto;justify-self:auto;outline-offset:5px}
+ .entry-heading .name-aff.art i{inset:6px}
+ .entry-heading .name-aff.art::before{inset:-11px;background-size:20px 20px}
+}
+@media(max-width:360px){
+ .entry-heading.has-art .entry-heading-copy .tags{padding-right:96px;min-height:118px}
+ .entry-heading .name-aff.art{width:84px;height:112px;right:16px}
+}
+
+/* 応援ボタン（Ko-fi 公式ウィジェット）：トップの背景パネルの左上。ボタンの見た目は Ko-fi 側のもの。枠の位置だけこちらで決める */
+#app .morning .kofi-slot{position:absolute;left:max(16px,calc((100% - 1140px)/2 + 8px));top:12px;z-index:3;line-height:0}
+#app .morning .kofi-slot .btn-container{display:inline-block!important;margin:0}
+#app .morning .kofi-slot table{margin:0;border-collapse:collapse}
+@media(max-width:767px){#app .morning .kofi-slot{left:14px;top:8px;transform:scale(.85);transform-origin:top left}}
+
+/* 中分類・小分類のボタン：色・枠・背景を大分類のカードにそろえる（選択中は縁起物の茶色） */
+#app #subtabs div.crow button,#app #subtabs div.srow button{background:var(--panel);border:1px solid var(--line);color:var(--ink);font-family:var(--book-font)}
+#app #subtabs div.crow button:hover,#app #subtabs div.srow button:hover{color:var(--gold);border-color:var(--gold)}
+#app #subtabs div.crow button[aria-pressed=true],#app #subtabs div.srow button[aria-pressed=true],[data-theme="light"] #app #subtabs div.srow button[aria-pressed=true]{background:#4a3526;border-color:#4a3526;color:#fff5e0;font-weight:700;box-shadow:none}
+#app #subtabs div.crow .more-types,#app #subtabs div.srow .more-types{background:none;border:0}
+
+/* 高天原の詳細ページ：名前の帯に風景を敷く。 */
+#app .entry-heading[data-entry="takamagahara"] {
+ background: #181510 url("img/ui/takamagahara-header.webp?v=9486843a02") center 49% / cover no-repeat;
+}
+#app .entry-heading[data-entry="takamagahara"] .entry-scene {
+ display: none;
+}
+#app .entry-heading[data-entry="takamagahara"]::before {
+ content: "";
+ position: absolute;
+ inset: 0;
+ z-index: -1;
+ background: linear-gradient(90deg, #090c15eb, #090c159e 31%, #090c1512 63%, transparent);
+}
+@media (max-width: 600px) {
+ #app .entry-heading[data-entry="takamagahara"] {
+  background-position: 72% center;
+ }
+ #app .entry-heading[data-entry="takamagahara"]::before {
+  background: linear-gradient(90deg, #090c15ef, #090c15a8 47%, #090c1512 88%);
+ }
+}
+
+/* 検索結果で読み・別名が一致した箇所を表示する。 */
+.search-match-note {
+  position: relative;
+  z-index: 1;
+  max-width: 100%;
+  color: var(--ink);
+  font-size: 12px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+/* 広告枠（控えめに。本文と区別できるよう「広告」と表示） */
+.ad{margin:28px auto;text-align:center;max-width:100%}
+.ad-label{display:block;margin:0 0 6px;font-size:11px;letter-spacing:.12em;color:var(--mute,#8a8478);opacity:.8}
+.ad-box{margin:0 auto;overflow:hidden;border-radius:4px}
+.ad-box iframe{display:block;border:0;max-width:100%}
+.ad--band{margin:12px auto 20px}

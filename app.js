@@ -1,10 +1,13 @@
 /* 八百万大百科 app.js：scripts/build.py が src/ から作るファイル。直接編集しない */
 (()=>{
-const DATA_VER={"data/shared.json":"252853897b","data/index.json":"22f23fc487","data/d/G000.json":"f8582a4517","data/d/G001.json":"e98f6a3e08","data/d/G002.json":"60926fa176","data/d/G003.json":"c9531bb285","data/d/G004.json":"b2f171532e","data/d/G005.json":"412d8930da","data/d/G006.json":"30faa10021","data/d/G007.json":"e35e4adecf","data/d/G008.json":"353e7da4e2","data/d/G009.json":"8ddaff4cec","data/d/G010.json":"0eb08a9228","data/d/G011.json":"ebf924a4f1","data/d/G012.json":"42dd490022","data/d/G013.json":"863c9fb283","data/d/G014.json":"1fb1a7b6c4","data/d/G025.json":"0544ff2c6f","data/d/G026.json":"650bff5f1a","data/d/G027.json":"4d83c327ab","data/d/G028.json":"1c62d33bfe","data/d/G029.json":"eb46d70fff","data/d/G030.json":"d0d45c5508","data/d/G031.json":"c2f3ea2a6e","data/d/G032.json":"05bee48945","data/d/G033.json":"902ad7d14a","data/d/G034.json":"eccbbf3fc3","data/d/G047.json":"bdba3395b9","data/d/G050.json":"62c4545c0c","data/d/G051.json":"1dbae6ddc3","data/d/G052.json":"c20d169dfd","data/d/G053.json":"a442b8a607","data/d/G054.json":"828837c9ed","data/d/G075.json":"12acba5c9b","data/d/G076.json":"80f84723da","data/d/G077.json":"64558c2672","data/d/G078.json":"3a811f796d","data/d/G100.json":"f09f64da07","data/d/G101.json":"21e17c20e9","data/d/G102.json":"e71f938491","data/d/G103.json":"3301956662","data/d/G104.json":"af2f6ba83d","data/d/G105.json":"84207ba801","data/d/G106.json":"ae6d5ca1b3","data/d/G107.json":"2f325d9f82","data/d/G108.json":"d420bb05a0","data/d/G125.json":"b75f05f067","data/d/G126.json":"16c6ae1041","data/d/G127.json":"dc40c69425","data/d/G128.json":"c942180698","data/d/G150.json":"bb92bedc87","data/d/G151.json":"197f692a1b","data/d/G152.json":"3cf4e80bda","data/d/G153.json":"c3c31033dd","data/d/G175.json":"64e41e8b17","data/d/G176.json":"4584edfeb1","data/d/G177.json":"974421dbc7","data/d/G178.json":"2e3e01767d","data/d/G200.json":"6c485657a4","data/d/G201.json":"159bd9eef8","data/d/G202.json":"9c88ac561f","data/d/G203.json":"706da77941","data/d/G225.json":"39126edde3","data/d/G226.json":"5affd7a628","data/d/G227.json":"9d2c333065","data/d/G228.json":"2eb4e26b34","data/d/G230.json":"b975637196","data/d/G231.json":"34e0075548","data/d/G250.json":"dc2f24b867","data/d/G251.json":"98b88c22bc","data/d/G255.json":"f2315a4ec9","data/d/G275.json":"ab3da7c31e","data/d/G300.json":"4080a6d7fb","data/d/G325.json":"8606080851","data/d/G326.json":"2b6c29727b","data/d/G327.json":"3653843ae2","data/d/G350.json":"26e8cb1211","data/d/G351.json":"9ac93bd6fa","data/d/G352.json":"8b9113e955","data/d/G353.json":"2e1e77d131","data/d/G354.json":"2528aae437","data/d/G375.json":"88a1431dcc","data/d/G376.json":"e2d74caabd","data/d/G400.json":"cecc78d235","data/d/G401.json":"ec03f6e640","data/d/B000.json":"0e0a5e5ff4","data/d/B001.json":"fc594a2a3f","data/d/B002.json":"d8a0dbc5d3","data/d/B003.json":"270a2fa7b5","data/d/B025.json":"f15fa5603e","data/d/B026.json":"8efb3c7c5a","data/d/B027.json":"4472c4c836","data/d/B028.json":"95d5dd9cf4","data/d/B029.json":"003f552bdf","data/d/B030.json":"022c8f3280","data/d/B031.json":"3bb3c41ad2","data/d/B032.json":"be597f7f80","data/d/B033.json":"39bcb7c876","data/d/B050.json":"dba5657159","data/d/B075.json":"c8d4b721dd","data/d/B076.json":"a2c6304779","data/d/B077.json":"1d9684192c","data/d/B078.json":"90d362b778","data/d/B079.json":"b55c3cef10","data/d/B100.json":"a657855151","data/d/B101.json":"d30db224e9","data/d/B125.json":"b0ec4b387b","data/d/B126.json":"ddcebdb1e9","data/d/B150.json":"22f9bb0a17","data/d/B151.json":"1648007814","data/d/B152.json":"00a7fdf9b4","data/d/B175.json":"22445eaf38","data/d/A000.json":"8cf5b376ff","data/d/A001.json":"4ba024be0a","data/d/A002.json":"50484970a9","data/d/A003.json":"6b44727c4a","data/d/A004.json":"8dbdd93696","data/d/A005.json":"d64704aa21","data/d/A006.json":"a5896f1673","data/d/A007.json":"f51c9d184f","data/d/D000.json":"7ebcd858bd","data/d/D001.json":"88baedee70","data/d/D025.json":"816e1403a7","data/d/D026.json":"7187cdd3fc","data/d/D050.json":"56be466163","data/d/D051.json":"d90a8e2e21","data/d/D052.json":"6583378cc7","data/d/D053.json":"18860c61a3","data/d/D075.json":"cc75f37fba","data/d/D100.json":"da8c73c97c","data/d/D101.json":"5fc0864f7e","data/d/D102.json":"cffe28cfc8","data/d/D103.json":"1c3691c6cc","data/d/D104.json":"8631253828","data/d/D150.json":"e14fb63572","data/d/D151.json":"7fb82eb239","data/d/Y000.json":"d60737ca03","data/d/Y001.json":"be6ac73742","data/d/Y002.json":"58c156b8bd","data/d/Y003.json":"82302d102f","data/d/Y004.json":"49b9d252b0","data/d/Y005.json":"a26e0b4e1f","data/d/Y006.json":"2f7663273c","data/d/Y007.json":"03188cfd1c","data/d/Y008.json":"d0eb428adc","data/d/Y009.json":"df473a1bb4","data/d/Y010.json":"5af04cbf26","data/d/Y011.json":"551dc160e8","data/d/Y012.json":"37280ab586","data/d/Y013.json":"e795032116","data/d/Y014.json":"ca24b52e9d","data/d/Y015.json":"83014e9afa","data/d/Y016.json":"1b9a8a57b4","data/d/Y025.json":"927620b609","data/d/Y050.json":"b1cf97c1af","data/d/Y051.json":"2a3dd3997d","data/d/Y075.json":"d09b524db1","data/d/Y100.json":"7262ace3b3","data/d/Y101.json":"c45810e880","data/d/Y125.json":"31198e4cf7","data/d/Y126.json":"fa005f3cc7","data/d/Y127.json":"a3de335713","data/d/M000.json":"6c8b9cdc6d","data/d/M001.json":"9ed6ef90cb","data/d/M002.json":"ee0a1f011d","data/d/M003.json":"dada97ac50","data/d/M004.json":"402b1c6116","data/d/M005.json":"607edba46f","data/d/M006.json":"8b213fa0b8","data/d/M007.json":"33d1d91866","data/d/K000.json":"74b65a2632","data/d/K001.json":"67580d62eb","data/d/F000.json":"0d13c62927","data/d/F001.json":"3cce0bbe7c","data/d/F002.json":"16609b9e96","data/d/F003.json":"6a5a36e8d2","data/d/F004.json":"421b4531eb","data/d/U000.json":"38200f4667","data/d/U025.json":"3235506023","data/d/U050.json":"1b6d352698","data/d/U051.json":"dc3aac52e8","data/d/U052.json":"abd39fdb60","data/d/U053.json":"54b7ce9b2d","data/d/U054.json":"e373350e01","data/d/U055.json":"7872748c61","data/d/U056.json":"f2a2fde1f8","data/d/U057.json":"aa56e4d2da","data/d/P000.json":"d24857a8b3","data/d/P001.json":"4245db7749","data/d/P005.json":"dcece69c58","data/d/P006.json":"a20bcfcf38","data/d/P007.json":"57fd0f8f6a","data/d/C000.json":"f884b1d1af","data/d/C005.json":"74453da61b","data/d/C006.json":"d4b4fa991e","data/d/C007.json":"12e20f8fc2","data/d/C008.json":"4cd2d12282","data/d/S000.json":"aca4fd588a","data/d/S001.json":"e28fd87158","data/d/S002.json":"9808026e73","data/d/S003.json":"00f4163f00","data/d/S004.json":"1376452c13","data/d/S005.json":"05a0c2ff1f","data/d/S006.json":"6b86394a24","data/d/S007.json":"725614757a","data/d/N000.json":"e0d61ca96b","data/d/N001.json":"6c254cff61","data/d/V000.json":"73435459d3","data/d/W000.json":"4af3c5a38d","data/d/Q000.json":"527f72f01e","data/d/Z000.json":"118651ea85","data/d/H000.json":"a14074a842","data/d/H001.json":"9acdb8fc9e","data/d/E000.json":"9d5ab3651e","data/d/E001.json":"8e60ef499e","data/d/L000.json":"84188686fb","data/d/L001.json":"2fd2e35141","data/d/L002.json":"212f648d35","data/d/R000.json":"83cdf5ad90","data/d/R001.json":"1612edd7b7","data/d/O000.json":"1a3af0ab14","data/d/O001.json":"7b5162e728","data/d/T000.json":"3bd6272174","data/d/T001.json":"2d78c27650","data/d/I000.json":"3ac8ef7c80","data/d/J000.json":"2adb73a615","data/d/J001.json":"7cc17a0d86","data/d/J002.json":"42dfc63a12","data/d/X000.json":"d9f8464f71","data/d/X001.json":"b440a05f7d","data/d/X002.json":"f0c9685465"};
+const DATA_VER={"data/shared.json":"c6126040dc","data/index.json":"19da652abf","data/d/G000.json":"cd9bb9b6a4","data/d/G001.json":"6a30103cd8","data/d/G002.json":"814439b66b","data/d/G003.json":"bbf53b2ad5","data/d/G004.json":"5eb8950811","data/d/G005.json":"6176c248b9","data/d/G006.json":"50c3d602e4","data/d/G007.json":"d670b0ae08","data/d/G008.json":"8469d165b6","data/d/G009.json":"81a8091f8f","data/d/G010.json":"d1811180dd","data/d/G011.json":"106333f656","data/d/G012.json":"c750df817d","data/d/G013.json":"63fa0d559c","data/d/G014.json":"3c3c5fa0eb","data/d/G025.json":"8d35332a2e","data/d/G026.json":"02321f45cf","data/d/G027.json":"f417db8a0b","data/d/G028.json":"37adb8f63a","data/d/G029.json":"12d2892594","data/d/G030.json":"52cbead890","data/d/G031.json":"33aa5effbd","data/d/G032.json":"a792b36ba8","data/d/G033.json":"38fe83610f","data/d/G034.json":"e0f5bd4e38","data/d/G035.json":"64cb9570ec","data/d/G036.json":"331ab67734","data/d/G047.json":"0c0e7cb9b1","data/d/G050.json":"e46394f12e","data/d/G051.json":"d146379193","data/d/G052.json":"81a6e0353e","data/d/G053.json":"90928e9fb8","data/d/G054.json":"903f02dc59","data/d/G075.json":"19d549bc9b","data/d/G076.json":"e41b065fd0","data/d/G077.json":"fbbf831b88","data/d/G078.json":"916e77dd38","data/d/G079.json":"4e430228a1","data/d/G100.json":"cb513b6840","data/d/G101.json":"33929911a6","data/d/G102.json":"bc067ed45e","data/d/G103.json":"f8cdbe8e12","data/d/G104.json":"e3bb03fcc0","data/d/G105.json":"e2fe84458e","data/d/G106.json":"d4ecaf2a0b","data/d/G107.json":"64ce77be53","data/d/G108.json":"3908c20020","data/d/G109.json":"e332327576","data/d/G125.json":"8e69ec8fc7","data/d/G126.json":"36d69fd01f","data/d/G127.json":"4a23786abb","data/d/G128.json":"89e365111a","data/d/G150.json":"5af52799a1","data/d/G151.json":"c439fd409c","data/d/G152.json":"53439ed977","data/d/G153.json":"b35bdde6fe","data/d/G154.json":"b278f91cfd","data/d/G175.json":"eb70b14922","data/d/G176.json":"5af726f9ca","data/d/G177.json":"dff5f2ba05","data/d/G178.json":"bc36203ad6","data/d/G179.json":"3aead706c5","data/d/G200.json":"1ecc7c0404","data/d/G201.json":"8fd63361c0","data/d/G202.json":"9cf31b3e32","data/d/G203.json":"39332cda28","data/d/G225.json":"9768dc5672","data/d/G226.json":"4886afd152","data/d/G227.json":"1d2e2a43f6","data/d/G228.json":"42ab68b3c6","data/d/G230.json":"fab351b886","data/d/G231.json":"8d0dad76a3","data/d/G232.json":"74145bead4","data/d/G250.json":"f13011d31f","data/d/G251.json":"be94107b4c","data/d/G255.json":"d4b1288d37","data/d/G275.json":"24472eadf0","data/d/G300.json":"091873d5c7","data/d/G325.json":"26c5bf4783","data/d/G326.json":"9679994986","data/d/G327.json":"0b041149b9","data/d/G350.json":"4d8d8c7329","data/d/G351.json":"857dc29c30","data/d/G352.json":"11fd8d6bb3","data/d/G353.json":"8425ce4cb6","data/d/G354.json":"32bcdc4c7d","data/d/G355.json":"7d6f3c36c2","data/d/G375.json":"53b7644675","data/d/G376.json":"1e966a39e4","data/d/G400.json":"4dbf35e854","data/d/G401.json":"9f6e1bbe0b","data/d/B000.json":"d420219dbc","data/d/B001.json":"61a1f38106","data/d/B002.json":"daa9ce5add","data/d/B003.json":"9e2de9ab6b","data/d/B025.json":"a43279640c","data/d/B026.json":"9738297e6b","data/d/B027.json":"0a9d4662c8","data/d/B028.json":"69d5120776","data/d/B029.json":"ecf01acfbf","data/d/B030.json":"3a98873e43","data/d/B031.json":"e5d82831dd","data/d/B032.json":"d80cb1aac2","data/d/B033.json":"0747518da9","data/d/B050.json":"999cb2b2c4","data/d/B075.json":"43a7f3b8fa","data/d/B076.json":"e618de4198","data/d/B077.json":"c7db9e594c","data/d/B078.json":"64a2d11f35","data/d/B079.json":"d0f748974b","data/d/B100.json":"3386f02a77","data/d/B101.json":"08f2741412","data/d/B125.json":"e667b7cff4","data/d/B126.json":"1ee13f6908","data/d/B150.json":"7d8e7f72d5","data/d/B151.json":"e97bb353cd","data/d/B152.json":"faa2e7b0f6","data/d/B175.json":"64d8d5844b","data/d/A000.json":"d0710c6437","data/d/A001.json":"f8e791e121","data/d/A002.json":"04b806d181","data/d/A003.json":"15e1727b37","data/d/A004.json":"a3a046399b","data/d/A005.json":"f9b2572219","data/d/A006.json":"76fbff73a6","data/d/A007.json":"a9e7b4da12","data/d/D000.json":"f02037c0d3","data/d/D001.json":"0257637737","data/d/D025.json":"9445803dfb","data/d/D026.json":"f56199cbae","data/d/D050.json":"15cc3de9ef","data/d/D051.json":"365e9c1e8e","data/d/D052.json":"702f01b4cc","data/d/D053.json":"33c4d63025","data/d/D075.json":"a07ced0d50","data/d/D100.json":"d9e0af7905","data/d/D101.json":"951b78186a","data/d/D102.json":"7e2f2fb608","data/d/D103.json":"6117091ca3","data/d/D104.json":"fee29684b0","data/d/D150.json":"78ea792e78","data/d/D151.json":"b485d9b40f","data/d/Y000.json":"102d26d2f6","data/d/Y001.json":"a22174c19a","data/d/Y002.json":"f7bbe5f9dd","data/d/Y003.json":"6e8fa6da50","data/d/Y004.json":"b6ac9fab87","data/d/Y005.json":"de2bb4b962","data/d/Y006.json":"2ff0aff01a","data/d/Y007.json":"50fe3dcc06","data/d/Y008.json":"c714bbdcf3","data/d/Y009.json":"e19e753dc0","data/d/Y010.json":"c8e69cb977","data/d/Y011.json":"bd6e749f9e","data/d/Y012.json":"8599c6825c","data/d/Y013.json":"6a68777938","data/d/Y014.json":"3d09ff4ec5","data/d/Y015.json":"6a74123cbb","data/d/Y016.json":"df1e009aed","data/d/Y025.json":"fa936d0bc5","data/d/Y050.json":"24c61d1438","data/d/Y051.json":"8d49f9a373","data/d/Y075.json":"828d29e12b","data/d/Y100.json":"f14d887deb","data/d/Y101.json":"bcac8bf60f","data/d/Y125.json":"346f461007","data/d/Y126.json":"f8bc68e4d1","data/d/Y127.json":"9a8fc522b5","data/d/Y128.json":"ef596832d3","data/d/M000.json":"e68169753e","data/d/M001.json":"bfc04af486","data/d/M002.json":"e83c941661","data/d/M003.json":"698cffa564","data/d/M004.json":"635fe33b9c","data/d/M005.json":"0644f28ffd","data/d/M006.json":"fc6f10e129","data/d/M007.json":"1d5a30ae44","data/d/K000.json":"d9e416278a","data/d/K001.json":"357775a5c9","data/d/F000.json":"4ec69bf258","data/d/F001.json":"56690f05db","data/d/F002.json":"682c627f72","data/d/F003.json":"0ebf02dc9e","data/d/F004.json":"be987db957","data/d/U000.json":"e8eb20434f","data/d/U025.json":"1992d7c7fc","data/d/U050.json":"6eac744e5e","data/d/U051.json":"88e88e216b","data/d/U052.json":"90fecb15c4","data/d/U053.json":"82bdf85c56","data/d/U054.json":"adce895912","data/d/U055.json":"b49c257b70","data/d/U056.json":"0464762613","data/d/U057.json":"4ed327f76d","data/d/P000.json":"5ae68f3c12","data/d/P001.json":"bce276b319","data/d/P005.json":"cc9e9ddf67","data/d/P006.json":"c0c6270231","data/d/P007.json":"a73ea0d6d3","data/d/C000.json":"8c1533485a","data/d/C005.json":"c2db65770e","data/d/C006.json":"28c4d98465","data/d/C007.json":"2155479960","data/d/C008.json":"5a631c1a5e","data/d/S000.json":"7e98b29343","data/d/S001.json":"c4932e0749","data/d/S002.json":"7732550628","data/d/S003.json":"4069e015eb","data/d/S004.json":"ee8c0130c9","data/d/S005.json":"14d718ca8d","data/d/S006.json":"1d0a95b672","data/d/S007.json":"a3294a0d8b","data/d/N000.json":"259615f13e","data/d/N001.json":"58451e55ab","data/d/V000.json":"e0683a61bc","data/d/W000.json":"a356c2b7ee","data/d/Q000.json":"c0acb649ab","data/d/Z000.json":"d55940541a","data/d/Z001.json":"5d8b9059be","data/d/H000.json":"6b41fae36c","data/d/H001.json":"7e5d79e647","data/d/E000.json":"46af29f67e","data/d/E001.json":"758035e9cd","data/d/L000.json":"9f88cf012a","data/d/L001.json":"a57e11f9e8","data/d/L002.json":"1c01cc4dce","data/d/R000.json":"fd6791ccac","data/d/R001.json":"e65108847b","data/d/O000.json":"4e9d36b0a8","data/d/O001.json":"10fb75edd5","data/d/T000.json":"c491da34bb","data/d/T001.json":"346c238c01","data/d/I000.json":"e47d52e2b1","data/d/J000.json":"e6272e7a4c","data/d/J001.json":"c2468137cc","data/d/J002.json":"cd30df9b36","data/d/X000.json":"c824922e13","data/d/X001.json":"a4402cc84e","data/d/X002.json":"08efb6aa1b"};
 const IMGS={"img/amaterasu_card_s.webp":"img/amaterasu_card_s.webp?v=f3564ee0bd","img/amaterasu_card_l.webp":"img/amaterasu_card_l.webp?v=d8de554464","img/amaterasu_normal_card_s.webp":"img/amaterasu_normal_card_s.webp?v=5f4b806b4b","img/amaterasu_normal_card_l.webp":"img/amaterasu_normal_card_l.webp?v=8059d5be11","img/amaterasu_real_l.webp":"img/amaterasu_real_l.webp?v=5aba994e06","img/amenominakanushi_real_l.webp":"img/amenominakanushi_real_l.webp?v=73c3dd8550","img/amenotokotachi_real_l.webp":"img/amenotokotachi_real_l.webp?v=f6b2231637","img/amida_real_l.webp":"img/amida_real_l.webp?v=bd018e5b0b","img/arcturus_real_l.webp":"img/arcturus_real_l.webp?v=c4a657061f","img/ashuku_real_l.webp":"img/ashuku_real_l.webp?v=69cc99551b","img/batou_real_l.webp":"img/batou_real_l.webp?v=aadc9596e7","img/beelzebub_real_l.webp":"img/beelzebub_real_l.webp?v=c9154a668c","img/benzaiten_real_l.webp":"img/benzaiten_real_l.webp?v=77d3964bff","img/bishamon_real_l.webp":"img/bishamon_real_l.webp?v=2a2f1f5f7c","img/daigensui_real_l.webp":"img/daigensui_real_l.webp?v=88f4005123","img/daikoku_real_l.webp":"img/daikoku_real_l.webp?v=1be2707e3f","img/dainichi_real_l.webp":"img/dainichi_real_l.webp?v=8f2f1933fd","img/ebisu_real_l.webp":"img/ebisu_real_l.webp?v=4f394cfbe3","img/fudo_real_l.webp":"img/fudo_real_l.webp?v=474d50cdc8","img/fukujoju_real_l.webp":"img/fukujoju_real_l.webp?v=d8d19ffc1c","img/fukukenjaku_real_l.webp":"img/fukukenjaku_real_l.webp?v=b690c4bbce","img/fukurokuju_real_l.webp":"img/fukurokuju_real_l.webp?v=942bddda1c","img/gabriel_real_l.webp":"img/gabriel_real_l.webp?v=d6a910490a","img/ganesha_real_l.webp":"img/ganesha_real_l.webp?v=ea90b1f45a","img/gyoran_real_l.webp":"img/gyoran_real_l.webp?v=52e75b25c5","img/hodo_real_l.webp":"img/hodo_real_l.webp?v=9d86af9754","img/hosho_real_l.webp":"img/hosho_real_l.webp?v=70338a1b82","img/hotei_real_l.webp":"img/hotei_real_l.webp?v=20717bf20b","img/issaichiin_real_l.webp":"img/issaichiin_real_l.webp?v=077f86c430","img/iwanaga_real_l.webp":"img/iwanaga_real_l.webp?v=984a201c87","img/izanagi_real_l.webp":"img/izanagi_real_l.webp?v=2fdf0348af","img/izanami_real_l.webp":"img/izanami_real_l.webp?v=03ea6896e3","img/jofukyo_real_l.webp":"img/jofukyo_real_l.webp?v=5bb595cc56","img/juichimen_real_l.webp":"img/juichimen_real_l.webp?v=03d745cc9b","img/juntei_real_l.webp":"img/juntei_real_l.webp?v=40632d3342","img/jurojin_real_l.webp":"img/jurojin_real_l.webp?v=19c5485857","img/kaifuke_real_l.webp":"img/kaifuke_real_l.webp?v=f98b4bf51f","img/kamimusubi_real_l.webp":"img/kamimusubi_real_l.webp?v=e95ce232b5","img/kichijoten_real_l.webp":"img/kichijoten_real_l.webp?v=fb336afe64","img/konohana_real_l.webp":"img/konohana_real_l.webp?v=61ff57ff43","img/kuninotokotachi_real_l.webp":"img/kuninotokotachi_real_l.webp?v=8c47ab0edc","img/leviathan_real_l.webp":"img/leviathan_real_l.webp?v=abedcb0b7c","img/michael_real_l.webp":"img/michael_real_l.webp?v=d526171916","img/miroku_real_l.webp":"img/miroku_real_l.webp?v=aca861dc38","img/myoken_real_l.webp":"img/myoken_real_l.webp?v=5cf67142cc","img/nyoirin_real_l.webp":"img/nyoirin_real_l.webp?v=a0ac569c23","img/parvati_real_l.webp":"img/parvati_real_l.webp?v=38d31b4b8b","img/pleiades_real_l.webp":"img/pleiades_real_l.webp?v=84949af039","img/rushana_real_l.webp":"img/rushana_real_l.webp?v=4da5db60b9","img/ryujin_real_l.webp":"img/ryujin_real_l.webp?v=9dfcc40271","img/satan_real_l.webp":"img/satan_real_l.webp?v=d8d61fced3","img/sekhmet_real_l.webp":"img/sekhmet_real_l.webp?v=6e12127041","img/senju_real_l.webp":"img/senju_real_l.webp?v=c75677ebee","img/seoritsu_real_l.webp":"img/seoritsu_real_l.webp?v=0961c413bd","img/seraphim_real_l.webp":"img/seraphim_real_l.webp?v=264d4772e3","img/shaka_real_l.webp":"img/shaka_real_l.webp?v=1efb6ddf4d","img/shogunjizo_real_l.webp":"img/shogunjizo_real_l.webp?v=5792bd19e7","img/shokannon_real_l.webp":"img/shokannon_real_l.webp?v=5466149f72","img/sirius_real_l.webp":"img/sirius_real_l.webp?v=c03c2dd74a","img/suigetsu_real_l.webp":"img/suigetsu_real_l.webp?v=5be78c461c","img/taho_real_l.webp":"img/taho_real_l.webp?v=4047cd9989","img/takamimusubi_real_l.webp":"img/takamimusubi_real_l.webp?v=c8f1b2df4e","img/tamayori_real_l.webp":"img/tamayori_real_l.webp?v=5cf48e7a5a","img/tarot-emperor_l.webp":"img/tarot-emperor_l.webp?v=2c70d3e69d","img/tarot-empress_l.webp":"img/tarot-empress_l.webp?v=38ab0eabd5","img/tarot-fool_l.webp":"img/tarot-fool_l.webp?v=2fcdc10591","img/tarot-hierophant_l.webp":"img/tarot-hierophant_l.webp?v=7ebdbe055a","img/tarot-high-priestess_l.webp":"img/tarot-high-priestess_l.webp?v=b4dfdb0d68","img/tarot-lovers_l.webp":"img/tarot-lovers_l.webp?v=2f7c9a9f5f","img/tarot-magician_l.webp":"img/tarot-magician_l.webp?v=54465de1f3","img/tenkurai_real_l.webp":"img/tenkurai_real_l.webp?v=e910840ae7","img/toyotamahime_real_l.webp":"img/toyotamahime_real_l.webp?v=b741af437c","img/umashiashikabi_real_l.webp":"img/umashiashikabi_real_l.webp?v=26752f5e7a","img/utsurobune_real_l.webp":"img/utsurobune_real_l.webp?v=76b2faee79","img/watatsumi_real_l.webp":"img/watatsumi_real_l.webp?v=d1ed9fff55","img/yakuo_real_l.webp":"img/yakuo_real_l.webp?v=a240d86e95","img/yakushi_real_l.webp":"img/yakushi_real_l.webp?v=ee4537f358","img/yoryu_real_l.webp":"img/yoryu_real_l.webp?v=78192554fa"};
 const dataFetch=p=>fetch(p+(DATA_VER[p]?"?v="+DATA_VER[p]:""),{priority:"high"}).then(r=>{if(!r.ok)throw new Error(p+" "+r.status);return r.json()});
-Promise.all([dataFetch("data/shared.json"),dataFetch("data/index.json")]).then(([DATA_SHARED_RAW,DATA_INDEX])=>{
+Promise.all(["data/shared.json","data/index.json"].map(dataFetch)).then(([DATA_SHARED_RAW,DATA_INDEX])=>{
 {
+/* サイト名。日本語の環境では「八百万大百科」、それ以外（英語圏など）では「YaoYorozu.wiki」。言語切り替えを入れるまでの暫定で、ブラウザの言語で決める */
+const SITE_NAME=/^ja\b/i.test(navigator.language||"ja")?"八百万大百科":"YaoYorozu.wiki";
+if(SITE_NAME!=="八百万大百科"){document.querySelectorAll("nav .logo .lt b").forEach(b=>{b.textContent=SITE_NAME});document.querySelectorAll("#app .morning-copy h1").forEach(h=>{h.textContent=SITE_NAME});document.title=SITE_NAME}
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $=id=>document.getElementById(id);
 const myth=a=>`<div class="myth">${a.map(([h,p])=>`<div><h3>${h}</h3><p>${p}</p></div>`).join("")}</div>`;
@@ -21,6 +24,13 @@ const amzUrl=it=>it.url||`https://www.amazon.co.jp/dp/${encodeURIComponent(it.as
 const amzImg=it=>it.img||(it.asin?`https://ws-fe.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=${encodeURIComponent(it.asin)}&Format=_SL250_&ID=AsinImage&MarketPlace=JP&ServiceVersion=20070822&WS=1&tag=${encodeURIComponent(AMZ_TAG)}&language=ja_JP`:"");
 const amzMarkup=e=>{const l=(AMZ_BY_ID[e&&e.id]||AMZ_ITEMS).filter(it=>it&&(it.url||it.asin));if(!l.length)return"";
  return `<section class="band amz"><div class="wrap"><div class="box"><h3><span>関連商品</span></h3><ul>${l.map(it=>{const u=esc(amzUrl(it)),im=amzImg(it),nm=esc(it.name||"Amazonで見る");return `<li class="amz-card">${im?`<a class="amz-img" href="${u}" target="_blank" rel="sponsored noopener"><img src="${esc(im)}" alt="${nm}" loading="lazy" onerror="this.parentNode.remove()"></a>`:""}<a class="amz-name" href="${u}" target="_blank" rel="sponsored noopener">${nm}</a><a class="amz-btn" href="${u}" target="_blank" rel="sponsored noopener">Amazonで見る</a></li>`}).join("")}</ul><p class="note">当サイトはAmazonアソシエイト・プログラムの参加者です。Amazon.co.jpを宣伝しリンクすることによって紹介料を獲得しています。</p></div></div></section>`};
+
+/* ---------- 名前の横の商品画像（楽天アフィリエイト・試験表示） ----------
+   詳細ページ上部の名前の横に、商品画像（リンク付き）と「PR」表示を出す。NAME_AFF_BY_ID[存在ID] に書いた存在だけ。今は試験で招き猫の1件だけ。
+   url は楽天アフィリエイトの商品リンク、img は同じ広告コードの画像（240x240）。 */
+const NAME_AFF_BY_ID={manekineko:{name:"小判猫 招き猫 6号 右手（常滑焼・森茂製）",url:"https://hb.afl.rakuten.co.jp/ichiba/5b0dd6ba.b8b7be22.5b0dd6bb.e40bac6e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmorisige%2Ft-06koban%2F&link_type=pict&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",img:"https://hbb.afl.rakuten.co.jp/hgb/5b0dd6ba.b8b7be22.5b0dd6bb.e40bac6e/?me_id=1209137&item_id=10004035&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fmorisige%2Fcabinet%2F01256182%2Fimg56885125.jpg%3F_ex%3D240x240&s=240x240&t=pict"}};
+const nameAffMarkup=e=>{const a=NAME_AFF_BY_ID[e&&e.id];if(!a)return"";const nm=esc(a.name);
+ return `<img class="name-aff-bg" src="${esc(a.img)}" alt="" aria-hidden="true" decoding="async" onerror="this.remove()"><a class="name-aff" href="${esc(a.url)}" target="_blank" rel="nofollow sponsored noopener" aria-label="${nm}（楽天市場・広告）"><img src="${esc(a.img)}" alt="${nm}" width="240" height="240" loading="lazy" decoding="async" onerror="this.parentNode.remove()"><small>PR</small></a>`};
 
 /* ---------- data ---------- */
 /* 共有の一覧・注記（RJP・MNOTE など）は src/data/shared.json に移した（js/data.js が読み込む） */
@@ -41,6 +51,8 @@ const {LIGHT,SHADOW,KM}=DATA_SHARED;
 // 旧分類名と保存済みの選択を同じ表示名に揃える。
 const displayKind=k=>k==="哲学"?"思想・智慧":k;
 const E=DATA_INDEX.e.map(dataRef);
+// 基本情報の見出しは一覧JSON内で共有し、検索や詳細の処理に渡す前に戻す。
+if(DATA_INDEX.f)for(const e of E)for(const fact of e.facts)fact[0]=DATA_INDEX.f[fact[0]];
 for(const e of E)if(e.kind!==displayKind(e.kind)){
  e.kind=displayKind(e.kind);
  e.tags=e.tags.map(displayKind);
@@ -167,8 +179,8 @@ const nyOf=e=>{if(e.ny)return e.ny;const out=newNeeds.filter(t=>t.names.includes
  if(L("exclude").includes(e.kind)||L("block").some(w=>sh.includes(w)))return e.ny=out;
  const strict=L("strict").includes(e.kind),ng=L("ng").some(w=>(e.name+" "+sh).includes(w));
  if(strict&&(ng||L("strictShadow").some(s=>e.sh.includes(s))))return e.ny=out;
- const t=strict?[sh,...e.tags,...e.cards.map(c=>c[1])].join(" "):[sh,...e.tags,...e.cards.map(c=>c[1]+" "+(c[2]||"")),...(e.facts||[]).filter(f=>NY_FACTS.has(f[0])).map(f=>f[1])].join(" ");
- if(L("awe").includes(e.kind)&&(ng||e.cards.some(c=>L("ngCards").some(w=>c[1].includes(w)))))return e.ny=out;
+ const t=strict?[sh,...e.tags,...e.cardText.map(([title])=>title)].join(" "):[sh,...e.tags,...e.cardText.map(([title,body])=>title+" "+(body||"")),...(e.facts||[]).filter(f=>NY_FACTS.has(f[0])).map(f=>f[1])].join(" ");
+ if(L("awe").includes(e.kind)&&(ng||e.cardText.some(([title])=>L("ngCards").some(w=>title.includes(w)))))return e.ny=out;
  for(const T of DATA_SHARED.NAYAMI){const W=T.words.filter(w=>t.includes(w)&&!(strict&&L("strictSkip").includes(w)));
   const kh=T.keys.some(x=>e.keys.includes(x)),eh=T.en.some(x=>e.en.includes(x));
   const ok=strict?(kh||eh)&&W.length>0:kh||(eh&&W.length>0)||W.length>=2;
@@ -2901,7 +2913,6 @@ korisei:()=>kz("korisei","#060a0a","#1a2a2a","#e0ece8","狐"),
 gozumezu:()=>kz("gozumezu","#060a0a","#1a2a2a","#e0ece8","獄"),
 kokubyakumujo:()=>kz("kokubyakumujo","#060a0a","#1a2a2a","#e0ece8","無"),
 dokkaebi:()=>kz("dokkaebi","#060a0a","#1a2a2a","#e0ece8","鬼"),
-gumiho:()=>kz("gumiho","#060a0a","#1a2a2a","#e0ece8","狐"),
 chonggak:()=>kz("chonggak","#060a0a","#1a2a2a","#e0ece8","霊"),
 aswang:()=>kz("aswang","#060a0a","#1a2a2a","#e0ece8","変"),
 manananggal:()=>kz("manananggal","#060a0a","#1a2a2a","#e0ece8","翼"),
@@ -4160,7 +4171,206 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "cadmus":()=>kz("cadmus","#0c0a08","#3a2c1c","#f8ecd8","竜"),
 "laocoon":()=>kz("laocoon","#0c0a08","#3a2c1c","#f8ecd8","蛇"),
 "menelaus":()=>kz("menelaus","#0c0a08","#3a2c1c","#f8ecd8","槍"),
-"danae":()=>kz("danae","#0c0a08","#3a2c1c","#f8ecd8","雨")
+"danae":()=>kz("danae","#0c0a08","#3a2c1c","#f8ecd8","雨"),
+"priam":()=>kz("priam","#0c0a08","#3a2c1c","#f8ecd8","王"),
+"hecuba":()=>kz("hecuba","#0c0a08","#3a2c1c","#f8ecd8","嘆"),
+"andromache":()=>kz("andromache","#0c0a08","#3a2c1c","#f8ecd8","子"),
+"philoctetes":()=>kz("philoctetes","#0c0a08","#3a2c1c","#f8ecd8","弓"),
+"ajax_telamon":()=>kz("ajax_telamon","#0c0a08","#3a2c1c","#f8ecd8","盾"),
+"pelops":()=>kz("pelops","#0c0a08","#3a2c1c","#f8ecd8","肩"),
+"romulus_remus":()=>kz("romulus_remus","#0c0a08","#3a2c1c","#f8ecd8","狼"),
+"phaedra":()=>kz("phaedra","#0c0a08","#3a2c1c","#f8ecd8","恋"),
+"alcestis":()=>kz("alcestis","#0c0a08","#3a2c1c","#f8ecd8","身"),
+"ganymede_myth":()=>kz("ganymede_myth","#0c0a08","#3a2c1c","#f8ecd8","鷲"),
+"lavinia":()=>kz("lavinia","#0c0a08","#3a2c1c","#f8ecd8","炎"),
+"numa":()=>kz("numa","#0c0a08","#3a2c1c","#f8ecd8","法"),
+"neoptolemus":()=>kz("neoptolemus","#0c0a08","#3a2c1c","#f8ecd8","若"),
+"electra_myth":()=>kz("electra_myth","#0c0a08","#3a2c1c","#f8ecd8","弔"),
+"orestes":()=>kz("orestes","#0c0a08","#3a2c1c","#f8ecd8","復"),
+"turnus":()=>kz("turnus","#0c0a08","#3a2c1c","#f8ecd8","炎"),
+"camilla":()=>kz("camilla","#0c0a08","#3a2c1c","#f8ecd8","槍"),
+"leda_myth":()=>kz("leda_myth","#0c0a08","#3a2c1c","#f8ecd8","卵"),
+"callisto_myth":()=>kz("callisto_myth","#0c0a08","#3a2c1c","#f8ecd8","熊"),
+"ixion":()=>kz("ixion","#0c0a08","#3a2c1c","#f8ecd8","輪"),
+"baucis_philemon":()=>kz("baucis_philemon","#0c0a08","#3a2c1c","#f8ecd8","樹"),
+"erysichthon":()=>kz("erysichthon","#0c0a08","#3a2c1c","#f8ecd8","飢"),
+"lycaon":()=>kz("lycaon","#0c0a08","#3a2c1c","#f8ecd8","狼"),
+"tithonus":()=>kz("tithonus","#0c0a08","#3a2c1c","#f8ecd8","老"),
+"pyramus_thisbe":()=>kz("pyramus_thisbe","#0c0a08","#3a2c1c","#f8ecd8","桑"),
+"philomela":()=>kz("philomela","#0c0a08","#3a2c1c","#f8ecd8","織"),
+"deucalion":()=>kz("deucalion","#0c0a08","#3a2c1c","#f8ecd8","石"),
+"cecrops":()=>kz("cecrops","#0c0a08","#3a2c1c","#f8ecd8","蛇"),
+"erichthonius":()=>kz("erichthonius","#0c0a08","#3a2c1c","#f8ecd8","箱"),
+"amphiaraus":()=>kz("amphiaraus","#0c0a08","#3a2c1c","#f8ecd8","地"),
+"polynices":()=>kz("polynices","#0c0a08","#3a2c1c","#f8ecd8","弟"),
+"hylas":()=>kz("hylas","#0c0a08","#3a2c1c","#f8ecd8","泉"),
+"vesta":()=>kz("vesta","#0c0a08","#3a2c1c","#f8ecd8","火"),
+"faunus":()=>kz("faunus","#0c0a08","#3a2c1c","#f8ecd8","森"),
+"lares":()=>kz("lares","#0c0a08","#3a2c1c","#f8ecd8","家"),
+"fortuna":()=>kz("fortuna","#0c0a08","#3a2c1c","#f8ecd8","輪"),
+"egeria":()=>kz("egeria","#0c0a08","#3a2c1c","#f8ecd8","泉"),
+"arion":()=>kz("arion","#0c0a08","#3a2c1c","#f8ecd8","海豚"),
+"atreus":()=>kz("atreus","#0c0a08","#3a2c1c","#f8ecd8","金"),
+"thyestes":()=>kz("thyestes","#0c0a08","#3a2c1c","#f8ecd8","宴"),
+"aegisthus":()=>kz("aegisthus","#0c0a08","#3a2c1c","#f8ecd8","影"),
+"oenomaus":()=>kz("oenomaus","#0c0a08","#3a2c1c","#f8ecd8","轍"),
+"capaneus":()=>kz("capaneus","#0c0a08","#3a2c1c","#f8ecd8","梯"),
+"tydeus":()=>kz("tydeus","#0c0a08","#3a2c1c","#f8ecd8","脳"),
+"sigurd":()=>kz("sigurd","#0c0a08","#3a2c1c","#f8ecd8","剣"),
+"sigmund":()=>kz("sigmund","#0c0a08","#3a2c1c","#f8ecd8","折"),
+"andvari":()=>kz("andvari","#0c0a08","#3a2c1c","#f8ecd8","金"),
+"beowulf":()=>kz("beowulf","#0c0a08","#3a2c1c","#f8ecd8","怪"),
+"grendel":()=>kz("grendel","#0c0a08","#3a2c1c","#f8ecd8","沼"),
+"arthur_king":()=>kz("arthur_king","#0c0a08","#3a2c1c","#f8ecd8","剣"),
+"merlin":()=>kz("merlin","#0c0a08","#3a2c1c","#f8ecd8","杖"),
+"lancelot":()=>kz("lancelot","#0c0a08","#3a2c1c","#f8ecd8","湖"),
+"guinevere":()=>kz("guinevere","#0c0a08","#3a2c1c","#f8ecd8","冠"),
+"gawain":()=>kz("gawain","#0c0a08","#3a2c1c","#f8ecd8","日"),
+"tristan_isolde":()=>kz("tristan_isolde","#0c0a08","#3a2c1c","#f8ecd8","薬"),
+"morgan_le_fay":()=>kz("morgan_le_fay","#0c0a08","#3a2c1c","#f8ecd8","魔"),
+"fionn":()=>kz("fionn","#0c0a08","#3a2c1c","#f8ecd8","親"),
+"oisin":()=>kz("oisin","#0c0a08","#3a2c1c","#f8ecd8","詩"),
+"diarmuid":()=>kz("diarmuid","#0c0a08","#3a2c1c","#f8ecd8","痣"),
+"conchobar":()=>kz("conchobar","#0c0a08","#3a2c1c","#f8ecd8","王"),
+"fergus":()=>kz("fergus","#0c0a08","#3a2c1c","#f8ecd8","追"),
+"emer":()=>kz("emer","#0c0a08","#3a2c1c","#f8ecd8","針"),
+"ferdiad":()=>kz("ferdiad","#0c0a08","#3a2c1c","#f8ecd8","川"),
+"galahad":()=>kz("galahad","#0c0a08","#3a2c1c","#f8ecd8","聖"),
+"perceval_k":()=>kz("perceval_k","#0c0a08","#3a2c1c","#f8ecd8","槍"),
+"mordred":()=>kz("mordred","#0c0a08","#3a2c1c","#f8ecd8","裏"),
+"uther":()=>kz("uther","#0c0a08","#3a2c1c","#f8ecd8","竜"),
+"bedivere":()=>kz("bedivere","#0c0a08","#3a2c1c","#f8ecd8","手"),
+"taliesin":()=>kz("taliesin","#0c0a08","#3a2c1c","#f8ecd8","詩"),
+"lleu":()=>kz("lleu","#0c0a08","#3a2c1c","#f8ecd8","鷲"),
+"pryderi":()=>kz("pryderi","#0c0a08","#3a2c1c","#f8ecd8","豚"),
+"culhwch":()=>kz("culhwch","#0c0a08","#3a2c1c","#f8ecd8","恋"),
+"math":()=>kz("math","#0c0a08","#3a2c1c","#f8ecd8","足"),
+"mabon":()=>kz("mabon","#0c0a08","#3a2c1c","#f8ecd8","囚"),
+"jamshid":()=>kz("jamshid","#0c0a08","#3a2c1c","#f8ecd8","光"),
+"kaveh":()=>kz("kaveh","#0c0a08","#3a2c1c","#f8ecd8","旗"),
+"sohrab":()=>kz("sohrab","#0c0a08","#3a2c1c","#f8ecd8","子"),
+"rudabeh":()=>kz("rudabeh","#0c0a08","#3a2c1c","#f8ecd8","髪"),
+"afrasiab":()=>kz("afrasiab","#0c0a08","#3a2c1c","#f8ecd8","敵"),
+"esfandiyar":()=>kz("esfandiyar","#0c0a08","#3a2c1c","#f8ecd8","鎧"),
+"kullervo":()=>kz("kullervo","#0c0a08","#3a2c1c","#f8ecd8","怒"),
+"ilya_muromets":()=>kz("ilya_muromets","#0c0a08","#3a2c1c","#f8ecd8","勇"),
+"zhar_ptitsa":()=>kz("zhar_ptitsa","#0c0a08","#3a2c1c","#f8ecd8","鳥"),
+"vasilisa":()=>kz("vasilisa","#0c0a08","#3a2c1c","#f8ecd8","人形"),
+"sinbad":()=>kz("sinbad","#0c0a08","#3a2c1c","#f8ecd8","航"),
+"scheherazade":()=>kz("scheherazade","#0c0a08","#3a2c1c","#f8ecd8","語"),
+"aladdin":()=>kz("aladdin","#0c0a08","#3a2c1c","#f8ecd8","灯"),
+"alibaba":()=>kz("alibaba","#0c0a08","#3a2c1c","#f8ecd8","扉"),
+"khidr":()=>kz("khidr","#0c0a08","#3a2c1c","#f8ecd8","緑"),
+"savitri_satyavan":()=>kz("savitri_satyavan","#040e08","#1a4a2a","#c8f0d8","貞"),
+"nala_damayanti":()=>kz("nala_damayanti","#040e08","#1a4a2a","#c8f0d8","鳥"),
+"harishchandra":()=>kz("harishchandra","#040e08","#1a4a2a","#c8f0d8","真"),
+"nachiketa":()=>kz("nachiketa","#040e08","#1a4a2a","#c8f0d8","問"),
+"ekalavya":()=>kz("ekalavya","#040e08","#1a4a2a","#c8f0d8","弓"),
+"utnapishtim":()=>kz("utnapishtim","#0c0a08","#3a2c1c","#f8ecd8","舟"),
+"dhritarashtra":()=>kz("dhritarashtra","#040e08","#1a4a2a","#c8f0d8","盲"),
+"shakuni":()=>kz("shakuni","#040e08","#1a4a2a","#c8f0d8","賭"),
+"vidura":()=>kz("vidura","#040e08","#1a4a2a","#c8f0d8","諫"),
+"dasharatha":()=>kz("dasharatha","#040e08","#1a4a2a","#c8f0d8","王"),
+"kaikeyi":()=>kz("kaikeyi","#040e08","#1a4a2a","#c8f0d8","願"),
+"audhumla":()=>kz("audhumla","#0c0a08","#3a2c1c","#f8ecd8","牛"),
+"skirnir":()=>kz("skirnir","#0c0a08","#3a2c1c","#f8ecd8","使"),
+"geirrodr":()=>kz("geirrodr","#0c0a08","#3a2c1c","#f8ecd8","槍"),
+"ragnar_lodbrok":()=>kz("ragnar_lodbrok","#0c0a08","#3a2c1c","#f8ecd8","蛇"),
+"lagertha":()=>kz("lagertha","#0c0a08","#3a2c1c","#f8ecd8","盾"),
+"adapa":()=>kz("adapa","#0c0a08","#3a2c1c","#f8ecd8","賢"),
+"etana":()=>kz("etana","#0c0a08","#3a2c1c","#f8ecd8","鷲"),
+"lugalbanda":()=>kz("lugalbanda","#0c0a08","#3a2c1c","#f8ecd8","羊"),
+"enmerkar":()=>kz("enmerkar","#0c0a08","#3a2c1c","#f8ecd8","字"),
+"sargon":()=>kz("sargon","#0c0a08","#3a2c1c","#f8ecd8","籠"),
+"yao":()=>kz("yao","#0c0a08","#3a2c1c","#f8ecd8","暦"),
+"shun":()=>kz("shun","#0c0a08","#3a2c1c","#f8ecd8","孝"),
+"mengjiangnu":()=>kz("mengjiangnu","#0c0a08","#3a2c1c","#f8ecd8","涙"),
+"liangzhu":()=>kz("liangzhu","#0c0a08","#3a2c1c","#f8ecd8","蝶"),
+"mulan":()=>kz("mulan","#0c0a08","#3a2c1c","#f8ecd8","孝"),
+"xuanzang":()=>kz("xuanzang","#0c0a08","#3a2c1c","#f8ecd8","経"),
+"jiangziya":()=>kz("jiangziya","#0c0a08","#3a2c1c","#f8ecd8","釣"),
+"daji":()=>kz("daji","#0c0a08","#3a2c1c","#f8ecd8","狐"),
+"luban":()=>kz("luban","#0c0a08","#3a2c1c","#f8ecd8","匠"),
+"pengzu":()=>kz("pengzu","#0c0a08","#3a2c1c","#f8ecd8","寿"),
+"jigong":()=>kz("jigong","#0c0a08","#3a2c1c","#f8ecd8","酒"),
+"yuefei":()=>kz("yuefei","#0c0a08","#3a2c1c","#f8ecd8","忠"),
+"kanaloa":()=>kz("kanaloa","#0c0a08","#3a2c1c","#f8ecd8","海"),
+"wakea":()=>kz("wakea","#0c0a08","#3a2c1c","#f8ecd8","空"),
+"tawhaki":()=>kz("tawhaki","#0c0a08","#3a2c1c","#f8ecd8","雷"),
+"hinemoa":()=>kz("hinemoa","#0c0a08","#3a2c1c","#f8ecd8","泳"),
+"hatupatu":()=>kz("hatupatu","#0c0a08","#3a2c1c","#f8ecd8","岩"),
+"manco_capac":()=>kz("manco_capac","#0c0a08","#3a2c1c","#f8ecd8","杖"),
+"hiawatha":()=>kz("hiawatha","#0c0a08","#3a2c1c","#f8ecd8","弁"),
+"deganawida":()=>kz("deganawida","#0c0a08","#3a2c1c","#f8ecd8","平"),
+"paul_bunyan":()=>kz("paul_bunyan","#0c0a08","#3a2c1c","#f8ecd8","斧"),
+"john_henry":()=>kz("john_henry","#0c0a08","#3a2c1c","#f8ecd8","槌"),
+"sundiata":()=>kz("sundiata","#0c0a08","#3a2c1c","#f8ecd8","獅"),
+"shaka_zulu":()=>kz("shaka_zulu","#0c0a08","#3a2c1c","#f8ecd8","槍"),
+"onuris":()=>kz("onuris","#0c0a08","#3a2c1c","#f8ecd8","槍"),
+"maahes":()=>kz("maahes","#0c0a08","#3a2c1c","#f8ecd8","獅"),
+"mafdet":()=>kz("mafdet","#0c0a08","#3a2c1c","#f8ecd8","豹"),
+"shed":()=>kz("shed","#0c0a08","#3a2c1c","#f8ecd8","救"),
+"ihy":()=>kz("ihy","#0c0a08","#3a2c1c","#f8ecd8","楽"),
+"patroclus":()=>kz("patroclus","#0c0a08","#3a2c1c","#f8ecd8","友"),
+"diomedes":()=>kz("diomedes","#0c0a08","#3a2c1c","#f8ecd8","盾"),
+"nestor":()=>kz("nestor","#0c0a08","#3a2c1c","#f8ecd8","老"),
+"briseis":()=>kz("briseis","#0c0a08","#3a2c1c","#f8ecd8","賞"),
+"pirithous":()=>kz("pirithous","#0c0a08","#3a2c1c","#f8ecd8","友"),
+"meleager":()=>kz("meleager","#0c0a08","#3a2c1c","#f8ecd8","薪"),
+"polyphemus":()=>kz("polyphemus","#0c0a08","#3a2c1c","#f8ecd8","目"),
+"telemachus":()=>kz("telemachus","#0c0a08","#3a2c1c","#f8ecd8","息"),
+"calypso_ogygia":()=>kz("calypso_ogygia","#0c0a08","#3a2c1c","#f8ecd8","島"),
+"nausicaa":()=>kz("nausicaa","#0c0a08","#3a2c1c","#f8ecd8","洗"),
+"peleus":()=>kz("peleus","#0c0a08","#3a2c1c","#f8ecd8","婿"),
+"procrustes":()=>kz("procrustes","#0c0a08","#3a2c1c","#f8ecd8","寝台"),
+"manas":()=>kz("manas","#0c0a08","#3a2c1c","#f8ecd8","詩"),
+"batraz":()=>kz("batraz","#0c0a08","#3a2c1c","#f8ecd8","鋼"),
+"satanaya":()=>kz("satanaya","#0c0a08","#3a2c1c","#f8ecd8","母"),
+"sosruko":()=>kz("sosruko","#0c0a08","#3a2c1c","#f8ecd8","火"),
+"dede_korkut":()=>kz("dede_korkut","#0c0a08","#3a2c1c","#f8ecd8","語"),
+"dioscuri":()=>kz("dioscuri","#0c0a08","#3a2c1c","#f8ecd8","双"),
+"amphion_zethus":()=>kz("amphion_zethus","#0c0a08","#3a2c1c","#f8ecd8","壁"),
+"consus":()=>kz("consus","#0c0a08","#3a2c1c","#f8ecd8","蔵"),
+"meili":()=>kz("meili","#0c0a08","#3a2c1c","#f8ecd8","弟"),
+"iusaaset":()=>kz("iusaaset","#0c0a08","#3a2c1c","#f8ecd8","樹"),
+"nungal":()=>kz("nungal","#0c0a08","#3a2c1c","#f8ecd8","牢"),
+"questing_beast":()=>kz("questing_beast","#0c0a08","#3a2c1c","#f8ecd8","獣"),
+"onocentaur":()=>kz("onocentaur","#0c0a08","#3a2c1c","#f8ecd8","驢"),
+"zouyu":()=>kz("zouyu","#0c0a08","#3a2c1c","#f8ecd8","虎"),
+"tianlu":()=>kz("tianlu","#0c0a08","#3a2c1c","#f8ecd8","獅"),
+"leanansidhe":()=>kz("leanansidhe","#060a0a","#1a2a2a","#e0ece8","妖"),
+"elsombreron":()=>kz("elsombreron","#060a0a","#1a2a2a","#e0ece8","帽"),
+"sprite":()=>kz("sprite","#060a0a","#1a2a2a","#e0ece8","精"),
+"tokatsujigoku":()=>kz("tokatsujigoku","#0c0404","#4a1410","#ffb8a0","活"),
+"kokujojigoku":()=>kz("kokujojigoku","#0c0404","#4a1410","#ffb8a0","縄"),
+"shugojigoku":()=>kz("shugojigoku","#0c0404","#4a1410","#ffb8a0","合"),
+"kyokanjigoku":()=>kz("kyokanjigoku","#0c0404","#4a1410","#ffb8a0","叫"),
+"daikyokanjigoku":()=>kz("daikyokanjigoku","#0c0404","#4a1410","#ffb8a0","叫"),
+"shonetsujigoku":()=>kz("shonetsujigoku","#0c0404","#4a1410","#ffb8a0","熱"),
+"daishonetsujigoku":()=>kz("daishonetsujigoku","#0c0404","#4a1410","#ffb8a0","炎"),
+"mugenjigoku":()=>kz("mugenjigoku","#0c0404","#4a1410","#ffb8a0","無"),
+"abyzou":()=>kz("abyzou","#060406","#2a1a2a","#e8d0e8","女"),
+"thistle":()=>kz("thistle","#0c0a08","#3a2028","#fbe8ee","薊"),
+"mistletoe":()=>kz("mistletoe","#0c0a08","#3a2028","#fbe8ee","宿"),
+"andalusite":()=>kz("andalusite","#0a0a0e","#2a2a3a","#f0f0ff","柱"),
+"eudialyte":()=>kz("eudialyte","#0a0a0e","#2a2a3a","#f0f0ff","晶"),
+"triquetra":()=>kz("triquetra","#040f0e","#123a35","#b8e0da","結"),
+"ankh":()=>kz("ankh","#040f0e","#123a35","#b8e0da","命"),
+"triskelion":()=>kz("triskelion","#040f0e","#123a35","#b8e0da","三"),
+"valknut":()=>kz("valknut","#040f0e","#123a35","#b8e0da","結"),
+"squareandcompasses":()=>kz("squareandcompasses","#040f0e","#123a35","#b8e0da","規"),
+"labyrinth":()=>kz("labyrinth","#040f0e","#123a35","#b8e0da","迷"),
+"onusa":()=>kz("onusa","#0c0a08","#3a2c1c","#f8ecd8","祓"),
+"tamagushi":()=>kz("tamagushi","#0c0a08","#3a2c1c","#f8ecd8","串"),
+"hossu":()=>kz("hossu","#0c0a08","#3a2c1c","#f8ecd8","払"),
+"mokugyo":()=>kz("mokugyo","#0c0a08","#3a2c1c","#f8ecd8","魚"),
+"phurba":()=>kz("phurba","#0c0a08","#3a2c1c","#f8ecd8","橛"),
+"vegvisir":()=>kz("vegvisir","#0c0a08","#3a2c1c","#f8ecd8","導"),
+"aufheben":()=>kz("aufheben","#05050a","#2a2a3a","#e8e0c8","揚"),
+"aporia":()=>kz("aporia","#05050a","#2a2a3a","#e8e0c8","路"),
+"chuyo":()=>kz("chuyo","#05050a","#2a2a3a","#e8e0c8","中"),
+"chikogoitsu":()=>kz("chikogoitsu","#05050a","#2a2a3a","#e8e0c8","行"),
+"thomasaquinas":()=>kz("thomasaquinas","#05050a","#2a2a3a","#e8e0c8","聖")
 };
 
 /* 龍体文字の筆文字（マッスラーさんがGPTで作った絵を、1字ずつ切り出して輪郭にしたもの）。五十音48字。[viewBox, path] */
@@ -4801,7 +5011,7 @@ const card=e=>{
  const seal=Object.hasOwn(sevenBuddhaSeals,e.id)?sevenBuddhaSeals[e.id]:null;
  const stamp=letterArt(e)|| (seal?`<svg viewBox="22 16 176 176" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g stroke-width="1.65">${seal.art}</g></svg>`:e.id==="satan"?`<span class="stamp-satan-glyph">${e.ch}</span>`:esc(e.ch));
  const yomi=String(e.yomi||"").split("／")[0].trim(),art=cardArt(e);
- return `<a class="card vc em${e.scriptType?" letter-card":""}${seal?" seven-buddha-card":""}${art?" has-art":""}" data-kind="${esc(kd(e))}" data-script="${esc(e.scriptType||"")}" href="#${e.id}" title="${esc(e.name)}${yomi?`（${esc(yomi)}）`:""}${(e.en||[]).length?`\nテーマ：${esc(e.en.join("・"))}`:""}" style="--c:${seal?seal.wash.slice(0,7):e.col};--k:${(TICON[kd(e)]||["","#c9a24a"])[1]};--frame-color:${cardDesign.theme(kd(e))[0]}${seal?`;--seal-ink:${seal.ink};--seal-wash:${seal.wash}`:""}">${cardDesign.frame(kd(e))}${art?`<img class="cart" src="${art.s}" alt="" width="240" height="320" loading="lazy" decoding="async">`:""}<span class="thumb emb" aria-hidden="true">${cardRing(e)}<span class="stamp" style="--c:${seal?seal.wash.slice(0,7):e.col}">${stamp}</span>${yomi?`<span class="emb-yomi${[...yomi].length>11?" long":""}">${esc(yomi)}</span>`:""}</span><small class="no">${e.no}</small>${bonji(e)}${entSym(e)}<b>${fitName(e.name)}</b></a>`;
+ return `<a class="card vc em${e.scriptType?" letter-card":""}${seal?" seven-buddha-card":""}${art?" has-art":""}" data-kind="${esc(kd(e))}" data-script="${esc(e.scriptType||"")}" href="#${e.id}" title="${esc(e.name)}${yomi?`（${esc(yomi)}）`:""}${(e.en||[]).length?`\nテーマ：${esc(e.en.join("・"))}`:""}" style="--c:${seal?seal.wash.slice(0,7):e.col};--k:${(TICON[kd(e)]||["","#c9a24a"])[1]};--frame-color:${cardDesign.theme(kd(e))[0]}${seal?`;--seal-ink:${seal.ink};--seal-wash:${seal.wash}`:""}">${cardDesign.frame(kd(e))}${art?`<img class="cart" src="${art.s}" alt="" width="240" height="320" loading="lazy" decoding="async">`:""}<span class="thumb emb" aria-hidden="true">${cardRing(e)}<span class="stamp" style="--c:${seal?seal.wash.slice(0,7):e.col}">${stamp}</span>${yomi?`<span class="emb-yomi${[...yomi].length>11?" long":""}">${esc(yomi)}</span>`:""}</span><small class="no">${e.no}</small>${bonji(e)}${entSym(e)}<b>${fitName(e.name)}</b>${searchMatchNote(e)}</a>`;
 };
 /* スマートフォン版の一覧行：シンボル・読み・名前・分類／中分類・矢印（カード絵がある項目だけ小さな画像を遅延読み込み） */
 const rowCls=new Map();
@@ -4816,7 +5026,7 @@ const row=e=>{
  const k=kd(e),seal=Object.hasOwn(sevenBuddhaSeals,e.id)?sevenBuddhaSeals[e.id]:null;
  const sym=letterArt(e)||(seal?`<svg viewBox="22 16 176 176" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="2.4">${seal.art}</g></svg>`:esc(e.ch||""));
  const yomi=String(e.yomi||"").split("／")[0].trim(),art=cardArt(e);
- return `<a class="ri" href="#${esc(e.id)}" data-kind="${esc(k)}" style="--rc:${cardDesign.theme(k)[0]};--sc:${seal?seal.wash.slice(0,7):e.col}${seal?`;--si:${seal.ink}`:""}"><span class="ri-sym${seal?" seal":""}${art?" has-art":""}" aria-hidden="true">${art?`<img src="${art.s}" alt="" width="240" height="320" loading="lazy" decoding="async">`:sym}</span><span class="ri-txt">${yomi?`<small class="ri-yomi">${esc(yomi)}</small>`:""}<b class="ri-name">${esc(e.name)}</b><small class="ri-cat">${esc(rowClass(e))}</small></span>${ROW_ARROW}</a>`;
+ return `<a class="ri" href="#${esc(e.id)}" data-kind="${esc(k)}" style="--rc:${cardDesign.theme(k)[0]};--sc:${seal?seal.wash.slice(0,7):e.col}${seal?`;--si:${seal.ink}`:""}"><span class="ri-sym${seal?" seal":""}${art?" has-art":""}" aria-hidden="true">${art?`<img src="${art.s}" alt="" width="240" height="320" loading="lazy" decoding="async">`:sym}</span><span class="ri-txt">${yomi?`<small class="ri-yomi">${esc(yomi)}</small>`:""}<b class="ri-name">${esc(e.name)}</b><small class="ri-cat">${esc(rowClass(e))}</small>${searchMatchNote(e)}</span>${ROW_ARROW}</a>`;
 };
 const curTab=()=>TABS.find(t=>t[0]===tab)||TABS[0];
 const TICON={"すべて":["全","#c9361b"],"神":["神","#c98a1a"],"仏":["仏","#b8862a"],"天使":["翼","#6a8ad0"],"悪魔":["魔","#a8203a"],"宇宙的存在":["星","#6a5ad0","宇宙"],"妖怪":["妖","#d0602a"],"神獣・霊獣":["獣","#2f9a6a","神獣"],"パワーストーン":["石","#9a5ad0","石"],"惑星":["惑","#3a6ad8"],"星座":["座","#4a5ab0"],"数字":["数","#d07a1a"],"タロットカード":["札","#b99ad9"],"神使":["使","#c87a3a"],"花":["花","#d06a9a"],"音・周波数":["音","#2a9aa0"],"チャクラ":["輪","#b0508a"],"気・オーラ":["気","#3fa88a"],"図形":["図","#8a6ad0"],"神具・法具":["具","#b8902a"],"縁起物":["福","#d0503a"],"曼荼羅":["曼","#b8862a"],"天界・神域":["天","#e8d28a"],"浄土・仏国土":["浄","#f0b8d0"],"冥界・死後世界":["冥","#9a9ad0"],"地獄・刑罰世界":["獄","#e07a68"],"理想郷・楽園":["楽","#98d8a8"],"魔境・精霊界":["境","#88c0b8"],"狭間・境界領域":["狭","#c0b0e0"],"宇宙・世界構造":["宇","#90b0f0"],"元素":["元","#4a8ad8"]};
@@ -4825,18 +5035,127 @@ const GCAT={"神・仏":"kami","神獣・神使":"shinju","霊":"yokai","宇宙"
 let sub2="";
 const inGroup=(e,g)=>g==="すべて"||GROUPS.find(x=>x[0]===g)[1].includes(kindOf(e));
 const foldKana=s=>s.normalize("NFKC").toLowerCase().replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96));
-const textOf=e=>e.fortune?e.text:[e.name,e.yomi,e.ch,e.short,...e.tags,...e.keys,...e.en,...e.sh,...e.cards.map(c=>c[1])].join(" ");
+const textOf=e=>e.fortune?e.text:[e.name,e.yomi,e.ch,e.short,...e.tags,...e.keys,...e.en,...e.sh,...e.cardText.map(([title])=>title)].join(" ");
+const compactSearch=s=>foldKana(s).replace(/\s+/g,"").replace(/賣/g,"売");
+const kanaRomanValues="a i u e o ka ki ku ke ko sa shi su se so ta chi tsu te to na ni nu ne no ha hi fu he ho ma mi mu me mo ya yu yo ra ri ru re ro wa o n ga gi gu ge go za ji zu ze zo da ji zu de do ba bi bu be bo pa pi pu pe po vu".split(" ");
+const kanaRoman=Object.fromEntries([...("あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろわをんがぎぐげござじずぜぞだぢづでどばびぶべぼぱぴぷぺぽゔ")].map((kana,i)=>[kana,
+ kanaRomanValues[i]]));
+const latinSearch=s=>s.normalize("NFD").replace(/\p{M}/gu,"").replace(/[^a-z0-9]/gi,"").toLowerCase();
+const readingRoman=s=>{
+ const kana=compactSearch(s);
+ if(!/^[ぁ-ゖー]+$/.test(kana))return "";
+ let geminate=false,result="";
+ for(const token of kana.match(/[ぁ-ゖ][ゃゅょぁぃぅぇぉ]?|ー/g)||[]){
+  if(token==="っ"){geminate=true;continue}
+  if(token==="ー"){result+=result.match(/[aiueo]$/)?.[0]||"";continue}
+  const base=kanaRoman[token[0]];
+  if(!base)return "";
+  let part=base;
+  if(token.length===2){
+   const vowel="ゃぁゅぅょぉぇぃ".includes(token[1])?["a","a","u","u","o","o","e","i"]["ゃぁゅぅょぉぇぃ".indexOf(token[1])]:"";
+   const stem=base.slice(0,-1);
+   part=stem+(/[ゃゅょ]/.test(token[1])&&!/^(sh|ch|j)$/.test(stem)?"y":"")+vowel;
+  }
+  result+=(geminate?(part.startsWith("ch")?"t":part[0]):"")+part;
+  geminate=false;
+ }
+ return result;
+};
+const romanLongVowels=s=>s.replace(/ou|oo/g,"o").replace(/uu/g,"u");
+const searchAliasLabel=/^(別名|異名|異称|呼び名|別の呼び名|別の書き方|別表記|表記|原表記|日本書紀での表記|古事記での名|ローマでの名|アッカド語名|シュメール名|漢訳名|梵名|サンスクリット名|正式名|中国語|英語名|略称|和名)$/;
+const searchNameCache=new WeakMap();
+const searchNames=e=>{
+ let fields=searchNameCache.get(e);
+ if(fields)return fields;
+ const readings=String(e.yomi||"").split(/[／/、]/);
+ const facts=e.facts||[];
+ const english=facts.filter(([label,value])=>/^(英語|英語名|原語)$/.test(label)&&typeof value==="string")
+  .flatMap(([label,value])=>value.split(/[、／\n()（）]/).map(name=>name.trim())
+   .filter(name=>/^[\p{Script=Latin}\d]/u.test(name)).map(name=>[name,label==="原語"?"原語":"英語名"]));
+ if(e.fortune?.item.en)english.push([e.fortune.item.en,"英語名"]);
+ const aliases=facts.filter(([label,value])=>searchAliasLabel.test(label)&&typeof value==="string")
+  .flatMap(([,value])=>value.replace(/<[^>]*>/g,"").split(/[、／\n]/));
+ const field=(value,label)=>({value:value.trim(),label,key:compactSearch(value)});
+ fields=[field(e.name,""),...readings.map(value=>field(value,"読み")),...aliases.map(value=>field(value,"別名"))];
+ for(const [name,label] of english)fields.push({...field(name,label),latin:latinSearch(name)});
+ for(const reading of readings){
+  const roman=readingRoman(reading);
+  if(roman)fields.push({...field(roman,"ローマ字"),latin:roman,roman:true});
+ }
+ searchNameCache.set(e,fields);
+ return fields;
+};
+const searchMatch=(e,keyword,compact)=>{
+ const fields=searchNames(e);
+ const latin=/^[\p{Script=Latin}\p{M}0-9\s'’.-]+$/u.test(keyword)?latinSearch(keyword):"";
+ const keyFor=field=>field.roman?romanLongVowels(latin):latin;
+ const fieldKey=field=>field.roman?romanLongVowels(field.latin):field.latin;
+ if(foldKana(e.name)===keyword)return {rank:-1,field:fields[0]};
+ const exact=fields.findIndex(field=>field.key===compact||(latin&&field.latin&&fieldKey(field)===keyFor(field)));
+ if(exact>=0)return {rank:exact===0?0:1,field:fields[exact]};
+ const partial=fields.findIndex(field=>field.key.includes(compact)||(latin&&field.latin&&fieldKey(field).includes(keyFor(field))));
+ if(partial>=0)return {rank:partial===0?2:3,field:fields[partial]};
+ return foldKana(textOf(e)).includes(keyword)?{rank:4}:null;
+};
+const searchMatchNote=e=>{
+ if(!q.trim()||vdFavMode)return "";
+ const field=searchMatch(e,foldKana(q.trim()),compactSearch(q))?.field;
+ if(field&&!field.label&&/[売賣]/.test(q)&&!foldKana(field.value).replace(/\s+/g,"").includes(foldKana(q).replace(/\s+/g,"")))return '<small class="search-match-note">表記ゆれで一致</small>';
+ return field?.label?`<small class="search-match-note">${field.label}で一致 · ${esc(field.value)}</small>`: "";
+};
 /* 現在の条件（大分類・中分類・下位分類・内訳・テーマ/属性・フリーワード）に当てはまる項目 */
 const selected=({query=q,group=grp,category=tab,subcategory=sub,detail=sub2,
  themes=gs,attributes=ga,need=gn}={})=>{
- const keyword=foldKana(query.trim());
+ const keyword=foldKana(query.trim()),compact=compactSearch(keyword);
  const [,matchesCategory,children]=TABS.find(([name])=>name===category)||TABS[0];
  const child=children.find(([name])=>name===subcategory);
  const inner=child&&fortuneSub2(category,subcategory).find(([name])=>name===detail);
- return allEntries().filter(e=>(category==="タロットカード"||!e.id.startsWith("tarot/"))&&inGroup(e,group)&&matchesCategory(e)&&(!child||child[1](e))&&(!inner||inner[1](e))&&
+ const entries=allEntries().filter(e=>(category==="タロットカード"||!e.id.startsWith("tarot/"))&&inGroup(e,group)&&matchesCategory(e)&&(!child||child[1](e))&&(!inner||inner[1](e))&&
   themes.every(g=>e.en.includes(g)||e.sh.includes(g))&&
   (!attributes.length||attributes.some(a=>e.at.includes(a)))&&
-  (!need||nyOf(e).includes(need))&&(!keyword||foldKana(textOf(e)).includes(keyword)));
+  (!need||nyOf(e).includes(need)));
+ if(!compact)return entries;
+ const matches=[];
+ for(const e of entries){
+  const match=searchMatch(e,keyword,compact);
+  if(match)matches.push({e,rank:match.rank});
+ }
+ return matches.sort((a,b)=>a.rank-b.rank).map(({e})=>e);
+};
+// 候補は名前・読み・別名だけを比較し、短い入力や複数の誤字は補正しない。
+const oneSearchEdit=(a,b)=>{
+ if(a===b||Math.abs(a.length-b.length)>1)return false;
+ if(a.length>b.length)[a,b]=[b,a];
+ let i=0;
+ while(i<a.length&&a[i]===b[i])i++;
+ if(a.length!==b.length)return a.slice(i)===b.slice(i+1);
+ return a.slice(i+1)===b.slice(i+1)||
+  (a[i]===b[i+1]&&a[i+1]===b[i]&&a.slice(i+2)===b.slice(i+2));
+};
+const searchSuggestions=(query,entries)=>{
+ const compact=compactSearch(query);
+ const kana=/^[ぁ-ゖー]{5,}$/.test(compact);
+ const latin=/^[\p{Script=Latin}\p{M}'’.-]+$/u.test(compact)?latinSearch(compact):"";
+ if(!kana&&latin.length<6)return [];
+ const matches=[];
+ for(const e of entries){
+  for(const field of searchNames(e)){
+   const candidate=kana?field.key:field.latin||field.key;
+   if(!(kana?/^[ぁ-ゖー]+$/:/^[a-z]+$/).test(candidate))continue;
+   if(!oneSearchEdit(kana?compact:latin,candidate))continue;
+   matches.push(e);
+   break;
+  }
+  if(matches.length===3)break;
+ }
+ return matches;
+};
+const emptySearchMarkup=()=>{
+ const hasQuery=!!q.trim(),filtered=grp!=="すべて"||tab!=="すべて"||gs.length||ga.length||gn;
+ const canRelax=hasQuery&&filtered&&selected({group:"すべて",category:"すべて",subcategory:"",detail:"",themes:[],attributes:[],need:""}).length>0;
+ const nearby=hasQuery&&!canRelax?searchSuggestions(q,selected({query:""})):[];
+ const links=nearby.map(e=>`<li><a href="#${esc(e.id)}">${esc(e.name)}</a></li>`).join("");
+ return `<div class="empty"><p>見つかりませんでした。</p>${links?`<p>もしかして</p><ul>${links}</ul>`:""}${canRelax?'<button type="button" class="empty-reset" data-empty-relax>絞り込みを外して検索</button>':""}${hasQuery||filtered?'<button type="button" class="empty-reset" data-empty-reset>条件をすべてクリア</button>':""}</div>`;
 };
 const selLabel=()=>[grp,tab,sub,sub2].filter(v=>v&&v!=="すべて").join("　›　")||"すべて";
 const categoryMarks={
@@ -4974,9 +5293,9 @@ const list=()=>{const min=listMinNext;listMinNext=0;
  if(tarotVisible&&!$("tarot-draw").innerHTML)$("tarot-draw").innerHTML=tarotDrawMarkup();
  const s2=!vdFavMode?fortuneSub2(tab,sub):[];
  $("tarot-list-filters").innerHTML=s2.length?`<div class="tarot-filters" role="group" aria-label="${esc(sub)}の内訳">${[["すべて",()=>true],...s2].map(([n,f])=>{const v=n==="すべて"?"":n;const c=nyPool().filter(e=>curTab()[1](e)&&curTab()[2].find(x=>x[0]===sub)[1](e)&&f(e)).length;return `<button type="button" data-sub2="${esc(v)}" aria-pressed="${v===sub2}">${n}<small>${c}</small></button>`}).join("")}</div>`:"";
- const ptab=!vdFavMode&&tab==="元素";$("cards").classList.toggle("ptab-on",ptab);
+ const ptab=!vdFavMode&&tab==="元素"&&r.length>0;$("cards").classList.toggle("ptab-on",ptab);
  if(ptab){stopCardObserver();$("cards").classList.remove("rows");$("cards-more").hidden=true;$("cards").innerHTML=periodicTable(new Set(r.filter(e=>e.fortune).map(e=>e.fortune.item.z)));fitPtab()}else renderCardBatches(r,min);
- if(!r.length&&!ptab)$("cards").innerHTML=`<div class="empty"><p>見つかりませんでした。ほかの言葉やカテゴリで探してみてください。</p>${q.trim()||gs.length||ga.length||gn||tab!=="すべて"?`<button type="button" class="empty-reset" data-empty-reset>条件をすべてクリア</button>`:""}</div>`;
+ if(!r.length&&!vdFavMode)$("cards").innerHTML=emptySearchMarkup();
  if(vdFavMode&&!r.length)$("cards").innerHTML='<p class="empty">お気に入りはまだありません。</p>';
  for(const b of $("goods").children)b.setAttribute("aria-pressed",b.dataset.g===good);
  {const ny=$("nyrow");if(ny){ny.hidden=false;
@@ -5082,16 +5401,22 @@ const bindKinshipZoom=()=>{
   setZoom(step===100?100:zoom+step);
  });
 };
+/* Ko-fi の公式ウィジェット（Widget_2.js）。ページは書き換えて表示するので、公式の書き方（draw＝その場に書き出す）ではなく、読み込んだあとに getHTML() で返る HTML を枠に入れる。スクリプトは一度だけ、トップを開いたときに読み込む */
+let kofiLoading=false;
+const kofiDraw=()=>{const slot=$("kofi-slot");if(!slot||typeof kofiwidget2==="undefined")return;try{kofiwidget2.init("Donate","#000000","S0K72CLDUK");slot.innerHTML=kofiwidget2.getHTML()}catch(err){}};
+const kofiMount=()=>{if(typeof kofiwidget2!=="undefined"){kofiDraw();return}
+ if(kofiLoading)return;kofiLoading=true;const sc=document.createElement("script");sc.src="https://storage.ko-fi.com/cdn/widget/Widget_2.js";sc.async=true;sc.onload=kofiDraw;sc.onerror=()=>{kofiLoading=false};document.head.appendChild(sc)};
 const top=(showKinship=false)=>{
  const d=new Date(),td=E[(d.getFullYear()*372+d.getMonth()*31+d.getDate())%E.length];
  $("app").innerHTML=`<div class="morning">
 <canvas id="mountains" aria-hidden="true"></canvas>
+<div class="kofi-slot" id="kofi-slot"></div>
 <p class="zukan-total" id="zukan-total" aria-label="登録数 ${E.length.toLocaleString()} 件"><span class="zt-label">登録数</span><b class="zt-num">${E.length.toLocaleString()}</b><span class="zt-unit">件</span></p>
 <button type="button" id="mood-random" class="goen-btn"><span class="goen-glow" aria-hidden="true"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></svg><span>今日のご縁</span></button>
 <div class="morning-copy">
 <small>YAOYOROZU　/　ENCYCLOPEDIA</small>
-<h1>八百万大百科</h1>
-<p>日本と世界の神々、仏さま、伝承の物語。</p>
+<h1>${SITE_NAME}</h1>
+<p>For your wonder</p>
 <form class="spsearch" id="spsearch" role="search" action="#"><div class="wrap"><label class="spq"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input id="spq" type="search" enterkeyhint="search" autocomplete="off" placeholder="名前・よみ・キーワード" aria-label="名前・よみ・キーワードで探す" value="${esc(q)}"></label><button type="submit" class="spgo" id="spgo">検索</button><button type="button" class="spcond" id="spcond" data-open-s aria-label="カテゴリ・属性・テーマで絞り込む"><span class="spc-sp">絞り込み</span><span class="spc-pc">詳細検索</span><small></small></button></div></form>
 </div></div>
 <div id="nyrow" aria-label="気持ちや願いから探す" role="group">${needPicker("top",gn)}<div id="mood-story" aria-live="polite"></div></div>
@@ -5111,6 +5436,7 @@ const top=(showKinship=false)=>{
 <div class="cards" id="cards"></div>
 <button type="button" id="cards-more" aria-controls="cards" hidden>さらに表示</button>
 </div></div></div>${showKinship?kinshipMarkup():""}`;
+ kofiMount();
  renderTabs();
  paintLandscape();
  $("side").addEventListener("click",e=>{let b=e.target.closest("button");if(!b)return;
@@ -5153,7 +5479,7 @@ const top=(showKinship=false)=>{
   btn.classList.add("go");const r=btn.getBoundingClientRect(),fx=document.createElement("div");fx.className="goen-flash";fx.style.setProperty("--x",(r.left+r.width/2)+"px");fx.style.setProperty("--y",(r.top+r.height/2)+"px");document.body.append(fx);
   setTimeout(()=>{go();setTimeout(()=>fx.remove(),700)},650)});
  $("nyrow").addEventListener("click",e=>{if(toggleNeed(e))return;const b=e.target.closest("button[data-ny]");if(!b)return;gn=gn===b.dataset.ny?"":b.dataset.ny;renderTabs();list();if(gn)($("mood-story").firstElementChild||$(vdFavMode?"collection":"count")).scrollIntoView({block:"center"})});
- $("cards").addEventListener("click",e=>{if(!e.target.closest("[data-empty-reset]"))return;q="";sub="";gn="";setG([]);setA([]);grp=tab="すべて";renderTabs();list()});
+ $("cards").addEventListener("click",e=>{const relax=e.target.closest("[data-empty-relax]");if(!relax&&!e.target.closest("[data-empty-reset]"))return;if(!relax)q="";sub=sub2="";gn="";setG([]);setA([]);grp=tab="すべて";save();renderTabs();list()});
  $("goods").addEventListener("click",e=>{const b=e.target.closest("button");if(b){good=good===b.dataset.g?"":b.dataset.g;list()}});
  if(good)$("goods").parentElement.open=true;
  if(showKinship)bindKinshipZoom();else list();};
@@ -5785,6 +6111,37 @@ const DETAIL_SEC=[
  ["worship",/(信仰|祭り|まつり|魔除け|お守り|行事)/]
 ];
 const DETAILS={};
+/* 広告枠（Adsterra）。枠のキーを入れた枠だけ表示する。ポップアンダー・ソーシャルバーは使わない。
+   key は Adsterra 管理画面の各枠の広告コード（atOptions の 'key'）。空のままなら何も表示しない。
+   src は Adsterra の広告コードの <script src="…"> のURL（KEY の部分を差し替える）。 */
+const ADS={
+ src:k=>`https://bauval.org/22/${k}`,
+ bandPc:{key:"c85fdde20bee4491938328c3f411cb0c",w:728,h:90},  /* 横の帯 パソコン 728x90 */
+ native:{key:"574275b7e0fa0c3930ac191926819df9",src:k=>`https://bauval.org/21/${k}`}, /* ネイティブバナー（本文の途中。高さは広告に合わせる） */
+ bandSp:{key:"4f16fc3e280cb496bec2e4b80ba665c5",w:320,h:50}   /* 横の帯 スマホ 320x50 */
+};
+const adSlot=kind=>{
+ const c=kind==="native"?ADS.native:(matchMedia("(min-width:760px)").matches?ADS.bandPc:ADS.bandSp);
+ return /^[0-9a-f]{32}$/.test(c.key)?c:null};
+const adMarkup=kind=>{
+ const c=adSlot(kind);if(!c)return"";
+ return `<aside class="ad ad--${kind}" aria-label="広告" data-ad="${kind}"><small class="ad-label">広告</small><div class="ad-box" style="${c.w?`width:${c.w}px;height:${c.h}px;`:"width:100%;max-width:720px;min-height:120px;"}max-width:100%"></div></aside>`};
+/* 広告の script は document.write を使うため、枠ごとに iframe の中で読み込む（画面内に入ってから） */
+const adBind=()=>{
+ const els=document.querySelectorAll(".ad[data-ad]");if(!els.length)return;
+ const load=el=>{
+  const c=adSlot(el.dataset.ad);if(!c||el.dataset.done)return;el.dataset.done="1";
+  const f=document.createElement("iframe");
+  if(c.w){f.width=c.w;f.height=c.h}else{f.style.width="100%";f.style.height="120px"}f.title="広告";f.loading="lazy";f.scrolling="no";f.setAttribute("frameborder","0");
+  f.setAttribute("sandbox","allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox");
+  f.setAttribute("referrerpolicy","no-referrer-when-downgrade");
+  f.srcdoc=c.w?`<!doctype html><meta charset="utf-8"><style>html,body{margin:0;background:transparent}</style><script>atOptions={'key':'${c.key}','format':'iframe','height':${c.h},'width':${c.w},'params':{}};<\/script><script data-cfasync="false" src="${ADS.src(c.key)}"><\/script>`
+   :`<!doctype html><meta charset="utf-8"><style>html,body{margin:0;background:transparent}</style><div id="container-${c.key}"></div><script async data-cfasync="false" src="${c.src(c.key)}"><\/script>`;
+  if(!c.w){const fit=()=>{try{const d=f.contentDocument;f.style.height=Math.max(60,d.documentElement.scrollHeight)+"px"}catch(_){}};f.addEventListener("load",()=>{fit();setInterval(fit,1500)})}
+  el.querySelector(".ad-box").appendChild(f)};
+ if(!("IntersectionObserver" in window)){els.forEach(load);return}
+ const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){io.unobserve(x.target);load(x.target)}}),{rootMargin:"200px"});
+ els.forEach(el=>io.observe(el))};
 /* ---------- entry page ---------- */
 const SHOWMORE=false; /* 説明文・豆知識・つながり・出典・真言・お経・曼荼羅を表示する場合は true */
 const ASTRO={"sun":"自己表現・生命力・意志","moon":"感情・心の安らぎ・母性","mercury":"知性・コミュニケーション・学び","venus":"愛・美・調和","mars":"行動力・情熱・闘争心","jupiter":"発展・幸運・寛容","saturn":"試練・責任・忍耐","uranus":"変革・独創性・自由","neptune":"夢・直感・霊性","pluto":"死と再生・根本的な変容"};
@@ -5799,13 +6156,17 @@ const culture=e=>{const k=kd(e),c=(e.facts[0]&&e.facts[0][1])||"",t=e.tags,T=TAB
  if(k==="神獣・霊獣")return sn==="西洋"?"西洋の神話・伝承":"東アジアの神話・伝承";
  if(k==="神使")return "日本の神社信仰";if(k==="花")return t.includes("仏教の花")?"仏教":t.includes("日本の花")?"日本の文化・信仰":"世界の神話・伝承";if(k==="惑星")return "天文学（太陽系）";if(k==="星座")return "西洋占星術";if(k==="パワーストーン")return "鉱物・石の文化";if(k==="宇宙的存在")return "天文学／スピリチュアル思想";if(k==="音・周波数")return t.includes("スピリチュアル")?"スピリチュアル思想（科学的な裏付けなし）":t.includes("宗教")?"物理学（音響）／宗教・文化":"物理学";if(k==="チャクラ")return "インドのヨーガ・タントラ／近代スピリチュアル思想";if(k==="気・オーラ"||k==="図形"){const v=(e.facts.find(f=>/^(伝わる文化|ゆかりの思想)$/.test(f[0]))||[])[1];return v||""}if(IKAI.includes(k))return t.find(x=>["日本・アイヌ","仏教・インド","北欧","ギリシャ・ローマ","中国","ケルト","一神教","エジプト・メソポタミア","中南米"].includes(x))||"";if(k==="神具・法具")return t.includes("法具")?"仏教（密教など）":"日本（神道）";if(k==="縁起物")return t.includes("日本の縁起物")?"日本の民間信仰":"世界の民間信仰";
  return ""};
-const relList=e=>{const g=e.rel||[];const use=g.length>1&&Array.isArray(g[0][1])&&g[0][1].length>8?g.slice(1):g;const o=[],seen=new Set([e.id]);
+const REL_LIMIT=6;
+const relList=e=>{const g=e.rel||[];const use=g.length>1&&Array.isArray(g[0][1])&&g[0][1].length>8&&g[0][2]!=="all"?g.slice(1):g;const o=[],seen=new Set([e.id]);
  for(const [,a] of use)for(const it of a||[]){const id=it[2];if(id&&byId[id]&&!seen.has(id)){seen.add(id);o.push(it)}}
- return o.slice(0,6).map(([n,,id])=>`<a class="rl" href="#${id}">${esc(n)}</a>`).join("")};
+ const chip=([n,,id])=>`<a class="rl" href="#${id}">${esc(n)}</a>`;
+ if(o.length<=REL_LIMIT+1)return o.map(chip).join("");
+ return o.slice(0,REL_LIMIT).map(chip).join("")+`<span class="rl-more" hidden>${o.slice(REL_LIMIT).map(chip).join("")}</span><button type="button" class="rl-toggle" data-rl-more aria-expanded="false">ほか${o.length-REL_LIMIT}件を表示</button>`};
+const ALIAS_LABEL_RE=/^(別名|呼び名|別の書き方|ローマでの名|アッカド語名|シュメール名|漢訳名|梵名|正式名|中国語|英語名|略称|和名)$/;
 let PSHOWN=new Set(); /* 基本情報に表示した facts の値（詳細情報での重複表示を避ける） */
 const profile=e=>{const src=PROF[e.id]||e.facts;const k=kd(e);PSHOWN=new Set();const pick=(re,n=2)=>{const o=[];for(const [a,v] of src)if(re.test(a)&&v&&v!=="@keys"&&!o.includes(v))o.push(v);const r=o.slice(0,n);r.forEach(v=>PSHOWN.add(v));return r.join("／")};
  const T=TABS.find(t=>t[0]!=="すべて"&&t[1](e)),S=T&&T[2].find(x=>x[1](e));const cl=T?(T[0]+(S?"／"+S[0]:"")):e.kind;
- const al=[];for(const [a,v] of src)if(/^(別名|呼び名|別の書き方|ローマでの名|アッカド語名|シュメール名|漢訳名|梵名|正式名|中国語|英語名|略称|和名)$/.test(a)&&v&&!al.includes(v)){al.push(v);PSHOWN.add(v)}const m=e.name.match(/（(.+?)）/);if(m&&!e.scriptType&&!["正義（概念）","ゼノン（ストア派）","空（くう）"].includes(e.name)&&!al.some(a=>a.includes(m[1])))al.unshift(m[1]);
+ const al=[];for(const [a,v] of src)if(ALIAS_LABEL_RE.test(a)&&v&&!al.includes(v)){al.push(v);PSHOWN.add(v)}const m=e.name.match(/（(.+?)）/);if(m&&!e.scriptType&&!["正義（概念）","ゼノン（ストア派）","空（くう）"].includes(e.name)&&!al.some(a=>a.includes(m[1])))al.unshift(m[1]);
  const symRe=k==="仏"?/^(シンボル|姿|姿・持ち物|武器|印)$/:/^(シンボル|姿|姿・持ち物|持ち物|武器|印)$/;let sym=pick(symRe);if(!sym&&SYM[e.id])sym=SYM[e.id];const ride=pick(/(乗りもの|乗り物|使い|神使|聖獣|お供)/);if(ride)sym=(sym?sym+"／":"")+"使い・乗り物："+ride;
  const chip=(a,cls)=>a.map(x=>`<a class="pk th${cls}" href="#" data-go="${esc(x)}" style="--tc:${THEME_COL[x]||"#c99a00"}">${THEME_ICON[x]?themeSvg(x,"thi"):""}<span>${esc(x)}</span></a>`).join("");
  const X=[];const add=(l,v)=>{if(v)X.push([l,esc(v)])};
@@ -5907,6 +6268,7 @@ const page=e=>{if(!HERO_IMAGE_IDS.has(e.id)&&(e.img||e.real||e.realbg))e={...e,i
  document.body.dataset.motif=hth[2];
  document.body.style.setProperty("--motif",motifMask(hk));
  seed=11;
+ const art=cardArt(e);
  const scene=heroScene(e);
  const customScene=!!scene;
  const sceneCanvas=customScene ? (scene.match(/<rect\b[^>]*>/g)||[]).find(rect=>
@@ -5916,12 +6278,12 @@ const page=e=>{if(!HERO_IMAGE_IDS.has(e.id)&&(e.img||e.real||e.realbg))e={...e,i
  if(/^url\(/.test(sceneFill)){const gid=sceneFill.match(/#([^)"']+)/)?.[1],gm=gid&&scene.match(new RegExp(`<(linear|radial)Gradient[^>]*id="${gid}"[^>]*>([\\s\\S]*?)</\\1Gradient>`)),st=gm?[...gm[2].matchAll(/stop-color="([^"]+)"/g)].map(m=>m[1]):[];
   if(gm&&gm[1]==="linear"&&st.length>1){sceneDefs=`<defs><linearGradient id="esg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${st[0]}"/><stop offset="1" stop-color="${st[st.length-1]}"/></linearGradient></defs>`;sceneFill="url(#esg)"}
   else sceneFill=st.length?st[st.length-1]:"#181510"}
- $("app").innerHTML=`<header class="entry-heading${customScene?" has-scene":""}" data-entry="${esc(e.id)}" style="--tone:${categoryColor(e)}">
- ${customScene?`<svg class="entry-scene" aria-hidden="true">${sceneDefs}<rect width="100%" height="100%" fill="${esc(sceneFill)}"/><svg class="entry-scene-art" x="30%" width="70%" height="100%" overflow="visible" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid meet"><defs><radialGradient id="entrySceneFadeG" cx="50%" cy="50%" r="50%"><stop offset="0.62" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient><mask id="entrySceneFade" maskUnits="userSpaceOnUse" x="-60" y="-40" width="1320" height="640"><rect x="-60" y="-40" width="1320" height="640" fill="url(#entrySceneFadeG)"/></mask></defs><g mask="url(#entrySceneFade)">${scene}</g></svg></svg>`:""}
+ $("app").innerHTML=`<header class="entry-heading${customScene?" has-scene":""}${NAME_AFF_BY_ID[e.id]?" has-aff":""}${art?" has-art":""}" data-entry="${esc(e.id)}" style="--tone:${categoryColor(e)}">
+ ${customScene?`<svg class="entry-scene" aria-hidden="true">${sceneDefs}<rect width="100%" height="100%" fill="${esc(sceneFill)}"/><svg class="entry-scene-art" x="${art?"14%":"30%"}" width="${art?"62%":"70%"}" height="100%" overflow="visible" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid meet"><defs><radialGradient id="entrySceneFadeG" cx="50%" cy="50%" r="50%"><stop offset="0.62" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient><mask id="entrySceneFade" maskUnits="userSpaceOnUse" x="-60" y="-40" width="1320" height="640"><rect x="-60" y="-40" width="1320" height="640" fill="url(#entrySceneFadeG)"/></mask></defs><g mask="url(#entrySceneFade)">${scene}</g></svg></svg>`:""}
  ${catalogSymbol(e)}
  <div class="entry-heading-copy">${heroKicker(e)}<h1>${esc(e.name)}</h1><p>${esc(e.yomi)}</p>
  <div class="tags">${e.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div></div>
- ${vdFavButton(e)}</header>
+ ${art?`<div class="name-aff art"><img src="${art.l}" alt="${esc(e.name)}の絵" width="720" height="960" decoding="async" fetchpriority="high"><i></i></div>`:nameAffMarkup(e)}${vdFavButton(e)}</header>
 <main class="band"><div class="wrap">
 <div>
 ${refImgMarkup(e)}
@@ -5930,8 +6292,10 @@ ${msgMarkup(e)}
 <section><h2>エネルギー</h2><p class="hook">${e.hook}</p>
 <div class="gcards">${e.cards.map(([i,t,s,c])=>`<div style="--c:${c}"><i>${i}</i><b>${t}</b><span>${s}</span></div>`).join("")}</div>
 <p class="note">${e.gnote}</p></section>
+${adMarkup("band")}
 ${profileMarkup(e)}
 ${detailsMarkup(e)}
+${adMarkup("native")}
 ${SHOWMORE&&e.shingon?`<section><h2>${e.shtitle||"真言"}</h2><p class="hook">${e.shhook||"真言は「仏さまの真実の言葉」。<strong>「オン」</strong>で呼びかけ、<strong>「ソワカ」</strong>（成就しますように）で結ぶものが多いので、覚えやすいですよ。"}</p><div class="mantras">${e.shingon.map(([l,t,m])=>`<div class="mantra" style="--c:${e.col}"><small>${l}</small><p class="mt">${t}</p><p class="mm">${m}</p></div>`).join("")}</div>${e.shnote?`<p class="note">${e.shnote}</p>`:""}</section>`:""}
 ${SHOWMORE?`<p class="lead">${e.lead}</p>`:""}
 ${SHOWMORE&&e.kyo?`<section class="kyo"><h2>${e.ktitle}</h2>${e.kyo.map(([a,b])=>`<div class="ky"><p class="ka">${a}</p><p class="kb">${b}</p></div>`).join("")}</section>`:""}
@@ -5941,9 +6305,10 @@ ${SHOWMORE?`<section><h2>つながり</h2>${e.rel.map(([h,a])=>`<h3 class="sub2"
 </div></div></main>
 ${amzMarkup(e)}
 <section class="dev band" style="margin:0"><div class="wrap"><div class="box"><h3><span>画像生成プロンプト</span><button id="copy">コピー</button></h3><pre id="prompt"></pre></div></div></section>`;
- document.querySelector(".facts.prof").addEventListener("click",ev=>{const aa=ev.target.closest("a[data-goa]");if(aa){ev.preventDefault();setA([aa.dataset.goa]);setG([]);grp="すべて";tab="すべて";sub="";q="";save();location.hash="";setTimeout(()=>{const t=document.querySelector(".tabbar");t&&t.scrollIntoView()},60);return}
+ document.querySelector(".facts.prof").addEventListener("click",ev=>{const mb=ev.target.closest("[data-rl-more]");if(mb){const m=mb.previousElementSibling;m.hidden=!m.hidden;mb.setAttribute("aria-expanded",String(!m.hidden));mb.textContent=m.hidden?`ほか${m.children.length}件を表示`:"閉じる";return}const aa=ev.target.closest("a[data-goa]");if(aa){ev.preventDefault();setA([aa.dataset.goa]);setG([]);grp="すべて";tab="すべて";sub="";q="";save();location.hash="";setTimeout(()=>{const t=document.querySelector(".tabbar");t&&t.scrollIntoView()},60);return}
  const a=ev.target.closest("a[data-go]");if(!a)return;ev.preventDefault();setA([]);setG([a.dataset.go]);grp="すべて";tab="すべて";sub="";q="";save();location.hash="";setTimeout(()=>{const t=document.querySelector(".tabbar");t&&t.scrollIntoView()},60)});
  {const mb=document.querySelector(".emsg-more");mb&&mb.addEventListener("click",()=>{const o=mb.closest(".emsg").classList.toggle("open");mb.setAttribute("aria-expanded",o);mb.textContent=o?"閉じる":"続きを読む"})}
+ try{adBind()}catch(_){}
  $("prompt").textContent=e.prompt;
  if(SHOWMORE)try{mzBind(e)}catch(_){}
  $("copy").addEventListener("click",()=>{const b=$("copy");navigator.clipboard.writeText(e.prompt).then(()=>{b.textContent="コピーしました";setTimeout(()=>b.textContent="コピー",1500)}).catch(()=>{b.textContent="コピーできません"})});};
@@ -6019,7 +6384,7 @@ const rot=()=>{clearInterval(window._rot);const L=window._il||[];if(L.length<=3)
  No. は一覧の既定の並び（トップの「すべて」と同じ順）で振る1からの連番。id・図鑑番号は表示しない。
  分からない項目は「未確認」と表示する（推測で埋めない）。 */
 const DB_NA="未確認";
-const DB_COLS=[["no","No."],["name","名前"],["grp","カテゴリ"],["kind","中分類"],["sub","小分類"],["region","国・地域"],["src","出典・根拠"],["sho","象徴"],["sym","シンボル"],["date","登録日"]];
+const DB_COLS=[["no","No."],["name","名前"],["alias","別名"],["grp","カテゴリ"],["kind","中分類"],["sub","小分類"],["region","国・地域"],["src","出典・根拠"],["sho","象徴"],["sym","シンボル"],["date","登録日"]];
 /* 象徴は shocho、シンボルは詳細ページの「シンボル・持ち物」と同じ選び方（基本情報のシンボル・姿・持ち物など → sym、使い・乗り物を添える）。
  タロットは絵柄（motif）をシンボル、大アルカナのテーマ（theme）を象徴とする */
 const dbSym=(e,s)=>{const re=kd(e)==="仏"?/^(シンボル|姿|姿・持ち物|武器|印)$/:/^(シンボル|姿|姿・持ち物|持ち物|武器|印)$/;
@@ -6043,17 +6408,20 @@ const DB_REGION_SUB={"神":{"日本神話":"日本","ギリシャ神話":"ギリ
 let DB_META=null,DB_ROWS=null;
 const dbState={q:"",grp:"",kind:"",sub:"",region:"",date:"",k:"no",dir:1,y:0};
 const dbLoad=()=>DB_META?Promise.resolve(DB_META):dataFetch("data/db.json").then(d=>DB_META=d);
+/* 別名：詳細ページの「別名・異称」と同じ項目（facts の別名・呼び名・英語名など）と、名前の（　）内の別名を「、」でつなぐ。ないものは空欄（「未確認」ではない） */
+const dbAlias=e=>{const al=[];for(const [a,v] of e.facts||[])if(ALIAS_LABEL_RE.test(a)&&v&&typeof v==="string"&&!al.includes(v))al.push(v);
+ const m=e.name.match(/（(.+?)）/);if(m&&!e.scriptType&&!["正義（概念）","ゼノン（ストア派）","空（くう）"].includes(e.name)&&!al.some(a=>a.includes(m[1])))al.unshift(m[1]);return al.join("、")};
 const dbRowsBuild=()=>{const M=DB_META||{s:{},r:{},f:{}};
  return allEntries().map((e,i)=>{let grp,kind,sub,region="",src="",date="",sho="",sym="";
   if(e.fortune){grp=e.fortune.src.group;kind=e.fortune.src.cat;sub=e.fsub||"";date=(M.f||{})[e.fsub]||"";sho=e.fortune.item.theme||"";sym=e.fortune.item.motif||""}
   else{kind=isMandala(e)?"曼荼羅":kd(e);grp=grpOf(kind);const T=TABS.find(t=>t[0]===kind),S=T&&T[2].find(x=>x[1](e));sub=S?S[0]:"";
    region=entryRegion(e)||((DB_REGION_SUB[kind]||{})[sub])||"";
    src=M.s[e.id]||"";date=M.r[e.id]||"";sho=(M.y||{})[e.id]||"";sym=dbSym(e,(M.m||{})[e.id]||"")}
-  const alias=e.fortune?"":((e.facts.find(f=>f[0]==="別名")||[])[1]||"");
-  const r={e,no:i+1,name:e.name,yomi:e.yomi||"",grp:grp||DB_NA,kind:kind||DB_NA,sub:sub||DB_NA,region:region||DB_NA,src:src.replace(/<[^>]*>/g,"").trim()||DB_NA,sho:sho||DB_NA,sym:sym||DB_NA,date:date||DB_NA};
-  r.text=[r.name,r.yomi,alias,r.grp,r.kind,r.sub,r.region,r.src,r.sho,r.sym,r.date].join(" ").toLowerCase();return r})};
+  const alias=e.fortune?"":dbAlias(e);
+  const r={e,no:i+1,name:e.name,alias,yomi:e.yomi||"",grp:grp||DB_NA,kind:kind||DB_NA,sub:sub||DB_NA,region:region||DB_NA,src:src.replace(/<[^>]*>/g,"").trim()||DB_NA,sho:sho||DB_NA,sym:sym||DB_NA,date:date||DB_NA};
+  r.text=[r.name,r.yomi,r.alias,r.grp,r.kind,r.sub,r.region,r.src,r.sho,r.sym,r.date].join(" ").toLowerCase();return r})};
 /* 並べ替え：「未確認」は昇順・降順とも末尾。同じ値どうしは No. 順 */
-const dbCmp=(k,a,b,d)=>{if(k==="no")return (a.no-b.no)*d;const x=a[k],y=b[k];if(x===y)return a.no-b.no;if(x===DB_NA)return 1;if(y===DB_NA)return -1;
+const dbCmp=(k,a,b,d)=>{if(k==="no")return (a.no-b.no)*d;const x=a[k],y=b[k];if(x===y)return a.no-b.no;if(x===DB_NA||x==="")return 1;if(y===DB_NA||y==="")return -1;
  const c=k==="name"?(a.yomi||a.name).localeCompare(b.yomi||b.name,"ja"):k==="date"?(x<y?-1:1):x.localeCompare(y,"ja");return (c||a.no-b.no)*d};
 const dbView=()=>{const S=dbState,W=S.q.trim().toLowerCase().split(/[\s　]+/).filter(Boolean);
  return DB_ROWS.filter(r=>(!S.grp||r.grp===S.grp)&&(!S.kind||r.kind===S.kind)&&(!S.sub||r.sub===S.sub)&&(!S.region||r.region===S.region)&&(!S.date||r.date===S.date)&&W.every(w=>r.text.includes(w)))
@@ -6072,7 +6440,7 @@ const dbFilters=()=>{const S=dbState,R=DB_ROWS,inG=R.filter(r=>!S.grp||r.grp===S
 const dbRender=()=>{const L=dbView(),S=dbState,na=v=>v===DB_NA?" na":"";window._dbList=L;
  $("dbcount").textContent=`${L.length.toLocaleString()}件${L.length<DB_ROWS.length?`（全${DB_ROWS.length.toLocaleString()}件中）`:""}`;
  document.querySelectorAll(".db-table th").forEach(th=>th.setAttribute("aria-sort",th.dataset.k===S.k?(S.dir>0?"ascending":"descending"):"none"));
- $("dbbody").innerHTML=L.length?L.map(r=>`<tr><td class="db-no">${r.no}</td><td class="db-name"><a href="#${esc(r.e.id)}">${esc(r.name)}</a></td><td class="db-c db-grp">${esc(r.grp)}</td><td class="db-c db-kind">${esc(r.kind)}</td><td class="db-c db-sub${na(r.sub)}">${esc(r.sub)}</td><td class="db-region${na(r.region)}">${esc(r.region)}</td><td class="db-src${na(r.src)}">${esc(r.src)}</td><td class="db-sho${na(r.sho)}">${esc(r.sho)}</td><td class="db-sym${na(r.sym)}">${esc(r.sym)}</td><td class="db-date${na(r.date)}">${esc(r.date)}</td></tr>`).join(""):`<tr class="db-empty"><td colspan="${DB_COLS.length}">条件に合うデータがありません。</td></tr>`};
+ $("dbbody").innerHTML=L.length?L.map(r=>`<tr><td class="db-no">${r.no}</td><td class="db-name"><a href="#${esc(r.e.id)}">${esc(r.name)}</a></td><td class="db-alias">${esc(r.alias)}</td><td class="db-c db-grp">${esc(r.grp)}</td><td class="db-c db-kind">${esc(r.kind)}</td><td class="db-c db-sub${na(r.sub)}">${esc(r.sub)}</td><td class="db-region${na(r.region)}">${esc(r.region)}</td><td class="db-src${na(r.src)}">${esc(r.src)}</td><td class="db-sho${na(r.sho)}">${esc(r.sho)}</td><td class="db-sym${na(r.sym)}">${esc(r.sym)}</td><td class="db-date${na(r.date)}">${esc(r.date)}</td></tr>`).join(""):`<tr class="db-empty"><td colspan="${DB_COLS.length}">条件に合うデータがありません。</td></tr>`};
 const dbTable=sep=>{const q=v=>sep===","?`"${String(v).replace(/"/g,'""')}"`:String(v).replace(/[\t\r\n]+/g," ");
  return [DB_COLS.map(c=>q(c[1])),...(window._dbList||[]).map(r=>DB_COLS.map(c=>q(r[c[0]])))].map(l=>l.join(sep)).join("\r\n")};
 const dataPage=()=>{const S=dbState;
@@ -6697,22 +7065,8 @@ function arrangeEntry(e) {
     menu.append(button);
   };
   const info = book.querySelector(".dtl");
-  if (e.id === "amaterasu" && info) {
-    const story = document.createElement("section"),
-      shrines = document.createElement("section");
-    for (const [heading, body] of e.secs) {
-      const dest = /神社|信仰|遷宮/.test(heading) ? shrines : story;
-      dest.insertAdjacentHTML("beforeend", `<h2>${esc(heading)}</h2><div>${body}</div>`);
-    }
-    book.append(story, shrines);
-    add("神話", story);
-    add("基本情報", profile);
-    add("神社・信仰", shrines);
-    add("詳細・出典", info);
-  } else {
-    add("基本情報", profile);
-    add("詳細・出典", info);
-  }
+  add("基本情報", profile);
+  add("詳細・出典", info);
   add(
     e.kind === "神" || e.kind === "仏" ? "ご利益" : "エネルギー",
     book.querySelector(".gcards")?.parentElement,
@@ -6826,15 +7180,15 @@ function seoSync() {
     set('meta[name="twitter:description"]', "content", desc);
   }
 }
-const route=()=>{seoSync();{const m=$("smodal");if(m&&m.parentNode!==document.body){m.hidden=true;m.classList.remove("show","inline");document.body.append(m)}}if($("cards")&&location.hash.slice(1)&&!isKinshipRoute()&&!listPos){startReading();listPos={y:window.scrollY,n:cardsShown,sig:listSig()}}stopCardObserver();spNavSync();if(isKinshipRoute()){top(true);document.title="家系図｜八百万大百科";window.scrollTo(0,0);return}const id=location.hash.slice(1),e=byId[id];
+const route=()=>{seoSync();{const m=$("smodal");if(m&&m.parentNode!==document.body){m.hidden=true;m.classList.remove("show","inline");document.body.append(m)}}if($("cards")&&location.hash.slice(1)&&!isKinshipRoute()&&!listPos){startReading();listPos={y:window.scrollY,n:cardsShown,sig:listSig()}}stopCardObserver();spNavSync();if(isKinshipRoute()){top(true);document.title="家系図｜"+SITE_NAME;window.scrollTo(0,0);return}const id=location.hash.slice(1),e=byId[id];
  if(e&&!detailReady(e)){loadDetail(e).then(()=>{if(location.hash.slice(1)===id)route()},()=>dataError(route));return}
  const tarotItem=id.startsWith("tarot/")?tarotById.get(id.slice(6)):null;
- if(tarotItem){$("app").innerHTML=tarotDetailMarkup(tarotItem);entrySteps(id);document.title=tarotItem.name+"｜八百万大百科";window.scrollTo(0,0);return}
- if(id==="tarot"){$("app").innerHTML=tarotMarkup();bindTarotGroups();document.title="タロットカード｜八百万大百科";window.scrollTo(0,0);return}
+ if(tarotItem){$("app").innerHTML=tarotDetailMarkup(tarotItem);entrySteps(id);document.title=tarotItem.name+"｜"+SITE_NAME;window.scrollTo(0,0);return}
+ if(id==="tarot"){$("app").innerHTML=tarotMarkup();bindTarotGroups();document.title="タロットカード｜"+SITE_NAME;window.scrollTo(0,0);return}
  if(id==="uranai"||id==="uranai-tarot"){vdLeaveFav();grp="占い";tab=id==="uranai-tarot"?"タロットカード":"すべて";sub="";sub2="";save()}
 
  let lp=null;
- if(e){page(e);arrangeEntry(e);entrySteps(id);placeTitle();document.fonts&&document.fonts.ready.then(placeTitle);document.title="八百万大百科 "+e.name}else{lp=listPos&&listPos.sig===listSig()?listPos:null;listPos=null;listMinNext=lp?lp.n:0;top();paintTop();document.title="八百万大百科"}
+ if(e){page(e);arrangeEntry(e);entrySteps(id);placeTitle();document.fonts&&document.fonts.ready.then(placeTitle);document.title=SITE_NAME+" "+e.name}else{lp=listPos&&listPos.sig===listSig()?listPos:null;listPos=null;listMinNext=lp?lp.n:0;top();paintTop();document.title="八百万大百科"}
  syncHeaderSearch();
  if(!id&&vdFavMode&&!lp)requestAnimationFrame(vdScrollFav);else window.scrollTo(0,lp?lp.y:0);};
 
@@ -6982,7 +7336,23 @@ window.addEventListener("hashchange",()=>requestAnimationFrame(syncHeaderSearch)
 $("fav-open")?.addEventListener("click",()=>requestAnimationFrame(syncHeaderSearch));
 $("spnav")?.addEventListener("click",()=>requestAnimationFrame(syncHeaderSearch));
 $("nsearch")?.addEventListener("focusout",()=>requestAnimationFrame(syncHeaderSearch));
+const previewQuery=$("spq"), previewSearch=$("spsearch");
+const restoreSearchFocus=document.activeElement===previewQuery;
+const previewGroup=$("catalog-preview-groups")?.querySelector('[aria-pressed="true"]')?.textContent;
+const submitPreviewSearch=!location.hash.slice(1)&&previewSearch?.dataset.submitted==="true";
+if(!location.hash.slice(1)){
+ q=previewQuery?.value||$("nq")?.value||"";
+ if(previewGroup&&(previewGroup==="すべて"||GROUPS.some(group=>group[0]===previewGroup))){
+  grp=previewGroup;tab="すべて";sub="";save();
+ }
+}
 route();
+if(submitPreviewSearch)$("spsearch")?.requestSubmit();
+else if(restoreSearchFocus){
+ const activeQuery=$("spq");
+ activeQuery?.focus({preventScroll:true});
+ activeQuery?.setSelectionRange(previewQuery.selectionStart,previewQuery.selectionEnd);
+}
 }
 },err=>{console.error(err);const a=document.getElementById("app");if(a)a.innerHTML='<main class="wrap"><p>データを読み込めませんでした。ページを再読み込みしてください。</p></main>'});
 })();
