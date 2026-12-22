@@ -3996,6 +3996,11 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "skirnir":()=>kz("skirnir","#0c0a08","#3a2c1c","#f8ecd8","使"),
 "geirrodr":()=>kz("geirrodr","#0c0a08","#3a2c1c","#f8ecd8","槍"),
 "ragnar_lodbrok":()=>kz("ragnar_lodbrok","#0c0a08","#3a2c1c","#f8ecd8","蛇"),
-"lagertha":()=>kz("lagertha","#0c0a08","#3a2c1c","#f8ecd8","盾")
+"lagertha":()=>kz("lagertha","#0c0a08","#3a2c1c","#f8ecd8","盾"),
+"adapa":()=>kz("adapa","#0c0a08","#3a2c1c","#f8ecd8","賢"),
+"etana":()=>kz("etana","#0c0a08","#3a2c1c","#f8ecd8","鷲"),
+"lugalbanda":()=>kz("lugalbanda","#0c0a08","#3a2c1c","#f8ecd8","羊"),
+"enmerkar":()=>kz("enmerkar","#0c0a08","#3a2c1c","#f8ecd8","字"),
+"sargon":()=>kz("sargon","#0c0a08","#3a2c1c","#f8ecd8","籠")
 };
 
