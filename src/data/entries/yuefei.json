@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "南宋の将軍で、金と戦いましたが、和議の後、無実の罪で処刑されました。のちに名誉を回復され、杭州の廟に祀られ、中国で国民的英雄として敬われています。",
-"secs": [],
+"secs": [["人物","岳飛（1103〜1142年）は、女真族の金に対して戦った、南宋の将軍です。金との和議の後、南宋政府が、1142年に無実の罪で処刑し、のちに赦されました。秦檜が画策したと責められますが、金と通じたという主張は、証明されていません。「莫須有（あるかもしれない）」は、根拠のない罪状を示す語として、中国語に入りました。"],["名誉回復と信仰","1162年に孝宗が罪を取り消し、栄誉を回復しました。1169年に諡号「武穆」、1211年に「鄂王」の称号を得ています。背中に「尽忠報国」の刺青をしていたとされますが、母が彫ったという話は、清の小説に由来し、現代の歴史家は疑っています。"],["廟","杭州の西湖近くの墓に、秦檜、王夫人、部下二人の鉄像が跪き、人々が長く、唾を吐き、罵ってきました。明代に廟が建てられ、今も、中国の国民的英雄として扱われます。"],["心に寄せて","無実の罪を負った人が、長い年月をかけて名誉を取り戻す物語は、真実がいつか明らかになることへの祈りを映しています。"]],
 "rel": [],
 "src": "『宋史』、英語版Wikipedia「Yue Fei」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Chinese ink painting and gongbi style, vermilion, jade green and gold on silk, auspicious cloud borders, General Yue Fei in armor kneeling before a banner, characters of loyalty on his back, a temple and West Lake behind him, original design not based on any manga, anime, film or game, no text. --ar 3:4",

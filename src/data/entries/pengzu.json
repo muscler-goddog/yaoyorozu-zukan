@@ -16,7 +16,7 @@
 "cards": [["健","健康","心と体","#3f9b3a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "中国の長寿の仙人です。約四百五十年生きたとされ、道教で聖人として敬われ、長寿の象徴です。自然の食べ物と薬草を食べ、人参の鶏のスープで知られます。",
-"secs": [],
+"secs": [["伝承の中で","彭祖（ほうそ）は、中国の長寿の仙人で、安徽省盧陽山の彭祖仙室で、仙人になったとされます。約450年生きたとされ、ほかの記述は、約130年、約400年です。長寿の象徴で、彼を称える祭りがあり、長寿を祈ります。"],["道教との関わり","道教で聖人とされ、道教の丹薬の追究に大きく影響しました。自然の食べ物と薬草を食べ、人参の鶏のスープで知られ、毎日、薬膳を食べたとされます。地名として、四川の彭山区や、大彭国などが名を挙げられます。"],["心に寄せて","長寿の願いは、食と暮らしを整えるところから、という考えが、伝承の中に見えます。日々の食事を、少し大切にしたくなります。"]],
 "rel": [],
 "src": "『列仙伝』、英語版Wikipedia「Peng Zu」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Chinese ink painting and gongbi style, vermilion, jade green and gold on silk, auspicious cloud borders, The immortal Pengzu, an elderly man with a long white beard drinking a herbal soup beside a pine tree and a crane, misty mountains, original design not based on any manga, anime, film or game, no text. --ar 3:4",

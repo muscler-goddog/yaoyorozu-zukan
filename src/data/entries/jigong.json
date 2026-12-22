@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "南宋の禅僧道済で、酒と肉を口にする奇行で知られますが、貧しい人を助けたと伝わります。降龍羅漢の化身とされ、中国の民間信仰で神として敬われます。",
-"secs": [],
+"secs": [["人物","済公は、南宋の禅僧道済で、1130年（1148年とも）に李修縁として生まれ、1209年に杭州の浄慈寺で没しました。霊隠寺で、律の師慧遠の下で出家しています。"],["奇行と信仰","肉を食べ、酒を飲むなど、戒律に反する行いで知られ、僧たちは彼を追い出しましたが、貧しい人を助け、不正に立ち向かい、神通力を持つと評判でした。十八羅漢の一人、降龍羅漢の化身と見なされ、中国の民間信仰や道教、のちに中国仏教にも取り込まれました。墓は、杭州の虎跑泉にあります。"],["心に寄せて","形式にとらわれず、人を助けた僧として親しまれています。戒律の形よりも、人への優しさの大切さを思わせます。"]],
 "rel": [],
 "src": "『済公伝』、英語版Wikipedia「Jigong」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Chinese ink painting and gongbi style, vermilion, jade green and gold on silk, auspicious cloud borders, The eccentric monk Jigong in tattered robes with a tattered fan and a wine gourd, laughing, townspeople gathered around, original design not based on any manga, anime, film or game, no text. --ar 3:4",

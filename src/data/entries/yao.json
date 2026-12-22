@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "三皇五帝の一人とされる伝説の帝です。天文官に命じて、閏月のある暦を作らせ、大洪水が起きる中、舜に位を譲ったと伝わります。",
-"secs": [],
+"secs": [["人物","堯は、三皇五帝の一人とする資料がある、中国の伝説的な王で、唐堯とも呼ばれます。『竹書紀年』によると、在位73年目に舜に位を譲り、さらに28年生きたとされます。"],["暦と洪水","天文官に天の現象を観測させ、閏月を含む366日の太陽太陰暦を作らせました。『書経』と『史記』によります。治世に大洪水が始まり、鯀に治水を任せましたが、9年たっても水害は続きました。"],["心に寄せて","位を子ではなく、徳のある人に譲った、という物語は、公のための決断の重さを思わせます。"]],
 "rel": [["ゆかりの存在",[["禹","舜の後に治水を成した人物","dau"]]]],
 "src": "『書経』、『史記』、『竹書紀年』、英語版Wikipedia「Emperor Yao」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Chinese ink painting and gongbi style, vermilion, jade green and gold on silk, auspicious cloud borders, The sage emperor Yao seated in a thatched hall, astronomers observing stars and a calendar chart, wise and humble, original design not based on any manga, anime, film or game, no text. --ar 3:4",

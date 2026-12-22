@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "唐の僧で、六二九年に天竺へ旅立ち、約十七年後に、六百部以上の経典を持ち帰りました。『大唐西域記』を著し、訳した『般若心経』は広く使われます。小説『西遊記』の三蔵法師のもとになりました。",
-"secs": [],
+"secs": [["人物","玄奘（602〜664年）は、唐代の仏教の僧、学者、翻訳者、旅行者です。629年に旅立ち（東アジアの一部は627年とする）、陸路で約17年かけて天竺へ行き、645年に長安へ戻りました。ナーランダーで、戒賢（シーラバドラ）に学び、論理学、文法、サンスクリット、唯識を修めています。"],["業績","646年、太宗の求めで、旅行記『大唐西域記』を書き、7世紀のインドと中央アジアの重要な史料になりました。約657部のサンスクリットの経典を持ち帰り、約75部を訳しています。『般若心経』の訳は、広く用いられます。"],["後世への影響","旅に着想を得た明代の小説『西遊記』は、死後約900年後に書かれました。太宗が、「聖教序」の二つの石碑を、西安の大雁塔に置かせています。"],["心に寄せて","17年にわたる旅の末に、学びを持ち帰った人です。長い道のりも、一歩ずつ進めばたどり着けることを、思わせます。"]],
 "rel": [["ゆかりの存在",[["孫悟空","『西遊記』の弟子","songoku"],["猪八戒","『西遊記』の弟子","zhubajie"]]]],
 "src": "『大唐西域記』、英語版Wikipedia「Xuanzang」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Chinese ink painting and gongbi style, vermilion, jade green and gold on silk, auspicious cloud borders, The monk Xuanzang walking through a desert with a stack of scrolls on a pack horse, Tang pagoda on the horizon, original design not based on any manga, anime, film or game, no text. --ar 3:4",
