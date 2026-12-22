@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"YNOTE"},
 "lead": "法螺貝が長い年月を経て、龍に化けるとされる妖怪です。『絵本百物語』では、山、里、海にそれぞれ3000年ずつ住んだ法螺貝が龍になると語られます。『魚鑑』には、深山の土中にいた巨大な法螺貝が山崩れで抜け出し、里と海で3000年ずつ過ごして龍になるとあります。『甲子夜話』には、雷雨のとき山から飛び出す「法螺抜け」が起きるとあります。山にできた穴を「洞（ほら）」と呼ぶのは、法螺が抜けた跡の意味だとされ、人々がこの話を嘘とみなしたことから、嘘をつくことを「ほらを吹く」と言うようになったという説もあります。",
-"secs": [],
+"secs": [["記録","出世螺（しゅっせぼら）は、江戸時代の『絵本百物語』にある妖怪で、ホラガイが山に三千年、里に三千年、海に三千年住んだ末に、龍になったものとされます。"],["言い伝え","山から螺が抜けた跡を「出世のほら」と呼び、静岡県湖西市の今切の渡しも、その跡とされます。螺の肉を食べると長生きするといわれ、嘘を「ほらを吹く」と言うのは、これが由来だという説もあります。"],["心に寄せて","長い年月をかけて少しずつ成長していくという物語は、焦らず進むことへの励ましのようです。"]],
 "rel": [["ゆかりの存在",[["龍","変化して至る姿","ryu"]]]],
 "src": "『絵本百物語』『魚鑑』『甲子夜話』、日本語版Wikipedia「出世螺」。",
 "prompt": "Victorian storybook illustration style, eerie but not gory, Japanese yokai painting in the style of Edo-period ukiyo-e and Toriyama Sekien, ink and muted mineral colors, eerie but gentle, Shusse-bora, an ancient conch shell bursting from a mountainside in a thunderstorm and turning into a dragon, ukiyo-e style, original design not based on any manga, anime, film or game, no text. --ar 3:4",
