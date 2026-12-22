@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "アンデスの神話で、チチカカ湖から現れて太陽や月、星、そして人々をつくったとされる創造神です。人々に文明を教えたのち、海の上を歩いて西の彼方へ去っていったと語られます。",
 "secs": [["杖をもつ神","ティワナク遺跡の「太陽の門」に刻まれた、両手に杖を持つ神をヴィラコチャとする説があります。"]],
-"rel": [["ゆかりの神",[["インティ","太陽神","inti"],["ケツァルコアトル","去っていった創造神","quetzalcoatl"],["イリャパ","インカの神","illapa"]]]],
+"rel": [["ゆかりの神",[["インティ","太陽神","inti"],["ケツァルコアトル","去っていった創造神","quetzalcoatl"],["イリャパ","インカの神","illapa"],["マンコ・カパック","伝説","manco_capac"]]]],
 "src": "各地域の神話・伝承。",
 "prompt": "Classical mythological oil painting with gold accents, dignified and luminous, Viracocha, an Andean creator god with staffs rising from Lake Titicaca, sun and moon above, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["変化・再生","知恵"],[]],
