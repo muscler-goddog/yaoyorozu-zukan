@@ -4018,6 +4018,12 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "tawhaki":()=>kz("tawhaki","#0c0a08","#3a2c1c","#f8ecd8","雷"),
 "hinemoa":()=>kz("hinemoa","#0c0a08","#3a2c1c","#f8ecd8","泳"),
 "hatupatu":()=>kz("hatupatu","#0c0a08","#3a2c1c","#f8ecd8","岩"),
-"manco_capac":()=>kz("manco_capac","#0c0a08","#3a2c1c","#f8ecd8","杖")
+"manco_capac":()=>kz("manco_capac","#0c0a08","#3a2c1c","#f8ecd8","杖"),
+"hiawatha":()=>kz("hiawatha","#0c0a08","#3a2c1c","#f8ecd8","弁"),
+"deganawida":()=>kz("deganawida","#0c0a08","#3a2c1c","#f8ecd8","平"),
+"paul_bunyan":()=>kz("paul_bunyan","#0c0a08","#3a2c1c","#f8ecd8","斧"),
+"john_henry":()=>kz("john_henry","#0c0a08","#3a2c1c","#f8ecd8","槌"),
+"sundiata":()=>kz("sundiata","#0c0a08","#3a2c1c","#f8ecd8","獅"),
+"shaka_zulu":()=>kz("shaka_zulu","#0c0a08","#3a2c1c","#f8ecd8","槍")
 };
 
