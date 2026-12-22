@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ロシアのブィリーナに登場する、キエフ公に仕える勇士の筆頭です。三十三歳まで歩けませんでしたが、巡礼に癒やされて、人並みはずれた力を得ました。森の怪物ナイチンゲール・ザ・ロッバーを倒したことで知られます。",
-"secs": [],
+"secs": [["物語の中で","イリヤ・ムーロメツは、ロシアのブィリーナ（叙事詩）に出る、キエフ・ルーシ時代の英雄（ボガトィーリ）です。ムーロム近くのカラチャロヴォの農民の子で、若いころ重い病にかかり、33歳まで歩けませんでした。二人の巡礼が癒やし、のち勇士スヴャトゴールから、人並みはずれた力を授かります。"],["主な場面","ブリャンスクの森で、怪物ナイチンゲール・ザ・ロッバー（盗賊ソロヴェイ）を倒し、キエフ公ウラジーミル一世に仕えて、勇士の筆頭になります。"],["聖人との関係","ブィリーナの彼は聖人ではありません。聖人は、12世紀のキエフ・ペチェルスク大修道院の修道士イリヤ・ペチェルスキーで、1643年に列聖されました。同じカラチャロヴォの生まれで、伝説のイリヤの着想になったと考える学者もいます。"],["心に寄せて","長く動けなかった時間のあとに、力を得て立ち上がる物語は、遠回りに見える日々にも意味があると思わせます。"]],
 "rel": [],
 "src": "ブィリーナ、英語版Wikipedia「Ilya Muromets」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Russian folk art style, lacquer-painting palette of black, scarlet and gold, intricate ornamental borders, Ilya Muromets, a mighty bogatyr in chain mail on a great horse in the Bryansk forest, shooting down the monstrous Nightingale the Robber from an oak, original design not based on any manga, anime, film or game, no text. --ar 3:4",

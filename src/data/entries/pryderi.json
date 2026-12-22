@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ピュイスとリアノンの子で、生まれた夜に姿を消し、領主テイルノンに拾われて育ちました。のちに両親と再会してディヴェドを治めますが、グウィディオンとの戦いで一騎打ちに敗れ、命を落としました。",
-"secs": [],
+"secs": [["物語の中で","プリデリは、ピュイスとリアノンの子で、『マビノギ』に出る人物です。アベルスで生まれた夜に消え、グウェント・イス・コイドの領主テイルノンが、グウリ・ウォルト・エウリンと名づけて育てました。のちにピュイスとリアノンに再会し、プリデリと改名されます。"],["王として","ピュイスの死後、ディヴェドを治めました。キグヴァと結婚し、マナウィダンを招いて、リアノンと結婚させます。ルウィドの魔法で囚われた時は、マナウィダンが救いました。"],["最期","グウィディオンがアラウンの豚を盗み、プリデリは戦いを宣言して三度負けます。最後は、グウィディオンとの一騎打ちで亡くなりました。"],["心に寄せて","生まれて間もなく離れ離れになった親子が、再び出会う物語です。時間を経ても、つながりは失われないと思わせます。"]],
 "rel": [["ゆかりの存在",[["ピュイス","父","pwyll"],["リアノン","母","rhiannon"],["マナウィダン","継父","manawydan"],["グウィディオン","一騎打ちで討った魔術師","gwydion"]]]],
 "src": "『マビノギ』第一〜第四の枝、英語版Wikipedia「Pryderi fab Pwyll」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Welsh medieval manuscript style, slate blue, forest green and gold, Celtic knotwork borders, misty Welsh hills, Teyrnon in a stable at night holding a shining baby, a clawed monstrous arm severed on the floor, original design not based on any manga, anime, film or game, no text. --ar 3:4",

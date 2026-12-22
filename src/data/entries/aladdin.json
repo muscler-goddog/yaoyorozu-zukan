@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "『千夜一夜物語』で知られる民話の青年です。魔術師の頼みで洞窟のランプを手に入れ、ランプのジンの力で、王女と結婚します。物語は、アラビア語の元の本文になく、ガランが十八世紀の仏訳に加えました。",
-"secs": [],
+"secs": [["物語の成り立ち","アラジンは、中東の民話で『千夜一夜物語』と結びついて知られますが、元のアラビア語の本文にはなく、フランスのアントワーヌ・ガランが、1710年に出た仏訳の第9〜10巻に加えたものです。ガランは、1709年にパリで会ったアレッポ出身のシリア人語り手ハンナ・ディヤブから聞いた話に基づいたとされます。"],["あらすじ","物語は名の知れない中国の都市から始まりますが、スルタンやイスラームの人物など、細部は中東的です。マグリブの魔術師が洞窟からランプを取らせ、のちに盗み、ランプには持ち主に仕えるジンがいます。アラジンはスルタンの娘バドルルブドゥールと結婚します。"],["心に寄せて","語り手から語り手へ受け継がれて広まった物語の歴史は、物語そのものが旅をすることを教えてくれます。"]],
 "rel": [["ゆかりの存在",[["ジン","ランプの精の仲間","jinn"]]]],
 "src": "ガラン『千一夜物語』仏訳、英語版Wikipedia「Aladdin」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Persian and Arabian miniature painting style, lapis blue, turquoise and gold, arabesque borders, Aladdin rubbing a magic oil lamp as a great blue genie rises in smoke, treasure in a cave around him, lantern light, original design not based on any manga, anime, film or game, no text. --ar 3:4",

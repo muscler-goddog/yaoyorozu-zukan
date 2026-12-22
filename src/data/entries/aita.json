@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "エトルリアの冥界の神で、ギリシャのハデスにほぼ当たります。前四世紀から図像や文字に現れ、姿はハデスの影響が強いとされます。ときに、より古い冥界の狼の神カルから借りた、狼皮の帽子をかぶります。妃はペルシプネイで、ペルセポネに当たり、さらう場面の絵もあります。タルクィニアのオルクス第二墓などの壁画に、ごくまれに描かれます。",
-"secs": [],
+"secs": [["神としての姿","アイタ（エイタ）は、エトルリアの冥界の神で、ギリシャのハデスにほぼ当たります。もとは地下の火の神の称号だったとされ、前4世紀から図像や文字に現れる、遅い付加です。妃は、ペルシプネイ（フェルシパナイ）で、ギリシャのペルセポネに当たります。"],["図像","まれにしか描かれず、オルヴィエートとタルクィニアの墓壁画、ヴルチの壺、ヴォルテッラの骨壺などに見えます。ときに、狼皮の帽子をかぶりますが、これは、より古い冥界の狼の神カルから借りたものとされます。"],["心に寄せて","墓の絵に描かれた神は、死を遠ざけるのではなく、向き合おうとした人々の気持ちを映しています。"]],
 "rel": [["ゆかりの存在",[["ハデス","対応するギリシャの神","hades"],["ペルセポネ","ペルシプネイに当たる妃","persephone"],["マントゥス","同じ冥界の神","mantus"]]]],
 "src": "セルウィウス『アエネイス注解』、『エトルリア宗教』（デ・グルモンド、サイモン）、英語版Wikipedia「Aita (mythology)」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Etruscan tomb fresco and red-figure vase style, terracotta red, ochre, black and bronze, Aita, the Etruscan king of the underworld in a wolf-skin cap enthroned beside Persipnei in a tomb fresco, original design not based on any manga, anime, film or game, no text. --ar 3:4",

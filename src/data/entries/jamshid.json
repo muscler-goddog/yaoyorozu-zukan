@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "『シャー・ナーメ』の王で、三百年の黄金時代を築き、ノウルーズの起こりとも結びつけられます。のちにおごって神の栄誉を求め、栄光（ファッル）を失い、ザッハークに倒されて、のこぎりで引かれて殺されました。",
-"secs": [],
+"secs": [["物語の中で","ジャムシードは、アヴェスタのイマ・フシャエータに由来する王で、『シャー・ナーメ』では、ピーシュダーディー朝の第4代王です。300年の治世で、寿命が延び、病が消え、平和と繁栄が続いた黄金時代を築きました。ファルヴァルディーンの月の初日に、人々が初めてナウローズ（「新しい日」）を祝ったとされます。"],["おごりと最期","のち、すべての良いものは自分からだけ来ると言い、神の栄誉を求めたため、神授の栄光（ファッル）が去り、人々が背きました。アラビアの封臣ザッハークが戦いを起こし、ジャムシードは捕らえられて殺されました。"],["心に寄せて","うまくいくほど、感謝を忘れやすくなります。成功のときに謙虚さを保つ大切さを、思い出させる物語です。"]],
 "rel": [["ゆかりの存在",[["アジ・ダハーカ","ジャムシードを倒したザッハークの原型となった怪物","azidahaka"]]]],
 "src": "『シャー・ナーメ』、英語版Wikipedia「Jamshid」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Persian miniature painting style of the Shahnameh, lapis blue, gold and vermilion, ornate floral borders, King Jamshid on a golden throne celebrating the first Nowruz, a radiant halo of farr above his head, courtiers in splendid robes, original design not based on any manga, anime, film or game, no text. --ar 3:4",
