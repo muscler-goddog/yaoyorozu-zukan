@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "『千手経』によると、はるか昔、観音菩薩は千光王静住如来から大悲心陀羅尼を授かりました。そのとき観音は、この陀羅尼で人々を救うために「千の手と千の眼をそなえたい」と誓い、たちまち千手千眼の姿になったと説かれます。禅宗などで読まれる「大悲呪」はこの陀羅尼です。",
-"secs": [],
+"secs": [["位置と姿","千光王静住如来（せんこうおうじょうじゅうにょらい）は、『千手千眼観世音菩薩広大円満無礙大悲心陀羅尼経』（千手経）に登場する、はるか昔の仏です。観音菩薩に、大悲心陀羅尼（大悲呪）を授けたと説かれます。教えが、人から人へ受け渡されていくことの大切さを思わせます。"]],
 "rel": [["ゆかりの存在",[["千手観音","陀羅尼を授けた相手（千手千眼の姿）","senju"],["聖観音","観音菩薩","shokannon"]]]],
 "src": "『千手千眼観世音菩薩広大円満無礙大悲心陀羅尼経』（伽梵達摩訳、大正蔵 T1060）。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist painting with gold leaf and mineral pigments, Senko-o Joju Nyorai, an ancient radiant Buddha emitting a thousand rays of light, bestowing a dharani upon a kneeling bodhisattva, original design not based on any manga, anime, film or game, no text. --ar 3:4",
