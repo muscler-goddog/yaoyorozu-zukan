@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "アーサー王伝説の円卓の騎士です。クレティアン・ド・トロワの物語では、漁夫王の城で聖杯を見ながら、王を癒やす問いを発せませんでした。のちの物語では、ガラハッドとボールスとともに聖杯の城へ至ります。ウェールズではペレドゥルとして語られます。",
 "secs": [["物語の中で","パーシヴァルは、聖杯の物語に登場する騎士です。クレチアン・ド・トロワの未完の作品『聖杯の物語』で、母のもとで純朴に育った若者として描かれます。ウェールズではペレドゥルとして語られます。"],["主な場面","漁夫王の城で聖杯の行列を見ますが、礼儀を重んじて「これは何のためか」と問わなかったため、王の病が癒えませんでした。のちの作品で、聖杯探求の物語として発展します。"],["心に寄せて","遠慮が、かえって大切な問いを遠ざけることもあります。聞きたいことを、勇気を出して尋ねる大切さを思わせます。"]],
-"rel": [["ゆかりの存在",[["ガラハッド","ともに聖杯に至った騎士","galahad"],["アーサー王","仕えた王","arthur_king"]]]],
+"rel": [["ゆかりの存在",[["ガラハッド","ともに聖杯に至った騎士","galahad"],["アーサー王","仕えた王","arthur_king"],["クエスト・ビースト","日本の神","questing_beast"]]]],
 "src": "クレティアン『ペルスヴァル』、ヴォルフラム『パルツィヴァル』、英語版Wikipedia「Percival」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Medieval illuminated manuscript style of Arthurian legend, deep blue, crimson and gold leaf, ornate borders, Perceval, a young knight in a castle hall, a wounded Fisher King on a couch and a glowing grail carried in a procession, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["知恵"],["迷い"]],
