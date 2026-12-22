@@ -16,7 +16,7 @@
 "cards": [["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『古事記』の、須佐之男命から大国主神をへて続く神々の系譜（十七世神）に、名前が出てくる神です。大国主神の孫にあたり、『古事記』では名前と系譜だけが記され、どんなことをしたかは語られていません。名は「国土が力強くゆたかになること」と考えられています。",
-"secs": [],
+"secs": [["系譜","国忍富神（くにおしとみのかみ）は、『古事記』で、大国主神の子・鳥鳴海神と日名照額田毘道男伊許知邇神の間に生まれた神、つまり大国主神の孫として記されます。葦那陀迦神（八河江比売）を妻としました。"],["名の意味","名は、「国土が力強くゆたかになること」を表すと説明されます。島根県出雲市に富神社があり、関わりの深い神として祀られています。"],["心に寄せて","土地のゆたかさを願う名には、暮らしの安らぎへの祈りが込められています。身近な土地の恵みに、感謝したくなります。"]],
 "rel": [["ゆかりの神",[["鳥鳴海神","父","torinarumi"],["日名照額田毘道男伊許知邇神","母","hinaterinukatabichioikochini"],["葦那陀迦神","妻","ashinadaka"],["大国主命","祖父","okuninushi"]]]],
 "src": "『古事記』（712年）。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Kunioshitomi, a prosperous earth deity standing amid rich rice fields and storehouses of Izumo, golden harvest, original design not based on any manga, anime, film or game, no text. --ar 3:4",

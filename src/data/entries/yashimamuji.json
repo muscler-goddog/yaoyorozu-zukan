@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『古事記』にだけ登場する神で、大国主神の妻となった鳥取神の親です。鳥取神と大国主神のあいだに鳥鳴海神が生まれました。名は「多くの島の貴人」と考えられています。『古事記』では名前と系譜だけが記され、どんなことをしたかは語られていません。",
-"secs": [],
+"secs": [["系譜","八島牟遅能神（やしまむぢのかみ）は、『古事記』で、大国主神の妻となった鳥取神の親とされる神です。鳥取神から鳥鳴海神が生まれたと記されます。"],["名の意味","名は、「多くの島の貴人」を表すと説明されます。「牟遅」は、貴い人への敬称にあたる語です。"],["心に寄せて","神名には、土地や人への敬意が込められています。名前を丁寧に呼ぶことの大切さを、思い出させてくれます。"]],
 "rel": [["ゆかりの神",[["鳥鳴海神","孫","torinarumi"],["大国主命","娘の夫","okuninushi"]]]],
 "src": "『古事記』（712年）。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Yashimamuji, a noble lord of many islands standing on a headland overlooking an archipelago at sunset, original design not based on any manga, anime, film or game, no text. --ar 3:4",
