@@ -4046,6 +4046,12 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "batraz":()=>kz("batraz","#0c0a08","#3a2c1c","#f8ecd8","鋼"),
 "satanaya":()=>kz("satanaya","#0c0a08","#3a2c1c","#f8ecd8","母"),
 "sosruko":()=>kz("sosruko","#0c0a08","#3a2c1c","#f8ecd8","火"),
-"dede_korkut":()=>kz("dede_korkut","#0c0a08","#3a2c1c","#f8ecd8","語")
+"dede_korkut":()=>kz("dede_korkut","#0c0a08","#3a2c1c","#f8ecd8","語"),
+"dioscuri":()=>kz("dioscuri","#0c0a08","#3a2c1c","#f8ecd8","双"),
+"amphion_zethus":()=>kz("amphion_zethus","#0c0a08","#3a2c1c","#f8ecd8","壁"),
+"consus":()=>kz("consus","#0c0a08","#3a2c1c","#f8ecd8","蔵"),
+"meili":()=>kz("meili","#0c0a08","#3a2c1c","#f8ecd8","弟"),
+"iusaaset":()=>kz("iusaaset","#0c0a08","#3a2c1c","#f8ecd8","樹"),
+"nungal":()=>kz("nungal","#0c0a08","#3a2c1c","#f8ecd8","牢")
 };
 

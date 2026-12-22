@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "北欧神話の、大地そのものを擬人化した女神です。名前は古ノルド語の「大地」で、トールの母として知られ、オーディンの相手ともされます。『ギュルヴィたぶらかし』では、アンナルとノートの娘とされ、スカルド詩では、トールが「ヨルドの子」、ヨルドが「オーディンの花嫁」と呼ばれます。もとは巨人の女性だったという説もあります。",
 "secs": [["神話の中で","ヨルドは、北欧神話の大地の女神で、名は古ノルド語で「大地」を意味します。オーディンの妻の一人とされ、雷神トールの母として語られます。"],["史料","『散文のエッダ』や『詩のエッダ』に、トールの母としてたびたび名が出ますが、物語の細部はあまり語られていません。"],["心に寄せて","足元の大地は、日々、私たちを支えています。普段は気づかない支えに、そっと感謝したくなります。"]],
-"rel": [["ゆかりの存在",[["トール","息子","thor"],["オーディン","相手","odin"],["ノート","母","nott"]]]],
+"rel": [["ゆかりの存在",[["トール","息子","thor"],["オーディン","相手","odin"],["ノート","母","nott"],["メイリ","子","meili"]]]],
 "src": "『スノッリのエッダ』、『詩のエッダ』、『ゲスタ・ダノールム』、英語版Wikipedia「Jörð」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Norse Viking-age woodcut and rune-stone style with interlace, deep slate blue, iron grey and amber, Jord, the Norse earth goddess as a green-robed woman rising from a meadow with mountains and a thunder-clouded sky behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["守護","豊かさ"],[]],
