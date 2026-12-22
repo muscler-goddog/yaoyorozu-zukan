@@ -16,7 +16,7 @@
 "cards": [["網","光網","文殊の智慧に従う","#c0a040"],["学","学業","知恵と学び","#2f6fd6"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "文殊菩薩につき従う菩薩で、光の網（網明）で人々を照らし救うとされます。金剛界曼荼羅では賢劫十六尊の一人「網明菩薩（光網菩薩）」にあたります。",
-"secs": [],
+"secs": [["位置と姿","光網菩薩（こうもうぼさつ）は、胎蔵曼荼羅の文殊院に描かれる菩薩で、網明菩薩とも呼ばれます。名は、光の網で人々を包み救う菩薩を意味します。網のように、人と人がつながって支え合う姿を思わせます。"]],
 "rel": [["胎蔵曼荼羅のほとけ",{"$ref":"RTAIZO"}],["ゆかりの存在",[["文殊菩薩","文殊院の中心","monju"],["胎蔵曼荼羅","描かれる曼荼羅","taizokai"],["賢劫十六尊","金剛界のメンバー","kengo16"]]]],
 "src": "『大日経』具縁品、現図胎蔵曼荼羅（東寺・高雄曼荼羅）の尊名。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf and mineral pigments, a serene bodhisattva seated on a lotus within a mandala court, 光網菩薩, a youthful bodhisattva with golden light, wisdom of Manjusri, original design not based on any manga, anime, film or game, no text. --ar 3:4",

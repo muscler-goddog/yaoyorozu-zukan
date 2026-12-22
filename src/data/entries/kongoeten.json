@@ -16,7 +16,7 @@
 "cards": [["衣","金剛衣天の守り","仏法を守る","#7a5a3a"],["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "金剛界曼荼羅の外側の区画には、仏法を守る二十の天（金剛界二十天）が描かれます。金剛衣天はその一尊です。衣に関わる名をもつ天ですが、伝わることは多くありません。",
-"secs": [],
+"secs": [["位置と姿","金剛衣天（こんごうえてん）は、金剛界曼荼羅の外周に並ぶ「金剛界二十天」の一尊です。名は、金剛の衣を身にまとう天を意味すると解されます。身にまとう衣のように、日々を守る心の備えを思わせます。"]],
 "rel": [["金剛界曼荼羅のほとけ",{"$ref":"RKONGO"}],["ゆかりの存在",[["金剛界二十天","二十天のグループ","nijutten"],["金剛界曼荼羅","描かれる曼荼羅","kongokai"]]]],
 "src": "『金剛頂経』系の儀軌、現図金剛界曼荼羅（成身会）の尊名。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist mandala painting with gold leaf, 金剛衣天, a guardian deva of the outer court of the Vajradhatu mandala, dignified, original design not based on any manga, anime, film or game, no text. --ar 3:4",

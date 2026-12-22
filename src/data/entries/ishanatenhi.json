@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": "仏さまのご利益は、各寺院や信仰の中で伝えられているものです。",
 "lead": "シヴァ神に由来する伊舎那天の妃で、胎蔵曼荼羅の外金剛部院の北東の角に、伊舎那天のそばに描かれます。インドでシヴァの妃とされるウマー（パールヴァティー）に由来すると考えられています。単独でまつられることは少なく、くわしい伝承は多くありません。",
-"secs": [],
+"secs": [["位置と姿","伊舎那天妃（いしゃなてんひ）は、伊舎那天（シヴァに由来する）の妃で、胎蔵曼荼羅の外金剛部院（北東）に描かれる女神です。もとは、シヴァの妃ウマー（パールヴァティー）に由来すると考えられています。インドの神が仏教に取り入れられていく流れを、静かに感じさせる存在です。"]],
 "rel": [["胎蔵曼荼羅のほとけ",{"$ref":"RTAIZO"}],["ゆかりの存在",[["伊舎那天","夫","ishanaten"],["パールヴァティー","由来と考えられる女神","parvati"]]]],
 "src": "『大日経』具縁品、現図胎蔵曼荼羅（外金剛部院）の尊名。",
 "prompt": "Classical Japanese Buddhist painting with gold leaf and mineral pigments, solemn and respectful, Classical Japanese Buddhist painting with gold leaf and mineral pigments, Ishana-ten-hi, a graceful goddess consort with a gentle expression beside a deva riding a white bull, mandala border, original design not based on any manga, anime, film or game, no text. --ar 3:4",
