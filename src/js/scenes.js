@@ -3971,6 +3971,10 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "sohrab":()=>kz("sohrab","#0c0a08","#3a2c1c","#f8ecd8","子"),
 "rudabeh":()=>kz("rudabeh","#0c0a08","#3a2c1c","#f8ecd8","髪"),
 "afrasiab":()=>kz("afrasiab","#0c0a08","#3a2c1c","#f8ecd8","敵"),
-"esfandiyar":()=>kz("esfandiyar","#0c0a08","#3a2c1c","#f8ecd8","鎧")
+"esfandiyar":()=>kz("esfandiyar","#0c0a08","#3a2c1c","#f8ecd8","鎧"),
+"kullervo":()=>kz("kullervo","#0c0a08","#3a2c1c","#f8ecd8","怒"),
+"ilya_muromets":()=>kz("ilya_muromets","#0c0a08","#3a2c1c","#f8ecd8","勇"),
+"zhar_ptitsa":()=>kz("zhar_ptitsa","#0c0a08","#3a2c1c","#f8ecd8","鳥"),
+"vasilisa":()=>kz("vasilisa","#0c0a08","#3a2c1c","#f8ecd8","人形")
 };
 
