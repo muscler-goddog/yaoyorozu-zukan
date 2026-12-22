@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"],["開","開運","運をひらく","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "長野市松代の会津比売神社にまつられる女神で、建御名方神の子・出早雄命の娘とされます。初代の科野（しなの）国造（くにのみやつこ）・建五百建命の妻と伝わり、松代の妻女山の頂上の古墳がその陵（みささぎ）ともいわれます。系譜には別の説もあり、伊津速比売神と同じとする説もあります。",
-"secs": [],
+"secs": [["神と社","会津比売命（あいづひめのみこと）は、長野市松代の会津比売神社に祀られる女神で、會津比賣神とも書かれます。出早雄命（建御名方神の子）の娘とされ、夫は初代の科野国造・建五百建命とされます。『日本三代実録』で、866年に従四位下を授かったという記録があります。千年以上前の記録に名を残す神が、今も祀られていることに、信仰の長さを感じます。"]],
 "rel": [["ゆかりの神",[["出早雄命","父とされる","izuhayao"],["建御名方神","祖父とされる","takeminakata"]]]],
 "src": "『日本三代実録』（901年）、『松代町史』、諏訪地方の伝承（『神長守矢氏系譜』など）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Aizuhime, a gentle noble goddess of ancient Shinano standing on a hilltop burial mound above a castle-town plain, autumn colors, original design not based on any manga, anime, film or game, no text. --ar 3:4",

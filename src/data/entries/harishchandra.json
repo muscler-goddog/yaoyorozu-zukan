@@ -16,7 +16,7 @@
 "cards": [["願","願いごと","願いをかなえる","#c99a00"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "太陽王朝の王で、真実を守ることで知られます。賢者に求められ、王国を差し出し、妻子を売り、自分も奴隷になりました。火葬場で働いていると、神々が現れ、天に招きました。",
-"secs": [],
+"secs": [["伝承の中で","ハリシュチャンドラは、ヒンドゥー教の伝承に語られる、太陽王朝の王です。正直で高潔な王とされ、のちに「サティヤヴァーディー（常に真実を語る者）」と呼ばれます。"],["試練","賢者ヴィシュヴァーミトラに布施を約束したため、妻子を除くすべての王国を差し出します。さらに、妻シャイビヤーと子ローヒターシュヴァを売り、自らも奴隷として売られ、カーシー（ヴァーラーナシー）の火葬場で働いたと語られます。"],["結末","のちにヤマらの神々が現れ、天に招きます。王は民も一緒にと願い、インドラは、民が一日だけ昇ることを許したと語られます。"],["心に寄せて","約束を守ることの重さと、それがもたらす痛みを、この物語は真正面から描きます。誠実であろうとする人の孤独を、静かに受け止めたくなります。"]],
 "rel": [["ゆかりの存在",[["ヤマ","現れた神々の一柱","yama"],["インドラ","民の昇天を許した神","indra"]]]],
 "src": "英語版Wikipedia「Harishchandra」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Traditional Indian devotional painting, King Harishchandra working at a cremation ground by the Ganges at dusk, gods descending in light, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

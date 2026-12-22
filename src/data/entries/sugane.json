@@ -16,7 +16,7 @@
 "cards": [["安","心の安らぎ","おだやかに","#3f9b8a"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『出雲国風土記』大原郡の海潮郷（うしおのさと）の話に登場する神です。子の宇能治比古命が親の須義祢命をうらみ、北から出雲の海の水を押し上げて親の神を漂わせたところ、その海水がここまで届いたので「得塩（うしお）」と呼ぶようになったと語られます。",
-"secs": [],
+"secs": [["風土記の伝承","須義祢命（すがねのみこと）は、『出雲国風土記』大原郡海潮郷に登場する神で、須我の土地の主とされます。子の宇能治比古命にうらまれ、海水で漂わされたと語られます。父神とする説と、母神とする説があります。"],["心に寄せて","親子の間にも、うまくいかない関係があったと語られる点に、神話の人間らしさがあります。身近な家族への思いを、思い返させます。"]],
 "rel": [["ゆかりの神",[["宇能治比古命","子","unochihiko"]]]],
 "src": "『出雲国風土記』（733年）。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Sugane, an elder deity adrift on a sudden inland tide of seawater flooding a valley in Izumo, hot springs steaming nearby, original design not based on any manga, anime, film or game, no text. --ar 3:4",

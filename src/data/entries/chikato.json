@@ -16,7 +16,7 @@
 "cards": [["開","開運","運をひらく","#c99a00"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『神長守矢氏系譜』で守矢氏の三代目に数えられる神で、父の守宅神が狩りで千頭の鹿を得たことから名づけられたと伝わります。洩矢神の子や孫、または同じ神とされることもあります。のちに松本の神田に移ったとも伝わり、千鹿頭（ちかと）の名の社は長野県だけでなく、関東から福島県にかけて広く見られます。",
-"secs": [],
+"secs": [["系譜と名","千鹿頭神（ちかとのかみ）は、守宅神の子で、諏訪の守矢氏の三代目とされる神です。父が狩りで千頭の鹿を得たことが、名の由来とされます。妻は宇良古比売命と伝わり、長野・山梨・関東・福島などに、千鹿頭社があります。"],["心に寄せて","狩りの恵みへの感謝が、神の名に刻まれています。自然の恵みを受け取ることの、ありがたさを思い出させます。"]],
 "rel": [["ゆかりの神",[["守宅神","父","moritaku"],["洩矢神","祖父とされる","moreya"],["児玉彦命","祭りを継いだ神","kodamahiko"]]]],
 "src": "諏訪地方の伝承（『神長守矢氏系譜』など）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Chikato no Kami, a forest hunting god surrounded by a thousand deer, shrine among highland larch trees in Shinshu, morning mist, original design not based on any manga, anime, film or game, no text. --ar 3:4",

@@ -16,7 +16,7 @@
 "cards": [["結","むすび","ふたりで始める","#3a7a6a"],["縁","縁結び","よい出会い","#d6489a"],["商","商売繁盛","豊かさ","#c99a00"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "『琉球神道記』では、男神シネリキヨと女神アマミキヨが島に住み、二人のあいだに生まれた子どもたちが王、神女（ノロ）、民のはじまりになったと語られます。『中山世鑑』ではアマミキヨが中心に語られ、シネリキヨの名は資料によって扱いが異なります。",
-"secs": [],
+"secs": [["琉球神話の中で","シネリキヨは、琉球の始祖神で、アマミキヨと対になって語られます。シネリク（志仁礼久）とも呼ばれ、人々のはじまりをもたらしたと伝わります。"],["心に寄せて","対になる二柱の神が、島々の人々の始まりを担ったという物語です。ふたりで始める営みの尊さを、静かに思わせます。"]],
 "rel": [["ゆかりの存在",[["アマミキヨ","対になる神","amamikiyo"],["ニライカナイ","神々の来るところ","niraikanai"]]]],
 "src": "『琉球神道記』（袋中、1605年）、『中山世鑑』（1650年）、『おもろさうし』。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Shinerikiyo, an ancestral male deity of the Ryukyu islands standing on a coral shore at dawn, simple woven robes, gentle and steadfast, original design not based on any manga, anime, film or game, no text. --ar 3:4",

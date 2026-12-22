@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "ヒンドゥー教の民間の英雄で、『マハーバーラタ』には出てこないとされます。ガトートカチャとアヒラヴァティーの子で、ビーマの孫にあたり、神々から、決して外れない三本の矢を授かりました。ラージャスターンのハトゥ・シャーム寺院では、ハトゥ・シャームとして、グジャラートでは、バリヤデーヴとして祀られます。",
-"secs": [],
+"secs": [["伝承の中で","バルバリーカは、ヒンドゥー教の民間の英雄で、『マハーバーラタ』の本文には出てこないとされます。ビーマの孫で、ガトートカチャとアヒラヴァティー（モーラヴィー）の子とされます。"],["矢と信仰","神々から、決して外れない三本の矢を授かったと語られます。ラージャスターンのハトゥ・シャーム寺院ではハトゥ・シャームとして、グジャラートではバリヤデーヴとして祀られます。"],["心に寄せて","正典に出てこなくても、人々の間で語り継がれ、祀られてきた存在です。物語が人々の心の中で生き続けることを、思わせます。"]],
 "rel": [["ゆかりの存在",[["ガトートカチャ","父","ghatotkacha"],["ビーマ","祖父","bhima"]]]],
 "src": "スワミ・パルメシュワラナンダ『プラーナ事典』、英語版Wikipedia「Barbarika」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Indian miniature painting style of the Mahabharata with saturated vermilion, indigo and gold leaf, Barbarika, a folk-hero archer with three infallible arrows at a Rajasthani shrine with a blue horse and marigolds, original design not based on any manga, anime, film or game, no text. --ar 3:4",

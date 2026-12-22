@@ -16,7 +16,7 @@
 "cards": [["縁","縁結び","よい出会い","#d6489a"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "『マハーバーラタ』の挿話の主人公たちです。白鳥が想いを伝え、婿選びの式で神々の姿から本物のナラを選んだダマヤンティーは、さいころで王国を失った夫と別れても、探し続けて再会しました。",
-"secs": [],
+"secs": [["物語の中で","ナラとダマヤンティーは、『マハーバーラタ』の森の巻に語られる挿話の主人公です。追放中のユディシュティラに、聖仙ブリハダシュヴァが語って聞かせます。ニシャダの王ナラと、ヴィダルバの王女ダマヤンティーが、白鳥の仲立ちで想いを通わせます。"],["婿選びと試練","婿選びの式で、神々がナラの姿に化けても、ダマヤンティーは本物を見分けます。しかし、カリとドヴァーパラが怒り、さいころの賭けでナラは王国を失い、森で妻を置き去りにしてしまいます。"],["再会","ナラは身分を隠してルトゥパルナ王に仕え、さいころの計算術を学んで、カリを追い払います。のちに再会を果たし、弟との再戦に勝って、王国を取り戻しました。"],["心に寄せて","一度失ったものも、時間をかけて取り戻せることがあります。離れ離れの時間を耐えた二人の物語は、静かな励ましになります。"]],
 "rel": [["ゆかりの存在",[["インドラ","使者を頼んだ神々の一柱","indra"],["ヤマ","使者を頼んだ神々の一柱","yama"]]]],
 "src": "『マハーバーラタ』森の巻、英語版Wikipedia「Nala and Damayanti」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Traditional Indian devotional painting, a white swan carrying a message between King Nala and Princess Damayanti in a palace garden, lotus pond, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

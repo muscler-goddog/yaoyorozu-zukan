@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": {"$ref":"HNOTE"},
 "lead": "『カタ・ウパニシャッド』の少年です。怒った父に死神ヤマへ与えられ、三日待って得た三つの願いで、死後のことを問いました。長寿や富を断り、魂の真理を教わって、解脱した者として父のもとへ戻りました。",
-"secs": [],
+"secs": [["物語の中で","ナチケータスは、『カタ・ウパニシャッド』の中心人物の少年です。父が、老いて乳の出ない牛ばかりを布施したことに異を唱え、怒った父に、死神ヤマに与えられてしまいます。"],["三つの願い","少年は、ヤマの家で三日間、食べも飲みもせずに待ちます。戻ったヤマは三つの願いを与え、少年は、父と自分の安らぎ、聖火の祭祀の教え、そして死後に何が起こるかの知識を求めました。"],["教え","ヤマは長寿や富、支配権を差し出しますが、少年は断ります。ヤマは、アートマン（魂）は不滅で、自己の知によって悟ると教えました。"],["心に寄せて","目先の豊かさではなく、本当に知りたいことを選んだ少年の姿は、自分にとって大切な問いを見つめ直させてくれます。"]],
 "rel": [["ゆかりの存在",[["ヤマ","教えを授けた死神","yama"]]]],
 "src": "『カタ・ウパニシャッド』、英語版Wikipedia「Nachiketa」。",
 "prompt": "Traditional Indian devotional painting in the style of Raja Ravi Varma, rich colors and gold, reverent, Traditional Indian devotional painting, a young boy Nachiketa sitting at the threshold of Yama's palace for three days, the god Yama approaching with a gentle gaze, , original design not based on any manga, anime, film or game, no text. --ar 3:4",

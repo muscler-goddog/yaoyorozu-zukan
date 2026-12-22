@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"JNOTE"},
 "lead": "諏訪地方にもとからいた神とされ、建御名方神が諏訪に入ろうとしたとき、洩矢神とともに対抗したものの敗れ、二柱とも建御名方神に仕えるようになったと伝わります。蓼科神社の社伝では、諏訪大神に土地を譲ってから蓼科山に登ったとされます。諏訪大社下社の神職・武居祝（たけいほうり）の家の祖とされます。",
-"secs": [],
+"secs": [["伝承","武居大伴主神（たけいおおともぬしのかみ）は、諏訪にもとからいた神で、武居大友主神、武居会美酒（たけいえびす）とも書かれます。洩矢神とともに建御名方神と争い、敗れて仕えたと伝わります。諏訪大社下社の武居祝を務めた今井氏の祖とされます。"],["心に寄せて","争ったあとに仕える側になった神の物語は、勝ち負けのあとにも続く暮らしがあることを思わせます。"]],
 "rel": [["ゆかりの神",[["洩矢神","ともに対抗した神","moreya"],["建御名方神","土地を譲った大神","takeminakata"]]]],
 "src": "諏訪地方の伝承（『神長守矢氏系譜』など）、各神社の由緒。",
 "prompt": "Japanese mythological painting in the style of Meiji-era nihonga with gold leaf, sacred and dignified, Takei Ootomonushi, an old indigenous god of Suwa climbing a volcanic mountain after yielding his land, looking back over a lake, original design not based on any manga, anime, film or game, no text. --ar 3:4",
