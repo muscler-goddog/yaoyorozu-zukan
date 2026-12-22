@@ -4041,6 +4041,11 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "calypso_ogygia":()=>kz("calypso_ogygia","#0c0a08","#3a2c1c","#f8ecd8","島"),
 "nausicaa":()=>kz("nausicaa","#0c0a08","#3a2c1c","#f8ecd8","洗"),
 "peleus":()=>kz("peleus","#0c0a08","#3a2c1c","#f8ecd8","婿"),
-"procrustes":()=>kz("procrustes","#0c0a08","#3a2c1c","#f8ecd8","寝台")
+"procrustes":()=>kz("procrustes","#0c0a08","#3a2c1c","#f8ecd8","寝台"),
+"manas":()=>kz("manas","#0c0a08","#3a2c1c","#f8ecd8","詩"),
+"batraz":()=>kz("batraz","#0c0a08","#3a2c1c","#f8ecd8","鋼"),
+"satanaya":()=>kz("satanaya","#0c0a08","#3a2c1c","#f8ecd8","母"),
+"sosruko":()=>kz("sosruko","#0c0a08","#3a2c1c","#f8ecd8","火"),
+"dede_korkut":()=>kz("dede_korkut","#0c0a08","#3a2c1c","#f8ecd8","語")
 };
 
