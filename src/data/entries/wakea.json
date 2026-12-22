@@ -16,7 +16,7 @@
 "cards": [["未","未来","これからを照らす","#4a6fb5"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "ハワイの宗教の空の父で、地の母パパハーナウモクの夫です。ハワイの首長たちの祖で、孫にタロイモと最初のハワイ人ハーロアがいます。男女を分ける食の制度「アイカプ」を定めたとされます。",
-"secs": [],
+"secs": [["神話の中で","ワーケアは、ハワイの宗教の、男性の空の父で、カヒコの長男、アリイ（首長たち）の祖とされます。地の母パパハーナウモクと対になり、二人の名は、土地と空を象徴します。二人が、ハワイ島、マウイ島、カウアイ島を作ったとされます。"],["子と系図","ホオホクカラニが、タロイモ（カロ）ハーロア・ナカと、最初のハワイ人ハーロアを産んだと語られ、ワーケアは、ホオホクカラニの父とされます。系図では、クムホヌア系統の37番目、クムウリ系統の28番目です。最初の高位の神官は、コモオアワでした。"],["アイカプ","彼に帰される聖なる食の制度があり、男女を分け、女性に、豚、ココナッツ、バナナなどを禁じたと伝えられます。"],["心に寄せて","空と大地、家族から島々が生まれるという物語は、自分が自然や先祖とつながっている感覚を呼び起こします。"]],
 "rel": [["ゆかりの存在",[["パパハーナウモク","妻の地の母","papahanaumoku"]]]],
 "src": "『クムリポ』ほかハワイの系図、英語版Wikipedia「Wākea」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Polynesian traditional art style, deep ocean blue, volcanic black and warm gold, tapa cloth patterns and carved wood borders, The sky father Wakea above the earth mother Papahanaumoku, newly formed Hawaiian islands rising from the sea, a taro plant growing, original design not based on any manga, anime, film or game, no text. --ar 3:4",

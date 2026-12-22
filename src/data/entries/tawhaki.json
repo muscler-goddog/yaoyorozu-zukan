@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "マオリ神話の雷の英雄です。ツルを伝って、十の天の最上に登りました。兄カリヒは、同じ試みで死にました。ツルを守る盲目の老女マタケレポーの話が伝わります。",
-"secs": [],
+"secs": [["神話の中で","タファキは、マオリ神話の半神的な人物で、雷と稲妻に結びつきます。一般の話で、父はヘマー、兄はカリヒで、カリヒは天に登ろうとして亡くなります。妻は、一部の話でヒネピリピリです。"],["天への旅","ツルを登り、「親のツル」を使って、十ある天の最上に達したと語られます。ツルを守る盲目の老女マタケレポーが登場し、版によっては、守護者がタファキの祖母ファイティリです。他のポリネシア文化には、同系のカハイがいます。"],["心に寄せて","高い場所を目指す旅は、成長への憧れを映します。兄の失敗のあとにも挑戦を続ける姿が、静かな励ましになります。"]],
 "rel": [],
 "src": "マオリの伝承、英語版Wikipedia「Tāwhaki」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Polynesian traditional art style, deep ocean blue, volcanic black and warm gold, tapa cloth patterns and carved wood borders, Tawhaki climbing a long vine toward the sky, lightning flashing around him, a blind old woman guardian below, original design not based on any manga, anime, film or game, no text. --ar 3:4",
