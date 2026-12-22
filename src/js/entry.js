@@ -154,6 +154,7 @@ ${SHOWMORE&&e.shingon?`<section><h2>${e.shtitle||"真言"}</h2><p class="hook">$
 ${SHOWMORE?`<p class="lead">${e.lead}</p>`:""}
 ${SHOWMORE&&e.kyo?`<section class="kyo"><h2>${e.ktitle}</h2>${e.kyo.map(([a,b])=>`<div class="ky"><p class="ka">${a}</p><p class="kb">${b}</p></div>`).join("")}</section>`:""}
 ${SHOWMORE?e.secs.map(([h,b])=>`<section><h2>${h}</h2><div>${b}</div></section>`).join(""):""}
+${SHOWMORE?adMarkup("native"):""}
 ${SHOWMORE?`<section><h2>つながり</h2>${e.rel.map(([h,a])=>`<h3 class="sub2">${h}</h3><div class="rel">${a.map(relItem).join("")}</div>`).join("")}</section>
 <section><h2>出典</h2><p style="font-size:15px">${e.src}</p></section>`:""}
 </div></div></main>
