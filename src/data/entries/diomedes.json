@@ -16,7 +16,7 @@
 "cards": [["勝","勝運","勝負に強く","#d23a1c"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "アルゴスの王で、トロイア戦争でアテナの加護を受けた勇者です。一日のうちにアレスとアフロディテを傷つけ、オデュッセウスとパラディオンを盗みました。のちにイタリアに渡り、英雄として崇拝されました。",
-"secs": [],
+"secs": [["アルゴスの王","ディオメデスは、母方の祖父アドラストスを継いで、アルゴスの王になりました。テーバイへの二度目の遠征で、父たちの死に報いた七人の息子（エピゴノイ）の一人です。"],["『イリアス』の戦士","ホメロスは、アキレウスに次ぐ、アカイア軍の最良の戦士の一人としています。アテナが特に好んだ戦士で、一度は、アテナが戦車を駆りました。一日のうちに、アレスとアフロディテを傷つけ、ヘラクレスを除いて、オリュンポスの神を傷つけた唯一の人間とされます。グラウコスと、青銅の鎧（牛九頭分）と金の鎧（牛百頭分）を交換した話は、「ディオメデスの交換」という言葉の由来とされます。"],["その後","オデュッセウスとともに、トロイアからパラディオンを盗み、船へ運んだのは彼とされます。のちに南イタリアのダウニアに住み、ダウノス王の娘エウイッペと結婚し、アルギリッパ（アルピ）など、町を築いたとされます。イタリアとギリシャで、英雄または神として崇拝され、ホメロス以降の話では、アテナが不死を授けました。"],["心に寄せて","神にも臨んだ勇気と、贈り物を交わす場面の寛さをあわせ持つ人物です。強さのなかの穏やかさを、思わせます。"]],
 "rel": [["ゆかりの存在",[["アテナ","好んだ女神","athena"],["アレス","傷つけた神","ares"],["アフロディテ","傷つけた女神","aphrodite"],["オデュッセウス","ともに盗んだ戦友","odysseus"]]]],
 "src": "ホメロス『イリアス』、英語版Wikipedia「Diomedes」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange and black, meander border, Diomedes with a spear wounding the war god Ares on a battlefield, Athena beside him in a chariot, original design not based on any manga, anime, film or game, no text. --ar 3:4",

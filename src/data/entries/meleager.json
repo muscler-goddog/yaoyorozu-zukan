@@ -16,7 +16,7 @@
 "cards": [["厄","厄除け","災いを遠ざける","#5a6a8a"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "カリュドンの猪狩りを率いた英雄です。運命の女神たちが、かまどの薪が燃え尽きたときに死ぬと予言し、母が薪を隠しましたが、母の兄弟を殺したため、母が薪を火に投げ、死にました。",
-"secs": [],
+"secs": [["カリュドンの猪狩り","メレアグロスは、カリュドンの猪狩りの英雄です。父オイネウスがアルテミスへの捧げ物を忘れたため、土地を荒らす猪が現れ、メレアグロスが狩りを主催しました。愛した狩人アタランテが、最初に猪に血を流させ、メレアグロスは皮を贈りました。アルゴ号の乗員の一人ともされます。"],["燃える薪","運命の女神たちは、メレアグロスは、かまどで燃える薪が尽きるまで生きる、と予言し、母アルタイアは、火を消して薪を隠し、メレアグロスを生かしました。"],["最期","皮がアタランテに渡ったことに怒った伯父トクセウスとプレクシッポスを、メレアグロスは殺しました。母アルタイアは、隠した薪を火に投じ、彼は死にました。姉妹たちは嘆きのあまり、ホロホロチョウに変えられたといいます。"],["心に寄せて","身内の怒りと愛情が、命を左右する悲劇です。一瞬の感情が、取り返しのつかない結果になることを、静かに思わせます。"]],
 "rel": [["ゆかりの存在",[["アタランテ","愛した狩人","atalanta"],["モイライ","薪の運命を告げた女神","moirai"],["アルテミス","猪を送った女神","artemis"]]]],
 "src": "『カリュドンの猪狩り』、英語版Wikipedia「Meleager」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange and black, meander border, Meleager with a spear and the Calydonian boar's hide, his mother Althaea at a hearth holding a burning log, original design not based on any manga, anime, film or game, no text. --ar 3:4",

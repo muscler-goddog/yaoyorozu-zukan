@@ -16,7 +16,7 @@
 "cards": [["学","学業","知恵と学び","#2f6fd6"]],
 "gnote": {"$ref":"MNOTE"},
 "lead": "伝説のピュロスの王で、『イリアス』で、ギリシャ軍に助言する年老いた戦士です。三世代を生きたといわれ、『オデュッセイア』では、父を探すテレマコスを迎えました。",
-"secs": [],
+"secs": [["ピュロスの老王","ネストルは、伝説のピュロスの王で、ネレウス王の子です。『イリアス』では、しばしば助言する年老いた戦士として登場します。ヘラクレスが、ネレウスとネストルの兄弟をすべて殺した後、ネストルが王になりました。"],["長寿と助言","アポロンの恵みで、三世代を生きたとされます。『オデュッセイア』では、テレマコスが、父の消息を尋ねてピュロスを訪れ、ネストルが迎えます。ダレスは、賢い助言者と描きました。"],["心に寄せて","長い年月の経験から語る、穏やかな助言の人です。年長者の言葉に、耳を傾ける姿勢を、思わせます。"]],
 "rel": [["ゆかりの存在",[["ヘラクレス","兄弟を殺した英雄","heracles"],["オデュッセウス","その子を迎えた英雄","odysseus"],["テレマコス","オデュッセイア","telemachus"]]]],
 "src": "ホメロス『イリアス』『オデュッセイア』、英語版Wikipedia「Nestor (mythology)」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange and black, meander border, The aged king Nestor advising Greek chieftains in a tent, a white beard and staff, ships on the shore behind, original design not based on any manga, anime, film or game, no text. --ar 3:4",
