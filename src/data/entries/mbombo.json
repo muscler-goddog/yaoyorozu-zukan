@@ -16,7 +16,7 @@
 "cards": [["創","創造","世界のはじまり","#c09a3a"],["安","心の安らぎ","おおらかに","#3f9b8a"]],
 "lead": "コンゴ民主共和国のクバの人びとに伝わる創造神話の神で、ブンバとも呼ばれます。はじめは暗闇と水だけがあり、ンボンボが腹痛で太陽と月と星を吐き出すと、水が乾いて陸が現れました。続いて、動物と人間も吐き出したと語られます。",
 "secs": [["太陽を吐き出す","激しい腹痛とともに、太陽と月と星を吐き出し、太陽の熱で水が乾いて、陸が現れたとされます。"],["九つの動物","ヒョウやワシ、ワニなど九種類の動物を吐き出し、その動物が世界の生き物を創ったとされます。"]],
-"rel": [["ゆかりの存在",[["ンザンビ・ンプング","コンゴの至高神","nzambimpungu"],["マウ・リサ","西アフリカの創造神","mawulisa"],["オロルン","ヨルバの天空神","olorun"]]]],
+"rel": [["ゆかりの存在",[["マウ・リサ","西アフリカの創造神","mawulisa"],["オロルン","ヨルバの天空神","olorun"]]]],
 "src": "英語版Wikipedia「Bumba (god)」。",
 "prompt": "Classical mythological painting with gold accents, primordial and luminous, a vast shadowy figure in dark water vomiting a radiant sun, moon and stars into the sky, a leopard, eagle and crocodile emerging below, Kuba textile patterns in the border, deep indigo, gold and red-ochre palette, abstract and reverent, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["創造","導き"],["混沌"]],

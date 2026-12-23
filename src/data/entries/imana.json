@@ -14,7 +14,7 @@
 "cards": [["安","心の安らぎ","おおらかに","#3f9b8a"]],
 "lead": "ルワンダとブルンジの伝統的な宗教で、すべての生き物を創った創造神とされます。不死を与えるために「死」を狩ったが、老女が隠れ場所を出た隙に、死が家に入り、人びとの間に残ったという話が伝わります。現在は、キリスト教の神を指す言葉としても使われます。",
 "secs": [["死を狩る","すべての生き物に不死を与えようと、獰猛な野生動物としての「死」を狩ったと語られます。"],["老女の話","老女が隠れ場所を出た隙に、死が家に入り、人びとの間に残ったと語られます。"]],
-"rel": [["ゆかりの存在",[["キントゥ","死のはじまりが語られるウガンダの神話","kintu"],["ンボンボ","コンゴの創造神","mbombo"],["ンザンビ・ンプング","コンゴの至高神","nzambimpungu"]]]],
+"rel": [["ゆかりの存在",[["キントゥ","死のはじまりが語られるウガンダの神話","kintu"],["ンボンボ","コンゴの創造神","mbombo"]]]],
 "src": "英語版Wikipedia「Imana」（神話の記述の多くは、ページで「要出典」とされている）。",
 "prompt": "Classical mythological painting with gold accents, solemn and gentle, a vast luminous presence above the hills of Rwanda with a mist-covered landscape, a small village with an old woman at its edge, soft green, gold and dusk-blue palette, no human face, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["慈愛","守護"],["神秘"]],
