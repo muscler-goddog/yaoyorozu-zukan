@@ -4089,6 +4089,11 @@ cian:()=>kz("cian","#0c0a08","#3a2c1c","#f8ecd8","光"),
 "aporia":()=>kz("aporia","#05050a","#2a2a3a","#e8e0c8","路"),
 "chuyo":()=>kz("chuyo","#05050a","#2a2a3a","#e8e0c8","中"),
 "chikogoitsu":()=>kz("chikogoitsu","#05050a","#2a2a3a","#e8e0c8","行"),
-"thomasaquinas":()=>kz("thomasaquinas","#05050a","#2a2a3a","#e8e0c8","聖")
+"thomasaquinas":()=>kz("thomasaquinas","#05050a","#2a2a3a","#e8e0c8","聖"),
+"eurydice":()=>kz("eurydice","#0c0a08","#3a2c1c","#f8ecd8","妻"),
+"ragnarok":()=>kz("ragnarok","#0c0a08","#3a2c1c","#f8ecd8","終"),
+"fianna":()=>kz("fianna","#0c0a08","#3a2c1c","#f8ecd8","団"),
+"helgi_hundingsbane":()=>kz("helgi_hundingsbane","#0c0a08","#3a2c1c","#f8ecd8","勇"),
+"hobgoblin":()=>kz("hobgoblin","#060a0a","#1a2a2a","#e0ece8","炉")
 };
 
