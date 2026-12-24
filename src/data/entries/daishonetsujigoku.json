@@ -19,7 +19,7 @@
 "gnote": {"$ref":"IKNOTE"},
 "lead": "八大地獄の7番目の地獄で、サンスクリット語ではプラターパナといいます。大炎熱地獄、極熱地獄とも呼ばれます。僧や尼、徳のある在家の女性を誘うなど、信仰を性的に汚した者が堕ちるとされます。鉤状の歯をもつ魔物に山や町や海を引きずられ、体の中で虫に焼かれ、皮をはがれるなどの責め苦が語られます。",
 "secs": [],
-"rel": [["ゆかりの存在",[["八大地獄","八つの地獄のひとつ","hachidai"]]]],
+"rel": [["ゆかりの存在",[["八大地獄","八つの地獄のひとつ","hachidai"],["焦熱地獄","ひとつ上の地獄","shonetsujigoku"]]]],
 "src": "英語版Wikipedia「Naraka (Buddhism)」、『倶舎論』、源信『往生要集』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a blazing city of red mountains under a sky of flame, Buddhist hell painting style, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化"],["恐れ","試練"]],
