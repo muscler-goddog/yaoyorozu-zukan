@@ -4,7 +4,8 @@ body.doc-page{min-height:100vh;display:flex;flex-direction:column}
 .doc h1{font-size:clamp(26px,5vw,36px);letter-spacing:.06em;margin:0 0 20px;padding-bottom:14px;border-bottom:2px solid var(--ver)}
 .doc h2{font-size:clamp(18px,3vw,21px);letter-spacing:.04em;margin:2.2em 0 .7em;padding-left:12px;border-left:4px solid var(--ver);line-height:1.4}
 .doc h3{font-family:"Noto Sans JP",sans-serif;font-size:16px;margin:1.4em 0 .4em}
-.doc p,.doc li{font-size:15.5px;overflow-wrap:anywhere}
+.doc p,.doc li{font-size:15.5px;overflow-wrap:anywhere;word-break:auto-phrase;text-wrap:pretty;line-break:strict}
+.doc .nb{white-space:nowrap}
 .doc ul{padding-left:1.4em;margin:.6em 0}
 .doc li{margin:.35em 0}
 .doc .lead{font-size:16px}

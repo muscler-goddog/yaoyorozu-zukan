@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "トラキアの詩人で、アポロンから授かった竪琴の名手です。音楽は動物や木や岩さえ魅了しました。妻エウリュディケが蛇にかまれて死ぬと、冥界に降り、振り返らない条件で連れ戻すことを許されましたが、振り返って永遠に失いました。最期は、トラキアの女たちに引き裂かれ、竪琴は星座になりました。",
 "secs": [["琴の名手","オルペウスは、トラキアの、詩人で、琴の、名手です。その、音楽は、野獣や、木々、岩さえ、動かした、と、語られます。"],["エウリュディケ","亡き妻エウリュディケを、連れ戻そうと、冥界に、下り、冥界の、王に、音楽で、願いを、聞き入れられますが、地上に、出る、まで、振り返ってはならない、約束を、破り、妻を、失います。ウェルギリウス『農耕詩』やオウィディウス『変身物語』に、語られます。"],["心に寄せて","大切な、人を、失った、悲しみを、音楽に、託した、物語は、悲しみに、向き合う、一つの、形を、示します。"]],
-"rel": [["ゆかりの存在",[["アポロン","竪琴を授けた神","apollo"],["ハデス","許した冥界の王","hades"],["ペルセポネ","許した冥界の女王","persephone"],["こと座","星座になった竪琴","lyra"]]]],
+"rel": [["ゆかりの存在",[["アポロン","竪琴を授けた神","apollo"],["ハデス","許した冥界の王","hades"],["ペルセポネ","許した冥界の女王","persephone"],["こと座","星座になった竪琴","lyra"],["エウリュディケ","妻","eurydice"]]]],
 "src": "ピンダロス、オウィディウス『変身物語』、英語版Wikipedia「Orpheus」。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Greek black-figure and red-figure vase painting style, terracotta orange, black and cream, Orpheus, the Thracian bard playing a golden lyre among charmed animals and trees at the gates of the underworld, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["癒やし","愛・ご縁"],["悲しみ","執着"]],
