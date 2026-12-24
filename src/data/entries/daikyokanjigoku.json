@@ -19,7 +19,7 @@
 "gnote": {"$ref":"IKNOTE"},
 "lead": "八大地獄の5番目の地獄で、サンスクリット語ではマハーラウラヴァといいます。嘘や人を傷つける言葉の罪に加え、叫喚地獄の罪を犯した者が堕ちるとされます。偽証や賄賂をした者の体内には蛇が生まれ、嘘のたびに増えます。熱した鉄の針を口に入れられ、舌を引き抜かれる責め苦もあります。行いよりも、心の状態が重くみられる最初の地獄とされます。",
 "secs": [],
-"rel": [["ゆかりの存在",[["八大地獄","八つの地獄のひとつ","hachidai"],["叫喚地獄","ひとつ上の地獄","kyokanjigoku"]]]],
+"rel": [["ゆかりの存在",[["八大地獄","八つの地獄のひとつ","hachidai"]]]],
 "src": "英語版Wikipedia「Naraka (Buddhism)」、『倶舎論』、源信『往生要集』。",
 "prompt": "Sacred fantasy landscape painting in Japanese nihonga and watercolor style, gold leaf accents, soft mystical light, no figures, Sacred landscape, a dark hall of iron where tongues of flame rise from a pit of howling shadows, Buddhist hell painting style, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["浄化"],["恐れ","試練"]],
