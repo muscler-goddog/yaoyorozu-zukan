@@ -17,7 +17,7 @@
 "gnote": {"$ref":"MNOTE"},
 "lead": "ハワイの四大神の筆頭とされる創造の神です。土から最初の人間をつくり、自らの息を吹きこんだと語られます。カナロアとともに島々を旅して、杖で地面を突いて清らかな泉を湧き出させたという話が各地に残り、「カーネの水」は命の水とされました。",
 "secs": [["命の源の神","カーネは、ハワイの、四大神の、一柱で、創造と、生命、光、真水を、司る、神です。泉や、森、太陽の、光と、結びつけられます。"],["カナロアとともに","カナロアと、連れ立って、島々を、旅し、地面を、突いて、泉を、湧かせたという、伝承が、各地に、あります。"],["心に寄せて","水や、光のように、見えにくいけれど、日々を、支える、ものへの、感謝を、思い出させます。"]],
-"rel": [["ゆかりの存在",[["クー","四大神の一柱","ku"],["ロノ","四大神の一柱","lono"],["タンガロア","ポリネシアの海の神（カナロアと同じ神）","tangaroa"],["ペレ","ハワイの女神","pele"],["カナロア","世界の神話","kanaloa"]]]],
+"rel": [["ゆかりの存在",[["クー","四大神の一柱","ku"],["ロノ","四大神の一柱","lono"],["タンガロア","ポリネシアの海の神（カナロアと同じ神）","tangaroa"],["ペレ","ハワイの女神","pele"]]]],
 "src": "ハワイの口承伝承、創世歌『クムリポ』、19世紀に記録された伝承。",
 "prompt": "Classical mythological painting with gold accents, dignified and luminous, Kane, a Hawaiian creator god at sunrise beside a sacred spring among tropical forest, Polynesian tapa cloth patterns, original design not based on any manga, anime, film or game, no text. --ar 3:4",
 "energy": [["癒やし","浄化"],[]],
